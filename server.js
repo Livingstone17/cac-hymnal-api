@@ -94,7 +94,7 @@ const server = http.createServer(async (req, res) => {
       return sendJson(res, 200, {
         ok: true,
         running: operationRunning,
-        service: "cac-hymnal-data"
+        service: "cac-hymnal-api"
       });
     }
 

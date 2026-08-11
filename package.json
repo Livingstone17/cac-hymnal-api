@@ -13,7 +13,7 @@
     "build": "node scripts/build.js",
     "sync": "npm run fetch && npm run normalize && npm run validate && npm run compare && npm run build && npm run merge",
     "check": "npm run normalize && npm run validate",
-    "server": "node server.js"
+    "server": "node --env-file=.env server.js"
   },
   "engines": {
     "node": ">=20"

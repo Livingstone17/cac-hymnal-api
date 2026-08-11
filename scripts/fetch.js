@@ -13,7 +13,7 @@ async function fetchJson(url) {
     const response = await fetch(url, {
       headers: {
         accept: "application/json",
-        "user-agent": "cac-hymnal-data/1.0"
+        "user-agent": "cac-hymnal-api/1.0"
       },
       signal: controller.signal
     });
