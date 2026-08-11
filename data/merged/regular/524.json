@@ -1,0 +1,280 @@
+{
+  "id": 524,
+  "type": "regular",
+  "english": {
+    "id": 524,
+    "language": "english",
+    "type": "regular",
+    "category": "CHRISTIAN LIFE",
+    "meter": "7.6.8.6.",
+    "title": "I want to be like Jesus",
+    "scripture": "Matthew 11:29",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I want to be like Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "So lowly and so meek,"
+          },
+          {
+            "dynamic": null,
+            "text": "For no one marked an angry word"
+          },
+          {
+            "dynamic": null,
+            "text": "That ever heard Him speak."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I want to be like Jesus"
+          },
+          {
+            "dynamic": null,
+            "text": "So frequently in prayer,"
+          },
+          {
+            "dynamic": null,
+            "text": "Alone upon the mountain-top,"
+          },
+          {
+            "dynamic": null,
+            "text": "He met His Father there."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I want to be like Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "I never, never find"
+          },
+          {
+            "dynamic": null,
+            "text": "That He, though persecuted was"
+          },
+          {
+            "dynamic": null,
+            "text": "To any one unkind."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I want to be like Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "Engaged in doing good,"
+          },
+          {
+            "dynamic": null,
+            "text": "So that of me it may be said"
+          },
+          {
+            "dynamic": null,
+            "text": "“She hath done what she could\"."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I want to be like Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who sweetly said to all"
+          },
+          {
+            "dynamic": null,
+            "text": "\"Let little children come to me”"
+          },
+          {
+            "dynamic": null,
+            "text": "I would obey the call."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "But oh, I’m not like Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "As any one may see;"
+          },
+          {
+            "dynamic": null,
+            "text": "Then, gentle Saviour, send Thy Grace,"
+          },
+          {
+            "dynamic": null,
+            "text": "And make me like to Thee."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 524,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN FUN AWON OMODE",
+    "meter": "7.6.8.6.",
+    "title": "E si ma ko eko lodo mi, nitori oninu tutu ati onirele okan li emi.",
+    "scripture": "Mat. 11:29",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo fe ki ndabi Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu Iwa pele;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko s’eni t’o gb'oro ’binu"
+          },
+          {
+            "dynamic": null,
+            "text": "L’enu Re lekan ri."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mo fe ki ndabi Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "L’adura ’gba gbogbo;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Lori oke ni On nikan"
+          },
+          {
+            "dynamic": null,
+            "text": "Lo pade Baba Re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo fe ki ndabi Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi ko ri ka pe;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi nwon ti korira Re to"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko s’enikan ni ‘bi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mo fe ki ndabi Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu Ise rere;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a le wi nipa t’emi pe;"
+          },
+          {
+            "dynamic": null,
+            "text": "“O se ’won t’o le se."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mo fe ki ndabi Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o f’iyonu wipe,"
+          },
+          {
+            "dynamic": null,
+            "text": "“Je k’Omode wa s’odo mi,”"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo fe je ipe Re."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Sugbon nko dabi Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "O si han gbangba be;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Jesu fun mi l’ore-ofe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Se mi, ki ndabi Re."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

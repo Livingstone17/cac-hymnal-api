@@ -1,0 +1,111 @@
+{
+  "id": 417,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "11.11.11.6. & Ref",
+  "title": "Biko sepe a tun eniyan bi, on ko le ri ijoba Olorun.",
+  "scripture": "Jn. 3:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ijoye kan to Jesu wa li ale,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati bere ona ’gbala on ’mole;"
+        },
+        {
+          "dynamic": null,
+          "text": "Olukoni dahun l’oro oto pe,"
+        },
+        {
+          "dynamic": "mp",
+          "text": "“Ao le sai tun yin bi”"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Eyin omo eniyan, e gbo oro"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti Jesu Oluwa so pelu edun"
+        },
+        {
+          "dynamic": null,
+          "text": "Mase je k’oro na bo s’asan fun yin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ao le sai tun yin bi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Eyin te nfe de ’bi simi ogo yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati ba awon mimo korin 'bukun:"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi e ba fe gba lye ainipekun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ao le sai tun yin bi"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Olufe t'okan re nsaferi jojo"
+        },
+        {
+          "dynamic": null,
+          "text": "Le ma w’ona re ni ibode orun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nje fetisi ohun orin jeje yi:"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ao le sai tun yin bi"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "cr",
+        "text": "Ao le sai tun yin bi” (2)"
+      },
+      {
+        "dynamic": null,
+        "text": "Otito li oro na ti mo so pe:"
+      },
+      {
+        "dynamic": "cr",
+        "text": "“A o le sai tun yin bi”"
+      }
+    ]
+  }
+}

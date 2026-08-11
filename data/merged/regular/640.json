@@ -1,0 +1,280 @@
+{
+  "id": 640,
+  "type": "regular",
+  "english": {
+    "id": 640,
+    "language": "english",
+    "type": "regular",
+    "category": "FELLOWSHIP & UNITY",
+    "meter": "7.7.7.7.",
+    "title": "Jesus, Lord, we look to Thee",
+    "scripture": "Heb. 13:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, Lord, we look to Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let us in Thy name agree;"
+          },
+          {
+            "dynamic": null,
+            "text": "Show Thyself the Prince of Peace;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bid our strife for ever cease."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "By Thy reconciling love"
+          },
+          {
+            "dynamic": null,
+            "text": "Every stumbling-block remove;"
+          },
+          {
+            "dynamic": null,
+            "text": "Each to each unite, endear,"
+          },
+          {
+            "dynamic": null,
+            "text": "Come and spread Thy banner here."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Make us of one heart and mind,"
+          },
+          {
+            "dynamic": null,
+            "text": "Courteous, pitiful, and kind,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lowly, meek, in thought and word,"
+          },
+          {
+            "dynamic": null,
+            "text": "Altogether like our Lord."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let us for each other care,"
+          },
+          {
+            "dynamic": null,
+            "text": "Each the other’s burden bear,"
+          },
+          {
+            "dynamic": null,
+            "text": "To Thy church the pattern give,"
+          },
+          {
+            "dynamic": null,
+            "text": "Show how true believers live."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Free from anger and from pride,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let us thus in God abide;"
+          },
+          {
+            "dynamic": null,
+            "text": "All the depths of love express,"
+          },
+          {
+            "dynamic": null,
+            "text": "All the heights of holiness."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let us then with joy remove"
+          },
+          {
+            "dynamic": null,
+            "text": "To the family above;"
+          },
+          {
+            "dynamic": null,
+            "text": "On the wings of angels fly,"
+          },
+          {
+            "dynamic": null,
+            "text": "Show how true believers die."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 640,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IDAPO AWON MIMO",
+    "meter": "7.7.7.7.",
+    "title": "Ki ife ara ki o wa titi.",
+    "scripture": "Heb. 13:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu, Iwo ni a nwo,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a repo l’oruko Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Alade alafia"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu k’ija tan l’arin wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Nipa ilaja Tire"
+          },
+          {
+            "dynamic": "p",
+            "text": "Mu idugbolu kuro;"
+          },
+          {
+            "dynamic": null,
+            "text": "Da wa PO ni isokan;"
+          },
+          {
+            "dynamic": null,
+            "text": "F’itegun Re sarin wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Je k’a wa ni okan kan"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a se anu at’ ore;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a tutu l’ero, l’okan"
+          },
+          {
+            "dynamic": null,
+            "text": "Gege bi Oluwa wa."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "K’a s’aniyan ara wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a ma r’eru ara wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a f’apere fun Ijo,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’onigbagbo ti gbe po."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "K’a kuro ni ibinu,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a simi le Olorun;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a so ti ’bu ife"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ ogo iwa mimo."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "ff",
+            "text": "K’a fayo kuro l’aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "LO si ijo ti orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a f’iye angeli fo,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ale ku b’eni mimo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

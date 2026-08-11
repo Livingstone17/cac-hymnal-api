@@ -1,0 +1,231 @@
+{
+  "id": 322,
+  "type": "regular",
+  "english": {
+    "id": 322,
+    "language": "english",
+    "type": "regular",
+    "category": "THE PASSION",
+    "meter": "8.8.8.6.D.",
+    "title": "The love that Jesus had for me",
+    "scripture": "Song of Sol. 2:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The love that Jesus had for me"
+          },
+          {
+            "dynamic": null,
+            "text": "To suffer on the cruel tree"
+          },
+          {
+            "dynamic": null,
+            "text": "That I a ransomed soul might be"
+          },
+          {
+            "dynamic": null,
+            "text": "Is more than tongue can tell."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The bitter sorrow that He bore"
+          },
+          {
+            "dynamic": null,
+            "text": "And oh, that crown of thorns He wore"
+          },
+          {
+            "dynamic": null,
+            "text": "That I might live for ever more"
+          },
+          {
+            "dynamic": null,
+            "text": "Is more than tongue can tell."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The peace I have, in Him, my Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "Who plead before the throne of God"
+          },
+          {
+            "dynamic": null,
+            "text": "The merit of His precious blood"
+          },
+          {
+            "dynamic": null,
+            "text": "Is more than tongue can tell."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The joy that comes when He is near"
+          },
+          {
+            "dynamic": null,
+            "text": "The rest He gives so free from fear"
+          },
+          {
+            "dynamic": null,
+            "text": "The hope in Him so bright and clear"
+          },
+          {
+            "dynamic": null,
+            "text": "Is more than tongue can tell."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "His love is more than tongue can tell,"
+        },
+        {
+          "dynamic": null,
+          "text": "His love is more than tongue can tell,"
+        },
+        {
+          "dynamic": null,
+          "text": "The love that Jesus had for me"
+        },
+        {
+          "dynamic": null,
+          "text": "Is more than tongue can tell."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 322,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IFE",
+    "meter": "8.8.8.6.D.",
+    "title": "Olufe mi ni temi, emi si ni Tire.",
+    "scripture": "O. Sol. 2:16.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ife ti Jesu ni si mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "To jiya lor’agbelebu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki mba le d’eni rapada"
+          },
+          {
+            "dynamic": null,
+            "text": "Ju ’yi t’ahon le SO."
+          },
+          {
+            "dynamic": "ff",
+            "text": "Ife Re si mi po jojo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ju ’yi ti mo le rohin lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife ti Jesu ni si mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ju ’yi t’ahon le SO"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Iya kikoro ti o je"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ade egun t’a fi de"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki mba le ye titi aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Ju ’yi t’ahon le SO"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ibale okan t’O nfun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ebe t’O mbe fun mi loke,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ore t’eje Re nse fun mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ju ’yi t’ahon le SO"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ayo ti mo ni ninu mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Isimi at’alafia;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ireti pe O tun mbo wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ju’yi t’ahon le SO."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

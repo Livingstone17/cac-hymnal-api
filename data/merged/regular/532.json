@@ -1,0 +1,280 @@
+{
+  "id": 532,
+  "type": "regular",
+  "english": {
+    "id": 532,
+    "language": "english",
+    "type": "regular",
+    "category": "LIFE OF CHRIST",
+    "meter": "L.M.",
+    "title": "Jesus, who lived above the sky",
+    "scripture": "1 Peter 3:18",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, who lived above the sky,"
+          },
+          {
+            "dynamic": null,
+            "text": "Came down to be a Man and die:"
+          },
+          {
+            "dynamic": null,
+            "text": "And in the Bible we may see"
+          },
+          {
+            "dynamic": null,
+            "text": "How very good He used to be."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He went about-He was so kind-"
+          },
+          {
+            "dynamic": null,
+            "text": "To cure poor people who were blind;"
+          },
+          {
+            "dynamic": null,
+            "text": "And many who were sick and lame,"
+          },
+          {
+            "dynamic": null,
+            "text": "He pitied them and did the same."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And more than that, He told them, too"
+          },
+          {
+            "dynamic": null,
+            "text": "The things that God would have them do;"
+          },
+          {
+            "dynamic": null,
+            "text": "And was so gentle and so mild,"
+          },
+          {
+            "dynamic": null,
+            "text": "He would have listened to a child."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "But such a cruel death He died!"
+          },
+          {
+            "dynamic": null,
+            "text": "He was hung up and crucified!"
+          },
+          {
+            "dynamic": null,
+            "text": "And those kind Hands that did such good"
+          },
+          {
+            "dynamic": null,
+            "text": "They nailed them to a Cross of wood."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And so He died!-and this is why"
+          },
+          {
+            "dynamic": null,
+            "text": "He came to be a Man and die!"
+          },
+          {
+            "dynamic": null,
+            "text": "The Bible says He came from Heav’n"
+          },
+          {
+            "dynamic": null,
+            "text": "That we might have our sins forgiven."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He knew how wicked man had been,"
+          },
+          {
+            "dynamic": null,
+            "text": "And knew that God must punish sin;"
+          },
+          {
+            "dynamic": null,
+            "text": "So, out of pity, Jesus said"
+          },
+          {
+            "dynamic": null,
+            "text": "He'd bear the punishment instead."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 532,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN FUN AWON OMODE",
+    "meter": "L.M.",
+    "title": "Kristi jiya lekan nitori ese wa, olotito fun alaisoto ki o le mu wa de odo Olorun.",
+    "scripture": "I Pet. 3:18",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu t’o wal’oke orun"
+          },
+          {
+            "dynamic": "p",
+            "text": "Sokale d’eniyan, O ku;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu Bibeli l’a le ri"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi On iti ma se rere."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O nkiri, O si nse rere"
+          },
+          {
+            "dynamic": null,
+            "text": "O nla ’ju awon afoju;"
+          },
+          {
+            "dynamic": null,
+            "text": "Opo awon t’o si yaro"
+          },
+          {
+            "dynamic": null,
+            "text": "O sanu won, O si wo won."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ju wonni lo, O wi fun won;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun wonni t’Olorun fe;"
+          },
+          {
+            "dynamic": null,
+            "text": "O si se Eni t’o tutu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Yoo si gbo t’awon ewe."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Sugbon iku t’O ku buru;"
+          },
+          {
+            "dynamic": null,
+            "text": "A fi ko s’ or’ agbelebu"
+          },
+          {
+            "dynamic": null,
+            "text": "Owo rere t’o se nkan yi,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Won kan mo’gi agbelebu."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Be l’O ku nitori yi na,"
+          },
+          {
+            "dynamic": null,
+            "text": "O d’eniyan, ko ba le ku;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bibeli ni O t’orun wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’Ole dari ese ji ni."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O mo b’eniyan ti buru,"
+          },
+          {
+            "dynamic": null,
+            "text": "O mo b’iya ese ti ri,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu anu, Jesu wipe,"
+          },
+          {
+            "dynamic": null,
+            "text": "On ogba iya ese je."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

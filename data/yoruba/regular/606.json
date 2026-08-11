@@ -1,0 +1,156 @@
+{
+  "id": 606,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AFERA-KRISTI",
+  "meter": "6.4.6.4.6.6.6.4.",
+  "title": "Oluwa si nlo niwaju won.",
+  "scripture": "Eks. 13:21",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Fun mi n’iwa pele,"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan tutu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ifarabale bi T’Oluwa mi;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Irele on suru"
+        },
+        {
+          "dynamic": null,
+          "text": "At’opo iyponu,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ninu ohun gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki njo Jesu."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Fun mi n’itelorun"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ipo k’ipo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko le re ’le ju yi"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ a bi Jesu."
+        },
+        {
+          "dynamic": "p",
+          "text": "Fun mi n’itunu Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’iranlowo Re."
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ninu ohun gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki njo Jesu."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Fun mi ni itara"
+        },
+        {
+          "dynamic": null,
+          "text": "S’ipa Tire;"
+        },
+        {
+          "dynamic": null,
+          "text": "Aniyan at’ife"
+        },
+        {
+          "dynamic": null,
+          "text": "S’ohun t’orun;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Fun mi n’iwa mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ikorira ese"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ninu ohun gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki njo Jesu."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Fun mi ni igbagbo;"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ireti;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun mi l’ayo ’gbala"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu Jesu;"
+        },
+        {
+          "dynamic": "f",
+          "text": "F’emi iye fun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun mi l’ade ogo,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "’Gba ti mo ba jinde"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki njo Jesu."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,99 @@
+{
+  "id": 328,
+  "language": "english",
+  "type": "regular",
+  "category": "THE RESURRECTION",
+  "meter": "6.6.6.6.8.8.",
+  "title": "The happy Morn is come",
+  "scripture": "Ps. 68:18",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "The happy Morn is come,"
+        },
+        {
+          "dynamic": null,
+          "text": "Triumphant o'er the grave;"
+        },
+        {
+          "dynamic": null,
+          "text": "The Saviour leaves the Tomb,"
+        },
+        {
+          "dynamic": null,
+          "text": "Omnipotent to save:"
+        },
+        {
+          "dynamic": null,
+          "text": "Captivity is captive led,"
+        },
+        {
+          "dynamic": null,
+          "text": "For Jesus liveth, Who was dead."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Who now accuseth them"
+        },
+        {
+          "dynamic": "mf",
+          "text": "For whom their Surety died?"
+        },
+        {
+          "dynamic": null,
+          "text": "Who shall their souls condemn"
+        },
+        {
+          "dynamic": null,
+          "text": "Whom God hath justified?"
+        },
+        {
+          "dynamic": null,
+          "text": "Captivity is captive led,"
+        },
+        {
+          "dynamic": null,
+          "text": "For Jesus liveth, Who was dead."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Christ hath the ransom paid;"
+        },
+        {
+          "dynamic": null,
+          "text": "The glorious work is done;"
+        },
+        {
+          "dynamic": null,
+          "text": "On Him our help is laid,"
+        },
+        {
+          "dynamic": null,
+          "text": "By Him our victory won."
+        },
+        {
+          "dynamic": null,
+          "text": "Captivity is captive led,"
+        },
+        {
+          "dynamic": null,
+          "text": "For Jesus liveth, Who was dead."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

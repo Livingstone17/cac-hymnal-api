@@ -1,0 +1,298 @@
+{
+  "id": 779,
+  "type": "regular",
+  "english": {
+    "id": 779,
+    "language": "english",
+    "type": "regular",
+    "category": "PILGRIM'S JOURNEY",
+    "meter": "8.7.8.7.8.8.8.7.8.7.",
+    "title": "Whither pilgrims, are you going",
+    "scripture": "Num. 10:29",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Whither pilgrims, are you going,"
+          },
+          {
+            "dynamic": null,
+            "text": "Going each with staff in hand?"
+          },
+          {
+            "dynamic": null,
+            "text": "We are going on a journey,"
+          },
+          {
+            "dynamic": null,
+            "text": "Going at our King’s command,"
+          },
+          {
+            "dynamic": null,
+            "text": "Over hills and plains and valleys,"
+          },
+          {
+            "dynamic": null,
+            "text": "We are going to His palace,"
+          },
+          {
+            "dynamic": null,
+            "text": "We are going to His palace,"
+          },
+          {
+            "dynamic": null,
+            "text": "Going to the better land;"
+          },
+          {
+            "dynamic": null,
+            "text": "We are going to His palace,"
+          },
+          {
+            "dynamic": null,
+            "text": "Going to the better land."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Tell us, pilgrims, what you hope for"
+          },
+          {
+            "dynamic": null,
+            "text": "In that far-off, better land?"
+          },
+          {
+            "dynamic": null,
+            "text": "Spotless robes, and crowns of glory,"
+          },
+          {
+            "dynamic": null,
+            "text": "From a Saviour’s loving hand,"
+          },
+          {
+            "dynamic": null,
+            "text": "We shall drink of life's clear river,"
+          },
+          {
+            "dynamic": null,
+            "text": "We shall dwell with God for ever,"
+          },
+          {
+            "dynamic": null,
+            "text": "We shall dwell with God for ever;"
+          },
+          {
+            "dynamic": null,
+            "text": "In that bright, that better land,"
+          },
+          {
+            "dynamic": null,
+            "text": "We shall dwell with God for ever,"
+          },
+          {
+            "dynamic": null,
+            "text": "in that bright, that better land."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Pilgrims, may we travel with you"
+          },
+          {
+            "dynamic": null,
+            "text": "To that bright and better land?"
+          },
+          {
+            "dynamic": null,
+            "text": "Come and welcome, come and welcome"
+          },
+          {
+            "dynamic": null,
+            "text": "Welcome to our pilgrim land."
+          },
+          {
+            "dynamic": null,
+            "text": "Come, oh, come! and do not leave us;"
+          },
+          {
+            "dynamic": null,
+            "text": "Christ is waiting to receive us,"
+          },
+          {
+            "dynamic": null,
+            "text": "Christ is waiting to receive us,"
+          },
+          {
+            "dynamic": null,
+            "text": "In that bright, that better land,"
+          },
+          {
+            "dynamic": null,
+            "text": "Christ is waiting to receive us,"
+          },
+          {
+            "dynamic": null,
+            "text": "In that bright, that better land."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 779,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "8.7.8.7.8.8.8.7.8.7.",
+    "title": "Iwo ba wa kalo, awa o si pe o ni ire.",
+    "scripture": "Num. 10:29",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "“E yin ero, mbo l e nlo,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’eyin t’opa l’owo yin”"
+          },
+          {
+            "dynamic": null,
+            "text": "A nrin ajo mimo kan lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa ase Oba wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lori oke on petele,"
+          },
+          {
+            "dynamic": null,
+            "text": "A nlo s’afin Oba rere,"
+          },
+          {
+            "dynamic": null,
+            "text": "A nlo s’afin Oba rere,"
+          },
+          {
+            "dynamic": null,
+            "text": "A nlo s’ile to dara,"
+          },
+          {
+            "dynamic": null,
+            "text": "A nlo s’afin Oba rere,"
+          },
+          {
+            "dynamic": null,
+            "text": "A nlo s’ile to dara."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Eyin ero, e so fun ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ’reti ti eyin ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "ASO mimo, ade ogo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni Jesu y’O fi fun wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Omi iye lao ma mu;"
+          },
+          {
+            "dynamic": null,
+            "text": "A o ba Olorun wa gbe,"
+          },
+          {
+            "dynamic": null,
+            "text": "A o ba Olorun wa gbe,"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ile mimo didara;"
+          },
+          {
+            "dynamic": null,
+            "text": "A o ba Olorun wa gbe"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ile mimo didara."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ero, a le ba yin kegbe"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ona ajo s’ile na"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa, ma kalo, wa ma kalo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa, si egbe ero wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa, e mase fi wa sile,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu nduro, O nreti wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu nduro, O nreti wa"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ile mimo to dara;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu nduro, O nreti wa"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ile mimo to dara"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

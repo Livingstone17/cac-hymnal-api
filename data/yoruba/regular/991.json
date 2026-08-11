@@ -1,0 +1,157 @@
+{
+  "id": 991,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORUN - ILE IBUKUN",
+  "meter": "8.8.8.D",
+  "title": "Nwon simi kuro ninu lala won.",
+  "scripture": "Ifi 14:13",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Awon mimo, lala pari"
+        },
+        {
+          "dynamic": null,
+          "text": "Won ti ja, won si ti segun"
+        },
+        {
+          "dynamic": null,
+          "text": "Won ko fe ohun ija mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Won da won ‘le l’ese Jesu"
+        },
+        {
+          "dynamic": "cr",
+          "text": "A! Eyin eni ibukun"
+        },
+        {
+          "dynamic": "p",
+          "text": "Isimi yin ti daju to!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Awon mimo, irin pari"
+        },
+        {
+          "dynamic": null,
+          "text": "Won to kun sure ije mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Are at’isubu d’opin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ota on eru ko ri mo"
+        },
+        {
+          "dynamic": "cr",
+          "text": "A! Eyin eni ibukun"
+        },
+        {
+          "dynamic": "p",
+          "text": "Isimi yin ha ti dun to!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Awon mimo, ajo pari,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won ti gun sile ibukun"
+        },
+        {
+          "dynamic": null,
+          "text": "Iji ko d’eru ba won mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbi omi ko nipa mo"
+        },
+        {
+          "dynamic": "cr",
+          "text": "A! Eyin eni ibukun"
+        },
+        {
+          "dynamic": "p",
+          "text": "E nsimi n’ibi alafia"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Awon mimo, oku won sun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ile, awon nsona,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Titi won yoo fi jinde"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati fi ayo goke lo!"
+        },
+        {
+          "dynamic": "f",
+          "text": "A! eni ‘bukun, e korin"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa at’Oba yin mbo"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olorun won, ‘Wo l’a nke pe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu, bebe fun wa l’oke"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi mimo, Oluto wa"
+        },
+        {
+          "dynamic": "p",
+          "text": "F’ore-ofe fun wa d’opin"
+        },
+        {
+          "dynamic": "cr",
+          "text": "K’a le b’awon mimo simi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni paradise pelu Re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

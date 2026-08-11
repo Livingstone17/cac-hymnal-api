@@ -1,0 +1,117 @@
+{
+  "id": 51,
+  "language": "english",
+  "type": "regular",
+  "category": "THE LORD'S DAY & WORSHIP",
+  "meter": "S.M.",
+  "title": "This is the day of light",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "This is the day of light;"
+        },
+        {
+          "dynamic": null,
+          "text": "Let there be light today;"
+        },
+        {
+          "dynamic": null,
+          "text": "0 Day-spring, rise upon our night,"
+        },
+        {
+          "dynamic": null,
+          "text": "And chase its gloom away."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "This is the day of rest"
+        },
+        {
+          "dynamic": null,
+          "text": "Our failing strength renew;"
+        },
+        {
+          "dynamic": "mp",
+          "text": "On weary brain and troubled breast"
+        },
+        {
+          "dynamic": null,
+          "text": "Shed Thou Thy fresh’ning dew."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "This is the day of peace;"
+        },
+        {
+          "dynamic": null,
+          "text": "Thy Peace our spirits fill"
+        },
+        {
+          "dynamic": null,
+          "text": "Bid Thou the blasts of discord cease,"
+        },
+        {
+          "dynamic": null,
+          "text": "The waves of strife be fill"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "This is the day of pray’r"
+        },
+        {
+          "dynamic": null,
+          "text": "Let earth to heav’n draw near,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lift up our hearts to seek Thee there,"
+        },
+        {
+          "dynamic": null,
+          "text": "Come down to meet us here."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "This is the first of days:"
+        },
+        {
+          "dynamic": null,
+          "text": "Send forth Thy quick’ning breath,"
+        },
+        {
+          "dynamic": null,
+          "text": "And wake dead souls to love and praise,"
+        },
+        {
+          "dynamic": null,
+          "text": "O Vanquisher of death!"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

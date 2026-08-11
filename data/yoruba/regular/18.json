@@ -1,0 +1,138 @@
+{
+  "id": 18,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ALE",
+  "meter": "8.7.8.7",
+  "title": "Emi o ma korin anu Oluwa lailai.",
+  "scripture": "OD 89:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "L’ojojumo l’a ngbe O ga"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbati ile ba mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a ba kunle lati yin O"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun anu ti owuro"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "L’ojojumo l’angbe O ga"
+        },
+        {
+          "dynamic": null,
+          "text": "Pel’orin n’ile-eko,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lojojumo, pelu iyin,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’a nse ise wa gbogbo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "L’ojojumo l’a ngbe O ga"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu orin k’a to sun"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon Angel’gbo, won si nso"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon aguntan Kristi"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "L’ojojumo l’a ngbe O ga"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki se ni iyin lasan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Otito ati igboran"
+        },
+        {
+          "dynamic": null,
+          "text": "Nf’ogo Re han ninu wa."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "L’ojojumo l’a ngbe O ga"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba t’a ngbiyanju fun krist’"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati ma farada iya"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a pa ese run n’nu wa."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "L’ojojumo l’a ngbe O ga"
+        },
+        {
+          "dynamic": null,
+          "text": "Tit’ ojo wa y’o fi pin"
+        },
+        {
+          "dynamic": null,
+          "text": "Tao simi n’nu lala gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "L’alafia d’ojo Re"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

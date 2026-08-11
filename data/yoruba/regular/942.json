@@ -1,0 +1,96 @@
+{
+  "id": 942,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IKU, ISINKU ATI IRETI AJINDE",
+  "meter": "L.M",
+  "title": "Adorin odun, ni iye ojo odun wa.",
+  "scripture": "OD. 90:10",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olorun lat’ irandiran,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo n’isimi at’abo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a to da orun at’aye."
+        },
+        {
+          "dynamic": null,
+          "text": "Giga ni ife Re l’oke."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O ti njoba k’igba to wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tabi k’a to da eniyan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ijoba Re y’o wa laelae,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ igba at’aye ba pin."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Iku, bi odo, ngba wa lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Aye wa bi itan lasan,"
+        },
+        {
+          "dynamic": null,
+          "text": "O dab’itanna owuro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti a ke lu ’le, t’o si ro."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jek’a mo ailera eda"
+        },
+        {
+          "dynamic": null,
+          "text": "K’O sun ojo wa siwaju"
+        },
+        {
+          "dynamic": "p",
+          "text": "Tit’ ao fi mura de iku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa ’wenumo or’-ofe"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

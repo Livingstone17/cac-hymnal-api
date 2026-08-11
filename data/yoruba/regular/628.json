@@ -1,0 +1,117 @@
+{
+  "id": 628,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO",
+  "meter": "C.M.",
+  "title": "Bu si igbagbo wa.",
+  "scripture": "Lk. 17:5",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Aba le n’ igbagbo aaye,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’o ti wu k’ota po,"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbagbo ti ko je mi ra"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun aini at’ osi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Igbagbo ti ko je rahun"
+        },
+        {
+          "dynamic": null,
+          "text": "L’abe ibawi Re,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Sugbon ti nsimi l’Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigba ibanuje."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Igbagbo ti ntan siwaju"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ iji ’ponju de;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ko si je siyemeji"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu wahala gbogbo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Igbagbo ti ngb’ona toro,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Titi emi o pin,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ti y’o si f’imole orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Tan akete iku."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu f’igbagbo yi fun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nje b’o ti wu k’ori,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Lat’ aye yi lo, un o l’ayo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ilu orun rere."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

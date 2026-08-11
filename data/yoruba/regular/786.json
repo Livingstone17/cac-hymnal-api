@@ -1,0 +1,138 @@
+{
+  "id": 786,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "6.6.6.6.",
+  "title": "KO mi li Ona Re, Oluwa.",
+  "scripture": "OD. 27:11",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ona Re, Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’o ti wu ko ha to!"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi owo Re to mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Yan ipa mi fun mi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "B’o rorun, b’o soro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Dara dara lo je;"
+        },
+        {
+          "dynamic": null,
+          "text": "B’o wo, b’o to tara,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lodo Re l’opin si."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Nko gbodo yan ’pin mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nko tile je yan an;"
+        },
+        {
+          "dynamic": null,
+          "text": "Yan fun mi Olorun:"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki mba le rin dede."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ijoba ti mo nwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tire ni; jek’ona"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o re ’be je Tire,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi beko un o sina."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Gba ago mi, fayo"
+        },
+        {
+          "dynamic": null,
+          "text": "Tab’ibanuje kun"
+        },
+        {
+          "dynamic": null,
+          "text": "B’o ti to l’oju Re;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Yan ’re tab’ ibi mi."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "Yiyan ki se temi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ohunkohun;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Iwo s’Oluto mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogbon, ohun gbogbo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

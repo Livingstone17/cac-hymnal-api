@@ -1,0 +1,96 @@
+{
+  "id": 415,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "7.7.7.7",
+  "title": "Olorun re niyio ma se Olorun mi.",
+  "scripture": "Rutu 1:16",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Eyin eeyan Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ti kiri aye ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "To ’pa ese on ’kanu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nko r’itunu n’ibikan."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Okan mi pada si yin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi isansa, mo de;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibi pepe yin ba njo,"
+        },
+        {
+          "dynamic": null,
+          "text": "E jo, gba mi s’isimi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Emi k’yo nikan rin mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi ategun at’igbi;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Bugbe yin yo je ’le mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Busun yin, iboji mi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "T’emi ni Olorun yin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu yin yio je t’emi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Aye kole tun fa mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ko gbogb’ osa sile."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

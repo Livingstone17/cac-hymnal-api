@@ -1,0 +1,96 @@
+{
+  "id": 72,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "L.M",
+  "title": "E ho iho ayo si Oluwa, eniyan ile gbogbo.",
+  "scripture": "OD 100:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Niwaju ite Jehofa,"
+        },
+        {
+          "dynamic": null,
+          "text": "E f’ayo sin, Orin’ede"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo p’Oluwa, on nikan ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "O le da, O si le parun"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ipa Re, laisi ranwo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’amo da wa ni eniyan;"
+        },
+        {
+          "dynamic": "P",
+          "text": "Nigba t’a sako b’aguntan"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "O tun a mu si agbo Re,"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A o f’orin Sunmo ‘le Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lohun giga l’ao korin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile, ‘legbarun ahon re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o fiyin kun agbala Re"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ase Re gboro k’agbaye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife Re po b’ayeraye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oto Re y’o duro laelae"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbat’odun o dekun ‘yipo"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,94 @@
+{
+  "id": 507,
+  "language": "english",
+  "type": "regular",
+  "category": "CONSECRATION",
+  "meter": null,
+  "title": "My life, my love, I give to Thee",
+  "scripture": "Matthew 19:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "My life, my love, I give to Thee,"
+        },
+        {
+          "dynamic": null,
+          "text": "Thou Lamb of God who died for me;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oh, may I ever faithful be,"
+        },
+        {
+          "dynamic": null,
+          "text": "My Saviour and my God!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I now believe Thou dost receive"
+        },
+        {
+          "dynamic": null,
+          "text": "for Thou hast died that I might live"
+        },
+        {
+          "dynamic": null,
+          "text": "and now henceforth I'll trust in thee"
+        },
+        {
+          "dynamic": null,
+          "text": "My Saviour and my God!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O Thou who died on Calvary,"
+        },
+        {
+          "dynamic": null,
+          "text": "To save my soul and make me free,"
+        },
+        {
+          "dynamic": null,
+          "text": "That I may ever live for Thee"
+        },
+        {
+          "dynamic": null,
+          "text": "My Saviour and my God!"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "I'll live for Him who died for me,"
+      },
+      {
+        "dynamic": null,
+        "text": "How happy then my life shall be!"
+      },
+      {
+        "dynamic": null,
+        "text": "I'll live for Him who died for me,"
+      },
+      {
+        "dynamic": null,
+        "text": "My Saviour and my God!"
+      }
+    ]
+  }
+}

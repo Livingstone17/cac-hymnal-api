@@ -1,0 +1,94 @@
+{
+  "id": 269,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IWA MIMO",
+  "meter": "10.8.10.8. & Ref",
+  "title": "Isun kan yio si silefun ese ati fun iwa aimo.",
+  "scripture": "Sek. 13:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Mo ti de ’bi orisun ’wenumo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ri sinu eje ti nsan"
+        },
+        {
+          "dynamic": null,
+          "text": "Jade lat’ ori oke Kalfari"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o m’okan mi di mimo lau."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Mo ti de ’bi orisun ’wenu mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Alafia pipe je temi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa or’-ofe O fese mi ji,"
+        },
+        {
+          "dynamic": null,
+          "text": "Alafia de ’nu okan mi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Mo ti de ’bi orisun ’wenumo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo si kun ’nu okan mi;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Aleluya! mo ni ayo kikun,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Tori mo di mimo laulau."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Daju okan mi di mimo;"
+      },
+      {
+        "dynamic": null,
+        "text": "Mo mo p’eje Kristi we mo"
+      },
+      {
+        "dynamic": null,
+        "text": "O si ngbe inu mi,"
+      },
+      {
+        "dynamic": null,
+        "text": "O mu k’okan mi di mimo"
+      }
+    ]
+  }
+}

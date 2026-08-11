@@ -1,0 +1,99 @@
+{
+  "id": 471,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "8.8.8.D.",
+  "title": "Iwe mimo ti o le mu O di Ologbon si igbala.",
+  "scripture": "II Tim. 3:15",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo feran iwe oro Re."
+        },
+        {
+          "dynamic": null,
+          "text": "O f’imole at’ayo fun"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan okun on ’binuje!"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro Re t’ona mi wiwo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eru Re ko jeki nsirin."
+        },
+        {
+          "dynamic": null,
+          "text": "’Leri Re m’okan mi simi"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Eru Re ji mi n’ntfgbe mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "O so bit’ewu mi gbe wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbpn Oluwa, oro Re"
+        },
+        {
+          "dynamic": "di",
+          "text": "L’o so okan mi di mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o te ori ese mi ba"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o si m’ere nla wa l’ofe."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Tani mo ebi okan re?"
+        },
+        {
+          "dynamic": null,
+          "text": "Dari sise koko ji mi,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Gba mi low’ese agidi,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’O si gba iyin ’rele mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun aika ’we ore-ofe"
+        },
+        {
+          "dynamic": null,
+          "text": "At’eri ise Re lasan."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

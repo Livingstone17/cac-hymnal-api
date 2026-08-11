@@ -1,0 +1,117 @@
+{
+  "id": 597,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "10.11.11.11.",
+  "title": "Ninu ohun gbogbo ki O le ni ipo ti o ga julo.",
+  "scripture": "kol. 1:18",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Je iriran okan mi, Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Si je ohun rere gbogbo fun mi, Krist’"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Losan, loru je ero mi to dara,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki O si je ’mole mi nigbagbogbo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Je oye mi, Oro otito mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa pelu mi, lai at’emi pelu Re;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Je Baba fun mi, k’emi je omo Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma gbe ’nu mi, k’a si je okansoso."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Je abo mi, ida fun ija na;"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ihamora ati agbara mi"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Je ile agbara, abo okan mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "To mi s’on’ orun, Alagbara julo,"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Nko lepa oro tabi ’yin eda,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ipin mi nisiyi ati laelae;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Wa, ko si je ekini n’nu okan mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa orun, IWO n’isura mi."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Oba giga orun, ’mole orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "JO fun mi layo Re lehin isegun,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Okan Mimo julo, joba ninu mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ’riran okan mi, Alase eda."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

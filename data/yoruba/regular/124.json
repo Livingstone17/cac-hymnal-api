@@ -1,0 +1,160 @@
+{
+  "id": 124,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "7.6.7.6.D.",
+  "title": "Wo! Oko Iyawo n mbo, ejade LO PADE RE.",
+  "scripture": "Mat. 25:6.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Yo eyin onigbagbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’imole yin tan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Igba ale mbo tete,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oru si fere de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Qko iyawo dide"
+        },
+        {
+          "dynamic": null,
+          "text": "O fere sun mo le,"
+        },
+        {
+          "dynamic": null,
+          "text": "Dide, gbadura; Sora"
+        },
+        {
+          "dynamic": null,
+          "text": "L’oru n’igbe y’ota."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "E be fitila yin wo,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ororo sinu Won;"
+        },
+        {
+          "dynamic": null,
+          "text": "E duro de ’gbala yin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ipari ’se aye:"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Awon oluso nwipe,"
+        },
+        {
+          "dynamic": null,
+          "text": "\"Qko ’yawo detan"
+        },
+        {
+          "dynamic": null,
+          "text": "E pade Re, b’O ti mbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu orin iyin.”"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Eyin wundia mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbe ohun yin s’oke"
+        },
+        {
+          "dynamic": "f",
+          "text": "Titi n’nu orin ayo"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu awon Angel’"
+        },
+        {
+          "dynamic": null,
+          "text": "Onje iyawo setan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lekun na yi sile,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Dide, arole ogo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oko iyawo mbo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu, ’Wo ireti wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ara Re han fun wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo orun t’a ti nreti,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ran s’ori ile wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "A gbe oWO wa s’oke"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa je k’a ri"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo ’rapada aye"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o mu wa d’odo Re"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

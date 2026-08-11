@@ -1,0 +1,305 @@
+{
+  "id": 283,
+  "type": "regular",
+  "english": {
+    "id": 283,
+    "language": "english",
+    "type": "regular",
+    "category": "SALVATION AND ASSURANCE",
+    "meter": "8.8.7.7. & Ref.",
+    "title": "Once I was far away from the Lord",
+    "scripture": "Ephesians 2:13",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Once I was far away from the Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "I frustrated Him with my manners;"
+          },
+          {
+            "dynamic": null,
+            "text": "But now Jesus hath saved me."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Now indignation and anger,"
+          },
+          {
+            "dynamic": null,
+            "text": "Satan now bound me with its chain;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus had now cut the chain."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lusts of the world now filled my heart,"
+          },
+          {
+            "dynamic": null,
+            "text": "And all sorts of arrogancy;"
+          },
+          {
+            "dynamic": null,
+            "text": "Now all burnt by spirit’s fire."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Now I am free from depression,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "From all sorts of lukewarmness;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh praise Jehovah with me."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I am singing just everyday,"
+          },
+          {
+            "dynamic": null,
+            "text": "In happiness I jump and dance;"
+          },
+          {
+            "dynamic": null,
+            "text": "It’s by the Spiritual pow’r."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thy precious blood now cleanseth me,"
+          },
+          {
+            "dynamic": null,
+            "text": "The water of life in me flows;"
+          },
+          {
+            "dynamic": null,
+            "text": "My salvation now is full."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All ye my brothers and my friends,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who dare this deliverance neglect?"
+          },
+          {
+            "dynamic": null,
+            "text": "To Him salvation is free."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oh, how sweet shall it be,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sweet of sweet it shall be,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oh, how sweet shall it be"
+        },
+        {
+          "dynamic": null,
+          "text": "For Jesus to dwell within me."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 283,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORE-OFE ATI IGBALA",
+    "meter": "8.8.7. & Ref.",
+    "title": "Enyin to tijina rere nigba atijo ri li a mu yin sunmo tosi nipa eje Kristi.",
+    "scripture": "Efe. 2:13",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Lekan mo jina s’Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo nfi ’wa mi bi ninu"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon Jesu ti gba mi"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ibinu ati irunu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni ewon t’esu fi de mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu ti ja ide na."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Ifekufe kun' okan mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati igberaga gbogbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ina Emi ti jo won"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Mo bo lwowo irewesi"
+          },
+          {
+            "dynamic": null,
+            "text": "LOWO ’ko gbona ko tutu"
+          },
+          {
+            "dynamic": "ff",
+            "text": "E ba mi yin Oluwa."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Mo nkorin sa lojojumo"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo njo mo si tun nfo soke"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa agbara Emi"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Eje ’yebiye we mi mo"
+          },
+          {
+            "dynamic": null,
+            "text": "Omi iye nsan ninu mi,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Igbala mi di kikun."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Eyin ara at’ore mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Tani ko fe igbala yi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ofe ni lodo Jesu;"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "A! bi yo ti dun to"
+        },
+        {
+          "dynamic": null,
+          "text": "Dun to dun to dun to"
+        },
+        {
+          "dynamic": null,
+          "text": "A! bi yo ti dun to"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki Jesu ma gbe inu mi."
+        }
+      ]
+    }
+  }
+}

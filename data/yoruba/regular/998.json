@@ -1,0 +1,115 @@
+{
+  "id": 998,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORUN - ILE IBUKUN",
+  "meter": null,
+  "title": "Nigbana li a o si gba awa ti o wa laye ti o si ku lehin soke pelu won sinu awonsanma",
+  "scripture": "Thess. 4:17",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Eje k’a korin ti y'o da wa laraya"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko ni pe mo ti ao fi de 'le"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile y’o su a o si ji si ayeraye"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko ni pe mo ti a o fi de 'le."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jek’a gbiyanju k’a sise tokan –tokan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko ni pe mo ti ao fi de 'le"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore ofe Re o s'agbara wa d'otun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko ni po mo ti ao fi d'le"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "E je k'a ran awon alailera lowo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko ni pe mo ti ao fi de 'le"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a fi ife f’awon asako s’odo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko ni pe mo ti ao fi de 'le"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Isimi daju a o bo lowo aniyan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko ni pe mo ti ao fi de 'le"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko si ekun l'ebute daradara na"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko ni pe mo ti ao fi de 'le"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mp",
+        "text": "Laipe ao de ’le, laipe ao de 'le"
+      },
+      {
+        "dynamic": null,
+        "text": "T'awa ti Balogun wa"
+      },
+      {
+        "dynamic": null,
+        "text": "Ao segun iku, ao pade lai pinya mo"
+      },
+      {
+        "dynamic": null,
+        "text": "Ko ni pe mo ti ao fi de ’le"
+      }
+    ]
+  }
+}

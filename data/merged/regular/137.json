@@ -1,0 +1,250 @@
+{
+  "id": 137,
+  "type": "regular",
+  "english": {
+    "id": 137,
+    "language": "english",
+    "type": "regular",
+    "category": "ADVENT",
+    "meter": "8.7.8.7.D",
+    "title": "Light of those whose dreary dwelling",
+    "scripture": "Hag. 2:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Light of those whose dreary dwelling"
+          },
+          {
+            "dynamic": null,
+            "text": "Borders on the shades of death,"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, and by Thy love’s revealing"
+          },
+          {
+            "dynamic": null,
+            "text": "Dissipate the clouds beneath:"
+          },
+          {
+            "dynamic": null,
+            "text": "The new heaven and earth’s Creator,"
+          },
+          {
+            "dynamic": null,
+            "text": "In our deepest darkness rise,"
+          },
+          {
+            "dynamic": null,
+            "text": "Scattering all the night of nature,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pouring eyesight on our eyes."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Still we wait for Thine appearing;"
+          },
+          {
+            "dynamic": null,
+            "text": "Life and joy Thy beams impart,"
+          },
+          {
+            "dynamic": null,
+            "text": "Chasing all our fears, and cheering"
+          },
+          {
+            "dynamic": null,
+            "text": "Every poor benighted heart."
+          },
+          {
+            "dynamic": null,
+            "text": "Come, and manifest the favour"
+          },
+          {
+            "dynamic": null,
+            "text": "God hath for our ransomed race;"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, Thou universal Saviour,"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, and bring the Gospel grace."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Save us in Thy great compassion,"
+          },
+          {
+            "dynamic": null,
+            "text": "O Thou mild, pacific Prince;"
+          },
+          {
+            "dynamic": null,
+            "text": "Give the knowledge of salvation,"
+          },
+          {
+            "dynamic": null,
+            "text": "Give the pardon of our sins:"
+          },
+          {
+            "dynamic": null,
+            "text": "By Thy all-restoring merit"
+          },
+          {
+            "dynamic": null,
+            "text": "Every burden’d soul release;"
+          },
+          {
+            "dynamic": null,
+            "text": "Every weary, wand’ring spirit"
+          },
+          {
+            "dynamic": null,
+            "text": "Guide into Thy perfect peace."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 137,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADETI OLUWA",
+    "meter": "8.7.8.7.D.",
+    "title": "Ife gbogbo orile ede yio si de.",
+    "scripture": "Hag. 2:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Imole awon t’o joko"
+          },
+          {
+            "dynamic": null,
+            "text": "Leti ibebe iku,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa, jek’ itan san ife Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Tu okunkun aye ka;"
+          },
+          {
+            "dynamic": null,
+            "text": "Eleda orun on aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "La si okunkun eda,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki aimoye wa le kuro,'"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki oju wa le riran."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "A nreti dide Re sibe,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Mole Re fun wa l’ayo"
+          },
+          {
+            "dynamic": null,
+            "text": "O le gbogbo eru wa lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "O fi ’tunu f’okan wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa, f oju-’re Olorun han"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti O fi ra wa pada;"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa, Iwo Olugbala wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu ’hin-rere wa fun wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Fi iyonu nla Re gba wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olprun alafia;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jek’a mo adun igbala,"
+          },
+          {
+            "dynamic": null,
+            "text": "Dari ese wa ji wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi itoye irapada"
+          },
+          {
+            "dynamic": null,
+            "text": "Da okan ebi sile;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "To gbogbo okan ti nsako"
+          },
+          {
+            "dynamic": null,
+            "text": "Si ona alafia."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

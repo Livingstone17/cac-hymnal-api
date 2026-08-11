@@ -1,0 +1,117 @@
+{
+  "id": 303,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IJIYA ATI AGBELEBU KRISTI",
+  "meter": "C.M.",
+  "title": "Nigbati won de ibi ti a npe ni Agbari, nibe ni nwon gbe kan A mo agbelebu.",
+  "scripture": "Lk. 23:33",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "m",
+          "text": "O ke kan mbe jina rere,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’eyin odi ilu;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Nibit’ a kan Oluwa mo"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Eni t’O ku fun wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "A ko le mo, a ko le SO"
+        },
+        {
+          "dynamic": null,
+          "text": "B’irora Re ti to!"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Sugbon a mo pe ’tori wa"
+        },
+        {
+          "dynamic": null,
+          "text": "L’O se jiya nibe."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oku k’aleri’dariji,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ale huwa rere;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "K’ a si le d’ orun nikeyin,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ni ’toye eje Re"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ko tun s’eni’re miran mo"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o le sanwo ese!"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Oun l’O le silekun orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o si gba wa sile."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A! b’ife Re ti sowon to;"
+        },
+        {
+          "dynamic": null,
+          "text": "O ye ka feran Re;'"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a si gbekele eje Re."
+        },
+        {
+          "dynamic": null,
+          "text": "K’a si se ife Re"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

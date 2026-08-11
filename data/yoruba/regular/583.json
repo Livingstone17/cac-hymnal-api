@@ -1,0 +1,96 @@
+{
+  "id": 583,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "10.10.10.10.",
+  "title": "Oluwa yio fi di alafia bu si i fun awon enia Re.",
+  "scripture": "OD. 29:11",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olugbala, a tun fe f’ohun kan"
+        },
+        {
+          "dynamic": null,
+          "text": "Yin oruko Re k’a to tuka lo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ’pari ’sin, a dide lati yin;"
+        },
+        {
+          "dynamic": "p",
+          "text": "A o si kunle fun ibukun Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "F’alafia fun wa, b’a ti nrele,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Jek’a pari ojoyi pelu Re;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Pa aya wa mo, si so ete wa"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a fi pe oruko Re n’ile yi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "F’alafia fun wa l’oru oni;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "SO okunkun re d’imole fun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ewu, yo awa Omo Re,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Okun on ’mole j’okanna fun O."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "L’alafia fun wa loj’ aye wa,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Re wa l’ekun k’O si gbe wa ni ’ja,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Leyin gbogbo ijagun aye yi,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Pe wa, Baba, s’orun alafia."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

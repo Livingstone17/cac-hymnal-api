@@ -1,0 +1,160 @@
+{
+  "id": 893,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IYASIMIMO ILE OLORUN",
+  "meter": "6.6.6.6.8.8.",
+  "title": "Ibukun ni fun awon ti ngbe inu ile R.",
+  "scripture": "OD. 84:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Kristi n’ipile wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lori Re lao kole,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon mimo nikan"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o ngb’ agbala orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ireti wa"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ore aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ayo ti mbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa n’nu ’fe Re"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Agbala mimo yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Yo ho f’orin iyin;"
+        },
+        {
+          "dynamic": null,
+          "text": "A o korin iyin s’l"
+        },
+        {
+          "dynamic": null,
+          "text": "Metalokan mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Be lao f’orin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo kede"
+        },
+        {
+          "dynamic": null,
+          "text": "Oruko Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi aye."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olorun Olore,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’iyesimi nihin:"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba eje t’a mu wa"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ebe wa gbogbo;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’O si f’opo"
+        },
+        {
+          "dynamic": null,
+          "text": "’Bukun dahun"
+        },
+        {
+          "dynamic": null,
+          "text": "Adura wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigba gbogbo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Nihin je k’ore Re"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a ntoro lat’ orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Bo s’ori wa lekan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko ma si tun lo mo"
+        },
+        {
+          "dynamic": "di",
+          "text": "Tit’ojona"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ao s’akojo"
+        },
+        {
+          "dynamic": "p",
+          "text": "Awon mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "Sib’isimi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

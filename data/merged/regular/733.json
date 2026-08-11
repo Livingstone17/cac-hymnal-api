@@ -1,0 +1,192 @@
+{
+  "id": 733,
+  "type": "regular",
+  "english": {
+    "id": 733,
+    "language": "english",
+    "type": "regular",
+    "category": "CONSECRATION AND SERVICE",
+    "meter": null,
+    "title": "Gladly, gladly, toiling for the Master",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Gladly, gladly, toiling for the Master"
+          },
+          {
+            "dynamic": null,
+            "text": "Go we forth with willing hands to do,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whatsoe’er to us He hath appointed"
+          },
+          {
+            "dynamic": null,
+            "text": "Faithfully our mission we’ll pursue"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Sweetly, sweetly, we will tell the story"
+          },
+          {
+            "dynamic": null,
+            "text": "Of His love to mortals here below;"
+          },
+          {
+            "dynamic": null,
+            "text": "Christs, the brightness of the father’s Glory"
+          },
+          {
+            "dynamic": null,
+            "text": "Freely here His blessings will bestow,"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Meekly, meekly, toiling for the Master,"
+          },
+          {
+            "dynamic": null,
+            "text": "Walking, faithfully the path He trod;"
+          },
+          {
+            "dynamic": null,
+            "text": "Leading wand’rers to the dear Redeemer"
+          },
+          {
+            "dynamic": null,
+            "text": "Pointing sinners to the Lamb of God."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Toiling with Jesus,"
+        },
+        {
+          "dynamic": null,
+          "text": "Joyfully we go, yes, joyfully we go,"
+        },
+        {
+          "dynamic": null,
+          "text": "Toiling for Jesus,"
+        },
+        {
+          "dynamic": null,
+          "text": "In His vineyard here below."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 733,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "10.9.10.9. & Ref.",
+    "title": "E fi ayo sin Oluwa.",
+    "scripture": "OD. 100:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Pelu ayo l’ao sise f’Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu ife l’ao f’OWO wa se"
+          },
+          {
+            "dynamic": null,
+            "text": "Isekise ti o ba yan fun wa!"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ododo l’ao sise ’ranse wa,"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Pelu adun li ao so itan na;"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ife nla re s’awa eniyan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Kristi itansan ogo ti Baba,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ofe l’On ofi ’bukun fun wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Pelu’rele l’ao sise f’Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ao fi otito rin l’ona Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ao'to asako s’od’ Olugbala,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ao f’Odagutan han elese"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Sise fun Jesu."
+        },
+        {
+          "dynamic": null,
+          "text": "L’ayo l’a o lo l’ayo l’ao lo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sise fun Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ogba Re laye."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": 322,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IFE",
+  "meter": "8.8.8.6.D.",
+  "title": "Olufe mi ni temi, emi si ni Tire.",
+  "scripture": "O. Sol. 2:16.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ife ti Jesu ni si mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "To jiya lor’agbelebu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki mba le d’eni rapada"
+        },
+        {
+          "dynamic": null,
+          "text": "Ju ’yi t’ahon le SO."
+        },
+        {
+          "dynamic": "ff",
+          "text": "Ife Re si mi po jojo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ju ’yi ti mo le rohin lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife ti Jesu ni si mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ju ’yi t’ahon le SO"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Iya kikoro ti o je"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ade egun t’a fi de"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki mba le ye titi aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Ju ’yi t’ahon le SO"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ibale okan t’O nfun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ebe t’O mbe fun mi loke,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore t’eje Re nse fun mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ju ’yi t’ahon le SO"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ayo ti mo ni ninu mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Isimi at’alafia;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ireti pe O tun mbo wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ju’yi t’ahon le SO."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

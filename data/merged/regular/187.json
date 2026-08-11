@@ -1,0 +1,238 @@
+{
+  "id": 187,
+  "type": "regular",
+  "english": {
+    "id": 187,
+    "language": "english",
+    "type": "regular",
+    "category": "NEW YEAR / TRUST",
+    "meter": "7.7.7.7.",
+    "title": "The Chief Controller of heav’n",
+    "scripture": "Ps. 31:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Chief Controller of heav’n"
+          },
+          {
+            "dynamic": null,
+            "text": "Merciful and all wise God;"
+          },
+          {
+            "dynamic": null,
+            "text": "My times are in Thy hand, Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy word is the end of all."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "By Thy word the world was made"
+          },
+          {
+            "dynamic": null,
+            "text": "My birth also by the word,"
+          },
+          {
+            "dynamic": null,
+            "text": "Parents, lands and things of time"
+          },
+          {
+            "dynamic": null,
+            "text": "They are all made by the word."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Times of sickness and of health,"
+          },
+          {
+            "dynamic": null,
+            "text": "Times of poverty and wealth,"
+          },
+          {
+            "dynamic": null,
+            "text": "Times of temptations and wrath,"
+          },
+          {
+            "dynamic": null,
+            "text": "Times of vict’ry and of help."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Times to know Satan’s tactics"
+          },
+          {
+            "dynamic": null,
+            "text": "Times to taste of Jesus love,"
+          },
+          {
+            "dynamic": null,
+            "text": "Seasons come and seasons go"
+          },
+          {
+            "dynamic": null,
+            "text": "As our friend in heaven wills."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou who art full of all grace,"
+          },
+          {
+            "dynamic": null,
+            "text": "I to Thee my soul commend,"
+          },
+          {
+            "dynamic": null,
+            "text": "I will confess Thy great love,"
+          },
+          {
+            "dynamic": null,
+            "text": "I bend down my knees to Thee."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 187,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN ODUN TITUN",
+    "meter": "7.7.7.7.",
+    "title": "Igba mi mbe li OWO re.",
+    "scripture": "OD. 31:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Alakoso ti orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Alanu at’Ologbon;"
+          },
+          {
+            "dynamic": null,
+            "text": "Igba mi mbe l’ OWO Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Opin gbogbo l’ase Re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ase Re l’oda aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati ibi mi pelu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Obi, ile, on igba"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa Re ni gbogbo won."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Igb’ aisan on ilera,"
+          },
+          {
+            "dynamic": null,
+            "text": "Igba ise on oro,"
+          },
+          {
+            "dynamic": null,
+            "text": "Igba ’danwo, ibinu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Igba ’segun, iranwo."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Igba iridi Esu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Igba ’to ’fe Jesu wo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won o wa, won o si LO,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ore wa orun ti fe."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "ff",
+            "text": "Iwo Olore-ofe,"
+          },
+          {
+            "dynamic": null,
+            "text": "’WO ni mo f’emi mi fun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi jewo ife Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi teriba fun O"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

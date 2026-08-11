@@ -1,0 +1,123 @@
+{
+  "id": 46,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "6.6.6.6.D",
+  "title": "Oni li ojo isimi fun Oluwa.",
+  "scripture": "Eks. 16:25",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu, a fe pade"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ojo re mimoyi,"
+        },
+        {
+          "dynamic": "Mf",
+          "text": "A si ‘ite Re ka"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ojo Re mimo yi"
+        },
+        {
+          "dynamic": "Ff",
+          "text": "Wo ore wa orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Adura wa mbo wa,"
+        },
+        {
+          "dynamic": "Mf",
+          "text": "Bojuwa emi wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ojo Re mimo yi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A ko gbodo lora"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ojo Re mimo yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Li eru a kunle"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ojo Re mimo yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma to gbogb’ero wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’Iwo k’o si ko wa"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a sin O b’oti ye"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ojo Re mimo yi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A teti s’oro Re"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ojo Re mimo yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Buku oro t’a gbo"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ojo Re mimo yi,"
+        },
+        {
+          "dynamic": "Ff",
+          "text": "Ba wa lo ‘gbat’a lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ore igbala Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Si aya wa gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ojo Re mimo yi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

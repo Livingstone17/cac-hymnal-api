@@ -1,0 +1,117 @@
+{
+  "id": 637,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBEKELE",
+  "meter": "C.M.",
+  "title": "Abrahamu si pe oruko ibe na ni Jehofa-jire.",
+  "scripture": "Gen. 22:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ko to k’awon mimo beru,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won SO ’reti nu:"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba won ko reti ranwo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olugbala y’o de."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Nigbati Abraham mu obe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun ni, “Duro”;"
+        },
+        {
+          "dynamic": null,
+          "text": "Agbo ti o wa lohun ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o dipo omo na."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "’Gba Jona ri sinu omi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko ro lati yo mo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbpn Olorun ran eja,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o gbe lo s’ebute."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "B’iru ipa at’ife yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti po l’oro Re to!"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi ba ma k’aniyan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Le Oluwa lowo!"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "E duro de iranwo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’o tile pe, Duro,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’ileri na tile fale,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbpn ko le pe de."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

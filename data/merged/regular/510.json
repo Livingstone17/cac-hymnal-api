@@ -1,0 +1,364 @@
+{
+  "id": 510,
+  "type": "regular",
+  "english": {
+    "id": 510,
+    "language": "english",
+    "type": "regular",
+    "category": "MARRIAGE",
+    "meter": "7.6.7.6.",
+    "title": "The voice that breathed o’er Eden",
+    "scripture": "Genesis 1:28",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The voice that breathed o’er Eden"
+          },
+          {
+            "dynamic": null,
+            "text": "That earliest wedding-day"
+          },
+          {
+            "dynamic": null,
+            "text": "The primal marriage blessing,"
+          },
+          {
+            "dynamic": null,
+            "text": "It hath not passed away."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Still in the pure espousal"
+          },
+          {
+            "dynamic": null,
+            "text": "Of Christian man and maid"
+          },
+          {
+            "dynamic": null,
+            "text": "The Holy Three are with us,"
+          },
+          {
+            "dynamic": null,
+            "text": "The threefold grace is said."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "For dower of blessed children,"
+          },
+          {
+            "dynamic": null,
+            "text": "For love and faith’s sweet sake,"
+          },
+          {
+            "dynamic": null,
+            "text": "For high mysterious union"
+          },
+          {
+            "dynamic": null,
+            "text": "Which nought on earth may break."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Be present, heav’nly Father,"
+          },
+          {
+            "dynamic": null,
+            "text": "To give away this bride,"
+          },
+          {
+            "dynamic": null,
+            "text": "As Eve Thou gav’st to Adam"
+          },
+          {
+            "dynamic": null,
+            "text": "Out of his own pierced side."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Be present, gracious Saviour,"
+          },
+          {
+            "dynamic": null,
+            "text": "To join their loving hands,"
+          },
+          {
+            "dynamic": null,
+            "text": "As Thou didst bind two natures"
+          },
+          {
+            "dynamic": null,
+            "text": "In Thine eternal bands."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Be present, Holy Spirit,"
+          },
+          {
+            "dynamic": null,
+            "text": "To bless them as they kneel,"
+          },
+          {
+            "dynamic": null,
+            "text": "As Thou for Christ the Bridegroom"
+          },
+          {
+            "dynamic": null,
+            "text": "The heav’nly spouse dost seal."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O spread Thy pure wings o’er them!"
+          },
+          {
+            "dynamic": null,
+            "text": "Let no ill pow’r find place,"
+          },
+          {
+            "dynamic": null,
+            "text": "When onward through life’s journey"
+          },
+          {
+            "dynamic": null,
+            "text": "The hallow’d path they trace."
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "To cast their crowns before Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "In perfect sacrifice,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till to the home of gladness"
+          },
+          {
+            "dynamic": null,
+            "text": "With Christ’s own bride they rise."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 510,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBEYAWO",
+    "meter": "7.6.7.6.",
+    "title": "Olorun si sure fun won.",
+    "scripture": "Gen. 1:28",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ire t’a su ni Eden"
+          },
+          {
+            "dynamic": null,
+            "text": "N’igbeyawo ’kini;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ibukun t’a bukun won"
+          },
+          {
+            "dynamic": null,
+            "text": "O wa sibe-sibe."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Sibe titi di oni"
+          },
+          {
+            "dynamic": null,
+            "text": "N’igbeyawo Kristiani;"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun wa l’arin wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati sure fun wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ire ki won le ma bi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki won ko si ma re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki won ni ’dapo mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "T’enikan k’yo le tu."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Ba wa pe, Baba orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’obirin yi f’oko;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi O ti fi Efa fun"
+          },
+          {
+            "dynamic": null,
+            "text": "Adam l’ojo ’kini."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Ba wa pe, Imanueli"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Si so owo won po;"
+          },
+          {
+            "dynamic": null,
+            "text": "B’eda meji ti papo"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ara ijinle Re."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Ba wa pe, Emi mimo;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "F’ibukun Re fun won;"
+          },
+          {
+            "dynamic": null,
+            "text": "Si se won ni asepe"
+          },
+          {
+            "dynamic": null,
+            "text": "Gege b’O ti ma se."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Fi won s’abe abo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ibi kan ma ba won;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gba won npara ile Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma toju okan won."
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Pelu won loj’aye won"
+          },
+          {
+            "dynamic": null,
+            "text": "At’oko at’aya;"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi won o d’odo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ile ayo l’orun."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": 353,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGOKE RE ORUN",
+  "meter": "C.M.",
+  "title": "E gbe ori nyin soke enyin enu ona ki Oba Ogo WO inu ile wa.",
+  "scripture": "OD 24:7",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Agbe ilekun wura ro,"
+        },
+        {
+          "dynamic": null,
+          "text": "A si si won paya;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oba Ogo si ti wole"
+        },
+        {
+          "dynamic": null,
+          "text": "Lo s’odo Baba Re"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluwa’Wo ti saju lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Pese aye fun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki a ba le wa lodo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati w’oj’ Olorun"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Imole t’o logo ntan lae"
+        },
+        {
+          "dynamic": null,
+          "text": "Li ona aye wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Imole to tan s’okunkun"
+        },
+        {
+          "dynamic": "di",
+          "text": "Ti ko je ka ri O."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jowo gbe okan wa soke,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ore-ofe fun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ba ti nrin kiri l’aye yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka ni ’sura lorun."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ki ireti at’ife wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Le ma wal’odo Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma gbe ’nu wa, ki a le wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu Re titi lae."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

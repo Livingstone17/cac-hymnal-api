@@ -1,0 +1,242 @@
+{
+  "id": 22,
+  "type": "various",
+  "english": {
+    "id": 22,
+    "language": "english",
+    "type": "various",
+    "category": "VARIOUS",
+    "meter": null,
+    "title": "Let us sing a song that will cheer us by the way",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let us sing a song that will cheer us by the way"
+          },
+          {
+            "dynamic": null,
+            "text": "In a little while we're going home"
+          },
+          {
+            "dynamic": null,
+            "text": "For the night will end in the everlasting day"
+          },
+          {
+            "dynamic": null,
+            "text": "In a little while we're going home."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We will do the work that our hands may to do"
+          },
+          {
+            "dynamic": null,
+            "text": "In a little while we're going Home"
+          },
+          {
+            "dynamic": null,
+            "text": "And the grace of God will our daily strength renew"
+          },
+          {
+            "dynamic": null,
+            "text": "In a little while we're going home."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We will smooth the path, for some,weary, way worn feet"
+          },
+          {
+            "dynamic": null,
+            "text": "In a little while we're going home"
+          },
+          {
+            "dynamic": null,
+            "text": "O may loving hearts spread round an influence sweet"
+          },
+          {
+            "dynamic": null,
+            "text": "In a little while we're going home."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There's a rest beyond, there's relief from ev'ry care"
+          },
+          {
+            "dynamic": null,
+            "text": "In a little while we're going home"
+          },
+          {
+            "dynamic": null,
+            "text": "And no tears shall fall in that city bright and fair"
+          },
+          {
+            "dynamic": null,
+            "text": "In a little while we're going home."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "In a little while, In a little while"
+        },
+        {
+          "dynamic": null,
+          "text": "We shall cross the billow's foam"
+        },
+        {
+          "dynamic": null,
+          "text": "We shall meet at last,"
+        },
+        {
+          "dynamic": null,
+          "text": "When the stormy winds are past"
+        },
+        {
+          "dynamic": null,
+          "text": "In a little while we're going homes"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 22,
+    "language": "yoruba",
+    "type": "various",
+    "category": "ORIN ÌYÌN",
+    "meter": null,
+    "title": "Ẹ jẹ́ k'á kọrin tí y'ó dá wá láràyá",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ẹ jẹ́ k'á kọrin tí y'ó dá wá láràyá"
+          },
+          {
+            "dynamic": null,
+            "text": "Kò ní pẹ́ mọ́ tí ao fi dé 'lé"
+          },
+          {
+            "dynamic": null,
+            "text": "Ilé y'ó ṣú ao sì jí sí ayérayé"
+          },
+          {
+            "dynamic": null,
+            "text": "Kò ní pẹ́ mọ́ tí ao fi dé 'lé."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jẹ́k'a gbìyànjú k'a ṣiṣẹ́ tọkàntọkàn"
+          },
+          {
+            "dynamic": null,
+            "text": "Kò ní pẹ́ mọ́ tí ao fi dé 'lé"
+          },
+          {
+            "dynamic": null,
+            "text": "Oore ọ̀fẹ́ Rẹ yóò s'agbára wá d'ọ̀tun"
+          },
+          {
+            "dynamic": null,
+            "text": "Kò ní pẹ́ mọ́ tí ao fi dé 'lé."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ẹ jẹ́ k'a rán àwọn aláìlera lọ́wọ́"
+          },
+          {
+            "dynamic": null,
+            "text": "Kò ní pẹ́ mọ́ tí ao fi dé 'lé"
+          },
+          {
+            "dynamic": null,
+            "text": "K'a fi ìfẹ́ f'àwọn asáko s'ọ̀dọ̀ Rẹ"
+          },
+          {
+            "dynamic": null,
+            "text": "Kò ní pẹ́ mọ́ tí ao fi dé 'lé."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ìsinmi dájú a ó bọ́ lọ́wọ́ àníyàn"
+          },
+          {
+            "dynamic": null,
+            "text": "Kò ní pẹ́ mọ́ tí ao fi dé 'lé"
+          },
+          {
+            "dynamic": null,
+            "text": "Kò sí ẹkún l'ébúté dáradára náà"
+          },
+          {
+            "dynamic": null,
+            "text": "Kò ní pẹ́ mọ́ tí ao fi dé 'lé."
+          },
+          {
+            "dynamic": null,
+            "text": "Àmín."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Láìpẹ́ a ó dé 'lé, láìpẹ́ a ó dé 'lé"
+        },
+        {
+          "dynamic": null,
+          "text": "T'àwa ti Bálógun wá"
+        },
+        {
+          "dynamic": null,
+          "text": "A ó ṣẹ́gun ikú, a ó pàdé láì pínyà mọ́"
+        },
+        {
+          "dynamic": null,
+          "text": "Kò ní pẹ́ mọ́ tí a ó fi dé 'lé."
+        }
+      ]
+    }
+  }
+}

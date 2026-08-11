@@ -1,0 +1,96 @@
+{
+  "id": 632,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ITONI OLORUN",
+  "meter": "C.M.",
+  "title": "Ma da mi ro.",
+  "scripture": "Gen. 24:56",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "L ’ona gbogbo t’Oluwa yan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ajo mi lem’o to"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma da mi ro, eyin mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi o ba yin lo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Bi Jesu nlo ninu ina,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi o to leyin"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ma da mi ro l’emi o ke"
+        },
+        {
+          "dynamic": null,
+          "text": "B’aye d’oju ko mi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ninu isin at’idanwo"
+        },
+        {
+          "dynamic": null,
+          "text": "Em’o lo l’ase Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma da mi ro, emi o lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "S’ile Imanuel’."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "’Gba Olugbala mi ba pe"
+        },
+        {
+          "dynamic": null,
+          "text": "Sibe k’igbe mi je"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma da mi ro iku ma bo"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o ba O LO l’ayo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

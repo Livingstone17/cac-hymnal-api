@@ -1,0 +1,94 @@
+{
+  "id": 851,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "8.8.8.6. & Ref.",
+  "title": "iya igba isisiyi ko ye latifi se akawe ogo ti a ofi han ninu wa.",
+  "scripture": "Rom. 8:18",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Eru, aniyan ndamu re,"
+        },
+        {
+          "dynamic": null,
+          "text": "lsoro nk’are ba o bi?"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Onirobinuje, y’ayo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife Krist’ to fun o"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "’Wo kuna oro aye bi?"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ka si ere; wo Kalfari,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’orun ni isura re wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife Krist’ to fun o."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "’WO ko gba iyi l’aye bi?"
+        },
+        {
+          "dynamic": null,
+          "text": "Sibe, Baba nse ’toju re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun o li Omo Re se ku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife Krist’ to fun o."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "cr",
+        "text": "B’ona su, gbekele ’fe Re,"
+      },
+      {
+        "dynamic": null,
+        "text": "Y’O fi iyin kun okan re,"
+      },
+      {
+        "dynamic": "f",
+        "text": "Korin ni ’gbagbo lojojo,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ife Krist’ to fun o."
+      }
+    ]
+  }
+}

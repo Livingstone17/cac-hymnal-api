@@ -1,0 +1,103 @@
+{
+  "id": 231,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE ATI IGBALA",
+  "meter": "9.9.9.8 & Ref",
+  "title": "A wa ti fi gbogbo re sile, awa si nto O lehin",
+  "scripture": "Mat. 19:27",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gbogb’ ohun t’o nfa mi, mo fi ’le,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nihin ni Kenan’ mo ri ayo;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Alafia, ’bukun ’yebiye,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "’Tori mo ngbe Kenani n’siyi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Mo ngbe lail’ewu nko je beru,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olugbala mi wa nitosi,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba mo ba pe, y’o gbadura mi"
+        },
+        {
+          "dynamic": null,
+          "text": "’Tori mo ngbe Kenani n’siyi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mj",
+          "text": "Mo mu omi kanga alaigbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni Kenani ibugbe ife mi!"
+        },
+        {
+          "dynamic": "f",
+          "text": "Emi o so fun elomiran"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Pe emi ngbe n’ile Kenani"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Iyin ailopin ni mo mu wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun Jesu, Oba Irapapda;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Em’ o korin opo anu Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Tori mo ngbe Kenani n’ siyi"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Mo ngbe Kenani nisisiyi."
+      }
+    ]
+  }
+}

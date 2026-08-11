@@ -1,0 +1,197 @@
+{
+  "id": 44,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "7.6.7.D.",
+  "title": "Mo wa ninu emi li ojo Oluwa.",
+  "scripture": "Ifi. 1:10",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ojo ‘simi at’ayo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo inu didun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Itunu fun ‘banuje"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo dida julo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti awon eni giga"
+        },
+        {
+          "dynamic": null,
+          "text": "Niwaju ite Re,"
+        },
+        {
+          "dynamic": "P",
+          "text": "Nko Mimo, Mimo, Mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "S’Eni Metalokan."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "L’ojo yi n’imole la,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigba dida aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati fun igbala wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Krist’ jinde n’nu oku"
+        },
+        {
+          "dynamic": "Mf",
+          "text": "L’ojo yi li Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Kan Emi t’orun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo Ologo julo"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a tan ‘mole pipe"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ebute abo ni O"
+        },
+        {
+          "dynamic": null,
+          "text": "Larin iji aye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogba didara ni O"
+        },
+        {
+          "dynamic": null,
+          "text": "Nib’omi iye nsan"
+        },
+        {
+          "dynamic": null,
+          "text": "Orisun ‘tura ni O"
+        },
+        {
+          "dynamic": null,
+          "text": "Laye aginju yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ori re, bi ni pisga"
+        },
+        {
+          "dynamic": null,
+          "text": "L’a nwo ‘le ileri."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "L’oni s’ilu t’ara nu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni manna t’orun nbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ipejopo mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ipe fadaka ndun,"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ibiti ihinrere"
+        },
+        {
+          "dynamic": null,
+          "text": "Ntan imole mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "Omi iye nsan jeje"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ntu okan lara."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "k’a r’ore-ofe titun"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ojo ‘simi wa yi"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a si de ‘simi t’o ku"
+        },
+        {
+          "dynamic": null,
+          "text": "F’awon alabukun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nie k’a gbo ‘hun soke"
+        },
+        {
+          "dynamic": null,
+          "text": "Si Baba at’Omo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati si Emi Mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "N’iyin Metalokan."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

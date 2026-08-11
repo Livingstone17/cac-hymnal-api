@@ -1,0 +1,152 @@
+{
+  "id": 875,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AYO IGBALA ATI ISEGUn",
+  "meter": "10.8.10.8. & Ref.",
+  "title": "E wa sodo mi, gbogbo enyin ti n sise, ti a si di eru wiwo le lori, Emi o sifi isimi fun nyin.",
+  "scripture": "Mat. 11:28",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "B ’eru ese re ba nwo o lorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe Jesu wole okan re;"
+        },
+        {
+          "dynamic": null,
+          "text": "B’o nd’aniyan isoji okan re,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Pe Jesu wole okan re,"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Bi o ba nwa iwenumo kiri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe Jesu wole okan re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Omi ’wenumo ko jina si o,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe Jesu wole okan re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "B’igbi wahala ba ngba o kiri"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe Jesu wole okan re;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "B’afo ba wa ti aye ko le di,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe Jesu wole okan re"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Bi ore t’o gbekele ba da o"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe Jesu wole okan re;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "On nikan ni Olubanidaro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe Jesu wole okan re,"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "B’o nfe korin awon olubukun"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe Jesu wole okan re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi o nfe wo agbala isimi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe Jesu wole okan re."
+        },
+        {
+          "dynamic": "f",
+          "text": "’Yemeji mi ti fo lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo b’Olorun mi laja,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo s’okan mi paya fun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu ti wole okan mi."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "cr",
+        "text": "Le ’yemeji re sonu,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ba Oluwa re laja;"
+      },
+      {
+        "dynamic": "di",
+        "text": "Si okan re paya fun,"
+      },
+      {
+        "dynamic": null,
+        "text": "Pe Jesu wole okan re."
+      }
+    ]
+  }
+}

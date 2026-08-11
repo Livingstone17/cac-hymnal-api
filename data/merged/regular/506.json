@@ -1,0 +1,316 @@
+{
+  "id": 506,
+  "type": "regular",
+  "english": {
+    "id": 506,
+    "language": "english",
+    "type": "regular",
+    "category": "HOLY COMMUNION",
+    "meter": "S.M. & Ref.",
+    "title": "The Holy Communion",
+    "scripture": "Matthew 26:28",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Holy Communion"
+          },
+          {
+            "dynamic": null,
+            "text": "The trace of God it is"
+          },
+          {
+            "dynamic": null,
+            "text": "To eat the bread and drink the wine"
+          },
+          {
+            "dynamic": null,
+            "text": "In remembrance of Thee."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "This is our type of passover feast"
+          },
+          {
+            "dynamic": null,
+            "text": "Time of deliverance is"
+          },
+          {
+            "dynamic": null,
+            "text": "When, I by faith, cling to that shed blood"
+          },
+          {
+            "dynamic": null,
+            "text": "I shall freedom receive."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Sickness and need shall flee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Satan’s army may rise"
+          },
+          {
+            "dynamic": null,
+            "text": "We shall conquer them all"
+          },
+          {
+            "dynamic": null,
+            "text": "Thro’ the blood of the Lamb. Holy Lamb."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The blood that flowed for sin"
+          },
+          {
+            "dynamic": null,
+            "text": "We see, in this, the type"
+          },
+          {
+            "dynamic": null,
+            "text": "It is a witness in our heart"
+          },
+          {
+            "dynamic": null,
+            "text": "That Thou really loves us."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "This little type of feast,"
+          },
+          {
+            "dynamic": null,
+            "text": "If it is here so sweet"
+          },
+          {
+            "dynamic": null,
+            "text": "How sweeter still in heav’n above"
+          },
+          {
+            "dynamic": null,
+            "text": "When we shall see Thy face."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Then we shall surely know"
+          },
+          {
+            "dynamic": null,
+            "text": "That we are your symbol"
+          },
+          {
+            "dynamic": null,
+            "text": "All Thy wonderful goodness ways"
+          },
+          {
+            "dynamic": null,
+            "text": "Proclaim for evermore."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "In remembrance of that feast"
+        },
+        {
+          "dynamic": null,
+          "text": "We are gathered today"
+        },
+        {
+          "dynamic": null,
+          "text": "To show the Lord’s atoning death"
+        },
+        {
+          "dynamic": null,
+          "text": "Until He will come back again"
+        },
+        {
+          "dynamic": null,
+          "text": "Until my... (Until my Father’s kingdom on high)"
+        },
+        {
+          "dynamic": null,
+          "text": "Before I... (Before I drink with you once again)"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 506,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ONJE ALE OLUWA",
+    "meter": "S.M. & Ref.",
+    "title": "Nitori eyi li eje mi ti majemu titun, ti a ta sile fun opo enia fun imukuro",
+    "scripture": "Mat. 26:28",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Isin ’dapo mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ore-ofe l’o je"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a je akara, k’a mu wain’"
+          },
+          {
+            "dynamic": null,
+            "text": "N’iranti Re, Jesu."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Eje ti nsan f’ese"
+          },
+          {
+            "dynamic": null,
+            "text": "L’a r’apere re yi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Eri si ni li okan wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe Iwo feran wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A! Eri die yi"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi o ba dun bayi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o ti dun to loke orun"
+          },
+          {
+            "dynamic": null,
+            "text": "N’gba t’a ba r’oju Re."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Gbana ao mo daju"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe aworan Re ni wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogb’ona ore ’yanu Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Nkede titi aye."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Fun rant’ ebo mimo na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mimo na, mimo na,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’awa pejo po fun l’oni"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati f’lku Oluwa han"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi Oun.....y'o fide;"
+        },
+        {
+          "dynamic": null,
+          "text": "Od’lnu Ijoba Baba mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nto tun ba yin mu;"
+        },
+        {
+          "dynamic": null,
+          "text": "N'iru 'dapo be ao ri idande gba"
+        },
+        {
+          "dynamic": null,
+          "text": "N'gba ba ro m’eje na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogun esu le nde,"
+        },
+        {
+          "dynamic": null,
+          "text": "A o segun gbogbo won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa eje Jesu, Odagutan."
+        }
+      ]
+    }
+  }
+}

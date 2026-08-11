@@ -1,0 +1,254 @@
+{
+  "id": 981,
+  "type": "regular",
+  "english": {
+    "id": 981,
+    "language": "english",
+    "type": "regular",
+    "category": "ASSURANCE & SALVATION",
+    "meter": "7.7.7.7.D.",
+    "title": "Blessed are they in Jesus",
+    "scripture": "1 Joh. 3:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Blessed are they in Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "Those that are children of God;"
+          },
+          {
+            "dynamic": null,
+            "text": "Redeemed are they by His blood,"
+          },
+          {
+            "dynamic": null,
+            "text": "They passed from death into life."
+          },
+          {
+            "dynamic": null,
+            "text": "Thank God, I'm counted worthy"
+          },
+          {
+            "dynamic": null,
+            "text": "In, this world and in the next."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ere the world was created,"
+          },
+          {
+            "dynamic": null,
+            "text": "Father loves them In His Son;"
+          },
+          {
+            "dynamic": null,
+            "text": "And by faith in Jesus Christ."
+          },
+          {
+            "dynamic": null,
+            "text": "There this seal was giv’n to them."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Those who have been justified"
+          },
+          {
+            "dynamic": null,
+            "text": "By His good, abundant grace;"
+          },
+          {
+            "dynamic": null,
+            "text": "Their sins are all washed away,"
+          },
+          {
+            "dynamic": null,
+            "text": "They shall be free from judgment."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "They bear fruits of the Spirit"
+          },
+          {
+            "dynamic": null,
+            "text": "In good works of righteousness,"
+          },
+          {
+            "dynamic": null,
+            "text": "The work of sin they abhor,"
+          },
+          {
+            "dynamic": null,
+            "text": "The word of God dwell in them."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thro' precious blood of the Lamb"
+          },
+          {
+            "dynamic": null,
+            "text": "They become coheirs with God,"
+          },
+          {
+            "dynamic": null,
+            "text": "Through the Saviour’s majesty"
+          },
+          {
+            "dynamic": null,
+            "text": "They wear robes of righteousness."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 981,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IDAPO AWON ENIA OLORUN",
+    "meter": "7.7.7.D.",
+    "title": "E wo iru ife ti Baba fi fe wa, ti a fi npe wa ni omo Olorun.",
+    "scripture": "I Jn. 3:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Alabukun n’nu Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni awon om’Olorun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti a fi eje Re ra"
+          },
+          {
+            "dynamic": "p",
+            "text": "Lat’inu iku s’iye;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ope, a ka wa mo won,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’aye yi, ati l’orun."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "K’a to d’aye ni Baba"
+          },
+          {
+            "dynamic": null,
+            "text": "Fe won ninu Omo Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa ’gbagbo n’nu Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni won gba edidi yi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Awon ti a da l’are"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa ore ofe Re."
+          },
+          {
+            "dynamic": null,
+            "text": "A we gbogbo ese won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won o bo l’ojo ’dajo."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Won ns’eso ore-ofe"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu ise ododo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Irira l’ese si won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Or’Olorun ngbe ’nu won."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Nipa ej’Odagutan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won mba Olorun k’egbe"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu olanla Jesu."
+          },
+          {
+            "dynamic": null,
+            "text": "A wo won l’aso ogo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

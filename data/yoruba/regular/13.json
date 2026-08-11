@@ -1,0 +1,118 @@
+{
+  "id": 13,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN OWURO",
+  "meter": "8.7.11.8.7.11 & Ref",
+  "title": "Olorun si wipe, Ki imole ki o wa; imole si wa.",
+  "scripture": "Gen. 1:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "‘Mole wa l’afonifoji"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Mole wa l’ori oke"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu l’O mu wa s’aye Okukun yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Mole wa l’ara itanna"
+        },
+        {
+          "dynamic": null,
+          "text": "To ndagba l’eba odo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Imole wa ni ‘bikibi ti mo nlo;"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Imole wa lori pada"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati l’ori koriko"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibiti awon eye nkorin iyin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Imole wa lori oke,"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Mole wa ni petele"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki gbogbo eda jumo korin ‘yin"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "B’aye tile kun fun ‘mole"
+        },
+        {
+          "dynamic": null,
+          "text": "To si ntan l’ojojumo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan pupo wa n’nu okunkun Sibe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ko gb’oruko Jesu ri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tabi ife ‘yanu Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki a fi oro Re ran won L’owo"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "F",
+        "text": "‘Mole, Mole t’ife Re orun,"
+      },
+      {
+        "dynamic": null,
+        "text": "‘Mole, mole, itansan orun"
+      },
+      {
+        "dynamic": null,
+        "text": "‘Mole, mole, li aye wa yi,"
+      },
+      {
+        "dynamic": null,
+        "text": "‘Mole, mole, l’ona ani Gbogbo"
+      }
+    ]
+  }
+}

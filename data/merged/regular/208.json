@@ -1,0 +1,193 @@
+{
+  "id": 208,
+  "type": "regular",
+  "english": {
+    "id": 208,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "8.4.8.4. & Ref.",
+    "title": "I’ve a message from the Lord, Hallelujah!",
+    "scripture": "Numbers 21:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I’ve a message from the Lord, Hallelujah!"
+          },
+          {
+            "dynamic": null,
+            "text": "The message unto you I’ll give,"
+          },
+          {
+            "dynamic": null,
+            "text": "'Tis recorded in His Word, Hallelujah!"
+          },
+          {
+            "dynamic": null,
+            "text": "It is only that you \"look and live.\""
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I’ve a message full of love, Hallelujah!"
+          },
+          {
+            "dynamic": null,
+            "text": "A message, O my friend, for you,"
+          },
+          {
+            "dynamic": null,
+            "text": "'Tis a message from above, Hallelujah!"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus said it, and I know 'tis true."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Life is offered unto thee, Hallelujah!"
+          },
+          {
+            "dynamic": null,
+            "text": "Eternal life thy soul shall have,"
+          },
+          {
+            "dynamic": null,
+            "text": "If you’ll only look to Him, Hallelujah!"
+          },
+          {
+            "dynamic": null,
+            "text": "Look to Jesus who alone can save."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "\"Look and live,\" my brother, live!"
+        },
+        {
+          "dynamic": null,
+          "text": "Look to Jesus now and live,"
+        },
+        {
+          "dynamic": null,
+          "text": "'Tis recorded in His Word, Hallelujah!"
+        },
+        {
+          "dynamic": null,
+          "text": "It is only that you \"look and live!\""
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 208,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE SI IRONUPIWADA",
+    "meter": "11.9.11.9. & Ref.",
+    "title": "Nigbati o ba wo o, Yio ye.",
+    "scripture": "Num. 21:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oluwa ran mi ni ’se, Aleluya!"
+          },
+          {
+            "dynamic": null,
+            "text": "IWO ni uno je ise na fun;"
+          },
+          {
+            "dynamic": null,
+            "text": "A ko s’inu Oro Re, Aleluya!"
+          },
+          {
+            "dynamic": "p",
+            "text": "P’eni t’o ba wo Jesu y’o ye."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "A ran mi n’ise ayo, Aleluya!"
+          },
+          {
+            "dynamic": null,
+            "text": "Uno j’isena fun o ore mi;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ise lat’ oke wa ni; Aleluya!"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Jesu SO, mo mo pe oto ni."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "A n’owo iye si O, Aleluya!"
+          },
+          {
+            "dynamic": "f",
+            "text": "A o fi ’ye ailopin fun O;"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o ba wo Jesu nikan, Aleluya!"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Wo o, On nikan l’o le gbala."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Wo, k’o ye, Arakunrin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo Jesu ki o si ye,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "A ko s’inu Oro Re, Aleluya!"
+        },
+        {
+          "dynamic": "p",
+          "text": "P’eni t’o ba wo Jesu y’o ye."
+        }
+      ]
+    }
+  }
+}

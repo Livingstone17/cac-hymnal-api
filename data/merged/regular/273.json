@@ -1,0 +1,193 @@
+{
+  "id": 273,
+  "type": "regular",
+  "english": {
+    "id": 273,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "11.11.11.11. & Ref.",
+    "title": "When to Jesus the King, in repentance I came",
+    "scripture": "Esther 5:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When to Jesus the King, in repentance I came"
+          },
+          {
+            "dynamic": null,
+            "text": "And knelt at His throne pleading grace in His name,"
+          },
+          {
+            "dynamic": null,
+            "text": "What a wonderful smile on His face I could see,"
+          },
+          {
+            "dynamic": null,
+            "text": "In forgiveness He held out the sceptre to me."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "What a sinner was I, and how far I had stray’d,"
+          },
+          {
+            "dynamic": null,
+            "text": "For folly and sin, what a price I had paid;"
+          },
+          {
+            "dynamic": null,
+            "text": "I was hopeless indeed, as I stood all alone,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till I heard His sweet call and approach'd His white throne."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "If to Jesus the King you will now yield your heart,"
+          },
+          {
+            "dynamic": null,
+            "text": "He’ll make it His home, and will never depart;"
+          },
+          {
+            "dynamic": null,
+            "text": "Just repent and confess, then what joy it will be"
+          },
+          {
+            "dynamic": null,
+            "text": "Just to have Jesus hold out His sceptre to Thee."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "'Twas the sceptre of love and of pardoning grace,"
+        },
+        {
+          "dynamic": null,
+          "text": "'Twas the sceptre of mercy so free;"
+        },
+        {
+          "dynamic": null,
+          "text": "The King of all heaven looked down from His throne"
+        },
+        {
+          "dynamic": null,
+          "text": "And held out the sceptre to me."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 273,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA ATI IBEBE",
+    "meter": "12.11.12.12. & Ref.",
+    "title": "Enikeni ti o ba to mi wa, Emi ki yio taa nu bi o ti wu ki o ri.",
+    "scripture": "Jn. 6:37",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’Gba mo t’Oba mi wa pelu okan tite,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti mo mbebe for’ofe n’iwaju ’te Re,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ayo ti mo ri l’oju Re bo ti dun to!"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ayaba Esther, O n’opa anu si mi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Mo ti sako jina to ninu ese mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu ope mo ti padanu pupo,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Mo so ’reti nu ’gbat’ o ku emi nikan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo gb’ohun adun Re, sunmo ’te mimo"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Bi ’wo ba je le f okan re fun Krist’ Oba"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o fi se ’le, ko si ni kuro nibe,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Sa ronupiwada, ayo y’o je tire,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nitori Jesu y’O n’opa anu si O"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Opa ife loje ati t’idariji,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ofe si ni opa anu na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oba orun b’oju wo ’le lat’oke"
+        },
+        {
+          "dynamic": null,
+          "text": "O si na opa na si mi."
+        }
+      ]
+    }
+  }
+}

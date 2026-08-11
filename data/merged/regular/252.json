@@ -1,0 +1,213 @@
+{
+  "id": 252,
+  "type": "regular",
+  "english": {
+    "id": 252,
+    "language": "english",
+    "type": "regular",
+    "category": "GRACE AND PARDON",
+    "meter": "11.10.11.8. & Ref.",
+    "title": "My sins, o the peace giving thought",
+    "scripture": "Psalm 32:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My sins, o the peace giving thought,"
+          },
+          {
+            "dynamic": null,
+            "text": "Are buried beneath the wild wave,"
+          },
+          {
+            "dynamic": null,
+            "text": "Since God in His mercy has brought"
+          },
+          {
+            "dynamic": null,
+            "text": "His wonderful power to save."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "No more shall they rise to distress"
+          },
+          {
+            "dynamic": null,
+            "text": "Or trouble the peace of my soul;"
+          },
+          {
+            "dynamic": null,
+            "text": "As o’er them in power to bless"
+          },
+          {
+            "dynamic": null,
+            "text": "God’s waves of forgiveness shall roll."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "No tempest can bring to the light"
+          },
+          {
+            "dynamic": null,
+            "text": "The sins he buried for aye;"
+          },
+          {
+            "dynamic": null,
+            "text": "My soul precious is in His sight"
+          },
+          {
+            "dynamic": null,
+            "text": "And He will protect it always."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "“Thou wilt cast all their sins into the depths of the sea,”"
+        },
+        {
+          "dynamic": null,
+          "text": "'Tis the word of the Lord and sufficient for me;"
+        },
+        {
+          "dynamic": null,
+          "text": "Though the billows may roar and may break on the shore,"
+        },
+        {
+          "dynamic": null,
+          "text": "They are lost in its depths and can reach me no more;"
+        },
+        {
+          "dynamic": null,
+          "text": "Of the place where they’re buried,"
+        },
+        {
+          "dynamic": null,
+          "text": "Only God holds the key,"
+        },
+        {
+          "dynamic": null,
+          "text": "In the depths, the depths of the sea."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 252,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "L.M & Ref",
+    "title": "Ibukun ni fun awon ti a dari Aisedede Won ji, ti a si bo ese won mole.",
+    "scripture": "OD. 32:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "E ro didun nit’ese mi."
+          },
+          {
+            "dynamic": null,
+            "text": "T’a sin s’abe omi okun"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbati agbara Olorun"
+          },
+          {
+            "dynamic": null,
+            "text": "Dide fun ’gbala okan mi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Won ki y’o tun gb’ogun ti mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tabi yo okan mi lenu,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "’Tori agbara Olorun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni y’o mu idariji wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ko si wahala to le mu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ese mi wa si iranti,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Okan mi s’owon l’oju Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o d’abobo nigbagbogbo."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "“Iwo yooo ran ese won lo s’ogbo okun”"
+        },
+        {
+          "dynamic": null,
+          "text": "Ileri Oluwa ni, o si to fun mi"
+        },
+        {
+          "dynamic": null,
+          "text": "B’omi okun tile nho pelu bibi re"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o rele, y’o si gbe, ko le de odo mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Nitori Olorun nikan l’o kawo igbi-"
+        },
+        {
+          "dynamic": null,
+          "text": "Omi nla ti ’nu okun."
+        }
+      ]
+    }
+  }
+}

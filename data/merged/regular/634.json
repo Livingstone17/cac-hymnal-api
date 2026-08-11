@@ -1,0 +1,154 @@
+{
+  "id": 634,
+  "type": "regular",
+  "english": {
+    "id": 634,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH",
+    "meter": "C.M.",
+    "title": "O for a faith that will not shrink",
+    "scripture": "Matt. 9:29",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O for a faith that will .not shrink"
+          },
+          {
+            "dynamic": null,
+            "text": "Tho’ press’d by ev’ry foe"
+          },
+          {
+            "dynamic": null,
+            "text": "But in the hour of grief or pain"
+          },
+          {
+            "dynamic": null,
+            "text": "Will lean upon its God."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "This is incomprehensible Yet wit!"
+          },
+          {
+            "dynamic": null,
+            "text": "I fear no foe"
+          },
+          {
+            "dynamic": null,
+            "text": "With God all things are possible"
+          },
+          {
+            "dynamic": null,
+            "text": "His wods shall never fail."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord, give us such a faith as this"
+          },
+          {
+            "dynamic": null,
+            "text": "That faith that never fails"
+          },
+          {
+            "dynamic": null,
+            "text": "A faith that keeps the, narrow way"
+          },
+          {
+            "dynamic": null,
+            "text": "Til life's last spark, is fled."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 634,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO",
+    "meter": "C.M.",
+    "title": "Ki o ri fun nyin, gege bi igbagbo nyin.",
+    "scripture": "Mat. 9:29",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Igbagbo t’ori ’leri na"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ko ka soro si,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o nwo Olorun nikan,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o nwipe, “Ao segun”."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A! Eyi koja oye mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon nki yo beru"
+          },
+          {
+            "dynamic": null,
+            "text": "Tor’ Oluwa ti se ’leri,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oro Re ki tase."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Igbagbo nla ti ki tase"
+          },
+          {
+            "dynamic": null,
+            "text": "Baba jo fi fun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Igbagbo to duro gangan"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi y’o fi segun."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

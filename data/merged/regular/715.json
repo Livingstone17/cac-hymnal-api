@@ -1,0 +1,196 @@
+{
+  "id": 715,
+  "type": "regular",
+  "english": {
+    "id": 715,
+    "language": "english",
+    "type": "regular",
+    "category": "SERVICE AND STEWARDSHIP",
+    "meter": "C.M.",
+    "title": "Thou who art found of all good things",
+    "scripture": "Gal. 6:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou who art found of all good things"
+          },
+          {
+            "dynamic": null,
+            "text": "We want to do Thy will,"
+          },
+          {
+            "dynamic": null,
+            "text": "What is it we can give to Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou King of all the earth."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord, in this world Thou hast the poor"
+          },
+          {
+            "dynamic": null,
+            "text": "Who are Thine own people"
+          },
+          {
+            "dynamic": null,
+            "text": "Their names Thou promised to confess"
+          },
+          {
+            "dynamic": null,
+            "text": "Before Thy Father’s throne"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And when they cry out in their pain"
+          },
+          {
+            "dynamic": null,
+            "text": "It is Thy cry we hear,"
+          },
+          {
+            "dynamic": null,
+            "text": "When we rise up to care for them"
+          },
+          {
+            "dynamic": null,
+            "text": "We are caring for Thee."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, accept our offer-ing"
+          },
+          {
+            "dynamic": null,
+            "text": "Bestow Thy blessings there"
+          },
+          {
+            "dynamic": null,
+            "text": "Pour out Thy blessings on our gifts"
+          },
+          {
+            "dynamic": null,
+            "text": "Which are given the poor."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 715,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "C.M.",
+    "title": "E ma a ru eru omonikeji yin.",
+    "scripture": "Gal. 6:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’Wo orisun ohun rere,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa fe se ’fe Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun wo l’a le fi fun O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oba gbogbo aye?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "L’aye yi, ’Wo ni otosi"
+          },
+          {
+            "dynamic": "cr",
+            "text": "T’o je eniyan Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oruko wo n’lwo njewo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Niwaju Baba Re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "’Gba won ba nke n’inira won"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun Re l’awa ngbo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki O pese fun aini won,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’O da won l’ara ya."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lara awon otosi Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’oju ife Re wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gba ba si nse itoju won,"
+          },
+          {
+            "dynamic": null,
+            "text": "A nse si O, Baba."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

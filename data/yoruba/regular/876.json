@@ -1,0 +1,138 @@
+{
+  "id": 876,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AYO IGBALA ATI ISEGUn",
+  "meter": "8.8.8.6.",
+  "title": "Emi ni, ma beru.",
+  "scripture": "Gen. 26:24",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "N ’irumi at’iji aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo gbo ohun itunu kan;"
+        },
+        {
+          "dynamic": "di",
+          "text": "O nso simi l’eti wipe:"
+        },
+        {
+          "dynamic": "cr",
+          "text": "“Emi ni, mase beru”"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Emi l’o we okan re mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi l’o mu ki o riran;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Emi n’iye imole re,"
+        },
+        {
+          "dynamic": null,
+          "text": "“Emi ni; mase beru”"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Awon igbi omi wonyi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti f’agbara won lu mi ri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won ko le se o nibi mo;"
+        },
+        {
+          "dynamic": null,
+          "text": "“ Emi ni; mase beru”"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Mo ti mu ago yi l’ekan,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo ko le mo kikoro re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi ti mo bi o ti ri"
+        },
+        {
+          "dynamic": null,
+          "text": "“Emi ni; mase beru”."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo pe lor’eni arun re"
+        },
+        {
+          "dynamic": null,
+          "text": "Oju mi ko ye lara re;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ibukun mi wa l’ori re;"
+        },
+        {
+          "dynamic": null,
+          "text": "“Emi ni; mase beru”."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Gbat’ emi re ba pin laye"
+        },
+        {
+          "dynamic": null,
+          "text": "T’awon t’orun wa pade re;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo o gbohun kan to mo, pe:"
+        },
+        {
+          "dynamic": null,
+          "text": "“Emi ni;mase beru”."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

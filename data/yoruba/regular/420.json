@@ -1,0 +1,123 @@
+{
+  "id": 420,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "7.7.7.7.D.",
+  "title": "Oluwa, Olorun Olodumare njoba.",
+  "scripture": "Ifi. 19:6",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gbo! orin ti Jubeli,"
+        },
+        {
+          "dynamic": null,
+          "text": "O dabi sisan ara;"
+        },
+        {
+          "dynamic": null,
+          "text": "Tabi bi kikun okun,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ igbi re ba nlu ’le;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Aleluya! Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Olodumare joba;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Aleluya! k’oro na"
+        },
+        {
+          "dynamic": null,
+          "text": "Dun yi gbogbo aye ka."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Aleluya! gbo iro"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati aye de orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nji orin gbogbo eda,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’oke, n’isale, yika,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo Jehofa ti sete,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ida w’ako; O pase,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon ijoba aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Di ijoba Omo Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Yo joba yi aye ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu agbara nlanla;"
+        },
+        {
+          "dynamic": null,
+          "text": "Yo joba’gbati orun"
+        },
+        {
+          "dynamic": null,
+          "text": "At’aye ba koja lo:"
+        },
+        {
+          "dynamic": "p",
+          "text": "Opin de: lab’opa Re"
+        },
+        {
+          "dynamic": "pp",
+          "text": "L’ota eniyan subu:"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Aleluya! Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni gbogbo l’ohun gbogbo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

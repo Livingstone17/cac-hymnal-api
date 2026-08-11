@@ -1,0 +1,138 @@
+{
+  "id": 497,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "10.10.10.10.",
+  "title": "Emi o siferan Re, emi o si fi ara mi han fun U.",
+  "scripture": "Jn. 14:21",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluwa, mo mba O pade nihin"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbagbo mu mi wo ohun orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Uno fi agbara ro mo ore Re,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Uno si fi ara are mi ti O."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Emi’O je akara Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi o mu waini orun pelu Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nihin, un o so eru aye kale,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nihin, un o gba idariji ese"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Emi ko ni ’ranwo mi lehin Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Apa re l’o to lati f’arati,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "O to wayi, Oluwa mi, o to,"
+        },
+        {
+          "dynamic": null,
+          "text": "Agbara mi mbe ninu ipa Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Temi ni ese, Tire l’ododo,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Temi l’ebi, Tire l’eje ’wenu,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ewu abo, on alafia mi"
+        },
+        {
+          "dynamic": null,
+          "text": "L’eje at’ododo Re Oluwa."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Gbat’ a ba dide t’a si palemo"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a ko akara ati wain’ kuro;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sibe IWO wa nihin, Oluwa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati je orun ati asa mi."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "Bi ase yi ti nde ti o si nlo,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "O n ran wa leti ase nla t’orun;"
+        },
+        {
+          "dynamic": "f",
+          "text": "O nfi ayo didun ase na han"
+        },
+        {
+          "dynamic": null,
+          "text": "Ase ayo, ’yawo Od’ Agutan."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

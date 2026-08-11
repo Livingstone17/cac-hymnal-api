@@ -1,0 +1,117 @@
+{
+  "id": 281,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IDAPO MIMO",
+  "meter": "S.M.",
+  "title": "Wa, eniyan mi.",
+  "scripture": "Isa. 26:20",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Baba wa orun npe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Krist’ npe wa sodo Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore wa pelu won o dun,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Dapo wa y’o s’owon."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Olorun nkanu mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "O dar’ ese mi ji,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olodumare s’okan mi."
+        },
+        {
+          "dynamic": null,
+          "text": "O f’ogbon to ’pa mi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ebun Re tipo to!"
+        },
+        {
+          "dynamic": null,
+          "text": "O l’opo isura,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’at’owo Olugbala pin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti a feje Re ra!."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jesu Ori ’ye mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo fi bukun fun O;"
+        },
+        {
+          "dynamic": null,
+          "text": "Alagbawi lodo Baba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Asaju lodo Re."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Okan at’ife mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "E duro je nihin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi ’dapo yoo fi kun"
+        },
+        {
+          "dynamic": null,
+          "text": "L’oke orun l'ohun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

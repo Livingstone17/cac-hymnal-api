@@ -1,0 +1,86 @@
+{
+  "id": 338,
+  "language": "english",
+  "type": "regular",
+  "category": "THE RESURRECTION",
+  "meter": "10.11.11.11. & Ref.",
+  "title": "Thine be the glory, risen conquering Son",
+  "scripture": "Luke 24:26",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Thine be the glory, risen conquering Son"
+        },
+        {
+          "dynamic": null,
+          "text": "Endless is the victory Thou o’er death hast won"
+        },
+        {
+          "dynamic": null,
+          "text": "Angels in bright raiment roll’d the stone away"
+        },
+        {
+          "dynamic": null,
+          "text": "Kept the folded grave-clothes where Thy body lay."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Lo! Jesus meets us, risen from the tomb;"
+        },
+        {
+          "dynamic": null,
+          "text": "Loving He greets us, scatters fear and gloom;"
+        },
+        {
+          "dynamic": null,
+          "text": "Let the Church with gladness hymns of triumph sing"
+        },
+        {
+          "dynamic": null,
+          "text": "For her Lord now liveth, death hath lost its sting."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "No more we doubt Thee, glorious Prince of life;"
+        },
+        {
+          "dynamic": null,
+          "text": "Life is nought without Thee; aid us in our strife"
+        },
+        {
+          "dynamic": null,
+          "text": "Make us more than conquerors through Thy deathless love"
+        },
+        {
+          "dynamic": null,
+          "text": "Bring us safe through Jordan to Thy home above."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Thine be the glory, risen, conqu’ring Son"
+      },
+      {
+        "dynamic": null,
+        "text": "Endless is the victory Thou o’er death hast won."
+      }
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": 775,
+  "language": "english",
+  "type": "regular",
+  "category": "PERSEVERANCE AND FAITH",
+  "meter": "L.M. & Ref.",
+  "title": "O weary heart, there is a home",
+  "scripture": "Matt. 24:13",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O weary heart, there is a home,"
+        },
+        {
+          "dynamic": null,
+          "text": "Beyond the reach of toil and care,"
+        },
+        {
+          "dynamic": null,
+          "text": "A home where changes never come:"
+        },
+        {
+          "dynamic": null,
+          "text": "Who would not fain be resting there?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Yet when bowed down beneath the load"
+        },
+        {
+          "dynamic": null,
+          "text": "By heaven allowed, thine earthly lot;"
+        },
+        {
+          "dynamic": null,
+          "text": "Look up! thou’lt reach that blest abode;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wait, meekly wait, and murmur not!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "If in thy path some thorns are found,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oh, think who bore them on His brow;"
+        },
+        {
+          "dynamic": null,
+          "text": "if grief thy sorrowing heart has found,"
+        },
+        {
+          "dynamic": null,
+          "text": "It reached a holier than thou."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Toil on! nor deem, though sore it be,"
+        },
+        {
+          "dynamic": null,
+          "text": "One sigh unheard, one pray’r forgot;"
+        },
+        {
+          "dynamic": null,
+          "text": "The day of rest Will dawn for thee:"
+        },
+        {
+          "dynamic": null,
+          "text": "Wait, meekly wait, and murmur not!"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Oh wait, meekly wait, and murmur not!"
+      },
+      {
+        "dynamic": null,
+        "text": "Oh wait, meekly wait, and murmur not!"
+      },
+      {
+        "dynamic": null,
+        "text": "Oh wait, oh wait, oh wait, and murmur not!"
+      }
+    ]
+  }
+}

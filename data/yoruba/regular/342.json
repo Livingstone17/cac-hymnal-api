@@ -1,0 +1,117 @@
+{
+  "id": 342,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AJINDE",
+  "meter": "C.M.",
+  "title": "E yara lo so fun awon omo ehin Re pe, O Jinde.",
+  "scripture": "Mat. 28:7.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo wi fun olukuluku"
+        },
+        {
+          "dynamic": "f",
+          "text": "Pe, On ji, Osi ye;"
+        },
+        {
+          "dynamic": null,
+          "text": "O si wa larin wa pelu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa emi iye."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "E wi fun enikeji yin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won ji pelu wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’imole k’o wa kakiri"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni gbogbo aye wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Nisisiyi aye yi ri"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi ile Baba wa:"
+        },
+        {
+          "dynamic": null,
+          "text": "Iye titun ti On fun ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "O so d’ile Baba."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ona okun ti On ti rin"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu ni lo si orun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’o rin bi On ti rin."
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o d’odo Re l’orun."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "On ye, O si wa pelu wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni gbogbo aye yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati nigbat’ a f ara wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’erupe ni ’reti."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

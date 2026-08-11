@@ -1,0 +1,138 @@
+{
+  "id": 631,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO",
+  "meter": "C.M.",
+  "title": "Laisi, igbagbo, o soro lati wu u.",
+  "scripture": "Heb. 11:6",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Igbagbo l’ategun t’o so"
+        },
+        {
+          "dynamic": null,
+          "text": "Orun at’aye po;"
+        },
+        {
+          "dynamic": null,
+          "text": "On l’Olugbala fi sise"
+        },
+        {
+          "dynamic": null,
+          "text": "Iyanu Re l’aye."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Igbagbo ni keke Enok’"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti o gun lo s’orun;"
+        },
+        {
+          "dynamic": null,
+          "text": "On l’o gba Ju meta ni la,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o gba Daniel’ pelu."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Lor’ igbagbo ni Noa ko"
+        },
+        {
+          "dynamic": null,
+          "text": "Oko igbala ni;"
+        },
+        {
+          "dynamic": null,
+          "text": "On l’agbara t’o gb’ Elija"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo inu sanma lo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Igbagbo n’ipile ’reti,"
+        },
+        {
+          "dynamic": null,
+          "text": "O le se ohun nla;"
+        },
+        {
+          "dynamic": null,
+          "text": "Otito igbagbo le mu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun ti ko si wa."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "On l’agbara ase ’kini"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o mu ki aye wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "On l’agbara ikeyin ti"
+        },
+        {
+          "dynamic": null,
+          "text": "Yo gba elese la."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "“K’ori fun o b’igbagbo re”"
+        },
+        {
+          "dynamic": null,
+          "text": "L’Olugbala wawi;"
+        },
+        {
+          "dynamic": null,
+          "text": "A! je ki ngba ohun nla gbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Si O, Oluwa mi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

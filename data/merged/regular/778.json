@@ -1,0 +1,398 @@
+{
+  "id": 778,
+  "type": "regular",
+  "english": {
+    "id": 778,
+    "language": "english",
+    "type": "regular",
+    "category": "DISCIPLESHIP",
+    "meter": "7.6.7.6.D.",
+    "title": "O Jesus, I have promised",
+    "scripture": "Joh. 12:26",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Jesus, I have promised"
+          },
+          {
+            "dynamic": null,
+            "text": "To serve Thee to the end;"
+          },
+          {
+            "dynamic": null,
+            "text": "Be Thou for ever near me,"
+          },
+          {
+            "dynamic": null,
+            "text": "My Master and my Friend;"
+          },
+          {
+            "dynamic": null,
+            "text": "I shall not fear the battle"
+          },
+          {
+            "dynamic": null,
+            "text": "If Thou art by my side,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nor wander from the pathway"
+          },
+          {
+            "dynamic": null,
+            "text": "If Thou wilt be my Guide."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O let me feel Thee near me,"
+          },
+          {
+            "dynamic": null,
+            "text": "The world is ever near;"
+          },
+          {
+            "dynamic": null,
+            "text": "I see the sights that dazzle,"
+          },
+          {
+            "dynamic": null,
+            "text": "The tempting sounds I hear;"
+          },
+          {
+            "dynamic": null,
+            "text": "My foes are ever near me,"
+          },
+          {
+            "dynamic": null,
+            "text": "Around me and within;"
+          },
+          {
+            "dynamic": null,
+            "text": "But, Jesus, draw Thou nearer,"
+          },
+          {
+            "dynamic": null,
+            "text": "And shield my soul from sin."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O let me hear Thee speaking"
+          },
+          {
+            "dynamic": null,
+            "text": "In accents clear and still,"
+          },
+          {
+            "dynamic": null,
+            "text": "Above the storms of passion,"
+          },
+          {
+            "dynamic": null,
+            "text": "The murmurs of self-will,"
+          },
+          {
+            "dynamic": null,
+            "text": "O speak to reassure me,"
+          },
+          {
+            "dynamic": null,
+            "text": "To chasten or control;"
+          },
+          {
+            "dynamic": null,
+            "text": "O speak, and make me listen,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou Guardian of my soul."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Jesus, Thou hast promised,"
+          },
+          {
+            "dynamic": null,
+            "text": "To all who follow Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "That Where Thou art in glory"
+          },
+          {
+            "dynamic": null,
+            "text": "There shall Thy servant be;"
+          },
+          {
+            "dynamic": null,
+            "text": "And, Jesus, I have promised"
+          },
+          {
+            "dynamic": null,
+            "text": "To serve Thee to the end:"
+          },
+          {
+            "dynamic": null,
+            "text": "O give me grace to follow,"
+          },
+          {
+            "dynamic": null,
+            "text": "My Master and my Friend."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O let me see Thy footmarks,"
+          },
+          {
+            "dynamic": null,
+            "text": "And in them plant mine own,"
+          },
+          {
+            "dynamic": null,
+            "text": "My hope to follow duly"
+          },
+          {
+            "dynamic": null,
+            "text": "Is in Thy strength alone,"
+          },
+          {
+            "dynamic": null,
+            "text": "O guide me, call me, draw me,"
+          },
+          {
+            "dynamic": null,
+            "text": "Uphold me to the end;"
+          },
+          {
+            "dynamic": null,
+            "text": "And then in heaven receive me,"
+          },
+          {
+            "dynamic": null,
+            "text": "My Saviour and my Friend."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 778,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "7.6.7.6.D.",
+    "title": "Bi enikeni ba nsin mi ki o ma to mi lehin.",
+    "scripture": "Jn. 12:26",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Jesu, mo ti se ’leri"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati sin O d’opin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma wa l’odo mi titi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Baba mi, Ore mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi k’y’o beru ogun"
+          },
+          {
+            "dynamic": null,
+            "text": "B’IWO ba sunmo mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi ki yo si sina"
+          },
+          {
+            "dynamic": null,
+            "text": "B’O ba f’ona han mi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Je ki nmo p’O sunmo mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Tori ’baje aye;"
+          },
+          {
+            "dynamic": null,
+            "text": "Aye fegba okan mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Aye fe tan mi je;"
+          },
+          {
+            "dynamic": "di",
+            "text": "Ota yi mi kakiri,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ode ati ninu;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Sugbon Jesu sunmo mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Dabobo okan mi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Jeki nma gbo ohun Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’O ti mba mi soro,"
+          },
+          {
+            "dynamic": null,
+            "text": "Larin iji idanwo,"
+          },
+          {
+            "dynamic": null,
+            "text": "ASO at’agidi;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "SO, mu ko da mi loju,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’okan mi ni ’janu;"
+          },
+          {
+            "dynamic": null,
+            "text": "SO, si mu mi gbo Tire,"
+          },
+          {
+            "dynamic": null,
+            "text": "’WO Olutoju mi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu,’WO ti se’leri"
+          },
+          {
+            "dynamic": null,
+            "text": "F’awon t’o tele O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe ibikibi t’O wa"
+          },
+          {
+            "dynamic": null,
+            "text": "N’iranse Re yo wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu, mo ti se ’leri"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati sin O dopin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ki nle to O leyin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Baba mi, Ore mi."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Jeki nma ri ’pase Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nle ma tele O;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa ’gbara Re nikan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni mo le tele O:"
+          },
+          {
+            "dynamic": null,
+            "text": "To mi, pe mi, si fa mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Di mi mu de opin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Si gba mi si odo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Baba mi, Ore mi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

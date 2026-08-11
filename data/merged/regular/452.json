@@ -1,0 +1,248 @@
+{
+  "id": 452,
+  "type": "regular",
+  "english": {
+    "id": 452,
+    "language": "english",
+    "type": "regular",
+    "category": "OBEDIENCE",
+    "meter": null,
+    "title": "Just as God who reigns on High",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Just as God who reigns on High"
+          },
+          {
+            "dynamic": null,
+            "text": "Spake to men in days gone by,"
+          },
+          {
+            "dynamic": null,
+            "text": "So the Lord is calling men today;"
+          },
+          {
+            "dynamic": null,
+            "text": "And my brother this is true,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whatso-e’er He says to you,"
+          },
+          {
+            "dynamic": null,
+            "text": "There is but one thing to do, just obey."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "If you’re in the Saviour’s hand,"
+          },
+          {
+            "dynamic": null,
+            "text": "You must do as He commands,"
+          },
+          {
+            "dynamic": null,
+            "text": "For there is no other gospel way;"
+          },
+          {
+            "dynamic": null,
+            "text": "Never put the message by,"
+          },
+          {
+            "dynamic": null,
+            "text": "Never stop to reason why,"
+          },
+          {
+            "dynamic": null,
+            "text": "When the Saviour speaks to you, just obey."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "If for mansions fair you sigh,"
+          },
+          {
+            "dynamic": null,
+            "text": "In the land beyond the sky,"
+          },
+          {
+            "dynamic": null,
+            "text": "After time with you has pass’d away;"
+          },
+          {
+            "dynamic": null,
+            "text": "Tho’ the way you may not see,"
+          },
+          {
+            "dynamic": null,
+            "text": "Christ is calling “Follow Me,”"
+          },
+          {
+            "dynamic": null,
+            "text": "Faith and duty both will cry just obey."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Just obey, just obey,"
+        },
+        {
+          "dynamic": null,
+          "text": "Is the way, God’s way;"
+        },
+        {
+          "dynamic": null,
+          "text": "When His message comes to you,"
+        },
+        {
+          "dynamic": null,
+          "text": "There is but one thing to do,"
+        },
+        {
+          "dynamic": null,
+          "text": "Just obey, just obey."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 452,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "7.7.9.7.7.10. & Ref.",
+    "title": "Kiyesii, Igboran sanju ebo lo.",
+    "scripture": "I Sam. 15:22",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "B’Olorun Oba orun ."
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ma nsoro n’igba ni;"
+          },
+          {
+            "dynamic": null,
+            "text": "O tun ba wa soro be loni"
+          },
+          {
+            "dynamic": null,
+            "text": "Arakunrin oto ni"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun t’O ba wi fun o;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun kan l’aigbodo-mase: Gboran."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Bi o ba je t’Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "Onilati gbo tire,"
+          },
+          {
+            "dynamic": null,
+            "text": "Kos’onu ’hinrere miran mo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma sa ase Re ti"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma si se lo oro Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Gbat’Olugbala ba nsoro, sa Gbo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Bi o ba fe ni ipin"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni ’lu daradara ni"
+          },
+          {
+            "dynamic": null,
+            "text": "Leyin aye wa buburu yi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi o ko tile m’ona,"
+          },
+          {
+            "dynamic": null,
+            "text": "Krist’ y’o wipe, “tele Mi”"
+          },
+          {
+            "dynamic": null,
+            "text": "Igbagbo yo si wipe, \"sa gboran”"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Sa gboran, sa gborin"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyi ni ’fe Re."
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ O ba ranse si o,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun kan ni ki o se"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa gboran, sa gbornn"
+        }
+      ]
+    }
+  }
+}

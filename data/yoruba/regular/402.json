@@ -1,0 +1,107 @@
+{
+  "id": 402,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "8.8.8.6. & Ref.",
+  "title": "Ebo Olorun ni irobinuje okan.",
+  "scripture": "OD. 51:17",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Oluwa mi, mo ke pe 0;"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o ku, b’O ko ran mi lowo"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu igbala Re to mi wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba mi bi mo ti ri,"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "pp",
+          "text": "Mo s’ailokun, ebi mi po;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ota ’je Re sile fun mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "O le se mi b’O ba ti fe,"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ko si ohun ti mo le se,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nko le duro ti ’pinnu mi;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Jo, gba mi n’tori oko Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba mi bi mo ti ri."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Wo mi, mo wole l’ese Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Semi b’Oti to loju Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "S ise Re l’ase pari,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba mi bi mo tiri."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "p",
+        "text": "Gba mi bi mo ti ri (2)"
+      },
+      {
+        "dynamic": null,
+        "text": "Kristi ku fun mi l’ebe mi"
+      },
+      {
+        "dynamic": null,
+        "text": "Gba mi bi mo ti ri."
+      }
+    ]
+  }
+}

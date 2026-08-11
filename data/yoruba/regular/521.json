@@ -1,0 +1,138 @@
+{
+  "id": 521,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "6.5.6.5",
+  "title": "Tani ha kegan ojo ohun kekere?",
+  "scripture": "Sek. 4:10",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Opo ikan omi,"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Yanrin kekere,"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Wonyi l’od’okun nla"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ile aye."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Iseju wa kokan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti a ko ka si"
+        },
+        {
+          "dynamic": "cr",
+          "text": "L’o nd’odun aimoye"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ainipekun."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Iwa ore die,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro’fe die,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "L’o ns’aye di Eden"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi oke orun."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Isise kekeke"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o n m’okan sina,"
+        },
+        {
+          "dynamic": null,
+          "text": "Kuro l’ona rere"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ipa ese."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ise anu die"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a se l’omode"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Di ’bukun forile"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o jinna rere."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Awon ewe l’ogo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ngberin angeli;"
+        },
+        {
+          "dynamic": null,
+          "text": "Se wa ye, Oluwa"
+        },
+        {
+          "dynamic": "p",
+          "text": "F’egbe mimo won."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

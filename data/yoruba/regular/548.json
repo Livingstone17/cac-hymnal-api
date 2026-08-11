@@ -1,0 +1,96 @@
+{
+  "id": 548,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "8.7.8.7.",
+  "title": "Emi ni Oluso-agutan rere",
+  "scripture": "Jn. 10:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu, ’Wo ti mbo agbo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’ olus’agutan rere,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ’sike awon t’o dera,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ’gb’awon odo mora."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "JOWO! gba omode wonyi,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’aanu gba won mo aya;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbangba l’o daniloju pe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ewu ki y’o wu won n’be."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Nibe, won ko ni sako mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ekun ki y’o le pa won;"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki ’ronu ife nla Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Dabo won lona aye."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "N’nu papa Re oke orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki wo ri ‘bi ‘simi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won j’oko tutu yoyo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won m’omi ife Re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

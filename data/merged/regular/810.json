@@ -1,0 +1,274 @@
+{
+  "id": 810,
+  "type": "regular",
+  "english": {
+    "id": 810,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": "9.9.7.7:9. & Ref.",
+    "title": "Oh, the best friend to have is Jesus",
+    "scripture": "Joh. 15:13",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh, the best friend to have is Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "When the cares of life upon you roll,"
+          },
+          {
+            "dynamic": null,
+            "text": "He will heal the wounded heart,"
+          },
+          {
+            "dynamic": null,
+            "text": "He will strength and grace impart:"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, the best friend to have is Jesus!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "What a friend I have found in Jesus!"
+          },
+          {
+            "dynamic": null,
+            "text": "Peace and comfort to my soul He brings;"
+          },
+          {
+            "dynamic": null,
+            "text": "Leading on His mighty arm,"
+          },
+          {
+            "dynamic": null,
+            "text": "I will fear no ill nor harm;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, the best friend to have is Jesus!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Though I pass through the night of sorrow,"
+          },
+          {
+            "dynamic": null,
+            "text": "And the chilly waves of Jordan roll,"
+          },
+          {
+            "dynamic": null,
+            "text": "Never need I shrink nor fear"
+          },
+          {
+            "dynamic": null,
+            "text": "For my Saviour is so near:"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, the best friend to have is Jesus!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When at last to our home we gather"
+          },
+          {
+            "dynamic": null,
+            "text": "With the loved ones who have gone before,"
+          },
+          {
+            "dynamic": null,
+            "text": "We will sing upon the shore"
+          },
+          {
+            "dynamic": null,
+            "text": "Praising Him for evermore;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, the best friend to have is Jesus!"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "The best friend to have is Jesus!"
+        },
+        {
+          "dynamic": null,
+          "text": "The best friend to have is Jesus!"
+        },
+        {
+          "dynamic": null,
+          "text": "He will help you when you fall,"
+        },
+        {
+          "dynamic": null,
+          "text": "He will hear you when you call,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oh, the best friend to have is Jesus."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 810,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "9.9.7.7.9. &Ref.",
+    "title": "Ko si enikan ti o ni ife ti o tobiju Eyi lo pe enikan fi emi re lele nitori awon ore Re",
+    "scripture": "Jn. 15:13",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Jesu l’ore to dara julo"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbati ’gbi aye ba yi lu o;"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’O wo okan to gbogbe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’O si fi agbara fun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu l’ore to dara julo"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ore pataki ni Jesu je,"
+          },
+          {
+            "dynamic": null,
+            "text": "O f’alafia kun okan mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni ’gbekele apa Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Nko je beru ibikan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu l’ore to dara julo"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Bi ’banuje tile de ba mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti igbi Jordan si nyi lu mi,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Emi ko gbodo beru,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa mbe nitosi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu l’ore to dara julo.,"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "’Gbati a ba dele wa orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu awon to ti lo saju,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ao korin l’ebute Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ao si ma yin I titi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu l’ore to dara julo"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu l’ore to dara ju, (Jesu l’ojojo)"
+        },
+        {
+          "dynamic": null,
+          "text": "(Jesu l’ore to dara ju) (Jesu n’bi gbogbo)"
+        },
+        {
+          "dynamic": null,
+          "text": "On ki yo je ko subu"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’O gbo ’gbati o ba pe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu l’ore to dara julo."
+        }
+      ]
+    }
+  }
+}

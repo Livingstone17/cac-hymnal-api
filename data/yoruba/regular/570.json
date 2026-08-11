@@ -1,0 +1,138 @@
+{
+  "id": 570,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "C.M.",
+  "title": "Emi ki yio jeki O lo, biko sepe O ba sure fun mi.",
+  "scripture": "Gen. 32:26",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Olus’agutan, toju wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Li ojo ibi yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun gbogbo omo-eyin Re"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ipa lati sona."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "B’igba idanwo wa ba pe"
+        },
+        {
+          "dynamic": null,
+          "text": "T’iponju po fun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jek’ emi wa simi le O"
+        },
+        {
+          "dynamic": null,
+          "text": "L’adura aisimi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "F’ore-ofe emi ebe"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun wa nipa gbagbo"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a du titi a o r’oju Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ao si mo oko Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Titi O fun wa l’ara Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati ife pipe,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’eyi je igbe gbogbo wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Nki o jeki O lo."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O ki O lo biko sepe"
+        },
+        {
+          "dynamic": null,
+          "text": "O s’oko re fun mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o f’igbala Re bukun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si je ndabi Re."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Je ki nroju Re kedere"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba m’ba d’ori-oke;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Nibi t’ar’ohun t’a gbagbo,"
+        },
+        {
+          "dynamic": "f",
+          "text": "T’adura di iyin."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

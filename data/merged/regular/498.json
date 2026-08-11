@@ -1,0 +1,262 @@
+{
+  "id": 498,
+  "type": "regular",
+  "english": {
+    "id": 498,
+    "language": "english",
+    "type": "regular",
+    "category": "THE LORD'S SUPPER",
+    "meter": "10.10.",
+    "title": "Draw nigh and take the Body of the Lord",
+    "scripture": "Luke 22:19",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Draw nigh and take the Body of the Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "And drink the holy Blood for you out-poured."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Saved by His Body, hallowed by His Blood,"
+          },
+          {
+            "dynamic": null,
+            "text": "With souls refreshed we render thanks to God."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Salvation’s Giver, Christ, the only Son,"
+          },
+          {
+            "dynamic": null,
+            "text": "By His dear Cross and Blood the vict’ry won."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Offer'd was He for greatest and for least,"
+          },
+          {
+            "dynamic": null,
+            "text": "Himself the Victim and Himself the Priest."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He, Ransomer from death, and Light from shade,"
+          },
+          {
+            "dynamic": null,
+            "text": "Now gives His Holy grace His saints to aid."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Approach ye then with faithful hearts sincere,"
+          },
+          {
+            "dynamic": null,
+            "text": "And take the pledges of Salvation here."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He, that in this world rules His saints, and shields,"
+          },
+          {
+            "dynamic": null,
+            "text": "To all believers life eternal yields."
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "With Heav’nly Bread makes them that hunger whole,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gives Living Waters to the thirsting soul."
+          }
+        ]
+      },
+      {
+        "no": 9,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Judge of all, our only Saviour Thou,"
+          },
+          {
+            "dynamic": null,
+            "text": "In this Thy feast of love be with us now."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 498,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "10.10.",
+    "title": "Ara mi tia fifun nyin ni eyi, E ma se eyi ni iranti mi.",
+    "scripture": "Lk. 22:19",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Sunmo ’hin, k’o gba Ara Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o mu eje mimo t’a ta fun O"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ara at’eje na l’o gba o la"
+          },
+          {
+            "dynamic": "cr",
+            "text": "N’itura okan, f’ope f’Olorun."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Elebun igbala, Omo Baba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Agbelebu Re fun wa n’isegun."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "di",
+            "text": "A fi On rubo fun tagba tewe,"
+          },
+          {
+            "dynamic": null,
+            "text": "On tikare, l’ebo, On l’alufa."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "On l’Oludande, On ni Imole,"
+          },
+          {
+            "dynamic": null,
+            "text": "On nf’Emi ran awon tire lowo."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Nje e fokan igbagbo sunmo, ’hin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki e si gba eri igbala yi."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "On l’o nsakoso eeyan Re laye,"
+          },
+          {
+            "dynamic": null,
+            "text": "On l’o nf’ iye ainipekun fun wa."
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "On nfonje orun fawon t’ebi npa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Omi iye fun okan ti n pongbe."
+          }
+        ]
+      },
+      {
+        "no": 9,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Onidajo wa, Olugbala wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu wa ni ase ife Re yi"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

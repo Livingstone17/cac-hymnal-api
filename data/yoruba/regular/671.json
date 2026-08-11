@@ -1,0 +1,138 @@
+{
+  "id": 671,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IFE FUN OLORUN",
+  "meter": "7.7.7.7.",
+  "title": "IWO fe mi bi?",
+  "scripture": "Jn. 21:16",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Okan mi, Oluwa ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu re ni, gb’ oro Re."
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu nso, O mba o so,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Pe, elese. 'wo fe mi?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Gba t’a de o, mo da O,"
+        },
+        {
+          "dynamic": null,
+          "text": "O gb’ogbe, Mo wo o san,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gb’ o sako, Mo mu o bo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo s’okun re d’imole."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Kike iya ha le pin"
+        },
+        {
+          "dynamic": null,
+          "text": "Si Omo re ti o bi?"
+        },
+        {
+          "dynamic": "di",
+          "text": "L’otito, o le gbagbe,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Sugbon Em’o ranti re:"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ife t’Emi ki ye lae,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ga rekoja orun;"
+        },
+        {
+          "dynamic": null,
+          "text": "O si jin ju okun lo,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ife alailegbe ni."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "’WO fere r’ogo Mi na,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gb’ ise ore-ofe tan;"
+        },
+        {
+          "dynamic": null,
+          "text": "’WO O ba mi gunwa po"
+        },
+        {
+          "dynamic": "p",
+          "text": "Wi, elese ’WO fe mi?"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Olori aroye mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni pe ife mi tutu;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Sugbon mo fe O Jesu,"
+        },
+        {
+          "dynamic": "f",
+          "text": "A! mba fe O ju yi!"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

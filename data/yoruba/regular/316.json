@@ -1,0 +1,115 @@
+{
+  "id": 316,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IYA JESU",
+  "meter": "C.M. & Ref.",
+  "title": "On si tifi eje agbelebu Re se ilaja.",
+  "scripture": "Kol, 1:20.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "O se! Olugbala mi ta"
+        },
+        {
+          "dynamic": "p",
+          "text": "’Je Re sile. O ku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nje O je fori mimo na"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun kokoro b’emi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Nje ’tor’ese ti mo ti da"
+        },
+        {
+          "dynamic": null,
+          "text": "L’O se jiya oro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Anu at’ore ofe yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko se diwon rara."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "O to k’orun ko s’okunkun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko f’ogo re pamo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigba Kristi Eleda nla ku"
+        },
+        {
+          "dynamic": null,
+          "text": "Fese awa eda."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Sugbon ’banuje ko le san"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbese ’feti mo je,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Kristi mo f’ara mi fun O"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyi ni mo le se."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "Nibi agbelebu ni mo ko ri ’mole."
+      },
+      {
+        "dynamic": null,
+        "text": "Nibe, eru okan mi si fo lo;"
+      },
+      {
+        "dynamic": null,
+        "text": "Nibe, nipa igbagbo. mo riran,"
+      },
+      {
+        "dynamic": "f",
+        "text": "N’siyi, mo wa l’alafia titi."
+      }
+    ]
+  }
+}

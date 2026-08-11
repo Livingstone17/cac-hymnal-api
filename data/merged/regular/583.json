@@ -1,0 +1,196 @@
+{
+  "id": 583,
+  "type": "regular",
+  "english": {
+    "id": 583,
+    "language": "english",
+    "type": "regular",
+    "category": "BENEDICTION & DOXOLOGY",
+    "meter": "10.10.10.10.",
+    "title": "Saviour, again to Thy dear name we raise",
+    "scripture": "Psalm 29:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Saviour, again to Thy dear name we raise"
+          },
+          {
+            "dynamic": null,
+            "text": "With one accord our parting hymn of praise;"
+          },
+          {
+            "dynamic": null,
+            "text": "We stand to bless Thee ere our worship cease,"
+          },
+          {
+            "dynamic": null,
+            "text": "Then, lowly kneeling, wait Thy word of peace."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Grant us Thy peace upon our homeward way;"
+          },
+          {
+            "dynamic": null,
+            "text": "With Thee began, with Thee shall end the day;"
+          },
+          {
+            "dynamic": null,
+            "text": "Guard Thou the lips from sin, the hearts from shame,"
+          },
+          {
+            "dynamic": null,
+            "text": "That in this house have called upon Thy name."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Grant us Thy peace, Lord through the coming night,"
+          },
+          {
+            "dynamic": null,
+            "text": "Turn Thou for us its darkness into light;"
+          },
+          {
+            "dynamic": null,
+            "text": "From harm and danger keep Thy children free"
+          },
+          {
+            "dynamic": null,
+            "text": "For dark and light are both alike to Thee."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Grant us Thy peace throughout our earthly life,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our balm in sorrow, and our stay in strife;"
+          },
+          {
+            "dynamic": null,
+            "text": "Then, when Thy voice shall bid our conflict cease,"
+          },
+          {
+            "dynamic": null,
+            "text": "Call us, O Lord, to Thine eternal peace."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 583,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA & IPARI ISIN",
+    "meter": "10.10.10.10.",
+    "title": "Oluwa yio fi di alafia bu si i fun awon enia Re.",
+    "scripture": "OD. 29:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Olugbala, a tun fe f’ohun kan"
+          },
+          {
+            "dynamic": null,
+            "text": "Yin oruko Re k’a to tuka lo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni ’pari ’sin, a dide lati yin;"
+          },
+          {
+            "dynamic": "p",
+            "text": "A o si kunle fun ibukun Re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "F’alafia fun wa, b’a ti nrele,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Jek’a pari ojoyi pelu Re;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Pa aya wa mo, si so ete wa"
+          },
+          {
+            "dynamic": null,
+            "text": "T’a fi pe oruko Re n’ile yi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "F’alafia fun wa l’oru oni;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "SO okunkun re d’imole fun wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu ewu, yo awa Omo Re,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Okun on ’mole j’okanna fun O."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "L’alafia fun wa loj’ aye wa,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Re wa l’ekun k’O si gbe wa ni ’ja,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Leyin gbogbo ijagun aye yi,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Pe wa, Baba, s’orun alafia."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

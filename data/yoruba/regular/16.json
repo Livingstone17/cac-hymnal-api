@@ -1,0 +1,96 @@
+{
+  "id": 16,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN OWURO",
+  "meter": "L.M",
+  "title": "Emi o ma fi otito re han lati irandiran.",
+  "scripture": "OD 89:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Baba, a sope ‘toju Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o f’alafia kun ‘le wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Odo Re ni won ti san wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Owo Re l’o si ngbe won ro"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olorun, t’o ye k’a ma yin,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’a nkepe ninu ile wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa orun, ti ko ko"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati ma gbe ile aye."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jek’olukuluku ‘dile"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma kepe O tosan-toru;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ko omo at’om’odo"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ofun at’ore-ofe Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Beni k’iran ti mbo ma so"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ola ooko Re t’o logo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi gbogbo wa y’o fi lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Dapo mo idile t’orun"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

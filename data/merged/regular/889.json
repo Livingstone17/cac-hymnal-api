@@ -1,0 +1,196 @@
+{
+  "id": 889,
+  "type": "regular",
+  "english": {
+    "id": 889,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": "8.8.8.8.",
+    "title": "Quiet be thou my heart",
+    "scripture": "Matt 8:26",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Quiet be thou my heart"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy redeemer liveth"
+          },
+          {
+            "dynamic": null,
+            "text": "He that has given thee promise"
+          },
+          {
+            "dynamic": null,
+            "text": "Must surely fulfil it."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He holds you to follow"
+          },
+          {
+            "dynamic": null,
+            "text": "And He has brought you here"
+          },
+          {
+            "dynamic": null,
+            "text": "He would keep you safe through danger"
+          },
+          {
+            "dynamic": null,
+            "text": "Till the end of life."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Once thou hast been thrown in"
+          },
+          {
+            "dynamic": null,
+            "text": "Nothing but deadly sin"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy repentant voice in the sin"
+          },
+          {
+            "dynamic": null,
+            "text": "Has made him to save you."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ragged the way might seem"
+          },
+          {
+            "dynamic": null,
+            "text": "He is taking you home"
+          },
+          {
+            "dynamic": null,
+            "text": "When billows of life are over"
+          },
+          {
+            "dynamic": null,
+            "text": "Just all he has paid for."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 889,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "L.M.",
+    "title": "Ese ti enyin fi se ojo be, enyin onigbagbo kekere?",
+    "scripture": "Mat. 8:26",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Sa dake okan mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa re wa mbe;"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni t’O ti se ileri,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yi o fe mu u se"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "On ti fa o lowo,"
+          },
+          {
+            "dynamic": null,
+            "text": "O mu o de ’hinyi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o pa o mo la ewu ja,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tit’ opin aye re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Nigba t’iwo ti bo"
+          },
+          {
+            "dynamic": null,
+            "text": "Sinu wahala ri,"
+          },
+          {
+            "dynamic": null,
+            "text": "Igbe re na ki On ha gbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o si yo o kuro?"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "B’ona ko tile dan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yio mu o de ’le;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Sa ti wahala aye tan"
+          },
+          {
+            "dynamic": null,
+            "text": "O san fun gbogbo re."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": 665,
+  "language": "english",
+  "type": "regular",
+  "category": "TRUST & ASSURANCE",
+  "meter": null,
+  "title": "Lord, my trust I repose on Thee",
+  "scripture": "Ps. 31:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Lord, my trust I repose on Thee"
+        },
+        {
+          "dynamic": null,
+          "text": "Oh, how great it is Thy love to me!"
+        },
+        {
+          "dynamic": null,
+          "text": "Oh, how the strength of my life shall be:"
+        },
+        {
+          "dynamic": null,
+          "text": "This I know! This, I know!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Thou dost lead with a sweet command,"
+        },
+        {
+          "dynamic": null,
+          "text": "Thou dost lead with a gentle hand:"
+        },
+        {
+          "dynamic": null,
+          "text": "On the rock of Thy truth I stand:"
+        },
+        {
+          "dynamic": null,
+          "text": "This I know! This I know!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I shall rise to a world of light,"
+        },
+        {
+          "dynamic": null,
+          "text": "I shall rest in a mansion bright;"
+        },
+        {
+          "dynamic": null,
+          "text": "Then my faith shall be lost in sight:"
+        },
+        {
+          "dynamic": null,
+          "text": "This I know, this I know."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "no": null,
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Thine! Thine and only Thine,"
+      },
+      {
+        "dynamic": null,
+        "text": "Now and ever Thine!"
+      },
+      {
+        "dynamic": null,
+        "text": "Thou dost love me, Saviour mine!"
+      },
+      {
+        "dynamic": null,
+        "text": "This I know, this I know."
+      }
+    ]
+  }
+}

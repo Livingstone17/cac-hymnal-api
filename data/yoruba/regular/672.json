@@ -1,0 +1,128 @@
+{
+  "id": 672,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IFE FUN OLORUN",
+  "meter": "8.8.8.D.",
+  "title": "E duro ninu ife mi.",
+  "scripture": "Jn. 15:9",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu Oluwa, Oba mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Gb’ohun mi nigbati mo npe"
+        },
+        {
+          "dynamic": null,
+          "text": "Gb’ohun mi lati ’bugbe Re"
+        },
+        {
+          "dynamic": null,
+          "text": "RO ’jo ore-ofe sile"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Oluwa mi, mo feran Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki nle ma feran Re si."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Jesu mo ti jafara ju"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Un o se le fe O, b’o ti ye"
+        },
+        {
+          "dynamic": null,
+          "text": "Em’ o se le gb’ ogo Re ga;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati ewa oruko Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa mi, mo feran Re"
+        },
+        {
+          "dynamic": "f",
+          "text": "Je ki nle ma feran Re si."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu ki l’o ri ninu mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ’fe na fi po to bayi?"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ore Re si mi ti po to!"
+        },
+        {
+          "dynamic": null,
+          "text": "O ta gbogbo ero mi yo"
+        },
+        {
+          "dynamic": "f",
+          "text": "Oluwa mi, mo feran Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki nle ma feran Re si."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jesu ’Wo o je orin mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tire laya at'okan mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Tire ni gbogbo ini mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Olugbala, ’Wo ni temi,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Oluwa mi, mo feran Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki nle ma feran Re si."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

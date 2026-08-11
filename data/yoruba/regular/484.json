@@ -1,0 +1,96 @@
+{
+  "id": 484,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "C.M.",
+  "title": "Bi a ti sin nyin PO pelu re nipa baptismu, nipase eyiti a si tiji nyin dide pelu re nipa igbagbo ti ise ife Olorun.",
+  "scripture": "Kol. 2:12",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A Baptis’ wa sinu iku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa itebo ’mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "A sin wa ’nu ’boji Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "A sin wa pelu Re"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Aba Krist’ ku k’abaye se."
+        },
+        {
+          "dynamic": null,
+          "text": "K’a le ji pelu Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ale jere ebun titun"
+        },
+        {
+          "dynamic": null,
+          "text": "T’y’o mu wa ye f’oke."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Emi, fi ara Re fun wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’oro wa ko le je"
+        },
+        {
+          "dynamic": null,
+          "text": "Ireti Oluwa l’oke"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ifarahan Krist’."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Fun igbagbo wa li ogo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo ati ade,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’ aye k’a le wa l’oke"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a joko pelu Krist’."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

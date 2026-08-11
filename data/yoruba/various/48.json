@@ -1,0 +1,98 @@
+{
+  "id": 48,
+  "language": "yoruba",
+  "type": "various",
+  "category": "ORIN ÌYÌN",
+  "meter": null,
+  "title": "Kristi Olùgbàlà wá n'nú ògo",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Kristi Olùgbàlà wá n'nú ògo"
+        },
+        {
+          "dynamic": null,
+          "text": "Láti gb'ẹlẹ́ṣẹ̀ nínú ẹgbẹ́"
+        },
+        {
+          "dynamic": null,
+          "text": "L'orí Rẹ ni a fi adé ẹ̀gún;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ní Kálfárì lótì ru ẹ̀bi mi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ó jíǹde nínú ikú 'bànújẹ́"
+        },
+        {
+          "dynamic": null,
+          "text": "Láti gbé n'nú ayọ̀ àti ìfẹ́"
+        },
+        {
+          "dynamic": null,
+          "text": "Ón padà bọ̀ li ọjọ́ ayọ̀ kan"
+        },
+        {
+          "dynamic": null,
+          "text": "Láti k'àwọn ọmọ Rẹ re 'lé l'ókè."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ọkàn arẹ́ sá tọ́ Jésù lónìí"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbà ìràpadà tó fi fún ọ,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sáà wò Jésù kí o gbà ìbùkún"
+        },
+        {
+          "dynamic": null,
+          "text": "Ìyè mbẹ ayọ̀ mbẹ àti 'ṣẹ́gun."
+        },
+        {
+          "dynamic": null,
+          "text": "Àmín."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Ón gbé l'ókè, Ón gbé l'ókè"
+      },
+      {
+        "dynamic": null,
+        "text": "Bórí ẹ̀ṣẹ̀ àti ọmọ ogun rẹ̀"
+      },
+      {
+        "dynamic": null,
+        "text": "Ón gbé l'ókè, Ón gbé l'ókè"
+      },
+      {
+        "dynamic": null,
+        "text": "L'ọjọ́ kan ó n padà bọ̀ wá."
+      }
+    ]
+  }
+}

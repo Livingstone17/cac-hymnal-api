@@ -1,0 +1,196 @@
+{
+  "id": 383,
+  "type": "regular",
+  "english": {
+    "id": 383,
+    "language": "english",
+    "type": "regular",
+    "category": "THE HOLY SPIRIT",
+    "meter": "S.M.",
+    "title": "Breathe on me, breath of God",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Breathe on me, breath of God,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fill me with life anew,"
+          },
+          {
+            "dynamic": null,
+            "text": "That I may love what Thou dost love,"
+          },
+          {
+            "dynamic": null,
+            "text": "And do what Thou wouldst do."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Breathe on me, breath of God,"
+          },
+          {
+            "dynamic": null,
+            "text": "Until my heart is pure,"
+          },
+          {
+            "dynamic": null,
+            "text": "Until with Thee I will one will,"
+          },
+          {
+            "dynamic": null,
+            "text": "To do and to endure."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Breathe on me, breath of God,"
+          },
+          {
+            "dynamic": null,
+            "text": "Blend all my soul with Thine,"
+          },
+          {
+            "dynamic": null,
+            "text": "Until this earthly part of me"
+          },
+          {
+            "dynamic": null,
+            "text": "Glows with Thy fire divine."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Breathe on me, breath of God,"
+          },
+          {
+            "dynamic": null,
+            "text": "So shall I never die,"
+          },
+          {
+            "dynamic": null,
+            "text": "But live with Thee the perfect life"
+          },
+          {
+            "dynamic": null,
+            "text": "Of Thine eternity."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 383,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "EMI MIMO",
+    "meter": "S.M.",
+    "title": "O mi si won",
+    "scripture": "Jn. 20:22.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Mi si mi, Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’emi titun fun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nle fe ohun ti O fe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ns’eyi t’O fe se."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mi si mi, Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "S’okan mi di mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ife mi on Tire j’okan"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ero ati n’ise."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mi si mi, Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi un o di Tire,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ara erupe mi yi"
+          },
+          {
+            "dynamic": null,
+            "text": "Yo tan ’mole orun."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Mi si mi, Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi ki yo ku lae,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o ba O gbe n’iwa pipe"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi ayeraye."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

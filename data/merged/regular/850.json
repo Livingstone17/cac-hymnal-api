@@ -1,0 +1,203 @@
+{
+  "id": 850,
+  "type": "regular",
+  "english": {
+    "id": 850,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": "15.7.15.7.& Ref.",
+    "title": "In the battles of your life you never shall defeated be",
+    "scripture": "Ps. 91:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In the battles of your life you never shall defeated be"
+          },
+          {
+            "dynamic": null,
+            "text": "If your heart is right with God"
+          },
+          {
+            "dynamic": null,
+            "text": "You’ll go form to mighty conquests You shall gain the victory"
+          },
+          {
+            "dynamic": null,
+            "text": "If your heart is right with God."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mighty rivers of temptation shall you never overflow"
+          },
+          {
+            "dynamic": null,
+            "text": "If your heart is right with God"
+          },
+          {
+            "dynamic": null,
+            "text": "In the storms of tribulation you shall never shipwreck know"
+          },
+          {
+            "dynamic": null,
+            "text": "If your heart is right with God."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O what peace and sweet contemptment"
+          },
+          {
+            "dynamic": null,
+            "text": "And the pathway always bright"
+          },
+          {
+            "dynamic": null,
+            "text": "If your heart is right with God"
+          },
+          {
+            "dynamic": null,
+            "text": "O what boldness in the conflicts"
+          },
+          {
+            "dynamic": null,
+            "text": "O what vict'ry the fight"
+          },
+          {
+            "dynamic": null,
+            "text": "When your heart is right with God."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "If your heart is right with God"
+        },
+        {
+          "dynamic": null,
+          "text": "If your heart is right with God"
+        },
+        {
+          "dynamic": null,
+          "text": "You shall know no sad defeat"
+        },
+        {
+          "dynamic": null,
+          "text": "But a victory complete"
+        },
+        {
+          "dynamic": null,
+          "text": "If your heart is right with God."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 850,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "15.7.15.7. & Ref.",
+    "title": "Nitoriti O ni ife si Mi, nitorina li Emi O se gba.",
+    "scripture": "OD. 91:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "N’nu ijakadi aye re a ki yo le segun re,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’okan re b’Oluwa rin;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Iwo yo ma segun nso titi iwo yo fi gbade"
+          },
+          {
+            "dynamic": null,
+            "text": "B’okan re b’Oluwa rin"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Awon odo idanwo nla ki yo le bo o mole,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’okan re b’Oluwa rin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oko re ki yo ri sinu igbi idamu aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’okan re b’Oluwa rin."
+          },
+          {
+            "dynamic": "mf",
+            "text": "Itelorun at’alafia yo tan ’mole s’ona re"
+          },
+          {
+            "dynamic": null,
+            "text": "B’okan re b’Oluwa rin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Igboya ninu idanwo, isegun ninu ija;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gb’okan re b’Oluwa rin."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "B’okan re b’Oluwa rin,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’okan re b’Oluwa rin,"
+        },
+        {
+          "dynamic": null,
+          "text": "IWO ki yo mo ’subu,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Sugbon isegun pipe,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’okan re b’Oluwa rin."
+        }
+      ]
+    }
+  }
+}

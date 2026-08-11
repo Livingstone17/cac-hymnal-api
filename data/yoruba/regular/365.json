@@ -1,0 +1,115 @@
+{
+  "id": 365,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "EMI MIMO",
+  "meter": "9.4.9.4. & Ref.",
+  "title": "Emi mi siyo si Olorun Olugbala mi.",
+  "scripture": "Lk. 1:47.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Okan mi sipaya, Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wole, Wole,"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbagbo mi ro mo oro Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Wole, Wole."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Beni aye mbe fun Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Wole, Wole,"
+        },
+        {
+          "dynamic": null,
+          "text": "Dide Re mu mi sun mo O si"
+        },
+        {
+          "dynamic": null,
+          "text": "Wole, Wole."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Mo da O duro s’ode pe ju"
+        },
+        {
+          "dynamic": null,
+          "text": "Wole, Wole,"
+        },
+        {
+          "dynamic": null,
+          "text": "Dari eyi ji mi Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Wole, Wole."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Mo gbo, O nkan’lekun, Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Wole, Wole"
+        },
+        {
+          "dynamic": null,
+          "text": "Nko ni da O duro s’ode mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Wole, Wole."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Ma ba mi gbe titi Oluwa,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ohun ti O fe ni un o fe"
+      },
+      {
+        "dynamic": null,
+        "text": "Fi okan mi se ’bugbe Re laelae"
+      },
+      {
+        "dynamic": null,
+        "text": "Wole, Wole."
+      }
+    ]
+  }
+}

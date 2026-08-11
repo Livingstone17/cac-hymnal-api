@@ -1,0 +1,98 @@
+{
+  "id": 20,
+  "language": "yoruba",
+  "type": "various",
+  "category": "ORIN ÌYÌN",
+  "meter": null,
+  "title": "Tọ́ asáko lọ, lọ f'ìfẹ́ rọ̀ wọ́n",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Tọ́ asáko lọ, lọ f'ìfẹ́ rọ̀ wọ́n"
+        },
+        {
+          "dynamic": null,
+          "text": "Àwọn t' o ṣìnà s' orí òkè,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wá sọ́dọ̀ mi! ní ohùn Jésù wí"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbọ́ b'Olúwa ti mbẹ̀bẹ̀ lónìí."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Tọ́ asáko lọ, fi Jésù hàn wọ́n"
+        },
+        {
+          "dynamic": null,
+          "text": "Ọkàn arẹ́ t'ó sì ti gbẹgbẹ́"
+        },
+        {
+          "dynamic": null,
+          "text": "Máa sìn wọ́n lọ sí ọ̀nà ìgbàlà"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ọ̀nà ìyè pípé hàn wọ́n."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "K'a máa tẹ̀síwájú n'iṣẹ́ rere"
+        },
+        {
+          "dynamic": null,
+          "text": "K'a máa tẹ̀lé Kristi lójojúmọ́"
+        },
+        {
+          "dynamic": null,
+          "text": "K'a máa ṣe 'àánú gb'ẹni ṣubú rò"
+        },
+        {
+          "dynamic": null,
+          "text": "K'a máa fi Jésù hàn asáko."
+        },
+        {
+          "dynamic": null,
+          "text": "Àmín."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "A nrin àjò lọ s' orí òkè"
+      },
+      {
+        "dynamic": null,
+        "text": "Láti pè asáko padà (pè padà)"
+      },
+      {
+        "dynamic": null,
+        "text": "Sínú agbo Olùgbàlà wá"
+      },
+      {
+        "dynamic": null,
+        "text": "Jésù t'a pa fún ẹlẹ́ṣẹ̀ (pa f'ẹlẹ́ṣẹ̀)."
+      }
+    ]
+  }
+}

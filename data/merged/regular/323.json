@@ -1,0 +1,154 @@
+{
+  "id": 323,
+  "type": "regular",
+  "english": {
+    "id": 323,
+    "language": "english",
+    "type": "regular",
+    "category": "THE PASSION",
+    "meter": null,
+    "title": "The rugged cross is all my gain",
+    "scripture": "Col. 1:20",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The rugged cross is all my gain"
+          },
+          {
+            "dynamic": null,
+            "text": "There the great sacrifice was made"
+          },
+          {
+            "dynamic": null,
+            "text": "There the Saviour was crucified"
+          },
+          {
+            "dynamic": null,
+            "text": "And there He bled and died for me."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "What could have moved His heart to bear"
+          },
+          {
+            "dynamic": null,
+            "text": "And to suffer for all my sins?"
+          },
+          {
+            "dynamic": null,
+            "text": "Not knowing why, is the reason"
+          },
+          {
+            "dynamic": null,
+            "text": "My heart is so cold towards Thee."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Silently, then I grew ashamed"
+          },
+          {
+            "dynamic": null,
+            "text": "Before my Holy Saviour, Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "Who shed His life blood for my sake"
+          },
+          {
+            "dynamic": null,
+            "text": "His love to me, beyond compare."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 323,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IYA JESU",
+    "meter": "L.M.",
+    "title": "O si ti se alafia nipa eje agbelebu Re.",
+    "scripture": "Kol. 1:20.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Agbelebu ni ere mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibe ni a rubo fun mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibe l’a kan Oluwa mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibe l’Olugbala mi ku."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Kinio le fa okan Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati teri gba iya mi?"
+          },
+          {
+            "dynamic": null,
+            "text": "Aimohun na daju l’o se"
+          },
+          {
+            "dynamic": "p",
+            "text": "T’okan mi tutu be si O"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Aifohun na oju ti mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Niwaju Jesu mimo mi,"
+          },
+          {
+            "dynamic": "p",
+            "text": "T'O taje Re sile fun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tori o fe mi l’afeju."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

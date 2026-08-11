@@ -1,0 +1,277 @@
+{
+  "id": 673,
+  "type": "regular",
+  "english": {
+    "id": 673,
+    "language": "english",
+    "type": "regular",
+    "category": "DEPENDENCE ON GOD",
+    "meter": "6.4.6.4.&Ref",
+    "title": "I Need Thee every hour",
+    "scripture": "Ps 27:9",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Need Thee every hour,"
+          },
+          {
+            "dynamic": null,
+            "text": "Most gracious Lord;"
+          },
+          {
+            "dynamic": null,
+            "text": "No tender voice like Thine"
+          },
+          {
+            "dynamic": null,
+            "text": "Can peace afford.."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I need Thee every hour;"
+          },
+          {
+            "dynamic": null,
+            "text": "Stay you near by"
+          },
+          {
+            "dynamic": null,
+            "text": "Temptations lose their power"
+          },
+          {
+            "dynamic": null,
+            "text": "When Thou art nigh."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I need Thee every hour,"
+          },
+          {
+            "dynamic": null,
+            "text": "In joy or pain;"
+          },
+          {
+            "dynamic": null,
+            "text": "Come quickly and abide."
+          },
+          {
+            "dynamic": null,
+            "text": "Or life is vain."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I need Thee every hour;"
+          },
+          {
+            "dynamic": null,
+            "text": "Teach me Thy will,"
+          },
+          {
+            "dynamic": null,
+            "text": "And Thy rich promises"
+          },
+          {
+            "dynamic": null,
+            "text": "In me fulfil."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I need Thee every hour,"
+          },
+          {
+            "dynamic": null,
+            "text": "Most Holy One;"
+          },
+          {
+            "dynamic": null,
+            "text": "O make me Thine indeed,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou blessed Son."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I need Thee O I need Thee,"
+        },
+        {
+          "dynamic": null,
+          "text": "Every hour I need Thee;"
+        },
+        {
+          "dynamic": null,
+          "text": "O bless me now, my Saviour"
+        },
+        {
+          "dynamic": null,
+          "text": "I come to Thee."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 673,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IFE FUN OLORUN",
+    "meter": "6.4.6.4.",
+    "title": "Ma fi mi sile, beni ki o mase ko mi, Olorun igbala mi.",
+    "scripture": "OD. 27:9",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "M o nfe O n’gbagbogbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo Olore;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o s’ohun bi Tire"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o m’alafia wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo nfe O n’gbagbogbo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Duro ti mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Idanwo ko n’ipa"
+          },
+          {
+            "dynamic": null,
+            "text": "B’o wa n’tosi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo nfe O n'gbagbogbo"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ayo, n’ise,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yara wa ba mi gbe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Asan l’aye."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo nfe O n’gbagbogbo:"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko mi n’ife Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu ileri Re se,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si mi l’ara."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo nfe O n’gbagbogbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni Mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Se mi n’Tire toto"
+          },
+          {
+            "dynamic": null,
+            "text": "Omo ’bukun!"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Mo nfe O, A! mo nfe O."
+        },
+        {
+          "dynamic": null,
+          "text": "Ni wakati gbogbo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Bukun mi, Olugbala!"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo wa s’odo Re."
+        }
+      ]
+    }
+  }
+}

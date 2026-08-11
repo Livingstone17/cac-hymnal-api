@@ -1,0 +1,96 @@
+{
+  "id": 641,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IDAPO AWON MIMO",
+  "meter": "C.M.",
+  "title": "E ma ru eru omonikeji nyin, ki e si fi be mu ofin Kristi se.",
+  "scripture": "Gal. 6:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Alabukun ni fun ife"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ki o je k’a ya;"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi ara wa jina s’ara,"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan wa wa l’okan."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Da opo emi s’ori wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ona t’o la l’a nto;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa ti Jesu l’a si nrin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iyin Re l’a nfi han."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Awa ba ma rin l’ona RE,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ma si m’ohun kan;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ma fe ’hun kan bikose"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu t’a pa fun wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "K’a sun mo O girigiri"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati si ona Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ma r’ore gba lodo Re,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Ekun ore-ofe."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

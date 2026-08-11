@@ -1,0 +1,180 @@
+{
+  "id": 719,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "C.M.",
+  "title": "Ongbe Olorun ngbe okan mi.",
+  "scripture": "OD. 42:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Olorun mi ’Wo l’emi mi!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki imole oro t’o la;"
+        },
+        {
+          "dynamic": null,
+          "text": "F’agbara Re han l’okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki O si mu mi l’ara ya."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "Ongbe Re l’o ngbe okan mi"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ile aginju gbigbe yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ebi npa mi mo si daku,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "’Fe Re nikan lo le yo mi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "IWO nikan l’okan mi nfe,"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ile gbigbe yi, Olorun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo fe ni ore-ofe Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ju gbogbo oro aye lo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ife Re t’o sowon julo"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o kun okan at’ahon mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo, ayo alafia mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o je lati so iyin Re."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Gbogbo aye mi ni un o ma"
+        },
+        {
+          "dynamic": null,
+          "text": "F’orin ope ’bukun fun O;"
+        },
+        {
+          "dynamic": null,
+          "text": "Iyin t’o ye oruko Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni un o ma gbe s’oke si O."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oruko Re wa l’enu mi"
+        },
+        {
+          "dynamic": null,
+          "text": "At' ero mi, lor’ eni mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo n se asaro ise Re."
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu ’wariri l’oganjo."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo nri Owo Re n’nu ’se mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nje un o korin titobi Re Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "’WO t’O mu mi yo"
+        },
+        {
+          "dynamic": null,
+          "text": "Labe ojiji iye Re"
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Mo sun mo O timotimo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Agbara Re y’o si gba mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Low’aye at’ orun egbe"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbala Re ki tase lae."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

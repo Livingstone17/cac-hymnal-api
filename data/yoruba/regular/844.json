@@ -1,0 +1,180 @@
+{
+  "id": 844,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "8.7.8.7",
+  "title": "Awon eni irapada Oluwa yi o pada, Won o si wa Sioni ti awon ti orin.",
+  "scripture": "Isa 51:11",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ninu oru Ibanuje"
+        },
+        {
+          "dynamic": null,
+          "text": "L’awon egbe ero nrin;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Won nkorin ’reti at’ayo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won nlo sile Ileri."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Niwajuwa n’nu okunkun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni imole didan ntan;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ara ngba ara won lowo"
+        },
+        {
+          "dynamic": null,
+          "text": "Won nrin lo li aifoya"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Okan ni imole orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ntan s’ara eniyan Re."
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nle gbogbo eru jina,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ntan yi ona wa ka"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Okan ni iro ajo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan ni igbagbo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan l’Eni ta gbekele,"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan ni ireti wa"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Okan l’orin t’egberun nko"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi lati Okan kan wa."
+        },
+        {
+          "dynamic": null,
+          "text": "Okan n’ija, okan l'ewu"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan ni irin Orun"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Okan ni inu didun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ebute aini pe kun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibiti Baba wa orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’Oma joba titi lae"
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Nje ka ma nso, eyin ara"
+        },
+        {
+          "dynamic": null,
+          "text": "T’awa ti agbelebu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ejeka ru, ka si jiya"
+        },
+        {
+          "dynamic": null,
+          "text": "Tit’ao fl ri ’simi"
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ajinde nla fere de na,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Boji fere si sile;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo okun yo tuka"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo okun yo si tan."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

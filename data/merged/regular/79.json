@@ -1,0 +1,260 @@
+{
+  "id": 79,
+  "type": "regular",
+  "english": {
+    "id": 79,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE AND ADORATION",
+    "meter": null,
+    "title": "Praise my soul, the King of heaven",
+    "scripture": "Ps 103:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Praise my soul, the King of heaven;"
+          },
+          {
+            "dynamic": null,
+            "text": "To His feet thy tributes bring;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ransomed, healed, restored, forgiven,"
+          },
+          {
+            "dynamic": null,
+            "text": "Evermore His praises sing:"
+          },
+          {
+            "dynamic": null,
+            "text": "Praise Him, Praise Him"
+          },
+          {
+            "dynamic": null,
+            "text": "Praise the everlasting King!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Praise Him for His grace and favor"
+          },
+          {
+            "dynamic": null,
+            "text": "To our fathers in distress."
+          },
+          {
+            "dynamic": null,
+            "text": "Praise Him, still the same forever."
+          },
+          {
+            "dynamic": null,
+            "text": "Slow to chide and swift to bless:"
+          },
+          {
+            "dynamic": null,
+            "text": "Praise Him, Praise Him"
+          },
+          {
+            "dynamic": null,
+            "text": "Glorious in His faithfulness!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Father-like He tends and spares us."
+          },
+          {
+            "dynamic": null,
+            "text": "Well our feeble frame He knows;"
+          },
+          {
+            "dynamic": null,
+            "text": "In His hands He gently bears us,"
+          },
+          {
+            "dynamic": null,
+            "text": "Rescues us from all our foes:"
+          },
+          {
+            "dynamic": null,
+            "text": "Praise Him, Praise Him"
+          },
+          {
+            "dynamic": null,
+            "text": "Widely yet His mercy flows!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Angels in the height, adore Him,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ye behold Him face to face;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sun and moon, bow down before Him,"
+          },
+          {
+            "dynamic": null,
+            "text": "Dwellers all in time and space:"
+          },
+          {
+            "dynamic": null,
+            "text": "Praise Him, Praise Him"
+          },
+          {
+            "dynamic": null,
+            "text": "Praise with us the God of grace!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 79,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "8.7.8.7.4.7",
+    "title": "Fi ibukun fun Oluwa, Iwo okan mi.",
+    "scripture": "OD. 103:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Okan mi yin Oba orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu Ore wa sode Re,"
+          },
+          {
+            "dynamic": "mp",
+            "text": "‘Wo ta wosan, t’a dariji"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Tal’aba ha yin bi Re?"
+          },
+          {
+            "dynamic": null,
+            "text": "Yin Oluwa, Yin Oluwa"
+          },
+          {
+            "dynamic": "f",
+            "text": "Yin Oba Ainipekun"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Yin fun anu t’o fi han"
+          },
+          {
+            "dynamic": null,
+            "text": "F’awon Baba ‘nu ponju;"
+          },
+          {
+            "dynamic": null,
+            "text": "Yin l’Okan na ni titi"
+          },
+          {
+            "dynamic": null,
+            "text": "O lora lati binu"
+          },
+          {
+            "dynamic": "f",
+            "text": "Yin Oluwa, Yin Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ologo n’nu otito"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Bi Baba ni O ntoju wa"
+          },
+          {
+            "dynamic": null,
+            "text": "O si mo ailera wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jeje l’o ngbe wa lapa Re"
+          },
+          {
+            "dynamic": null,
+            "text": "O gba wa lowo ota,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yin Oluwa, Yin Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "Anu Re, yi aye ka"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "ff",
+            "text": "Angel, e jumo ba wa bo"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyin nri lojukoju"
+          },
+          {
+            "dynamic": null,
+            "text": "Orun, Osupa, e wole"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati gbogbo agbaye"
+          },
+          {
+            "dynamic": null,
+            "text": "E ba wa yin, E ba wa yin"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun Olotito."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

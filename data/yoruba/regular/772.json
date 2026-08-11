@@ -1,0 +1,138 @@
+{
+  "id": 772,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "S.M.",
+  "title": "Enikeni ti a ti pa Olorun bi ki i dese",
+  "scripture": "I Jn. 3:9",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ki nma batun d’ese"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti Olorun mi ko;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa, se atunda mi '"
+        },
+        {
+          "dynamic": null,
+          "text": "Si s’okan mi d’otun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Nigbana l’okan mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Yo korira egbin;"
+        },
+        {
+          "dynamic": null,
+          "text": "B’lfe Re ti ya si mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki o si d’ese mo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ofin Re mimo ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu jo li ko mi;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ofin Emi nipa iye"
+        },
+        {
+          "dynamic": null,
+          "text": "Jo ko si aye mi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Gbin sinsin sinu mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko ma le sipo lae;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ofin ’dande kuro n’n’ ese"
+        },
+        {
+          "dynamic": null,
+          "text": "Ofin pipe t’ife."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "K’iwa Re je temi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwa ailaba won;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo fa okan mi s’odo Re."
+        },
+        {
+          "dynamic": null,
+          "text": "Ni wakati gbogbo."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "’WO ni ’ye emi mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oludande aye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu ife Baba Re orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Se ninu aye mi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

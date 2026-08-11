@@ -1,0 +1,289 @@
+{
+  "id": 683,
+  "type": "regular",
+  "english": {
+    "id": 683,
+    "language": "english",
+    "type": "regular",
+    "category": "JOY & PRAISE",
+    "meter": "9.7.9.7.9.8.9.7. & Ref.",
+    "title": "I sing the love of God my Father",
+    "scripture": "Isa 61:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "I sing the love of “God my Father"
+          },
+          {
+            "dynamic": null,
+            "text": "Whose Spirit abides within"
+          },
+          {
+            "dynamic": null,
+            "text": "Who changes all my grief to gladness"
+          },
+          {
+            "dynamic": null,
+            "text": "And pardons me all my sin"
+          },
+          {
+            "dynamic": null,
+            "text": "Though clouds may lower, dark and dreary"
+          },
+          {
+            "dynamic": null,
+            "text": "Yet He has promised to be near"
+          },
+          {
+            "dynamic": null,
+            "text": "He gives me sunshine for my shadow"
+          },
+          {
+            "dynamic": null,
+            "text": "And \"beauty for ashes,” here."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I sing the love of Christ, my Saviour"
+          },
+          {
+            "dynamic": null,
+            "text": "Who suffered upon the tree"
+          },
+          {
+            "dynamic": null,
+            "text": "That, in the secret of His presence"
+          },
+          {
+            "dynamic": null,
+            "text": "My bondage might freedom be"
+          },
+          {
+            "dynamic": null,
+            "text": "He come “to bind the broken-hearted,”"
+          },
+          {
+            "dynamic": null,
+            "text": "He comes the fainting soul to cheer"
+          },
+          {
+            "dynamic": null,
+            "text": "He give me “oil of joy\" for mourning"
+          },
+          {
+            "dynamic": null,
+            "text": "And “beauty for ashes,\" here."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I sing the beauty of the Gospel"
+          },
+          {
+            "dynamic": null,
+            "text": "That scatters not thorns but flowers;"
+          },
+          {
+            "dynamic": null,
+            "text": "That bids me scatter smiles and sunbeams"
+          },
+          {
+            "dynamic": null,
+            "text": "Wherever are lonely hours"
+          },
+          {
+            "dynamic": null,
+            "text": "The “garment of His praise’’ it offers"
+          },
+          {
+            "dynamic": null,
+            "text": "For “heaviness of His spirit,” drear"
+          },
+          {
+            "dynamic": null,
+            "text": "It give me sunshine for my shadow,"
+          },
+          {
+            "dynamic": null,
+            "text": "And “beauty for ashes,” here."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "He gives me joy, in place of sorrow"
+        },
+        {
+          "dynamic": null,
+          "text": "He gives me love, that casts out fear;"
+        },
+        {
+          "dynamic": null,
+          "text": "He gives me sunshine for my shadow"
+        },
+        {
+          "dynamic": null,
+          "text": "And \"beauty for ashes,\" here."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 683,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ITUNU",
+    "meter": "9.7.9.7.9.8.9.7. & Ref",
+    "title": "Lati fi oso fun won nipo eru, ororo ayo nipo ofo, aso iyin nipo emi ibanuje.",
+    "scripture": "Isa. 61:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo nkorin ife Olorun mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti Emi Re ngbe’nu mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni t’O SO ekun mi dayo,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o dari ese mi ji,"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Bi ikuku tile su dede"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Y’o wa pelu mi ninu re,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ntan imole s’okukun mi"
+          },
+          {
+            "dynamic": null,
+            "text": "O si nm’eru mi fuye."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo nkorin ife Olugbala"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni t’o jiya fun mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibi ikoko niwaju Re"
+          },
+          {
+            "dynamic": null,
+            "text": "O ja gbogbo ide mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "O mu onirobinuje yo"
+          },
+          {
+            "dynamic": null,
+            "text": "O nfun alare ni ‘simi,"
+          },
+          {
+            "dynamic": null,
+            "text": "O si nso omije di erin,"
+          },
+          {
+            "dynamic": null,
+            "text": "O nmu eru mi fuye."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo nkorin ayo t’ihinrere"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun onirobinuje,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ihinrere ayo at’erin"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibikibi ti mba lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti mbo aso ofo l’ara wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nmu wa ko orin iyin,"
+          },
+          {
+            "dynamic": "f",
+            "text": "O tan imole s’okunkun mi"
+          },
+          {
+            "dynamic": null,
+            "text": "O si nm’eru mi fuye."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O nso ibanuje mi d’ayo"
+        },
+        {
+          "dynamic": null,
+          "text": "O nfun mi n’ife ti ki sa,"
+        },
+        {
+          "dynamic": "f",
+          "text": "O ntan imole s’okunkun mi"
+        },
+        {
+          "dynamic": null,
+          "text": "O si nm’eru mi fuye."
+        }
+      ]
+    }
+  }
+}

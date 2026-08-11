@@ -1,0 +1,115 @@
+{
+  "id": 263,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AYO ATI ISIN",
+  "meter": "9.1.9.1. & Ref.",
+  "title": "Enyin si nyo ayo ti a ko lefi enu SO ti o si kunfun ogo.",
+  "scripture": "I Pet. 1:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "M o ti de ile ore-ofe"
+        },
+        {
+          "dynamic": null,
+          "text": "O to fun gbogb’ aini mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbati mo joko l’ese Re."
+        },
+        {
+          "dynamic": null,
+          "text": "O si so mi d’ominira."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "‘Mo ti de ile igbadun nla,"
+        },
+        {
+          "dynamic": null,
+          "text": "Alafia mbe ninu mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibukun ti o kun wosile,"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Mo bo l’owo ese mi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Mo ti ni ireti t’o daju,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ore-ofe Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Olugbala mi mbe pelu mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "O nrerin si omo Re"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Mo l’ayo ti enu ko le so,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo ayo na npo si"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi kanga om’iye ninu mi ’"
+        },
+        {
+          "dynamic": null,
+          "text": "Jojumo l’o nru soke."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Ayo nla ni, ayo ti Jesu nfifun ni,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ayo ti enu ko le so,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ayo nla ni, ayo ti o kun fun ogo,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ayo ti a ko le royin tan."
+      }
+    ]
+  }
+}

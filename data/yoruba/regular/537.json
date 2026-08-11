@@ -1,0 +1,159 @@
+{
+  "id": 537,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "6.5.6.5.",
+  "title": "Kojuja si ese, on a si sa kuro lodo nyin",
+  "scripture": "Jak. 4:7",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mase huwa ese"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma soro ‘binu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Omo Jesu l’e se"
+        },
+        {
+          "dynamic": null,
+          "text": "Omo Oluwa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Krist’ je Oninure,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ Eni Mimo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Be l’awon omo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ye k’o je mimo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Emi ibi kan wa"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o nso irin re;"
+        },
+        {
+          "dynamic": null,
+          "text": "O si nfe dan o wo"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati se ibi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "E ma se gbo tire,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’o ti le soro"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati ba esu ja"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati se rere."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Eyin ti se ‘leri"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni omo owo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati k’esu sile"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati ona re."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Om’ ogun Krist’ niyin,"
+        },
+        {
+          "dynamic": null,
+          "text": "E ki lati ba"
+        },
+        {
+          "dynamic": null,
+          "text": "Ese inu yin ja,"
+        },
+        {
+          "dynamic": null,
+          "text": "E ma se rere."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jesu l’Oluwa yin,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "O se Eni re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki eyin omo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ma se rere."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

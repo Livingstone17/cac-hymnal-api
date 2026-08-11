@@ -1,0 +1,112 @@
+{
+  "id": 827,
+  "type": "regular",
+  "english": {
+    "id": 827,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": "C.M.",
+    "title": "Ah Lord with trembling I confess",
+    "scripture": "1 Cor 10:12",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ah Lord with trembling I confess"
+          },
+          {
+            "dynamic": null,
+            "text": "A gracious soul may fall from grace"
+          },
+          {
+            "dynamic": null,
+            "text": "The salt may loose its seasoning power"
+          },
+          {
+            "dynamic": null,
+            "text": "And never, never find it more."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lest that my fearful case should be"
+          },
+          {
+            "dynamic": null,
+            "text": "Each moment knit my soul to Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "And lead me to the mount above"
+          },
+          {
+            "dynamic": null,
+            "text": "Through them low vale of humble love."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 827,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "L.M.",
+    "title": "Nitorina enikeni ti o ba rope on duro ki o kiyesara ki o ma ba subu.",
+    "scripture": "IKor. 10:12",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Oluwa, mo f’eru jewo"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe, eni rere le subu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iyo le so adun re nu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko ma si ri mo titi lae."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ki oran mi mase ri be"
+          },
+          {
+            "dynamic": null,
+            "text": "So okan mi po mo ’ra-Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "To mi sori oke lohun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Koja l’afonifoji ’fe."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

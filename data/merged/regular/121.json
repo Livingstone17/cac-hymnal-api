@@ -1,0 +1,338 @@
+{
+  "id": 121,
+  "type": "regular",
+  "english": {
+    "id": 121,
+    "language": "english",
+    "type": "regular",
+    "category": "SECOND COMING",
+    "meter": "D.S.M.&Ref.",
+    "title": "The Church has waited long",
+    "scripture": "Rev. 22:20",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Church has waited long"
+          },
+          {
+            "dynamic": null,
+            "text": "Her absent Lord to see;"
+          },
+          {
+            "dynamic": null,
+            "text": "And still in loneliness she waits,"
+          },
+          {
+            "dynamic": null,
+            "text": "A friendless stranger she."
+          },
+          {
+            "dynamic": null,
+            "text": "Age after age has gone,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sun after sun has set,"
+          },
+          {
+            "dynamic": null,
+            "text": "And still, of her dear Lord bereft,"
+          },
+          {
+            "dynamic": null,
+            "text": "She weeps, a mourner yet."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Saint after saint on earth"
+          },
+          {
+            "dynamic": null,
+            "text": "Has lived, and loved, and died;"
+          },
+          {
+            "dynamic": null,
+            "text": "And as they left us one by one,"
+          },
+          {
+            "dynamic": null,
+            "text": "We laid them side by side."
+          },
+          {
+            "dynamic": null,
+            "text": "We laid them down to sleep"
+          },
+          {
+            "dynamic": null,
+            "text": "But not in hope forlorn-"
+          },
+          {
+            "dynamic": null,
+            "text": "We laid them but to slumber there"
+          },
+          {
+            "dynamic": null,
+            "text": "Till the last glorious morn."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The serpent's brood increase,"
+          },
+          {
+            "dynamic": null,
+            "text": "The pow’rs of hell grow bold,"
+          },
+          {
+            "dynamic": null,
+            "text": "The conflict thickens, faith is low,"
+          },
+          {
+            "dynamic": null,
+            "text": "And love is waxing cold."
+          },
+          {
+            "dynamic": null,
+            "text": "How long, 0 Lord our God,"
+          },
+          {
+            "dynamic": null,
+            "text": "Holy and true, and good,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wilt Thou not judge Thy suff’ring Church,"
+          },
+          {
+            "dynamic": null,
+            "text": "Her sighs, her tears, and blood?"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We long to hear Thy voice,"
+          },
+          {
+            "dynamic": null,
+            "text": "To see Thee Face to Face,"
+          },
+          {
+            "dynamic": null,
+            "text": "To share Thy crown and glory then"
+          },
+          {
+            "dynamic": null,
+            "text": "As now we share Thy grace,"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, Lord, and wipe away"
+          },
+          {
+            "dynamic": null,
+            "text": "The curse, the sin, the stain,"
+          },
+          {
+            "dynamic": null,
+            "text": "And make this blighted world of ours"
+          },
+          {
+            "dynamic": null,
+            "text": "Thine own fair world again."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Come then, Lord Jesus, come!"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 121,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "D.S.M. & Ref",
+    "title": "Nitoto Emi mbo kankan.",
+    "scripture": "Amin Ifi. 22:20.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ijo ti nduro pe"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati ri Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "O si wa bakan na sibe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko s’alabaro fun!"
+          },
+          {
+            "dynamic": null,
+            "text": "Odun nyi lu Odun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ojo ngori ojo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sibe lairi Oluwa re,"
+          },
+          {
+            "dynamic": null,
+            "text": "O wa ninu ofo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Awon mimo l’aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Opo won l’oti ku;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Bi won si ti nlo l’okankan"
+          },
+          {
+            "dynamic": null,
+            "text": "L’a te won gbe ’ra won;"
+          },
+          {
+            "dynamic": "pp",
+            "text": "A te won lati sun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki se l’ainireti;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "A te won lati r’eju ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ile ogo to mo,"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Awon ota npo si,"
+          },
+          {
+            "dynamic": null,
+            "text": "Agbara esu nga;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogun ngbona, igbagbo nku,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife si di tutu"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Y’o ti pe to! Baba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oloto, Olore!"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo ki y’okoya omije"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ eje Ijo Re,"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "A nfe gbo ohun Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "A nfe foju kan 0."
+          },
+          {
+            "dynamic": null,
+            "text": "K’a le gba ade at’ogo"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ati ngba ore Re;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Jo, wa m’ese kuro,!"
+          },
+          {
+            "dynamic": null,
+            "text": "At’egun at’eri,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o si so aye osi yi"
+          },
+          {
+            "dynamic": null,
+            "text": "D’aye rere Tire"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ma bo, Jesu, ma bo."
+        }
+      ]
+    }
+  }
+}

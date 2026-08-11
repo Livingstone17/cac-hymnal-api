@@ -1,0 +1,217 @@
+{
+  "id": 72,
+  "type": "regular",
+  "english": {
+    "id": 72,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE AND ADORATION",
+    "meter": null,
+    "title": "Before Jehovah’s awful throne",
+    "scripture": "Ps. 100:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Before Jehovah’s awful throne,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ye nations, bow with sacred joy;"
+          },
+          {
+            "dynamic": null,
+            "text": "Know that the Lord is God alone;"
+          },
+          {
+            "dynamic": null,
+            "text": "He can create, and He destroy,"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "His sovereign power, without our aid,"
+          },
+          {
+            "dynamic": null,
+            "text": "Made us of clay, and formed us men;"
+          },
+          {
+            "dynamic": null,
+            "text": "And when like wandering sheep we strayed,"
+          },
+          {
+            "dynamic": null,
+            "text": "He brought us to His fold again,"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We are His people, we His care,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our souls, and all our mortal frame;"
+          },
+          {
+            "dynamic": null,
+            "text": "What lasting honors shall we rear,"
+          },
+          {
+            "dynamic": null,
+            "text": "Almighty Maker, to Thy Name,"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We’ll crowd Thy gates with thankful songs,"
+          },
+          {
+            "dynamic": null,
+            "text": "High as the heavens our voices raise;"
+          },
+          {
+            "dynamic": null,
+            "text": "And earth, with her ten thousand tongues,"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall fill Thy courts with sounding praise,"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Wide as the world is Thy command,"
+          },
+          {
+            "dynamic": null,
+            "text": "Vast as eternity Thy love;"
+          },
+          {
+            "dynamic": null,
+            "text": "Firm as a rock Thy truth must stand,"
+          },
+          {
+            "dynamic": null,
+            "text": "When rolling years shall cease to move,"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 72,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "L.M",
+    "title": "E ho iho ayo si Oluwa, eniyan ile gbogbo.",
+    "scripture": "OD 100:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Niwaju ite Jehofa,"
+          },
+          {
+            "dynamic": null,
+            "text": "E f’ayo sin, Orin’ede"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo p’Oluwa, on nikan ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "O le da, O si le parun"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ipa Re, laisi ranwo wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’amo da wa ni eniyan;"
+          },
+          {
+            "dynamic": "P",
+            "text": "Nigba t’a sako b’aguntan"
+          },
+          {
+            "dynamic": "Cr",
+            "text": "O tun a mu si agbo Re,"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "A o f’orin Sunmo ‘le Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lohun giga l’ao korin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ile, ‘legbarun ahon re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o fiyin kun agbala Re"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ase Re gboro k’agbaye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife Re po b’ayeraye;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oto Re y’o duro laelae"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbat’odun o dekun ‘yipo"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

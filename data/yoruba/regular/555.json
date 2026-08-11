@@ -1,0 +1,90 @@
+{
+  "id": 555,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "10.10.",
+  "title": "Nigbana li eni-buburu ni wa, a si mu eyi ti a fun si aiya re kuro.",
+  "scripture": "Mat. 13:19",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu Oba, a pari eko wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma jeki Esu sa je l’okan wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Jesu Oba, a s’ope l’owo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O ti fun wa li onje Orun je."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesu Oba, ko s’eko bi Tire."
+        },
+        {
+          "dynamic": null,
+          "text": "Ihin Re dun pupo li eti wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesu Oba, IWO li ao ma wo,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ti ko wa be ninu Oro Re."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Jesu Oba, n’ijade wa lo yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "A be O k’O dabobo gbogbo wa."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesu Oba, ninu gbogb’ ose yi,"
+        },
+        {
+          "dynamic": "p",
+          "text": "SO wa, si mu wa ri ose ti mbo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

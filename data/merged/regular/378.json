@@ -1,0 +1,700 @@
+{
+  "id": 378,
+  "type": "regular",
+  "english": {
+    "id": 378,
+    "language": "english",
+    "type": "regular",
+    "category": "THE HOLY SPIRIT",
+    "meter": "7.7.7.6.",
+    "title": "Spirit blest who art adored",
+    "scripture": "Hos. 14:5",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Spirit blest who art adored"
+          },
+          {
+            "dynamic": null,
+            "text": "With the Father and the Word,"
+          },
+          {
+            "dynamic": null,
+            "text": "One eternal God and Lord:"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear us, Holy Spirit."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Holy Spirit, heavenly Dove,"
+          },
+          {
+            "dynamic": null,
+            "text": "Dew descending from above,"
+          },
+          {
+            "dynamic": null,
+            "text": "Breath of life, and fire of love:"
+          },
+          {
+            "dynamic": "p",
+            "text": "Hear us, Holy Spirit."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Source of strength and knowledge clear,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wisdom, godliness sincere,"
+          },
+          {
+            "dynamic": null,
+            "text": "Understanding, counsel, fear;"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear us, Holy Spirit."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Source of meekness, love, and peace,"
+          },
+          {
+            "dynamic": null,
+            "text": "Patience, pureness, faith’s increase,"
+          },
+          {
+            "dynamic": null,
+            "text": "Hope and joy that cannot cease;"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear us, Holy Spirit."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Spirit guiding us aright,"
+          },
+          {
+            "dynamic": null,
+            "text": "Spirit making darkness light,"
+          },
+          {
+            "dynamic": null,
+            "text": "Spirit of resistless might:"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear us, Holy Spirit."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou by whom the Virgin bore"
+          },
+          {
+            "dynamic": null,
+            "text": "Him, whom heaven and earth adore,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sent our nature to restore;"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear us, Holy Spirit."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou, whom Jesus from His throne"
+          },
+          {
+            "dynamic": null,
+            "text": "Gave to cheer and help His own,"
+          },
+          {
+            "dynamic": null,
+            "text": "That they might not be alone;"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear us, Holy Spirit."
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou whose grace the church doth fill,"
+          },
+          {
+            "dynamic": null,
+            "text": "Showing her God's perfect will,"
+          },
+          {
+            "dynamic": null,
+            "text": "Making Jesus present still;"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear us, Holy Spirit."
+          }
+        ]
+      },
+      {
+        "no": 9,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou by whom our souls are fed"
+          },
+          {
+            "dynamic": null,
+            "text": "With the true and living bread,"
+          },
+          {
+            "dynamic": null,
+            "text": "Even Him who for us bled:"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear us, Holy Spirit."
+          }
+        ]
+      },
+      {
+        "no": 10,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All Thy seven-fold gifts bestow,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gifts of wisdom God to know,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gifts of strength to meet the foe;"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear us, Holy Spirit."
+          }
+        ]
+      },
+      {
+        "no": 11,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All our evil passions kill,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bend aright our stubborn will,"
+          },
+          {
+            "dynamic": null,
+            "text": "Though we grieve Thee, patient still;"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear us, Holy Spirit."
+          }
+        ]
+      },
+      {
+        "no": 12,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come to raise us when we fall,"
+          },
+          {
+            "dynamic": null,
+            "text": "And when snares our souls enthral,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lead us back with gentle call;"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear us, Holy Spirit."
+          }
+        ]
+      },
+      {
+        "no": 13,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, to strengthen all the weak,"
+          },
+          {
+            "dynamic": null,
+            "text": "Give Thy courage to the meek,"
+          },
+          {
+            "dynamic": null,
+            "text": "Teach our faltering tongues to speak;"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear us, Holy Spirit."
+          }
+        ]
+      },
+      {
+        "no": 14,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come to aid the souls who yearn"
+          },
+          {
+            "dynamic": null,
+            "text": "More of truth divine to learn,"
+          },
+          {
+            "dynamic": null,
+            "text": "And with deeper love to burn;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Hear us, Holy Spirit."
+          }
+        ]
+      },
+      {
+        "no": 15,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Keep us in the narrow way,"
+          },
+          {
+            "dynamic": null,
+            "text": "Warn us when we go astray,"
+          },
+          {
+            "dynamic": null,
+            "text": "Plead within us when we pray;"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear us, Holy Spirit."
+          }
+        ]
+      },
+      {
+        "no": 16,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Holy, loving, as Thou art,"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, and live within our heart;"
+          },
+          {
+            "dynamic": null,
+            "text": "Never more from us depart;"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear us, Holy Spirit."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 378,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "EMI MIMO",
+    "meter": "7.7.7.6.",
+    "title": "Emi o dabi iri si Israeli.",
+    "scripture": "Hos. 14 : 5",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Emi ’bukun ti a nsin"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu Baba at’oro,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun ayeraye;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Gbo wa, Emi mimo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Iwo Adaba orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Iri ti nse lat’ oke;"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi ’ye at’ina ’fe,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Gbo wa, Emi mimo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Isun, ipa at’imo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogbon at’iwa-mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oye, imoran, eru;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Gbo wa, Femi mimo"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Isun ife alafia,"
+          },
+          {
+            "dynamic": null,
+            "text": "Suru ’bisi igbagbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Reti ayo ti ki tan,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Gbo wa, Emi mimo"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Emi afona han ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi ti nmu ’mole wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi agbara gbogbo"
+          },
+          {
+            "dynamic": "p",
+            "text": "Gbo wa, Emi mimo."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "’Wo t’O mu Wundia bi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni t’orun, t’aye mbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ta ran lati tun wa bi,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Gbo wa, Emi Mimo."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "'WO ti Jesu t’oke ran"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa tu eniyan Re ninu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nwon ma ba nikan wa,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Gbo wa, Emi mimo."
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "’Wo t’On fore kun Ijo,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’O nfi ife Baba han,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’O nmu ko ma ri Jesu,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Gbo wa, Emi mimo."
+          }
+        ]
+      },
+      {
+        "no": 9,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "IWO ti n f’onje iye"
+          },
+          {
+            "dynamic": null,
+            "text": "At’otito na bo wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ani, On to ku fun wa"
+          },
+          {
+            "dynamic": "p",
+            "text": "Gbo wa, Emi mimo"
+          }
+        ]
+      },
+      {
+        "no": 10,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "F’ebun meje Re fun ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogbon lati m’Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ipa lati ko ota,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Gbo wa, Emi mimo"
+          }
+        ]
+      },
+      {
+        "no": 11,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Pa ese run l’okan wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "TO ife wa si ona,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ba ba nse O mu suru;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Gbo wa, Emi mimo."
+          }
+        ]
+      },
+      {
+        "no": 12,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Gbe wa dide, ba subu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati nigba idanwo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sa pe wa pada pele"
+          },
+          {
+            "dynamic": "p",
+            "text": "Gbo wa, Emi mimo"
+          }
+        ]
+      },
+      {
+        "no": 13,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Wa k’O mu ailera le,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’igboya fun alare,"
+          },
+          {
+            "dynamic": null,
+            "text": "KO wa l’oro ta o so;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Gbo wa, Emi mimo."
+          }
+        ]
+      },
+      {
+        "no": 14,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Wa ran Okan wa lowo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati mo otito Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ’fe wa le ma gbona,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Gbo wa, Emi mimo."
+          }
+        ]
+      },
+      {
+        "no": 15,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Pa wa mo l’ona toro,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ba wa wi ’gba ba nsako"
+          },
+          {
+            "dynamic": null,
+            "text": "Ba wa bebe l’adura,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Gbo wa, Emi mimo."
+          }
+        ]
+      },
+      {
+        "no": 16,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Emi Mimo, Olufe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa gbe inu Okan wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma fi wa sile titi,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Gbo wa, Emi mimo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "id": 892,
+  "type": "regular",
+  "english": {
+    "id": 892,
+    "language": "english",
+    "type": "regular",
+    "category": "DEDICATION OF A CHURCH",
+    "meter": "8.7.8.7.8.7.",
+    "title": "Christ is made the sure foundation",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Christ is made the sure foundation,"
+          },
+          {
+            "dynamic": null,
+            "text": "Christ the head and corner-stone,"
+          },
+          {
+            "dynamic": null,
+            "text": "Chosen of the Lord, and precious,"
+          },
+          {
+            "dynamic": null,
+            "text": "Blinding all the Church in one,"
+          },
+          {
+            "dynamic": null,
+            "text": "Holy Zion’s help for ever,"
+          },
+          {
+            "dynamic": null,
+            "text": "And her confidence alone."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "To this Temple, where we call Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, O Lord of hosts, today;"
+          },
+          {
+            "dynamic": null,
+            "text": "With Thy wonted loving-kindness"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear Thy people as they pray;"
+          },
+          {
+            "dynamic": null,
+            "text": "And thy fullest benediction"
+          },
+          {
+            "dynamic": null,
+            "text": "Shed within its walls alway."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mere vouchsafe to all thy servants"
+          },
+          {
+            "dynamic": null,
+            "text": "What they ask of thee to gain;"
+          },
+          {
+            "dynamic": null,
+            "text": "What they gain from thee forever"
+          },
+          {
+            "dynamic": null,
+            "text": "With the blessed to retain,"
+          },
+          {
+            "dynamic": null,
+            "text": "And hereafter in thy glory"
+          },
+          {
+            "dynamic": null,
+            "text": "Evermore with thee to reign."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Praise and honour to the Father,"
+          },
+          {
+            "dynamic": null,
+            "text": "Praise and honour to the Son,"
+          },
+          {
+            "dynamic": null,
+            "text": "Praise and honour to the Spirit,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ever three and ever one;"
+          },
+          {
+            "dynamic": null,
+            "text": "One in might and one in glory,"
+          },
+          {
+            "dynamic": null,
+            "text": "While unending ages run."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 892,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IYASIMIMO ILE OLORUN",
+    "meter": "8.7.8.7.8.7.",
+    "title": "Ki oju Re le si si ile yi li osan ati li oru.",
+    "scripture": "I A. Oba 8:29",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Kristi n’ipile t’o daju."
+          },
+          {
+            "dynamic": null,
+            "text": "Krist’ l’Ori at’lgunle"
+          },
+          {
+            "dynamic": null,
+            "text": "Asayan at’Iyebiye,"
+          },
+          {
+            "dynamic": null,
+            "text": "O so gbogbo Ijo lu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Iranwo Sioni Mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Igbekele Re titi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Si tempili yi l’an pe O,"
+          },
+          {
+            "dynamic": null,
+            "text": "JO, wa loni, Oluwa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni opo inu rere Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbo ebe eniyan Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma da ekun ibukun Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Sinu ile yi titi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fun awon omo Re l’ebun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti won ba toro nihin"
+          },
+          {
+            "dynamic": null,
+            "text": "Ore ti won ba si ri gba"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko ma je ti won titi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nikeyin, ninu ogo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki won ma ba O joba."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "ff",
+            "text": "Ogo at’ola fun Baba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo at’ola f’Omo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo at’ola fun Emi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Metalokan titi lae."
+          },
+          {
+            "dynamic": null,
+            "text": "At’ayeraye, Okanna."
+          },
+          {
+            "dynamic": null,
+            "text": "Bakanna titi aye"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

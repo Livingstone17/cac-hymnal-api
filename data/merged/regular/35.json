@@ -1,0 +1,154 @@
+{
+  "id": 35,
+  "type": "regular",
+  "english": {
+    "id": 35,
+    "language": "english",
+    "type": "regular",
+    "category": "EVENING HYMNS",
+    "meter": null,
+    "title": "We lift up our eyes to Thee",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We lift up our eyes to Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "And our hands and all or hearts,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lord accept the pray’r we make,"
+          },
+          {
+            "dynamic": null,
+            "text": "Though unworthy, weak and faint"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord grant that we may know Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Mau we all know Thy great name"
+          },
+          {
+            "dynamic": null,
+            "text": "Help us here to do Thy will,"
+          },
+          {
+            "dynamic": null,
+            "text": "As is done up there in heav’n"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When we sleep, at dead of night,"
+          },
+          {
+            "dynamic": null,
+            "text": "Guard us, keep and stand by us,"
+          },
+          {
+            "dynamic": null,
+            "text": "When breaks forth morning light,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let us wake, and praise Thy name."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 35,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN ALE",
+    "meter": "7.7.7.7",
+    "title": "Iwo ti ngbo adura, si odo re ni gbogbo eniyan mbo.",
+    "scripture": "OD 65:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Agboju s’oke si O,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’owo ati okan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Tewogba adura wa,"
+          },
+          {
+            "dynamic": "P",
+            "text": "B’o tile se ailera."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oluwa je k’a mo O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je k’a mo oruko Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Je k’awa se ife Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi won ti nse li orun"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Nigbati a sun l’oru"
+          },
+          {
+            "dynamic": null,
+            "text": "So wa k’o duro ti wa;"
+          },
+          {
+            "dynamic": "F",
+            "text": "Nigbati ile si mo,"
+          },
+          {
+            "dynamic": "Ff",
+            "text": "K’a ji, k’a fi ‘yin fun O."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

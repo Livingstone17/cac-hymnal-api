@@ -1,0 +1,123 @@
+{
+  "id": 66,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "12.10.12.10. D",
+  "title": "E fi iyin fun Oluwa.",
+  "scripture": "OD. 106:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Fi iyin fun Jesu, Olurapada wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki aye k’okiki ife Re nla,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi iyin fun! Eyin Angeli o’logo,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ola at’ogo fun oruko Re"
+        },
+        {
+          "dynamic": "Mf",
+          "text": "B’Olus’agutan, Jesu y’o to Omo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’apa Re l’o ngbe won le l’ojojo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyin eniyan mimo ti ngb’oke Sion;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Fi iyin fun pelu orin ayo"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Fi iyin fun, Jesu Olurapda wa,"
+        },
+        {
+          "dynamic": "Mp",
+          "text": "Fun wa, O t’eje Re sile, O ku,"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "On ni apata, ati reti’gbala wa,"
+        },
+        {
+          "dynamic": "F",
+          "text": "Yin Jesu ti a kan m’agbalebu;"
+        },
+        {
+          "dynamic": "Mf",
+          "text": "Olugbala t’O f’ara da irora nla,"
+        },
+        {
+          "dynamic": "Di",
+          "text": "Ti a fi ade egun de l’ori,"
+        },
+        {
+          "dynamic": "P",
+          "text": "Eniti a pa nitori awa eda"
+        },
+        {
+          "dynamic": "Mf",
+          "text": "Oba ogo njoba titi laelae"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Fi iyin fun, Jesu Olurapada wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ariwo iyin gba orun kan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu Oluwa njoba lae ati laelae,"
+        },
+        {
+          "dynamic": null,
+          "text": "Se l’Oba gbogb’ eyin alagbara;"
+        },
+        {
+          "dynamic": null,
+          "text": "A segun iku: fi ayo royin na ka,"
+        },
+        {
+          "dynamic": "Mp",
+          "text": "Isegun re ha da, isa oku?"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "Jesu ye ko tun si wahala fun wa mo"
+        },
+        {
+          "dynamic": "F",
+          "text": "T’ori O l’agbara lati gbala"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

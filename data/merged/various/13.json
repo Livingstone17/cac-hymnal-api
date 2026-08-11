@@ -1,0 +1,243 @@
+{
+  "id": 13,
+  "type": "various",
+  "english": {
+    "id": 13,
+    "language": "english",
+    "type": "various",
+    "category": "VARIOUS",
+    "meter": null,
+    "title": "God give us Christian homes",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "God give us Christian homes"
+          },
+          {
+            "dynamic": null,
+            "text": "Homes where the Bible is loved and taught"
+          },
+          {
+            "dynamic": null,
+            "text": "Homes where the master's will is sought"
+          },
+          {
+            "dynamic": null,
+            "text": "Homes crowned with beauty Thy love hath wrought"
+          },
+          {
+            "dynamic": null,
+            "text": "God give us Chrstian homes"
+          },
+          {
+            "dynamic": null,
+            "text": "God give us Christian homes"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "God give us Christian homes"
+          },
+          {
+            "dynamic": null,
+            "text": "Homes where the father is true and strong"
+          },
+          {
+            "dynamic": null,
+            "text": "Homes that are free from the blight of wrong"
+          },
+          {
+            "dynamic": null,
+            "text": "Homes that are joyous with love and song"
+          },
+          {
+            "dynamic": null,
+            "text": "God give us Christian homes"
+          },
+          {
+            "dynamic": null,
+            "text": "God give us Christian homes"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "God give us Chrstians homes"
+          },
+          {
+            "dynamic": null,
+            "text": "Homes where the mother in queenly quest"
+          },
+          {
+            "dynamic": null,
+            "text": "Strives to show others thy way is best"
+          },
+          {
+            "dynamic": null,
+            "text": "Homes where the Lord is an honoured guest"
+          },
+          {
+            "dynamic": null,
+            "text": "God give us Christian homes"
+          },
+          {
+            "dynamic": null,
+            "text": "God give us Christian homes"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "God give us Christian homes"
+          },
+          {
+            "dynamic": null,
+            "text": "Homes where the children are led to know"
+          },
+          {
+            "dynamic": null,
+            "text": "Christ in His beauty who loves them so"
+          },
+          {
+            "dynamic": null,
+            "text": "Homes where the alter fire burn and glow"
+          },
+          {
+            "dynamic": null,
+            "text": "God give us Christian homes"
+          },
+          {
+            "dynamic": null,
+            "text": "God give us Christian homes."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 13,
+    "language": "yoruba",
+    "type": "various",
+    "category": "ORIN ÌYÌN",
+    "meter": null,
+    "title": "Fún wa ní 'lé Kristíánì",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fún wa ní 'lé Kristíánì"
+          },
+          {
+            "dynamic": null,
+            "text": "Ilé tí a nkẹ́kọ̀ọ́ Bíbélì"
+          },
+          {
+            "dynamic": null,
+            "text": "Ilé tí a nlépá 'fẹ́ Baba"
+          },
+          {
+            "dynamic": null,
+            "text": "Láti 'fẹ́ Rẹ f'ẹwà dé l'ádé."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fún wa ní 'lé Kristíánì"
+          },
+          {
+            "dynamic": null,
+            "text": "Níbití bálé jẹ́ olóòótọ́"
+          },
+          {
+            "dynamic": null,
+            "text": "Ilé tó bọ́ lọ́wọ́ aṣìṣe"
+          },
+          {
+            "dynamic": null,
+            "text": "Ilé tí nyọ̀ fún 'fẹ́ àt' orin."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fún wa ní 'lé Kristíánì"
+          },
+          {
+            "dynamic": null,
+            "text": "Níbit' ìyá nílé b'ayaba"
+          },
+          {
+            "dynamic": null,
+            "text": "Nfihàn p'ọ̀nà Rẹ ló dára jù"
+          },
+          {
+            "dynamic": null,
+            "text": "Ilé t'a gb'Olùgbàlà l'áyé."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fún wa ní 'lé Kristíánì"
+          },
+          {
+            "dynamic": null,
+            "text": "Níbití a ntọ́ àwọn 'mọdé"
+          },
+          {
+            "dynamic": null,
+            "text": "Láti mọ Kristi tó fẹ́ràn wọ́n"
+          },
+          {
+            "dynamic": null,
+            "text": "Ilé tí a ntànná àdúrà."
+          },
+          {
+            "dynamic": null,
+            "text": "Àmín."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ọlọ́run Baba wá"
+        },
+        {
+          "dynamic": null,
+          "text": "Fún wá n'ílé Kristíánì."
+        }
+      ]
+    }
+  }
+}

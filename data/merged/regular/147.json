@@ -1,0 +1,238 @@
+{
+  "id": 147,
+  "type": "regular",
+  "english": {
+    "id": 147,
+    "language": "english",
+    "type": "regular",
+    "category": "CHRISTMAS",
+    "meter": "C.M.",
+    "title": "Jesus the most high in heaven",
+    "scripture": "I Sam. 7:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus the most high in heaven"
+          },
+          {
+            "dynamic": null,
+            "text": "Made the world with His might"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou who left Thy great majesty"
+          },
+          {
+            "dynamic": null,
+            "text": "That the world might be saved."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "With humble He came to the world"
+          },
+          {
+            "dynamic": null,
+            "text": "In the likeness of men"
+          },
+          {
+            "dynamic": null,
+            "text": "That all souls in humility"
+          },
+          {
+            "dynamic": null,
+            "text": "May thro’ the Lord be sav’d."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Angels marveli’d at His sight"
+          },
+          {
+            "dynamic": null,
+            "text": "At great love He bestowed"
+          },
+          {
+            "dynamic": null,
+            "text": "We have the privilege of life"
+          },
+          {
+            "dynamic": null,
+            "text": "Which the angels have not."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Therefore rejoice thy time has come"
+          },
+          {
+            "dynamic": null,
+            "text": "And shout, O ye for joy"
+          },
+          {
+            "dynamic": null,
+            "text": "Deliverance cometh for sinner"
+          },
+          {
+            "dynamic": null,
+            "text": "Through Jesus Christ our Lord."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let Thy return on earth 0 Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "To us at second time"
+          },
+          {
+            "dynamic": null,
+            "text": "That waiting for Thee all our days"
+          },
+          {
+            "dynamic": null,
+            "text": "In joy, may we be found."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 147,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IBI KRISTI",
+    "meter": "C.M.",
+    "title": "E pese Okan nyin sile-",
+    "scripture": "I Sam. 7:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Jesu t’o ga julo l’orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ipa Re l’o d’aye;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo f’ogo nlanla Re sile,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati gba aye la."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O w’aye ninu irele"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Ni ara osi wa;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Nitori k’okan t’o rele"
+          },
+          {
+            "dynamic": null,
+            "text": "Le t’ipase Re la."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Wiwa Re ya angel’ l’enu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife t’o tobi ni;"
+          },
+          {
+            "dynamic": null,
+            "text": "Eniyan Lanfani iye"
+          },
+          {
+            "dynamic": null,
+            "text": "Angeli se, ko ni."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Nje araye yo; sa yin de,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "E ho iho ayo:"
+          },
+          {
+            "dynamic": null,
+            "text": "Igbala mbo fun elese;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu, Olorun ni."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oluwa, je ki bibo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigba erinkeji,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ohun ti nduro de,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o le ba wa l’ayo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": 500,
+  "type": "regular",
+  "english": {
+    "id": 500,
+    "language": "english",
+    "type": "regular",
+    "category": "THE LORD'S SUPPER",
+    "meter": "C.M.",
+    "title": "Be known to us in breaking bread",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Be known to us in breaking bread,"
+          },
+          {
+            "dynamic": null,
+            "text": "But do not then depart;"
+          },
+          {
+            "dynamic": null,
+            "text": "Saviour, abide with us, and spread"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy table in our heart."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There sup with us in love divine;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy body and Thy blood,"
+          },
+          {
+            "dynamic": null,
+            "text": "That living bread, that heavenly wine,"
+          },
+          {
+            "dynamic": null,
+            "text": "Be our immortal food."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 500,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "C.M.",
+    "title": "Nwon si nrohin nkan ti o se li ona ati bi o ti di mimo fun won ni bibu akara",
+    "scripture": "Lk. 24:25",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "F’arahan wa n’ibi onje,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma si se lo nihin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Olugbala ba wa joko,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko si ba wa jeun."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Fi ife mimo ba wa jeun;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ara on eje Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Onje iye, waini t’orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma bo wa titi lae."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

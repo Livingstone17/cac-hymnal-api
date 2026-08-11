@@ -1,0 +1,99 @@
+{
+  "id": 848,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "8.8.8.D.",
+  "title": "Abo mi mbe l’odo Olorun ti O nse igbala olotito li aiya.",
+  "scripture": "OD. 7:10",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "F’ona re l’Oluwa lowo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si gbekele l’ohun gbogbo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lojo ibi, iwo yo ri"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe On nikan l’O to o gba;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Eni gbekele Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Duro sinsin lor’apata."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Iwo sa fokan re bale"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ma duro n’nu ireti,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’itelorun gb’ohunkohun"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ore on ife Re mu wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma foya, gbogbo aini wa"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ Olorun wa mo laiku kan."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mase fi ona Re sile,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa ipa re tokan-tokan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma gbekele ileri Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi gbogbo won yo fi se;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Baba ko ko enikan ri"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti o gbeke l’E nitoto."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

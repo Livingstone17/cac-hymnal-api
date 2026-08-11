@@ -1,0 +1,94 @@
+{
+  "id": 813,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "8.8.10.7. & Ref.",
+  "title": "E tujuka! e ma beru.",
+  "scripture": "Mat. 14:27",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Iji lile le ja yika,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ’danwo kikan damu mi,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Nko je beru b’Oluwa sunmo mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mo ngb’ohun ife Re"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Eniyan le ba mi n’nu je,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’aniyan aye damu mi;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Sibe, uno gbekele Oba l’oke,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o fi ’gbagbo n’nu Re han."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "B’imo yi ko tile ye mi,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Sibe, oro Re pa lase,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ngbeke le nipa’gbagbo nikan,"
+        },
+        {
+          "dynamic": null,
+          "text": "On yo tun ona mi se."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Ko si nkan to le fo mi laya, (Fo mi laya)"
+      },
+      {
+        "dynamic": null,
+        "text": "’Gba mo ba wa n’nu Re (Wa n’nu Re)"
+      },
+      {
+        "dynamic": null,
+        "text": "Itunu at’iranwo mi,"
+      },
+      {
+        "dynamic": null,
+        "text": "Jesu ta kan mo ’gi."
+      }
+    ]
+  }
+}

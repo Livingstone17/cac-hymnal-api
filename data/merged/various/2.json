@@ -1,0 +1,219 @@
+{
+  "id": 2,
+  "type": "various",
+  "english": {
+    "id": 2,
+    "language": "english",
+    "type": "various",
+    "category": "VARIOUS",
+    "meter": null,
+    "title": "I will pray unto my heavenly Almighty King",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I will pray unto my heavenly Almighty King"
+          },
+          {
+            "dynamic": null,
+            "text": "Father, save and deliver my soul"
+          },
+          {
+            "dynamic": null,
+            "text": "The Only God, The mighty Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "Be Thou with me O my Father"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I will pray unto my heavenly Almighty King"
+          },
+          {
+            "dynamic": null,
+            "text": "Father do not disregard my soul"
+          },
+          {
+            "dynamic": null,
+            "text": "Be Thou my helper blessed God"
+          },
+          {
+            "dynamic": null,
+            "text": "Take care of me , Lord in Thy house."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I will pray unto my heavenly Almighty King"
+          },
+          {
+            "dynamic": null,
+            "text": "Father never let me be destroyed"
+          },
+          {
+            "dynamic": null,
+            "text": "O Thou art the immortal King"
+          },
+          {
+            "dynamic": null,
+            "text": "Be Thou with me, Lord in Thy house."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I will pray unto my heavenly Almighty King"
+          },
+          {
+            "dynamic": null,
+            "text": "Father, give Thy reward unto me"
+          },
+          {
+            "dynamic": null,
+            "text": "The only God, The Mighty Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "Come and bless me, Lord in Thy house."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Father, Thy Son is calling untoThee"
+        },
+        {
+          "dynamic": null,
+          "text": "Listen to my prayer."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 2,
+    "language": "yoruba",
+    "type": "various",
+    "category": "ORIN ÌYÌN",
+    "meter": null,
+    "title": "Èmi y'ó gbàdúrà s'Ọba mi, Èdùmàrè",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Èmi y'ó gbàdúrà s'Ọba mi, Èdùmàrè,"
+          },
+          {
+            "dynamic": null,
+            "text": "Baba, yé kó wá gbà mí o e;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ọ̀kànsoso Ajànàkú,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wá pẹ̀lú mi, yé Baba o."
+          },
+          {
+            "dynamic": null,
+            "text": "Èmi, ọmọ Rẹ, ńképè Ó o,"
+          },
+          {
+            "dynamic": null,
+            "text": "Baba, wá dúró gbọ́."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Èmi y'ó gbàdúrà s'Ọba mi, Èdùmàrè,"
+          },
+          {
+            "dynamic": null,
+            "text": "Baba, má fi mí sílẹ̀ o e;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ràn mí lọ́wọ́ Olùbùkún,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wá síkẹ́ mi nílé Rẹ o."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Èmi y'ó gbàdúrà s'Ọba mi, Baba rere,"
+          },
+          {
+            "dynamic": null,
+            "text": "Má jẹ́k'èmí pàdánù o e;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ìwọ ni Ọba àìkú"
+          },
+          {
+            "dynamic": null,
+            "text": "Wá pàdé mi n'ílé Rẹ o."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Èmi y'ó gbàdúrà s'Ọba mi, Èdùmàrè"
+          },
+          {
+            "dynamic": null,
+            "text": "Baba, wá fún mi l'érè o e;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ọ̀kànsoso Ajànàkú,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yé bùkún mi n'ílé Rẹ o."
+          },
+          {
+            "dynamic": null,
+            "text": "Àmín."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

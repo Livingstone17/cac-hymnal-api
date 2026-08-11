@@ -1,0 +1,280 @@
+{
+  "id": 279,
+  "type": "regular",
+  "english": {
+    "id": 279,
+    "language": "english",
+    "type": "regular",
+    "category": "REPENTANCE",
+    "meter": "L.M.",
+    "title": "O Lord, have mercy and forgive",
+    "scripture": "Judges 10:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Lord, have mercy and forgive,"
+          },
+          {
+            "dynamic": null,
+            "text": "Spare the soul that to Thee renews;"
+          },
+          {
+            "dynamic": null,
+            "text": "Great is Thy mercy upon us,"
+          },
+          {
+            "dynamic": null,
+            "text": "A sinner cannot cling unto Thee."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My sins are many, but they can’t"
+          },
+          {
+            "dynamic": null,
+            "text": "Exceed the pow’r of Thy goodness;"
+          },
+          {
+            "dynamic": null,
+            "text": "Your greatness is unlimited,"
+          },
+          {
+            "dynamic": null,
+            "text": "So likewise let us see Thy love."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Wash the sin in my heart away,"
+          },
+          {
+            "dynamic": null,
+            "text": "And my guilt soul wash it away;"
+          },
+          {
+            "dynamic": null,
+            "text": "The fear is just within my heart,"
+          },
+          {
+            "dynamic": null,
+            "text": "My sins now displease me O Lord."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "With shame I now confess my sin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sin to Thy commands and goodness;"
+          },
+          {
+            "dynamic": null,
+            "text": "If Thy judgment to me is giv'n,"
+          },
+          {
+            "dynamic": null,
+            "text": "I am guilty, and Thou art right."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "If judgment quickly take my life,"
+          },
+          {
+            "dynamic": null,
+            "text": "I’ll justify Thee at death’s point;"
+          },
+          {
+            "dynamic": null,
+            "text": "if I am sent to be destroyed,"
+          },
+          {
+            "dynamic": null,
+            "text": "It is right in Thy face, o Lord."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The trembling sinners, O Lord save,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whose hope flutters and lives in fear;"
+          },
+          {
+            "dynamic": null,
+            "text": "If thou shalt see sweet promises"
+          },
+          {
+            "dynamic": null,
+            "text": "To descend on Him in His word."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 279,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IRONUPIWADA ATI IDARIJI",
+    "meter": "L.M.",
+    "title": "A WON omo Israeli si wi fun Oluwa pe, A wa ti se: ohunkohun ti o ba to li oju re ni ki ofi wa se; sa gba wa li oniyi, awa be o.",
+    "scripture": "A. Oni. 10:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Oluwa, sanu, dariji;"
+          },
+          {
+            "dynamic": null,
+            "text": "Da okan t’o yipada si;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki se pe anu Re tobi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ijilese ko le ro mo O?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ese mi po, jugbon ko le"
+          },
+          {
+            "dynamic": null,
+            "text": "Ju agbara ore Re lo:"
+          },
+          {
+            "dynamic": null,
+            "text": "Titobi Re ko ni opin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Be ge ni k’a ri ife Re"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "We ese kuro l’okan mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si mu okan ebi mi mo"
+          },
+          {
+            "dynamic": null,
+            "text": "Lokan mi ni feru na wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ese ehin ro mi l’oju."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ese mi f itiju jewo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ete s’ofin at’ore Re:"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi idajo Re yoo ba le,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo j’ebi, are niTire."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "B’idajo kan Kan gb’emi mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’oju ’kuuno da Ol’are,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’a si ran mi lo s’iparun"
+          },
+          {
+            "dynamic": null,
+            "text": "Tito ni l’oju ofin Re*"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Sibe, gba elese t’o ngbon,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ireti re nra baba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi o le r’ileri didun"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati ba le n’nu oro Re"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

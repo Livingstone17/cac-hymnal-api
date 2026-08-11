@@ -1,0 +1,96 @@
+{
+  "id": 889,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "L.M.",
+  "title": "Ese ti enyin fi se ojo be, enyin onigbagbo kekere?",
+  "scripture": "Mat. 8:26",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Sa dake okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa re wa mbe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’O ti se ileri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yi o fe mu u se"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "On ti fa o lowo,"
+        },
+        {
+          "dynamic": null,
+          "text": "O mu o de ’hinyi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o pa o mo la ewu ja,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tit’ opin aye re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Nigba t’iwo ti bo"
+        },
+        {
+          "dynamic": null,
+          "text": "Sinu wahala ri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbe re na ki On ha gbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o si yo o kuro?"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "B’ona ko tile dan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yio mu o de ’le;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Sa ti wahala aye tan"
+        },
+        {
+          "dynamic": null,
+          "text": "O san fun gbogbo re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

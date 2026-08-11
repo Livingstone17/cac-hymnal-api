@@ -1,0 +1,196 @@
+{
+  "id": 484,
+  "type": "regular",
+  "english": {
+    "id": 484,
+    "language": "english",
+    "type": "regular",
+    "category": "BAPTISM",
+    "meter": "C.M.",
+    "title": "We are baptised unto His death",
+    "scripture": "Col.2:12",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We are baptised unto His death"
+          },
+          {
+            "dynamic": null,
+            "text": "By water baptism;"
+          },
+          {
+            "dynamic": null,
+            "text": "And we go down into the grave,"
+          },
+          {
+            "dynamic": null,
+            "text": "Buried with Jesus Christ."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Buried with Christ to sin no more,"
+          },
+          {
+            "dynamic": null,
+            "text": "That we may rise with Him;"
+          },
+          {
+            "dynamic": null,
+            "text": "That we may partake of new grace"
+          },
+          {
+            "dynamic": null,
+            "text": "That fits us for the skies."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Holy Ghost, come unto us,"
+          },
+          {
+            "dynamic": null,
+            "text": "That all our words may be"
+          },
+          {
+            "dynamic": null,
+            "text": "The hope of His soon appearing"
+          },
+          {
+            "dynamic": null,
+            "text": "And Christ’s revelation."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord, let our faith be glorified,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our joy and crown fulfil;"
+          },
+          {
+            "dynamic": null,
+            "text": "To live a life of heav’n on earth,"
+          },
+          {
+            "dynamic": null,
+            "text": "On high, to reign with Thee."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 484,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "C.M.",
+    "title": "Bi a ti sin nyin PO pelu re nipa baptismu, nipase eyiti a si tiji nyin dide pelu re nipa igbagbo ti ise ife Olorun.",
+    "scripture": "Kol. 2:12",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "A Baptis’ wa sinu iku,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa itebo ’mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "A sin wa ’nu ’boji Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "A sin wa pelu Re"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Aba Krist’ ku k’abaye se."
+          },
+          {
+            "dynamic": null,
+            "text": "K’a le ji pelu Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ale jere ebun titun"
+          },
+          {
+            "dynamic": null,
+            "text": "T’y’o mu wa ye f’oke."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Emi, fi ara Re fun wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’oro wa ko le je"
+          },
+          {
+            "dynamic": null,
+            "text": "Ireti Oluwa l’oke"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ifarahan Krist’."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fun igbagbo wa li ogo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayo ati ade,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lat’ aye k’a le wa l’oke"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a joko pelu Krist’."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

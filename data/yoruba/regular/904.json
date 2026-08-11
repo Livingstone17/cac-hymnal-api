@@ -1,0 +1,96 @@
+{
+  "id": 904,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IYASIMIMO ILE OLORUN",
+  "meter": "L.M.",
+  "title": "Nitori nibiti eni meji tabi meta ba ko ara won jo li oruko mi, nibe li emi o wa li arin won.",
+  "scripture": "Mat. 18:20",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olorun Baba, Krist’Omo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati Emi, Metalokan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba ore ti a mu wa yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a fife onigbagbo se."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "K’imole oro Re f’oye"
+        },
+        {
+          "dynamic": null,
+          "text": "F’agba ati ewe nihin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbin ore ni s’okan pupo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti gba ni la lowo ese"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Nihin, ki Jesu f’ipa han,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti so okun di imole,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’O si s’ilekun ’fe paya,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o yo si ibukun loke,"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jesu Oluwa, Alade,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo t’awon mimo nwole fun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba ore iyin t’a fun O,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’O si f’ogo Re kun’le yi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

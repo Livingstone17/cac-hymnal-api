@@ -1,0 +1,94 @@
+{
+  "id": 118,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "15.15.15.15. & Ref.",
+  "title": "Nitorina e ma sona; nitori eyin ko mo wakati ti Oluwa nyin yio de.",
+  "scripture": "Mat. 24:42.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Awa nsona, awa nduro titi ’boji y’o fi ya,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’Oluwa pelu awon ayanfe y’o de n’nu ogo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbati a o gbo ipe Olorun jakejado,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oku n’nu Kristi y’o si ji lati wa l’odo Re lae."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Awa nwo ona fun bibo Oba wa nla Ologo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni ti yo le ibi ati okunkun lo jina,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ ododo ati anu Re yio bori l’aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti asia Re yo si ma fe lori gbogbo aye."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Awa nfi ’gbagbo wo ’joba Re ti egberun odun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati opo awn emewa Re ti a ra pada,"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan wa si nkepe. “Ma bo k’a ba le ri ogo Re'"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki a le ma ba gbe ninu ogo ti ayeraye."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "cr",
+        "text": "Awa nsona, awa nduro,"
+      },
+      {
+        "dynamic": null,
+        "text": "Fun imole ti ojo nla na,"
+      },
+      {
+        "dynamic": null,
+        "text": "Fun bibo Olugbala wa"
+      },
+      {
+        "dynamic": null,
+        "text": "Pelu awon ayanfe"
+      }
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "id": 313,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IYA JESU",
+  "meter": "C.M. & Ref.",
+  "title": "Wo o ki e si ri bi ibanuje kan ba wa. Bi ibanuje mi.",
+  "scripture": "E- Jer. 1:12.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olugbala mi ha gb’ogbe!"
+        },
+        {
+          "dynamic": null,
+          "text": "Oba Ogo ha ku!"
+        },
+        {
+          "dynamic": null,
+          "text": "On ha je fara Re rubo"
+        },
+        {
+          "dynamic": null,
+          "text": "F’eni ile b’emi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Iha se ese ti mo da"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o gbe ko s’or'igi?"
+        },
+        {
+          "dynamic": null,
+          "text": "Anu at’ore yi ma po"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ife yi rekoja!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "O ye k’orun foju pamo,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o b’ogo re mole,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbati Kristi Eleda ku"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ese eda Re"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Be l’o ye k’oju ko ti mi"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba mo r’agbelebu,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ye k’okan mi kun f!ope"
+        },
+        {
+          "dynamic": null,
+          "text": "Oju mi f omije."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Sugbon omije ko le san"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbese ’feti mo je;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo fara mi f’Oluwa mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyi ni mo le se."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Ran mi lowo Olugbala,"
+      },
+      {
+        "dynamic": null,
+        "text": "Lati fe O toto"
+      },
+      {
+        "dynamic": null,
+        "text": "’Gbat’O ba de ijoba Re"
+      },
+      {
+        "dynamic": null,
+        "text": "Oluwa ranti mi."
+      }
+    ]
+  }
+}

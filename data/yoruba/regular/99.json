@@ -1,0 +1,96 @@
+{
+  "id": 99,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "11.11.11.11.",
+  "title": "Fun Oba ayeraye, aidibaje, airi, Olorun kansoso ni Ola ati ogo wa fun lae ati laelae.",
+  "scripture": "I Tim. 1:17.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oba aiku, airi, orisun ogbon"
+        },
+        {
+          "dynamic": null,
+          "text": "To wa n’nu imole t’oju kole wo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olubukun julo, Ologo julo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Alagbara, 0lusegun, ’WO la yin."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Laisimi, laiduro, ni idakeje,"
+        },
+        {
+          "dynamic": null,
+          "text": "O njoba LO, O ko si se alaini;"
+        },
+        {
+          "dynamic": null,
+          "text": "Giga ni idajo Re bi oke nla,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ikuku Re b’isun ire at’ife."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "O nte gbogbo eda alaye lori"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa imisi Re won ngbe igbe won"
+        },
+        {
+          "dynamic": null,
+          "text": "A ndagba, a ngbile bi ewe igi"
+        },
+        {
+          "dynamic": null,
+          "text": "Asi nro; sugbon bakanna l’Olorun"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Baba nla Ologo Imole pipe"
+        },
+        {
+          "dynamic": null,
+          "text": "AWON angeli Re wole l’ese Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Iyin wa la mu wa, JO ran wa l’owo"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ler’ogo imole to yi O ka"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

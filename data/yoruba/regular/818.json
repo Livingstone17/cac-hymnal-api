@@ -1,0 +1,94 @@
+{
+  "id": 818,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "9.8.9.7. & Ref.",
+  "title": "Sugbon emi kiyo gbagbe re.",
+  "scripture": "Isa. 49:15",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Nigba ti ona mi ba sokun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ojo ibi ba si de;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Emi nranti ileri yi pe:"
+        },
+        {
+          "dynamic": "mf",
+          "text": "On ko je gbagbe Tire."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Nigbati ’reti gbogbo ba pin,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’iyemeji at’eru de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o wa ’simi l’aya Eni ti,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko le je gbagbe Tire."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "On ko je gbagbe Tire laelae;"
+        },
+        {
+          "dynamic": null,
+          "text": "O se owon fun mi pupo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati ’gbati O ti sokale."
+        },
+        {
+          "dynamic": null,
+          "text": "Ti O ngbe ’nu okan mi."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "On ko je gbagbe Tire,"
+      },
+      {
+        "dynamic": null,
+        "text": "On ko je gbagbe Tire,"
+      },
+      {
+        "dynamic": "cr",
+        "text": "Bi ore sa, On wa nitosi,"
+      },
+      {
+        "dynamic": "f",
+        "text": "On ko je gbagbe Tire."
+      }
+    ]
+  }
+}

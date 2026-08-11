@@ -1,0 +1,176 @@
+{
+  "id": 183,
+  "type": "regular",
+  "english": {
+    "id": 183,
+    "language": "english",
+    "type": "regular",
+    "category": "NEW YEAR / THANKSGIVING",
+    "meter": "D.L.M.",
+    "title": "O Lord, God of our salvation",
+    "scripture": "1 Sam. 7:12",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Lord, God of our salvation"
+          },
+          {
+            "dynamic": null,
+            "text": "Our guide, our leader and our might"
+          },
+          {
+            "dynamic": null,
+            "text": "Has brought us together tonight,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let us lift our Ebenezer,"
+          },
+          {
+            "dynamic": null,
+            "text": "The old year that we have gone through"
+          },
+          {
+            "dynamic": null,
+            "text": "Has the Lord crowned with His goodness,"
+          },
+          {
+            "dynamic": null,
+            "text": "Each morning new is Thy mercy?"
+          },
+          {
+            "dynamic": null,
+            "text": "Let our appreciation increase."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus who sits upon the Throne"
+          },
+          {
+            "dynamic": null,
+            "text": "We raise Hallelujah to Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Because of Thee and Thee alone"
+          },
+          {
+            "dynamic": null,
+            "text": "We have been spared to come and sing;"
+          },
+          {
+            "dynamic": null,
+            "text": "Help us to have contrition for"
+          },
+          {
+            "dynamic": null,
+            "text": "The many sins of the past year,"
+          },
+          {
+            "dynamic": null,
+            "text": "Help us to use this coming year"
+          },
+          {
+            "dynamic": null,
+            "text": "To praise Thee more than year gone by."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 183,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN ODUN TITUN",
+    "meter": "D.L.M.",
+    "title": "O si pe oruko re ni Ebeneseri wipe: Titi de ihin li Oluwa ran wa L’OWO.",
+    "scripture": "I Sam. 7:12",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oluwa at’ igbala wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Amona at’ agbara wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’o ko wa jo l’ale oni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je k’a gbe Ebeneser ro;"
+          },
+          {
+            "dynamic": null,
+            "text": "Odun t’a ti la koja yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni on f’ore Re de l’ade,"
+          },
+          {
+            "dynamic": null,
+            "text": "Otun l’anu Re l’owuro;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nje ki ope wa ma po si!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu t’o joko lor’ ite,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’a fi Aleluya wa fun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nitori Re nikansoso"
+          },
+          {
+            "dynamic": null,
+            "text": "L’a da wa si lati korin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ran wa l’owo lati kanu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ese odun t’o ti koja;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ni k’a lo eyi ti mbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "S’ iyin Re, ju Odun t’o LO."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

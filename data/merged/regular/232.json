@@ -1,0 +1,266 @@
+{
+  "id": 232,
+  "type": "regular",
+  "english": {
+    "id": 232,
+    "language": "english",
+    "type": "regular",
+    "category": "REPENTANCE",
+    "meter": "7.7.7.",
+    "title": "Lord, in this Thy mercy’s day",
+    "scripture": "Joel 2:17",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord, in this Thy mercy’s day,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ere for us it pass away,"
+          },
+          {
+            "dynamic": null,
+            "text": "On our knees we fall and pray."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Holy Jesus, grant us tears,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fill us with heart searching fears,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ere the hour of doom appears."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord, on us Thy Spirit pour,"
+          },
+          {
+            "dynamic": null,
+            "text": "Kneeling lowly at Thy door,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ere it close forevermore."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "By Thy night of agony,"
+          },
+          {
+            "dynamic": null,
+            "text": "By Thy supplicating cry,"
+          },
+          {
+            "dynamic": null,
+            "text": "By Thy willingness to die."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "By Thy tears of bitter woe,"
+          },
+          {
+            "dynamic": null,
+            "text": "For Jerusalem below,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let us not Thy peace forgo."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Judge and Saviour of our race,"
+          },
+          {
+            "dynamic": null,
+            "text": "when we see Thee face to face"
+          },
+          {
+            "dynamic": null,
+            "text": "Grant us ’neath Thy wings a place."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "On Thy love we rest alone,"
+          },
+          {
+            "dynamic": null,
+            "text": "And that love shall then be known,"
+          },
+          {
+            "dynamic": null,
+            "text": "By the pardoned, round Thy throne."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 232,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "7.7.7.",
+    "title": "Jeki nwon wipe, da awon eniyan re si, Oluwa, ma si se fi ini re fun egan.",
+    "scripture": "Joe. 2:17",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Jesu, l’ojo anu yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki akoko to koja,"
+          },
+          {
+            "dynamic": null,
+            "text": "A wole ni ekun wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Oluwa m’ekun gbon wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi eru kun aya wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ojo iku to de."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Tu emi Re s’okan wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’enu-ona Re l’a nke;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ ilekun anu to se."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "pp",
+            "text": "’Tori ’waya - ija Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Tori ogun - eje Re."
+          },
+          {
+            "dynamic": null,
+            "text": "’Tori iku Re fun wa."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "’Tor’ ekun kikoro Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lori Jerusalemu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Majek’agan ife Re"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "IWO Onidajo wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbati oju wa ba ri O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun wa n’ipo l’odo Re*"
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ife Re l’a simi le,"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ile wa l’oke T ao mo"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ife na ti tobi to."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

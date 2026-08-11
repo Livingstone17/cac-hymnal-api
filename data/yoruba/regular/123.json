@@ -1,0 +1,197 @@
+{
+  "id": 123,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "6,4.6.4.6.7.6.4.",
+  "title": "O ti to wakati nisisiyi fun yin lati ji l’oju orun.",
+  "scripture": "Rom. 13:11.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gbo ohun alore,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ji araji"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu ma fere de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ji, ara, ji,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Omo oru ni ’sun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Omp imole l’eyin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti yin l’ogo didan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ji, ara, ji."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "So f’egbe t’o ti ji,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ara sora,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ase Jesu daju,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ara, sora."
+        },
+        {
+          "dynamic": "p",
+          "text": "E se b’Olusona"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ’lekun Oluwa yin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi O tile pe de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ara, sora."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gbo ohun iriju,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ara sise:"
+        },
+        {
+          "dynamic": null,
+          "text": "Ise na kari wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ara, sise;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogba Oluwa wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Kun fun ’se nigbagbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o si fun wal’ere,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ara, sise"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Gb’ohun Oluwa wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "E gbadura,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’efe k’inu Re dun,"
+        },
+        {
+          "dynamic": null,
+          "text": "E gbadura,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ese mu ’beru wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Alailera si ni wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ijakadi yin,"
+        },
+        {
+          "dynamic": null,
+          "text": "E gbadura."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ko orin ikeyin"
+        },
+        {
+          "dynamic": null,
+          "text": "Yin ara yin,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Mimo ni Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yin, ara, yin"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Ki l'o tun ye ahpn"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o fere b’Agenl’ Korin"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ y’o ro lorun titi"
+        },
+        {
+          "dynamic": null,
+          "text": "Yin, ara, yin."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

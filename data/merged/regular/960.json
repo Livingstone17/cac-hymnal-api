@@ -1,0 +1,196 @@
+{
+  "id": 960,
+  "type": "regular",
+  "english": {
+    "id": 960,
+    "language": "english",
+    "type": "regular",
+    "category": "HEAVEN",
+    "meter": "L.M.",
+    "title": "Let me be with Thee where Thou art",
+    "scripture": "Joh. 17:24",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let me be with Thee where Thou art,"
+          },
+          {
+            "dynamic": null,
+            "text": "My saviour, my Eternal Rest!"
+          },
+          {
+            "dynamic": null,
+            "text": "Then, only, will this longing heart"
+          },
+          {
+            "dynamic": null,
+            "text": "Be fully and for ever blest!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let me be with thee where thou art,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy unveil’d glory to behold;"
+          },
+          {
+            "dynamic": null,
+            "text": "Then only will this wandering heart"
+          },
+          {
+            "dynamic": null,
+            "text": "Cease to be treacherous, faithless, cold."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let me be with thee where thou art,"
+          },
+          {
+            "dynamic": null,
+            "text": "Where spotless saints thy name adore;"
+          },
+          {
+            "dynamic": null,
+            "text": "Then only will this sinful heart"
+          },
+          {
+            "dynamic": null,
+            "text": "Be evil and defil’d no more."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let me be with thee where thou art,"
+          },
+          {
+            "dynamic": null,
+            "text": "Where none can die, where none remove;"
+          },
+          {
+            "dynamic": null,
+            "text": "There neither death nor life will part"
+          },
+          {
+            "dynamic": null,
+            "text": "Me from thy presence and thy love!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 960,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN NIPA AWON ENIA OLORUN",
+    "meter": "L.M.",
+    "title": "Baba, emife ki a won ti iwo fifun mi, ki o wa lodo mi, nibiti emi gbe wa.",
+    "scripture": "Jn. 17:24",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jeki’m’ni’po mi l’odo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu Iwo isimi mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbana l’okan mi y’o simi,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Y’o si ri ekun ’bukun gba."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jeki ’nr ni ’po mi l’odo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’emi k’o le ri ogo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbana ni okan etan mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Yoo ri eni f’ara le."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jeki’m’ni’po mi l’odo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibi awon mimo nyin O"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbana ni okan ese mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o dekun ese ni dida."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jeki’m’ ni ’po l’odo Re."
+          },
+          {
+            "dynamic": null,
+            "text": "Nibi a ki y’ipo pada"
+          },
+          {
+            "dynamic": null,
+            "text": "Nib’a ko npe “o digbose”"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Titi aye titi aye."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

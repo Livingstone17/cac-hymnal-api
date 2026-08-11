@@ -1,0 +1,160 @@
+{
+  "id": 200,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE SI IRONUPIWADA",
+  "meter": "7.6.7.6.",
+  "title": "Eniti o ba si to Mi wa, Emi ki yio taa nu, bi o ti wu ki o ri.",
+  "scripture": "Jn. 6:37",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "“Wa sodo Mi, alaare,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o fun yin n’isimi,”"
+        },
+        {
+          "dynamic": "p",
+          "text": "A! ohun didun Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti o p’elese wa"
+        },
+        {
+          "dynamic": "cr",
+          "text": "O nso, ti Ore-ofe"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati t’alafia,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ayo ti ko l’opin,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ ife ti ko le tan."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "“E wa.eyin omo Mi”"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o fun yin n’imole,"
+        },
+        {
+          "dynamic": "p",
+          "text": "A! ohun ife JESU,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Tinle okunkun lo."
+        },
+        {
+          "dynamic": "p",
+          "text": "Awa kun fun ’banuje,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati s’ona wa nu;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Imole y’om’ayo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro y’o m’orin wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "“E wa, eyin ti ndaku"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o fun yin ni iye"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ohun alafia Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o f’opin s’ija wa,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Oju ota wa koro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ija si le pupo"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Sugbpn ’Wo fun wa n’ipa"
+        },
+        {
+          "dynamic": "f",
+          "text": "A bori ota wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Enikeni t’o ba wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi ki o ta nu"
+        },
+        {
+          "dynamic": "p",
+          "text": "A! ohun suru Jesu"
+        },
+        {
+          "dynamic": "cr",
+          "text": "T’o le ’yemeji lo,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ninu ife iyanu,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o pe awa elese,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’a ti le je alaye"
+        },
+        {
+          "dynamic": null,
+          "text": "S’odo Re, Oluwa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

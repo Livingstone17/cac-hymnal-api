@@ -1,0 +1,138 @@
+{
+  "id": 508,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ONJE ALE OLUWA",
+  "meter": "L.M.",
+  "title": "Bikosepe enyin ba je ara Omo enia, ki enyin ki o si mu eje Re, enyin ko ni iye ninu nyin.",
+  "scripture": "Jn. 6:53",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Jesu a teriba fun O"
+        },
+        {
+          "dynamic": null,
+          "text": "A mo p’O mu oro Re se"
+        },
+        {
+          "dynamic": null,
+          "text": "A gbo ohun Re a si si"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan wa lati gba O si."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Wole wa, Alejo orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Layo si ohun t’O fun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ba wa je ninu ebun Re"
+        },
+        {
+          "dynamic": null,
+          "text": "So okan ’kanu d’ile Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jo tewo gba adura wa"
+        },
+        {
+          "dynamic": null,
+          "text": "K’O si gba ebo iyin wa"
+        },
+        {
+          "dynamic": null,
+          "text": "F’omije wa s’iranti Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Simi n’nu ’fe ’rapada Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "K’ajoko labe iji Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe wa l’ore at’ olufe"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’a je k’a si mu lofe"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ni ’telorun lodo Re."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Je k’a je ninu ore Re"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a jeran Re k’a m’eje Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun mimu li eje Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Onje orun li ara Re."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gbagbo nfonje orun bo wa"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o nfi ore ofe to wa."
+        },
+        {
+          "dynamic": null,
+          "text": "A nfi O s’onje lokan wa"
+        },
+        {
+          "dynamic": null,
+          "text": "A mo pe orun mbe n’nu Re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

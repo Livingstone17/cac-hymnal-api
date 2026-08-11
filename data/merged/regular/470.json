@@ -1,0 +1,184 @@
+{
+  "id": 470,
+  "type": "regular",
+  "english": {
+    "id": 470,
+    "language": "english",
+    "type": "regular",
+    "category": "THE WORD OF GOD",
+    "meter": null,
+    "title": "Cling to the Bible, though all else be taken",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Cling to the Bible, though all else be taken;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lose not its precepts, so precious and pure;"
+          },
+          {
+            "dynamic": null,
+            "text": "Souls that are sleeping its tidings awaken;"
+          },
+          {
+            "dynamic": null,
+            "text": "Life from the dead in its promises sure."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Cling to the Bible! This jewel and treasure"
+          },
+          {
+            "dynamic": null,
+            "text": "Brings life eternal, and saves fallen man;"
+          },
+          {
+            "dynamic": null,
+            "text": "Surely its value no mortal can measure:"
+          },
+          {
+            "dynamic": null,
+            "text": "Seek for its blessing, O soul, while you can!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lamp for the feet that in byways have wandered,"
+          },
+          {
+            "dynamic": null,
+            "text": "Guide for the youth that would otherwise fall;"
+          },
+          {
+            "dynamic": null,
+            "text": "Hope for the sinner whose life has been squandered,"
+          },
+          {
+            "dynamic": null,
+            "text": "Staff for the aged, and best book of all."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Cling to the Bible!"
+        },
+        {
+          "dynamic": null,
+          "text": "Cling to the Bible!"
+        },
+        {
+          "dynamic": null,
+          "text": "Cling to the Bible—"
+        },
+        {
+          "dynamic": null,
+          "text": "Our Lamp and our Guide!"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 470,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "11.10.11.10. & Ref",
+    "title": "E ma wa inu iwe mimo",
+    "scripture": "Jn. 5:39",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Di Bibeli mu b’ohun miran kuna,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma so ilana Re to s’owo nu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ihin ayo Re njo okan ti ntogbe"
+          },
+          {
+            "dynamic": null,
+            "text": "Iye si ni ‘leri re je fun o"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Di Bibeli mu, ‘sura ‘yebiye ni;"
+          },
+          {
+            "dynamic": null,
+            "text": "O nf’iye anipekun f’araye;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko si ida na to le won iye re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa ibukun re nigba to le ri"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "‘Mole ni fun gbogbo awon asako,"
+          },
+          {
+            "dynamic": null,
+            "text": "Amona fun odo t’iba subu;"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Reti f’elese t’aye re ti daru,"
+          },
+          {
+            "dynamic": null,
+            "text": "Opa f’ogbo iwe to dara ju."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Di Bibeli mu! Di Bebeli mu!"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluto, amoona lo je fun wa"
+        }
+      ]
+    }
+  }
+}

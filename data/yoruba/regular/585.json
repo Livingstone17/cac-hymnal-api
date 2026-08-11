@@ -1,0 +1,138 @@
+{
+  "id": 585,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "L.M.",
+  "title": "Nigbana ni O sore-ofe fun un, O si wipe, Gbaa kuro ninu lilo sinu iho, emi ti ri irapada!",
+  "scripture": "Jobu 33:24",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Bi mo ti kunle, Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mo nbe f’anu l’odo Re,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Wo t’Ore ’lese ti nku lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Si tori Re gb’adura mi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ma ro ’tiju at’ebi mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ aimoye abawon mi,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Rot’ejeti Jesu ta’le"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ’dariji on iye mi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ranti bi mo ti je Tire,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ti mo je eda owo Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ro b’okan mi ti fa s’ese"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi ’danwo si ti yi mi ka."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A! ronu Oro mimo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati gbogbo ileri Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe, WO O gbo adua titi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo Re ni lati dasi."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "A! ma ro ti ’yemeji mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati ailo or’-ofe Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ro ti omije Jesu mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si fi ’toye Re di t’emi."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oju on eti Re ko se,"
+        },
+        {
+          "dynamic": null,
+          "text": "Agbara Re ko le ye lae"
+        },
+        {
+          "dynamic": null,
+          "text": "JO wo mi, okan mi wuwo,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Da mi si, k’O ran mi lowo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

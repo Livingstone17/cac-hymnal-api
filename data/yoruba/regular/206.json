@@ -1,0 +1,136 @@
+{
+  "id": 206,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE SI IRONUPIWADA",
+  "meter": "12.9.12.9. & Ref.",
+  "title": "Nigbati o ba wo o, yio ye.",
+  "scripture": "Num. 21:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Iye wa ni wiwo"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’a kan mo ’gi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iye wa nisisiyi fun o;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nje wo O elese k’o le ri ’gbala"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo Eni t’a kan mo ’gi fun o"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Kini On se wa bi eleru ese"
+        },
+        {
+          "dynamic": null,
+          "text": "Ba ko ba gb’ebi re ru Jesu!"
+        },
+        {
+          "dynamic": null,
+          "text": "Eje ’wenumo ha se ti iha Re san,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi ’ku Re ko ba san gbese re?"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ki’ s’ekun ’piwada ati t’adura re,"
+        },
+        {
+          "dynamic": "pp",
+          "text": "Eje na lo s’etutu f’okan,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Gbe eru ese re lo si odo Eni"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti o ti ta eje na sile."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ma siyemeji s’ohun ti Olorun wi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’ohun to ku lati se mo"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ati pe Oun yio wa nikeyin aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o si s’ase pari ise Re"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Nje wa fayo gba iye ainipekun"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ni OWO Jesu ti fi fun ni;"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Si mo daju pe iwo ko le ku laelae"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbati Jesu ododo re wa."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "Wo! wo! wo, k’o ye,"
+      },
+      {
+        "dynamic": "f",
+        "text": "Iye wa ni wiwo, Eni t’a kan mo ’gi"
+      },
+      {
+        "dynamic": null,
+        "text": "Iye wa nisisiyi funo."
+      }
+    ]
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "id": 249,
+  "type": "regular",
+  "english": {
+    "id": 249,
+    "language": "english",
+    "type": "regular",
+    "category": "REPENTANCE",
+    "meter": "8.8.8.D.",
+    "title": "O ’tis enough, my God, my God!",
+    "scripture": "Psalm 6:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O ’tis enough, my God, my God!"
+          },
+          {
+            "dynamic": null,
+            "text": "Here let me give my wand’rings o’er;"
+          },
+          {
+            "dynamic": null,
+            "text": "No longer trample on Thy blood,"
+          },
+          {
+            "dynamic": null,
+            "text": "And grieve Thy gentleness no more;"
+          },
+          {
+            "dynamic": null,
+            "text": "No more Thy ling'ring anger move,"
+          },
+          {
+            "dynamic": null,
+            "text": "Or sin against Thy light and love."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Lord, if mercy is with Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Now let it all on me be shown;"
+          },
+          {
+            "dynamic": null,
+            "text": "On me, the chief of sinners, me,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who humbly for Thy mercy groan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Me to Thy Father’s grace restore,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nor let me ever grieve Thee more."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fountain of unexhausted love,"
+          },
+          {
+            "dynamic": null,
+            "text": "Of infinite compassions, hear;"
+          },
+          {
+            "dynamic": null,
+            "text": "My Saviour and my Prince above,"
+          },
+          {
+            "dynamic": null,
+            "text": "Once more in my behalf appear;"
+          },
+          {
+            "dynamic": null,
+            "text": "Repentance, faith, and pardon give,"
+          },
+          {
+            "dynamic": null,
+            "text": "O let me turn again and live!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 249,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "8.8.8.D.",
+    "title": "Oluwa, sanu fun mi, nitori ailera mi.",
+    "scripture": "OD. 6:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Olorun mi, Olorun mi!"
+          },
+          {
+            "dynamic": null,
+            "text": "O to ge, nki o sako mo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nko ra eje Re mole mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nko tun tan O ni suru mo;"
+          },
+          {
+            "dynamic": "di",
+            "text": "Nko fa ’binu Re f’ese mo,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Nko dese si ife Re mo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu, b’anu mbe lodo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Da gbogbo re le mi lori;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Emi olori elese,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o nm’ imi-edun f’anu Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu mi bo s’ or’-ofe Baba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma jeki mbi O ninu mo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Orisun ife ti ki gbe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu Abanikedun, gbo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Olugbala mi li oke,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "S’Alagbawi mi l’ekan si,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ igbagbo on ’fiji fun mi;"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Jo jeki nyipada, ki nye!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

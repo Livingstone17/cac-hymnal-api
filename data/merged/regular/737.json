@@ -1,0 +1,154 @@
+{
+  "id": 737,
+  "type": "regular",
+  "english": {
+    "id": 737,
+    "language": "english",
+    "type": "regular",
+    "category": "CONSECRATION AND SERVICE",
+    "meter": "13.12.13.12.",
+    "title": "Work for the night is coming",
+    "scripture": "Joh. 9:4",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Work for the night is coming, Work through the morning hours,"
+          },
+          {
+            "dynamic": null,
+            "text": "Work while the dew is sparkling, Work 'mid springing flow'rs;"
+          },
+          {
+            "dynamic": null,
+            "text": "Work, when the day grows brighter, Work in the glowing sun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Work, for the night is coming, When man’s work is done."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Work, for the night is coming, Work through the sunny noon,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fill brightest hour with labour; Rest comes sure and soon"
+          },
+          {
+            "dynamic": null,
+            "text": "Give every flying minute Something to keep in store"
+          },
+          {
+            "dynamic": null,
+            "text": "Work, for the night is coming When man works no more,"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Work, for the night is coming, Under the sunset skies;"
+          },
+          {
+            "dynamic": null,
+            "text": "While their bright tints are glowing Work, for daylight flies,"
+          },
+          {
+            "dynamic": null,
+            "text": "Work, till the last beam fadeth. Fadeth to shine no more,"
+          },
+          {
+            "dynamic": null,
+            "text": "Work while the night is dark’ning When man’s work is o'er."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 737,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "7.6.7.5.D. or 13.12.13.12.",
+    "title": "Oru mbo wa nigbati enikan ki yo le sise.",
+    "scripture": "Jn. 9:4",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Sise ’tori oru mbo! sise li owuro;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sise nigbat’ iri nse; sise n’nu tanna;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sise ki osan t’o pon, sise nigb’orun n ran;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sise ’tori oru mbo! gba ’se o pari."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Sise ’tori oru mbo! sise l’osan gangan;"
+          },
+          {
+            "dynamic": null,
+            "text": "F’akoko rere fun ’se, isimi daju;"
+          },
+          {
+            "dynamic": null,
+            "text": "F’olukuluku igba ni nkan lati pamo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sise ’tori oru mbo! ’gba se o pari"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Sise’tori oru mbo! Sise l’oju ale,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sise ’gbat’ imole wa, ojo bu lo tan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sise titi de opin, sise titi d’ale,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Sise ’gbat’ ile ba nsu, ’gba’se o pari."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

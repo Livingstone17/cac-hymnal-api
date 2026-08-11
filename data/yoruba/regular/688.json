@@ -1,0 +1,160 @@
+{
+  "id": 688,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IFE KRISTI",
+  "meter": "8.7.8.7.D.",
+  "title": "Ko si enikan ti o ni ife ti o tobiju eyi lo, pe enikan fi emi re lele nitori awon ore re.",
+  "scripture": "Jn. 15:13",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "M o l’Ore kan, ife Re PO!"
+        },
+        {
+          "dynamic": null,
+          "text": "O fe mi k’emi t’o m’O;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Okun ife l’O fi fa mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "O si demi mo ’ra Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Koko ’fe Re t’a ko le tu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lo mo okan mi sibe;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Mo je Tire, On je temi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lae ati titi laelae."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo l’Ore kan, ife Re po"
+        },
+        {
+          "dynamic": null,
+          "text": "O ku lati gba mi la;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Iye nikan ko l’O fun mi"
+        },
+        {
+          "dynamic": null,
+          "text": "O fi ara Re ji mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nko ni p’ohun kan ni temi"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o pamo f’Olufunmi;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Okan, agbara, emi mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Tire, ni titi laelae."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo l’Ore kan, ife Re po"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogb’ agbara l’a fi fun"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ O le so mi li ajo mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ O si mu mi de orun"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ogo ailopin ntan ‘mole,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati fun mi li okun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o sora, un o sise un o ja,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lehin na, un o simi lae."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo l’Ore kan, ife Re po,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oniyonu, Oloto!"
+        },
+        {
+          "dynamic": null,
+          "text": "Olugbimo at’Amona,"
+        },
+        {
+          "dynamic": null,
+          "text": "Alabo t’o lagbara!"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Kini ‘ba le ya mi lodo"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni fe mi po to yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Iye, iku? Aye, egbe?"
+        },
+        {
+          "dynamic": "f",
+          "text": "Beko! Mo je Tire lae."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

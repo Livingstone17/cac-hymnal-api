@@ -1,0 +1,255 @@
+{
+  "id": 316,
+  "type": "regular",
+  "english": {
+    "id": 316,
+    "language": "english",
+    "type": "regular",
+    "category": "THE PASSION",
+    "meter": "C.M. & Ref.",
+    "title": "Alas, and did my Savior bleed",
+    "scripture": "Col. 1:20",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Alas, and did my Savior bleed"
+          },
+          {
+            "dynamic": null,
+            "text": "And did my Sovereign die?"
+          },
+          {
+            "dynamic": null,
+            "text": "Would He devote that sacred head,"
+          },
+          {
+            "dynamic": null,
+            "text": "For such a worm as I?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Was it for crimes that I have done,"
+          },
+          {
+            "dynamic": null,
+            "text": "He suffered on the tree?"
+          },
+          {
+            "dynamic": null,
+            "text": "Amazing pity, grace unknown,"
+          },
+          {
+            "dynamic": null,
+            "text": "And love beyond degree!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Well might the sun in darkness hide"
+          },
+          {
+            "dynamic": null,
+            "text": "And shut His glories in;"
+          },
+          {
+            "dynamic": null,
+            "text": "When Christ the mighty Maker died"
+          },
+          {
+            "dynamic": null,
+            "text": "For man, the creature's sin."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thus might I hide my blushing face"
+          },
+          {
+            "dynamic": null,
+            "text": "While His dear cross appears;"
+          },
+          {
+            "dynamic": null,
+            "text": "Dissolve my heart in thankfulness"
+          },
+          {
+            "dynamic": null,
+            "text": "And melt mine eyes to tears."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "But drops of grief can ne'er repay,"
+          },
+          {
+            "dynamic": null,
+            "text": "The debt of love I owe;"
+          },
+          {
+            "dynamic": null,
+            "text": "Here, Lord, I give myself away,"
+          },
+          {
+            "dynamic": null,
+            "text": "'Tis all that I can do."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "At the cross, at the cross where I first saw the light,"
+        },
+        {
+          "dynamic": null,
+          "text": "And the burden of my heart rolled away,"
+        },
+        {
+          "dynamic": null,
+          "text": "It was there by faith I received my sight,"
+        },
+        {
+          "dynamic": null,
+          "text": "And now I am happy all the day!"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 316,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IYA JESU",
+    "meter": "C.M. & Ref.",
+    "title": "On si tifi eje agbelebu Re se ilaja.",
+    "scripture": "Kol, 1:20.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "O se! Olugbala mi ta"
+          },
+          {
+            "dynamic": "p",
+            "text": "’Je Re sile. O ku,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nje O je fori mimo na"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun kokoro b’emi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Nje ’tor’ese ti mo ti da"
+          },
+          {
+            "dynamic": null,
+            "text": "L’O se jiya oro,"
+          },
+          {
+            "dynamic": null,
+            "text": "Anu at’ore ofe yi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko se diwon rara."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "O to k’orun ko s’okunkun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko f’ogo re pamo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigba Kristi Eleda nla ku"
+          },
+          {
+            "dynamic": null,
+            "text": "Fese awa eda."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Sugbon ’banuje ko le san"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbese ’feti mo je,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Kristi mo f’ara mi fun O"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyi ni mo le se."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Nibi agbelebu ni mo ko ri ’mole."
+        },
+        {
+          "dynamic": null,
+          "text": "Nibe, eru okan mi si fo lo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibe, nipa igbagbo. mo riran,"
+        },
+        {
+          "dynamic": "f",
+          "text": "N’siyi, mo wa l’alafia titi."
+        }
+      ]
+    }
+  }
+}

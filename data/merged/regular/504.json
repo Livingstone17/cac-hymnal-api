@@ -1,0 +1,266 @@
+{
+  "id": 504,
+  "type": "regular",
+  "english": {
+    "id": 504,
+    "language": "english",
+    "type": "regular",
+    "category": "HOLY COMMUNION",
+    "meter": "7.7.7.",
+    "title": "Jesus Thou kind hearted Lord",
+    "scripture": "Ephesians 3:19",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus Thou kind hearted Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "To Thy table now lead us"
+          },
+          {
+            "dynamic": null,
+            "text": "With the true and heav’nly bread."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "While we kneel around Thee Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy sweet presence let us feel"
+          },
+          {
+            "dynamic": null,
+            "text": "All Thy wondrous love reveal."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "While we gaze on Thee with faith"
+          },
+          {
+            "dynamic": null,
+            "text": "Weeping o'er our sinful ways"
+          },
+          {
+            "dynamic": null,
+            "text": "Turn our mourning into joy."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When we taste the mystic wine,"
+          },
+          {
+            "dynamic": null,
+            "text": "Of Thine out poured blood the sign,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fill our hearts Lord, with Thy love."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Draw us to Thy wounded side,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whence there flowed the healing tide;"
+          },
+          {
+            "dynamic": null,
+            "text": "There all sins and sorrows hide."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "From the bonds of sin release,"
+          },
+          {
+            "dynamic": null,
+            "text": "Cold and wavering faith increase,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lamb of God, grant us Thy peace."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lead us on with Thy pierced hand"
+          },
+          {
+            "dynamic": null,
+            "text": "Till we reach Thy throne above"
+          },
+          {
+            "dynamic": null,
+            "text": "In the bright and better land."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 504,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ONJE ALE OLUWA",
+    "meter": "H.C. 437. t. H.C. 141.3.7s.",
+    "title": "Lati mo ife Kristi to poju imo gbogbo lo.",
+    "scripture": "Efe. 3:19",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Jesu, ’WO oninure"
+          },
+          {
+            "dynamic": null,
+            "text": "Sin wa lo tabili Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Si f’onje orun bo wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "B’a ti kunle yi O ka:"
+          },
+          {
+            "dynamic": null,
+            "text": "Je, ka mo p’O sunmo wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Si fife nla Re han ni."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Gb’aba nfigbagbo wo O"
+          },
+          {
+            "dynamic": null,
+            "text": "T’a si nsokun ese"
+          },
+          {
+            "dynamic": null,
+            "text": "So aro wa di ayo."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Gbat ta ba fenu kan wain’,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ni nsapere Eje Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "M’okan wa kun fun ife."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fa wa sibi iha Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibiti isun ni nsan"
+          },
+          {
+            "dynamic": null,
+            "text": "Si we gbogbo ese nu."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jo tu ide ese wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Si busi igbagbo wa"
+          },
+          {
+            "dynamic": null,
+            "text": "F’alafia Re fun wa."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ma f’owo Re to wa nso,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tit’ao fi de ’bugbe Re"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ile to dara julo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

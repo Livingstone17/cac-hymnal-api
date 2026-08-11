@@ -1,0 +1,112 @@
+{
+  "id": 362,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGOKE RE ORUN",
+  "meter": "6.6.6.6.8.8.",
+  "title": "A wa ni olori Alufa nla kan ti o ti koja LO sinu awon orun.",
+  "scripture": "Heb. 4:14.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Onigbagbo, e wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Israeli t’emi:"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a fi ayo pejo,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ agboyin didun yi;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Jesu goke, O lo s’orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Alufa giga wa r’orun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ojo etutu de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Israeli, e pe;"
+        },
+        {
+          "dynamic": "p",
+          "text": "A ti ru ebo tan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ebo Odagutan;"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ibi mimo julo,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’Olugbala wa lo,"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Pelu eje mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O ju t’ewure lo;"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Kristian, e ho fayo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun gb’ ebo wa;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Jesu mbebe pupo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi Alagbawi wa;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Enikeni t’o fori fun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o ni iye ainipekun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

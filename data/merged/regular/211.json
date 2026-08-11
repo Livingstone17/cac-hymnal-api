@@ -1,0 +1,235 @@
+{
+  "id": 211,
+  "type": "regular",
+  "english": {
+    "id": 211,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "S.M. & Ref.",
+    "title": "I hear Thy welcome voice",
+    "scripture": "John 6:37",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I hear Thy welcome voice"
+          },
+          {
+            "dynamic": null,
+            "text": "That calls me, Lord, to Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "For cleansing in Thy precious blood"
+          },
+          {
+            "dynamic": null,
+            "text": "That flowed on Calvary."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Though coming weak and vile,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou dost my strength assure;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou dost my vileness fully cleanse,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till spotless all and pure."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "'Tis Jesus calls me on"
+          },
+          {
+            "dynamic": null,
+            "text": "To perfect faith and love,"
+          },
+          {
+            "dynamic": null,
+            "text": "To perfect hope and peace and trust,"
+          },
+          {
+            "dynamic": null,
+            "text": "For earth and heaven above."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All hail, atoning blood!"
+          },
+          {
+            "dynamic": null,
+            "text": "All hail, redeeming grace!"
+          },
+          {
+            "dynamic": null,
+            "text": "All hail, the Gift of Christ our Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our strength and Righteousness!"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I am coming, Lord!"
+        },
+        {
+          "dynamic": null,
+          "text": "Coming now to Thee!"
+        },
+        {
+          "dynamic": null,
+          "text": "Wash me, cleanse me, in the blood"
+        },
+        {
+          "dynamic": null,
+          "text": "That flowed on Calvary."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 211,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "S.M.&Rcf.",
+    "title": "Eniti o ba TO mi wa, Emi k i yio taanu bi o ti wu ki o ri",
+    "scripture": "Jn 6:17",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Oluwa mo gb'ohun Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti npe mi wa ’do Re."
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ’wenumo n’nu eje Re"
+          },
+          {
+            "dynamic": null,
+            "text": "To san ni Kalfari"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Bi mo mbo n’nu ailera,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Ranlowo Re daju,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo mu ailera mi kuro,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi si di mimo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu li Ope mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Si ’gbagbo on ife,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si ’reti ati eje Re"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o nsan ni Kalfari."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "A! eje etutu"
+          },
+          {
+            "dynamic": "pp",
+            "text": "A! ore ’rapada"
+          },
+          {
+            "dynamic": "cr",
+            "text": "A! ebun Kristi Oluwa wa"
+          },
+          {
+            "dynamic": "mf",
+            "text": "L’okun, ododo wa."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo mbo Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo mbo sodo Re"
+        },
+        {
+          "dynamic": "cr",
+          "text": "We mi ninu eje Re"
+        },
+        {
+          "dynamic": null,
+          "text": "To nsan ni Kalfari."
+        }
+      ]
+    }
+  }
+}

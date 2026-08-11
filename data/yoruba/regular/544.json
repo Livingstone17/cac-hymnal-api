@@ -1,0 +1,128 @@
+{
+  "id": 544,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "10.4.10.4.10.10.",
+  "title": "Ko mi li ona Re Oluwa, ki O si to mi li ona otito.",
+  "scripture": "OD. 27:11",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Jesu, ’Wo t’o npe omode mora,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo wa sodo Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "JO di mi mu, K’O si ba mi soro"
+        },
+        {
+          "dynamic": null,
+          "text": "Sin mi rele;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nma ba ya kuro lona iye,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’agutan Re ma di ije f’esu."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo feran ranti p’ese mimo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti rin-na mi."
+        },
+        {
+          "dynamic": null,
+          "text": "L’opopo aye at’ona hiha"
+        },
+        {
+          "dynamic": null,
+          "text": "Pel’Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe O muyon ri l’aya Maria,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe O si jise f’awon obi Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Jesu Onirele, jek’ Okan mi"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o kun f’ese"
+        },
+        {
+          "dynamic": null,
+          "text": "Di mimo, lailabawon, bi Tire,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ma gbe ‘be"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbana un o mo Olorun Baba mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o ma gberu l’ogbon at’agbara."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olugbala, ’WO ni un o korin si"
+        },
+        {
+          "dynamic": null,
+          "text": "Li owuro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iyin y’o so igba ’banuje mi"
+        },
+        {
+          "dynamic": null,
+          "text": "D’igba ayo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ’se ati ninu ere mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Fe re y’o je ofin at’ayo mi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

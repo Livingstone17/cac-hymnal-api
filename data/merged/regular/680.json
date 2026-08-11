@@ -1,0 +1,372 @@
+{
+  "id": 680,
+  "type": "regular",
+  "english": {
+    "id": 680,
+    "language": "english",
+    "type": "regular",
+    "category": "CONSECRATION & SACRIFICE",
+    "meter": "6.6.6.6.D.",
+    "title": "I gave My life for Thee",
+    "scripture": "John. 13:38",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I gave My life for Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "My precious blood I shed,"
+          },
+          {
+            "dynamic": null,
+            "text": "That thou might’st ransomed be,"
+          },
+          {
+            "dynamic": null,
+            "text": "And quicken’d from the dead."
+          },
+          {
+            "dynamic": null,
+            "text": "I gave My life for thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "What hast thou giv’n for Me?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I spent long years for thee"
+          },
+          {
+            "dynamic": null,
+            "text": "In weariness and woe,"
+          },
+          {
+            "dynamic": null,
+            "text": "That an eternity"
+          },
+          {
+            "dynamic": null,
+            "text": "Of joy thou mightest know."
+          },
+          {
+            "dynamic": null,
+            "text": "I spent long years for thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "Hast thou spent one for Me?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My Fathers home of light,"
+          },
+          {
+            "dynamic": null,
+            "text": "My rainbow-circled throne"
+          },
+          {
+            "dynamic": null,
+            "text": "I left, for earthly night,"
+          },
+          {
+            "dynamic": null,
+            "text": "For wand’rings sad and lone"
+          },
+          {
+            "dynamic": null,
+            "text": "I left it all for thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "Hast thou left aught for Me?"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I suffer’d much for thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "More than thy tongue can tell"
+          },
+          {
+            "dynamic": null,
+            "text": "Of bitterest agony,"
+          },
+          {
+            "dynamic": null,
+            "text": "To rescue thee from hell."
+          },
+          {
+            "dynamic": null,
+            "text": "I suffered much for thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "What canst thou bear for Me?"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And I have brought to thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Down from My home above,"
+          },
+          {
+            "dynamic": null,
+            "text": "Salvation full and free,"
+          },
+          {
+            "dynamic": null,
+            "text": "My pardon and My love."
+          },
+          {
+            "dynamic": null,
+            "text": "Great gifts, I brought to thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "What hast thou brought to Me?"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh, let thy life be given,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy years for Me be spent,"
+          },
+          {
+            "dynamic": null,
+            "text": "World-fetters all be riven,"
+          },
+          {
+            "dynamic": null,
+            "text": "And joy with suffering blent!"
+          },
+          {
+            "dynamic": null,
+            "text": "I gave Myself for thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Give thou thyself to Me."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 680,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IYASIMIMO",
+    "meter": "6.6.6.D.",
+    "title": "Jesu wipe: Iwo o ha fi emi re lele nitori mi?",
+    "scripture": "Jn. 13:38",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo f’ara mi fun o,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo ku nitori re,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "K’o le jinde n’n’oku"
+          },
+          {
+            "dynamic": "p",
+            "text": "Mo f’ara mi fun o"
+          },
+          {
+            "dynamic": null,
+            "text": "Kini ‘wo se fun Mi?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Mo f’ojo aye mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Se wahala fun o"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ki iwo ba le mo"
+          },
+          {
+            "dynamic": null,
+            "text": "Adun ayeraye;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Mo l’opo' dun fun O,"
+          },
+          {
+            "dynamic": null,
+            "text": "O lo 'kan fun mi bi?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ile ti Baba mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "At'ite ogo mi,"
+          },
+          {
+            "dynamic": "di",
+            "text": "Mo fi sile w’aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo d'alarinkiri;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Mo fi ’le 'tori re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki l'o fi'le fun mi?"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mo jiya po fun o,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti enu ko le so,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo jijakadi nla,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tori igbala re;"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Mo jiya po fun o,"
+          },
+          {
+            "dynamic": null,
+            "text": "O le jiya fun mi?"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo mu igbala nla"
+          },
+          {
+            "dynamic": null,
+            "text": "Lat’ ile Baba mi"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Wa lati fifun o"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati idariji"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo m’ebun wa fun o,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ki lo mu wa fun mi?"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Fi ara re fun Mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi aye re fun Mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Diju si nkan t'aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si wo ohun t'orun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo f’ara mi fun o,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si fara re fun Mi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

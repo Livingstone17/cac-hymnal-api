@@ -1,0 +1,54 @@
+{
+  "id": 500,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "C.M.",
+  "title": "Nwon si nrohin nkan ti o se li ona ati bi o ti di mimo fun won ni bibu akara",
+  "scripture": "Lk. 24:25",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "F’arahan wa n’ibi onje,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma si se lo nihin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Olugbala ba wa joko,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko si ba wa jeun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Fi ife mimo ba wa jeun;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ara on eje Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Onje iye, waini t’orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma bo wa titi lae."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

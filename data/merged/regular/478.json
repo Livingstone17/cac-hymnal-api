@@ -1,0 +1,318 @@
+{
+  "id": 478,
+  "type": "regular",
+  "english": {
+    "id": 478,
+    "language": "english",
+    "type": "regular",
+    "category": "JESUS CHRIST: LOVE OF",
+    "meter": "10.10.10.10 & Ref.",
+    "title": "I am so glad that our Father in heaven",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I am so glad that our Father in heaven"
+          },
+          {
+            "dynamic": null,
+            "text": "Tells of His love in the Book He has given;"
+          },
+          {
+            "dynamic": null,
+            "text": "Wonderful things in the Bible I see;"
+          },
+          {
+            "dynamic": null,
+            "text": "This is the dearest, that Jesus loves me."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Though I forget Him, and wander away,"
+          },
+          {
+            "dynamic": null,
+            "text": "Still He doth love me wherever I stray:"
+          },
+          {
+            "dynamic": null,
+            "text": "Back to His dear loving arms do I flee,"
+          },
+          {
+            "dynamic": null,
+            "text": "When I remember that Jesus loves me."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh, if there’s only one song I can sing,"
+          },
+          {
+            "dynamic": null,
+            "text": "When in His beauty I see the great King,"
+          },
+          {
+            "dynamic": null,
+            "text": "This shall my song in eternity be,"
+          },
+          {
+            "dynamic": null,
+            "text": "“Oh, what a wonder that Jesus loves me!\""
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus loves me, and I know I love Him;"
+          },
+          {
+            "dynamic": null,
+            "text": "Love brought Him down my poor soul to redeem;"
+          },
+          {
+            "dynamic": null,
+            "text": "Yes, it was love made Him die on the tree,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, I am certain that Jesus loves me!"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "If one should ask of me, how can I tell?"
+          },
+          {
+            "dynamic": null,
+            "text": "Glory to Jesus, I know very well!"
+          },
+          {
+            "dynamic": null,
+            "text": "God's Holy Spirit with mine doth agree,"
+          },
+          {
+            "dynamic": null,
+            "text": "Constantly witnessing Jesus loves me."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In this assurance I find sweetest rest,"
+          },
+          {
+            "dynamic": null,
+            "text": "Trusting in Jesus, I know I am blest;"
+          },
+          {
+            "dynamic": null,
+            "text": "Satan, dismayed, from my soul now doth flee,"
+          },
+          {
+            "dynamic": null,
+            "text": "When I just tell him that Jesus loves me."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I am so glad that Jesus loves me,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus loves me, Jesus loves me."
+        },
+        {
+          "dynamic": null,
+          "text": "I am so glad that Jesus loves me,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus loves even me."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 478,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "10.10.10.10. & Ref.",
+    "title": "Kiyesi, iru ife ti Baba ti fun wa, Pe ki a le ma pe wa ni omo Olorun",
+    "scripture": "I Jn3:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Mo yo pupo pe Baba wa orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Bot’ife Re ninu ’we t’O fun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo r’ohun ’yanu ninu Bibeli,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyi s’OWON ju pe, Jesu fe mi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "’Gba mo gbagbe Re, ti emi sa lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "O fe mi sibe, O wa mi kiri;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo yara pada s’apa anu Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbati mo ranti pe Jesu fe mi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Bi o se orin kan l’emi le ko,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gba mo r’Oba nla ninu ewa Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyi ni yo ma j’orin mi titi,"
+          },
+          {
+            "dynamic": null,
+            "text": "A! iyanu ni pe, Jesu fe mi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Jesu fe mi, mo si mo pe mo f’E,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife lo mu wa r’okan mi pada"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife lo m’U k’o ku l’ori igi"
+          },
+          {
+            "dynamic": null,
+            "text": "O da mi loju pe, Jesu fe mi."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Emi-o ti se dahun b’a bi mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun ti ogo Oluwa mi je?"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi mimo njeri nin’okan mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni igba gbogbo pe, Jesu fe mi."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ni’gbekele yi ni mo r’isimi,"
+          },
+          {
+            "dynamic": null,
+            "text": "N’igbekele Krist’ mo d’alabukun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Satan damu sa kuro l’okan mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigba mo so fun pe, Jesu fe mi."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Mo yo pupo pe Jesu fe mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "JESU fe mi, Jesu fe mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo yo pupo pe Jesu fe mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu feran’emi."
+        }
+      ]
+    }
+  }
+}

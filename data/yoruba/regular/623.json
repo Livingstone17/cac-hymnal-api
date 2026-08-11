@@ -1,0 +1,159 @@
+{
+  "id": 623,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA FUN IWOSAN",
+  "meter": "7.7.7.7.",
+  "title": "Tujuka, a dari ese re ji O.",
+  "scripture": "Mat. 9:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu, nigba aye Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ko dekun wo arun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbe irora aisan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko kan O k’o bo ’le ri,"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oju anu Re ko gba"
+        },
+        {
+          "dynamic": null,
+          "text": "K’elese ma je ’rora,"
+        },
+        {
+          "dynamic": "di",
+          "text": "B’o tile je pe’ya na"
+        },
+        {
+          "dynamic": null,
+          "text": "To si i fun ese re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ninu ija ki emi"
+        },
+        {
+          "dynamic": null,
+          "text": "Le bo l’owo iparun,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ko gbagbe p’alafia"
+        },
+        {
+          "dynamic": null,
+          "text": "To s’eran ara pelu."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "B’alaisan ijo wa wo"
+        },
+        {
+          "dynamic": null,
+          "text": "Lor’ akete irora,"
+        },
+        {
+          "dynamic": null,
+          "text": "Onisegun Ododo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Se awotan arun re."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "F’opo itunu fun u,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o le gbe ara le O,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o mo pe Iwo nikan"
+        },
+        {
+          "dynamic": null,
+          "text": "L’O le pa, l’O le gbala."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ma je k’o siyemeji,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki irora mu bo ’hun"
+        },
+        {
+          "dynamic": "p",
+          "text": "Fun l’ebun lati wipe"
+        },
+        {
+          "dynamic": null,
+          "text": "“B’iye, b’iku, ife Re \""
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "K’o le wu O lati wo"
+        },
+        {
+          "dynamic": null,
+          "text": "Alaisan ijo wa san,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi beko, awa mo pe"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun rere ni ife Re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

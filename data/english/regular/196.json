@@ -1,0 +1,94 @@
+{
+  "id": 196,
+  "language": "english",
+  "type": "regular",
+  "category": "INVITATION",
+  "meter": "P.M.",
+  "title": "Come oh come when Christ is Calling,",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Come oh come when Christ is Calling,"
+        },
+        {
+          "dynamic": null,
+          "text": "Linger not in paths of sin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sever ev’ry tie that binds you,"
+        },
+        {
+          "dynamic": null,
+          "text": "And the heav’nly race begin,"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Come oh come, while Christ is Pleading"
+        },
+        {
+          "dynamic": null,
+          "text": "Oh, what love his tones convey!"
+        },
+        {
+          "dynamic": null,
+          "text": "Will you slight His proffer’d mercy,"
+        },
+        {
+          "dynamic": null,
+          "text": "Will you longer from him stray!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Come, oh come, delay no longer,"
+        },
+        {
+          "dynamic": null,
+          "text": "For th’ accepted time is now;"
+        },
+        {
+          "dynamic": null,
+          "text": "Yield, oh yield yourself to Jesus,"
+        },
+        {
+          "dynamic": null,
+          "text": "And before his sceptre bow."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Calling now, calling now,"
+      },
+      {
+        "dynamic": null,
+        "text": "Hear the saviour calling now,"
+      },
+      {
+        "dynamic": null,
+        "text": "Calling now, calling now,"
+      },
+      {
+        "dynamic": null,
+        "text": "Hear the saviour calling now."
+      }
+    ]
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "id": 635,
+  "type": "regular",
+  "english": {
+    "id": 635,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER & ASSURANCE",
+    "meter": null,
+    "title": "He will answer every pray’r",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He will answer every pray’r"
+          },
+          {
+            "dynamic": null,
+            "text": "To his promise I will cling"
+          },
+          {
+            "dynamic": null,
+            "text": "He has never chnag’d for fail’d"
+          },
+          {
+            "dynamic": null,
+            "text": "Glory to his name."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He will answer every pray’r"
+          },
+          {
+            "dynamic": null,
+            "text": "To his promise I will cling"
+          },
+          {
+            "dynamic": null,
+            "text": "I know He’ll ne’er deceive me,"
+          },
+          {
+            "dynamic": null,
+            "text": "Glory to His name."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He will answer every pray’r"
+          },
+          {
+            "dynamic": null,
+            "text": "Let us ask from him in faith"
+          },
+          {
+            "dynamic": null,
+            "text": "With his holy spirit’s help"
+          },
+          {
+            "dynamic": null,
+            "text": "Glory to His name."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He will answer every pray’r"
+          },
+          {
+            "dynamic": null,
+            "text": "Come thou to the mercy seat"
+          },
+          {
+            "dynamic": null,
+            "text": "Blest assurance you’ll receive"
+          },
+          {
+            "dynamic": null,
+            "text": "Glory to his name."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 635,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA ATI IGBAGBO",
+    "meter": "7.7.7.5.",
+    "title": "Bere a o si fifun nyin.",
+    "scripture": "Mat. 7:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Y’o dahun gbogb’ adura"
+          },
+          {
+            "dynamic": null,
+            "text": "Ileri ati ’fe Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko sa ti yi pada ri;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo f’oko Re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Y’ o dahun gbogb’ adura"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o ro mo ileri Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo mo On ko je da mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo f’oko Re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Y’o dahun gbogb’adura"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ka bere ni ’gbagbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi Re nran ni lowo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo foko Re."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Y’o dahun gbogb’ adura"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa sibi ite anu"
+          },
+          {
+            "dynamic": null,
+            "text": "O ri idaniloju"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo foko Re."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

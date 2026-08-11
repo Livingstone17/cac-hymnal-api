@@ -1,0 +1,328 @@
+{
+  "id": 202,
+  "type": "regular",
+  "english": {
+    "id": 202,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "8.7.8.7.8.7.",
+    "title": "Come, ye sinners, poor and wretched",
+    "scripture": "Matthew 11:28",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, ye sinners, poor and wretched,"
+          },
+          {
+            "dynamic": null,
+            "text": "Come in mercy’s gracious hour,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus ready stands to save you,"
+          },
+          {
+            "dynamic": null,
+            "text": "Full of pity, love and pow'r:"
+          },
+          {
+            "dynamic": null,
+            "text": "He is able, He is willing; doubt no more."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, ye needy, come and welcome,"
+          },
+          {
+            "dynamic": null,
+            "text": "God's free bounty glorify;"
+          },
+          {
+            "dynamic": null,
+            "text": "True belief and true repentance,"
+          },
+          {
+            "dynamic": null,
+            "text": "Every grace that brings you nigh,"
+          },
+          {
+            "dynamic": null,
+            "text": "Without money, Come to Jesus Christ and buy."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let not conscience make you linger,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nor of fitness fondly dream;"
+          },
+          {
+            "dynamic": null,
+            "text": "All the fitness he requireth"
+          },
+          {
+            "dynamic": null,
+            "text": "Is to feel your need of him;"
+          },
+          {
+            "dynamic": null,
+            "text": "This he gives you, 'Tis the Spirit's rising beam."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, ye weary, heavy laden,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lost and ruin’d by the fall;"
+          },
+          {
+            "dynamic": null,
+            "text": "If you tarry till you're better,"
+          },
+          {
+            "dynamic": null,
+            "text": "You will never come at all:"
+          },
+          {
+            "dynamic": null,
+            "text": "Not the righteous, Sinners Jesus came to call."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lo! The incarnate God, ascended,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pleads the merit of his blood;"
+          },
+          {
+            "dynamic": null,
+            "text": "Venture on him, venture wholly,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let no other trust intrude:"
+          },
+          {
+            "dynamic": null,
+            "text": "None but Jesus, Can do helpless sinners good."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Saints and angels, join’d in concert"
+          },
+          {
+            "dynamic": null,
+            "text": "Sing the praises of the Lamb"
+          },
+          {
+            "dynamic": null,
+            "text": "While the blissful seats of heaven"
+          },
+          {
+            "dynamic": null,
+            "text": "Sweetly echo with his name:"
+          },
+          {
+            "dynamic": null,
+            "text": "Hallelujah! Sinners here may sing the same."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 202,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE SI IRONUPIWADA",
+    "meter": "8.7.8.7.11.",
+    "title": "Enikeni ti o ba sife, ki o gba omi iye na lo fe",
+    "scripture": "Ifi- 22:17",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "O tosi elese, e wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa ni wakati anu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu setan lati gba yin,"
+          },
+          {
+            "dynamic": null,
+            "text": "O kun f anu at’ife."
+          },
+          {
+            "dynamic": "cr",
+            "text": "O si le, se O mura tan, ma foya."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Eyin alaini, e wa gba"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo Olorun l’ofe"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbagbo toto, ronu toto"
+          },
+          {
+            "dynamic": null,
+            "text": "Or’ofe ti o nfa wa"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Wa ’do Jesu laini owo, sa wa ra."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ma je k’okan yin da yin ro,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mase ro ti aye yin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo yiye t’O mbere ni"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki e sa mo aini yin"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Eyi to fun yin bi ’mole lokan yin."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Eyin f eru npa, fare mu"
+          },
+          {
+            "dynamic": null,
+            "text": "Te sonu te si segbe"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi e duro tit’e o san"
+          },
+          {
+            "dynamic": null,
+            "text": "E ki yoo wa rara;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "F’elese ni, On ko wa f’olododo."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olorun goke l’awo wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "O nfi eje Re bebe,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Gbe ara le patapata,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma gbekele ohun mi,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Jesu nikan l’O le s’elese l’ore."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "ff",
+            "text": "Angeli at’awon mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "Nkorin ’yin Od’agutan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbohungbohun oruko Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Si gba gbogbo orun kan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Aleluya! elese le gberin na."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

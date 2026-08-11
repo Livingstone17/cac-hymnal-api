@@ -1,0 +1,322 @@
+{
+  "id": 915,
+  "type": "regular",
+  "english": {
+    "id": 915,
+    "language": "english",
+    "type": "regular",
+    "category": "THE MINISTRY",
+    "meter": "L.M.",
+    "title": "Lord, speak to me that I may speak",
+    "scripture": "Isa. 50:4",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord, speak to me that I may speak"
+          },
+          {
+            "dynamic": null,
+            "text": "In living echoes of Thy tone;"
+          },
+          {
+            "dynamic": null,
+            "text": "As Thou has sought, so let me seek"
+          },
+          {
+            "dynamic": null,
+            "text": "Thine erring children lost and lone."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh lead me, Lord, that I may lead"
+          },
+          {
+            "dynamic": null,
+            "text": "The wand’ring and the wav’ring feet;"
+          },
+          {
+            "dynamic": null,
+            "text": "O feed me, Lord, that I may feed"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy hung’ring ones with manna sweet."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh strengthen me, that while I stand"
+          },
+          {
+            "dynamic": null,
+            "text": "Firm on the Rock, and strong in Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "I may stretch out a loving hand"
+          },
+          {
+            "dynamic": null,
+            "text": "To wrestlers with the troubl’d sea."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh teach me, Lord, that I may teach"
+          },
+          {
+            "dynamic": null,
+            "text": "The precious things Thou dost impart;"
+          },
+          {
+            "dynamic": null,
+            "text": "And wing my words, that they may reach"
+          },
+          {
+            "dynamic": null,
+            "text": "The hidden depths of many a heart."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh give Thine own sweet rest to me,"
+          },
+          {
+            "dynamic": null,
+            "text": "That I may speak with soothing power"
+          },
+          {
+            "dynamic": null,
+            "text": "A word in season, as from Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "To weary ones in needful hour."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh fill me with Thy fullness, Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "Until my very heart overflow"
+          },
+          {
+            "dynamic": null,
+            "text": "In kindling thought and glowing word,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy love to tell, Thy praise to show."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh use me, Lord, use even me,"
+          },
+          {
+            "dynamic": null,
+            "text": "Just as Thou wilt, and when, and where,"
+          },
+          {
+            "dynamic": null,
+            "text": "Until Thy blessed face I see,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy rest, Thy joy, Thy glory share."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 915,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE SI ISE IRANSE",
+    "meter": "L.M.",
+    "title": "Ki emi ki o le mo bi a ti i soro li akoko fun alare.",
+    "scripture": "Isa. 50:4.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ko mi Oluwa, bi a ti"
+          },
+          {
+            "dynamic": null,
+            "text": "Je gbohungbohun oro Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "B’o ti wa mi, je k’emi wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon omo Re t’o ti nu."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "To mi, Oluwa, ki nle to"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon asako si ona;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bo mi Oluwa, ki nle fi"
+          },
+          {
+            "dynamic": null,
+            "text": "Manna Re b’awon t’ebi npa"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Fun mi l’agbara: fi ese"
+          },
+          {
+            "dynamic": null,
+            "text": "Mi mule lori apata;"
+          },
+          {
+            "dynamic": "di",
+            "text": "Ki nle na owo igbala"
+          },
+          {
+            "dynamic": null,
+            "text": "S’awon t’o nri sinu ese"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ko mi Oluwa, ki nle fi"
+          },
+          {
+            "dynamic": null,
+            "text": "Eko rere Re k’elomi;"
+          },
+          {
+            "dynamic": null,
+            "text": "F'iye f‘oro mi, k'o le fo"
+          },
+          {
+            "dynamic": null,
+            "text": "De ikoko gbogbo okan"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "F’isimi didun Re fun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nle mo, bo ti ye lati"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi pelepele s’oro Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun awon ti are ti mu."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Fi ekun ore Re fun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi okan mi y’o fi kun"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun tara l’ero at’oro"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati kede ’fe oun ’yin Re"
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lo mi, Oluwa, a n’emi"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi o ti fe, nigbakugba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi em’o fi r’oju Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti un o pin ninu ogo Re"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "id": 246,
+  "type": "regular",
+  "english": {
+    "id": 246,
+    "language": "english",
+    "type": "regular",
+    "category": "REPENTANCE",
+    "meter": "L.M.",
+    "title": "Jesus the sinner's Friend, to Thee",
+    "scripture": "Matthew 11:28",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus the sinner's Friend, to Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lost and undone, for aid I flee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Weary of earth, myself, and sin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Open Thine arms, and take me in!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Pity, and heal my sin-sick soul;"
+          },
+          {
+            "dynamic": null,
+            "text": "'Tis Thou alone canst make me whole;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fallen, till in me Thine image shine,"
+          },
+          {
+            "dynamic": null,
+            "text": "And cursed I am, till Thou art mine."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The mansion for Thyself prepare,"
+          },
+          {
+            "dynamic": null,
+            "text": "Dispose my heart by ent’ring there;"
+          },
+          {
+            "dynamic": null,
+            "text": "'Tis this alone can make me clean,"
+          },
+          {
+            "dynamic": null,
+            "text": "'Tis this alone can cast out sin."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "At last I own it cannot be"
+          },
+          {
+            "dynamic": null,
+            "text": "That I should fit myself for Thee:"
+          },
+          {
+            "dynamic": null,
+            "text": "Here then to Thee I all resign;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thine is the work and only Thine."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "What shall I say Thy grace to move?"
+          },
+          {
+            "dynamic": "p",
+            "text": "Lord, I am sin, but Thou art love:"
+          },
+          {
+            "dynamic": null,
+            "text": "I give up every plea beside-"
+          },
+          {
+            "dynamic": null,
+            "text": "Lord, I am lost, but Thou hast died!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 246,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "L.M",
+    "title": "E wa sodo mi gbogbo enyin ti nsise, emi o si fi isimi fun yin.",
+    "scripture": "Mat. 11:28",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Jesu ’Wo ore elelse,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo wa ’ranwo wa sodo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Aye ati ese su mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Na apa Re k’O si gba mi!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Fi anu wo okan mi san;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo l’o le se awotan mi;"
+          },
+          {
+            "dynamic": "di",
+            "text": "Mo ti subu, mo si segbe,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’aworan Re to tan n’nu mi"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Pese ’bugbe na fun ’ra Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi ife wonu okan mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bayi ni mo le di mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ese ki o ba mi gbe."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mo jewo pe agbara mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko le mu mi ye ni Tire;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Jesu, ise na Tire ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo jewo gbogbo re fun O."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Kini uno fi ro ore Re?"
+          },
+          {
+            "dynamic": null,
+            "text": "Ese ni mi, ife ni O;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Eyi nikan l’ebe mi pe"
+          },
+          {
+            "dynamic": "pp",
+            "text": "Mo segbe, sugbon, ’Wo ti ku!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

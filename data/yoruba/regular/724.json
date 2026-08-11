@@ -1,0 +1,160 @@
+{
+  "id": 724,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "7.6.7.6.D.",
+  "title": "Nitorina, e gbe gbogbo ihamora Olorun WO.",
+  "scripture": "Efe. 6:13",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Duro, duro fun Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyin Om’ogun Krist’"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbe asia Re s’oke"
+        },
+        {
+          "dynamic": null,
+          "text": "A ko gbodo fe ku;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Lat’ isegun de 'segun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni y’o to ogun Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Tit’ ao segun gbogb’ ota"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti Krist’ y’O j’Oluwa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Duro, duro fun Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’eti s’ohun ipe"
+        },
+        {
+          "dynamic": null,
+          "text": "Jade lo s’oju ija"
+        },
+        {
+          "dynamic": null,
+          "text": "Loni ojo nla Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyin akin ti nja fun"
+        },
+        {
+          "dynamic": null,
+          "text": "Larin ainiye ota,"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu ewu e ni ’gboya,"
+        },
+        {
+          "dynamic": null,
+          "text": "E ko ’ju ’ja s’ota"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Duro, duro fun Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Duro l’agbara Re;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ipa eniyan ko to,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma gbekele tire,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Di ’hamora ’hinrere,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma s’ona, ma gbadua,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’ise tab’ ewu ba pe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma se alaide ’be."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Duro, duro fun Jesu,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Ija na ki y’o pe;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Oni, ariwo ogun,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ola, orin ’segun!"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Eni t’o ba si segun!"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o gba ade iye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o ma ba Oba ogo"
+        },
+        {
+          "dynamic": null,
+          "text": "J’oba titi laelae."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

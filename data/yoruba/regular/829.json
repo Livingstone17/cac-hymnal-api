@@ -1,0 +1,136 @@
+{
+  "id": 829,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AYO IGBALA ATI ISEGUn",
+  "meter": "L.M.&Ref.",
+  "title": "E mayo ninu Oluwa nigbagbogbo.",
+  "scripture": "Fili. 4:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Eyo n’nu Oluwa, e yo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyin t’okan re se dede;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyin t’o ti yan Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Le ’banuje at’aro lo"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "E yo ’tori On l’Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’aye ati l’orun pelu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro Re bori ohun gbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "O l’agbara lati gbala."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "’Gbat’ e ba nja ija rere,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ota fere bori yin;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ogun Olorun t’e ko ri"
+        },
+        {
+          "dynamic": null,
+          "text": "Po ju awon ota yin lo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "B’okunkun tile yi o ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu isudede gbogbo,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Mase je k’okan re damu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa gbekel’Oluwa d’opin."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "E yo n’nu Oluwa, e yo,"
+        },
+        {
+          "dynamic": null,
+          "text": "E korin iyin Re kikan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi duru ati ohun ko"
+        },
+        {
+          "dynamic": null,
+          "text": "Aleluyal’ohungoro."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "E yo! E yo!"
+      },
+      {
+        "dynamic": null,
+        "text": "E yo n’nu Oluwa, e yo!"
+      },
+      {
+        "dynamic": null,
+        "text": "E yo!E yo"
+      },
+      {
+        "dynamic": null,
+        "text": "E yo n’nu Oluwa, e yo!"
+      }
+    ]
+  }
+}

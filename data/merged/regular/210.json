@@ -1,0 +1,363 @@
+{
+  "id": 210,
+  "type": "regular",
+  "english": {
+    "id": 210,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "7.6.7.6.D. & Ref.",
+    "title": "The Gospel bells are ringing",
+    "scripture": "John 3:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Gospel bells are ringing"
+          },
+          {
+            "dynamic": null,
+            "text": "Over land, from sea to sea;"
+          },
+          {
+            "dynamic": null,
+            "text": "Blessed news of free salvation"
+          },
+          {
+            "dynamic": null,
+            "text": "Do they offer you and me:"
+          },
+          {
+            "dynamic": null,
+            "text": "\"For God so loved the world"
+          },
+          {
+            "dynamic": null,
+            "text": "That His only Son He gave,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whosoe'er believeth in Him"
+          },
+          {
+            "dynamic": null,
+            "text": "Everlasting life shall have.\""
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Gospel bells invite us"
+          },
+          {
+            "dynamic": null,
+            "text": "To a feast prepared for all;"
+          },
+          {
+            "dynamic": null,
+            "text": "Do not slight the invitation,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nor reject the gracious call:"
+          },
+          {
+            "dynamic": null,
+            "text": "\"I am the Bread of life;"
+          },
+          {
+            "dynamic": null,
+            "text": "Eat of Me, thou hungry soul,"
+          },
+          {
+            "dynamic": null,
+            "text": "Though your sins be red as crimson"
+          },
+          {
+            "dynamic": null,
+            "text": "They shall be as white as wool.\""
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Gospel bells give warning"
+          },
+          {
+            "dynamic": null,
+            "text": "As they sound from day to day,"
+          },
+          {
+            "dynamic": null,
+            "text": "Of the fate which doth await them"
+          },
+          {
+            "dynamic": null,
+            "text": "Who for ever will delay:"
+          },
+          {
+            "dynamic": null,
+            "text": "\"Escape thou for thy life,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tarry not in all the plain,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nor behind thee look, oh never,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lest thou be consumed in pain.\""
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Gospel bells are joyful"
+          },
+          {
+            "dynamic": null,
+            "text": "As they echo far and wide,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bearing notes of perfect pardon"
+          },
+          {
+            "dynamic": null,
+            "text": "Through a Saviour crucified:"
+          },
+          {
+            "dynamic": null,
+            "text": "\"Good tidings of great joy"
+          },
+          {
+            "dynamic": null,
+            "text": "To all people do I bring,"
+          },
+          {
+            "dynamic": null,
+            "text": "Unto you is born a Saviour"
+          },
+          {
+            "dynamic": null,
+            "text": "Which is Christ the Lord and King.\""
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Gospel bells, how they ring!"
+        },
+        {
+          "dynamic": null,
+          "text": "Over land from sea to sea;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gospel bells, freely bring"
+        },
+        {
+          "dynamic": null,
+          "text": "Blessed news to you and me."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 210,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "7.7.8.7.6.7.8.7. & Ref.",
+    "title": "Nitori Olorun fe araye tobe ge, ti o fi Ome bibi Re kan soso fun ni",
+    "scripture": "Jn. 3:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Agogoihinrere"
+          },
+          {
+            "dynamic": null,
+            "text": "Nlu lat’ilu de ilu,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Bukun ati ’gbala ofe"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni won fun o at’emi,"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Olorun f’ araye"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o fi Omo Re fun wa;"
+          },
+          {
+            "dynamic": "f",
+            "text": "F’enikeni ti o gb’A gbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o ni ’ye ainipekun."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Agogo ihinrere"
+          },
+          {
+            "dynamic": null,
+            "text": "Npe wa si ase nla na,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Jo, ma ko ipe Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma si ko ’pe or’ofe,"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Akara ’ye l’Emi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je n’nu re okan ebi,"
+          },
+          {
+            "dynamic": "p",
+            "text": "B’ese re pon bi ododo"
+          },
+          {
+            "dynamic": "mf",
+            "text": "’Won y’o funfun bi owu."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Agogo na nma nkilo"
+          },
+          {
+            "dynamic": null,
+            "text": "B’o ti nlu lojojumo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni p’ohun to le de b’awon"
+          },
+          {
+            "dynamic": null,
+            "text": "To f akoko jafara"
+          },
+          {
+            "dynamic": "f",
+            "text": "S’asala f’emi re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma duro ni petele"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Mase b’oju wo eyin re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki egbe ma se ba o."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ayo ni agogo na,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Fi nlu kakiri aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "NSO nipa ti idariji"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti Jesu y’o fi fun wa"
+          },
+          {
+            "dynamic": null,
+            "text": "’Hinrere t’ayo nla"
+          },
+          {
+            "dynamic": null,
+            "text": "L’o mu wa fun gbogb’ eniyan,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Fun ol’abi Olugbala"
+          },
+          {
+            "dynamic": null,
+            "text": "Krist’ Oluwa at’Oba."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "’Hinrere b’o ti ndun"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati ilu de ilu,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Hinrere l’ofe ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Hinrere to n’ibukun."
+        }
+      ]
+    }
+  }
+}

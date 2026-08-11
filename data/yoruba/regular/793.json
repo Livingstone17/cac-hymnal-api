@@ -1,0 +1,115 @@
+{
+  "id": 793,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "10.10.10.8. & Ref.",
+  "title": "Eyin ni imOle aye.",
+  "scripture": "Mat. 5:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo fe ki nje imole fun Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibikibi, ki nfi ewa Re han,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nma dagba n’nu ore-ofe Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Kinje imole Re l’aye."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Mo fe ki nje imole fun Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ayo tabi ibanuje;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nje ’ranlowo f’awon t’eru npa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nje imole Re l’aye."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo fe ki nje imole fun Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Imole ninu aye ese yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nmu awon ti nsako pada bo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nma gbe oruko Re ga."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo fe ki nje imole fun Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nfi tayotayo sure ’je mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ngbekele or’ofe Re nikan"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi uno fi ri oju Re"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Ki ntan imole, ki ntan imole,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ki ntan ’mole, ife atorunwa;"
+      },
+      {
+        "dynamic": null,
+        "text": "Ki nma f’ogo fun l’osan at’oru,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ki nma tan ’mole fun Jesu."
+      }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": 729,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "9.6.9.6. Ref.",
+  "title": "Sugbon, awon ti o ba duro, de Oluwa yio tun agbara won se.",
+  "scripture": "Isa. 40:31",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Eyin olukore nin'oko"
+        },
+        {
+          "dynamic": null,
+          "text": "T’are fere mu tan"
+        },
+        {
+          "dynamic": "cr",
+          "text": "E roju duro de Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y'o s’agbara d'otun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Nigba are ati ’rewesi,"
+        },
+        {
+          "dynamic": null,
+          "text": "A ngb’okan wa si O;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Leyin t’a gba Olugbala gbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki l’ao tun beru."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "E yo! O mba wa gbe l’ojojo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ani titi d’opin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Woke! esi ma tesiwaju."
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o fun nyin l’agbara."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Awon t’o duro d’Oluwa,"
+      },
+      {
+        "dynamic": null,
+        "text": "Y’o s’agbara won d’otun,"
+      },
+      {
+        "dynamic": "f",
+        "text": "Won o fi iye fo,"
+      },
+      {
+        "dynamic": null,
+        "text": "Won o fi iye fo bi idi,"
+      },
+      {
+        "dynamic": null,
+        "text": "Won o sa, won ki y’o kare"
+      },
+      {
+        "dynamic": null,
+        "text": "Won o rin, ki y’o re won"
+      },
+      {
+        "dynamic": null,
+        "text": "Won o sa, won ki y’o kare"
+      },
+      {
+        "dynamic": null,
+        "text": "Won o rin, ki y’o re won"
+      },
+      {
+        "dynamic": null,
+        "text": "Won o sa, won ki y’o kare"
+      },
+      {
+        "dynamic": null,
+        "text": "Y’o rin, k’y’o re won."
+      }
+    ]
+  }
+}

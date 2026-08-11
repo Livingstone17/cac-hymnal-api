@@ -1,0 +1,280 @@
+{
+  "id": 929,
+  "type": "regular",
+  "english": {
+    "id": 929,
+    "language": "english",
+    "type": "regular",
+    "category": "FELLOWSHIP & PARTING",
+    "meter": "S.M.D.",
+    "title": "And are we yet alive",
+    "scripture": "Ps. 92:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And are we yet alive"
+          },
+          {
+            "dynamic": null,
+            "text": "And see each others face"
+          },
+          {
+            "dynamic": null,
+            "text": "Glory and praise to Jesus give"
+          },
+          {
+            "dynamic": null,
+            "text": "For his redeeming grace!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Preserv’d by power divine"
+          },
+          {
+            "dynamic": null,
+            "text": "To full salvation here"
+          },
+          {
+            "dynamic": null,
+            "text": "Again in Jesus praise we join"
+          },
+          {
+            "dynamic": null,
+            "text": "And in his sight appear."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "What troubles have we seen"
+          },
+          {
+            "dynamic": null,
+            "text": "What conflicts have we passed"
+          },
+          {
+            "dynamic": null,
+            "text": "Fightings without and fears within"
+          },
+          {
+            "dynamic": null,
+            "text": "Since we assembled last!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "But out of all the Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "Has brought us by his love"
+          },
+          {
+            "dynamic": null,
+            "text": "And still he doth his help afford"
+          },
+          {
+            "dynamic": null,
+            "text": "And hides our life above."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Then let us make our boast"
+          },
+          {
+            "dynamic": null,
+            "text": "Of his redeeming power"
+          },
+          {
+            "dynamic": null,
+            "text": "Which saves us to the uttermost"
+          },
+          {
+            "dynamic": null,
+            "text": "Till we can sin no more."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let us take up the cross"
+          },
+          {
+            "dynamic": null,
+            "text": "Till we the crown obtain"
+          },
+          {
+            "dynamic": null,
+            "text": "And gladly reckon all things loss"
+          },
+          {
+            "dynamic": null,
+            "text": "So we may Jesus gain."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 929,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA FUN ARINRIN-AJO ATI IPINYA",
+    "meter": "S.M.",
+    "title": "Ohun rere ni lati ma fi ope fun Oluwa.",
+    "scripture": "OD. 92:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "A mbe l’aye sibe,"
+          },
+          {
+            "dynamic": null,
+            "text": "A si tun 'ra wa ri?"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo at’iyin fun Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ore ofe Re!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oluwa pa wa mo"
+          },
+          {
+            "dynamic": null,
+            "text": "S'ekun ‘gbala nihin"
+          },
+          {
+            "dynamic": "f",
+            "text": "A tun dapo k’a yin Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "A mbe niwaju Re"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Iponju t’a ti ri,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iya ti a ti je"
+          },
+          {
+            "dynamic": null,
+            "text": "Ija l’ode, eru n’inu"
+          },
+          {
+            "dynamic": null,
+            "text": "Leyin t’ape kehin!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Sugbon Jesu fi ‘fe"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o wa n’nu gbogbo re;"
+          },
+          {
+            "dynamic": null,
+            "text": "O si nran wa lowo sibe"
+          },
+          {
+            "dynamic": null,
+            "text": "O nap emi wa mo"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "E je ki a maa fi"
+          },
+          {
+            "dynamic": null,
+            "text": "’Rapada Re s’ogo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti y’o gba wa la de opin,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbat’a ki o se mo"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "di",
+            "text": "K’a gbe agbelebu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi a o gb’ade;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a ka ohun gbogbo s’ofo"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ale jere Jesu."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "id": 164,
+  "type": "regular",
+  "english": {
+    "id": 164,
+    "language": "english",
+    "type": "regular",
+    "category": "CHRISTMAS",
+    "meter": null,
+    "title": "Christians lift your voice in praises",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Christians lift your voice in"
+          },
+          {
+            "dynamic": null,
+            "text": "Praises on this memorable day"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear the voices of the angels"
+          },
+          {
+            "dynamic": null,
+            "text": "Singing praises to our God."
+          },
+          {
+            "dynamic": null,
+            "text": "Singing praises,"
+          },
+          {
+            "dynamic": null,
+            "text": "Singing praises"
+          },
+          {
+            "dynamic": null,
+            "text": "Peace on the earth goodwill to men."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let the whole earth now sing praises"
+          },
+          {
+            "dynamic": null,
+            "text": "To the glorious Lord and King"
+          },
+          {
+            "dynamic": null,
+            "text": "The begotten son of father"
+          },
+          {
+            "dynamic": null,
+            "text": "Who is born of virgin’s birth"
+          },
+          {
+            "dynamic": null,
+            "text": "Wonderful Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wonderful Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "Is the saviour born today."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In the midst of chaos and danger"
+          },
+          {
+            "dynamic": null,
+            "text": "And the evils of the world"
+          },
+          {
+            "dynamic": null,
+            "text": "In the distraction of our sins"
+          },
+          {
+            "dynamic": null,
+            "text": "The son of God come to save."
+          },
+          {
+            "dynamic": null,
+            "text": "The Counselor,"
+          },
+          {
+            "dynamic": null,
+            "text": "The Counselor"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus Christ the prince of peace."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Almighty and most gracious Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "Born today as newly babe"
+          },
+          {
+            "dynamic": null,
+            "text": "Father, who is everlasting"
+          },
+          {
+            "dynamic": null,
+            "text": "Now our controller to be."
+          },
+          {
+            "dynamic": null,
+            "text": "O be joyful,"
+          },
+          {
+            "dynamic": null,
+            "text": "O be joyful"
+          },
+          {
+            "dynamic": null,
+            "text": "The son of David now reings."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He has come to save us from sin"
+          },
+          {
+            "dynamic": null,
+            "text": "Our Advocator to be"
+          },
+          {
+            "dynamic": null,
+            "text": "Satan’s Chain the lord hath broken"
+          },
+          {
+            "dynamic": null,
+            "text": "He is made the glorious being."
+          },
+          {
+            "dynamic": null,
+            "text": "Therefore rejoice,"
+          },
+          {
+            "dynamic": null,
+            "text": "Therefore rejoice"
+          },
+          {
+            "dynamic": null,
+            "text": "We are now sav’d from the death."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 164,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IBI ATI ISE JESU",
+    "meter": "8.7.8.7.8.7.",
+    "title": "Awao mayo, inu wayio si ma dun",
+    "scripture": "OD. 118:24",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Onigbagbo, ebu s’ayo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ojo nla l’eyi fun wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "E gbo bi awon Angeli"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nf’ ogo fun Olorun:"
+          },
+          {
+            "dynamic": null,
+            "text": "Alafia, Alafia"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni fun gbogbo eniyan."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "ff",
+            "text": "Ki gbogbo aye ho fayo,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a f’ogo fun Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Omo bibi Re l’o fun wa"
+          },
+          {
+            "dynamic": "mf",
+            "text": "T’a bi ninu Wundia:"
+          },
+          {
+            "dynamic": null,
+            "text": "En’ Iyanu, En’ Iyanu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni Omo t’a bi loni."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ninu gbogbo rudurudu,"
+          },
+          {
+            "dynamic": null,
+            "text": "On ibi t’o kun aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu idamu nla ese"
+          },
+          {
+            "dynamic": null,
+            "text": "L’Om’ Olorun wa gba wa:"
+          },
+          {
+            "dynamic": null,
+            "text": "Olugbimo, Olugbimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Alade Alafia."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Olorun Olodumare"
+          },
+          {
+            "dynamic": null,
+            "text": "L’abi, bi omo titun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Baba! Eni ayeraye"
+          },
+          {
+            "dynamic": null,
+            "text": "L’o di alakoso wa:"
+          },
+          {
+            "dynamic": "ff",
+            "text": "E bu s’ayo, E bu s’ayo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Omo Dafidi joba."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "O wa gba wa L’OWO ese,"
+          },
+          {
+            "dynamic": null,
+            "text": "O wa d’onigbowo wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati fo itegun Esu"
+          },
+          {
+            "dynamic": null,
+            "text": "A se ni Oba ogo:"
+          },
+          {
+            "dynamic": "f",
+            "text": "E ku ayo, E ku ayo,"
+          },
+          {
+            "dynamic": null,
+            "text": "A gba wa L’OWO iku."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

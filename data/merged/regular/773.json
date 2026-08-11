@@ -1,0 +1,322 @@
+{
+  "id": 773,
+  "type": "regular",
+  "english": {
+    "id": 773,
+    "language": "english",
+    "type": "regular",
+    "category": "ASPIRATION AND HOLINESS",
+    "meter": "C.M.",
+    "title": "O God, I know that Thou art mine",
+    "scripture": "Ps. 51:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O God, I know that Thou art mine"
+          },
+          {
+            "dynamic": null,
+            "text": "And I will not leave Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till all I have become Thine own"
+          },
+          {
+            "dynamic": null,
+            "text": "And I shall be renewed."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I hold to Thee with trembling hands"
+          },
+          {
+            "dynamic": null,
+            "text": "And I will not leave Thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "Till in the faith, I'm established"
+          },
+          {
+            "dynamic": null,
+            "text": "And Thy goodness I know."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When will the moment come! O Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "When Thou will dwell in me;"
+          },
+          {
+            "dynamic": null,
+            "text": "Spirit of life and pow’r and might"
+          },
+          {
+            "dynamic": null,
+            "text": "And of perfect wisdom."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord let the triumph of Thy love"
+          },
+          {
+            "dynamic": null,
+            "text": "Be shed abroad within"
+          },
+          {
+            "dynamic": null,
+            "text": "That my feet may ne’er go astray"
+          },
+          {
+            "dynamic": null,
+            "text": "But, be grounded in Thee."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thy Holy flame, grant that it may"
+          },
+          {
+            "dynamic": null,
+            "text": "Light up within my heart;"
+          },
+          {
+            "dynamic": null,
+            "text": "To burn the dross of wicked lust"
+          },
+          {
+            "dynamic": null,
+            "text": "And melt the heart of stone."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let Thy fire come down from above"
+          },
+          {
+            "dynamic": null,
+            "text": "And consume all my sins"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, Holy Spirit, hear my cry"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, Thou spirit of fire."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Refining fire, come to my heart,"
+          },
+          {
+            "dynamic": null,
+            "text": "Shed Thou Thy light abroad"
+          },
+          {
+            "dynamic": null,
+            "text": "Fill me within with Thy spirit"
+          },
+          {
+            "dynamic": null,
+            "text": "Consecrated to Thee."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 773,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "C.M.",
+    "title": "Da aya titun sinu mi, Olorun: ki o si tun okan diduro sinsin se sinu mi.",
+    "scripture": "OD. 51:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olorun! mo mo O n’temi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nki o fi O sile"
+          },
+          {
+            "dynamic": null,
+            "text": "Tit’ini mi yo di Tire"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ao si SO mi d’otun."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Mo fiwariri di O mu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nki o fi O sile;"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi un o duro n’nu ’gbagbo."
+          },
+          {
+            "dynamic": null,
+            "text": "Ti uno mo ore Re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "’Gbawo l’akoko na yo de"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ’WO yo gbe n’nu mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi iye at’agbara,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’omnira pipe?"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu, tan ife asegun"
+          },
+          {
+            "dynamic": null,
+            "text": "Si inu okan mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ese mi mase yapa mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o mule ninu Re"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ina mimo Iba je le"
+          },
+          {
+            "dynamic": null,
+            "text": "Gberan ni inu mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o jo Idaro 'fekule,"
+          },
+          {
+            "dynamic": null,
+            "text": "K'o si Yo apata"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ina iba je sokale,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o run gbogb’ ese mi:"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa Emi Mimo je ’pe mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi bi ina, wa!"
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ina atunse, wonu mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tan ’mole s’okan mi,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Fi emi Re kun gbogbo re,"
+          },
+          {
+            "dynamic": "mp",
+            "text": "K’o si ya si mimo"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

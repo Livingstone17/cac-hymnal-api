@@ -1,0 +1,117 @@
+{
+  "id": 37,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ALE",
+  "meter": "13.10.13.10",
+  "title": "E ma sin Oluw Ewa iwa mimo.",
+  "scripture": "OD 96:9",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "E sin Oluwa ninu ewa iwa mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "Wole fun k’esi pokik’ ogo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu wura ‘gboran ati turari ‘rele"
+        },
+        {
+          "dynamic": null,
+          "text": "W wole fun Un k’e si juba Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Gbe eru aniyan yin lele lese Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o si ti ka Re ba yin gbe d’ori;"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o tu o ninu, yo si gbo adura re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o to ‘sise re bo ti to fun o"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ma beru lati wo agbala Re, pelu"
+        },
+        {
+          "dynamic": null,
+          "text": "Kiun ninu oro t’o le pe n tire;"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "Ewa otito ati ife owuro,"
+        },
+        {
+          "dynamic": "F",
+          "text": "ebo wonyi la nbere lowo re"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "B’a tile m’awon wonyi wa ni ‘wariri"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "On y’o gba won l’oruko to sowon,"
+        },
+        {
+          "dynamic": "F",
+          "text": "ayo owuro y’o dipo ekun ale"
+        },
+        {
+          "dynamic": null,
+          "text": "Ireti kikun y’o dipo eru."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "E sin Oluwa ninu ewa iwa mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wole fun k’e si pokik’ogo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu wura ‘gboran ati turari ‘rele."
+        },
+        {
+          "dynamic": null,
+          "text": "E wole fun Un ke si juba Re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

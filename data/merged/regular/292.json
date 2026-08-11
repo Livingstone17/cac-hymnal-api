@@ -1,0 +1,235 @@
+{
+  "id": 292,
+  "type": "regular",
+  "english": {
+    "id": 292,
+    "language": "english",
+    "type": "regular",
+    "category": "REDEMPTION",
+    "meter": "9.8.9.8. & Ref.",
+    "title": "Redemption oh, wonderful story",
+    "scripture": "Psalm 49:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Redemption oh, wonderful story,"
+          },
+          {
+            "dynamic": null,
+            "text": "Glad message for you and for me;"
+          },
+          {
+            "dynamic": null,
+            "text": "That Jesus has purchased our pardon"
+          },
+          {
+            "dynamic": null,
+            "text": "And paid all the debt on the tree."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "From death unto life He hath brought us"
+          },
+          {
+            "dynamic": null,
+            "text": "And made us by grace Sons of God;"
+          },
+          {
+            "dynamic": null,
+            "text": "A fountain is opened for sinners;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh wash and be cleaned in the blood."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "No longer shall sin have dominion,"
+          },
+          {
+            "dynamic": null,
+            "text": "Though present to tempt and annoy;"
+          },
+          {
+            "dynamic": null,
+            "text": "For Christ, in His blessed redemption,"
+          },
+          {
+            "dynamic": null,
+            "text": "The power of sin shall destroy."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Accept now God’s offer of mercy;"
+          },
+          {
+            "dynamic": null,
+            "text": "To Jesus, oh, hasten today;"
+          },
+          {
+            "dynamic": null,
+            "text": "For He will receive him that cometh,"
+          },
+          {
+            "dynamic": null,
+            "text": "And never will turn him away."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Believe it, O sinner, believe it,"
+        },
+        {
+          "dynamic": null,
+          "text": "Receive the glad message—’tis true;"
+        },
+        {
+          "dynamic": null,
+          "text": "Trust now in the crucified Saviour,"
+        },
+        {
+          "dynamic": null,
+          "text": "Salvation he offers to you."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 292,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IRAPADA ATI EJE KRISTI",
+    "meter": "9.8.9.8. & Ref.",
+    "title": "Nitori irapada okan WON iyebiye ni.",
+    "scripture": "OD. 49:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Irapada! itan iyanu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ihin ayo fun gbogbo wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu ti ra ’dariji fun wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "O san ’gbese na lor’igi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Omu wa t’inu’ku bo si’ye,"
+          },
+          {
+            "dynamic": null,
+            "text": "O si SO wa d’om’Olorun;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Orisun kan si fun elese"
+          },
+          {
+            "dynamic": null,
+            "text": "We nin’eje na ko si mo"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ese ki y’o le joba wa mo"
+          },
+          {
+            "dynamic": null,
+            "text": "B’o ti wu ko dan wa wo to,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nitori Kristi fi ’rapada"
+          },
+          {
+            "dynamic": null,
+            "text": "Pa ’gbara ese run fun wa."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Gba anu t’Olorun fi lo o."
+          },
+          {
+            "dynamic": null,
+            "text": "Sa wa s’odo Jesu loni"
+          },
+          {
+            "dynamic": null,
+            "text": "’Tori y’o gb’eni t’o ba t’o wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki yi o si da pada lae"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "A! elese gba ihin na gbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jo gba ihin oto na gbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbeke re le Olugbala re"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O mu igbala fun o wa."
+        }
+      ]
+    }
+  }
+}

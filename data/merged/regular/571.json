@@ -1,0 +1,210 @@
+{
+  "id": 571,
+  "type": "regular",
+  "english": {
+    "id": 571,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER & SUPPLICATION",
+    "meter": "10.10.",
+    "title": "Pray, always pray; the Holy Spirit pleads",
+    "scripture": "Luke 18:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Pray, always pray; the Holy Spirit pleads."
+          },
+          {
+            "dynamic": null,
+            "text": "Within thee all thy daily hourly needs."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Pray, always pray; beneath sins heaviest load."
+          },
+          {
+            "dynamic": null,
+            "text": "Prayer sees the blood from Jesus’ side that flow’d."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Pray, always pray; though weary, faint, and lone."
+          },
+          {
+            "dynamic": null,
+            "text": "Prayer nestles by the Father’s sheltering throne."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Pray, always pray; amid the world’s turmoil"
+          },
+          {
+            "dynamic": null,
+            "text": "Prayer keeps the heart at rest, and nerves for toil."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Pray, always pray; if joys thy pathway throng"
+          },
+          {
+            "dynamic": null,
+            "text": "Prayer strikes the harp and sings the angels’ song."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Pray, always pray, if loved one pass the veil"
+          },
+          {
+            "dynamic": null,
+            "text": "Prayer drinks with them of springs that cannot fail."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All earthly things with earth shall fade away."
+          },
+          {
+            "dynamic": null,
+            "text": "Prayer grasps eternity, pray, always pray."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 571,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA & IPARI ISIN",
+    "meter": "10.10.",
+    "title": "O ye ki enia ma gbadura nigbagbogbo laisimi ati lai sare",
+    "scripture": "Lk. 18:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ma gbadura; Emi mbebe, n’nu re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun gbogbo aini re igba-gbogbo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ma gbadura; l’abe eru ese,"
+          },
+          {
+            "dynamic": null,
+            "text": "Adura nri eje Jesu ti nsan."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ma gbadura; b’are tile mu O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Adura ngbe wa s’eba ’te Baba."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Ma gbadura; n’nu wahala aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Adura l’o nfun okan n’isimi."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ma gbadura; b’ayo ba yi o ka,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Adura nlu harp o nkorin angel’."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Ma gbadura b’awon t’o feran ku,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Adura mba won mu omi iye."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "di",
+            "text": "Gbogb’ ohun aye y’o b’aye koja,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Adura wa titi; ma gbadura."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": 215,
+  "language": "english",
+  "type": "regular",
+  "category": "INVITATION",
+  "meter": "9.8.10.8. & Ref.",
+  "title": "Who’ll be the next to follow Jesus?",
+  "scripture": "John 12:26",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Who’ll be the next to follow Jesus?"
+        },
+        {
+          "dynamic": null,
+          "text": "Who'll be the next His cross to bear?"
+        },
+        {
+          "dynamic": null,
+          "text": "Someone is ready, someone is waiting,"
+        },
+        {
+          "dynamic": null,
+          "text": "Who’ll be the next a crown to wear?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Who’ll be the next to follow Jesus?"
+        },
+        {
+          "dynamic": null,
+          "text": "Come and bow at His precious feet?"
+        },
+        {
+          "dynamic": null,
+          "text": "Who’ll be the next to lay every burden"
+        },
+        {
+          "dynamic": null,
+          "text": "Down at the Father’s mercy seat?"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Who'll be the next to follow Jesus?"
+        },
+        {
+          "dynamic": null,
+          "text": "Who’ll be the next to praise His name?"
+        },
+        {
+          "dynamic": null,
+          "text": "Who'll swell the chorus of free redemption?"
+        },
+        {
+          "dynamic": null,
+          "text": "Sing Hallelujah, Praise the Lamb."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "no": null,
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Who’ll be the next? Who'll be the next?"
+      },
+      {
+        "dynamic": null,
+        "text": "Who'll be the next to follow Jesus?"
+      },
+      {
+        "dynamic": null,
+        "text": "Who’ll be the next to follow Jesus now?"
+      },
+      {
+        "dynamic": null,
+        "text": "Follow Jesus now."
+      }
+    ]
+  }
+}

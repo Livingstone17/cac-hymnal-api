@@ -1,0 +1,198 @@
+{
+  "id": 26,
+  "type": "regular",
+  "english": {
+    "id": 26,
+    "language": "english",
+    "type": "regular",
+    "category": "EVENING HYMNS",
+    "meter": null,
+    "title": "Lead, kindly Light, amid the encircling gloom",
+    "scripture": "Ps.78:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lead, kindly Light, amid the encircling gloom,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lead Thou me on;"
+          },
+          {
+            "dynamic": null,
+            "text": "The night is dark, and I am far from home;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lead Thou me on."
+          },
+          {
+            "dynamic": null,
+            "text": "Keep Thou my feet; I do not ask to see"
+          },
+          {
+            "dynamic": null,
+            "text": "The distance scene-one step enough for me."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I was not ever thus, nor pray’d that Thou"
+          },
+          {
+            "dynamic": null,
+            "text": "Shouldst lead me on;"
+          },
+          {
+            "dynamic": null,
+            "text": "I lov’d to choose and see my path, but now"
+          },
+          {
+            "dynamic": null,
+            "text": "Lead Thou me on;"
+          },
+          {
+            "dynamic": null,
+            "text": "I loved me garish day, and, spite of fears,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pride ruled my will; remember not past years."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "So long Thy pow’r hath bless’d me, sure it still"
+          },
+          {
+            "dynamic": null,
+            "text": "Will lead me on"
+          },
+          {
+            "dynamic": null,
+            "text": "O’er moor and fen, o’er crag and torrent, till"
+          },
+          {
+            "dynamic": null,
+            "text": "The night is gone,"
+          },
+          {
+            "dynamic": null,
+            "text": "And with the morn those angel faces smile"
+          },
+          {
+            "dynamic": null,
+            "text": "Which I have lov’d long since, and lost awhile."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 26,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN ALE",
+    "meter": "10.4.10.4.10.10",
+    "title": "Li osan pelu, o fi awosanma se amona Won ati li Oru Gbogbo pelu imole ina",
+    "scripture": "",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "‘Wo imole larin okun aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma sin mi lo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Okunkun su, mo si jinna s’ile,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma sin mi lo;"
+          },
+          {
+            "dynamic": "Cr",
+            "text": "Nko s’aferi ola bi y’o ti ri,"
+          },
+          {
+            "dynamic": null,
+            "text": "To ese mi, ‘sise kan to fun mi,"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Nigba kan ri, emi ko be O pe"
+          },
+          {
+            "dynamic": null,
+            "text": "K’O sin mi lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Beni nko fe O, sugbon nigba yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma sin mi lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Afe aye ni mo si nto leyin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sungbon Jesu, ma ranti igba ni."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ipa Re l’o ti nid mi mu, y’o si Ma sin mi lo."
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu ere ati yangi aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma sin mi lo"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi em’o fi ri awon wonni"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti mo fe, ti won ti f’aye sile"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

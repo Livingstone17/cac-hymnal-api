@@ -1,0 +1,75 @@
+{
+  "id": 536,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "C.M.",
+  "title": "Omiran si be si ile rere, o si so eso",
+  "scripture": "Mat. 13:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "K ’awa to pari eko wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa fiyin fun O;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Tori ojo Re mimo yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu ore ewe."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gbin oro Rpe si okan wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba wa lowo ese."
+        },
+        {
+          "dynamic": null,
+          "text": "Ma je k’a pada l’ehin Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu Ore ewe."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesu, jo bukun ile wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a lo ojo yi re;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’A le ri aye lodo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu ore ewe."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

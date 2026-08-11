@@ -1,0 +1,94 @@
+{
+  "id": 812,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "L.M.& Ref.",
+  "title": "E tujuka, mo ti segun aye.",
+  "scripture": "Jn. 16:33",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Isegun wa li okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nitori Emi ngbe ’nu mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jeki igbi idanwo de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu mura lati gba mi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Bi ’ja tile le to si pe,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’esu tile b’okan mi ja;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Sibe, mo je alagbara,"
+        },
+        {
+          "dynamic": "f",
+          "text": "L’agbara Jesu, ngo segun."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Mo ni ’segun lori ese,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ni ’segun lori ’boji,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ani iku ko ni ’pa mo,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Aleluya! emi ti la."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "Isegun! Isegun! ’segun l’okan mi,"
+      },
+      {
+        "dynamic": null,
+        "text": "Mo ni isegun nla ’tori Jesu gb’okan mi"
+      },
+      {
+        "dynamic": null,
+        "text": "Isegun! Isegun! bi odo sisan,"
+      },
+      {
+        "dynamic": null,
+        "text": "Mo ni ’segun nla ninu eje Jesu."
+      }
+    ]
+  }
+}

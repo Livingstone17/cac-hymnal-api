@@ -1,0 +1,107 @@
+{
+  "id": 799,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "8.7.8.7. & Ref.",
+  "title": "A la bukun, fun ni eyin ti n fonrugbin niha omi gbogbo.",
+  "scripture": "Isa. 32:20",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A ra mi fun ’rugbin rere,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigba ifunrugbin wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma sise l’oruko Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tit ’Oun o tun pada wa,"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olugbala pase wipe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sise nigbat’o j’osan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oru mbowa, mura giri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oloko fere de na."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "T’agba t’ewe jumo ke, pe,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo l’oluran lowo wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu ni funrugbin igbagbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a s’eso itewogba."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Lala ise fere d’opin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Owo wa fe ba ere;"
+        },
+        {
+          "dynamic": null,
+          "text": "B’O de ninu olanla Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o so fun wa pe, “siwo”."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "Nigbana ni a o f’ayo ka a,"
+      },
+      {
+        "dynamic": null,
+        "text": "Olukore a ko won si aba."
+      }
+    ]
+  }
+}

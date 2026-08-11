@@ -1,0 +1,162 @@
+{
+  "id": 92,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "8.6.8.6.7.7.7.4. and Ref.",
+  "title": "Je ki gbogbo eniyan ki o yin O.",
+  "scripture": "OD. 67:3.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gbe Oluwa ga pelu mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyin eniyan Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki gbogbo eda alaye"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma yo l’oruko Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ife ti 0 nfihan"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun isimi l’okan wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun igbala kikun Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tire l’ope"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Eyin fun iwa-mimo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ore-ofe Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Korin iyin fun eje Re"
+        },
+        {
+          "dynamic": null,
+          "text": "To fi ra wa pada"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife lo fi wa wa ri"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ira ese wa"
+        },
+        {
+          "dynamic": null,
+          "text": "O f’ona iye han wa"
+        },
+        {
+          "dynamic": null,
+          "text": "E fope fun."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Emi ’ba l’egberun ahon,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nko le royin na tan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife Re si mi po jojo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ago ’bukun mi nkun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore-ofe ti ki ye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Alafia bi odo"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’ odo Olubukun;"
+        },
+        {
+          "dynamic": null,
+          "text": "E fope fun."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Ki gbogbo wa f ope fun"
+      },
+      {
+        "dynamic": null,
+        "text": "Ki gbogbo wa fope fun"
+      },
+      {
+        "dynamic": null,
+        "text": "Ki gbogbo wa yin oruko"
+      },
+      {
+        "dynamic": null,
+        "text": "Oluwa wa"
+      },
+      {
+        "dynamic": null,
+        "text": "Titi laelae, ani, titi laelae"
+      },
+      {
+        "dynamic": null,
+        "text": "Ki gbogbo wa f’ope fun"
+      },
+      {
+        "dynamic": null,
+        "text": "Ki gbogbo wa f’ope fun"
+      },
+      {
+        "dynamic": null,
+        "text": "Ki gbogbo wa yin oruko Oluwa"
+      },
+      {
+        "dynamic": null,
+        "text": "Titi laelae."
+      }
+    ]
+  }
+}

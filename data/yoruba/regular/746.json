@@ -1,0 +1,136 @@
+{
+  "id": 746,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "8.7.8.7. & Ref.",
+  "title": "Wo o, awa ti fi gbogbo re sile awa si nto O lehin.",
+  "scripture": "Mat. 19:27",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo fi gbogbo re fun Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "Patapata, laiku ’kan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o ma fe, un o si gbekele,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o wa l’odo Re titi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo fi gbogbo re fun Jesu,"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Mo fi ’rele wole fun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo fi ’gbadun aye sile,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Gba mi, Jesu, si gba mi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo fi gbogbo re fun Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Se mi ni Tire nikan;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Je ki nkun fun Emi Mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki n mo pe, ’Wo je t’emi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo fi gbogbo re fun Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo fi ara mi fun O;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ’fe at’agbara kun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ’bukun Re ba le mi."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo fi gbogbo re fun Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo mo p’Emi ba le mi;"
+        },
+        {
+          "dynamic": "f",
+          "text": "A! ayo igbala kikun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo, ogo, f’oko Re."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Mo fi gbogbo re,"
+      },
+      {
+        "dynamic": null,
+        "text": "Mo fi gbogbo re,"
+      },
+      {
+        "dynamic": null,
+        "text": "Fun O, Olugbala mi, ni"
+      },
+      {
+        "dynamic": null,
+        "text": "Mo fi won sile."
+      }
+    ]
+  }
+}

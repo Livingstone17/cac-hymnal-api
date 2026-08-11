@@ -1,0 +1,260 @@
+{
+  "id": 141,
+  "type": "regular",
+  "english": {
+    "id": 141,
+    "language": "english",
+    "type": "regular",
+    "category": "SECOND COMING",
+    "meter": "8.7.8.7.8.7.",
+    "title": "Behold see yonder horizon",
+    "scripture": "Eph. 5:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Behold see yonder horizon"
+          },
+          {
+            "dynamic": null,
+            "text": "Behold the morning sunrise"
+          },
+          {
+            "dynamic": null,
+            "text": "Wake from thy deep sleep, thou my heart"
+          },
+          {
+            "dynamic": null,
+            "text": "Arise and be thou watchful ."
+          },
+          {
+            "dynamic": null,
+            "text": "Blessed Saviour, blessed Saviour"
+          },
+          {
+            "dynamic": null,
+            "text": "Coming again to the earth."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "It’s long I’ve been expecting Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "My weary heart long doth wait"
+          },
+          {
+            "dynamic": null,
+            "text": "The world has no more joy for me"
+          },
+          {
+            "dynamic": null,
+            "text": "E’ve its light has become dark."
+          },
+          {
+            "dynamic": null,
+            "text": "Blessed Saviour, blessed Saviour"
+          },
+          {
+            "dynamic": null,
+            "text": "When will Thou come back."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My salvation doth draw me nearer"
+          },
+          {
+            "dynamic": null,
+            "text": "The dark night is almost gone"
+          },
+          {
+            "dynamic": null,
+            "text": "Let me be in humble estate"
+          },
+          {
+            "dynamic": null,
+            "text": "Let me keep watching for Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Blessed Saviour, blessed Saviour"
+          },
+          {
+            "dynamic": null,
+            "text": "Until I Thy face behold"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let my lamp now keep on burning"
+          },
+          {
+            "dynamic": null,
+            "text": "That I may not stray again"
+          },
+          {
+            "dynamic": null,
+            "text": "Just to expect Thy coming back"
+          },
+          {
+            "dynamic": null,
+            "text": "And to take me to Thy home"
+          },
+          {
+            "dynamic": null,
+            "text": "Blessed Saviour, Blessed Saviour"
+          },
+          {
+            "dynamic": null,
+            "text": "I am waiting, quickly come"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 141,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADETI OLUWA",
+    "meter": "8.7.8.7.8.7.",
+    "title": "Ji iwo Eniti o sun.",
+    "scripture": "Efe. 5:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Wo oju sanma ohun ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo lila orun oro,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ji l’oju orun, okan mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Dide k’o si ma sora!"
+          },
+          {
+            "dynamic": null,
+            "text": "Olugbala, Olugbala,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tun npada bo wa s’aye"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O pe ti mo ti nreti Re"
+          },
+          {
+            "dynamic": null,
+            "text": "L’are l’okan mi nduro"
+          },
+          {
+            "dynamic": null,
+            "text": "Aye ko ni ayo fun mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibiti ko tan ’mole"
+          },
+          {
+            "dynamic": null,
+            "text": "Olugbala, Olugbala,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbawo ni ’Wo o pada?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Igbala mi sun m’etile"
+          },
+          {
+            "dynamic": null,
+            "text": "Oru fere koja na"
+          },
+          {
+            "dynamic": "p",
+            "text": "Je ki nwa nipo irele"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ns’afoju sona Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Olugbala, Olugbala,"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi un o fi r’oju Re."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jeki fitila mi ma jo,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ki nma sako kiri mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nsa ma reti abo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati mu mi lo s’ile;"
+          },
+          {
+            "dynamic": null,
+            "text": "Olugbala, Olugbala,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Yara k’o ma bo kankan"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

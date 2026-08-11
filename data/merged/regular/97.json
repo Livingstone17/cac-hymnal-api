@@ -1,0 +1,364 @@
+{
+  "id": 97,
+  "type": "regular",
+  "english": {
+    "id": 97,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE AND ADORATION",
+    "meter": "C.M.",
+    "title": "When all Thy mercies, O my God",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When all Thy mercies, O my God,"
+          },
+          {
+            "dynamic": null,
+            "text": "My rising soul surveys,"
+          },
+          {
+            "dynamic": null,
+            "text": "Transported with the view, I’m lost"
+          },
+          {
+            "dynamic": null,
+            "text": "In wonder, love and praise"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Unnumbered comforts on my soul"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy tender care bestowed,"
+          },
+          {
+            "dynamic": null,
+            "text": "Before my infant heart conceived"
+          },
+          {
+            "dynamic": null,
+            "text": "From whom these comforts flowed"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When in the slippery paths of youth"
+          },
+          {
+            "dynamic": null,
+            "text": "With heedless steps I ran,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thine arm, unseen, conveyed me safe,"
+          },
+          {
+            "dynamic": null,
+            "text": "And led me up to man"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Though hidden dangers, toils, and deaths,"
+          },
+          {
+            "dynamic": null,
+            "text": "It gently cleared my way;"
+          },
+          {
+            "dynamic": null,
+            "text": "And through the pleasing snares of vice,"
+          },
+          {
+            "dynamic": null,
+            "text": "More to be feared than they"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When worn with sickness oft hast Thou"
+          },
+          {
+            "dynamic": null,
+            "text": "With health renewed my face;"
+          },
+          {
+            "dynamic": null,
+            "text": "And when in sins and sorrows sunk,"
+          },
+          {
+            "dynamic": null,
+            "text": "Revived my soul with grace."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ten thousand thousand precious gifts"
+          },
+          {
+            "dynamic": null,
+            "text": "My daily thanks employ;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nor is the least a cheerful heart"
+          },
+          {
+            "dynamic": null,
+            "text": "That tastes those gifts with joy"
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Through every period of my life"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy goodness I’ll pursue;"
+          },
+          {
+            "dynamic": null,
+            "text": "And after death, in distant worlds,"
+          },
+          {
+            "dynamic": null,
+            "text": "The glorious theme renew"
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Through all eternity to Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "A joyful song I’ll raise;"
+          },
+          {
+            "dynamic": null,
+            "text": "But oh, eternity’s too short"
+          },
+          {
+            "dynamic": null,
+            "text": "To utter all Thy praise"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 97,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "C.M.",
+    "title": "Emi o ma korin anu Oluwa laelae.",
+    "scripture": "OD. 89:1.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olorun ’gbat’ okan mi wo"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo anu Re nla,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iran na mu ki emi kun"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ’yanu, ’fe iyin."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Itoju Re fi aimoye"
+          },
+          {
+            "dynamic": null,
+            "text": "Itunu f’okan mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’okan omode mi to mo"
+          },
+          {
+            "dynamic": null,
+            "text": "’Bi ti ’re na ti nsan."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "L’ona yiyo odomode"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo sare laiwoye;"
+          },
+          {
+            "dynamic": null,
+            "text": "'OWO anu Re l’o to mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi mo fi dagba."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Larin ewu, ati iku,"
+          },
+          {
+            "dynamic": null,
+            "text": "O nto isise mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati n’nu ikekun ese"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o li eru julo"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Nigbat’ aisan je mi l’ara,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo tun fun mi lokun"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo f or’-ofe mu mi soji"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbat’ ese bori mi."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Fun egbegberun ebun Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo nsope lojojo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati f’okan t’o m’ ore Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ngba won pel ’ ayo."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ni gbogbo igba aye mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o lepa ore Re;"
+          },
+          {
+            "dynamic": "di",
+            "text": "Leyin iku, l’aye ti mbo,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Un o tun ore Re SO."
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Un ma korin ope si O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi ayeraye;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Sugbon ayeraye ko to"
+          },
+          {
+            "dynamic": null,
+            "text": "So gbogbo iyin Re!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

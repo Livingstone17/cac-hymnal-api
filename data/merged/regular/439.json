@@ -1,0 +1,276 @@
+{
+  "id": 439,
+  "type": "regular",
+  "english": {
+    "id": 439,
+    "language": "english",
+    "type": "regular",
+    "category": "SPIRITUAL WARFARE",
+    "meter": null,
+    "title": "Lift the banner of the cross",
+    "scripture": "1 Tim. 6:12",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lift the banner of the cross,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bear it onward day by day;"
+          },
+          {
+            "dynamic": null,
+            "text": "Till the mighty pow’rs of"
+          },
+          {
+            "dynamic": null,
+            "text": "Wrong are downward hurled."
+          },
+          {
+            "dynamic": null,
+            "text": "Let it grandly, proudly wave"
+          },
+          {
+            "dynamic": null,
+            "text": "With the message, Christ can save;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lift it higher till it circles all the world."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lift the banner of the cross,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till it shines o’er ev’ry land;"
+          },
+          {
+            "dynamic": null,
+            "text": "Let its fold of beauty"
+          },
+          {
+            "dynamic": null,
+            "text": "Never more be furl’d."
+          },
+          {
+            "dynamic": null,
+            "text": "Till the darken’d isles shall sing of"
+          },
+          {
+            "dynamic": null,
+            "text": "Immanuel their King;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lift it higher till it circles all the world."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lift the banner of the cross,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till it shines o’er ev’ry land;"
+          },
+          {
+            "dynamic": null,
+            "text": "Speed the day when all shall see"
+          },
+          {
+            "dynamic": null,
+            "text": "Its fold unfurled."
+          },
+          {
+            "dynamic": null,
+            "text": "Let it float from sea to sea,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till all lands in Christ are free;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lift it higher till it circles all the world."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Lift it higher till it"
+        },
+        {
+          "dynamic": null,
+          "text": "Circles all the world,"
+        },
+        {
+          "dynamic": null,
+          "text": "Till the mighty pow’rs"
+        },
+        {
+          "dynamic": null,
+          "text": "Of wrong are downward hur’ld."
+        },
+        {
+          "dynamic": null,
+          "text": "Let it grandly proudly wave"
+        },
+        {
+          "dynamic": null,
+          "text": "With the message,"
+        },
+        {
+          "dynamic": null,
+          "text": "“Christ can save”!"
+        },
+        {
+          "dynamic": null,
+          "text": "lift it higher till it"
+        },
+        {
+          "dynamic": null,
+          "text": "circles all the world."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 439,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "7.7.11 .D. & Ref.",
+    "title": "Ma ja ija rere ti igbagbo.",
+    "scripture": "1 Tim. 6:12",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Gbe asia na soke!"
+          },
+          {
+            "dynamic": null,
+            "text": "Si ma gbe lojojumo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi gbogb’ agbara ibi yo wole!"
+          },
+          {
+            "dynamic": "f",
+            "text": "Jeki o ma fe lele"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu ’hin Krist’ le gbala;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbe soke titi yo fi yi aye ka."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Gbe asia, na soke,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni gbogb’ orile ede,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki a ma se ka asia na kuro;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Titi aye yo korin"
+          },
+          {
+            "dynamic": null,
+            "text": "T’Imanueli, Oba won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbe soke titi yo fi yi aye ka."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Gbe asia na soke,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko ma dan ni gbogbo ’le"
+          },
+          {
+            "dynamic": null,
+            "text": "M’ojo na yara de t’yo ma fe lele:"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Mu fo lat’okun d’okun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tit’ aye yo gba Kristi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbe soke titi yo fi yi aye ka."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gbe soke titi yo fi yi aye ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi agbara nla ibi yio fi wo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jeki o ma fe lele."
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu ’hin: Krist’ le gbala,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbe soke titi yo fi yi aye ka."
+        }
+      ]
+    }
+  }
+}

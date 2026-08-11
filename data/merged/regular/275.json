@@ -1,0 +1,235 @@
+{
+  "id": 275,
+  "type": "regular",
+  "english": {
+    "id": 275,
+    "language": "english",
+    "type": "regular",
+    "category": "GRACE AND PARDON",
+    "meter": "10.10.8.6. & Ref.",
+    "title": "Naught have I gotten but what I received",
+    "scripture": "Ephesians 2:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Naught have I gotten but what I received;"
+          },
+          {
+            "dynamic": null,
+            "text": "Grace hath bestowed it since I have believed;"
+          },
+          {
+            "dynamic": null,
+            "text": "Boasting excluded, pride I abase;"
+          },
+          {
+            "dynamic": null,
+            "text": "I’m only a sinner, saved by grace!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Once I was foolish, and sin ruled my heart,"
+          },
+          {
+            "dynamic": null,
+            "text": "Causing my footsteps from God to depart;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus hath found me, happy my case;"
+          },
+          {
+            "dynamic": null,
+            "text": "I now am a sinner, saved by grace!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Tears unavailing, no merit had I;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mercy had saved me, or else I must die;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sin had alarmed me fearing God’s face;"
+          },
+          {
+            "dynamic": null,
+            "text": "But now I’m a sinner saved by grace!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Suffer a sinner whose heart overflows,"
+          },
+          {
+            "dynamic": null,
+            "text": "Loving his Saviour to tell what he knows;"
+          },
+          {
+            "dynamic": null,
+            "text": "Once more to tell it would I embrace—"
+          },
+          {
+            "dynamic": null,
+            "text": "I’m only a sinner saved by grace!"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Only a sinner, saved by grace!"
+        },
+        {
+          "dynamic": null,
+          "text": "Only a sinner, saved by grace!"
+        },
+        {
+          "dynamic": null,
+          "text": "This is my story, to God be the glory—"
+        },
+        {
+          "dynamic": null,
+          "text": "I’m only a sinner, saved by grace!"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 275,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORE-OFE ATI IGBALA",
+    "meter": "10.10.9.9.& Ref.",
+    "title": "Ore-ofe li a fi gba yin la",
+    "scripture": "Efe. 2:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ninu aini nimo to Jesu wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ore-ofe Re lo da mi l’ola,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Nko je gberaga, nko je hale,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ore-ofe Re lo gba mila"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Lekan ese ti njoba l’okan mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo sako jinna lodo Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu wa mi ri, mo ti l’ayo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ore-Ofe Re lo gba mi la."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ekun ko le mu ’re kan wa fun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Anu Re nikan lo fi gba mi la,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ese ti mu ki nma beru ri,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon or’-ofe ti gba mi la."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Je ki elese t’ago re ti kun,"
+          },
+          {
+            "dynamic": null,
+            "text": "So ife Olugbala re kiri,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o ma tun itan naSO titi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ore-ofe Re lo gba mi la."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ore-ofe lo gba mi la,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore-ofe lo gba mi la,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Eyi l’oro na, Ogo ni f Olorun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore-ofe Re lo gba mi la."
+        }
+      ]
+    }
+  }
+}

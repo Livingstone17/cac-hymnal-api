@@ -1,0 +1,147 @@
+{
+  "id": 886,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AYO IGBALA ATI ISEGUn",
+  "meter": "7.7.6.D. & Ref.",
+  "title": "Kristi ti ra wa pada.",
+  "scripture": "Gal. 1:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ayo wa n’nu okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyi t’enu ko le so,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba Jesu njoba n'be"
+        },
+        {
+          "dynamic": null,
+          "text": "O le gbogbo ese lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "O m’ojo ’rapada wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba Jesu njoba n’be,"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ayo at 'alafia de"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti y'o ma po titi lae"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba Jesu njoba n’be"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibukun nduro de mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati ’segun t’ologo"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba Jesu njoba n’be."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ko je femi nikan ’le,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba mo je Tire nikan,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Gba Jesu njoba n’be;"
+        },
+        {
+          "dynamic": null,
+          "text": "O si nmu okan mi yo;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Mo fi gbagbo gbohun Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba Jesu njoba n’be."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Orun wa n’nu okan mi"
+        },
+        {
+          "dynamic": null,
+          "text": "B’igbi tile yi mi ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba Jesu njoba n’be"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi mo ti ntesiwaju"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ona t’awon mimo nrin"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba Jesu njoba n’be."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "Gba Jesu njoba n’be) 2x"
+      },
+      {
+        "dynamic": null,
+        "text": "Alafia kun okan mi"
+      },
+      {
+        "dynamic": null,
+        "text": "At'ayo ti ko lopin,"
+      },
+      {
+        "dynamic": null,
+        "text": "Gba Jesu njoba n’be."
+      }
+    ]
+  }
+}

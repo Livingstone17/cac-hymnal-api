@@ -1,0 +1,238 @@
+{
+  "id": 702,
+  "type": "regular",
+  "english": {
+    "id": 702,
+    "language": "english",
+    "type": "regular",
+    "category": "LOVE AND DEVOTION",
+    "meter": "C.M.",
+    "title": "Jesus, the very thought of Thee",
+    "scripture": "Eph. 3:17",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, the very thought of Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "With sweetness fills my breast;"
+          },
+          {
+            "dynamic": null,
+            "text": "But sweeter for Thy face to see,"
+          },
+          {
+            "dynamic": null,
+            "text": "And in Thy presence rest."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Nor voice can sing, nor heart can frame"
+          },
+          {
+            "dynamic": null,
+            "text": "Nor can the mem’ry find"
+          },
+          {
+            "dynamic": null,
+            "text": "A sweeter sound than Thy blest name,"
+          },
+          {
+            "dynamic": null,
+            "text": "O Saviour of mankind."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Hope of every contrite heart,"
+          },
+          {
+            "dynamic": null,
+            "text": "O Joy of all the meek;"
+          },
+          {
+            "dynamic": null,
+            "text": "To those who fall, how kind Thou art!"
+          },
+          {
+            "dynamic": null,
+            "text": "How good to those who seek!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "But what to those who find? Ah, this"
+          },
+          {
+            "dynamic": null,
+            "text": "Nor tongue nor pen can show:"
+          },
+          {
+            "dynamic": null,
+            "text": "The love of Jesus, what it is,"
+          },
+          {
+            "dynamic": null,
+            "text": "None but His lov’d ones know."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, our only joy be Thou,"
+          },
+          {
+            "dynamic": null,
+            "text": "As Thou our prize wilt be;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus, be thou our glory now,"
+          },
+          {
+            "dynamic": null,
+            "text": "And through eternity."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 702,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "C.M.",
+    "title": "Ki Kristi ki o le ma gbe inu okan nyin nipa igbagbo.",
+    "scripture": "Efe. 3:17",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu, kiki ironu Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi ayo kun okan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon k’a ri O l’o dun ju,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a simi l’odo Re"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Enu ko so, eti ko gbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko t’okan jade ri:"
+          },
+          {
+            "dynamic": null,
+            "text": "Oko t’o s’owon, t’o dun bi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti Jesu Oluwa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Ireti okan ti nkanu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayo onirele"
+          },
+          {
+            "dynamic": "cr",
+            "text": "O seun f’awon ti nwa O"
+          },
+          {
+            "dynamic": "f",
+            "text": "Awon t’o ri O yo."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ayo won, enu ko le so"
+          },
+          {
+            "dynamic": null,
+            "text": "Eda ko le rohin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife Jesu b’o ti po to"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon Tire l’o mo."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Jesu, ’WO ma je ayo wa"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo sa ni ere wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma je ogo wa nisiyi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati titi laelae."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "id": 742,
+  "type": "regular",
+  "english": {
+    "id": 742,
+    "language": "english",
+    "type": "regular",
+    "category": "CONSECRATION AND SERVICE",
+    "meter": "8.8.6.D",
+    "title": "Jesus Lord, how happy we are",
+    "scripture": "Rom. 12:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus Lord, how happy we are"
+          },
+          {
+            "dynamic": null,
+            "text": "That we are Thine own discipline,"
+          },
+          {
+            "dynamic": null,
+            "text": "We, who spend all our life"
+          },
+          {
+            "dynamic": null,
+            "text": "In service to God and to man."
+          },
+          {
+            "dynamic": null,
+            "text": "We spend the day in good service"
+          },
+          {
+            "dynamic": null,
+            "text": "And use the night in pray'r."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We have no time to be lazy"
+          },
+          {
+            "dynamic": null,
+            "text": "Or moments to spend idly by,"
+          },
+          {
+            "dynamic": null,
+            "text": "We are pressing forward;"
+          },
+          {
+            "dynamic": null,
+            "text": "There’s no weakness of the body"
+          },
+          {
+            "dynamic": null,
+            "text": "For those who serve and work for Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Those who know Thee alone."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Times and seasons pass swiftly by"
+          },
+          {
+            "dynamic": null,
+            "text": "The hours are too small for our use"
+          },
+          {
+            "dynamic": null,
+            "text": "To sing Thy wondrous praise"
+          },
+          {
+            "dynamic": null,
+            "text": "The joyful moments flee away;"
+          },
+          {
+            "dynamic": null,
+            "text": "We want to join the heav’nly host"
+          },
+          {
+            "dynamic": null,
+            "text": "To sing eternally."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We love, always, to sing Thy praise"
+          },
+          {
+            "dynamic": null,
+            "text": "With all the host of heav'n above"
+          },
+          {
+            "dynamic": null,
+            "text": "The shining white rob’d throng"
+          },
+          {
+            "dynamic": null,
+            "text": "That Holy, Holy, Holy sing"
+          },
+          {
+            "dynamic": null,
+            "text": "To sing around the throne of God"
+          },
+          {
+            "dynamic": null,
+            "text": "The everlasting song"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 742,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "8.8.6.D.",
+    "title": "E ma ni igbona okan, e ma sin Oluwa.",
+    "scripture": "Rom. 12:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu inu wa ti dun to,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe, a je omo eyin Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa t’a nf’aye wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbo t’Olorun ati t’eda,"
+          },
+          {
+            "dynamic": null,
+            "text": "A n f’osan se ise rere"
+          },
+          {
+            "dynamic": null,
+            "text": "A n f’oru gbadura."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "A ko r’aye fun iroju,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tabi fun imele sise;"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa nte siwaju;"
+          },
+          {
+            "dynamic": null,
+            "text": "Are ara ko si rara,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’eni ti o nsin Olorun"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o mo Iwo nikan."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "T’ojo, t’erun l’o nyara lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Akoko na ko to fun wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati korin ’yin Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wakati ayo na ko to,"
+          },
+          {
+            "dynamic": null,
+            "text": "A fedapo m’ogun orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Korin ayeraye."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Awa nfe lati ma yin O,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Pelu awon ogun orun;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Awon egbe didan"
+          },
+          {
+            "dynamic": "di",
+            "text": "Ti nke Mimo, Mimo, Mimo!"
+          },
+          {
+            "dynamic": "f",
+            "text": "K’a ma korin y’ite Re ka,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Orin ayeraye."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

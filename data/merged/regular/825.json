@@ -1,0 +1,234 @@
+{
+  "id": 825,
+  "type": "regular",
+  "english": {
+    "id": 825,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": "11.11.11.11. & Ref.",
+    "title": "Christ our mighty captain, leads against the foe",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Christ our mighty captain, leads against the foe,"
+          },
+          {
+            "dynamic": null,
+            "text": "We will never falter, when he bids us go;"
+          },
+          {
+            "dynamic": null,
+            "text": "Tho’ his righteous purpose we may never know,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yet we’ll follow all the way."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Satan’s fearful onslaughts cannot make us yield"
+          },
+          {
+            "dynamic": null,
+            "text": "While we trust in Christ, our buckler and our shield"
+          },
+          {
+            "dynamic": null,
+            "text": "Pressing ever on the spirits sword we wield,"
+          },
+          {
+            "dynamic": null,
+            "text": "And we follow all the way."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let our glorious banner ever be unflured"
+          },
+          {
+            "dynamic": null,
+            "text": "From its mighty stronghold evil shall be hurled;"
+          },
+          {
+            "dynamic": null,
+            "text": "Christ, our mighty captain, Overcomes the world,"
+          },
+          {
+            "dynamic": null,
+            "text": "And we follow all the way."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fierce the battle rages, but ‘twill not be long,"
+          },
+          {
+            "dynamic": null,
+            "text": "Then triumphant shall we join the blessed throng,"
+          },
+          {
+            "dynamic": null,
+            "text": "Joyfully uniting in the victor’s song"
+          },
+          {
+            "dynamic": null,
+            "text": "if we follow all the way."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Forward forward tis the Lord’s command,"
+        },
+        {
+          "dynamic": null,
+          "text": "Forward forward to the promise land;"
+        },
+        {
+          "dynamic": null,
+          "text": "Forward forward let the chorus ring"
+        },
+        {
+          "dynamic": null,
+          "text": "We are sure to win with Christ our king."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 825,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "AYO IGBALA ATI ISEGUn",
+    "meter": "11.11.11.7. & Ref.",
+    "title": "SO fun awon omo Israeli ki won ki o tesiwaju.",
+    "scripture": "Eks. 14:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Kristi Balogun wa niwaju ogun,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’O ba ran wa n’ise a ko ni beru;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi ohun t’O fe se ko tile ye wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sibe ao tele titi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Gbogbo ifeju esu ko le mi wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi Kristi je asa at’apata wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ao ma fi ida emi bi a ti nlo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ao ma tele titi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "E jeki a gbe asia wa s’oke,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ibi ko le de ibiti o ba wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Kristi, Balogun wa ti segun aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "A o ma tele titi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "B’ogunna tile le ko ni pe pari."
+          },
+          {
+            "dynamic": null,
+            "text": "Nigbana, ao dapo pe l’awon mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati fi ayo ko orin isegun"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi aba tele titi."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Tesiwaju! l’ase Oluwa."
+        },
+        {
+          "dynamic": null,
+          "text": "Te siwaju si ’le ’leri na;"
+        },
+        {
+          "dynamic": null,
+          "text": "Te siwaju ko orin soke,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu Kristi, isegun daju."
+        }
+      ]
+    }
+  }
+}

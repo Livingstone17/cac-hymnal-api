@@ -1,0 +1,154 @@
+{
+  "id": 424,
+  "type": "regular",
+  "english": {
+    "id": 424,
+    "language": "english",
+    "type": "regular",
+    "category": "MISSIONS",
+    "meter": "L.M.",
+    "title": "The heathen perish; day by day",
+    "scripture": "II Tim. 4:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The heathen perish; day by day,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thousands on thousands pass away!"
+          },
+          {
+            "dynamic": null,
+            "text": "O Christians, to their rescue fly,"
+          },
+          {
+            "dynamic": null,
+            "text": "Preach Jesus to them ere they die."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Wealth, labour, talents, freely give,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yea, life itself, that they may live;"
+          },
+          {
+            "dynamic": null,
+            "text": "What hath your Saviour done for you?"
+          },
+          {
+            "dynamic": null,
+            "text": "And what for Him will ye not do?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou Spirit of the Lord, go forth,"
+          },
+          {
+            "dynamic": null,
+            "text": "Call in the south, wake up the north;"
+          },
+          {
+            "dynamic": null,
+            "text": "In every clime, from sun to sun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gather God’s children into one."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 424,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "L.M.",
+    "title": "Wasu oro na.",
+    "scripture": "II Tim. 4:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Keferi nsegbe l’ojojo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Egbegberun lo nkoja lo;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Mura Kristian s’ igbala won."
+          },
+          {
+            "dynamic": null,
+            "text": "Wasu fun won, ki won to ku."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "E yonda owo, at’ebun"
+          },
+          {
+            "dynamic": null,
+            "text": "At’emi yin, ki won le ye;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu se ohun nla fun yin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Kil’ohun te ki o se fun."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Emi Oluwa, fo kiri,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jake-jado ile aye;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko awon om’Olorun jo"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati gbogbo oril’-ede."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

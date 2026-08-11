@@ -1,0 +1,110 @@
+{
+  "id": 391,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IHINRERE",
+  "meter": "11.11.11.11. & Ref.",
+  "title": "Ki enikeni ti o ba gba A gbo ma ba segbe sugbon ki o le ni iye ainipekun.",
+  "scripture": "Jn. 3:16.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Enikeni ti o ba gba Jesu gbo;"
+        },
+        {
+          "dynamic": null,
+          "text": "To si gba ise ori agbelebu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yio ri igbala kikun gba l’ofe,"
+        },
+        {
+          "dynamic": "f",
+          "text": "’Tori Kristi lagbara lati gbala."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Enikeni to ba gba ihinrere,"
+        },
+        {
+          "dynamic": null,
+          "text": "To si gbekele eje Re fun ’wenu"
+        },
+        {
+          "dynamic": null,
+          "text": "Yo ri irapada ti ayeraye"
+        },
+        {
+          "dynamic": "f",
+          "text": "’Tori O ni agbara lati gbala."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Eni to ba ko gbogb’ ese sile"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti o si s’okan re paya f’Oluwa,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Yo ni igbala pipe nisisiyi;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Tori Oun ti mura tan lati gbala."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Eyin ayanfe, Olugbala npe yin"
+      },
+      {
+        "dynamic": null,
+        "text": "(Ayanfe, Olugbala de, O si npe yin)"
+      },
+      {
+        "dynamic": null,
+        "text": "(Or’-pfe ati anu Re je ’yanu)"
+      },
+      {
+        "dynamic": null,
+        "text": "(Ore-ofe ati anu Re je ’yanu)"
+      },
+      {
+        "dynamic": "mp",
+        "text": "(O ta eje Re Sile fun ’rapada)"
+      },
+      {
+        "dynamic": null,
+        "text": "(O ta eje Re sile fun irapada)"
+      },
+      {
+        "dynamic": "f",
+        "text": "Oun si ni agbara lati gba ni la"
+      },
+      {
+        "dynamic": null,
+        "text": "(O si ni agbara lati gbala.)"
+      }
+    ]
+  }
+}

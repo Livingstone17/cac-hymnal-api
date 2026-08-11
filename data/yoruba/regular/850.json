@@ -1,0 +1,93 @@
+{
+  "id": 850,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "15.7.15.7. & Ref.",
+  "title": "Nitoriti O ni ife si Mi, nitorina li Emi O se gba.",
+  "scripture": "OD. 91:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "N’nu ijakadi aye re a ki yo le segun re,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’okan re b’Oluwa rin;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Iwo yo ma segun nso titi iwo yo fi gbade"
+        },
+        {
+          "dynamic": null,
+          "text": "B’okan re b’Oluwa rin"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Awon odo idanwo nla ki yo le bo o mole,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’okan re b’Oluwa rin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oko re ki yo ri sinu igbi idamu aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’okan re b’Oluwa rin."
+        },
+        {
+          "dynamic": "mf",
+          "text": "Itelorun at’alafia yo tan ’mole s’ona re"
+        },
+        {
+          "dynamic": null,
+          "text": "B’okan re b’Oluwa rin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Igboya ninu idanwo, isegun ninu ija;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gb’okan re b’Oluwa rin."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "B’okan re b’Oluwa rin,"
+      },
+      {
+        "dynamic": null,
+        "text": "B’okan re b’Oluwa rin,"
+      },
+      {
+        "dynamic": null,
+        "text": "IWO ki yo mo ’subu,"
+      },
+      {
+        "dynamic": "f",
+        "text": "Sugbon isegun pipe,"
+      },
+      {
+        "dynamic": null,
+        "text": "B’okan re b’Oluwa rin."
+      }
+    ]
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": 979,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IDAPO AWON ENIA OLORUN",
+  "meter": "8.7.8.7.",
+  "title": "Oluwa mo awon ti ise Tire.",
+  "scripture": "II Tim. 2:19",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oba awon eni mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o mo ’ye awon ’rawo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Opo eni t’eda gbagbe"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa yika ite Re lae."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Mole ti kuku aye bo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ntan ’mole roro l’oke"
+        },
+        {
+          "dynamic": null,
+          "text": "Won je Om-alade l’orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eda gbagbe won l’aye."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Lala at’iya won fun O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eda ko r’oyin re mo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwa rere won f’ara sin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa nikan l’O mo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "Won f’ara sin fun wa sugbon"
+        },
+        {
+          "dynamic": null,
+          "text": "A ki won s’iwe iye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbagbo, adura, suru,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lala on ’jakadi Won."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Won mo isura Re l’ohun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka wa mo won, Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbat’O ba nsiro oso,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mbe l’ara ade Re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,94 @@
+{
+  "id": 857,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "7.6.7.6 & Ref",
+  "title": "A won ti o gbekele Oluwa yio da bi oke Sion.",
+  "scripture": "OD. 125:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Gbekele, Onigbagbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi ’ja na tile pe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo ni y’o sa segun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Baba y’o ja fun o"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gbekele! larin ewu,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Danwo nla wa n’tosi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Larin wahala aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o ma s’amona re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu to lati gba wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore toto l’O je;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbekele, Onigbagbo!"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa gbekele d’opin."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Sa gbekele"
+      },
+      {
+        "dynamic": null,
+        "text": "B’okunkun tile su"
+      },
+      {
+        "dynamic": null,
+        "text": "Sa gbekele"
+      },
+      {
+        "dynamic": null,
+        "text": "Ile fere mo na"
+      }
+    ]
+  }
+}

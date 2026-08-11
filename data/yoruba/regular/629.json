@@ -1,0 +1,131 @@
+{
+  "id": 629,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO",
+  "meter": "6.7.7.7.6.",
+  "title": "Nipa ore-ofe ni a ngba nyin la.",
+  "scripture": "Efe. 2:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ekun ko le gba mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi mo le f’ekun we ’ju;"
+        },
+        {
+          "dynamic": null,
+          "text": "Kole mu eru mi tan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko le we ese mi nu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ekun ko le gba mi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ise ko le gba mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ise mi t’odaraju,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ero mi t’o mo julo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko le so ’kan mi d’otun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ise ko le gba mi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Duro ko le gbami,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’o junu ni mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’eti mi l’anu nke pe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi mo ba duro, un o ku;"
+        },
+        {
+          "dynamic": null,
+          "text": "Duro ko le gba mi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Igbagbo le gba mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki ngbeke l’Omo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki ngbekele ’se Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki nsa si apa Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbagbo le gba mi."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "Jesu sun, O ku fun mi."
+      },
+      {
+        "dynamic": null,
+        "text": "O jiya l’ori igi,"
+      },
+      {
+        "dynamic": null,
+        "text": "Lati so mi d’omnira,"
+      },
+      {
+        "dynamic": "f",
+        "text": "On na l’O le gba mi."
+      }
+    ]
+  }
+}

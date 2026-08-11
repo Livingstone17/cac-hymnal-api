@@ -1,0 +1,319 @@
+{
+  "id": 610,
+  "type": "regular",
+  "english": {
+    "id": 610,
+    "language": "english",
+    "type": "regular",
+    "category": "HEALING & INVITATION",
+    "meter": null,
+    "title": "Hear the footsteps of Jesus, He is",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hear the footsteps of Jesus, He is"
+          },
+          {
+            "dynamic": null,
+            "text": "Now passing by,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bearing balm for the wounded,"
+          },
+          {
+            "dynamic": null,
+            "text": "Healing all who apply;"
+          },
+          {
+            "dynamic": null,
+            "text": "As He spake to the suff’rer who lay"
+          },
+          {
+            "dynamic": null,
+            "text": "At the pool,"
+          },
+          {
+            "dynamic": null,
+            "text": "He is saying this moment “wilt thou"
+          },
+          {
+            "dynamic": null,
+            "text": "Be made whole?”"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "‘Tis the voice of that saviour whose"
+          },
+          {
+            "dynamic": null,
+            "text": "Merciful call,"
+          },
+          {
+            "dynamic": null,
+            "text": "Freely offers salvation to one and to all,"
+          },
+          {
+            "dynamic": null,
+            "text": "He is now beckoning to Him, each"
+          },
+          {
+            "dynamic": null,
+            "text": "Sin tainted soul,"
+          },
+          {
+            "dynamic": null,
+            "text": "And lovingly asking wilt thou be"
+          },
+          {
+            "dynamic": null,
+            "text": "Made whole."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Are you halting and struggling, o’er"
+          },
+          {
+            "dynamic": null,
+            "text": "Powered by your sin,"
+          },
+          {
+            "dynamic": null,
+            "text": "While the waters are troubled, can"
+          },
+          {
+            "dynamic": null,
+            "text": "You not enter in?"
+          },
+          {
+            "dynamic": null,
+            "text": "Lo, the saviour stands awaiting to"
+          },
+          {
+            "dynamic": null,
+            "text": "Strengthen your soul,"
+          },
+          {
+            "dynamic": null,
+            "text": "He is earnestly pleading, “wilt thou"
+          },
+          {
+            "dynamic": null,
+            "text": "Be made whole?”"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Blessed Saviour, assist us, to rest on"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy word,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let the soul healing power, on us"
+          },
+          {
+            "dynamic": null,
+            "text": "Now be outpoured:"
+          },
+          {
+            "dynamic": null,
+            "text": "Wash away every sin spot, take"
+          },
+          {
+            "dynamic": null,
+            "text": "Perfect control"
+          },
+          {
+            "dynamic": null,
+            "text": "Say to each trusting spirit, “wilt"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou be made whole?”"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Wilt thou be made whole,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wilt thou be made whole,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oh, come weary sufferer,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oh, come sin-sick soul;"
+        },
+        {
+          "dynamic": null,
+          "text": "See the cleansing waves roll;"
+        },
+        {
+          "dynamic": null,
+          "text": "Step into the current and thou"
+        },
+        {
+          "dynamic": null,
+          "text": "Shalt be whole."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 610,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IWOSAN",
+    "meter": "13.13.12.12.",
+    "title": "Nitori Emi ni Oluwa ti o mu o larada.",
+    "scripture": "Eks. 15:26",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Gbo iro ese Jesu, O nkoja lo bayi,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ni ‘tura f’agbogbe, O ns’awotan arun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bo ti so f’alaisan ni leti adagun,"
+          },
+          {
+            "dynamic": null,
+            "text": "O nwi be nisisiyi, “O nfe ‘wosan bi?”"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ohun Olugbala ni, ipe anu Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu igbala ofe wa fun gbogbo eniyan;"
+          },
+          {
+            "dynamic": null,
+            "text": "O npe gbogbo okan ti eru ese npa,"
+          },
+          {
+            "dynamic": null,
+            "text": "O nfi ife bere pe: “O nfe ‘wosan bi?”"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ara nni o, eru ese nwo o l’orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ko ha le wonu omi ni bi o ti nru?"
+          },
+          {
+            "dynamic": "f",
+            "text": "Wo Oluwa nduro lati fun o l’okun,"
+          },
+          {
+            "dynamic": null,
+            "text": "O si nfi ‘fe bere pe: “O nfe ‘wosan bi?”"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ran wa lowo Jesu ka gbeke l’oro Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ki emi iwosan be le wa loni yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "We abawon ese nu, si s’akoso wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "So f’okan to nwa o pe: “O nfe ‘wosan bi?”"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O nfe ‘wosan bi?"
+        },
+        {
+          "dynamic": null,
+          "text": "O nfe ‘wosan bi?"
+        },
+        {
+          "dynamic": "p",
+          "text": "Wa, alailera, wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, elese wa;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Wo omi iye ti nsan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Omi iwenumo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo inu re, iwo yo si ‘wosan."
+        }
+      ]
+    }
+  }
+}

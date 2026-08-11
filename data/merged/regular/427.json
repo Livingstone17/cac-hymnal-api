@@ -1,0 +1,190 @@
+{
+  "id": 427,
+  "type": "regular",
+  "english": {
+    "id": 427,
+    "language": "english",
+    "type": "regular",
+    "category": "MISSIONS",
+    "meter": null,
+    "title": "Hark! the swelling breezes, rising",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hark! the swelling breezes, rising"
+          },
+          {
+            "dynamic": null,
+            "text": "From afar,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bring the sounds of conflict from"
+          },
+          {
+            "dynamic": null,
+            "text": "the holy war."
+          },
+          {
+            "dynamic": null,
+            "text": "God is with our armies, He the word has giv'n,"
+          },
+          {
+            "dynamic": null,
+            "text": "He is watching o’er you, messengers"
+          },
+          {
+            "dynamic": null,
+            "text": "Of heav’n."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Go, thou mighty gospel, conq’ering"
+          },
+          {
+            "dynamic": null,
+            "text": "On thy way;"
+          },
+          {
+            "dynamic": null,
+            "text": "Idols bow before thee, heathen"
+          },
+          {
+            "dynamic": null,
+            "text": "Temples fall;"
+          },
+          {
+            "dynamic": null,
+            "text": "Soon the world shall own thee victor"
+          },
+          {
+            "dynamic": null,
+            "text": "Over all."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O thou blessed saviour reigning"
+          },
+          {
+            "dynamic": null,
+            "text": "Now on high,"
+          },
+          {
+            "dynamic": null,
+            "text": "May thy faithful soldiers find thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Ever nigh,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bid the glorious mission speed from"
+          },
+          {
+            "dynamic": null,
+            "text": "Sea to sea,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till the whole creation worship"
+          },
+          {
+            "dynamic": null,
+            "text": "Only Thee."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 427,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "11.11.11.11",
+    "title": "Olorun tikarara si wa pelu wa li Olori wa.",
+    "scripture": "IIKro. 13:12",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "ff",
+            "text": "Gbo iro efufu lat’ ona jinjin,"
+          },
+          {
+            "dynamic": null,
+            "text": "O nsoro ’jakadi ti ogun mimo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun mbe fun wa. O ti soro Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "O si nso gbogbo yin, Ojise orun."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Lo! ’wo ihinrere, ma segun titi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Okunkun ndimole ni gbogbo aye;"
+          },
+          {
+            "dynamic": null,
+            "text": "O sa wole fun O, ile won si wo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogb’eda bu jewo pe ’Wo l’Oluwa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Olugbala mimo ti njoba loke,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’awon om’ogun Re ma ri O titi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Je k’oro Re ma tan lat’ile de ’le,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki gbogbo agbaye teriba fun O."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

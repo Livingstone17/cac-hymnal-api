@@ -1,0 +1,123 @@
+{
+  "id": 950,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN NIPA AWON ENIA OLORUN",
+  "meter": "8.7.8.7.D.",
+  "title": "Ohun ogo li a nso ni tire, ilu Olorun.",
+  "scripture": "OD. 87:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ohun ogo Re l’a nroyin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sion, ti Olorun wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro Eni t’a ’ko le ye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Se o ye fun ’bugbe Re"
+        },
+        {
+          "dynamic": null,
+          "text": "’Pile re mbe lor’Apata,"
+        },
+        {
+          "dynamic": null,
+          "text": "Kini, le mi ’simi re?"
+        },
+        {
+          "dynamic": null,
+          "text": "A f’odi ’gbala yi o ka"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o le ma rin ota re;"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Wo! omi ’ye ti nsan lati"
+        },
+        {
+          "dynamic": null,
+          "text": "Isun ijinle ’fe wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "O to fun gbogbo omo re"
+        },
+        {
+          "dynamic": null,
+          "text": "Eru aini ko si mo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Tal’ o le re, ’gba odo na"
+        },
+        {
+          "dynamic": null,
+          "text": "Ba nsan, t’o le pongbe re?"
+        },
+        {
+          "dynamic": null,
+          "text": "Or’-ofe Olodumare"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ye lat’ irandiran."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Olugbala, b’O ba ka mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Kun awon ara Sion"
+        },
+        {
+          "dynamic": null,
+          "text": "B’aye nkegan, t’o si nsata,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un'o f’itiju na s’ogo;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Sisa l’ohun afe aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu ogo asan re,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Isura toto at’ayo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Kik’omo Sion l’o mo"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

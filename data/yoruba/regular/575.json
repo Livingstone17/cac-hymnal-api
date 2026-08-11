@@ -1,0 +1,117 @@
+{
+  "id": 575,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "L.M.",
+  "title": "E ma duro sinsin ninu Adura igba pelu idupe.",
+  "scripture": "Kol. 4:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ikose ti po to, t’a nri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Li ona wa s’ite-anu?"
+        },
+        {
+          "dynamic": null,
+          "text": "Sibe, tani mo ’yi adua"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ki y’o fe ma wa nibe?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Adua ni ’tu ’ju ojo ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni gun ategun Jakobu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Adua l’agbara igbagbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni mu ibukun sokale."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Adura mu ki ija tan,"
+        },
+        {
+          "dynamic": null,
+          "text": "On ni ’se ’hamora Kristian"
+        },
+        {
+          "dynamic": null,
+          "text": "Satani gbon, nigbat’ori"
+        },
+        {
+          "dynamic": null,
+          "text": "Elese lori ekun re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Busi ’gbagbo at’ife wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a le m’ore Re, Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a jere eso adura,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’ inu isura Re wa."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "B’oje’daji edun okan wa"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o ngoke gege bi ebe"
+        },
+        {
+          "dynamic": null,
+          "text": "Orin ayo wa yoo ma je"
+        },
+        {
+          "dynamic": null,
+          "text": "“W’ohun t’Oluwa se fun mi\""
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

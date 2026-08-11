@@ -1,0 +1,157 @@
+{
+  "id": 887,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AYO IGBALA ATI ISEGUn",
+  "meter": "8.8.8.D.",
+  "title": "Bi iwo ba le gbagbo, ohun gbogbo ni sise fun eni ti o ba gbagbo",
+  "scripture": "Mk. 9:23",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ohun gbogbo lo je sise"
+        },
+        {
+          "dynamic": null,
+          "text": "F’eni t’o ba gba Jesu gbo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oruko Re un ko kegan mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Otito Re ni mo di mu,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Mo gbagbo pe ohun gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni sise fun mi ninu Krist ’."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "O di aigbodo mase pe"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ese parun ninu mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi mo pe be ni yo ri,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Mo gbeke l’ododo Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’iwo ba le s’ohun gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi na le se ninu Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "B’aye ba kegan oro na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro Olorun ko le ye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo nfo agbara ese,"
+        },
+        {
+          "dynamic": null,
+          "text": "O daju pe Iwo le se"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko sohun to soro fun O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sise l’ohun gbogbo n’nu Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Sise l’ohun gbogbo fun O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun Krist’ agbara Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun mi ’gbati mo d’atunbi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mo si di eda titun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ese ko le bori mi mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sise l’ohun gbogbo fun mi."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Sise l’ohun gbogbo fun O."
+        },
+        {
+          "dynamic": null,
+          "text": "Fun Krist’ agbara ninu mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Tan ogo imole Re ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nma wa fun ara mi mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nfihan lat’isisiyi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Adun agbara ife Re"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

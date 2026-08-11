@@ -1,0 +1,250 @@
+{
+  "id": 496,
+  "type": "regular",
+  "english": {
+    "id": 496,
+    "language": "english",
+    "type": "regular",
+    "category": "THE LORD'S SUPPER",
+    "meter": "7.7.7.7.D.",
+    "title": "Lord, to whom except to Thee",
+    "scripture": "John. 6:68",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord, to whom except to Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall our wand’ring spirits go;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thee Whom it is light to see,"
+          },
+          {
+            "dynamic": null,
+            "text": "And Eternal Life to know?"
+          },
+          {
+            "dynamic": null,
+            "text": "Awful is that Life of Thine"
+          },
+          {
+            "dynamic": null,
+            "text": "Which the Spirit’s Breath inspires;"
+          },
+          {
+            "dynamic": null,
+            "text": "And the food must be Divine"
+          },
+          {
+            "dynamic": null,
+            "text": "Which each new-born soul desires."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Israel on the Heavenly seed"
+          },
+          {
+            "dynamic": null,
+            "text": "Fed and died in days of yore;"
+          },
+          {
+            "dynamic": null,
+            "text": "But the souls that on Thee feed,"
+          },
+          {
+            "dynamic": null,
+            "text": "Never thirst or hunger more."
+          },
+          {
+            "dynamic": null,
+            "text": "Lord to whom except to Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall we go when ills betide?"
+          },
+          {
+            "dynamic": null,
+            "text": "Who except Thyself can be"
+          },
+          {
+            "dynamic": null,
+            "text": "Hope and help and strength and guide?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Who can cleanse the soul from sin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear the pray’r and seal the vow?"
+          },
+          {
+            "dynamic": null,
+            "text": "Who can fill the void within,"
+          },
+          {
+            "dynamic": null,
+            "text": "Blessed Saviour who but Thou?"
+          },
+          {
+            "dynamic": null,
+            "text": "Therefore evermore I’ll give"
+          },
+          {
+            "dynamic": null,
+            "text": "Laud and praise my Lord to Thee:"
+          },
+          {
+            "dynamic": null,
+            "text": "Evermore in Thee I live,"
+          },
+          {
+            "dynamic": null,
+            "text": "Evermore live Thou in me."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 496,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "7.7.7.7.D.",
+    "title": "Oluwa Odo tali awa o lo?",
+    "scripture": "Jn. 6:68",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Tal’ awa iba to lo"
+          },
+          {
+            "dynamic": null,
+            "text": "Biko s’ odo Re Jesu?"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo ti se imole wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’iye ainipekun"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Emi Re ti l’owo to"
+          },
+          {
+            "dynamic": null,
+            "text": "T’Emi Mimo nmi si wa?"
+          },
+          {
+            "dynamic": null,
+            "text": "Onje Re Atorunwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Li okan atunbi nfe."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Israeli li atijo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won je manna, won si ku;"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon t’o je l’ara Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Won ki y’o kebi laelae"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Tal’ awa iba to lo"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbat’ ibi ba yi wa ka?"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Bikos’ odo Re Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo tise iranwo wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Tal’ o le we okan wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o si le gbo igbe wa?"
+          },
+          {
+            "dynamic": null,
+            "text": "Tani le kun okan wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Olugbala, lehin Re,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Iyin at’ope fun O Titi,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo Olorun mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu Re le mi o ma wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma wa ninu mi titi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

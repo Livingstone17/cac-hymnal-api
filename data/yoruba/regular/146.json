@@ -1,0 +1,117 @@
+{
+  "id": 146,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IDABO OLUWA",
+  "meter": "7.7.7.7.",
+  "title": "Tani Oba ogo yi?",
+  "scripture": "OD. 24:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "E yin t’o gb’ oke orun"
+        },
+        {
+          "dynamic": null,
+          "text": "E so “T a l’Oba ogo”"
+        },
+        {
+          "dynamic": null,
+          "text": "Ta l’oga julo nibe?"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o si l’agbara gbogbo?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Od’agutan nikan ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o pe oye na ni t’On;"
+        },
+        {
+          "dynamic": null,
+          "text": "On l’o wa lori ite,"
+        },
+        {
+          "dynamic": null,
+          "text": "On si ni Oba ogo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ihin nla; Jesu l’Oba,"
+        },
+        {
+          "dynamic": null,
+          "text": "On nikan l’o si joba;"
+        },
+        {
+          "dynamic": null,
+          "text": "W’odo Re t’eyin t’ore"
+        },
+        {
+          "dynamic": null,
+          "text": "E wole niwaju Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Je k’aye k’o r’erin Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki won ko lati sin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Angel’ nyo l’oruko Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo eda orun nsin."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "A yin O, ’Wo t’Angel’ n sin"
+        },
+        {
+          "dynamic": null,
+          "text": "Od’Agutan Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma joba titi laelae,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oba ye O, Oluwa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

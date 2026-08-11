@@ -1,0 +1,133 @@
+{
+  "id": 974,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN NIPA AWON ENIA OLORUN",
+  "meter": "7.7.6. & Ref.",
+  "title": "A gbo kan ati Oluso agutan kan ni yoo si je.",
+  "scripture": "Jn. 10:16",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Nihin l’awa nje ’rora"
+        },
+        {
+          "dynamic": null,
+          "text": "Nihin ni a ma pinya,"
+        },
+        {
+          "dynamic": "mp",
+          "text": "L’orun ko si ’pinya"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Awon t’o feran Jesu."
+        },
+        {
+          "dynamic": null,
+          "text": "Won o lo s’oke orun."
+        },
+        {
+          "dynamic": null,
+          "text": "Lo b’awon t’o ti lo"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Omode y’o wa nibe,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o wa Olorun l’aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni gbogbo ’le eko"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluko, baba, iya,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won o pade nibe na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won ki o pinya mo."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Bi a o ti yo po to!"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ a ba r’olugbala"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ori ite Re!"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Nibe l’ao korin ayo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi aye ailopin,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’a o ma yin Jesu."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "A! bi o ti dun to!"
+      },
+      {
+        "dynamic": null,
+        "text": "Dun to, dun to, dun to!"
+      },
+      {
+        "dynamic": null,
+        "text": "A! bi o ti dun to"
+      },
+      {
+        "dynamic": null,
+        "text": "Nigbat’a kio pinya mo!"
+      }
+    ]
+  }
+}

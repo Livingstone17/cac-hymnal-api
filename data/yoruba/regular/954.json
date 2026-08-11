@@ -1,0 +1,94 @@
+{
+  "id": 954,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN NIPA AWON ENIA OLORUN",
+  "meter": "10.10.10.10.",
+  "title": "Lati isisiyi lo, a fi ade ododo lele fun mi.",
+  "scripture": "II Tim. 4:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Gbat’ise on ’danwo mi ba pari"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mo si gun s’ebute rere na;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nsa le sunm’Oluwa ti mo fe"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyi y’o je ogo fun mi titi"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Nigba ore ofe Re ailopin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ba fi ipo kan li orun fun mi,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ki nsale wa n’be lati w’oju Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyi y’o je ogo fun mi titi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ore ti mo fi fe y’o wa nibe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo bi odo yio san yi mi ka;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Mo mo pe un o r’ayo lodo Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyi y’o je ogo fun mi titi."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "Eyi y’o je ogo fun mi"
+      },
+      {
+        "dynamic": null,
+        "text": "Ogo fun mi, ogo fun mi,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ti un o w’oju Re nipa or’ofe"
+      },
+      {
+        "dynamic": null,
+        "text": "Eyi y’o je ogo fun mi."
+      }
+    ]
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "id": 347,
+  "type": "regular",
+  "english": {
+    "id": 347,
+    "language": "english",
+    "type": "regular",
+    "category": "PUBLIC WORSHIP",
+    "meter": null,
+    "title": "God is here, and that to bless us",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "God is here, and that to bless us"
+          },
+          {
+            "dynamic": null,
+            "text": "With the Spirit’s quick’ning pow’r;"
+          },
+          {
+            "dynamic": null,
+            "text": "See, the cloud already bending,"
+          },
+          {
+            "dynamic": null,
+            "text": "Waits to drop the grateful shower."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "God is here! we feel His presence"
+          },
+          {
+            "dynamic": null,
+            "text": "In this consecrated place;"
+          },
+          {
+            "dynamic": null,
+            "text": "But we need the soul refreshing"
+          },
+          {
+            "dynamic": null,
+            "text": "Of His free, unbounded grace."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "God is here! oh, then, believing,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bring to Him our one desire,"
+          },
+          {
+            "dynamic": null,
+            "text": "That His love may now be kindled,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till its flame each heart inspire."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Savior, grant the prayer we offer,"
+          },
+          {
+            "dynamic": null,
+            "text": "While in simple faith we bow,"
+          },
+          {
+            "dynamic": null,
+            "text": "From the windows of Thy mercy"
+          },
+          {
+            "dynamic": null,
+            "text": "Pour us out a blessing now."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Let it come, O Lord, we pray Thee,"
+        },
+        {
+          "dynamic": null,
+          "text": "Let the shower of blessing fall;"
+        },
+        {
+          "dynamic": null,
+          "text": "We are waiting, we are waiting,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oh, revive the hearts of all."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 347,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ISIN & ADURA",
+    "meter": "8.7.8.7.D.",
+    "title": "Emi o si se awon ati ibiti o yi oke mi ka ni ibukun.",
+    "scripture": "Esek. 34:26",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olorun wa mbe larin wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati bukun gbogbo wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo oju orun b’o ti su"
+          },
+          {
+            "dynamic": null,
+            "text": "Yo ro ojo ibukun;"
+          },
+          {
+            "dynamic": "f",
+            "text": "K’o de Oluwa, a be O"
+          },
+          {
+            "dynamic": null,
+            "text": "Je k’ojo Ibukun de;"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa nduro, awa nduro,"
+          },
+          {
+            "dynamic": null,
+            "text": "M’okan gbogbo wa soji"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olorun wa mbe larinwa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu ile mimo yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon a nfe ‘tura okan wa"
+          },
+          {
+            "dynamic": null,
+            "text": "At’opo o’ofe Re"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Olorun wa mbe larin wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a mu ebe wa t’O wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ife Re ba le gberan"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati m’okan wa gbona."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesu fi ’bere wa fun wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ati fi ‘gbagbo kunle,"
+          },
+          {
+            "dynamic": "di",
+            "text": "Jo si ferese anu Re"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o tu ’bukun sori wa."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

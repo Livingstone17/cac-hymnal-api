@@ -1,0 +1,96 @@
+{
+  "id": 790,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "11.10.11.10.",
+  "title": "Oluwa yio fi alafia bu si fun awon eniyan Re-",
+  "scripture": "OD. 29:11",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Nigbati iji nla nfe lori okun,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ibu yehanna pel’ariwo nla,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni isale okun alariwo yi,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Idakeroro, alafia njoba."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "N’isale lohun ariwo igbi ku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibe igbi nkorin titi aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Bo ti wu kiji oke ti le po to,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko le ba simi 'sale okun je."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Be lokan to mo ife Kristi Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tempil mimo kan wa ta ya soto;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogb’ariwo ohun ibinu aye"
+        },
+        {
+          "dynamic": "p",
+          "text": "Dakeje l’ona alafia re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Lona jinjin, ariwo ibinu ku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ero ife sun jade l’alafia,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Bo ti wu k'iji ti le fo soke to,"
+        },
+        {
+          "dynamic": "f",
+          "text": "K o le damu okan to ngbe n’nu Krist’."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

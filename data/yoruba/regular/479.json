@@ -1,0 +1,96 @@
+{
+  "id": 479,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "C.M.",
+  "title": "Gbogbo wa ta ti baptisi sinu Kristi Jesu a ti baptisi wa sinu iku Re.",
+  "scripture": "Rom. 6:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu, Iwo l’a gb’ohun si,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mi Emi Mimo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Si awon eniyan wonyi"
+        },
+        {
+          "dynamic": null,
+          "text": "Baptis’ won s’iku Re"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "K’O fi agbara Re fun won."
+        },
+        {
+          "dynamic": null,
+          "text": "Fun won l’okan titun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko ’ruko Re si aya won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi emi Re kun won."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jeki won ja bi ajagun"
+        },
+        {
+          "dynamic": null,
+          "text": "L’abe opagun Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu won f’otito d’amure,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won rin l’Ona Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Oluwa, gbin wa s’iku Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ajogun iye Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "L’aye, ka ru agbelebu,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ni ade Orun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

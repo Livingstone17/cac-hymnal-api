@@ -1,0 +1,234 @@
+{
+  "id": 396,
+  "type": "regular",
+  "english": {
+    "id": 396,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "7.6.7.6. & Ref.",
+    "title": "Standing by a purpose true",
+    "scripture": "Act. 11:23",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Sanding by a purpose true,"
+          },
+          {
+            "dynamic": null,
+            "text": "Heeding God’s command,"
+          },
+          {
+            "dynamic": null,
+            "text": "Honour them, the faithful few!"
+          },
+          {
+            "dynamic": null,
+            "text": "All hail to Daniel’s Band!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Many mighty men are lost,"
+          },
+          {
+            "dynamic": null,
+            "text": "Daring not to stand,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who for God had been a host,"
+          },
+          {
+            "dynamic": null,
+            "text": "By joining Daniel’s Band!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Many giants, great and tall,"
+          },
+          {
+            "dynamic": null,
+            "text": "Stalking through the land,"
+          },
+          {
+            "dynamic": null,
+            "text": "Headlong to the earth would fall,"
+          },
+          {
+            "dynamic": null,
+            "text": "If met by Daniel's Band!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hold the gospel banner high!"
+          },
+          {
+            "dynamic": null,
+            "text": "On to victory grand!"
+          },
+          {
+            "dynamic": null,
+            "text": "Satan and his host defy,"
+          },
+          {
+            "dynamic": null,
+            "text": "And shout for Daniel’s Band!"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Dare to be a Daniel!"
+        },
+        {
+          "dynamic": null,
+          "text": "Dare to stand alone!"
+        },
+        {
+          "dynamic": null,
+          "text": "Dare to have a purpose firm!"
+        },
+        {
+          "dynamic": null,
+          "text": "Dare to make it known!"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 396,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IWA-MIMO",
+    "meter": "7.5.7 .6. & Ref",
+    "title": "Pelu ipinnu okan, e fi ara mo Oluwa",
+    "scripture": "Ife A. 11:23.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Duro pelu okan kan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Se ’fe Olorun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Yin awon olotito"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon egbe Daniel."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Opo akin lo nsegbe"
+          },
+          {
+            "dynamic": null,
+            "text": "Won ko to duro;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Bi won wo egbe Daniel"
+          },
+          {
+            "dynamic": null,
+            "text": "Won ba ja f’Olorun."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Opolopo omiran"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nhale kiri"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni iba subu lule"
+          },
+          {
+            "dynamic": null,
+            "text": "B’egbe Daniel ko won."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Gb’opagun ’hinrere ga,"
+          },
+          {
+            "dynamic": null,
+            "text": "E ma segun nso;"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe ogun esu nija;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ho ye f egbe Daniel."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Se gegebi Daniel;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma wo enikan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ero rere l’okan"
+        },
+        {
+          "dynamic": null,
+          "text": "Si je ki aye mo"
+        }
+      ]
+    }
+  }
+}

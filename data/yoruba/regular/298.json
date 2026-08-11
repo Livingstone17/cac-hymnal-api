@@ -1,0 +1,96 @@
+{
+  "id": 298,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IJIYA ATI AGBELEBU KRISTI",
+  "meter": "L.M.",
+  "title": "O si wifun mi pe, O pari. Emi ni Alfa ati Omega, Ipinlese ati opin.",
+  "scripture": "Ifi. 21:6",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "“O pari” l’Olugbala ke,"
+        },
+        {
+          "dynamic": "pp",
+          "text": "O te ori ba, O si ku,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "“O pari” Ire ije pin;"
+        },
+        {
+          "dynamic": "f",
+          "text": "O ti jagun! O si segun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "“O pari”! gbogb’ase orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati asotele ’gbani"
+        },
+        {
+          "dynamic": null,
+          "text": "L’a mu se b’ati so tele"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu Krist’ Olugbala aye."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "“O pari” Igbe iku yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o s’etutu f’ese gbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Opo y’o si ri igbala"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa emi ’kehin Jesu."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "“O pari” k’iro ayo yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka gbogbo orile-ede;"
+        },
+        {
+          "dynamic": null,
+          "text": "“O pari!” k’isegun na de,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o dapo mo orin t’oke."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

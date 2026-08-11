@@ -1,0 +1,250 @@
+{
+  "id": 56,
+  "type": "regular",
+  "english": {
+    "id": 56,
+    "language": "english",
+    "type": "regular",
+    "category": "THE LORD'S DAY & WORSHIP",
+    "meter": "8.7.8.7.D.",
+    "title": "The heav’ly host are all astir",
+    "scripture": "Rev. 19:6",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The heav’ly host are all astir,"
+          },
+          {
+            "dynamic": null,
+            "text": "The angels take up their harps"
+          },
+          {
+            "dynamic": null,
+            "text": "The saints all set with their voices"
+          },
+          {
+            "dynamic": null,
+            "text": "To join the glorious worship"
+          },
+          {
+            "dynamic": null,
+            "text": "Our God’s day of rest has now come"
+          },
+          {
+            "dynamic": null,
+            "text": "It is a most glorious day"
+          },
+          {
+            "dynamic": null,
+            "text": "Heav'n is fill’d with joyful noises"
+          },
+          {
+            "dynamic": null,
+            "text": "How delightful their worship."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let us join with the heav’nly throng"
+          },
+          {
+            "dynamic": null,
+            "text": "To praise God, He is our King"
+          },
+          {
+            "dynamic": null,
+            "text": "Let us cleanse and prepare our hearts"
+          },
+          {
+            "dynamic": null,
+            "text": "And sing with holy voices"
+          },
+          {
+            "dynamic": null,
+            "text": "Ours can only be a foretaste"
+          },
+          {
+            "dynamic": null,
+            "text": "Of their rest in heav’n above"
+          },
+          {
+            "dynamic": null,
+            "text": "Until we see the Lord our God"
+          },
+          {
+            "dynamic": null,
+            "text": "Whom we worship face to face."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And until then, let us go on"
+          },
+          {
+            "dynamic": null,
+            "text": "Worshipping on the Lords day"
+          },
+          {
+            "dynamic": null,
+            "text": "Let's set aside our anxious cares"
+          },
+          {
+            "dynamic": null,
+            "text": "Invoke His presence ‘midst us"
+          },
+          {
+            "dynamic": null,
+            "text": "He has commanded so to do"
+          },
+          {
+            "dynamic": null,
+            "text": "His blessings He will bestow"
+          },
+          {
+            "dynamic": null,
+            "text": "Let us serve Him without fainting"
+          },
+          {
+            "dynamic": null,
+            "text": "He will surely reward us."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 56,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "8.7.8.7.D",
+    "title": "Mo si gbo bi enipe ohun opolopo eniyan ati bi iron omi pupo, ati bi iro ara nlanla, nwipe, Aleluya nitori Oluwa Olorun wa, Olodumare njoba.",
+    "scripture": "Ifi 19:6",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Gbogb’ogun orun nro keke,"
+          },
+          {
+            "dynamic": "E",
+            "text": "Angeli mu harpu won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon mimo nt’ohun won se,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati josin t’o l’ogo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ojo ‘simi t’Olorun de"
+          },
+          {
+            "dynamic": null,
+            "text": "Ojo t’o l’ogo julo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Orun kun fun iho ayo"
+          },
+          {
+            "dynamic": null,
+            "text": "A! b’isin won ti dun to."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Jek’a pelu awon t’orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yin Olorun Oba wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jek’a pa ‘le okan wa mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a f’ohun mimo korin"
+          },
+          {
+            "dynamic": null,
+            "text": "Apere ni ti wa le je"
+          },
+          {
+            "dynamic": null,
+            "text": "T’isimi ti won loke"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi ao fi ri Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti a nsi l’ojukoju"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "K’o to d’igba na, e jeki"
+          },
+          {
+            "dynamic": null,
+            "text": "A ma sin l’ojo keje,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a f’aniyan wa s’apakan"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a pe sinu ile Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "O ti pase k’a ma se be,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o bukun ipejo wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "E je k’a sin li aisare"
+          },
+          {
+            "dynamic": null,
+            "text": "Ere re y’o je tiwa"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

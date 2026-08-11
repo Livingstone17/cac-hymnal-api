@@ -1,0 +1,364 @@
+{
+  "id": 519,
+  "type": "regular",
+  "english": {
+    "id": 519,
+    "language": "english",
+    "type": "regular",
+    "category": "EVENING HYMNS",
+    "meter": "6.5.6.5.",
+    "title": "Now the day is over",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Now the day is over,"
+          },
+          {
+            "dynamic": null,
+            "text": "Night is drawing nigh,"
+          },
+          {
+            "dynamic": null,
+            "text": "Shadows of the evening"
+          },
+          {
+            "dynamic": null,
+            "text": "Steal across the sky."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Now the darkness gathers,"
+          },
+          {
+            "dynamic": null,
+            "text": "Stars begin to peep,"
+          },
+          {
+            "dynamic": null,
+            "text": "Birds, and beasts and flowers"
+          },
+          {
+            "dynamic": null,
+            "text": "Soon will be asleep."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, give the weary"
+          },
+          {
+            "dynamic": null,
+            "text": "Calm and sweet repose;"
+          },
+          {
+            "dynamic": null,
+            "text": "With Thy tenderest blessing"
+          },
+          {
+            "dynamic": null,
+            "text": "May mine eyelids close."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Grant to little children"
+          },
+          {
+            "dynamic": null,
+            "text": "Visions bright of Thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "Guard the sailors tossing"
+          },
+          {
+            "dynamic": null,
+            "text": "On the deep, blue sea."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Comfort those who suffer,"
+          },
+          {
+            "dynamic": null,
+            "text": "Watching late in pain;"
+          },
+          {
+            "dynamic": null,
+            "text": "Those who plan some evil"
+          },
+          {
+            "dynamic": null,
+            "text": "From their sin restrain."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Through the long night watches"
+          },
+          {
+            "dynamic": null,
+            "text": "May Thine angels spread"
+          },
+          {
+            "dynamic": null,
+            "text": "Their white wings above me,"
+          },
+          {
+            "dynamic": null,
+            "text": "Watching round my bed."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When the morning wakens,"
+          },
+          {
+            "dynamic": null,
+            "text": "Then may I arise"
+          },
+          {
+            "dynamic": null,
+            "text": "Pure, and fresh, and sinless"
+          },
+          {
+            "dynamic": null,
+            "text": "In Thy holy eyes."
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Glory to the Father,"
+          },
+          {
+            "dynamic": null,
+            "text": "Glory to the Son,"
+          },
+          {
+            "dynamic": null,
+            "text": "And to Thee, blest Spirit,"
+          },
+          {
+            "dynamic": null,
+            "text": "While all ages run."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 519,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN FUN AWON OMODE",
+    "meter": "6.5.6.5.",
+    "title": "IWO O dubule, orun re yio si dun.",
+    "scripture": "Owe. 3:24",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ojo oni lo tan"
+          },
+          {
+            "dynamic": null,
+            "text": "Orun sunmole;"
+          },
+          {
+            "dynamic": null,
+            "text": "Okunkun ti de na,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ile si ti su."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Okunkun bo ile,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon ’rawo yo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Eranko at’eye"
+          },
+          {
+            "dynamic": null,
+            "text": "Lo si ’busun won."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu f’orun didun"
+          },
+          {
+            "dynamic": null,
+            "text": "F’eni alare;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Je ki ibukun Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Pa oju mi de."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Je k’omo kekere"
+          },
+          {
+            "dynamic": null,
+            "text": "La ala rere;"
+          },
+          {
+            "dynamic": null,
+            "text": "S’oloko t’ewu nwu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni oju omi."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Ma toju alaisan"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ko r’orun sun;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Awon tinro ibi"
+          },
+          {
+            "dynamic": null,
+            "text": "Jo, da won l’ekun."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "N’nu gbogb’ ewu oru,"
+          },
+          {
+            "dynamic": null,
+            "text": "Te k’angeli Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Mase olusomi"
+          },
+          {
+            "dynamic": null,
+            "text": "Lori ’busun mi."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "’Gba’ ile ba si mo"
+          },
+          {
+            "dynamic": null,
+            "text": "Je k’emi dide"
+          },
+          {
+            "dynamic": "f",
+            "text": "B’omo ti ko l’ese"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni iwaju Re."
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": "ff",
+            "text": "Ogo ni fun Baba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati fun Omo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati f’Emi Mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "Lae ati laelae."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

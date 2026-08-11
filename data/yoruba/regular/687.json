@@ -1,0 +1,138 @@
+{
+  "id": 687,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORE-OFE",
+  "meter": "10.10.11.11.",
+  "title": "Kili emi o san fun Oluwa, nitori gbogbo ore re si mi.",
+  "scripture": "OD. 116:12",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Kini uno fi yin Olugbala mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni oloto t’o po l’or’-ofe,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o le fi igbala on irapada"
+        },
+        {
+          "dynamic": null,
+          "text": "F’awon onigbagbo t’o gb’okan won l’E?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ayo eni t’a dande ti PO to,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon eniyan na t’o le yo n’nu Re!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo won ni lati rin n’nu ’mole Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sibe nwon nso nipa or’-ofe Jesu."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Won nyo n’nu oko Re lojojumo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Won nfododo Re s’ohun eto won;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eje Re we won, n’nu ododo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Laifoya ni nwon o yoju s’Olorun."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "IWO ni fuja, ogo, ipa won:"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi si nreti igba ayo na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti un o di atunbi, ti un o d’alaye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo ’gbala ti y’o gb’ori mi soke."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jesu Oluwa, li abo fun mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’eni t’o le ja mi lodo Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o se ohun gbogbo n’tor’ O feran mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Olugbala mi y’o SO mi di otun."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "O daju, Jesu, un o ri ’bukun Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Asiri Re si fere han fun mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi y’o ri ayo dipo ’banuje;"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o n’ipin n’nu ayo awon t’O gbagbo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

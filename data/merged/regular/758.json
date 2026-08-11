@@ -1,0 +1,220 @@
+{
+  "id": 758,
+  "type": "regular",
+  "english": {
+    "id": 758,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND FOUNDATION",
+    "meter": "14.9.14.9.",
+    "title": "We are building on the Rock",
+    "scripture": "Matt 7:25",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We are building on the Rock which no tempest e’er can shock"
+          },
+          {
+            "dynamic": null,
+            "text": "Tho’ the adverse winds may round us roar"
+          },
+          {
+            "dynamic": null,
+            "text": "Our foundation’s sure and strong, we are here to conquer wrong"
+          },
+          {
+            "dynamic": null,
+            "text": "Trusting Him whose aid we now implore"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "No foundation could we lay in our own imperfect way"
+          },
+          {
+            "dynamic": null,
+            "text": "Which would stand the storms that may assail"
+          },
+          {
+            "dynamic": null,
+            "text": "(But on Christ the solid Rock) (we shall be a sheltered flock)"
+          },
+          {
+            "dynamic": null,
+            "text": "For His loving care will e’er prevail"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let us labour then and sing in this temple of the King"
+          },
+          {
+            "dynamic": null,
+            "text": "In His service true we shall be blest"
+          },
+          {
+            "dynamic": null,
+            "text": "In harmonious, happy bands, loyal hearts united hands"
+          },
+          {
+            "dynamic": null,
+            "text": "Our reward, eternal peace and rest."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "On the Rock on the Rock (We are building on the Rock) (On the sure and solid Rock)"
+        },
+        {
+          "dynamic": null,
+          "text": "It has stood for ages and it stands secure"
+        },
+        {
+          "dynamic": null,
+          "text": "On the Rock blessed Rock ‘Stand secure' we are building on the Rock,"
+        },
+        {
+          "dynamic": null,
+          "text": "building on the Rock"
+        },
+        {
+          "dynamic": null,
+          "text": "We are building on the Rock Christ Jesus."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 758,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "14.9.14.9. & Ref.",
+    "title": "A fi ipile re sole lori apata.",
+    "scripture": "Mat. 7:25",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "A n kole l’or’apata t’ijikiji ko le mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Pile wa daju, o lagbara;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ise wa nihin ni lati segun gbogbo ibi,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a si gbekel’Orisun ’ranwo"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Ko si ’pile ta le fi sole lon’aiinokan wa"
+          },
+          {
+            "dynamic": null,
+            "text": "To le duro b’igbi ’ponju do;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Sugbon lori Krist’ Apata l’abo to daraju,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nitori ike Re l’o daju."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Je ka sise, ka ko’rin ninu tempil'mimo yi."
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu ’sin Re ao ri ’bukun gba;"
+          },
+          {
+            "dynamic": null,
+            "text": "Taba f’ayo ati ’sowopo sise f’Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ere wa ni ayo ailopin"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Apata"
+        },
+        {
+          "dynamic": null,
+          "text": "(A nkole l’or’Apata,)"
+        },
+        {
+          "dynamic": null,
+          "text": "Apata,"
+        },
+        {
+          "dynamic": null,
+          "text": "(L’or’Apata to daju,)"
+        },
+        {
+          "dynamic": null,
+          "text": "Apata ayeraye to duro lae (duro lae)"
+        },
+        {
+          "dynamic": null,
+          "text": "Apata"
+        },
+        {
+          "dynamic": null,
+          "text": "(A nkole l’or’ Apata,)"
+        },
+        {
+          "dynamic": null,
+          "text": "Apata"
+        },
+        {
+          "dynamic": null,
+          "text": "(Apata to ni ’bukun)"
+        },
+        {
+          "dynamic": "f",
+          "text": "A nkole l’or’Apata, Kristi Jesu."
+        }
+      ]
+    }
+  }
+}

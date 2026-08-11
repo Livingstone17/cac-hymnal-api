@@ -1,0 +1,240 @@
+{
+  "id": 590,
+  "type": "regular",
+  "english": {
+    "id": 590,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER & SUPPLICATION",
+    "meter": null,
+    "title": "Heav’nly Father I stretch my hand",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Heav’nly Father I stretch my hand"
+          },
+          {
+            "dynamic": null,
+            "text": "To thee"
+          },
+          {
+            "dynamic": null,
+            "text": "There’s no other help that is"
+          },
+          {
+            "dynamic": null,
+            "text": "Known to me"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou who covered us with beauty"
+          },
+          {
+            "dynamic": null,
+            "text": "Like robe"
+          },
+          {
+            "dynamic": null,
+            "text": "With thy blessing O Lord, now put"
+          },
+          {
+            "dynamic": null,
+            "text": "Me on."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Head of the church on earth and"
+          },
+          {
+            "dynamic": null,
+            "text": "Triumphant"
+          },
+          {
+            "dynamic": null,
+            "text": "Recreate me with Thy Holy Spirit"
+          },
+          {
+            "dynamic": null,
+            "text": "Make use of my thoughts, my soul"
+          },
+          {
+            "dynamic": null,
+            "text": "And spirit"
+          },
+          {
+            "dynamic": null,
+            "text": "That I may do the work of my calling."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O God, thou creator of all mankind"
+          },
+          {
+            "dynamic": null,
+            "text": "O let me find thee, seek thee and"
+          },
+          {
+            "dynamic": null,
+            "text": "Love thee"
+          },
+          {
+            "dynamic": null,
+            "text": "To love and behave well to all people"
+          },
+          {
+            "dynamic": null,
+            "text": "And to resemble thee in miracle."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou fount of blessing of love and"
+          },
+          {
+            "dynamic": null,
+            "text": "Of joy"
+          },
+          {
+            "dynamic": null,
+            "text": "Make me to shine like sun in thy"
+          },
+          {
+            "dynamic": null,
+            "text": "Kingdom"
+          },
+          {
+            "dynamic": null,
+            "text": "And from this world, that I may be"
+          },
+          {
+            "dynamic": null,
+            "text": "For Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "To have the joy and blessing of the"
+          },
+          {
+            "dynamic": null,
+            "text": "Heav’n."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 590,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA & IPARI ISIN",
+    "meter": "10.10.10.10.",
+    "title": "Bi O se ti emi, emi o kepe Olorun, yio si gba mi.",
+    "scripture": "OD. 55:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Baba Orun mo na ’wo mi si O;"
+          },
+          {
+            "dynamic": null,
+            "text": "Iranlowo miran emi ko mo;"
+          },
+          {
+            "dynamic": null,
+            "text": "IWO t’O fewa bole bi aso"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi ibukun Tire WO mi l’ewu."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Olori Ijo orun on aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi Emi Mimo Tire tun mi da;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lo ero, okan ati emi mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’emi le sise iwa saye mi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Olorun Eleda gbogbo aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jeki nwa O, ki nri O, ki nfe O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nfe, ki n huwa ’fe si gbogb’ eniyan"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nsi fiwa jo O n’ise anu."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Isun ibukun, ife at’ayo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi orun n’ijoba Re mu mi ran;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati lati aye yi lo k’emi"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ayo at’ ibukun orun rere."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

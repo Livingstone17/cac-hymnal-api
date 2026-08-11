@@ -1,0 +1,215 @@
+{
+  "id": 799,
+  "type": "regular",
+  "english": {
+    "id": 799,
+    "language": "english",
+    "type": "regular",
+    "category": "MISSION AND EVANGELISM",
+    "meter": "8.7.8.7.",
+    "title": "O my brother sow a good seed",
+    "scripture": "Isa. 32:20",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O my brother sow a good seed"
+          },
+          {
+            "dynamic": null,
+            "text": "At the time of our seedlings"
+          },
+          {
+            "dynamic": null,
+            "text": "Labour in the name of Jesus"
+          },
+          {
+            "dynamic": null,
+            "text": "Until He comes back again"
+          },
+          {
+            "dynamic": null,
+            "text": "And then with joy we shall reap the fruit"
+          },
+          {
+            "dynamic": null,
+            "text": "The harvester shall gather them in barn."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Saviour has now commanded"
+          },
+          {
+            "dynamic": null,
+            "text": "Us to work when it is day"
+          },
+          {
+            "dynamic": null,
+            "text": "O be prepared, night is coming"
+          },
+          {
+            "dynamic": null,
+            "text": "The farmer will soon be here"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Old and young are jointly saying"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou art our helper O Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "Make us to plant the seed of-faith"
+          },
+          {
+            "dynamic": null,
+            "text": "Fruit of acceptance to reap."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The struggle for work will soon end"
+          },
+          {
+            "dynamic": null,
+            "text": "And its reward will soon come"
+          },
+          {
+            "dynamic": null,
+            "text": "If He now return in glory"
+          },
+          {
+            "dynamic": null,
+            "text": "He will tell us now to stop."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 799,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "8.7.8.7. & Ref.",
+    "title": "A la bukun, fun ni eyin ti n fonrugbin niha omi gbogbo.",
+    "scripture": "Isa. 32:20",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "A ra mi fun ’rugbin rere,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigba ifunrugbin wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma sise l’oruko Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tit ’Oun o tun pada wa,"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Olugbala pase wipe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sise nigbat’o j’osan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oru mbowa, mura giri,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oloko fere de na."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "T’agba t’ewe jumo ke, pe,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo l’oluran lowo wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu ni funrugbin igbagbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a s’eso itewogba."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Lala ise fere d’opin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Owo wa fe ba ere;"
+          },
+          {
+            "dynamic": null,
+            "text": "B’O de ninu olanla Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o so fun wa pe, “siwo”."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Nigbana ni a o f’ayo ka a,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olukore a ko won si aba."
+        }
+      ]
+    }
+  }
+}

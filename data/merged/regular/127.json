@@ -1,0 +1,260 @@
+{
+  "id": 127,
+  "type": "regular",
+  "english": {
+    "id": 127,
+    "language": "english",
+    "type": "regular",
+    "category": "ADVENT",
+    "meter": "8.8.8.8.8.8.",
+    "title": "Draw nigh, draw nigh, Emmanuel,",
+    "scripture": "Isa. 59:20",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Draw nigh, draw nigh, Emmanuel,"
+          },
+          {
+            "dynamic": null,
+            "text": "And ransom captive Israel,"
+          },
+          {
+            "dynamic": null,
+            "text": "That mourns in lonely exile here,"
+          },
+          {
+            "dynamic": null,
+            "text": "Until the Son of God appear;"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Draw nigh, 0 Jesse’s Rod, draw nigh"
+          },
+          {
+            "dynamic": null,
+            "text": "To free us from the enemy;"
+          },
+          {
+            "dynamic": null,
+            "text": "From hell’s infernal pit to save,"
+          },
+          {
+            "dynamic": null,
+            "text": "And give us victory o’er the grave."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Draw nigh, Thou Dayspring, who shalt cheer"
+          },
+          {
+            "dynamic": null,
+            "text": "And comfort by Thine Advent here,"
+          },
+          {
+            "dynamic": null,
+            "text": "And banish far the brooding gloom"
+          },
+          {
+            "dynamic": null,
+            "text": "Of sinful night and endless doom."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Draw nigh, draw nigh, 0 David’s Key,"
+          },
+          {
+            "dynamic": null,
+            "text": "The heavenly gate will ope’to Thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "Make safe the way that leads on high,"
+          },
+          {
+            "dynamic": null,
+            "text": "And close the path to misery."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Draw nigh, draw nigh, 0 Lord of might"
+          },
+          {
+            "dynamic": null,
+            "text": "Who to Thy tribes from Sinai’s height,"
+          },
+          {
+            "dynamic": null,
+            "text": "In ancient time didst give the law"
+          },
+          {
+            "dynamic": null,
+            "text": "In cloud, and majesty, and awe;"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Rejoice, rejoice! Emmanuel"
+        },
+        {
+          "dynamic": null,
+          "text": "Shall come to thee, 0 Israel."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 127,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADETI OLUWA",
+    "meter": "8.8.8.8.8.8.",
+    "title": "Olurapada yio si wa si Sioni.",
+    "scripture": "Isa. 59-20",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Sum’odo wa Imanuel’,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa ra Israeli pada,"
+          },
+          {
+            "dynamic": "p",
+            "text": "T’o nsofo li oko eru,"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi Jesu y’o tun pada."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Wa, opa Alade Jese,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o gba wa l’owo ota wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba wa l’ow’ orun apadi."
+          },
+          {
+            "dynamic": null,
+            "text": "Fun wa ni ’segun l’ori ’ku."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Sunmo wa,’WO ila orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki bibo Re se ’tunu wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tu gbogbo isudede ka"
+          },
+          {
+            "dynamic": null,
+            "text": "M’ese ati egbe kuro."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Wa, Omo, ’lekun Dafidi,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Lekun orun y’o si fun O"
+          },
+          {
+            "dynamic": null,
+            "text": "Tun ona orun se fun wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "JO se ona osi fun wa."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Wa Oluwa alagbara,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o f’ofin fun eniyan Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigbani, l’or’ oke Sinai,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu olanla pel’ eru."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Eyo, e yo! Imanuel’,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o wa s’odo wa, Israel"
+        }
+      ]
+    }
+  }
+}

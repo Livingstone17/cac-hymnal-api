@@ -1,0 +1,117 @@
+{
+  "id": 61,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "7.7.7.7.",
+  "title": "Nibe ni awon igbekun simi po, nwon ko si gbohun amunisin mo.",
+  "scripture": "Jobu 3:18",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Imole, Ojo ‘simi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je l’o ku mo wa l’oju"
+        },
+        {
+          "dynamic": null,
+          "text": "B’igbat’orun iba wo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ajo onigbagbo"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "B’imole ti nrekoja"
+        },
+        {
+          "dynamic": null,
+          "text": "Oru t’aso bo aye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo nkan dake roro,"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ipari ojo ‘simi"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Alafia kun’aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti Olorun mimo ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Apere t’inu okan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti o bo lowo ese"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Sibe Emi duro ti"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon t’o nsin l’asale,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o gbe okan won s’oke,"
+        },
+        {
+          "dynamic": null,
+          "text": "To nsare si ebun na"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Jesu je k’isimi wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ti ayo ninu Re,"
+        },
+        {
+          "dynamic": "Pp",
+          "text": "Tit’okan wa y’o simi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibi ‘simi ailopin"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,102 @@
+{
+  "id": 992,
+  "language": "english",
+  "type": "regular",
+  "category": "RESURRECTION",
+  "meter": "6.6.6.4. & Ref.",
+  "title": "Low in the grave He lay",
+  "scripture": "Mark 16:6",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Low in the grave He lay;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus, My saviour,"
+        },
+        {
+          "dynamic": null,
+          "text": "Waiting the coming day;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus, my Lord!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Vainly they watch His bed;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus, my Saviour!"
+        },
+        {
+          "dynamic": null,
+          "text": "Vainly they seal the dead,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus, my Lord!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Death cannot keep His prey,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus, my Saviour!"
+        },
+        {
+          "dynamic": null,
+          "text": "He tore the bars away;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus, my Lord."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Up from the grave He rose,"
+      },
+      {
+        "dynamic": null,
+        "text": "With a mighty triumph o’er His foes;"
+      },
+      {
+        "dynamic": null,
+        "text": "He arose, a Victor from the dark domain,"
+      },
+      {
+        "dynamic": null,
+        "text": "And He lives for ever with His saints to reign,"
+      },
+      {
+        "dynamic": null,
+        "text": "He arose!... He arose!"
+      },
+      {
+        "dynamic": null,
+        "text": "Hallellujah! Christ arose!"
+      }
+    ]
+  }
+}

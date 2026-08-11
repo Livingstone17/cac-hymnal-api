@@ -1,0 +1,324 @@
+{
+  "id": 841,
+  "type": "regular",
+  "english": {
+    "id": 841,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": "6.4.6.4.6.6.6.4",
+    "title": "I am a stranger here",
+    "scripture": "Exo 2:22",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I am a stranger here,"
+          },
+          {
+            "dynamic": null,
+            "text": "Heav’n is my Home,"
+          },
+          {
+            "dynamic": null,
+            "text": "Earth is a desert drear,"
+          },
+          {
+            "dynamic": null,
+            "text": "Heav'n is my Home;"
+          },
+          {
+            "dynamic": null,
+            "text": "Danger and sorrow stand"
+          },
+          {
+            "dynamic": null,
+            "text": "Round me on every hand;"
+          },
+          {
+            "dynamic": null,
+            "text": "Heav'n is my Fatherland"
+          },
+          {
+            "dynamic": null,
+            "text": "Heav'n is my Home."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "What though the tempest rage,"
+          },
+          {
+            "dynamic": null,
+            "text": "Heav’n is my Home;"
+          },
+          {
+            "dynamic": null,
+            "text": "Short is my pilgrimage,"
+          },
+          {
+            "dynamic": null,
+            "text": "Heav’n is my Home;"
+          },
+          {
+            "dynamic": null,
+            "text": "And time's wild wintry blast"
+          },
+          {
+            "dynamic": null,
+            "text": "Soon will be overpassed."
+          },
+          {
+            "dynamic": null,
+            "text": "I shall reach Home at last,"
+          },
+          {
+            "dynamic": null,
+            "text": "Heav'n is my Home."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There at my Saviour’s side"
+          },
+          {
+            "dynamic": null,
+            "text": "Heav’n is my Home"
+          },
+          {
+            "dynamic": null,
+            "text": "I shall be glorified,"
+          },
+          {
+            "dynamic": null,
+            "text": "Heav'n is my Home,"
+          },
+          {
+            "dynamic": null,
+            "text": "There are the good and blest,"
+          },
+          {
+            "dynamic": null,
+            "text": "Those I love most and best;"
+          },
+          {
+            "dynamic": null,
+            "text": "And there I too shall rest,"
+          },
+          {
+            "dynamic": null,
+            "text": "Heav’n is my Home."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Therefore I murmur not,"
+          },
+          {
+            "dynamic": null,
+            "text": "Heav’n is my Home,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whate’er my earthly lot,"
+          },
+          {
+            "dynamic": null,
+            "text": "Heav'n is my Home;"
+          },
+          {
+            "dynamic": null,
+            "text": "And I shall surely stand"
+          },
+          {
+            "dynamic": null,
+            "text": "There at my Lord’s right Hand"
+          },
+          {
+            "dynamic": null,
+            "text": "Heav'n is my Fatherland,"
+          },
+          {
+            "dynamic": null,
+            "text": "Heav’n is my Home."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 841,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "6.4.6.4.6.4",
+    "title": "Alejo ni ile ajeji",
+    "scripture": "Eks. 2:22",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Nihin mo j’alejo"
+          },
+          {
+            "dynamic": null,
+            "text": "Orin n’ile;"
+          },
+          {
+            "dynamic": null,
+            "text": "Atipo ni mo nse,"
+          },
+          {
+            "dynamic": null,
+            "text": "Orin n’ile;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ewu on ‘banuje"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa yi mi kakiri,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Orun ni ilu mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "orun n’ile"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "B’iji ba tile nja,"
+          },
+          {
+            "dynamic": null,
+            "text": "Orun n’ile;"
+          },
+          {
+            "dynamic": "di",
+            "text": "Kukuru l’ajo mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Orun n'ile;"
+          },
+          {
+            "dynamic": null,
+            "text": "Iji lile ti nja,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Fe rekoja lo na,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o sa dele dandan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Orun n’ile."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "L’odo Olugbala"
+          },
+          {
+            "dynamic": null,
+            "text": "Orun n’ile;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "A o se mi l’ogo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Orun n’ile;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Nib’awon mimo wa"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ehin ’rin-ajo won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti won ni ’simi won,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Nibe n’ile."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Nje nki o kun n’tori"
+          },
+          {
+            "dynamic": null,
+            "text": "Orun n’ile;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun to wu ki nri,"
+          },
+          {
+            "dynamic": null,
+            "text": "Orun n’ile"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Un o sa duro dandan"
+          },
+          {
+            "dynamic": null,
+            "text": "L’otun Oluwa mi:"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Orun ni ilu mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Orun n’ile."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

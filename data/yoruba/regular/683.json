@@ -1,0 +1,142 @@
+{
+  "id": 683,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ITUNU",
+  "meter": "9.7.9.7.9.8.9.7. & Ref",
+  "title": "Lati fi oso fun won nipo eru, ororo ayo nipo ofo, aso iyin nipo emi ibanuje.",
+  "scripture": "Isa. 61:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo nkorin ife Olorun mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti Emi Re ngbe’nu mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’O SO ekun mi dayo,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o dari ese mi ji,"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Bi ikuku tile su dede"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Y’o wa pelu mi ninu re,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ntan imole s’okukun mi"
+        },
+        {
+          "dynamic": null,
+          "text": "O si nm’eru mi fuye."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo nkorin ife Olugbala"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’o jiya fun mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibi ikoko niwaju Re"
+        },
+        {
+          "dynamic": null,
+          "text": "O ja gbogbo ide mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "O mu onirobinuje yo"
+        },
+        {
+          "dynamic": null,
+          "text": "O nfun alare ni ‘simi,"
+        },
+        {
+          "dynamic": null,
+          "text": "O si nso omije di erin,"
+        },
+        {
+          "dynamic": null,
+          "text": "O nmu eru mi fuye."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo nkorin ayo t’ihinrere"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun onirobinuje,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ihinrere ayo at’erin"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibikibi ti mba lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mbo aso ofo l’ara wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nmu wa ko orin iyin,"
+        },
+        {
+          "dynamic": "f",
+          "text": "O tan imole s’okunkun mi"
+        },
+        {
+          "dynamic": null,
+          "text": "O si nm’eru mi fuye."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "O nso ibanuje mi d’ayo"
+      },
+      {
+        "dynamic": null,
+        "text": "O nfun mi n’ife ti ki sa,"
+      },
+      {
+        "dynamic": "f",
+        "text": "O ntan imole s’okunkun mi"
+      },
+      {
+        "dynamic": null,
+        "text": "O si nm’eru mi fuye."
+      }
+    ]
+  }
+}

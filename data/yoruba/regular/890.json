@@ -1,0 +1,86 @@
+{
+  "id": 890,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "10.9.10.9 & Ref",
+  "title": "Jesu so fun won pe.........Emi wa pelu yin Nigba gbogbo, titi o fide opin aye.",
+  "scripture": "Mat. 28:20",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ore bi Jesu kosi laye yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oun nikan l’ore otito,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore aye yi y’o fi wa sile;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbpn Jesu ko je gbagbe wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Akoko nkoja lo lai f’ota pe;"
+        },
+        {
+          "dynamic": null,
+          "text": "A fojo kan sunmole wa si;"
+        },
+        {
+          "dynamic": null,
+          "text": "Onidajo mbo, gongo yio so;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awawi kan kosi l’ojo na."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Duro d’Oluwa, ma siyemeji"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohunkohun t’o wu ko le de;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ o ro p’o pin ’ranwo Re y’o de;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni ’yanu l’Oba Oluwa."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Ah! ko je gbagbe wa; (2x)"
+      },
+      {
+        "dynamic": null,
+        "text": "Sugbpn Jesu ko je gbagbe wa."
+      }
+    ]
+  }
+}

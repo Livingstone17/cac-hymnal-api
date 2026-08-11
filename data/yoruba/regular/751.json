@@ -1,0 +1,96 @@
+{
+  "id": 751,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "L.M.",
+  "title": "Oun yoo fi Emi Mimo ati ina baptist nyin.",
+  "scripture": "Lk. 3:16",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "IWO t’o t’oke sokale"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati f’ina orun fun ni,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Da ina ti ife mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "Li ori pepe aya mi!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Je k’o jo f’ogo Re nibe"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu oWO ina aiku;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "K’o ba ebo ati iyin."
+        },
+        {
+          "dynamic": null,
+          "text": "Pada goke si odo Re"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Jesu, mu fe okan mi se"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ise, l’oro, l’ero fun O;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nma so ina mimo na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ji ebun Re dide n’nu mi;"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Kin mura lati se ’fe Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ntun se ise ’gbagbo mi,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Tit’ iku y’o f’anu Re han"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ebo na y’o si di pipe."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,192 @@
+{
+  "id": 834,
+  "type": "regular",
+  "english": {
+    "id": 834,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER AND SUPPLICATION",
+    "meter": "7.7.7.7. & Ref.",
+    "title": "I am coming to the cross",
+    "scripture": "Gal. 6:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I am coming to the cross,"
+          },
+          {
+            "dynamic": null,
+            "text": "I am poor and weak and blind;"
+          },
+          {
+            "dynamic": null,
+            "text": "I am counting all but dross;"
+          },
+          {
+            "dynamic": null,
+            "text": "I shall full salvation find."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In the promises I trust,"
+          },
+          {
+            "dynamic": null,
+            "text": "Now I feel the blood applied;"
+          },
+          {
+            "dynamic": null,
+            "text": "I am prostrate in the dust,"
+          },
+          {
+            "dynamic": null,
+            "text": "I with Christ am crucified."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus comes! He fills my soul!"
+          },
+          {
+            "dynamic": null,
+            "text": "Perfected in Him I am,"
+          },
+          {
+            "dynamic": null,
+            "text": "I am every whit made whole:"
+          },
+          {
+            "dynamic": null,
+            "text": "Glory, glory to the Lamb."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I am trusting, Lord in Thee,"
+        },
+        {
+          "dynamic": null,
+          "text": "Dear Lamb of Calvary,"
+        },
+        {
+          "dynamic": null,
+          "text": "Humbly at the cross I bow,"
+        },
+        {
+          "dynamic": null,
+          "text": "Save me, Jesus, save me now."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 834,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "7.7.7.7.D.",
+    "title": "Ki a mase ri pe emi nsogo bikose ninu agbelebu Jesu Kristi Oluwa wa.",
+    "scripture": "Gal. 6:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Mo mbo nib’agbelebu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi abosi julo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo ka gbogbo nkan s’ofo"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati ri ’gbala kikun."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo gbekele ’leri Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’agbara eje ni,"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Mo pon ara mi l’oju,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo nru agbelebu Re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu fi ayo kun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "O si so mi di pipe;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo ni ilera pipe;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ogoni f’Od’agutan."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Mo gbekele O, Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "Odagutan Kalfari,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Mo fi ’rele teriba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba mi, Jesu, loni yi."
+        }
+      ]
+    }
+  }
+}

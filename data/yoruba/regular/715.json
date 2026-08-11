@@ -1,0 +1,96 @@
+{
+  "id": 715,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "C.M.",
+  "title": "E ma a ru eru omonikeji yin.",
+  "scripture": "Gal. 6:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Wo orisun ohun rere,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa fe se ’fe Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun wo l’a le fi fun O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oba gbogbo aye?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "L’aye yi, ’Wo ni otosi"
+        },
+        {
+          "dynamic": "cr",
+          "text": "T’o je eniyan Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oruko wo n’lwo njewo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Niwaju Baba Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "’Gba won ba nke n’inira won"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun Re l’awa ngbo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki O pese fun aini won,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’O da won l’ara ya."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Lara awon otosi Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’oju ife Re wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba ba si nse itoju won,"
+        },
+        {
+          "dynamic": null,
+          "text": "A nse si O, Baba."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

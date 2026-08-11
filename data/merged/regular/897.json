@@ -1,0 +1,398 @@
+{
+  "id": 897,
+  "type": "regular",
+  "english": {
+    "id": 897,
+    "language": "english",
+    "type": "regular",
+    "category": "DEDICATION OF A CHURCH",
+    "meter": "7.6.7.6.D.",
+    "title": "O Thou whose hand hath brought us",
+    "scripture": "I Kg 8:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Thou whose hand hath brought us"
+          },
+          {
+            "dynamic": null,
+            "text": "Unto this joyful day,"
+          },
+          {
+            "dynamic": null,
+            "text": "Accept our glad thanksgiving,"
+          },
+          {
+            "dynamic": null,
+            "text": "And listen as we pray;"
+          },
+          {
+            "dynamic": null,
+            "text": "And may our preparation"
+          },
+          {
+            "dynamic": null,
+            "text": "For this day’s service be"
+          },
+          {
+            "dynamic": null,
+            "text": "With one accord to offer"
+          },
+          {
+            "dynamic": null,
+            "text": "Ourselves, O Lord, to Thee."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "For this new house we praise Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Reared at Thine own command,"
+          },
+          {
+            "dynamic": null,
+            "text": "For every gen’rous bosom,"
+          },
+          {
+            "dynamic": null,
+            "text": "And every willing hand;"
+          },
+          {
+            "dynamic": null,
+            "text": "And now within Thy temple"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy glory let us see,"
+          },
+          {
+            "dynamic": null,
+            "text": "For all its strength and beauty"
+          },
+          {
+            "dynamic": null,
+            "text": "Are nothing without Thee."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And oft as here we gather,"
+          },
+          {
+            "dynamic": null,
+            "text": "And hearts in worship bland,"
+          },
+          {
+            "dynamic": null,
+            "text": "May truth reveal its power,"
+          },
+          {
+            "dynamic": null,
+            "text": "And fervent pray’r ascend;"
+          },
+          {
+            "dynamic": null,
+            "text": "Here may the busy toiler"
+          },
+          {
+            "dynamic": null,
+            "text": "Rise to the things above,"
+          },
+          {
+            "dynamic": null,
+            "text": "The young, the old, be strengthen’d,"
+          },
+          {
+            "dynamic": null,
+            "text": "And all men learn Thy love."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And as the years roll onward,"
+          },
+          {
+            "dynamic": null,
+            "text": "And strong affections twine,"
+          },
+          {
+            "dynamic": null,
+            "text": "And tender mem’ries gather"
+          },
+          {
+            "dynamic": null,
+            "text": "About this sacred shrine,"
+          },
+          {
+            "dynamic": null,
+            "text": "May this its chiefest honour,"
+          },
+          {
+            "dynamic": null,
+            "text": "Its glory, ever be,"
+          },
+          {
+            "dynamic": null,
+            "text": "That multitudes within it"
+          },
+          {
+            "dynamic": null,
+            "text": "Have found their way to Thee."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord Cod, our fathers’ helper,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our joy, and hope, and stay,"
+          },
+          {
+            "dynamic": null,
+            "text": "Grant now a gracious earnest"
+          },
+          {
+            "dynamic": null,
+            "text": "Of many a coming day"
+          },
+          {
+            "dynamic": null,
+            "text": "Our yearning hearts Thou knowest;"
+          },
+          {
+            "dynamic": null,
+            "text": "We wait before Thy throne:"
+          },
+          {
+            "dynamic": null,
+            "text": "O come, and by Thy presence"
+          },
+          {
+            "dynamic": null,
+            "text": "Make this new house Thine own."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 897,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IYASIMIMO ILE OLORUN",
+    "meter": "7.6.7.6.7.6.7.6.",
+    "title": "Nitori Ogo Oluwa kun ile Oluwa.",
+    "scripture": "I A. Oba 8:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’Wo Eni ti owo Re."
+          },
+          {
+            "dynamic": null,
+            "text": "Mu wa d’ojo oni,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Jo tewo gba ope wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’eti s’adura wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki imurasile wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun isin oni je"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati f’ara wa fun O"
+          },
+          {
+            "dynamic": null,
+            "text": "Pel’ okan isokan."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "A yin O fun ile yi"
+          },
+          {
+            "dynamic": null,
+            "text": "T’a ko li ase Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "F’a won t’o se iranwo"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ise kiko re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ki a ri ogo Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu Tempili Re;"
+          },
+          {
+            "dynamic": "di",
+            "text": "Nitor’ asan l’ewa re"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi O ko si nibe."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Nigbati a ba npejo"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati josin nihin,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Je k’ar’agbara oto"
+          },
+          {
+            "dynamic": null,
+            "text": "K’adura wa goke;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’osise gb’okan s’oke"
+          },
+          {
+            "dynamic": null,
+            "text": "Si ohun ti orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki t’agba t’ewe l’okun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki aye mo ’fe Re"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "B’odun ti nyi lu odun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ife toto npo"
+          },
+          {
+            "dynamic": null,
+            "text": "Si ile mimo Re yi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti a si nranti re,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ki ola at’ogo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Je eyi titi lae"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe, opolopo t’ihin"
+          },
+          {
+            "dynamic": null,
+            "text": "Ri ona s’odo Re."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "’Ranwo awon Baba wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayo on ’reti wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa fun wa l’ebun"
+          },
+          {
+            "dynamic": null,
+            "text": "Opo ojo l’aye"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo mo edun okan wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "A mbe niwaju Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Jo, wa f’oju rere Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Se ’le yi ni Tire."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

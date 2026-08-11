@@ -1,0 +1,159 @@
+{
+  "id": 370,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "EMI MIMO",
+  "meter": "C.M.",
+  "title": "Emi Olorun si nrababa loju omi.",
+  "scripture": "Gen. 1:2.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "’G banit’ Olorun sokale,"
+        },
+        {
+          "dynamic": null,
+          "text": "O wa ni ibinu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ara si nsan niwaju Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Okunkun oun ina."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Nigbat’O wa nigba keji,"
+        },
+        {
+          "dynamic": null,
+          "text": "O wa ninu ife;"
+        },
+        {
+          "dynamic": "pp",
+          "text": "Emi Re si ntu ni lara"
+        },
+        {
+          "dynamic": null,
+          "text": "B’afefe owuro"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ina Sinai ijo kini,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’OWO re mbu s’oke,"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Sokale jeje bi ade,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ori gbogbo won."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Bi ohun eru na ti dun"
+        },
+        {
+          "dynamic": null,
+          "text": "L’eti Israeli,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’iro ipe, ti angeli"
+        },
+        {
+          "dynamic": null,
+          "text": "Wariri lati gbo"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Be gege nigbat’ Emi wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Bale awon Tire,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Iro kan si ti orun wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Iro iji lile."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "O nkun ijo Jesu, o nkun"
+        },
+        {
+          "dynamic": null,
+          "text": "Aye ese yi ka,"
+        },
+        {
+          "dynamic": "mp",
+          "text": "L’okan alaigboran nikan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni aye ko si fun."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wa, ogbon, Ife at’ Ipa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun wa leti igbo;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ka ma so akoko wa nu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ’fe Re le gba wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

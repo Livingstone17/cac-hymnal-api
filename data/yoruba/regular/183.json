@@ -1,0 +1,86 @@
+{
+  "id": 183,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ODUN TITUN",
+  "meter": "D.L.M.",
+  "title": "O si pe oruko re ni Ebeneseri wipe: Titi de ihin li Oluwa ran wa L’OWO.",
+  "scripture": "I Sam. 7:12",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluwa at’ igbala wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Amona at’ agbara wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o ko wa jo l’ale oni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’a gbe Ebeneser ro;"
+        },
+        {
+          "dynamic": null,
+          "text": "Odun t’a ti la koja yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni on f’ore Re de l’ade,"
+        },
+        {
+          "dynamic": null,
+          "text": "Otun l’anu Re l’owuro;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nje ki ope wa ma po si!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu t’o joko lor’ ite,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’a fi Aleluya wa fun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nitori Re nikansoso"
+        },
+        {
+          "dynamic": null,
+          "text": "L’a da wa si lati korin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ran wa l’owo lati kanu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ese odun t’o ti koja;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ni k’a lo eyi ti mbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "S’ iyin Re, ju Odun t’o LO."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

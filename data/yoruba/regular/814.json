@@ -1,0 +1,98 @@
+{
+  "id": 814,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "11.12.11.10 & Ref.",
+  "title": "Nitoto Oun o gba O LOWO ikekun awon peyepeye.",
+  "scripture": "OD. 91:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Eru ’ji ko ba mi, won yoo dekun;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Danwo ko le pa mi, ’tori mo l’alafia;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogb’ohun ti mo ko sile, nko fe mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o r’ohun to ju won lo ni Kenan'"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wahala ko ni pa, ko le duro pe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Won le wa yi mi ka, un o sa s’odo Jesu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogb’aye le daru, ko si mi titi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko si iji ni ebute Kenan’"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "N’nu opo ore-ofe, emi fe wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Li abe ojiji ti Kenan’ ti o pe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo ’gbekele mi le ye, ko je nkan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’ohun to le se mi ni Kenan’ ."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Awon to fe le duro n’Egypt,"
+      },
+      {
+        "dynamic": null,
+        "text": "Emi nlo si Kenan’"
+      },
+      {
+        "dynamic": null,
+        "text": "Nibi wara at’oyin, yoo te wa l’orun;"
+      },
+      {
+        "dynamic": null,
+        "text": "Lehin ajasegun, ayo at’alafia je temi;"
+      },
+      {
+        "dynamic": null,
+        "text": "Okan mi yo simi l’ebute Re."
+      }
+    ]
+  }
+}

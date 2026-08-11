@@ -1,0 +1,123 @@
+{
+  "id": 982,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ANGELI",
+  "meter": "D.C.M.",
+  "title": "Gbogbo awon angeli si duro yi ite na.",
+  "scripture": "Ifi. 7:11",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Baba, niwaju ite Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "L’angeli nteriba;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbagbogbo niwaju Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni won korin iyin;"
+        },
+        {
+          "dynamic": "di",
+          "text": "Won si nfi ade wura won"
+        },
+        {
+          "dynamic": null,
+          "text": "Lele yi ’te na ka;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Won nfi ohun pelu duru"
+        },
+        {
+          "dynamic": null,
+          "text": "Korin si Oluwa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Didan osumare si ntan"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ara lye won;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Serafu nke si Serafu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti won nkorin ’yin Ite;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Bi a ti kunle nihinyi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ran ore Re si wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a mo pe ’wo wa nitosi"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati da wa lohun"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Nihin, nibit’awon angel’"
+        },
+        {
+          "dynamic": null,
+          "text": "Nwo wa b’a ti nsin O"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ko wa, k’a wa ile orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a sin O bi ti won;"
+        },
+        {
+          "dynamic": "f",
+          "text": "K’a ba won ko orin iyin."
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ba won mo ’ fe Re:"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi agbara y’o fi di"
+        },
+        {
+          "dynamic": null,
+          "text": "Tire, Tire nikan."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

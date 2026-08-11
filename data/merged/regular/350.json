@@ -1,0 +1,252 @@
+{
+  "id": 350,
+  "type": "regular",
+  "english": {
+    "id": 350,
+    "language": "english",
+    "type": "regular",
+    "category": "PUBLIC WORSHIP",
+    "meter": "L.M. & Ref.",
+    "title": "Hosanna to the living Lord!",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hosanna to the living Lord!"
+          },
+          {
+            "dynamic": null,
+            "text": "Hosanna to the incarnate Word!"
+          },
+          {
+            "dynamic": null,
+            "text": "To Christ, Creator, Saviour, King,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let earth, let heav’n, Hosanna sing:"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hosanna, Lord! Thine angels cry;"
+          },
+          {
+            "dynamic": null,
+            "text": "Hosanna, Lord! Thy saints reply;"
+          },
+          {
+            "dynamic": null,
+            "text": "Above, beneath us, and around,"
+          },
+          {
+            "dynamic": null,
+            "text": "The dead and living swell the sound;"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O saviour, with protecting care,"
+          },
+          {
+            "dynamic": null,
+            "text": "Return to this thy house of prayer;"
+          },
+          {
+            "dynamic": null,
+            "text": "Assembled in thy sacred name,"
+          },
+          {
+            "dynamic": null,
+            "text": "Where we Thy parting promise claim;"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "But, chiefest, in our cleansed breast,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eternal! Bid thy spirit rest;"
+          },
+          {
+            "dynamic": null,
+            "text": "And make our secret souls to be"
+          },
+          {
+            "dynamic": null,
+            "text": "A temple pure and worthy Thee."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "So in the last and dreadful day,"
+          },
+          {
+            "dynamic": null,
+            "text": "When earth and heaven shall melt away,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy flock, redeem’d from sinful strain,"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall swell the sound of praise again."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Hosanna, Lord! Hosanna in the Highest!"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 350,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ISIN & ADURA",
+    "meter": "L.M. & Ref.",
+    "title": "Gba mi nisisiyi, mo be O Oluwa.",
+    "scripture": "OD. 118:25.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Hosana si Oluwa wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Hosana si Jesu Oba!"
+          },
+          {
+            "dynamic": null,
+            "text": "Si Eleda Olugbala"
+          },
+          {
+            "dynamic": null,
+            "text": "K’aye, k’orun ko Hosana,"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Hosana l’orin angeli"
+          },
+          {
+            "dynamic": null,
+            "text": "Hosana l’orin ti a gbe"
+          },
+          {
+            "dynamic": null,
+            "text": "L’oke, nisale, yi wa ka,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oku at’aye ngbe ’rin na"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olugbala ti ntoju wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Pada wa ‘le adura yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "A pejo ni oruko Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu ileri Re se si wa"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Sugbon bori ohun gbogbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi Emi Re kun okan wa:"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki okan wa je ibugbe"
+          },
+          {
+            "dynamic": null,
+            "text": "Mimo ati yiye fun O;"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "L’ojo ’kehin ojo eru"
+          },
+          {
+            "dynamic": null,
+            "text": "T’aye on orun o koja;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Awon ti a ti rapada,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yo tun gbe orin iyin na;"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "KO Hosana, “Hosana loke orun”"
+        }
+      ]
+    }
+  }
+}

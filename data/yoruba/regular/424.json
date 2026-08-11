@@ -1,0 +1,75 @@
+{
+  "id": 424,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "L.M.",
+  "title": "Wasu oro na.",
+  "scripture": "II Tim. 4:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Keferi nsegbe l’ojojo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Egbegberun lo nkoja lo;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Mura Kristian s’ igbala won."
+        },
+        {
+          "dynamic": null,
+          "text": "Wasu fun won, ki won to ku."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "E yonda owo, at’ebun"
+        },
+        {
+          "dynamic": null,
+          "text": "At’emi yin, ki won le ye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu se ohun nla fun yin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Kil’ohun te ki o se fun."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Emi Oluwa, fo kiri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jake-jado ile aye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko awon om’Olorun jo"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati gbogbo oril’-ede."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

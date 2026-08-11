@@ -1,0 +1,138 @@
+{
+  "id": 730,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "S.M.",
+  "title": "Tire li emi, gba mi.",
+  "scripture": "OD. 119:94",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Tire titi lae l’awa se"
+        },
+        {
+          "dynamic": null,
+          "text": "Ouwa wa orun!"
+        },
+        {
+          "dynamic": "cr",
+          "text": "K'ohun at’okan wa wipe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Amin, beni k’o ri."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "’Gbati aye ba ndun mo ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o si nfa okan wa;"
+        },
+        {
+          "dynamic": "p",
+          "text": "K’iro yi pe: “Tire l’awa”"
+        },
+        {
+          "dynamic": null,
+          "text": "Le ma dun l’eti wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "’Gba t'ese pelu etan re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ba fe se wa n’ibi;"
+        },
+        {
+          "dynamic": "p",
+          "text": "K’iro yi pe, “Tire l’awa”"
+        },
+        {
+          "dynamic": null,
+          "text": "Tu etan ese ka."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Gbati esu ba ntafa re"
+        },
+        {
+          "dynamic": null,
+          "text": "S’ori ailera wa;"
+        },
+        {
+          "dynamic": "f",
+          "text": "K’iro yi pe: “Tire l'awa”"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma je ki o re wa."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Tire, n’igb’a wa l’omode"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Tire, n’igb’ a ndagba"
+        },
+        {
+          "dynamic": "di",
+          "text": "Tire, n’igb’a ba ndarugbo"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ti aye wa mbuse."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Tire, titi lae l’awa se;"
+        },
+        {
+          "dynamic": null,
+          "text": "A f’ara wa fun O;"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi aye ainipekun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Amin, beni k’o ri."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

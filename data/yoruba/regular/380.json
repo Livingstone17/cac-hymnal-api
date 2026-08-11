@@ -1,0 +1,131 @@
+{
+  "id": 380,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "EMI MIMO",
+  "meter": "8.6.8.8.6. & Ref.",
+  "title": "Enyin ha gba Emi Mimo na nigbati enyin gbagbo?",
+  "scripture": "Ise A. 19:2.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Emi ki y’o fi yin sile”"
+        },
+        {
+          "dynamic": null,
+          "text": "Laini Olutunu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi yo ran Olutunu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti yo ma bayin gbe titi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Losan ati l’oru."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ijo Kristi e dide gba"
+        },
+        {
+          "dynamic": null,
+          "text": "Ekun agbara yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi ao mu gbogb’ asako"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa sabe ore-ofe Re."
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa gbigba Jesu."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Orun kun fun Pentikosii"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun gbogbo eniyan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ka fi irele bere"
+        },
+        {
+          "dynamic": null,
+          "text": "Ileri wa ninu Kristi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Agbara lat’orun"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ka tun pada si Pentikost’"
+        },
+        {
+          "dynamic": null,
+          "text": "Si iyara oke,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka gbadura s’Oluwa wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’O ran Emi Mimo si wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka fi suru duro."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "Emi na ti de sodo re bi?"
+      },
+      {
+        "dynamic": null,
+        "text": "Olutunu na ha ti de?"
+      },
+      {
+        "dynamic": null,
+        "text": "Yo fi oye ese ye,aye"
+      },
+      {
+        "dynamic": null,
+        "text": "’Gbati Olutunu ba de."
+      }
+    ]
+  }
+}

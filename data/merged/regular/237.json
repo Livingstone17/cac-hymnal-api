@@ -1,0 +1,260 @@
+{
+  "id": 237,
+  "type": "regular",
+  "english": {
+    "id": 237,
+    "language": "english",
+    "type": "regular",
+    "category": "REPENTANCE",
+    "meter": "8.8.8.D.",
+    "title": "Weary of wand’ring from my God",
+    "scripture": "Jeremiah 3:22",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Weary of wand’ring from my God,"
+          },
+          {
+            "dynamic": null,
+            "text": "And now made willing to return,"
+          },
+          {
+            "dynamic": null,
+            "text": "I hear, and bow me to the rod:"
+          },
+          {
+            "dynamic": null,
+            "text": "For Thee, not without hope, I mourn."
+          },
+          {
+            "dynamic": null,
+            "text": "I have an Advocate above,"
+          },
+          {
+            "dynamic": null,
+            "text": "A Friend before the throne of love."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Jesus, full of truth and grace,"
+          },
+          {
+            "dynamic": null,
+            "text": "More full of grace than I of sin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yet once again I seek Thy face,"
+          },
+          {
+            "dynamic": null,
+            "text": "Open Thine arms, and take me in,"
+          },
+          {
+            "dynamic": null,
+            "text": "And freely my backsliding heal,"
+          },
+          {
+            "dynamic": null,
+            "text": "And love the faithless sinner still."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou knowest the way to bring me back,"
+          },
+          {
+            "dynamic": null,
+            "text": "My fallen spirit to restore:"
+          },
+          {
+            "dynamic": null,
+            "text": "O! for Thy truth and mercy’s sake,"
+          },
+          {
+            "dynamic": null,
+            "text": "Forgive, and bid me sin no more;"
+          },
+          {
+            "dynamic": null,
+            "text": "The ruins of my soul repair,"
+          },
+          {
+            "dynamic": null,
+            "text": "And make my heart a house of pray'r."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ah! give me, Lord, the tender heart"
+          },
+          {
+            "dynamic": null,
+            "text": "That trembles at the approach of sin;"
+          },
+          {
+            "dynamic": null,
+            "text": "A godly fear of sin impart,"
+          },
+          {
+            "dynamic": null,
+            "text": "Implant, and root it deep within,"
+          },
+          {
+            "dynamic": null,
+            "text": "That I may dread Thy gracious power,"
+          },
+          {
+            "dynamic": null,
+            "text": "And never dare offend Thee more."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 237,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "8.8.8.D.",
+    "title": "Sa wo o, awa to O wa nitori IWO li Oluwa Olorun wa.",
+    "scripture": "Jer. 3:22",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "O su mi lati ma sako,"
+          },
+          {
+            "dynamic": null,
+            "text": "O toge, uno wa Olorun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo teriba fun opa Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun O, mo ns’ofo n’nu ’reti,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Mo n’ Alagbawi kan l’oke,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ore niwaju ’te ife"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "A! Jesu t’o kun f or’-ofe"
+          },
+          {
+            "dynamic": null,
+            "text": "Ju bi mo ti kun fun ese,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lekan si mo tun nwo ’ju Re"
+          },
+          {
+            "dynamic": null,
+            "text": "N’apa Re si gba mi mo ’ra"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ofe wo faseyin mi san;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fe em’ alaigbagbo sibe"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "’Wo m’ona lati pe mi bo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati gb’ eni t’o subu ro;"
+          },
+          {
+            "dynamic": null,
+            "text": "A! tor’ anu at’oto Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Dariji, ma je ki n’se mo,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Tun ibaje okan mi se,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko si se n’ile adura"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "A! fun mi ni kan riro"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti y’o ma wa riri f’ese,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun mi ni iberu f’ese"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu ko ta gbongbo ninu mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nle beru agbara Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nma tun d’ese si O mo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

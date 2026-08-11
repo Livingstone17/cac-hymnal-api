@@ -1,0 +1,231 @@
+{
+  "id": 104,
+  "type": "regular",
+  "english": {
+    "id": 104,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE AND ADORATION",
+    "meter": null,
+    "title": "Hark! hark! the song the ransomed Sing",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hark! hark! the song the ransomed Sing"
+          },
+          {
+            "dynamic": null,
+            "text": "A new-made song of praise;"
+          },
+          {
+            "dynamic": null,
+            "text": "The Lord the Lamb they glorify,"
+          },
+          {
+            "dynamic": null,
+            "text": "And these the strains they raise;"
+          },
+          {
+            "dynamic": null,
+            "text": "Glory to him who loved us,"
+          },
+          {
+            "dynamic": null,
+            "text": "And washed us in his blood;"
+          },
+          {
+            "dynamic": null,
+            "text": "Who cleansed our souls from guilt and sin,"
+          },
+          {
+            "dynamic": null,
+            "text": "By the pure, living flood!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "“Made white by his redeeming blood,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our heavenly garments shine;"
+          },
+          {
+            "dynamic": null,
+            "text": "Our minds, by him enlightened, prove"
+          },
+          {
+            "dynamic": null,
+            "text": "The power of truth divine."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "“By Jesus ‘blood we overcame"
+          },
+          {
+            "dynamic": null,
+            "text": "When Satan’s host assailed;"
+          },
+          {
+            "dynamic": null,
+            "text": "“T was by the power of truth divine"
+          },
+          {
+            "dynamic": null,
+            "text": "Our feeble arms prevailed."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "“Then be the Lamb of God adored"
+          },
+          {
+            "dynamic": null,
+            "text": "The Lord of life and light!"
+          },
+          {
+            "dynamic": null,
+            "text": "To him be Glory, honour, power,"
+          },
+          {
+            "dynamic": null,
+            "text": "And majesty and might!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 104,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "C.M. & Ref.",
+    "title": "Eni ti o fe wa, ti o si we wa ninu eje Re kuro ninu ese wa: Tire li ogo ati ijoba lae ati lae:",
+    "scripture": "Amin. Ifi. 1:5-6.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Gbo orin awon ayanfe"
+          },
+          {
+            "dynamic": null,
+            "text": "Orin iyin titun;"
+          },
+          {
+            "dynamic": null,
+            "text": "T ’od’agutan t’a se logo"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyi ni orin won:"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "A fo aso wa n’n’eje Re"
+          },
+          {
+            "dynamic": null,
+            "text": "O si funfun laulau;"
+          },
+          {
+            "dynamic": null,
+            "text": "Imole t’O tan s’okan wa"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ipa oto Re han."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "A segun nipa eje Re"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbat’ esu gbogun de,"
+          },
+          {
+            "dynamic": null,
+            "text": "Agbara otito Kristi"
+          },
+          {
+            "dynamic": null,
+            "text": "Lo f’okun s’apa wa."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ka juba Od’agutan na"
+          },
+          {
+            "dynamic": null,
+            "text": "Baba ’ye on mole"
+          },
+          {
+            "dynamic": null,
+            "text": "Tire l’ogo, ola, ipa,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Joba at’agbara."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "“Ogo f’Eni to fe wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "To f’eje Re we wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "To w’ese at’ebi wa nu"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibi ’san iye ni.”"
+        }
+      ]
+    }
+  }
+}

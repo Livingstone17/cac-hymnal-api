@@ -1,0 +1,339 @@
+{
+  "id": 332,
+  "type": "regular",
+  "english": {
+    "id": 332,
+    "language": "english",
+    "type": "regular",
+    "category": "THE RESURRECTION",
+    "meter": null,
+    "title": "Awake, glad soul! awake! awake!",
+    "scripture": "Ps. 108:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Awake, glad soul! awake! awake!"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy Lord has risen long;"
+          },
+          {
+            "dynamic": null,
+            "text": "Go to His grave, and with thee take"
+          },
+          {
+            "dynamic": null,
+            "text": "Both tuneful heart and song."
+          },
+          {
+            "dynamic": null,
+            "text": "Where life is waking all around,"
+          },
+          {
+            "dynamic": null,
+            "text": "Where love’s sweet voices sing,"
+          },
+          {
+            "dynamic": null,
+            "text": "The first bright blossom may be found"
+          },
+          {
+            "dynamic": null,
+            "text": "Of an eternal spring."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The shade and gloom of life are fled"
+          },
+          {
+            "dynamic": null,
+            "text": "This resurrection day;"
+          },
+          {
+            "dynamic": null,
+            "text": "Henceforth in Christ are no more dead,"
+          },
+          {
+            "dynamic": null,
+            "text": "The grave hath no more prey."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In Christ we live, in Christ we sleep,"
+          },
+          {
+            "dynamic": null,
+            "text": "In Christ we wake and rise,"
+          },
+          {
+            "dynamic": null,
+            "text": "And the sad tears death makes us weep,"
+          },
+          {
+            "dynamic": null,
+            "text": "He wipes from all our eyes."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And every bird and every tree,"
+          },
+          {
+            "dynamic": null,
+            "text": "And every opening flower,"
+          },
+          {
+            "dynamic": null,
+            "text": "Proclaim His glorious victory,"
+          },
+          {
+            "dynamic": null,
+            "text": "His resurrection power."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The folds are glad, the fields rejoice,"
+          },
+          {
+            "dynamic": null,
+            "text": "With vernal verdure spread,"
+          },
+          {
+            "dynamic": null,
+            "text": "The little hills lift up their voice"
+          },
+          {
+            "dynamic": null,
+            "text": "And shout that death is dead."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Then wake, glad heart! awake! awake!"
+          },
+          {
+            "dynamic": null,
+            "text": "And seek Thy risen Lord;"
+          },
+          {
+            "dynamic": null,
+            "text": "Joy in His resurrection take,"
+          },
+          {
+            "dynamic": null,
+            "text": "And comfort in His Word."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And let thy life, through all its ways,"
+          },
+          {
+            "dynamic": null,
+            "text": "One long thanksgiving be:"
+          },
+          {
+            "dynamic": null,
+            "text": "Its theme of joy, its song of praise—"
+          },
+          {
+            "dynamic": null,
+            "text": "Christ died, and rose for me."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 332,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "AJINDE",
+    "meter": "D.C.M.",
+    "title": "Ji ohun elo orin mimo ati duru emi tikara mi yio si ji ni kutukutu.",
+    "scripture": "OD. 108:2.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ji, ji okan ayo ji, ji."
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa re jinde"
+          },
+          {
+            "dynamic": null,
+            "text": "LO ’boji Re, ko si mura"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan ati korin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo eda lo si tiji,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti won nkorin didun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Itanna ’ kini to ko tan"
+          },
+          {
+            "dynamic": null,
+            "text": "Leba odo lo hu."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Isudede aye yo lo"
+          },
+          {
+            "dynamic": null,
+            "text": "Lojo ajinde yi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Iku ko si mo ninu"
+          },
+          {
+            "dynamic": null,
+            "text": "Kristi Iboji ko n’ipa"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ninu Kristi la nwa, ta nsun,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’a nji, ta si ndide;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Omije t’iku mu ba wa"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ni Jesu yo nu nu."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ki gbogbo eye at’igi"
+          },
+          {
+            "dynamic": null,
+            "text": "At’itanna ti ntan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki won SO ti isegun Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati t’ajinde Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Papa, e gb’ohun yin soke"
+          },
+          {
+            "dynamic": null,
+            "text": "E bu sorin ayo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyin oke, e si gberin"
+          },
+          {
+            "dynamic": null,
+            "text": "Wipe, “Iku ti ku”"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "ff",
+            "text": "Okan ayo, eji, e wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa t'O jinde."
+          },
+          {
+            "dynamic": null,
+            "text": "E yo ninu ajinde Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’oro Re tu yin n’nu;"
+          },
+          {
+            "dynamic": null,
+            "text": "E gb’ohun yin soke, k’eyin"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni t'O ji dide;"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ohun kan ni ka gberin pe"
+          },
+          {
+            "dynamic": null,
+            "text": "“Jesu jinde fun mi”."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

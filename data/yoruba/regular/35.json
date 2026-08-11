@@ -1,0 +1,75 @@
+{
+  "id": 35,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ALE",
+  "meter": "7.7.7.7",
+  "title": "Iwo ti ngbo adura, si odo re ni gbogbo eniyan mbo.",
+  "scripture": "OD 65:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Agboju s’oke si O,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’owo ati okan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Tewogba adura wa,"
+        },
+        {
+          "dynamic": "P",
+          "text": "B’o tile se ailera."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oluwa je k’a mo O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’a mo oruko Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’awa se ife Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi won ti nse li orun"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Nigbati a sun l’oru"
+        },
+        {
+          "dynamic": null,
+          "text": "So wa k’o duro ti wa;"
+        },
+        {
+          "dynamic": "F",
+          "text": "Nigbati ile si mo,"
+        },
+        {
+          "dynamic": "Ff",
+          "text": "K’a ji, k’a fi ‘yin fun O."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

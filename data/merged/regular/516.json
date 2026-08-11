@@ -1,0 +1,226 @@
+{
+  "id": 516,
+  "type": "regular",
+  "english": {
+    "id": 516,
+    "language": "english",
+    "type": "regular",
+    "category": "MARRIAGE",
+    "meter": "6.6.4.6.6.6.4.",
+    "title": "In th’Edenic garden",
+    "scripture": "Genesis 2:18",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In th’Edenic garden"
+          },
+          {
+            "dynamic": null,
+            "text": "We find this blest command"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy Ordinance,"
+          },
+          {
+            "dynamic": null,
+            "text": "Two should come together"
+          },
+          {
+            "dynamic": null,
+            "text": "And they together dwell"
+          },
+          {
+            "dynamic": null,
+            "text": "And they together walk"
+          },
+          {
+            "dynamic": null,
+            "text": "Here in this world."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We are assembled here"
+          },
+          {
+            "dynamic": null,
+            "text": "For us Thy will to do;"
+          },
+          {
+            "dynamic": null,
+            "text": "Like in the past"
+          },
+          {
+            "dynamic": null,
+            "text": "Come down, O Lord we pray"
+          },
+          {
+            "dynamic": null,
+            "text": "Be present in our midst"
+          },
+          {
+            "dynamic": null,
+            "text": "With Thy gracious blessings"
+          },
+          {
+            "dynamic": null,
+            "text": "Descend, we pray."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "That these two persons who"
+          },
+          {
+            "dynamic": null,
+            "text": "Are ready to be joined"
+          },
+          {
+            "dynamic": null,
+            "text": "Might live for Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "At all time teach them their"
+          },
+          {
+            "dynamic": null,
+            "text": "Duty to each other,"
+          },
+          {
+            "dynamic": null,
+            "text": "Continue to join them"
+          },
+          {
+            "dynamic": null,
+            "text": "Through all their life."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 516,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBEYAWO",
+    "meter": "6.6.4.6.6.6.4.",
+    "title": "Ko dara ki okunrin na ki o nikan ma gbe emi o se oluranlowo ti o dabi re fun u.",
+    "scripture": "Gen. 2:18",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Krist’ n’nu ogba Eden,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’a gbe ti r’ase yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ase Tire,"
+          },
+          {
+            "dynamic": null,
+            "text": "P’o ye f’eni meji"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki won jo ma gbe po,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki won jo ma rin po"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu aye."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Nje a k’ara wa jo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati se ase yi:"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ojo kini;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Jo, ma sai sokale,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’O wa si arin wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu ibukun Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sokale wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "K’awon mejeji yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’a fe lati so po,"
+          },
+          {
+            "dynamic": null,
+            "text": "Le wa fun O"
+          },
+          {
+            "dynamic": null,
+            "text": "N’gba gbogbo ma ko won"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ise won s’ara won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki won si le repo"
+          },
+          {
+            "dynamic": null,
+            "text": "Tit’ aye won."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

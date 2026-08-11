@@ -1,0 +1,75 @@
+{
+  "id": 159,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IBI KRISTI",
+  "meter": "10.8.10.8.",
+  "title": "Gbogbo ahon ni ki o ma jewo pe, Jesu Kristi ni Oluwa.",
+  "scripture": "Fili. 2:11",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Omo n’bujeranl’omo Maria,"
+        },
+        {
+          "dynamic": null,
+          "text": "Alejo, Oluwa aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Omo to ru gbogbo asise wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati awon abuku wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Nigbakan L’OMO Mimo julo yi"
+        },
+        {
+          "dynamic": null,
+          "text": "F’irele gbe’nu ayeyi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nisiyi gege b’Olurapada"
+        },
+        {
+          "dynamic": null,
+          "text": "O ni ’segun lori Ota."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Awon woli so asotele re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon angel ri lor’ite Olugbala,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo ni iyin ye fun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Layo l’awon Tire y’o wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

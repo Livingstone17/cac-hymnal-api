@@ -1,0 +1,117 @@
+{
+  "id": 187,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ODUN TITUN",
+  "meter": "7.7.7.7.",
+  "title": "Igba mi mbe li OWO re.",
+  "scripture": "OD. 31:15",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Alakoso ti orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Alanu at’Ologbon;"
+        },
+        {
+          "dynamic": null,
+          "text": "Igba mi mbe l’ OWO Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Opin gbogbo l’ase Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ase Re l’oda aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati ibi mi pelu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Obi, ile, on igba"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa Re ni gbogbo won."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Igb’ aisan on ilera,"
+        },
+        {
+          "dynamic": null,
+          "text": "Igba ise on oro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Igba ’danwo, ibinu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Igba ’segun, iranwo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Igba iridi Esu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Igba ’to ’fe Jesu wo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won o wa, won o si LO,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’ore wa orun ti fe."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Iwo Olore-ofe,"
+        },
+        {
+          "dynamic": null,
+          "text": "’WO ni mo f’emi mi fun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi jewo ife Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi teriba fun O"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

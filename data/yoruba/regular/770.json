@@ -1,0 +1,96 @@
+{
+  "id": 770,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "C.M.",
+  "title": "Jesu wipe: Emi li ona ati otito ati iye.",
+  "scripture": "Jn. 14:6",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Iwo l’ona; odo Re ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa o ma sa bo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon t’o nsaferi Baba"
+        },
+        {
+          "dynamic": null,
+          "text": "Yoo wa s’odo Re"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "IWO l’Oto, oro Tire"
+        },
+        {
+          "dynamic": "mf",
+          "text": "L’o le f’ogbon fun wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "IWO nikan l’o le ko wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o si le we okan."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "IWO n’lye; iboji Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi agba Re han;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon t’o gbeke won le O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won bo l’owo iku."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "IWO L’Ona, Oto, Iye,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Jek’a mo Ona re;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a mo otito at’iye,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ayo re ko l’opin."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

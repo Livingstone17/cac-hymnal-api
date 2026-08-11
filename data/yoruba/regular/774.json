@@ -1,0 +1,117 @@
+{
+  "id": 774,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "C.M.",
+  "title": "Emi o fi okan titun fun yin pelu.",
+  "scripture": "Esek. 36:26",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo fe okan laini ese,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati yin Oluwa;"
+        },
+        {
+          "dynamic": "di",
+          "text": "Okan li o mo eje Re"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a ta sile lofe"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Okun suru, to si tutu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ite Oludande,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibi Kristi nikan nsoro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti O nikan njoba."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Okun ’rele ti nsa fese."
+        },
+        {
+          "dynamic": null,
+          "text": "To gbagbo, to si mo;"
+        },
+        {
+          "dynamic": null,
+          "text": "T’iku tab’iye ko le ya"
+        },
+        {
+          "dynamic": null,
+          "text": "Lodo Krist’ ti ngbe be."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Okan titun patapata,"
+        },
+        {
+          "dynamic": null,
+          "text": "To kun fun ’fe orun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Pipe, tito, mimo, rere"
+        },
+        {
+          "dynamic": null,
+          "text": "Aworan Re, Jesu."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluwa, f'iwa Re fun mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Jo sokale kankan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko oko titun s’aya mi,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Oruko Re t’ife"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,99 @@
+{
+  "id": 375,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "EMI MIMO",
+  "meter": "8.8.8.D.",
+  "title": "Nitori eso Emi wa ni ti ohun rere gbogbo, ati ododo, ati otito.",
+  "scripture": "Efe. 5:9.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wa, mi si wa, Emi Mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tan ’ na orun si okan wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi a fororo yan ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti f’ebun meje Re fun ni;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ise nla Re at’oke wa"
+        },
+        {
+          "dynamic": null,
+          "text": "N’itunu, iye, ina, ife."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "F’imole Re igba gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Le okunkun okan wa lo."
+        },
+        {
+          "dynamic": "mf",
+          "text": "F’ororo ore-ofe Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Pa oju eri wa, ko dan;"
+        },
+        {
+          "dynamic": "di",
+          "text": "L’ota jina si ’bugbe wa:"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ire n’igbe’ biti’ Wo nso"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ko wa, ka mo Baba, Omo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu Re li okansoso"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Titi aye ainipekun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni k’eyi ma je orin wa;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Lae, iyin, eye ni fun O ."
+        },
+        {
+          "dynamic": null,
+          "text": "Baba, Omo, Emi Mimo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

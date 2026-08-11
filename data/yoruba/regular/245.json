@@ -1,0 +1,159 @@
+{
+  "id": 245,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE ATI IGBALA",
+  "meter": "C.M.",
+  "title": "Eyipada kuro ninu ona buburu nyin, nitori kini enyin o se ku.",
+  "scripture": "Esek. 33:11",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wa, Oluwa Olusegun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ipa Re han wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Si fi agbara oro Re"
+        },
+        {
+          "dynamic": null,
+          "text": "FO okan lile wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Gbogbo wa ’ba t’oni bere"
+        },
+        {
+          "dynamic": null,
+          "text": "Si kanu ’sise wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ a peyinda si ese wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ a wa Olugbala!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Jek’ a mo O k’a mo ’ra wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Lojo anu wa yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Yi wa pada k’a ba le ye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ko ese wa LO."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Fi opin si aigbagbo wa"
+        },
+        {
+          "dynamic": null,
+          "text": "K’O si da wa n’ide;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jek’a kedun fun ese wa."
+        },
+        {
+          "dynamic": null,
+          "text": "K’aler’ alafia."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Re wa sile, tun gbe wa ro"
+        },
+        {
+          "dynamic": null,
+          "text": "Si bukun otosi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’a mo riri arun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati iwosan re."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jek’ a mo ebi ese wa."
+        },
+        {
+          "dynamic": null,
+          "text": "Sim’ebi na Kuro;"
+        },
+        {
+          "dynamic": null,
+          "text": "We okan ti ese ndamu"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu eje etutu."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "F’ ipo ewu t’a wa han wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si f’ese wa ji wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Se wa pe ni iwa-mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si mu wa lo s’orun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

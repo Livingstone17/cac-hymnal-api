@@ -1,0 +1,117 @@
+{
+  "id": 836,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "S.M.",
+  "title": "A wa sokun nigbati awa ranti Sion.",
+  "scripture": "OD. 137:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jina s’ile orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "S’okan aya Baba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi ’bukun wa, Mon daku"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu mi re ’bi ’simi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo fi duru mi ko,"
+        },
+        {
+          "dynamic": null,
+          "text": "S’ori igi Willo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o se korin ayo, ’gbati"
+        },
+        {
+          "dynamic": null,
+          "text": "’WO koi t’ahon mi se."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Emi mi nlo s’ile,"
+        },
+        {
+          "dynamic": null,
+          "text": "A! mbale fo de ’be;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayun re nyun mi"
+        },
+        {
+          "dynamic": null,
+          "text": "’WO Sion Gba mo ba ranti re"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "S’odo Re mo nt’ona"
+        },
+        {
+          "dynamic": null,
+          "text": "To kun fun isoro;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbawoni un o ko j’aginju,"
+        },
+        {
+          "dynamic": null,
+          "text": "Dele awon mimo."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Sunmo mi, Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "’WO ni mo gbekele,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sin mi l’aginju aye ja,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ndele nikeyin."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

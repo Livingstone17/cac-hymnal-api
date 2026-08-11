@@ -1,0 +1,196 @@
+{
+  "id": 862,
+  "type": "regular",
+  "english": {
+    "id": 862,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER AND SUPPLICATION",
+    "meter": "C.M.",
+    "title": "O God, the help of all Thy saints",
+    "scripture": "Ps. 10:12",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O God, the help of all Thy saints,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our hope in time of ill,"
+          },
+          {
+            "dynamic": null,
+            "text": "We trust Thee, though Thy face be hid,"
+          },
+          {
+            "dynamic": null,
+            "text": "And seek Thy presence still."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Why should the men of pride and sin"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy truth and pow'r defy,"
+          },
+          {
+            "dynamic": null,
+            "text": "And boast, as if their evil way"
+          },
+          {
+            "dynamic": null,
+            "text": "Were hidden from Thine eye?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord, Thou hast seen, arise and save;"
+          },
+          {
+            "dynamic": null,
+            "text": "To Thee our cause we bring;"
+          },
+          {
+            "dynamic": null,
+            "text": "Reign Thou in righteousness and pow’r,"
+          },
+          {
+            "dynamic": null,
+            "text": "For Thou alone, art King."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All our desires to Thee are known;"
+          },
+          {
+            "dynamic": null,
+            "text": "The help is ever near;"
+          },
+          {
+            "dynamic": null,
+            "text": "O first prepare our hearts to pray,"
+          },
+          {
+            "dynamic": null,
+            "text": "And then accept our pray’r!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 862,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA FUN IJO ATI Orile-EDE",
+    "meter": "C.M.",
+    "title": "Dide, Oluwa, Olorun gbe owo Re soke: mase gbagbe oluponju:",
+    "scripture": "OD. 10:12",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Olorun, ’ranwo eni Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Reti wa n’igba ’bi,"
+          },
+          {
+            "dynamic": null,
+            "text": "A gba ’WO Eni Airi gbo,"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Awa nwa O sibe"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Ese ti awon elese"
+          },
+          {
+            "dynamic": null,
+            "text": "Nfojudi ipa Re,"
+          },
+          {
+            "dynamic": "di",
+            "text": "Ti won si nhale b’enipe"
+          },
+          {
+            "dynamic": null,
+            "text": "’WO ko ri ese won?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oluwa, dide k’o gba wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "A m’oran wa t’o wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ododo at’ipa j’oba,"
+          },
+          {
+            "dynamic": null,
+            "text": "’WO nikan li Oba."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "IWO mo gbogbo ife wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Ranwo Re wa n’tosi"
+          },
+          {
+            "dynamic": null,
+            "text": "Pese okan wa fadura,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si gba adura wa;"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

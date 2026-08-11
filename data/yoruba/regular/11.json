@@ -1,0 +1,138 @@
+{
+  "id": 11,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN OWURO",
+  "meter": "C.M",
+  "title": "Fi ona re le Oluwa lowo.",
+  "scripture": "OD 37:5",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Lekan si, bi orun ti nran,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa mbe Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe ki ‘mole Re ailopin"
+        },
+        {
+          "dynamic": null,
+          "text": "S’amona wa loni"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "K’a mase da esekese,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ma si ro ibi;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ni otito gan l’enu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati ife l’okan"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "L’ojo oni, Olugbala,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ri iranwo Re,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Lati gba wa lowo esu,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ti nd’ode wa kiri"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ki ise wa l’ojojumo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma je fun iyin Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Be l’o ma mbukun ise wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ta mbere ninu Re."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Je ka fi iwontunwonsi"
+        },
+        {
+          "dynamic": null,
+          "text": "Kawo ‘fekufe wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ‘gberaga asan ara,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma bori okan wa"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olorun Baba at’Omo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati Emi Mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ki Eda at’Angeli"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ogo ailopin fun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

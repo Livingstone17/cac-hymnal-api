@@ -1,0 +1,95 @@
+{
+  "id": 208,
+  "language": "english",
+  "type": "regular",
+  "category": "INVITATION",
+  "meter": "8.4.8.4. & Ref.",
+  "title": "I’ve a message from the Lord, Hallelujah!",
+  "scripture": "Numbers 21:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I’ve a message from the Lord, Hallelujah!"
+        },
+        {
+          "dynamic": null,
+          "text": "The message unto you I’ll give,"
+        },
+        {
+          "dynamic": null,
+          "text": "'Tis recorded in His Word, Hallelujah!"
+        },
+        {
+          "dynamic": null,
+          "text": "It is only that you \"look and live.\""
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I’ve a message full of love, Hallelujah!"
+        },
+        {
+          "dynamic": null,
+          "text": "A message, O my friend, for you,"
+        },
+        {
+          "dynamic": null,
+          "text": "'Tis a message from above, Hallelujah!"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus said it, and I know 'tis true."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Life is offered unto thee, Hallelujah!"
+        },
+        {
+          "dynamic": null,
+          "text": "Eternal life thy soul shall have,"
+        },
+        {
+          "dynamic": null,
+          "text": "If you’ll only look to Him, Hallelujah!"
+        },
+        {
+          "dynamic": null,
+          "text": "Look to Jesus who alone can save."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "no": null,
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "\"Look and live,\" my brother, live!"
+      },
+      {
+        "dynamic": null,
+        "text": "Look to Jesus now and live,"
+      },
+      {
+        "dynamic": null,
+        "text": "'Tis recorded in His Word, Hallelujah!"
+      },
+      {
+        "dynamic": null,
+        "text": "It is only that you \"look and live!\""
+      }
+    ]
+  }
+}

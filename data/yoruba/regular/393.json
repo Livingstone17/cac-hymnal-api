@@ -1,0 +1,126 @@
+{
+  "id": 393,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IHINRERE",
+  "meter": "7.7.7.D. & Ref.",
+  "title": "Wo o, Odo-agutan Qlorun, Eniti o ko ese aye lo.",
+  "scripture": "Jn. 1:29.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "L ’ekan mo ba ese ja,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba t’o njoba l’okan mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti t’Olugbala fi de"
+        },
+        {
+          "dynamic": "mf",
+          "text": "O si segun gbogbo won"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbat’ O gbo ebe mi"
+        },
+        {
+          "dynamic": null,
+          "text": "O si ko ese mi lo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Agbara ise ’yanu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni wakati didun na"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti Jesu ba mi soro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo gb’oro ’yebiye na"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’enu Oluwa mi"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbati O da mi ni ’de."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Iwo nja fun rere bi?"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu ni gbogbo ipa"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’O segun ese fun o."
+        },
+        {
+          "dynamic": null,
+          "text": "On y’O gba agbara re,"
+        },
+        {
+          "dynamic": null,
+          "text": "On y’O si ma ba O gbe"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’O si fun o ni ’simi."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "O ko ese mi lo,"
+      },
+      {
+        "dynamic": null,
+        "text": "O ko gbogbo re,"
+      },
+      {
+        "dynamic": null,
+        "text": "Kristi Jesu ko ese mi lo,"
+      },
+      {
+        "dynamic": "f",
+        "text": "Itlorun ti de,"
+      },
+      {
+        "dynamic": null,
+        "text": "Emi Re ti bori"
+      },
+      {
+        "dynamic": null,
+        "text": "Bi Jesu ti k’ese mi lo."
+      }
+    ]
+  }
+}

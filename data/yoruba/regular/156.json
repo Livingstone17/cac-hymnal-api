@@ -1,0 +1,157 @@
+{
+  "id": 156,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IBI KRISTI",
+  "meter": "7.7.7.7.7.7.",
+  "title": "Nigbati nwon si ri irawo na, nwon yo ayo nlanla.",
+  "scripture": "Mat. 2:10",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "B ’awon ara igbani"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti f ayo ri ’rawo na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi won ti f inu didun"
+        },
+        {
+          "dynamic": null,
+          "text": "Tele ’mole didan re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Be, Oluwa Olore"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni k’a mu wa d’odo Re"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Bi won ti fi ayo LO"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ibuje eran na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti won si wole nibe,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’Eni t’orun t’aye mbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gege be ni k’ama yo"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati wa site anu."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Bi won ti mu ore wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ibuje eran na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Be ni k’a f ayo mu wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore t’ese ko baje,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu isura gbogbo wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Sodo Re, Jesu Oba."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Jesu mimo, pa wa mo."
+        },
+        {
+          "dynamic": null,
+          "text": "L’ona toro l’ojojo"
+        },
+        {
+          "dynamic": "cr",
+          "text": "’Gbat’ ohun aye ba pin"
+        },
+        {
+          "dynamic": null,
+          "text": "M’okan wa de ilu, ti"
+        },
+        {
+          "dynamic": null,
+          "text": "’Rawo ko nsamna mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Biti won nwo ogo Re."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Ni ’lu orun mimo na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won ko wa imole mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo l’orun re ti ki wo,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo l’ayo at’ade re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibe titi l’ao ma ko"
+        },
+        {
+          "dynamic": null,
+          "text": "Aleluya s’Oba wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

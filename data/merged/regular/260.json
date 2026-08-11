@@ -1,0 +1,318 @@
+{
+  "id": 260,
+  "type": "regular",
+  "english": {
+    "id": 260,
+    "language": "english",
+    "type": "regular",
+    "category": "CHRIST THE ADVOCATE",
+    "meter": "6.6.8.6.8.6.",
+    "title": "Arise, my soul, arise; shake off thy guilty fears",
+    "scripture": "1 John 2:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Arise, my soul, arise;"
+          },
+          {
+            "dynamic": null,
+            "text": "shake off thy guilty fears;"
+          },
+          {
+            "dynamic": null,
+            "text": "The bleeding sacrifice"
+          },
+          {
+            "dynamic": null,
+            "text": "in my behalf appears:"
+          },
+          {
+            "dynamic": null,
+            "text": "Before the throne my surety stands,"
+          },
+          {
+            "dynamic": null,
+            "text": "My name is written on His hands."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He ever lives above,"
+          },
+          {
+            "dynamic": null,
+            "text": "for me to intercede;"
+          },
+          {
+            "dynamic": null,
+            "text": "His all redeeming love,"
+          },
+          {
+            "dynamic": null,
+            "text": "His precious blood, to plead:"
+          },
+          {
+            "dynamic": null,
+            "text": "His blood atoned for all our race,"
+          },
+          {
+            "dynamic": null,
+            "text": "And sprinkles now the throne of grace."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Five bleeding wounds He bears;"
+          },
+          {
+            "dynamic": null,
+            "text": "received on Calvary;"
+          },
+          {
+            "dynamic": null,
+            "text": "They pour effectual prayers;"
+          },
+          {
+            "dynamic": null,
+            "text": "they strongly plead for me:"
+          },
+          {
+            "dynamic": null,
+            "text": "“Forgive him, O forgive,” they cry,"
+          },
+          {
+            "dynamic": null,
+            "text": "“Nor let that ransomed sinner die!”"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Father hears Him pray,"
+          },
+          {
+            "dynamic": null,
+            "text": "His dear anointed One;"
+          },
+          {
+            "dynamic": null,
+            "text": "He cannot turn away"
+          },
+          {
+            "dynamic": null,
+            "text": "the presence of His Son;"
+          },
+          {
+            "dynamic": null,
+            "text": "His Spirit answers to the blood,"
+          },
+          {
+            "dynamic": null,
+            "text": "And tells me I am born of God."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My God is reconciled;"
+          },
+          {
+            "dynamic": null,
+            "text": "His pardoning voice I hear;"
+          },
+          {
+            "dynamic": null,
+            "text": "He owns me for His child;"
+          },
+          {
+            "dynamic": null,
+            "text": "I can no longer fear:"
+          },
+          {
+            "dynamic": null,
+            "text": "With confidence I now draw nigh,"
+          },
+          {
+            "dynamic": null,
+            "text": "And “Father, Abba, Father,” cry."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 260,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORE-OFE ATI IGBALA",
+    "meter": "6.6.6.6.8.8.",
+    "title": "Awa ni alagbawi kan lodo Baba, Jesu Kristi Olododo.",
+    "scripture": "I Jn. 2:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Dide, emi mi, nde"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbon eru ebi re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni t’a pa fun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’arahan n’tori mi:"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo l’Onigbowo n’idi ’te,"
+          },
+          {
+            "dynamic": null,
+            "text": "A ko ’ruko mi S’OWO Re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "O mbe l’oke laelae"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati bebe fun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "On nf ife ’rapada"
+          },
+          {
+            "dynamic": null,
+            "text": "At’eje Re bebe,"
+          },
+          {
+            "dynamic": "di",
+            "text": "Eje Re se ’tu gbogb' aye"
+          },
+          {
+            "dynamic": null,
+            "text": "O mbu won ile or’-ofe"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Ogbe marun l'o gba"
+          },
+          {
+            "dynamic": null,
+            "text": "Li oke Kalfari;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Won ngbadura aitase,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won mbebe n’tori mi,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Won nke, “Dariji, dariji''"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma je k’elese na ko ku!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Baba gb’ebe eni"
+          },
+          {
+            "dynamic": null,
+            "text": "Ami ororo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko le ko adura"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti omo Re owon,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi Re ndahun ebe na"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe, “Mo d’atunbi, Olorun”"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo b’Olorun laja,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Mo gb’ohun Tiji Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "O SO mi d’omo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi ko beru mo;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Mo fi ’gboya sunmo ’do Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo si nke pe, “Abba Baba.”"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

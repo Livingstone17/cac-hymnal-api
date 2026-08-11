@@ -1,0 +1,128 @@
+{
+  "id": 30,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ALE",
+  "meter": "7.6.7.6.8.8",
+  "title": "Nitori ojo nlo.",
+  "scripture": "Jer. 6:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ojo oni koja lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "A dupe, Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jo, gba wa lowo ese"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni wakati oru,"
+        },
+        {
+          "dynamic": "Di",
+          "text": "Jesu, jo, f’iso Re so wa,"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "Si mu wa la oru yi ja."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ayo oni koja lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "A gb’okan wa s’oke"
+        },
+        {
+          "dynamic": null,
+          "text": "Jo, ma je k’a n’ikose"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni wakati oru;"
+        },
+        {
+          "dynamic": "Di",
+          "text": "Jesu, jo fun wa n’imole,"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "Si mu wa la oru yi ja"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Lala oni koja lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "A fi orin yin O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jo, ma je k’a ri ewu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni wakati oru;"
+        },
+        {
+          "dynamic": "Di",
+          "text": "Jesu, jo f’is Re so wa,"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "Si mu wa la oru yi ja."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "S’Olupamo wa, Baba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nitori; Wo l’O mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Gege b’ewu ti po to,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti a o ba pade;"
+        },
+        {
+          "dynamic": "Di",
+          "text": "Jesu, Olufe, gbo ti wa,"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "Si mu wa la gbogbo won ja."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,96 @@
+{
+  "id": 845,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "L.M.",
+  "title": "Ma ja ogun rere; ma ni igbagbo.",
+  "scripture": "I Tim. 1:18-19",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ja ija rere t’igbagbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ja, nipa agbara Kristi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Di iye ainipekun mu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Aye at’ade re titi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ma saire ije t’iye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gboju soke fun ’ranwo Re;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Kristi li Ona, Iye re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Kristi li opin ere re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ma s’aniyan ohunkohun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’O pese fun gbogb’ aini yin"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Gbekele Krist’, Amona yin"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni gbagbo ki yo damu."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O mbe nitosi, ma beru;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni ti ki yi pada ni;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Sa gbagbo, si gbeke re le"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’O je ohun gbogbo fun o"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

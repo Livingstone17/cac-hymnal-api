@@ -1,0 +1,132 @@
+{
+  "id": 432,
+  "language": "english",
+  "type": "regular",
+  "category": "SALVATION",
+  "meter": null,
+  "title": "Blow ye the trumpet, blow!",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Blow ye the trumpet, blow!"
+        },
+        {
+          "dynamic": null,
+          "text": "The gladly solemn sound"
+        },
+        {
+          "dynamic": null,
+          "text": "Let all the nations know,"
+        },
+        {
+          "dynamic": null,
+          "text": "To earth’s remotest bound:"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Extol the Lamb of God,"
+        },
+        {
+          "dynamic": null,
+          "text": "The sin atoning Lamb;"
+        },
+        {
+          "dynamic": null,
+          "text": "Redemption by His blood"
+        },
+        {
+          "dynamic": null,
+          "text": "Throughout the lands proclaim."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ye who have sold for naught"
+        },
+        {
+          "dynamic": null,
+          "text": "Your heritage above"
+        },
+        {
+          "dynamic": null,
+          "text": "Shall have it back unbought,"
+        },
+        {
+          "dynamic": null,
+          "text": "The gift of Jesus’ love."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesus our great High Priest,"
+        },
+        {
+          "dynamic": null,
+          "text": "Hath full atonement made;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ye weary spirits, rest;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ye mournful souls, be glad."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Hearts that are weary, come,"
+        },
+        {
+          "dynamic": null,
+          "text": "Rest on the Saviour’s breast;"
+        },
+        {
+          "dynamic": null,
+          "text": "Inconsolable heart, come,"
+        },
+        {
+          "dynamic": null,
+          "text": "Be cheerful and rejoice."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "The year of jubilee is come!"
+      },
+      {
+        "dynamic": null,
+        "text": "The year of jubilee is come!"
+      },
+      {
+        "dynamic": null,
+        "text": "Return, ye ransomed sinners, home."
+      }
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "id": 15,
+  "language": "yoruba",
+  "type": "various",
+  "category": "ORIN ÌYÌN",
+  "meter": null,
+  "title": "Ọlọ́run mi 'gbàtí mo f'ìyanu wò",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ọlọ́run mi 'gbàtí mo f'ìyanu wò"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo ayé t'o ti f'ọwọ́ Rẹ dá"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo rí 'ràwọ̀, mo gbọ́hùn àrá tí nsán"
+        },
+        {
+          "dynamic": null,
+          "text": "Agbára Rẹ hàn ní gbogbo ayé."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Pẹ̀lú 'yànu mo wò 'ṣẹ́ Rẹ l'áginjù"
+        },
+        {
+          "dynamic": null,
+          "text": "Ẹyẹ nkọrin dídùn lórí igi"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo wò ilẹ̀ lát' orí òkè gíga"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo r'agbára odò àt' afẹ́fẹ́."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Gbàtí mo rò b'Ìwọ ti fi Ọmọ Rẹ"
+        },
+        {
+          "dynamic": null,
+          "text": "Sílẹ̀ láti kú, kò tilẹ̀ yé mi"
+        },
+        {
+          "dynamic": null,
+          "text": "L'órí agbélèbú l'órú ẹ̀ṣẹ̀ mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ẹ̀jẹ̀ Rẹ ló ti kì ẹ̀ṣẹ̀ mi lọ."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Gbàtí Jésù bá dé n'nú Ọlá ńlá Rẹ"
+        },
+        {
+          "dynamic": null,
+          "text": "Láti pè mí, ayọ̀ mi yóò ti tó"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbàna ní 'rẹ̀lẹ̀ un ó wólẹ̀ láti sìn"
+        },
+        {
+          "dynamic": null,
+          "text": "Un ó wípé Ọlọ́run ti tóbi tó."
+        },
+        {
+          "dynamic": null,
+          "text": "Àmín."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Ọkàn mi nkọrin s'Olùgbàlà mi"
+      },
+      {
+        "dynamic": null,
+        "text": "Agbára Rẹ ti tó tóbi tó?"
+      },
+      {
+        "dynamic": null,
+        "text": "Ọkàn mi nkọrin s'Olùgbàlà mi"
+      },
+      {
+        "dynamic": null,
+        "text": "Agbára Rẹ ti tóbi tó?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "id": 272,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IWA MIMO",
+  "meter": "6.6.10.D. & Ref.",
+  "title": "Ki a si gbe Olorun Igbala mi soke.",
+  "scripture": "OD. 18:46",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gba Jesu wo mi san"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ife Re han si mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogb’ ese mi l’Olugbala ko lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo yi po pupo"
+        },
+        {
+          "dynamic": null,
+          "text": "B’igbi n’ nu okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Beni ’fe na nposi lojojumo,"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Mo fi ese sile,"
+        },
+        {
+          "dynamic": null,
+          "text": "Aye at’ ogo re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nisiyi, mo wa l’ona didara,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo si ni alafia,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Mo bo lowo ’foya,"
+        },
+        {
+          "dynamic": null,
+          "text": "Be n’ife na npo si lojojumo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Un o sin l’aye yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’aye tile nfo lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Laipe Oluwa yo de n’nu ogo;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Eyi mo mo daju,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nmu inu mi dun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife Re npo si ninu okan mi."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Be n’ife na npo si lojojumo"
+      },
+      {
+        "dynamic": null,
+        "text": "Mo fe Ona toro t’atijo ni;"
+      },
+      {
+        "dynamic": null,
+        "text": "Ayo kun okan mi"
+      },
+      {
+        "dynamic": null,
+        "text": "Gba Jesu wo mi san,"
+      },
+      {
+        "dynamic": null,
+        "text": "Be n’ife na npo si lojojumo"
+      }
+    ]
+  }
+}

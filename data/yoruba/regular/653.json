@@ -1,0 +1,131 @@
+{
+  "id": 653,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IRETI ORUN",
+  "meter": "6.4.6.7.7.",
+  "title": "E fi okan nyin bale; nitori ipadawa Oluwa ku si dede.",
+  "scripture": "Jak. 5:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu le de loni"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo ayo!"
+        },
+        {
+          "dynamic": "f",
+          "text": "Un o si ri Ore mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo wahala y’o tan"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi Jesu ba de loni."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Boya un o lo loni"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo ayo!"
+        },
+        {
+          "dynamic": "f",
+          "text": "Dabi eni ngb’ohun"
+        },
+        {
+          "dynamic": null,
+          "text": "Orin awon ayanfe"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi pe loni ni uno lo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Emi o se kanju"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo ayo?"
+        },
+        {
+          "dynamic": "f",
+          "text": "Eru ’ji ko ba mi"
+        },
+        {
+          "dynamic": null,
+          "text": "’Mole tan l’ebute na"
+        },
+        {
+          "dynamic": null,
+          "text": "Nitori O wa n’tosi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Un o maje oloto,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo ayo!"
+        },
+        {
+          "dynamic": "f",
+          "text": "Un o si makede Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi mo ti feran Re to,"
+        },
+        {
+          "dynamic": null,
+          "text": "On l’ohun gbogbo fun mi."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Ojo ayo! Ojo nla Ologo."
+      },
+      {
+        "dynamic": "mp",
+        "text": "Un o fi suru duro d’ojo na"
+      },
+      {
+        "dynamic": null,
+        "text": "Laipe un o ri Oluwa mi"
+      },
+      {
+        "dynamic": "f",
+        "text": "Ojo ayo! Ojo nla Ologo."
+      }
+    ]
+  }
+}

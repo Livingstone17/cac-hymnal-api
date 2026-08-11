@@ -1,0 +1,192 @@
+{
+  "id": 800,
+  "type": "regular",
+  "english": {
+    "id": 800,
+    "language": "english",
+    "type": "regular",
+    "category": "DISCIPLESHIP",
+    "meter": null,
+    "title": "Down in the valley with my Saviour I would go",
+    "scripture": "Ps 84:6",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Down in the valley with my Saviour I would go"
+          },
+          {
+            "dynamic": null,
+            "text": "Where the sweet flowers are blooming and the sweet waters flow"
+          },
+          {
+            "dynamic": null,
+            "text": "Everywhere He leads me I would follow, follow on"
+          },
+          {
+            "dynamic": null,
+            "text": "Walking in His footsteps till the crown be won"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Down in the valley with my Saviour I would go"
+          },
+          {
+            "dynamic": null,
+            "text": "Where the storms are sweeping and the dark waters flow"
+          },
+          {
+            "dynamic": null,
+            "text": "With His hand to lead me I will never, never fear"
+          },
+          {
+            "dynamic": null,
+            "text": "Danger cannot fright me if my Lord is near"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Down in the valley or upon the mountain steep"
+          },
+          {
+            "dynamic": null,
+            "text": "Close beside my Saviour would my soul ever keep"
+          },
+          {
+            "dynamic": null,
+            "text": "He will lead me safely in the path that He has trod"
+          },
+          {
+            "dynamic": null,
+            "text": "Up to where they gather on the hills of God"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Follow! Follow! I will follow Jesus"
+        },
+        {
+          "dynamic": null,
+          "text": "Anywhere, everywhere, I will follow on"
+        },
+        {
+          "dynamic": null,
+          "text": "Follow! Follow! I will follow Jesus"
+        },
+        {
+          "dynamic": null,
+          "text": "Everywhere He leads me I will follow on"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 800,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "12.12.13.11. & Ref.",
+    "title": "A won ti nla, afonifoji omije lo, WON SO O di kanga, akoro - ojo si fi ibukun bo o.",
+    "scripture": "OD. 84:6",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Un o ba Oluwa mi lo si eba odo"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibiti omi tutu yoyo nsun jade;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ibikibi ti o ba to mi si ni uno lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o ma tele ipase Re de opin."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Uno ba Oluwa mi lo si eba odo"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Nibiti iji nja, ti okunkun si su;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbati owo Re nto mi, eru kole ba ml,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Ko si ewu bi Jesu wa nitosi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Un o ba Oluwa mi lo si ibikibi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Leba Oluwa mi li okan mi nle gbe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o ma samona mi li ona ti O n ti rin"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi d’oke giga, ilu Olorun."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Tele, tele, un o ma tele Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "’Bikibi ti O nlo l’emi o tele"
+        },
+        {
+          "dynamic": null,
+          "text": "Tele, tele, un o ma tele Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "’Bit’O ba to mi si l’emi o ba lo"
+        }
+      ]
+    }
+  }
+}

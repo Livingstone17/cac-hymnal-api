@@ -1,0 +1,94 @@
+{
+  "id": 830,
+  "language": "english",
+  "type": "regular",
+  "category": "FAITH AND GUIDANCE",
+  "meter": "10.10.10.10. &Ref",
+  "title": "In this world there are burdens we must bear",
+  "scripture": "Joh 16:33",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "In this world there are burdens we must bear"
+        },
+        {
+          "dynamic": null,
+          "text": "And our eyes are made wet and dim with tears"
+        },
+        {
+          "dynamic": null,
+          "text": "There’s no grief neither sorrow over there"
+        },
+        {
+          "dynamic": null,
+          "text": "In that land where there are no days nor years."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Tho' we toil oft our labor seems in vain"
+        },
+        {
+          "dynamic": null,
+          "text": "We have faith tho' no fruit our vision cheers"
+        },
+        {
+          "dynamic": null,
+          "text": "But the Lord will all mystery make plain"
+        },
+        {
+          "dynamic": null,
+          "text": "In that land where there are no days nor years."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "So we smile as we labor day by day"
+        },
+        {
+          "dynamic": null,
+          "text": "And forget all our sorrows, griefs and fears"
+        },
+        {
+          "dynamic": null,
+          "text": "For when all earthly things have passed away"
+        },
+        {
+          "dynamic": null,
+          "text": "We shall dwell where there are no days nor years."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "In that land where there are no days nor years"
+      },
+      {
+        "dynamic": null,
+        "text": "Neither sorrow nor anguish or tears"
+      },
+      {
+        "dynamic": null,
+        "text": "We shall dwell there in peace and our joys ne'er shall cease"
+      },
+      {
+        "dynamic": null,
+        "text": "In that land where there are no days nor years."
+      }
+    ]
+  }
+}

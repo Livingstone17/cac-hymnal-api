@@ -1,0 +1,115 @@
+{
+  "id": 153,
+  "language": "english",
+  "type": "regular",
+  "category": "CHRISTMAS",
+  "meter": "C.M.& Ref",
+  "title": "Joy fills our inmost heart to-day;",
+  "scripture": "Matt. 1:23",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Joy fills our inmost heart to-day;"
+        },
+        {
+          "dynamic": null,
+          "text": "The royal Child is born:"
+        },
+        {
+          "dynamic": null,
+          "text": "And angel hosts in glad array"
+        },
+        {
+          "dynamic": null,
+          "text": "His Advent keep this morn."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Low at the cradle throne we bend,"
+        },
+        {
+          "dynamic": null,
+          "text": "We wonder and adore;"
+        },
+        {
+          "dynamic": null,
+          "text": "And feel no bliss can ours transcend,"
+        },
+        {
+          "dynamic": null,
+          "text": "Now joy was sweet before."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "For us the world must lose its charms"
+        },
+        {
+          "dynamic": null,
+          "text": "before the manger shrine,"
+        },
+        {
+          "dynamic": null,
+          "text": "When, folded in Thy mother's arms"
+        },
+        {
+          "dynamic": null,
+          "text": "We see Thee, Babe divine."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Thou Light of uncreated Light,"
+        },
+        {
+          "dynamic": null,
+          "text": "Shine on us, Holy Christ;"
+        },
+        {
+          "dynamic": null,
+          "text": "That we may keep Thy birthday bright,"
+        },
+        {
+          "dynamic": null,
+          "text": "With service undefiled."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Rejoice, rejoice! the incarnate Word"
+      },
+      {
+        "dynamic": null,
+        "text": "Has come on earth to dwell;"
+      },
+      {
+        "dynamic": null,
+        "text": "No sweeter sound than this is heard-"
+      },
+      {
+        "dynamic": null,
+        "text": "Emmanuel."
+      }
+    ]
+  }
+}

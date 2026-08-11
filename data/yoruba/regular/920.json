@@ -1,0 +1,96 @@
+{
+  "id": 920,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE SI ISE IRANSE",
+  "meter": "C.M.",
+  "title": "Ohun na wipe, Kigbe.",
+  "scripture": "Isa. 40:6.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jek’ alore Sion dide"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba ipe fun ’ra won;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jeki won gba ase wuwo"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’enu Oluwa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ki ’se ise kekere ni"
+        },
+        {
+          "dynamic": null,
+          "text": "A nfe oluso si;"
+        },
+        {
+          "dynamic": null,
+          "text": "O to kun angeli l’okan,"
+        },
+        {
+          "dynamic": null,
+          "text": "O kun Jesu lowo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Won nso okan ti Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ogo orun ’le fun"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan ti yio wa titi lae"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu ayo tab’egbe."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "K’awon pa le ri Jesu na"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi Olugbala won;"
+        },
+        {
+          "dynamic": null,
+          "text": "Si s’okan won l’ojojumo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won le SO fun O"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

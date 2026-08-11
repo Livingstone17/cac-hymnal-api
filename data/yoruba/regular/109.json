@@ -1,0 +1,96 @@
+{
+  "id": 109,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "7.7.7.7.",
+  "title": "Ogo ni fun Olorun loke orun.",
+  "scripture": "Lk. 2:14.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "E fi ogo fun Baba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa Eni ti a wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "O ngbo adura ewe,"
+        },
+        {
+          "dynamic": null,
+          "text": "O nf’eti si orin won."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "E fi ogo fun Omo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Kristi, ’Wo ni Oba wa;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "E wa, e korin s’oke,"
+        },
+        {
+          "dynamic": null,
+          "text": "S’Od’agutan elese"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ogo fun Emi Mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi ojo Pentikosti;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ru aya awon ewe,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’orin mimo s’ete won."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Ogo ni l’oke orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun Eni Metalokan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nitori ihin rere,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati ife, Olorun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

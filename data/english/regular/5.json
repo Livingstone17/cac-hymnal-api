@@ -1,0 +1,117 @@
+{
+  "id": 5,
+  "language": "english",
+  "type": "regular",
+  "category": "MORNING HYMNS",
+  "meter": "L.M.",
+  "title": "Come to me, Lord, when first I wake",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Come to me, Lord, when first I wake,"
+        },
+        {
+          "dynamic": null,
+          "text": "As the faint lights of morning break;"
+        },
+        {
+          "dynamic": null,
+          "text": "Bid purest thoughts within me rise,"
+        },
+        {
+          "dynamic": null,
+          "text": "Like crystal dew-drops to the skies."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Come to me in the sultry noon,"
+        },
+        {
+          "dynamic": null,
+          "text": "Or earth’s low communing will soon"
+        },
+        {
+          "dynamic": null,
+          "text": "Of thy dear face, eclipse the light,"
+        },
+        {
+          "dynamic": null,
+          "text": "And change my fairest day to night."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Come to me in the evening shade,"
+        },
+        {
+          "dynamic": null,
+          "text": "And if my heart from thee hath strayed,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oh bring it back, and from afar"
+        },
+        {
+          "dynamic": null,
+          "text": "Smile on me like thine ev’ning star."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Come to me in the midnight hour,"
+        },
+        {
+          "dynamic": null,
+          "text": "When sleep withholds its balmy pow’r;"
+        },
+        {
+          "dynamic": null,
+          "text": "Let my lone spirit find her rest,"
+        },
+        {
+          "dynamic": null,
+          "text": "Like John, upon my Saviour’s breast."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Come to me through life’s varied way,"
+        },
+        {
+          "dynamic": null,
+          "text": "And when its pulses ceases to play,"
+        },
+        {
+          "dynamic": null,
+          "text": "Then, Saviour, bid me come to thee,"
+        },
+        {
+          "dynamic": null,
+          "text": "That where thou art, thy child may be."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

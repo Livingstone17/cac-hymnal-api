@@ -1,0 +1,123 @@
+{
+  "id": 477,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "7.7.7.7.D.",
+  "title": "Eyi ni ayanfe omo mi, Eni ti inu mi dun si gidigidi.",
+  "scripture": "Mat. 3:17",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Jesu ti o gba mi la"
+        },
+        {
+          "dynamic": null,
+          "text": "WO ’nu odo Jordani;"
+        },
+        {
+          "dynamic": null,
+          "text": "O jade kuro n’nu re,"
+        },
+        {
+          "dynamic": null,
+          "text": "A si m’O’l’Om’Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa ohun ’fe Baba,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’iwa le adaba;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu Oluto t'emi"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi Re mo fe ’tebomi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "pp",
+          "text": "Nin’ogba ibanuje"
+        },
+        {
+          "dynamic": null,
+          "text": "Bo okan Re bi omi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni Kalfari l’origi"
+        },
+        {
+          "dynamic": null,
+          "text": "A! ni Jesu ku fun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "A kan mi po pelu Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Reti mi ni pe O ku;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ni ’po mi lese Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo njiya nitori Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "N’nu ’boji titun lo sun,"
+        },
+        {
+          "dynamic": null,
+          "text": "O mu eru Re kuro,"
+        },
+        {
+          "dynamic": null,
+          "text": "O la ’kuta re koja,"
+        },
+        {
+          "dynamic": null,
+          "text": "O l’ogo titi laelae;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo fe ka sin mi mo Krist’"
+        },
+        {
+          "dynamic": null,
+          "text": "Nin’ ase ta bere yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi mo si ti nyo s’oke,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nwa l’otun s’Olorun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

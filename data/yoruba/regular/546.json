@@ -1,0 +1,102 @@
+{
+  "id": 546,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "7.8.7.8.8.8.",
+  "title": "Jesu si wipe, “e jeki awon omo kekere wa si odo mi. Nitori ti iru won ni ijoba Olorun.” O si sure fun won.",
+  "scripture": "Mk. 10:14 & 16",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu nihin l’a duro"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati se bi IWO ti wi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Omo yi, ni ase Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’a fi bun O nisisiyi;"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Fun eyi a to O wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba omo yi ti a mu wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’a r’ogo Re nihin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni anu se ni omo Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma si se fi sile laelae"
+        },
+        {
+          "dynamic": null,
+          "text": "L’aye ati l’orun pelu."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "L’aya Re l’omo yi wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Isura owon f’okan wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’adura wa goke,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ya ibukun Re l’ainiwon,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ko oruko ti a fun"
+        },
+        {
+          "dynamic": null,
+          "text": "Omo yi sinu’we iye."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Kristi li a fun l’omo na;"
+      },
+      {
+        "dynamic": null,
+        "text": "'Iru won n’ijoba orun."
+      }
+    ]
+  }
+}

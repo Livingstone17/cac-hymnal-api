@@ -1,0 +1,196 @@
+{
+  "id": 84,
+  "type": "regular",
+  "english": {
+    "id": 84,
+    "language": "english",
+    "type": "regular",
+    "category": "THE HOLY TRINITY",
+    "meter": "11.12.12.10.",
+    "title": "Holy, holy, holy, Lord God Almighty!",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Holy, holy, holy, Lord God Almighty!"
+          },
+          {
+            "dynamic": null,
+            "text": "Early in the morning our song shall rise to Thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "Holy, holy, holy merciful and mighty,"
+          },
+          {
+            "dynamic": null,
+            "text": "God in Three persons, blessed Trinity!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Holy, holy, holy! All the saints adore Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Casting down their golden crowns around the glassy sea;"
+          },
+          {
+            "dynamic": null,
+            "text": "Cherubim and seraphim falling down before Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Which wert and art, and evermore shalt be."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Holy, holy, holy! Though the darkness hide thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Though the eye of sinful man Thy glory may not see,"
+          },
+          {
+            "dynamic": null,
+            "text": "Only thou art holy, there is none beside Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Perfect in pow’r, in love, and purity."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Holy, holy, holy, Lord God Almighty!"
+          },
+          {
+            "dynamic": null,
+            "text": "All thy works shall praise thy Name in earth and sky and sea;"
+          },
+          {
+            "dynamic": null,
+            "text": "Holy, holy, holy, merciful and mighty,"
+          },
+          {
+            "dynamic": null,
+            "text": "God in Three persons, blessed Trinity!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 84,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "11.12.12.10.",
+    "title": "Won ko simi li osan ati li oru wipe, Mimo, Mimo, Mimo, Oluwa Olorun Olodumare.",
+    "scripture": "Ifi. 4:8.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Mimo, Mimo, Mimo Olodumare"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Ni kutukutu n’Iwo O gbo orin wa;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Mimo, Mimo, Mimo! Oniyonujulo,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ologo meta, lae Olubukun."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mimo, Mimo, Mimo! awon t’orun nyin"
+          },
+          {
+            "dynamic": null,
+            "text": "Won nfi ade wura won le ‘le yi ‘te ka"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Kerubim, Serafim nwole niwaju Re"
+          },
+          {
+            "dynamic": "f.di",
+            "text": "Wo t’o ti wa, t’O si wa titi lae."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Mimo, Mimo, Mimo, b’okunkun pa o mo"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi oju elese ko le ri ogo Re"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Iwo nikan l’O mo, ko tun s’elomiran"
+          },
+          {
+            "dynamic": null,
+            "text": "Pipe ’nu agbara ati n’ife"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Mimo, Mimo, Mimo! Olodumare"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Gbogbo ise Re n’ile l’oke l’o nyin O"
+          },
+          {
+            "dynamic": "f.cr",
+            "text": "Mimo, Mimo, Mimo! Oniyonu julo"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Ologo meta lae Olubukun!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

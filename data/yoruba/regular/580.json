@@ -1,0 +1,138 @@
+{
+  "id": 580,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "7.7.7.7.",
+  "title": "Kini iwo nfe ti emi iba se fun o.",
+  "scripture": "Lk. 18:41",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mura ebe, okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu nfe gb’adura re;"
+        },
+        {
+          "dynamic": null,
+          "text": "O ti pe k’o gbadura,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nitorina yio gbo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "L’odo Oba n’iwo mbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa lopolopo ebe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Be l’ore-ofe Re po,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’eni ti bere ju."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Mo t’ibi eru bere;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba mi ni eru ese;"
+        },
+        {
+          "dynamic": "di",
+          "text": "Ki eje t’O’ta sile"
+        },
+        {
+          "dynamic": null,
+          "text": "We ebi okan mi nu."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "S’odo Re, mo wa ’simi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa, gba aya mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibe, ni ki O joko"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma nikan joba nibe."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "B’eniyan ti nri ‘ra re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni inu awojiji,"
+        },
+        {
+          "dynamic": null,
+          "text": "Be ni k’O yo ‘s’okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ya aworan Re sibe."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "N’irin ajo mi l’aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ ife Re ma tu mi n’nu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi Ore at’ Oluso"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu mi d’opin irin mi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

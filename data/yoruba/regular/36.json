@@ -1,0 +1,75 @@
+{
+  "id": 36,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ALE",
+  "meter": "6.5.6.5",
+  "title": "Jesu si duro larin, O ni, ‘Alafia fun Nyin’.",
+  "scripture": "Jn., 20:26",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu wa s’arin wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’agbar’ajinde,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’isin wa nihin"
+        },
+        {
+          "dynamic": null,
+          "text": "Je isin owo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Mi Emi Mimo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Sinu okan wa,"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "Mu ‘foya at’aro"
+        },
+        {
+          "dynamic": null,
+          "text": "Kuro lokan wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Bi a ti nyara lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ona ajo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ma sona f’oro"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ojaeraye."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

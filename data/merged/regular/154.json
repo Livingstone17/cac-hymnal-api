@@ -1,0 +1,258 @@
+{
+  "id": 154,
+  "type": "regular",
+  "english": {
+    "id": 154,
+    "language": "english",
+    "type": "regular",
+    "category": "CHRISTMAS",
+    "meter": "P.M.",
+    "title": "O come, all ye faithful,",
+    "scripture": "Luke 2:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O come, all ye faithful,"
+          },
+          {
+            "dynamic": null,
+            "text": "Joyful and triumphant,"
+          },
+          {
+            "dynamic": null,
+            "text": "Come ye. O come ye to Bethlehem;"
+          },
+          {
+            "dynamic": null,
+            "text": "Come and behold Him"
+          },
+          {
+            "dynamic": null,
+            "text": "Born the King of angels;"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The God of true God,"
+          },
+          {
+            "dynamic": null,
+            "text": "Light of Light eternal,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lo! He abhors not the Virgin’s womb,"
+          },
+          {
+            "dynamic": null,
+            "text": "Son of the Father,"
+          },
+          {
+            "dynamic": null,
+            "text": "Begotten, not created."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Sing, choirs of angels,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sing in exultation,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sing, all ye citizen of heaven above,"
+          },
+          {
+            "dynamic": null,
+            "text": "Glory to God"
+          },
+          {
+            "dynamic": null,
+            "text": "In the highest"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Yea, Lord, we greet Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Born this happy morning;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus, to Thee be glory given,"
+          },
+          {
+            "dynamic": null,
+            "text": "Word of the Father,"
+          },
+          {
+            "dynamic": null,
+            "text": "Now in flesh appearing,"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O come let us adore Him,"
+        },
+        {
+          "dynamic": null,
+          "text": "O come let us adore Him,"
+        },
+        {
+          "dynamic": null,
+          "text": "O come let us adore Him, Christ the Lord"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 154,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IBI KRISTI",
+    "meter": "6.6.10.5.6. & Ref.",
+    "title": "Eje ki a lo tara si Bethlehem.",
+    "scripture": "Lk. 2:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Wa eyin olooto!"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ayo at’isegun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa ka lo, wa ka lo si Betlehem"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa kalo woo"
+          },
+          {
+            "dynamic": null,
+            "text": "Qba awon Angel’"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Olodumare ni"
+          },
+          {
+            "dynamic": null,
+            "text": "Imole ododo,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ko si korira inu wundia"
+          },
+          {
+            "dynamic": "f",
+            "text": "Olorun papa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti a bi, t’a ko da!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Angeli, e korin"
+          },
+          {
+            "dynamic": null,
+            "text": "Korin itoye Re!"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki gbogbo eda Orun si gberin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo fOlorun"
+          },
+          {
+            "dynamic": null,
+            "text": "L’oke orun lohun!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Nitoto a wole"
+          },
+          {
+            "dynamic": null,
+            "text": "F’Oba t’a bi loni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu IWO li awa nf ogo fun!"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo Omo Baba,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ogbearawa wo!"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "E wa kalo juba Re"
+        },
+        {
+          "dynamic": null,
+          "text": "E wa kalo juba Re"
+        },
+        {
+          "dynamic": null,
+          "text": "E wa kalo juba Kristi Oluwa"
+        }
+      ]
+    }
+  }
+}

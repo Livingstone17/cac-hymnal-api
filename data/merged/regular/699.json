@@ -1,0 +1,186 @@
+{
+  "id": 699,
+  "type": "regular",
+  "english": {
+    "id": 699,
+    "language": "english",
+    "type": "regular",
+    "category": "REFUGE & PROTECTION",
+    "meter": "8.7.8.7.D.",
+    "title": "In the shadow of most High God",
+    "scripture": "Ps. 91",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In the shadow of most High God"
+          },
+          {
+            "dynamic": null,
+            "text": "There my protection shall be"
+          },
+          {
+            "dynamic": null,
+            "text": "For Thou neither sleep nor slumber"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou watches me all my days"
+          },
+          {
+            "dynamic": null,
+            "text": "I am living in the shadow"
+          },
+          {
+            "dynamic": null,
+            "text": "Shadow of the King of kings"
+          },
+          {
+            "dynamic": null,
+            "text": "He cover’d me with His feathers"
+          },
+          {
+            "dynamic": null,
+            "text": "For With Him I found my rest."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In the shadow of most High God"
+          },
+          {
+            "dynamic": null,
+            "text": "I am free from all terrors"
+          },
+          {
+            "dynamic": null,
+            "text": "For with His arm; He cover’d me"
+          },
+          {
+            "dynamic": null,
+            "text": "And compass'd me in His love."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In the shadow of most High God"
+          },
+          {
+            "dynamic": null,
+            "text": "There shall no evil found there"
+          },
+          {
+            "dynamic": null,
+            "text": "Christ my hope my shield my refuge"
+          },
+          {
+            "dynamic": null,
+            "text": "He is all the world to me."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 699,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ABO OLORUN",
+    "meter": "8.7.8.7.D.",
+    "title": "Eniti ojoko ni ibi ikoko Oga-ogo ni yio ma gbe a be ojiji Olodumare.",
+    "scripture": "OD. 91:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "N’nu ojiji Oga-ogo"
+          },
+          {
+            "dynamic": "cr",
+            "text": "L’abo mi y’o wa titi;"
+          },
+          {
+            "dynamic": null,
+            "text": "N’tori oju Re ti ki sun"
+          },
+          {
+            "dynamic": "f",
+            "text": "Nso mi n’gba gbogbo sibe"
+          },
+          {
+            "dynamic": "f",
+            "text": "Emi ngbe ninu ojiji"
+          },
+          {
+            "dynamic": null,
+            "text": "ti Oba awon oba;"
+          },
+          {
+            "dynamic": null,
+            "text": "O f’iye-apa Re bo mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibe ni mo si simi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "N’nu ojiji Oga-ogo"
+          },
+          {
+            "dynamic": "f",
+            "text": "Mo bo loW’ eru gbogbo"
+          },
+          {
+            "dynamic": null,
+            "text": "N’tori apa Re gba mi mu,"
+          },
+          {
+            "dynamic": null,
+            "text": "O si yi mi kakiri."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "N ’nu ojiji Oga-ogo"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ibi kan kole de ‘be;"
+          },
+          {
+            "dynamic": null,
+            "text": "Krist’ n’ireti, asa, abo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olugbala, gbogbo mi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

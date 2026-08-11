@@ -1,0 +1,280 @@
+{
+  "id": 819,
+  "type": "regular",
+  "english": {
+    "id": 819,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": "10.11.10.11.",
+    "title": "Begone unbelief, my Saviour is near",
+    "scripture": "Joh. 20:29",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Begone unbelief, my Saviour is near,"
+          },
+          {
+            "dynamic": null,
+            "text": "And for my relief will surely appear:"
+          },
+          {
+            "dynamic": null,
+            "text": "By prayer let me wrestle, and He wilt perform,"
+          },
+          {
+            "dynamic": null,
+            "text": "With Christ in the vessel, I smile at the storm."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Though dark be my way, since He is my Guide,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Tis mine to obey, ’tis His to provide;"
+          },
+          {
+            "dynamic": null,
+            "text": "Though cisterns be broken, and creatures all fail,"
+          },
+          {
+            "dynamic": null,
+            "text": "The Word He has spoken shall surely prevail."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "His love in time past forbids me to think"
+          },
+          {
+            "dynamic": null,
+            "text": "He’ll leave me at last in trouble to sink;"
+          },
+          {
+            "dynamic": null,
+            "text": "Each sweet Ebenezer I have in review,"
+          },
+          {
+            "dynamic": null,
+            "text": "Confirms His good pleasure to help me quite through."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Why should I complain of want or distress,"
+          },
+          {
+            "dynamic": null,
+            "text": "Temptation or pain? He told me no less:"
+          },
+          {
+            "dynamic": null,
+            "text": "The heirs of salvation, I know from His Word,"
+          },
+          {
+            "dynamic": null,
+            "text": "Through much tribulation must follow their Lord."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "How bitter that cup, no heart can conceive,"
+          },
+          {
+            "dynamic": null,
+            "text": "Which He drank quite up, that sinners might live!"
+          },
+          {
+            "dynamic": null,
+            "text": "His way was much rougher, and darker than mine;"
+          },
+          {
+            "dynamic": null,
+            "text": "Did Jesus thus suffer, and shall I repine?"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Since all that I meet shall work for my good,"
+          },
+          {
+            "dynamic": null,
+            "text": "The bitter is sweet, the medicine is food;"
+          },
+          {
+            "dynamic": null,
+            "text": "Though painful at present, wilt cease before long,"
+          },
+          {
+            "dynamic": null,
+            "text": "And then, O! how pleasant, the conqueror’s song!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 819,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "10.10.11.11",
+    "title": "Alabukun fun li awon ti ko ri mi ti won si gbagbo.",
+    "scripture": "Jn. 20:29",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Aigbagbo bila! Temi l’Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "On O si dide fun igbala mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nsa ma gbadura, On O se ’ranwo,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gba Krist’ wa lodo mi ifoya ko si."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "B’ona mi ba su, On l’O sa nto mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nsa gboran sa, On o si pese;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi iranlowo eda gbogbo saki,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oro t’enu Re so, yo bori dandan."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ife t’O fihan ko je ki nro pe"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’O fi mi sile ninu wahala;"
+          },
+          {
+            "dynamic": null,
+            "text": "Iranwo ti mo si nri lojojumo,"
+          },
+          {
+            "dynamic": null,
+            "text": "O nki mi l’aya pe, emi o la ja."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Emi o se kun ’tori iponju,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tabi irora, O ti so tele,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo m’oro Re p’awon ajogun ’gbala,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won ko le sai koja larin wahala."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Eda ko le so kikoro ago"
+          },
+          {
+            "dynamic": null,
+            "text": "T’Olugbala mu k’elese le ye;"
+          },
+          {
+            "dynamic": null,
+            "text": "Aye Re tile buru ju temi lo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu ha le jiya, kemi si ma sa?"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Nje b’ohun gbogbo ti nsise ire,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun awon to duro de Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ oni tile koro, sa ko ni pe mo,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "’Gba na orin’segun yio ti dun to?"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

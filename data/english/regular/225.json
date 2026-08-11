@@ -1,0 +1,75 @@
+{
+  "id": 225,
+  "language": "english",
+  "type": "regular",
+  "category": "INVITATION",
+  "meter": "8.6.8.6.",
+  "title": "Come and drink , all ye thirsty souls",
+  "scripture": "John 4:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Come and drink, all ye thirsty souls,"
+        },
+        {
+          "dynamic": null,
+          "text": "Water of life freely;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fetch water of life without price"
+        },
+        {
+          "dynamic": null,
+          "text": "From Jesus the Fountain."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Behold how long you’ve been drinking"
+        },
+        {
+          "dynamic": null,
+          "text": "From the broken cisterns,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wasting all your labour and sweat"
+        },
+        {
+          "dynamic": null,
+          "text": "On things that will perish."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesus tell us that His treasures"
+        },
+        {
+          "dynamic": null,
+          "text": "Lasts through eternity;"
+        },
+        {
+          "dynamic": null,
+          "text": "Health that endures, He gives to those"
+        },
+        {
+          "dynamic": null,
+          "text": "Who hear Him and obey."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

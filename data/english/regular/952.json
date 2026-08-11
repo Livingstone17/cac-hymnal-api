@@ -1,0 +1,115 @@
+{
+  "id": 952,
+  "language": "english",
+  "type": "regular",
+  "category": "HEAVEN",
+  "meter": "8.7.8.7.",
+  "title": "O there's no sorrow in heaven",
+  "scripture": "Rev. 21:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O there's no sorrow in heaven,"
+        },
+        {
+          "dynamic": null,
+          "text": "No parting and no goodbye;"
+        },
+        {
+          "dynamic": null,
+          "text": "To those with sins al! forgiven,"
+        },
+        {
+          "dynamic": null,
+          "text": "There’ll be no tears in the sky."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O there’s no sad disappointment,"
+        },
+        {
+          "dynamic": null,
+          "text": "No eyes fill’d with tears to dry,"
+        },
+        {
+          "dynamic": null,
+          "text": "For there will be glad contentment,"
+        },
+        {
+          "dynamic": null,
+          "text": "There are no tears in the sky."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Up there no hearts that are broken,"
+        },
+        {
+          "dynamic": null,
+          "text": "There no one to breathe a sigh,"
+        },
+        {
+          "dynamic": null,
+          "text": "No unkind word will be spoken,"
+        },
+        {
+          "dynamic": null,
+          "text": "There’ll be no tears in the sky."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Here hearts are sorrow’d by sadness"
+        },
+        {
+          "dynamic": null,
+          "text": "For lov'd one and friends must die"
+        },
+        {
+          "dynamic": null,
+          "text": "But there is sunshine and gladness,"
+        },
+        {
+          "dynamic": null,
+          "text": "There’ll be no tears in the sky."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "No sorrow is found in that city,"
+      },
+      {
+        "dynamic": null,
+        "text": "No heartache and no goodbye;"
+      },
+      {
+        "dynamic": null,
+        "text": "For all will be bright in that city of light,"
+      },
+      {
+        "dynamic": null,
+        "text": "For there are no tears in the sky."
+      }
+    ]
+  }
+}

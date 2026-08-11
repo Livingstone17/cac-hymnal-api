@@ -1,0 +1,138 @@
+{
+  "id": 645,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IDAPO AWON MIMO",
+  "meter": "C.M.",
+  "title": "Gbogbo nwon fi okan kan wa nibi kan.",
+  "scripture": "Ise A. 2:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Eje k’a yin Olugbala"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O da wa po l’okan"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O pase k’a tun jo pade,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati wa oju Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O pase k’a gbe ‘ra wa ro:"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa jumo nlepa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ipe giga wa t’o logo"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu isokan emi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ebun t’O fun wa, lokokan"
+        },
+        {
+          "dynamic": null,
+          "text": "L’awa nfi ayo lo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Or’ofe na nsan larin wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ife mimo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ero at’oro wa j’okan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife wa si j’okan"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa wa n’irepo pipe"
+        },
+        {
+          "dynamic": null,
+          "text": "Li oruko Jesu."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "A nse ajopin ayo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’alafia wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Alafia t’aye ko mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo t’a ko le so."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "B’idapo wa ninu Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ba dun bayi laye,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ayo wa y’o ti tobi to"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Gba ba yi ‘te Re ka!"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

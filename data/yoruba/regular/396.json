@@ -1,0 +1,115 @@
+{
+  "id": 396,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IWA-MIMO",
+  "meter": "7.5.7 .6. & Ref",
+  "title": "Pelu ipinnu okan, e fi ara mo Oluwa",
+  "scripture": "Ife A. 11:23.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Duro pelu okan kan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Se ’fe Olorun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Yin awon olotito"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon egbe Daniel."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Opo akin lo nsegbe"
+        },
+        {
+          "dynamic": null,
+          "text": "Won ko to duro;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Bi won wo egbe Daniel"
+        },
+        {
+          "dynamic": null,
+          "text": "Won ba ja f’Olorun."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Opolopo omiran"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nhale kiri"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni iba subu lule"
+        },
+        {
+          "dynamic": null,
+          "text": "B’egbe Daniel ko won."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gb’opagun ’hinrere ga,"
+        },
+        {
+          "dynamic": null,
+          "text": "E ma segun nso;"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe ogun esu nija;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ho ye f egbe Daniel."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "cr",
+        "text": "Se gegebi Daniel;"
+      },
+      {
+        "dynamic": null,
+        "text": "Ma wo enikan;"
+      },
+      {
+        "dynamic": null,
+        "text": "Ni ero rere l’okan"
+      },
+      {
+        "dynamic": null,
+        "text": "Si je ki aye mo"
+      }
+    ]
+  }
+}

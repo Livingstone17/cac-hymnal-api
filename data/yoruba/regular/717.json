@@ -1,0 +1,117 @@
+{
+  "id": 717,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "11.11.11.11.",
+  "title": "On le pa ohun ti mo fe le lowo mo.",
+  "scripture": "II Tim. 1:12",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu, emi o fi okan mi fun O"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Mo jebi mo gbe, Sugbon ’Wo le gba mi"
+        },
+        {
+          "dynamic": "cr",
+          "text": "L’aye ati l’orun ko s’eni bi Re,"
+        },
+        {
+          "dynamic": "p",
+          "text": "IWO ku felese, f’emi na pelu."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu, mo le simi le oruko Re."
+        },
+        {
+          "dynamic": null,
+          "text": "Ti angeli wa so, lojo Ibi Re,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Eyi t’a ko t’o han lor’ agbelebu,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ti elese si ka, won si teriba."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu, emi ko le sai gbekele O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ise Re l’aye kun fanu at’ife,"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Elese yi O ka, adete ri O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’eni buruju, ti ’Wo ko le gba."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu, mo le gbeke mi le oro Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi nko tile gbo ohun anu Re ri,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ Emi Re nko ni, o ti dun po to,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Ki nsa fi' barale k’eko lese Re"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jesu toto-toto mo gbeke le O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Enikeni t’o wa, ’WO ki o ta nu,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Oto ni ’leri Re, Owon l’eje Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Wonyi ni gbala mi, ’WO l’Olorun mi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

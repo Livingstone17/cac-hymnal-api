@@ -1,0 +1,128 @@
+{
+  "id": 112,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "6.6.6.8.8.",
+  "title": "Oluwa, iwo li o ye lati gba ogo, Ola ati agbara.",
+  "scripture": "ifi.4 :11",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Baba Eleda Wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Af’ife gbadura;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’O fun wa ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Ona, oto, iye;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Fi anu ro ‘jo ‘bukun Re"
+        },
+        {
+          "dynamic": null,
+          "text": "S’ori awa ti njosin yi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Baba Eleda wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "A s’okan wa paya;"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan ominira wa,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Nyin O lopolopo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mi imisi Re s’okan wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ orin ‘yin wa le bu jade"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Baba Eleda wa,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "‘Wo ri iberu wa"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o pamo l’okan wa,"
+        },
+        {
+          "dynamic": "p",
+          "text": "T’o nf’omije soro;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ko wa lati gbekele O"
+        },
+        {
+          "dynamic": null,
+          "text": "Si mu wa la ewu yi ja"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Baba Elede wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’a f’ahon wa yin,"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Gba t’ayo t’o jinle"
+        },
+        {
+          "dynamic": null,
+          "text": "Kun gbogbo okan wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu gbogbo ayida aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’a r’ona alafia"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

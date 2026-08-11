@@ -1,0 +1,191 @@
+{
+  "id": 409,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "11.11.11.11.10.9.11.11.&Ref.",
+  "title": "Awa o tun nkan yi gbo li enu re.",
+  "scripture": "lse. A. 17:32",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "So fun wa b’o ti se gba idariji?"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa tun nfe gbo itan na lekan si:"
+        },
+        {
+          "dynamic": null,
+          "text": "Bo se wa sib’agbelebu fun ’gbala,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa tun nfe gbo itan na lekan si:"
+        },
+        {
+          "dynamic": null,
+          "text": "O ha nrin n’nu’mole ibukun Re?"
+        },
+        {
+          "dynamic": null,
+          "text": "O ha bo ninu ebi gbogbo?"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Krist’ ha je ayo, orin re n’gbagbogbo?"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa tun nfe gbo itan na lekan si."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "So fun wa: Jesu ha mba o sise bi?"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa tun nfe gbo itan na lekan si;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sp fun wa: O ha ngbe o li apa Re?"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa tun nfe gbo itan na lekan si;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko tun si ore, ti o dabi Re"
+        },
+        {
+          "dynamic": null,
+          "text": "To le mu o la isoro ja;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Jek’ araye gbo ohun t’O se fun o"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa tun nfe gbo itan na lekan si."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O ha ti korin ’bukun bi eyi ri?"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa tun nfe gbo itan na lekan si:"
+        },
+        {
+          "dynamic": "f",
+          "text": "Orin ti o dun ju ala didun lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa tun nfe gbo itan na lekan si;"
+        },
+        {
+          "dynamic": null,
+          "text": "Opo lo ti nwa isimi kiri,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ibanuje gori okan won,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Kede Jesu fun won l’oro tab’orin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa tun nfe gbo itan na lekan si."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "So t’ijakadi re at’isegun re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa tun nfe gbo itan na lekan si;"
+        },
+        {
+          "dynamic": null,
+          "text": "Yo ran awon to sese gbagbp LOWO,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa tun nfe gbo itan na lekan si;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ogun orun apadi la mba ja,"
+        },
+        {
+          "dynamic": null,
+          "text": "Laipe a o ba Jesu joba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyin ta ra pada, e mu eso wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa tun nfe gbo itan na lekan si."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "Jo, tun itan na so fun wa,"
+      },
+      {
+        "dynamic": null,
+        "text": "(Jo tun itan na so fun wa lekan si)"
+      },
+      {
+        "dynamic": null,
+        "text": "Tun itan na so fun wa,"
+      },
+      {
+        "dynamic": null,
+        "text": "(Jo, tun itan na so fun wa lekan si)"
+      },
+      {
+        "dynamic": "f",
+        "text": "Itan didun ti ibukun,"
+      },
+      {
+        "dynamic": null,
+        "text": "Yio ran o lowo de ogo;"
+      },
+      {
+        "dynamic": null,
+        "text": "Awa tun nfe gbo itan na lekan si."
+      }
+    ]
+  }
+}

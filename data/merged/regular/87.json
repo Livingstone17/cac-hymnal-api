@@ -1,0 +1,260 @@
+{
+  "id": 87,
+  "type": "regular",
+  "english": {
+    "id": 87,
+    "language": "english",
+    "type": "regular",
+    "category": "THE HOLY TRINITY",
+    "meter": "S.M.D.",
+    "title": "We give immortal praise",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We give immortal praise,"
+          },
+          {
+            "dynamic": null,
+            "text": "To God the Father’s love,"
+          },
+          {
+            "dynamic": null,
+            "text": "For all our comforts here,"
+          },
+          {
+            "dynamic": null,
+            "text": "And better hopes above,"
+          },
+          {
+            "dynamic": null,
+            "text": "He sent His own eternal Son,"
+          },
+          {
+            "dynamic": null,
+            "text": "To die for sins that man had done"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "To God the Son belongs"
+          },
+          {
+            "dynamic": null,
+            "text": "Immortal glory too,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who bought us with His blood"
+          },
+          {
+            "dynamic": null,
+            "text": "From everlasting woe;"
+          },
+          {
+            "dynamic": null,
+            "text": "And now He lives, and now He reigns,"
+          },
+          {
+            "dynamic": null,
+            "text": "And sees the fruit of all His pains"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "To God the Spirit’s name"
+          },
+          {
+            "dynamic": null,
+            "text": "Immortal worship give"
+          },
+          {
+            "dynamic": null,
+            "text": "Whose new-creating pow’r"
+          },
+          {
+            "dynamic": null,
+            "text": "Makes the dead sinner live"
+          },
+          {
+            "dynamic": null,
+            "text": "His works completes the great design,"
+          },
+          {
+            "dynamic": null,
+            "text": "And fills the soul with joy divine"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Almighty God, to Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Be endless honours done,"
+          },
+          {
+            "dynamic": null,
+            "text": "The undivided Three,"
+          },
+          {
+            "dynamic": null,
+            "text": "And the mysterious One,"
+          },
+          {
+            "dynamic": null,
+            "text": "Where reason fails, with all her pow’r"
+          },
+          {
+            "dynamic": null,
+            "text": "There faith prevails and love adores"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 87,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "6.6.6.6.8.8.",
+    "title": "E fi iyin fun Oluwa.",
+    "scripture": "OD. 146:1.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "A Fiyin ailopin"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun Olorun Baba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ore aye wa"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ireti t’orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ran Qmo Re ayanfe"
+          },
+          {
+            "dynamic": "p",
+            "text": "Lati ku fun ese aye."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "A fiyin ailopin"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun Olorun Omo"
+          },
+          {
+            "dynamic": "p",
+            "text": "T’o feje Re ra wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Kuro ninu egbe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nisiyi, O wa, O njoba"
+          },
+          {
+            "dynamic": null,
+            "text": "O nri eso irora Re"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "A f’iyin ailopin"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun Qlorun Emi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni f agbara Re"
+          },
+          {
+            "dynamic": null,
+            "text": "SO elese d’aye;"
+          },
+          {
+            "dynamic": null,
+            "text": "O pari ise igbala"
+          },
+          {
+            "dynamic": null,
+            "text": "O si fayo Orun k’okan."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "A f’ola ailopin"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun Olodumare,"
+          },
+          {
+            "dynamic": null,
+            "text": "’WO Ologo meta"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon Qkan soso,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’O ti ju imo wa lo ni,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "A o ma figbagbo yin O,"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

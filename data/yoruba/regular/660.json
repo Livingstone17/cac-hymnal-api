@@ -1,0 +1,179 @@
+{
+  "id": 660,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AJODUN",
+  "meter": "6.5.6.5. Triple",
+  "title": "Ojo oni ni yio si ma se ojo iranti fun yin, enyin o si ma fe li ajo fun Oluwa.",
+  "scripture": "Eks. 12:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Adupe Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ajodun oni,"
+        },
+        {
+          "dynamic": null,
+          "text": "O da emi wa si,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo f’oko Re;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Pelu orin ayo"
+        },
+        {
+          "dynamic": null,
+          "text": "L’a o fi josin"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun’bukun aye wa"
+        },
+        {
+          "dynamic": null,
+          "text": "On ’reti orun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Opo l’elegbe wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ko tun si mo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Opo ti sako lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Kuro lodo Krist’"
+        },
+        {
+          "dynamic": "f",
+          "text": "A dupe Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe O da wa si,"
+        },
+        {
+          "dynamic": null,
+          "text": "O si tun ka wa ye"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ajodun oni."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Baba wa li orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa se ’pinu"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe a o sin Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ojo aye wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "A o sise fun ’dagba"
+        },
+        {
+          "dynamic": null,
+          "text": "Soke ijo wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Tit’ ao fi je ’pe Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ’simi orun."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Wo Oluw’ ajodun"
+        },
+        {
+          "dynamic": null,
+          "text": "A fope fun O,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Je k’ire ajodun"
+        },
+        {
+          "dynamic": null,
+          "text": "Kari gbogbo wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "A be O, Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun wa l’agbara"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati sin O d’opin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo aye wa."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "Ajodun de, e yo!"
+      },
+      {
+        "dynamic": null,
+        "text": "Ke, Aleluya!"
+      },
+      {
+        "dynamic": null,
+        "text": "A m’ore ope wa,"
+      },
+      {
+        "dynamic": null,
+        "text": "Tewo gb’ore wa."
+      }
+    ]
+  }
+}

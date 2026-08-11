@@ -1,0 +1,123 @@
+{
+  "id": 615,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IWOSAN",
+  "meter": "8.7.8.7.D.",
+  "title": "Jesu Kristi okan na ni li ana ati li oni, ati titi lae.",
+  "scripture": "Heb. 13:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu, okan na ni titi"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi O ti wa nigbani:"
+        },
+        {
+          "dynamic": null,
+          "text": "Lasan li orun apadi"
+        },
+        {
+          "dynamic": null,
+          "text": "N dojuko agbara Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’okan awon eniyan Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Onjoba titi d’oni:"
+        },
+        {
+          "dynamic": "f",
+          "text": "Tire ni gbogbo agbara,"
+        },
+        {
+          "dynamic": null,
+          "text": "O nfa ide ese ja."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu, okan na ni titi,"
+        },
+        {
+          "dynamic": null,
+          "text": "O nwosan titi d’oni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’alaisan to le pada"
+        },
+        {
+          "dynamic": null,
+          "text": "Lai fun n’imularada;"
+        },
+        {
+          "dynamic": null,
+          "text": "O nwo aisan to buruju,"
+        },
+        {
+          "dynamic": null,
+          "text": "O sa mo ailera wa,"
+        },
+        {
+          "dynamic": "f",
+          "text": "O le ru ’banuje wa lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi a ba ko won to wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu, okan na ni titi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka sa ma gbe inu Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko sohun ti o le ya wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ife Oluwa;"
+        },
+        {
+          "dynamic": null,
+          "text": "O le ko aniyan wa lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "O si le tu wa ninu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Olugbala to sowon ju,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’oruko bi Tire."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

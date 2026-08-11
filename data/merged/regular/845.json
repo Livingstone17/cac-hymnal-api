@@ -1,0 +1,196 @@
+{
+  "id": 845,
+  "type": "regular",
+  "english": {
+    "id": 845,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": "L.M.",
+    "title": "Fight the good fight with all thy might",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fight the good fight with all thy might"
+          },
+          {
+            "dynamic": null,
+            "text": "Christ is Thy strength, and Christ thy right"
+          },
+          {
+            "dynamic": null,
+            "text": "Lay hold on life, and it shall be"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy joy and crown eternally."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Run the straight race through God’s good grace"
+          },
+          {
+            "dynamic": null,
+            "text": "Lift up thine eyes, and seek His face"
+          },
+          {
+            "dynamic": null,
+            "text": "Life with its path before us lies"
+          },
+          {
+            "dynamic": null,
+            "text": "Christ is the way, and Christ is the prize."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Cast care aside, and on with thy guide"
+          },
+          {
+            "dynamic": null,
+            "text": "Lean and his mercy will provide"
+          },
+          {
+            "dynamic": null,
+            "text": "Lean and the trusting soul shall prove"
+          },
+          {
+            "dynamic": null,
+            "text": "Christ is its life, and Christ is its love."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Faint not, nor fear; his arm is near"
+          },
+          {
+            "dynamic": null,
+            "text": "He changeth not, and thou art dear"
+          },
+          {
+            "dynamic": null,
+            "text": "Only believe, and Thou shalt see"
+          },
+          {
+            "dynamic": null,
+            "text": "That Christ is all in all to thee."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 845,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "L.M.",
+    "title": "Ma ja ogun rere; ma ni igbagbo.",
+    "scripture": "I Tim. 1:18-19",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ja ija rere t’igbagbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ja, nipa agbara Kristi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Di iye ainipekun mu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Aye at’ade re titi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ma saire ije t’iye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gboju soke fun ’ranwo Re;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Kristi li Ona, Iye re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Kristi li opin ere re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ma s’aniyan ohunkohun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’O pese fun gbogb’ aini yin"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Gbekele Krist’, Amona yin"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni gbagbo ki yo damu."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "O mbe nitosi, ma beru;"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni ti ki yi pada ni;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Sa gbagbo, si gbeke re le"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’O je ohun gbogbo fun o"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

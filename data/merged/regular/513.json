@@ -1,0 +1,238 @@
+{
+  "id": 513,
+  "type": "regular",
+  "english": {
+    "id": 513,
+    "language": "english",
+    "type": "regular",
+    "category": "MARRIAGE",
+    "meter": "8.8.8.6.",
+    "title": "O God of Love, to Thee we bow",
+    "scripture": "Genesis 1:27-28",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O God of Love, to Thee we bow,."
+          },
+          {
+            "dynamic": null,
+            "text": "And pray for those before Thee now,"
+          },
+          {
+            "dynamic": null,
+            "text": "That closely knit in holy vow"
+          },
+          {
+            "dynamic": null,
+            "text": "They may in Thee be one."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When days are filled with pure delight"
+          },
+          {
+            "dynamic": null,
+            "text": "When paths are plain and skies are bright."
+          },
+          {
+            "dynamic": null,
+            "text": "Walking by faith and not by sight,"
+          },
+          {
+            "dynamic": null,
+            "text": "May they in Thee be one."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When stormy winds fulfil Thy will,"
+          },
+          {
+            "dynamic": null,
+            "text": "And all their good seems turned to ill,"
+          },
+          {
+            "dynamic": null,
+            "text": "Then, trusting Thee completely, still"
+          },
+          {
+            "dynamic": null,
+            "text": "May they in Thee be one."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Whate’er in life shall be their share"
+          },
+          {
+            "dynamic": null,
+            "text": "Of quick’ning joy or burd’ning care"
+          },
+          {
+            "dynamic": null,
+            "text": "In pow‘r to do and grace to bear"
+          },
+          {
+            "dynamic": null,
+            "text": "May they in Thee be one."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Eternal Love, with them abide;"
+          },
+          {
+            "dynamic": null,
+            "text": "In Thee for ever may they hide"
+          },
+          {
+            "dynamic": null,
+            "text": "For even death cannot divide"
+          },
+          {
+            "dynamic": null,
+            "text": "Those whom Thou makest one."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 513,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBEYAWO",
+    "meter": "8.8.8.6.",
+    "title": "Beni Olorun da enia t’ako, t’abo O si sure fun nwon.",
+    "scripture": "Gen. 1:27 & 28",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Olorun ife, a juba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba 'dura awon meji yi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti a so po l’Okan, l’ara"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu won je ’kan n’nu Re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’Gbati gbogb’ ojo kun fayo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati’imole t’ona si gun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa igbagbo ni airi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu won je ’kan n’nu Re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "’Gbat’igbi ’danwo n bilu won,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o dabi pe gbogbo re pin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni gbigbeke le O nikan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu won je ’kan n’nu Re."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Eyi t’oje’pin won l’aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayo ni tabi ikoro,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa ipa, or’-ofe Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu won je ’kan n’nu Re."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ife ailopin, ba won gbe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je alabo won titi lae,"
+          },
+          {
+            "dynamic": null,
+            "text": "N’tori ’ku kole pin niya"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon t’Iwo so po."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

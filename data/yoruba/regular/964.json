@@ -1,0 +1,123 @@
+{
+  "id": 964,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN NIPA AWON ENIA OLORUN",
+  "meter": "6.4.6.4.6.7.6.4.",
+  "title": "A wa si nlo si ibiti Oluwa wipe emi o fi fun yin Iwo ba wa kalo.",
+  "scripture": "Num. 10:29",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ile ayo kan wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti o jina;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni b’awon mimo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won nran b’orun;"
+        },
+        {
+          "dynamic": null,
+          "text": "A! won nkorin didun"
+        },
+        {
+          "dynamic": null,
+          "text": "Yiye l’Olugbala wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki iyin Re ko ro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yin, yin laelae."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wa sile ayo yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, wa k’a lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "E se nsiyemeji?"
+        },
+        {
+          "dynamic": null,
+          "text": "E se nduro?"
+        },
+        {
+          "dynamic": null,
+          "text": "Ao wa l’Alafia"
+        },
+        {
+          "dynamic": null,
+          "text": "Kuro l’ese at’aro,"
+        },
+        {
+          "dynamic": null,
+          "text": "A o ba O joba,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ayo laelae."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Oju gbogbo won ndan"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ile ayo,"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ipamo Baba wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife ki ku."
+        },
+        {
+          "dynamic": null,
+          "text": "Nje sure lo s’ogo"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba ade at’ijoba"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o mo ju orun lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Joba titi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

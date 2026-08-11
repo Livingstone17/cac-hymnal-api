@@ -1,0 +1,99 @@
+{
+  "id": 6,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN OWURO",
+  "meter": "7.7.7.D",
+  "title": "Sugbon orun ododo yio la fun eniyan ti O beru oruko Mi.",
+  "scripture": "Mal 4:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Krist’t’ogo Re ka aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Krist, Imole Otito;"
+        },
+        {
+          "dynamic": null,
+          "text": "Orun ododo dide,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o si bori okunkun"
+        },
+        {
+          "dynamic": null,
+          "text": "‘mole ooro, sunmo mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Rawo oro yo n’nu mi"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ooro to de laisi Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ookun on ‘banuje ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile to mo ko l’ayo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi nko r’oye anu Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’Iwo ko fi ‘mole Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Kan oju on okan mi"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Nje be okan mi yi wo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Le okunkun ese lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’imole orun kun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si tu aigbagbo mi ka"
+        },
+        {
+          "dynamic": null,
+          "text": "Maa f’ara Re han mi si"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi di ojo pipe"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

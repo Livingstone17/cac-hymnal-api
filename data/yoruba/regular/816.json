@@ -1,0 +1,94 @@
+{
+  "id": 816,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "10.10.10.7. & Ref.",
+  "title": "Aye si nkoja lo ati ifekufe re, sugbpn eniti o ba nse ife Olorun ni yio duro laelae.",
+  "scripture": "I Jn. 2:17",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "B ’aye ba nfa mi pelu ogo re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’ewu, omo Olorun ni mi,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Owo agbara Re yo di mi mu,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ojo aye mi gbogbo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Emi ko je gbagbe pe lor’igi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni Omo Olprun gbe ku fun mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko le saiku lati gb’okan mi la,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko tun si ona miran."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Un o j’oloto s’Oluwa Oba mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Uno ma korin ’yin si nigbagbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo mo pe nikehin; On yo gba mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati ma ba gbe titi."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Mo l’ore t’O npese f’aini gbogbo,"
+      },
+      {
+        "dynamic": null,
+        "text": "Mo n’ile kan loke orun giga,"
+      },
+      {
+        "dynamic": null,
+        "text": "Wo! Nitori idi eyi na ni,"
+      },
+      {
+        "dynamic": "f",
+        "text": "Emi se nko Aleluya!"
+      }
+    ]
+  }
+}

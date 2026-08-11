@@ -1,0 +1,222 @@
+{
+  "id": 126,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADETI OLUWA",
+  "meter": "7.7.8.4.",
+  "title": "Eniti o ba to mi lehin kiyo rin ninu okunkun.",
+  "scripture": "Jn. 8:12",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mole t’o da gbogbo nkan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni pipe, lati n’okun,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "K’a pin, n’n’ ewa on ’bukun Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa s’odo wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "’Mole t’o joba aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Mole t’o fun wa n’iye,"
+        },
+        {
+          "dynamic": null,
+          "text": "A! Imole t’o n s’atunda,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa s’odo wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Imole t’O wa s’aye"
+        },
+        {
+          "dynamic": null,
+          "text": "’Mole t’o nw’oju eda"
+        },
+        {
+          "dynamic": "pp",
+          "text": "T’o ku l’okunkun b’eniyan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa s’odo wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Mole t’o de ’pa ’rele"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o tun lo s’oke giga,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o si wa pelu wa sibe"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa s’odo wa."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Mole t’o n fun wa l’oye"
+        },
+        {
+          "dynamic": null,
+          "text": "’Mole t’onse wa l’ewa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Imole tin fayo simi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa s’odo wa."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Mase je k’ape, ari,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ a diju wa si O,"
+        },
+        {
+          "dynamic": "pp",
+          "text": "Eni ti O nfi suru kan ’kun"
+        },
+        {
+          "dynamic": null,
+          "text": "Wole, ma bo"
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Tire ni gbogbo ’re wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Tiwa ni gbogbo ibi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jo, le won kuro lodo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa s’odo wa."
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mu ’se okunkun kuro;"
+        },
+        {
+          "dynamic": null,
+          "text": "Di wa ni ’hamora Re,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "K’arin n’nu’mole k’a ma so"
+        },
+        {
+          "dynamic": null,
+          "text": "Atunwa Re."
+        }
+      ]
+    },
+    {
+      "no": 9,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Awa se O pupo ju,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Sibe, Tire l’awa se,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’aye wa j’orin si O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa s’odo wa."
+        }
+      ]
+    },
+    {
+      "no": 10,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Wa ninu ola-nla Re"
+        },
+        {
+          "dynamic": "di",
+          "text": "Ni titobi ’rele Re,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Wa, gbogbo aye nke pe O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa s’odo wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

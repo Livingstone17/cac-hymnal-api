@@ -1,0 +1,138 @@
+{
+  "id": 561,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "7.7.7.7.",
+  "title": "IWO ki ise eru mo bikose omo.",
+  "scripture": "Gal. 4:7",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ewe ti Oba orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Korin didun b’e ti nlo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Korin ’yin Olugbala,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ologo n’nu ise Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "A nlo sodo Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ona t’awon Baba rin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Won si nyo nisisiyi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo won l’awa o ri."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Korin agbo kekere,"
+        },
+        {
+          "dynamic": null,
+          "text": "E o simi n’ite Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ib’apese ’joko yin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibe si n’Ijoba yin."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Woke, Omo imole"
+        },
+        {
+          "dynamic": null,
+          "text": "Ilu Sion wa lokan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibe n’ile wa titi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibe l'a o r’Oluwa."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ma sa, e duro l’ayo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni eti ile ti yin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Kristi Omo Baba nwi"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe, Laifoya k’a ma lo."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu, a nlo l’ase Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "A ko ’hun gbogbo sile"
+        },
+        {
+          "dynamic": null,
+          "text": "IWO ma j’ Amona wa"
+        },
+        {
+          "dynamic": null,
+          "text": "A o si ma ba O lo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

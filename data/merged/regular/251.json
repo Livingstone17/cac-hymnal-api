@@ -1,0 +1,260 @@
+{
+  "id": 251,
+  "type": "regular",
+  "english": {
+    "id": 251,
+    "language": "english",
+    "type": "regular",
+    "category": "GRACE AND PARDON",
+    "meter": "L.M.D.",
+    "title": "Great God of wonders! All thy ways",
+    "scripture": "Micah 7:18",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Great God of wonders! All thy ways"
+          },
+          {
+            "dynamic": null,
+            "text": "Display the attributes divine;"
+          },
+          {
+            "dynamic": null,
+            "text": "But countless acts of pard’ning grace"
+          },
+          {
+            "dynamic": null,
+            "text": "Beyond thine other wonders shine:"
+          },
+          {
+            "dynamic": null,
+            "text": "Who is a pard’ning God like Thee?"
+          },
+          {
+            "dynamic": null,
+            "text": "Or who has grace so rich and free?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In wonder lost, with trembling joy"
+          },
+          {
+            "dynamic": null,
+            "text": "We take the pardon of our God:"
+          },
+          {
+            "dynamic": null,
+            "text": "Pardon for crimes of deepest dye,"
+          },
+          {
+            "dynamic": null,
+            "text": "A pardon bought with Jesus blood:"
+          },
+          {
+            "dynamic": null,
+            "text": "Who is a pard’ning God like Thee?"
+          },
+          {
+            "dynamic": null,
+            "text": "Or who has grace so rich and free?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Pardon-from an offended God!"
+          },
+          {
+            "dynamic": null,
+            "text": "Pardon- for sins of deepest dye!"
+          },
+          {
+            "dynamic": null,
+            "text": "Pardon- bestow’d through Jesus blood!"
+          },
+          {
+            "dynamic": null,
+            "text": "Pardon-that brings the rebel nigh!"
+          },
+          {
+            "dynamic": null,
+            "text": "Who is a pard’ning God like Thee?"
+          },
+          {
+            "dynamic": null,
+            "text": "Or who has grace so rich and free?"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O may this strange, this matchless grace,"
+          },
+          {
+            "dynamic": null,
+            "text": "This God-like miracle of love,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fill the wide earth with grateful praise,"
+          },
+          {
+            "dynamic": null,
+            "text": "As now it fills the choirs above!"
+          },
+          {
+            "dynamic": null,
+            "text": "Who is a pard’ning God like Thee?"
+          },
+          {
+            "dynamic": null,
+            "text": "Or who has grace so rich and free?"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 251,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "8.8.8.D.",
+    "title": "Tali Olorun bi IWO ti o ndari Aise dede ji.",
+    "scripture": "Mika 7:18",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olorun ‘yanu ogo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nhan ninu gbogbo ise Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon or’ofe ’dariji,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ohun iyanu julo"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun tani dabi Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ore tani po bi Tire?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "N’iyanu at’ayo l’a gba"
+          },
+          {
+            "dynamic": null,
+            "text": "Idariji Olorun wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Dariji f’ese to tobi"
+          },
+          {
+            "dynamic": null,
+            "text": "T’eje Jesu s’etutu fun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun tani dabi Re?"
+          },
+          {
+            "dynamic": null,
+            "text": "Ore tani po bi Tire?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "’Dariji lat’ow’ Olorun"
+          },
+          {
+            "dynamic": null,
+            "text": "’Dariji fese to tobi"
+          },
+          {
+            "dynamic": null,
+            "text": "’Dariji ni p’eje Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "’Dariji m’olote wa ’le"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun, tani dabi Re?"
+          },
+          {
+            "dynamic": null,
+            "text": "Ore tani po bi Tire?"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Jo, je k’ore-ofe Re yi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife iyanu nla Re yi"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Fi iyin kun gbogbo aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi t’egbe akorin l’oke"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun, tani dabi Re?"
+          },
+          {
+            "dynamic": null,
+            "text": "Ore tani po bi Tire?"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

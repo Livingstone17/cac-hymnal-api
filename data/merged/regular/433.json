@@ -1,0 +1,238 @@
+{
+  "id": 433,
+  "type": "regular",
+  "english": {
+    "id": 433,
+    "language": "english",
+    "type": "regular",
+    "category": "THE HOLY SPIRIT",
+    "meter": null,
+    "title": "O Spirit of the living God",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Spirit of the living God,"
+          },
+          {
+            "dynamic": null,
+            "text": "In all Thy plentitude of grace,"
+          },
+          {
+            "dynamic": null,
+            "text": "Where’er the foot of man hath trod,"
+          },
+          {
+            "dynamic": null,
+            "text": "Descend on our apostate race."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Give tongues of fire and hearts of love,"
+          },
+          {
+            "dynamic": null,
+            "text": "To preach the reconciling word;"
+          },
+          {
+            "dynamic": null,
+            "text": "Give pow’r and unction from above"
+          },
+          {
+            "dynamic": null,
+            "text": "When’er the joyful sound is heard."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Be darkness, at Thy coming, light;"
+          },
+          {
+            "dynamic": null,
+            "text": "Confusion, order in Thy path:"
+          },
+          {
+            "dynamic": null,
+            "text": "Souls without, inspire with might;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bid mercy triumph over wrath."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O spirit of the Lord, prepare"
+          },
+          {
+            "dynamic": null,
+            "text": "All the round earth her God to meet;"
+          },
+          {
+            "dynamic": null,
+            "text": "Breathe thou abroad, like morning air,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till hearts of stone begin to beat."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Baptize the nations; far and nigh"
+          },
+          {
+            "dynamic": null,
+            "text": "The triumphs of the cross record;"
+          },
+          {
+            "dynamic": null,
+            "text": "The name of Jesus glorify,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till every kindred call Him Lord."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 433,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "L.M.",
+    "title": "Emi yio tu ninu Emi mi sara eniyan gbogbo.",
+    "scripture": "Ise A. 2:17",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Emi Olorun alaye,"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu ekun ore-ofe Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibit’ ese eeyan ti te,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sokale s’ori iran wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "F’ebun ahon, okan ife"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun wa, lati Soro’fe Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ibukun at’agbara Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ba l’awQon to ngbo Oro na."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "K’okun ka ’se ni bibo Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ’daru dapo di tito;"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ilera f’okan ailera,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ki anu bori ’binu."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Emi Olorun, jo pese"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo aye fun Oluwa,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Mi si won b’ afefe oro,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’okan okuta le soji."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Baptis’ gbogb’ orile-ede,"
+          },
+          {
+            "dynamic": null,
+            "text": "Royin ’segun Jesu yika;"
+          },
+          {
+            "dynamic": null,
+            "text": "Yin oruko Jesu l’ogo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Tit’araye yo jewo Re."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

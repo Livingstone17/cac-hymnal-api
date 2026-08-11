@@ -1,0 +1,196 @@
+{
+  "id": 608,
+  "type": "regular",
+  "english": {
+    "id": 608,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER & SUPPLICATION",
+    "meter": "7.7.7.7.",
+    "title": "Jesus, Lord we come Thee",
+    "scripture": "Jer. 29:13",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, Lord we come Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "At Thy feet we humbly kneel,"
+          },
+          {
+            "dynamic": null,
+            "text": "Despise not our petition"
+          },
+          {
+            "dynamic": null,
+            "text": "Ah! shall we seek Thee in vain?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In the way you choose for us,"
+          },
+          {
+            "dynamic": null,
+            "text": "We are seeking Thee this hour,"
+          },
+          {
+            "dynamic": null,
+            "text": "O Lord, we shall not depart"
+          },
+          {
+            "dynamic": null,
+            "text": "Until Thou will bless us all."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Send a message in Thy word"
+          },
+          {
+            "dynamic": null,
+            "text": "That gives joy unto our hearts"
+          },
+          {
+            "dynamic": null,
+            "text": "May Thy spirit here bestow"
+          },
+          {
+            "dynamic": null,
+            "text": "Forgiveness to all our hearts."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let us see Thee and find Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "As a benevolent God"
+          },
+          {
+            "dynamic": null,
+            "text": "Heal the sick, set captives free,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let us all rejoice in Thee."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 608,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA",
+    "meter": "7s",
+    "title": "Enyin o si saferi mi e o si ri mi ti e ba fi okan nyin wa mi.",
+    "scripture": "Jer. 29:13",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oluwa, a wa ’do Re"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ese Re l’a kunle si;"
+          },
+          {
+            "dynamic": null,
+            "text": "A! ma kegan ebe wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ao wa O lasan bi?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "L’ona ti O yan fun wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’a nwa O lowolowo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa, a ki o lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi ’Wo o bukun wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ranse lat’oro Re wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti o fi ayo fun wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ki emi Re k’o fun"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan wa ni igbala."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Je k’a wa, k’asi ri O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni Olorun Olore;"
+          },
+          {
+            "dynamic": null,
+            "text": "W’alaisan da ’gbekun si"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki gbogbo wa yo si O."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

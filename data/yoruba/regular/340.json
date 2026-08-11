@@ -1,0 +1,75 @@
+{
+  "id": 340,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AJINDE",
+  "meter": "S.M.",
+  "title": "O jinde nitori idalare wa.",
+  "scripture": "Rom. 4:25,",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A mu ileri se"
+        },
+        {
+          "dynamic": null,
+          "text": "Ise 'gbala pari;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oto at’anu di ore"
+        },
+        {
+          "dynamic": null,
+          "text": "Om’Olorun jinde"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Okan mi, yin Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o ru gbogb’ese re,"
+        },
+        {
+          "dynamic": "p",
+          "text": "T’o ku f’ese gbogbo aye,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "O wa k’o ma ku mo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Iku Re ra ‘simi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun o l’O jinde"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Gbagbo, gba ekun ‘dariji"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a sa l’ami eje"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,322 @@
+{
+  "id": 697,
+  "type": "regular",
+  "english": {
+    "id": 697,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE & LOVE",
+    "meter": "L.M.",
+    "title": "We sing a song of Thy great love",
+    "scripture": "1 John. 4:19",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We sing a song of Thy great love"
+          },
+          {
+            "dynamic": null,
+            "text": "Almighty and our glorious God"
+          },
+          {
+            "dynamic": null,
+            "text": "There’s nought Thy power cannot vide."
+          },
+          {
+            "dynamic": null,
+            "text": "Thy goodness endureth for aye."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In love He created the world"
+          },
+          {
+            "dynamic": null,
+            "text": "And He made man to dwell in it,"
+          },
+          {
+            "dynamic": null,
+            "text": "And have dominion over all,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sing a song to our creator."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Every day He takes care of us"
+          },
+          {
+            "dynamic": null,
+            "text": "He feeds and provides all our needs,"
+          },
+          {
+            "dynamic": null,
+            "text": "Without asking ought of our hand,"
+          },
+          {
+            "dynamic": null,
+            "text": "Praise our God the giver of all."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He finds us roaming in darkness,"
+          },
+          {
+            "dynamic": null,
+            "text": "Not knowing how to worship Him"
+          },
+          {
+            "dynamic": null,
+            "text": "In His love He show’d us the way"
+          },
+          {
+            "dynamic": null,
+            "text": "Praise His name, our benefactor."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In love He gave Jesus to us"
+          },
+          {
+            "dynamic": null,
+            "text": "Christ, His only begotten Son"
+          },
+          {
+            "dynamic": null,
+            "text": "He came to redeem us from sin"
+          },
+          {
+            "dynamic": null,
+            "text": "We praise Thy great love, our Saviour."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In love He sent His word to us"
+          },
+          {
+            "dynamic": null,
+            "text": "And this Thy love open’d our ears,"
+          },
+          {
+            "dynamic": null,
+            "text": "And established us in the faith"
+          },
+          {
+            "dynamic": null,
+            "text": "Sing His wonderful grace to us."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Creation is full of Thy love"
+          },
+          {
+            "dynamic": null,
+            "text": "Our God, King of the universe,"
+          },
+          {
+            "dynamic": null,
+            "text": "All join the chorus of His praise"
+          },
+          {
+            "dynamic": null,
+            "text": "And sing of the love of our God."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 697,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IFE OLORUN",
+    "meter": "L.M.",
+    "title": "Awa fe e, nitori On tete fe wa.",
+    "scripture": "1 Jn. 4:19",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Awa ko orin ife Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Obangiji Oba Ogo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko s'ohun ti lalasi Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ola Re ko si nipekun."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "N’nu ife lo s’eda aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "O da eniyan sinu re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati inu s’akoso gbogbo;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "E korin ’fe Eleda wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Lojojumo l’O ntoju wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "O si mbo, O si nsike wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Beni ko gba nkan lowo wa,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Korin ’yin s’Onibu ore."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "O ri wa ninu okunkun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe, a ko mo ojubo re;"
+          },
+          {
+            "dynamic": null,
+            "text": "N’if'e O fi ona han wa;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "E korin ife Olore!"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "N’ife O fi Jesu fun wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Omo-bibi Re kan soso;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Owa ra wa lowo ese;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "A yin’fe Re Olugbala!"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ife Re ran oro Re wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife Re l’o si wa leti,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife Re si mu wa duro;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "E korin ore-ofe Re."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Gbogbo eda kun fun’fe Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa wa, Oba aye;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Gbogbo agbaye, e gberin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Orin ife Olorun wa."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

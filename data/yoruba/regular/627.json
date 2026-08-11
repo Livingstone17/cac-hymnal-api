@@ -1,0 +1,107 @@
+{
+  "id": 627,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBEKELE",
+  "meter": "8.8.8.D.",
+  "title": "Nitoriti afi ipile re sole lori apata.",
+  "scripture": "Mat. 7:25",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Igbagbo mi duro l’ori,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eje at’ododo Jesu,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Nko je gbekele ohun kan,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Leyin oruko nla Jesu."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "B’ire-ije mi tile gun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Or’-ofe Re ko yi pada;"
+        },
+        {
+          "dynamic": null,
+          "text": "B’o ti wu ki iji na le to"
+        },
+        {
+          "dynamic": null,
+          "text": "Idakoro mi ko niye."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Majemu, ati eje Re"
+        },
+        {
+          "dynamic": null,
+          "text": "L’em’o ro mo, bi ’kun mi de;"
+        },
+        {
+          "dynamic": "di",
+          "text": "’Gbati ko s’atileyin mo"
+        },
+        {
+          "dynamic": "f",
+          "text": "On je ireti nla fun mi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "’Gbat’ipe ’keyin ba si dun,"
+        },
+        {
+          "dynamic": "mp",
+          "text": "A! mba le wa ninu Jesu;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ki nwo ododo Re nikan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nduro niwaju ite."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "Mo duro le Kristi Apata,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ile miran, iyanrin ni."
+      }
+    ]
+  }
+}

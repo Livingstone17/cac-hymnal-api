@@ -1,0 +1,196 @@
+{
+  "id": 558,
+  "type": "regular",
+  "english": {
+    "id": 558,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER FOR CHILDREN",
+    "meter": null,
+    "title": "Hear thou prayer O lord",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hear thou prayer O lord"
+          },
+          {
+            "dynamic": null,
+            "text": "For the children giv’n to us"
+          },
+          {
+            "dynamic": null,
+            "text": "Allot them in Thy blessing"
+          },
+          {
+            "dynamic": null,
+            "text": "And joy of heav’n give to them."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let their souls draw nigh to thee"
+          },
+          {
+            "dynamic": null,
+            "text": "When they are little children"
+          },
+          {
+            "dynamic": null,
+            "text": "Let thy glory be made known"
+          },
+          {
+            "dynamic": null,
+            "text": "At their youthful time O Lord."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "With the blood of the saviour"
+          },
+          {
+            "dynamic": null,
+            "text": "Wash their souls and make them clean"
+          },
+          {
+            "dynamic": null,
+            "text": "Regenerated to be"
+          },
+          {
+            "dynamic": null,
+            "text": "That they may be Thine alone."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Now we plead for thy mercy"
+          },
+          {
+            "dynamic": null,
+            "text": "O Lord answer our request"
+          },
+          {
+            "dynamic": null,
+            "text": "Our souls now rest upon Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "In mercy hear our requests."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 558,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN FUN AWON OMODE",
+    "meter": "7.7.7.7.",
+    "title": "Kiyesii, awon omo ni ini Oluwa: omo inu si li ere re.",
+    "scripture": "OD. 127:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Gb’ adura wa Oluwa,"
+          },
+          {
+            "dynamic": "f",
+            "text": "F’ awon omo t’ O fun wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pin won ninu ’bukun Re."
+          },
+          {
+            "dynamic": null,
+            "text": "Si fun won l’ayo l’orun."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jek’ okan won Sunmo O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigba won wa l’omode"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ki won f’ogo Re han,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’akoko ’gba ewe won."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Fi eje Olugbala,"
+          },
+          {
+            "dynamic": null,
+            "text": "We okan won mo toto;"
+          },
+          {
+            "dynamic": null,
+            "text": "Je k’a tun gbogbo won bi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki won si le je Tire."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Anu yi l’a mbebe fun,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ O si gbo adura wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "IWO l’agb’ okan wa le,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni anu gb’ adura wa."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

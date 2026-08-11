@@ -1,0 +1,322 @@
+{
+  "id": 935,
+  "type": "regular",
+  "english": {
+    "id": 935,
+    "language": "english",
+    "type": "regular",
+    "category": "DEATH & BURIAL",
+    "meter": "10.10.10.6.",
+    "title": "Sleep on, beloved, sleep and take thy rest",
+    "scripture": "Dan. 12:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Sleep on, beloved, sleep and take thy rest;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lay down thy head upon thy Saviour’s breast:"
+          },
+          {
+            "dynamic": null,
+            "text": "We love thee well; but Jesus loves thee best-"
+          },
+          {
+            "dynamic": null,
+            "text": "Good-night! Good-night! Good-night!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Calm is thy slumber as an infant’s sleep;"
+          },
+          {
+            "dynamic": null,
+            "text": "But thou shalt wake no more to toil and weep:"
+          },
+          {
+            "dynamic": null,
+            "text": "Thine is a perfect rest secure and deep"
+          },
+          {
+            "dynamic": null,
+            "text": "Goodnight! Good-night! Good-night!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Until the shadows form this earth are cast"
+          },
+          {
+            "dynamic": null,
+            "text": "Until He gathers in His sheaves at last;"
+          },
+          {
+            "dynamic": null,
+            "text": "Until the twilight gloom is over-past"
+          },
+          {
+            "dynamic": null,
+            "text": "Good-night! Good night Good night!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Until the Easter glory lights the skies;"
+          },
+          {
+            "dynamic": null,
+            "text": "Until the dead in Jesus shall arise,"
+          },
+          {
+            "dynamic": null,
+            "text": "And He shall come but not in lowly guise"
+          },
+          {
+            "dynamic": null,
+            "text": "Good-night! Good-night! Good-night!"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Until made beautiful by Love Divine,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou in the likeness of thy Lord shalt ship"
+          },
+          {
+            "dynamic": null,
+            "text": "And He shall bring that golden crown of thine"
+          },
+          {
+            "dynamic": null,
+            "text": "Good-night Good-night! Good-night!"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Only “good-night,” beloved-not “farewell!”"
+          },
+          {
+            "dynamic": null,
+            "text": "A little while, and all His saints shall dwell"
+          },
+          {
+            "dynamic": null,
+            "text": "In 'hallowed union, indivisible-"
+          },
+          {
+            "dynamic": null,
+            "text": "Good-night! Good-night! Good-night!"
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Until we meet again before His throne,"
+          },
+          {
+            "dynamic": null,
+            "text": "Clothed in the spotless robe He gives His own,"
+          },
+          {
+            "dynamic": null,
+            "text": "Until we know even as we are known"
+          },
+          {
+            "dynamic": null,
+            "text": "Good-night! Good-night! Good-night!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 935,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IKÚ, ISINKU ATI IRETI AJINDE",
+    "meter": "10.10.10.6.",
+    "title": "Ati opolopo ninu awon ti o sun ninu erupe ile ni yio ji, awon miran s 'iye ainippkun,",
+    "scripture": "Dan. 12:2.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ma sun, Olufe; ko si ina simi"
+          },
+          {
+            "dynamic": null,
+            "text": "Gb’ori re le aya olugbala"
+          },
+          {
+            "dynamic": null,
+            "text": "A fe o sugbon Jesu fe o ju,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Sun 're, sun ’re, sun ’re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Orun re dun bi orun omode,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo ki yo si ji si ekun mo"
+          },
+          {
+            "dynamic": null,
+            "text": "Isinmi t’o daju n’isimi re,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Sun're, sun’re, sun’re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Tit’ a o ka okunkun aye kuro"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi ao fi ko ikore ’wole,"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi oye aye yio fi la,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Sun ’re, sun ’re, sun ’re."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Titi orun ajinde y’o fi yo"
+          },
+          {
+            "dynamic": null,
+            "text": "T’awon oku n’nu Jesu y’o dide"
+          },
+          {
+            "dynamic": null,
+            "text": "On y’o si wa ninu olanla Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sun ’re, sun ’re, sun ’re."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Titi ewa orun ’yo je tire,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ti iwo o ma ran ninu ogo"
+          },
+          {
+            "dynamic": "f",
+            "text": "Oluwa y’o de o l’ade wura"
+          },
+          {
+            "dynamic": "p",
+            "text": "Sun ’re, sun ’re, sun ’re."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "O d’owuro sa ni, olufe mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "A tun fere ri ’ra na: nibiti"
+          },
+          {
+            "dynamic": "di",
+            "text": "Ipinya ati ituka ko si"
+          },
+          {
+            "dynamic": "p",
+            "text": "Sun ’re, sun ’re, sun ’re."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Tit’ ao fi pade niwaju ’te Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Nin ’aso igunwa awon Tire"
+          },
+          {
+            "dynamic": null,
+            "text": "Tit’ a o mo gege bi a ti mo wa,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Sun ’re, sun ’re, sun ’re."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "id": 92,
+  "type": "regular",
+  "english": {
+    "id": 92,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE AND ADORATION",
+    "meter": null,
+    "title": "O magnify the Lord with me",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O magnify the Lord with me,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ye people of His choice!"
+          },
+          {
+            "dynamic": null,
+            "text": "Let all to whom He lendeth breath"
+          },
+          {
+            "dynamic": null,
+            "text": "Now in His name rejoice;"
+          },
+          {
+            "dynamic": null,
+            "text": "For love’s blest revelation,"
+          },
+          {
+            "dynamic": null,
+            "text": "For rest from condemnation"
+          },
+          {
+            "dynamic": null,
+            "text": "For uttermost salvation,"
+          },
+          {
+            "dynamic": null,
+            "text": "To Him give thanks,"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O praise Him for His holiness,"
+          },
+          {
+            "dynamic": null,
+            "text": "His wisdom and His grace;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sing praises for the precious blood"
+          },
+          {
+            "dynamic": null,
+            "text": "Which ransom’d all our race;"
+          },
+          {
+            "dynamic": null,
+            "text": "In tenderness He sought us,"
+          },
+          {
+            "dynamic": null,
+            "text": "From depths of sin He bought us"
+          },
+          {
+            "dynamic": null,
+            "text": "The way of life then taught us,"
+          },
+          {
+            "dynamic": null,
+            "text": "To Him give thanks."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Had I a thousand tongues to sing"
+          },
+          {
+            "dynamic": null,
+            "text": "The half could ne’er be told"
+          },
+          {
+            "dynamic": null,
+            "text": "Of love so rich, so full and free"
+          },
+          {
+            "dynamic": null,
+            "text": "Of blessing manifold"
+          },
+          {
+            "dynamic": null,
+            "text": "Of grace that faileth never,"
+          },
+          {
+            "dynamic": null,
+            "text": "Peace flowing as a river"
+          },
+          {
+            "dynamic": null,
+            "text": "From God the glorious Giver,"
+          },
+          {
+            "dynamic": null,
+            "text": "To Him give thanks."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Let all the People praise Thee!"
+        },
+        {
+          "dynamic": null,
+          "text": "Let all the People praise Thee!"
+        },
+        {
+          "dynamic": null,
+          "text": "Let all the People praise Thy name"
+        },
+        {
+          "dynamic": null,
+          "text": "For ever and evermore"
+        },
+        {
+          "dynamic": null,
+          "text": "For ever more O Lord!"
+        },
+        {
+          "dynamic": null,
+          "text": "Let all the People praise Thee!"
+        },
+        {
+          "dynamic": null,
+          "text": "Let all the People praise Thee!"
+        },
+        {
+          "dynamic": null,
+          "text": "Let all the People praise Thy name"
+        },
+        {
+          "dynamic": null,
+          "text": "For ever and evermore"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 92,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "8.6.8.6.7.7.7.4. and Ref.",
+    "title": "Je ki gbogbo eniyan ki o yin O.",
+    "scripture": "OD. 67:3.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Gbe Oluwa ga pelu mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyin eniyan Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki gbogbo eda alaye"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma yo l’oruko Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ife ti 0 nfihan"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun isimi l’okan wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun igbala kikun Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tire l’ope"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Eyin fun iwa-mimo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ore-ofe Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Korin iyin fun eje Re"
+          },
+          {
+            "dynamic": null,
+            "text": "To fi ra wa pada"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife lo fi wa wa ri"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu ira ese wa"
+          },
+          {
+            "dynamic": null,
+            "text": "O f’ona iye han wa"
+          },
+          {
+            "dynamic": null,
+            "text": "E fope fun."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Emi ’ba l’egberun ahon,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nko le royin na tan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife Re si mi po jojo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ago ’bukun mi nkun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ore-ofe ti ki ye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Alafia bi odo"
+          },
+          {
+            "dynamic": null,
+            "text": "Lat’ odo Olubukun;"
+          },
+          {
+            "dynamic": null,
+            "text": "E fope fun."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ki gbogbo wa f ope fun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki gbogbo wa fope fun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki gbogbo wa yin oruko"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi laelae, ani, titi laelae"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki gbogbo wa f’ope fun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki gbogbo wa f’ope fun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki gbogbo wa yin oruko Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi laelae."
+        }
+      ]
+    }
+  }
+}

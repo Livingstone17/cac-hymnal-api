@@ -1,0 +1,238 @@
+{
+  "id": 361,
+  "type": "regular",
+  "english": {
+    "id": 361,
+    "language": "english",
+    "type": "regular",
+    "category": "THE ASCENSION",
+    "meter": "10.10.10.10.",
+    "title": "O hear the song of rejoicing in heaven",
+    "scripture": "John 14:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O hear the song of rejoicing in heaven"
+          },
+          {
+            "dynamic": null,
+            "text": "The song of joy of the triumph of Christ"
+          },
+          {
+            "dynamic": null,
+            "text": "All enemies have bowed down their heads for"
+          },
+          {
+            "dynamic": null,
+            "text": "Sin and death and the cold, dark grave also."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He is prepared to receive the kingdom"
+          },
+          {
+            "dynamic": null,
+            "text": "For God the Father, creator of all,"
+          },
+          {
+            "dynamic": null,
+            "text": "He Is prepared to receive a great praise"
+          },
+          {
+            "dynamic": null,
+            "text": "That's meet for Captain of our salvation."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "His departure was a thing of sorrow"
+          },
+          {
+            "dynamic": null,
+            "text": "For His chosen disciples who loved Him,"
+          },
+          {
+            "dynamic": null,
+            "text": "Do not despair was the word of comfort"
+          },
+          {
+            "dynamic": null,
+            "text": "“I will go to prepare a place for you.\""
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The clouds received the Lord out of their gaze"
+          },
+          {
+            "dynamic": null,
+            "text": "The firmament hid the Saviour from view,"
+          },
+          {
+            "dynamic": null,
+            "text": "The hosts of heaven burst out in shouts of joy"
+          },
+          {
+            "dynamic": null,
+            "text": "For the return of the Lord of glory."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Do not allow your heart to be troubled,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus our hope shall surely come again;"
+          },
+          {
+            "dynamic": null,
+            "text": "He shall come to take His own people where"
+          },
+          {
+            "dynamic": null,
+            "text": "They shall live and reign with Him forever."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 361,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGOKE RE ORUN",
+    "meter": "10.10.10.10.",
+    "title": "Emi nlo, lati pese aye sile fun yin.",
+    "scripture": "Jn. 14:2.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "E gbo iro orin ayo orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Orin ayo ti isegun Jesu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo ota l’o teri won ba fun,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ese, iku, isa-oku pelu."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "O se tan lati lo gba ijoba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun Baba, Olorun ohun gbogbo;"
+          },
+          {
+            "dynamic": null,
+            "text": "O se tan lati lo gba iyin nla,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o ye Olori-ogun ’gbala wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Ohun ikanu ni lilo Re, fun"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon ayanfe Omo-eyin Re"
+          },
+          {
+            "dynamic": "f",
+            "text": "E ma se konnu l’oro itunu."
+          },
+          {
+            "dynamic": null,
+            "text": "“Emi nlo pese aye yin sile''"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Orun gba LO kuro leyin eyin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awosanma se Olugbala mo;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Awon Ogun-orun ho fun ayo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun bibo Kristi Oluwa ogo."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "E mase ba inu yin je rara"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu, ireti wa, yio tun wa,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Yoo wa mu awon eeyan Re lo"
+          },
+          {
+            "dynamic": null,
+            "text": "Sibiti won o ba gbe titi lae."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

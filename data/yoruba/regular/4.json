@@ -1,0 +1,138 @@
+{
+  "id": 4,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN OWURO",
+  "meter": "L.M",
+  "title": "Ma rin niwaji mi, ki iwo ki o si pe.",
+  "scripture": "Gen. 17:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluwa mi, mo njade lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati se ise oojo mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo nikan l’emi o mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Loro, lero, ati n’ise"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ise t’o yan mi l’anu Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jeki nle se tayo tayo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nr’oju Re n’nu ise mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’emi si le fi ‘fe Re han"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Dabobo mi lowo danwo,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’opa okan mi mo kuro"
+        },
+        {
+          "dynamic": null,
+          "text": "Lowo aniyan aye yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati gbogbo ifekufe."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Iwo t’oju Re r’okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma wa l’ow’otun mi titi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nma sise lo l’ase Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nfise mi gbogbo fun O."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Je ki nreru Re t’o fuye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nma sora nigba gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nma f’oju si nkan t’orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nsi mura d’ojo’ogo."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ohunkohun t’O fi fun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki nle lo fun ogo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki n f’ayo sure ije mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nba O rin titi d’orun"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

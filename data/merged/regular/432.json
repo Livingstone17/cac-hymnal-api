@@ -1,0 +1,261 @@
+{
+  "id": 432,
+  "type": "regular",
+  "english": {
+    "id": 432,
+    "language": "english",
+    "type": "regular",
+    "category": "SALVATION",
+    "meter": null,
+    "title": "Blow ye the trumpet, blow!",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Blow ye the trumpet, blow!"
+          },
+          {
+            "dynamic": null,
+            "text": "The gladly solemn sound"
+          },
+          {
+            "dynamic": null,
+            "text": "Let all the nations know,"
+          },
+          {
+            "dynamic": null,
+            "text": "To earth’s remotest bound:"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Extol the Lamb of God,"
+          },
+          {
+            "dynamic": null,
+            "text": "The sin atoning Lamb;"
+          },
+          {
+            "dynamic": null,
+            "text": "Redemption by His blood"
+          },
+          {
+            "dynamic": null,
+            "text": "Throughout the lands proclaim."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ye who have sold for naught"
+          },
+          {
+            "dynamic": null,
+            "text": "Your heritage above"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall have it back unbought,"
+          },
+          {
+            "dynamic": null,
+            "text": "The gift of Jesus’ love."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus our great High Priest,"
+          },
+          {
+            "dynamic": null,
+            "text": "Hath full atonement made;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ye weary spirits, rest;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ye mournful souls, be glad."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hearts that are weary, come,"
+          },
+          {
+            "dynamic": null,
+            "text": "Rest on the Saviour’s breast;"
+          },
+          {
+            "dynamic": null,
+            "text": "Inconsolable heart, come,"
+          },
+          {
+            "dynamic": null,
+            "text": "Be cheerful and rejoice."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "The year of jubilee is come!"
+        },
+        {
+          "dynamic": null,
+          "text": "The year of jubilee is come!"
+        },
+        {
+          "dynamic": null,
+          "text": "Return, ye ransomed sinners, home."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 432,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "6.6.6.6.8.8.",
+    "title": "O ti ran mi lati kede idasile fun awon igbekun.",
+    "scripture": "Isa. 61:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "E fun ’pe na kikan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ipe ihinrere;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o dun jake jado"
+          },
+          {
+            "dynamic": null,
+            "text": "L’eti gbogbo eda:"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Odun idasile ti de"
+          },
+          {
+            "dynamic": null,
+            "text": "Pada elese, e pada."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesu Alufa wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti s’etu lasepe:"
+          },
+          {
+            "dynamic": null,
+            "text": "Alare, e simi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Asofo, tujuka."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Fun’pe t’od’agutan"
+          },
+          {
+            "dynamic": null,
+            "text": "Tati pa setutu;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Je ki agbaye mo"
+          },
+          {
+            "dynamic": null,
+            "text": "Agbara eje Re"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Eyin eru ese;"
+          },
+          {
+            "dynamic": null,
+            "text": "E so ra yin d’omo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lowo Kristi Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "E gb’ominira yin."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Gbo ’pe ihinrere,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ihin ore-ofe;"
+          },
+          {
+            "dynamic": null,
+            "text": "Agba yin low’aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "E wa ’waju Jesu."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

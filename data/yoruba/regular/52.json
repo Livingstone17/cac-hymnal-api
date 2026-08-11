@@ -1,0 +1,117 @@
+{
+  "id": 52,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "S.M",
+  "title": "Emi o si bere lowo Baba, oun o si fun Yin li Olutunu miran, ki o le ma ba yin gbe titi laelae.",
+  "scripture": "Jn. 14:6",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Emi wa ba wa pe,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ojo isimi yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Laisi Re awa ko le sin,"
+        },
+        {
+          "dynamic": null,
+          "text": "A ko le gb’adura"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Asan li orin wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwasu wa asan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ipejopo wa ko l’ere"
+        },
+        {
+          "dynamic": null,
+          "text": "Afi b’O pelu wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ojise Orun nla,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tani mo je bi Re?"
+        },
+        {
+          "dynamic": null,
+          "text": "Tikalare wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa iranse Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wa ko wa lati be,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ohun t’a ba toro;"
+        },
+        {
+          "dynamic": null,
+          "text": "Si mu ‘bere wa to jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a be l’oruko Re."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Nipa ‘ranlowo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "L’a n’ireti anu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Isin wa ko le sai l’ere"
+        },
+        {
+          "dynamic": null,
+          "text": "B’Iwo ba pelu wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

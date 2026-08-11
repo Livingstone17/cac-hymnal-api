@@ -1,0 +1,244 @@
+{
+  "id": 130,
+  "type": "regular",
+  "english": {
+    "id": 130,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE AND ADORATION",
+    "meter": "6.6.6.6.8.8",
+    "title": "Rejoice, the Lord is King !",
+    "scripture": "Phil. 4:4",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Rejoice, the Lord is King !"
+          },
+          {
+            "dynamic": null,
+            "text": "Your Lord and King adore;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mortals, give thanks, and sing,"
+          },
+          {
+            "dynamic": null,
+            "text": "And triumph evermore :"
+          },
+          {
+            "dynamic": null,
+            "text": "Lift up your heart, lift up your voice;"
+          },
+          {
+            "dynamic": null,
+            "text": "Rejoice; again I say, Rejoice."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus the Saviour reigns,"
+          },
+          {
+            "dynamic": null,
+            "text": "The God of truth and love;"
+          },
+          {
+            "dynamic": null,
+            "text": "When He had purg'd our stains,"
+          },
+          {
+            "dynamic": null,
+            "text": "He took His seat above:"
+          },
+          {
+            "dynamic": null,
+            "text": "Lift up your heart, lift up your voice;"
+          },
+          {
+            "dynamic": null,
+            "text": "Rejoice, again I say, Rejoice."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He sits at God’s right hand,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till all His foes submit"
+          },
+          {
+            "dynamic": null,
+            "text": "And bow to His command,"
+          },
+          {
+            "dynamic": null,
+            "text": "And fall beneath His feet"
+          },
+          {
+            "dynamic": null,
+            "text": "Lift up your hearts, lift up your voice;"
+          },
+          {
+            "dynamic": null,
+            "text": "Rejoice, again I say, Rejoice."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Rejoice in glorious hope;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus the Judge shall come,"
+          },
+          {
+            "dynamic": null,
+            "text": "And take His servants up"
+          },
+          {
+            "dynamic": null,
+            "text": "To their eternal home-"
+          },
+          {
+            "dynamic": null,
+            "text": "We soon shall hear the archangel’s voice;"
+          },
+          {
+            "dynamic": null,
+            "text": "The trump of God shall sound. Rejoice."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 130,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADETI OLUWA",
+    "meter": "6.6.6.6.8.8.",
+    "title": "E ma wa ninu Oluwa nigbagbogbo.",
+    "scripture": "Fili 4:4",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Oluwa ni Oba,"
+          },
+          {
+            "dynamic": null,
+            "text": "E, bo Oluwa yin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni kiku, sope,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y'ayo ’segun titi,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Gb’okan at’ohun yin soke"
+          },
+          {
+            "dynamic": null,
+            "text": "“E yo” mo si tun wi, “E yo’"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Olugbala joba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun otito,"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Gbat’ O we ‘se wa nu"
+          },
+          {
+            "dynamic": null,
+            "text": "O g’oke lo joko"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O mbe l’odo Baba"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi gbogbo ota"
+          },
+          {
+            "dynamic": null,
+            "text": "Yio teri won ba"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa ase Tire"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Yo n’ireti ogo"
+          },
+          {
+            "dynamic": "p",
+            "text": "Onidajo mbo wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati mu ’ranse Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Lo ’le ayeraye."
+          },
+          {
+            "dynamic": null,
+            "text": "A fegbo ’hun angel nla naa"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Ipe y’odun wipe, “E yo ”"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

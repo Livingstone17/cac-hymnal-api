@@ -1,0 +1,238 @@
+{
+  "id": 61,
+  "type": "regular",
+  "english": {
+    "id": 61,
+    "language": "english",
+    "type": "regular",
+    "category": "THE LORD'S DAY & WORSHIP",
+    "meter": "7.7.7.7.",
+    "title": "The light of the day of rest",
+    "scripture": "Job. 3:18",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The light of the day of rest"
+          },
+          {
+            "dynamic": null,
+            "text": "Gently fades off from our sight"
+          },
+          {
+            "dynamic": null,
+            "text": "Just like the evening sunset"
+          },
+          {
+            "dynamic": null,
+            "text": "Of the Christian’s pilgrimage."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Daylight dies; and the earth is"
+          },
+          {
+            "dynamic": null,
+            "text": "Wrapped in blanket of the night"
+          },
+          {
+            "dynamic": null,
+            "text": "Peace serene is felt around"
+          },
+          {
+            "dynamic": null,
+            "text": "At the close of day of rest."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Perfect peace now fills the earth"
+          },
+          {
+            "dynamic": null,
+            "text": "Sent by God from heav’n above"
+          },
+          {
+            "dynamic": null,
+            "text": "Like the praise that fills the heart"
+          },
+          {
+            "dynamic": null,
+            "text": "That from sin has been set free."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Still the Spirit lingers near"
+          },
+          {
+            "dynamic": null,
+            "text": "The hungry and thirsty soul"
+          },
+          {
+            "dynamic": null,
+            "text": "Who lift their hearts to the throne"
+          },
+          {
+            "dynamic": null,
+            "text": "To seek earnestly His grace"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus Lord, grant that our rest"
+          },
+          {
+            "dynamic": null,
+            "text": "May be filled with joy in Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Till our hearts shall take its rest"
+          },
+          {
+            "dynamic": null,
+            "text": "In th’ eternal heav’n of rest"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 61,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "7.7.7.7.",
+    "title": "Nibe ni awon igbekun simi po, nwon ko si gbohun amunisin mo.",
+    "scripture": "Jobu 3:18",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Imole, Ojo ‘simi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je l’o ku mo wa l’oju"
+          },
+          {
+            "dynamic": null,
+            "text": "B’igbat’orun iba wo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ajo onigbagbo"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "B’imole ti nrekoja"
+          },
+          {
+            "dynamic": null,
+            "text": "Oru t’aso bo aye;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo nkan dake roro,"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ipari ojo ‘simi"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Alafia kun’aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti Olorun mimo ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Apere t’inu okan"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti o bo lowo ese"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Sibe Emi duro ti"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon t’o nsin l’asale,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o gbe okan won s’oke,"
+          },
+          {
+            "dynamic": null,
+            "text": "To nsare si ebun na"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Jesu je k’isimi wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ti ayo ninu Re,"
+          },
+          {
+            "dynamic": "Pp",
+            "text": "Tit’okan wa y’o simi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibi ‘simi ailopin"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "id": 965,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN NIPA AWON ENIA OLORUN",
+  "meter": "D.S.M.",
+  "title": "Beli awa o si wa lae lodo Oluwa",
+  "scripture": "I Tes. 4:17",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "“Lae lodo Oluwa,”"
+        },
+        {
+          "dynamic": null,
+          "text": "Amin, beni kori,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Iye wa ninu oro na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Aiku ni titi lae"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Nihin ninu ara"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo s’ako jina s’l"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Sibe alale ni mo nfi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo kan sunmo ’le."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ile Baba l’oke"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile okan mi ni:"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi nfi oju igbagbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo ’bode wura re!"
+        },
+        {
+          "dynamic": "p",
+          "text": "Okan mi nfa pupo"
+        },
+        {
+          "dynamic": null,
+          "text": "S’ile na ti mo fe"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ile didan, t’awon mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jerusalemu t’orun."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "Awosanma dide,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo ero mi pin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi adaba Noa, mo nfo"
+        },
+        {
+          "dynamic": null,
+          "text": "Larin iji lile"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Sugbon sanma kuro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iji si rekoja"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo ati alafia"
+        },
+        {
+          "dynamic": null,
+          "text": "Si gba okan mi kan."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "L'oro ati l’ale,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’osan ati l’oru"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ngbo orin orun bori"
+        },
+        {
+          "dynamic": null,
+          "text": "Rudurudu aye;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Oro ajinde ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Hiho isegun ni;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lekan si, lae l’od’Oluwa,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Amin, beni k’o ri."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

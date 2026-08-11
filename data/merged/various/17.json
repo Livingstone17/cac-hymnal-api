@@ -1,0 +1,196 @@
+{
+  "id": 17,
+  "type": "various",
+  "english": {
+    "id": 17,
+    "language": "english",
+    "type": "various",
+    "category": "VARIOUS",
+    "meter": null,
+    "title": "Blessed assurance Jesus is mine!",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Blessed assurance Jesus is mine!"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, what a foretaste of glory divine!"
+          },
+          {
+            "dynamic": null,
+            "text": "Heir of salvation, purchase of God;"
+          },
+          {
+            "dynamic": null,
+            "text": "Born of His Spirit, washed in His blood."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Perfect submission, perfect delight,"
+          },
+          {
+            "dynamic": null,
+            "text": "Vision of rapture now burst on my sight;"
+          },
+          {
+            "dynamic": null,
+            "text": "Angel descending, bring from above"
+          },
+          {
+            "dynamic": null,
+            "text": "Echoes of mercy, whispers of love"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Perfect submission, all is at rest,"
+          },
+          {
+            "dynamic": null,
+            "text": "I in my Saviour am happy and blest"
+          },
+          {
+            "dynamic": null,
+            "text": "Watching and waiting, looking above"
+          },
+          {
+            "dynamic": null,
+            "text": "Fill'd with His goodness, lost in His love."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "This is my story, this is my song"
+        },
+        {
+          "dynamic": null,
+          "text": "Praising my Saviour all the day long"
+        },
+        {
+          "dynamic": null,
+          "text": "This is my story, this is my song"
+        },
+        {
+          "dynamic": null,
+          "text": "Praising my Saviour all the day long."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 17,
+    "language": "yoruba",
+    "type": "various",
+    "category": "ORIN ÌYÌN",
+    "meter": null,
+    "title": "Ó dámi lójú, mo ní Jésù",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ó dámi lójú, mo ní Jésù"
+          },
+          {
+            "dynamic": null,
+            "text": "Ìtọ́wò adùn ọ̀run l'èyí jẹ́"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo di àjogún ìgbàlà ńlá"
+          },
+          {
+            "dynamic": null,
+            "text": "Ẹ̀jẹ̀ rẹ̀ wẹ̀ mí, a tún mi bí."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Un ó tẹríba fún tayọ̀tayọ̀"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo lè rí ìran ògo bíbọ̀ Rẹ"
+          },
+          {
+            "dynamic": null,
+            "text": "Áńgẹ́lì nmú ìhìn dídùn wá"
+          },
+          {
+            "dynamic": null,
+            "text": "Tí ìfẹ́ àt'àánú Rẹ sí mi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Un ó tẹríba fún, un ó simi lé"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo di ti Jésù mo d'ẹni 'bùkún."
+          },
+          {
+            "dynamic": null,
+            "text": "Un ó máa ṣọ́ra, un ó sì gbàdúrà"
+          },
+          {
+            "dynamic": null,
+            "text": "Kí oore Rẹ má fi mí sílẹ̀."
+          },
+          {
+            "dynamic": null,
+            "text": "Àmín."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Un ó sọ ìtàn náà, un ó kọrin náà"
+        },
+        {
+          "dynamic": null,
+          "text": "Un ó yin Olùgbàlà mi títí"
+        },
+        {
+          "dynamic": null,
+          "text": "Un ó sọ ìtàn náà, un ó kọrin náà"
+        },
+        {
+          "dynamic": null,
+          "text": "Un ó yin Olùgbàlà mi títí."
+        }
+      ]
+    }
+  }
+}

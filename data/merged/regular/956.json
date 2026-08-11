@@ -1,0 +1,192 @@
+{
+  "id": 956,
+  "type": "regular",
+  "english": {
+    "id": 956,
+    "language": "english",
+    "type": "regular",
+    "category": "HEAVEN",
+    "meter": "15.15.15.15.&Ref.",
+    "title": "There’s land of peace and plenty",
+    "scripture": "Rev. 21:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There’s land of peace and plenty, and its gates are open wide,"
+          },
+          {
+            "dynamic": null,
+            "text": "And the pure in heart and holy, in its shelter may abide;"
+          },
+          {
+            "dynamic": null,
+            "text": "It is not thro’ gates of glory that a soul must enter in;"
+          },
+          {
+            "dynamic": null,
+            "text": "But all who would find enhance there must leave the ways of sin."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There is bread of heaven growing, in its fair and fertile fields,"
+          },
+          {
+            "dynamic": null,
+            "text": "And the wine of love its vineyard to the thirsting mortal yields;"
+          },
+          {
+            "dynamic": null,
+            "text": "There are mountain heights of glory that await the travelers"
+          },
+          {
+            "dynamic": null,
+            "text": "And blest retreats where empty souls draw nearer unto God."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Who would stay without its borders, in the desert dark and drear,"
+          },
+          {
+            "dynamic": null,
+            "text": "When the luscious grapes of Eschol are so very, very near?"
+          },
+          {
+            "dynamic": null,
+            "text": "Enter in then with rejoicing, for the Lord is on your side,"
+          },
+          {
+            "dynamic": null,
+            "text": "And in His glorious presence ever more you shall abide."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Come over, come over, to the land of com and Wine,"
+        },
+        {
+          "dynamic": null,
+          "text": "There is nothing can compare with the many holy pleasures there,"
+        },
+        {
+          "dynamic": null,
+          "text": "Come, over, come over, leave the desert plain below,"
+        },
+        {
+          "dynamic": null,
+          "text": "And come away, away come over."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 956,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN NIPA AWON ENIA OLORUN",
+    "meter": "15.15.15.14 & Ref",
+    "title": "Osi fi ilu nla ni han mi Jerusalemu mimo",
+    "scripture": "Ifi. 21:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ile alafia kan wa, ti ‘lekun re si s’ile,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni ti okan re funfun, ti o si mo, y‘o gbe ‘be;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ise enu ona ogo nikan l’a ni ba wo le"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Sugbon eni ti y’o WO ’be yo k’ese sile na"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Irugbin orun nhu nibe, ni ’le re ti o l’ora,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "O si nhu igi ajara ti o ntu okan lara;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oke giga, didan wa n’be t’o je ibi itura,"
+          },
+          {
+            "dynamic": null,
+            "text": "Abo t’o daju ni o je f’okan sunmo O"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Tani ko fe lo s’ile na t’o fe joko s’asale"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbati eso ile na pon, ti ’be si wa nitosi?"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Nje fi ayo WO ile, n’tori Oluwa mbe fun O"
+          },
+          {
+            "dynamic": null,
+            "text": "Niwaju ’te ogo Re, ni ’WO O ma gbe titi."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "Wa nihin, wa nihin si’ le eletu loju."
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’ohun t’ale fi we adun mimo ti O wa nibe"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Wa nihin, wa nihin, fi asale yi sile;"
+        },
+        {
+          "dynamic": null,
+          "text": "Si jade wa, jade wa."
+        }
+      ]
+    }
+  }
+}

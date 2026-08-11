@@ -1,0 +1,96 @@
+{
+  "id": 907,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE SI ISE IRANSE",
+  "meter": "10.10.10.10.",
+  "title": "E wa enyin tikara nyin si apakan, ki enyin ki o si simi die,",
+  "scripture": "Mat. 6:31",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ewa sapakan, k’e simi die,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo mo are ati wahala yin;"
+        },
+        {
+          "dynamic": null,
+          "text": "E nu ogun oju yin nu kuro,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "K’e si gb’agbara n’nu agbara Mi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "E takete s’ohun adun aye."
+        },
+        {
+          "dynamic": null,
+          "text": "E wa fun idapo t’aye ko"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Enikan wa l’odo Mi on Baba,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’odo Mi on Baba, egbe yin kun."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "E wa so gbogb’ohun t’e se fun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "So t’isegun ati t’isubu yin;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Mo mo b’ise emi ti soro to,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ade t’o dara t’on t’omijeni."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "E wa simi; ajo na jin pupo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Are o mu yin, e o ku lona;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Onje iye wa nihin, ewaje"
+        },
+        {
+          "dynamic": null,
+          "text": "Nihin l’omi iye wa, e wa mu."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

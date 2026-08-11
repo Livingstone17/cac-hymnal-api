@@ -1,0 +1,75 @@
+{
+  "id": 340,
+  "language": "english",
+  "type": "regular",
+  "category": "THE RESURRECTION",
+  "meter": "S.M.",
+  "title": "The promise is fulfill’d",
+  "scripture": "Rom. 4:25",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "The promise is fulfill’d"
+        },
+        {
+          "dynamic": null,
+          "text": "Salvation work is done"
+        },
+        {
+          "dynamic": null,
+          "text": "Mercy and truth are united"
+        },
+        {
+          "dynamic": null,
+          "text": "The Son of God arose."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oh my soul, praise the Lord"
+        },
+        {
+          "dynamic": null,
+          "text": "Who all our sins doth bear"
+        },
+        {
+          "dynamic": null,
+          "text": "He died for the sins of the world"
+        },
+        {
+          "dynamic": null,
+          "text": "He came to die no more."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "His death purchased our rest"
+        },
+        {
+          "dynamic": null,
+          "text": "And for thee He arose"
+        },
+        {
+          "dynamic": null,
+          "text": "Believe and be fully pardon’d"
+        },
+        {
+          "dynamic": null,
+          "text": "Who was mark’d with the blood."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

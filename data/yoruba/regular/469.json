@@ -1,0 +1,117 @@
+{
+  "id": 469,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "C.M.",
+  "title": "Ifihan Oro Re fun ni ni imole; o si fi oye fun awon ope.",
+  "scripture": "OD 119:130",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Emi nmi s’ori oro na,"
+        },
+        {
+          "dynamic": null,
+          "text": "O nf’oto Re han wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ilana oun ileri Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ntan imole mimo"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ogo kan yi iwe na ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "O mole bi orun:"
+        },
+        {
+          "dynamic": null,
+          "text": "Imole ti ko nipekun"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o nikan fi fun ‘ni"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Eni t’o f’oro yi fun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "O mbe sibesibe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oto Re yo s’oril’-ede,"
+        },
+        {
+          "dynamic": null,
+          "text": "O yo, ki o wo mo"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Jek’a f’ope aiti fun O"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun iru mole yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O mu ki imole orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Tan s’okunkun aye"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Okan mi nyo lati to ‘pa"
+        },
+        {
+          "dynamic": null,
+          "text": "Es’ eni ti mo fe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi un o fi ri ogo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "L’aye didan loke."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

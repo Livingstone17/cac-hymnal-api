@@ -1,0 +1,193 @@
+{
+  "id": 217,
+  "type": "regular",
+  "english": {
+    "id": 217,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "7.10.7.7. & Ref.",
+    "title": "Who can find salvation free?",
+    "scripture": "Revelation 22:17",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Who can find salvation free?"
+          },
+          {
+            "dynamic": null,
+            "text": "Whosoever will, whosoever will;"
+          },
+          {
+            "dynamic": null,
+            "text": "Who can live eternally?"
+          },
+          {
+            "dynamic": null,
+            "text": "Whosoever will may come."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "So the Lord hath loved us all,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whosoever will, whosoever will;"
+          },
+          {
+            "dynamic": null,
+            "text": "So that if we heed His call,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whosoever will may come."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ever He is calling still,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whosoever will, whosoever will;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ever this, His holy will,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whosoever will may come."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Whosoever will may come,"
+        },
+        {
+          "dynamic": null,
+          "text": "Whosoever will may come;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ev’ry one may have salvation free,"
+        },
+        {
+          "dynamic": null,
+          "text": "Whosoever will may come."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 217,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "7.10.7.7.& Ref.",
+    "title": "Nitori ailabawon li ebun ati ipe Olorun.",
+    "scripture": "Rom. 11:29",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’Gbala-ofe s’owon bi,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’enit’o ba fe, f’eni t’o ba fe?"
+          },
+          {
+            "dynamic": null,
+            "text": "Tal’ o nfe ayeraye?"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni t’o ba fe le wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Olorun fe gbogbo wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni t’o ba fe, eni t’o ba fe"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi a ba gba ipe Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Enit’obafele wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Sibesibe O npe wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni t’o ba fe, eni t’o ba fe"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife mimo Re npe wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni t’o ba fe le wa."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Enit’obafe lewa (’do Jesu)"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’o ba fe le wa (’do Jesu)"
+        },
+        {
+          "dynamic": "f",
+          "text": "’Gbala-ofe wa f’enikeni"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’o ba fe le wa (le wa.)"
+        }
+      ]
+    }
+  }
+}

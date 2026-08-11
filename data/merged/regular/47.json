@@ -1,0 +1,196 @@
+{
+  "id": 47,
+  "type": "regular",
+  "english": {
+    "id": 47,
+    "language": "english",
+    "type": "regular",
+    "category": "THE LORD'S DAY & WORSHIP",
+    "meter": "L.M.",
+    "title": "Six days of work and toil are past",
+    "scripture": "Exd. 20:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Six days of work and toil are past"
+          },
+          {
+            "dynamic": null,
+            "text": "This one begun, is meant for rest"
+          },
+          {
+            "dynamic": null,
+            "text": "Come thou heart, and take thine rest"
+          },
+          {
+            "dynamic": null,
+            "text": "Rejoice thou in the day God bless’d"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Lord, we rejoice at Thy work"
+          },
+          {
+            "dynamic": null,
+            "text": "In various hues, both new and ok"
+          },
+          {
+            "dynamic": null,
+            "text": "We praise Thee, Lord, for mercy g"
+          },
+          {
+            "dynamic": null,
+            "text": "In earnest hope of that to come."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let all our thoughts and praises rise"
+          },
+          {
+            "dynamic": null,
+            "text": "Like sweet incense unto Thy throne"
+          },
+          {
+            "dynamic": null,
+            "text": "That it may bring down joy untold"
+          },
+          {
+            "dynamic": null,
+            "text": "Known only to those made holy."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "This heav’ly peace of heart is giv’n"
+          },
+          {
+            "dynamic": null,
+            "text": "As witness of a glorious rest,"
+          },
+          {
+            "dynamic": null,
+            "text": "To the ones who have been made pure"
+          },
+          {
+            "dynamic": null,
+            "text": "The end of afflictions and cares."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 47,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "L.M",
+    "title": "Oluwa busi Ojo meje, o si ya si mimo.",
+    "scripture": "Eks. 20:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ojo mefa t’ise koja"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan t’isimi si bere,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa okan mi si ‘simi re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yo s’ojo t’Olorun busi"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Olorun, a yo si ‘se Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’oniruru t’ogbo t’o otun;"
+          },
+          {
+            "dynamic": null,
+            "text": "A fi ‘yin ro anu t’o lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "A ni ‘reti s’eyi ti mbo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ki ‘ronu at’ope wa nde,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi ebo turari s’orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o le fa inu didun wa"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o je teni t’o mo nikan"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ibale aya orun yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’eri isimi t’o logo;"
+          },
+          {
+            "dynamic": null,
+            "text": "To wa fun eniyan mimo,"
+          },
+          {
+            "dynamic": "P",
+            "text": "Opin aniyan at’aisan."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

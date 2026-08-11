@@ -1,0 +1,112 @@
+{
+  "id": 130,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADETI OLUWA",
+  "meter": "6.6.6.6.8.8.",
+  "title": "E ma wa ninu Oluwa nigbagbogbo.",
+  "scripture": "Fili 4:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Oluwa ni Oba,"
+        },
+        {
+          "dynamic": null,
+          "text": "E, bo Oluwa yin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni kiku, sope,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y'ayo ’segun titi,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Gb’okan at’ohun yin soke"
+        },
+        {
+          "dynamic": null,
+          "text": "“E yo” mo si tun wi, “E yo’"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Olugbala joba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun otito,"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Gbat’ O we ‘se wa nu"
+        },
+        {
+          "dynamic": null,
+          "text": "O g’oke lo joko"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O mbe l’odo Baba"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi gbogbo ota"
+        },
+        {
+          "dynamic": null,
+          "text": "Yio teri won ba"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa ase Tire"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Yo n’ireti ogo"
+        },
+        {
+          "dynamic": "p",
+          "text": "Onidajo mbo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati mu ’ranse Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Lo ’le ayeraye."
+        },
+        {
+          "dynamic": null,
+          "text": "A fegbo ’hun angel nla naa"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Ipe y’odun wipe, “E yo ”"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

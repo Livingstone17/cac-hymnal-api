@@ -1,0 +1,123 @@
+{
+  "id": 568,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "H.7.8.7.D.",
+  "title": "Oro mi li enyin ise.",
+  "scripture": "Jn. 15:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ore wo l'a ni bi Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti o ru ’banuje wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Anfani wo l’o po bayi"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati ma gbadura si?"
+        },
+        {
+          "dynamic": null,
+          "text": "Alafia pupo l’a nsonu"
+        },
+        {
+          "dynamic": null,
+          "text": "A si ti je’rora po,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "N’tori a ko nfi gbogbo kan"
+        },
+        {
+          "dynamic": null,
+          "text": "S’adura niwaju Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Idanwo ha wa fun wa bi?"
+        },
+        {
+          "dynamic": null,
+          "text": "A ha ni wahala bi?"
+        },
+        {
+          "dynamic": null,
+          "text": "A ko gbodo so reti nu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa gbadura s’Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’oloto ore bi Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti o le ba wa daro"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Jesu ti mo ailera wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa gbadura s’Oluwa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Eru ha nwo wa l’orun bi?"
+        },
+        {
+          "dynamic": null,
+          "text": "Aniyan ha po fun wa?"
+        },
+        {
+          "dynamic": null,
+          "text": "Olugbala je abo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa gbadura s’Oluwa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon ore ha sa O ti,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa gbadura s’Oluwa,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Y’o gbe o s’oke l’apa Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "IWO y’o si ni ’tunu."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

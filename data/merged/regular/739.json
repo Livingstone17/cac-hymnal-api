@@ -1,0 +1,328 @@
+{
+  "id": 739,
+  "type": "regular",
+  "english": {
+    "id": 739,
+    "language": "english",
+    "type": "regular",
+    "category": "CONSECRATION AND SERVICE",
+    "meter": "L.M. 6l.",
+    "title": "Come, labour on!",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, labour on!"
+          },
+          {
+            "dynamic": null,
+            "text": "Who dares stand idle on the harvest Plain,"
+          },
+          {
+            "dynamic": null,
+            "text": "While all around us waves the golden grain?"
+          },
+          {
+            "dynamic": null,
+            "text": "And to each servant does the Master say"
+          },
+          {
+            "dynamic": null,
+            "text": "“Go work today.”"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come labour on!"
+          },
+          {
+            "dynamic": null,
+            "text": "Claim the high calling Angel cannot share,"
+          },
+          {
+            "dynamic": null,
+            "text": "To young and old the Gospel-gladness bear;"
+          },
+          {
+            "dynamic": null,
+            "text": "Redeem the time: its hours too swiftly fly,"
+          },
+          {
+            "dynamic": null,
+            "text": "The night draws nigh"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come labour on!"
+          },
+          {
+            "dynamic": null,
+            "text": "The enemy is watching night and day,"
+          },
+          {
+            "dynamic": null,
+            "text": "To sow the tares, to snatch the seed away;"
+          },
+          {
+            "dynamic": null,
+            "text": "While we in sleep our duty have forgot,"
+          },
+          {
+            "dynamic": null,
+            "text": "He slumbered not."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come labour on!"
+          },
+          {
+            "dynamic": null,
+            "text": "Away with gloomy doubts and faithless fear!"
+          },
+          {
+            "dynamic": null,
+            "text": "No arm so weak but may do service here,"
+          },
+          {
+            "dynamic": null,
+            "text": "By feeblest agents may our God fulfil"
+          },
+          {
+            "dynamic": null,
+            "text": "His righteous will."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come labour on!"
+          },
+          {
+            "dynamic": null,
+            "text": "No time for rest, till glows the western sky,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till the long shadows o’er our pathway lie,"
+          },
+          {
+            "dynamic": null,
+            "text": "And a glad sound comes with the setting sun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Servants, well done."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, labour on!"
+          },
+          {
+            "dynamic": null,
+            "text": "The toil is pleasant, the reward is sure,"
+          },
+          {
+            "dynamic": null,
+            "text": "Blessed are those who to the end endure;"
+          },
+          {
+            "dynamic": null,
+            "text": "How full their joy, how deep their rest shall be,"
+          },
+          {
+            "dynamic": null,
+            "text": "O Lord, with thee!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 739,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "4.10.10.10.4.",
+    "title": "LO sise loni ninu ogba ajara mi.",
+    "scripture": "Mat. 21:28",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Wa, ma sise,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Tani gbodo s’ole ninu oko"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbati gbogbo eniyan nkore jo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Kaluku ni Baba pe fun ise;"
+          },
+          {
+            "dynamic": null,
+            "text": "“Sise loni.”"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Wa, ma sise,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba ’pe giga ti angeli ko ni"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu ’hinrere to t’agba t’ewe lo,"
+          },
+          {
+            "dynamic": "di",
+            "text": "Ra ’gba pada, wawa l’akoko nlo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ile su tan."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Wa, ma sise,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oko po, alagbase ko si to,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Aye titun po fun wa lati kun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun ona jinjin, at’itosi"
+          },
+          {
+            "dynamic": null,
+            "text": "Nkigbe pe; “ Wa”"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Wa, ma sise"
+          },
+          {
+            "dynamic": null,
+            "text": "Le ’yemeji on aigbagbo jina,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o s’alailera ti ko le se nkan,"
+          },
+          {
+            "dynamic": "di",
+            "text": "Ailera f’Olorun a ma lo ju '"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun’se nla Re"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Wa, ma sise,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Simi ko si nigbat’ ise osan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi orun yio fi WO l’ale,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ti awa o si gbo ohun ni pe:"
+          },
+          {
+            "dynamic": null,
+            "text": "“O seun, omo”"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Wa, ma sise,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lala na dun ere re si daju,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "’Bukun f’awon t’o fori ti d’opin"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayo won, ’simi won y’o ti po to!"
+          },
+          {
+            "dynamic": "p",
+            "text": "“Lo d’ Oluwa”."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

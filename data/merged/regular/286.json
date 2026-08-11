@@ -1,0 +1,250 @@
+{
+  "id": 286,
+  "type": "regular",
+  "english": {
+    "id": 286,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "7.6.7.6.D.",
+    "title": "Jesus, Thou art standing",
+    "scripture": "Revelation 3:20",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, Thou art standing"
+          },
+          {
+            "dynamic": null,
+            "text": "Outside the fast-closed door,"
+          },
+          {
+            "dynamic": null,
+            "text": "In lowly patience waiting"
+          },
+          {
+            "dynamic": null,
+            "text": "To pass the threshold o’er."
+          },
+          {
+            "dynamic": null,
+            "text": "Shame on us, Christian brothers,"
+          },
+          {
+            "dynamic": null,
+            "text": "His name and sign who bear,"
+          },
+          {
+            "dynamic": null,
+            "text": "O shame, thrice shame upon us,"
+          },
+          {
+            "dynamic": null,
+            "text": "To keep Him standing there!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Jesus, Thou art knocking;"
+          },
+          {
+            "dynamic": null,
+            "text": "And lo! that hand is scarred,"
+          },
+          {
+            "dynamic": null,
+            "text": "And thorns Thy brow encircle,"
+          },
+          {
+            "dynamic": null,
+            "text": "And tears Thy face have marred."
+          },
+          {
+            "dynamic": null,
+            "text": "O love that passeth knowledge,"
+          },
+          {
+            "dynamic": null,
+            "text": "So patiently to wait!"
+          },
+          {
+            "dynamic": null,
+            "text": "O sin that hath no equal,"
+          },
+          {
+            "dynamic": null,
+            "text": "So fast to bar the gate!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Jesus, Thou art pleading"
+          },
+          {
+            "dynamic": null,
+            "text": "in accents meek and low,"
+          },
+          {
+            "dynamic": null,
+            "text": "\"I died for you, My children,"
+          },
+          {
+            "dynamic": null,
+            "text": "And will ye treat Me so?\""
+          },
+          {
+            "dynamic": null,
+            "text": "O Lord, with shame and sorrow"
+          },
+          {
+            "dynamic": null,
+            "text": "We open now the door;"
+          },
+          {
+            "dynamic": null,
+            "text": "Dear Saviour, enter, enter,"
+          },
+          {
+            "dynamic": null,
+            "text": "And leave us nevermore."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 286,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE SI ESE",
+    "meter": "7.7.6.6s",
+    "title": "Wo o! emi duro ti ilekun emi si nkankun",
+    "scripture": "Ifi. 3:20",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "A! Jesu, iwo nduro."
+          },
+          {
+            "dynamic": null,
+            "text": "Lode, leyin ’lekun,"
+          },
+          {
+            "dynamic": null,
+            "text": "lwo fi suru duro"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati koja sile:"
+          },
+          {
+            "dynamic": "cr",
+            "text": "’Tiju ni fun wa, Kristian,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa ti nj’oko Re!"
+          },
+          {
+            "dynamic": null,
+            "text": "Itiju gidigidi,"
+          },
+          {
+            "dynamic": "p",
+            "text": "B’aba jo Re sode."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "A! Jesu, lwo nkankun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Owo na si l’apa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Egun yi ori Re ka,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ekun b’oju Reje:"
+          },
+          {
+            "dynamic": "cr",
+            "text": "A! ife ’yanu l’eyi,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o nfi suru duro!"
+          },
+          {
+            "dynamic": "di",
+            "text": "A! ese ti ko l’egbe,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o ha lekun pinpin!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "A! Jesu, Iwo mbebe"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ohun pelepele,"
+          },
+          {
+            "dynamic": "pp",
+            "text": "“Mo ku f’eyin omo mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Bayi l’e se mi si?”"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Oluwa, a silekun"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ikanu on ’tiju!"
+          },
+          {
+            "dynamic": null,
+            "text": "Olugbala, wa wole"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma fi wa sile lo"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "id": 721,
+  "language": "english",
+  "type": "regular",
+  "category": "CHRISTIAN WARFARE",
+  "meter": "11.11.11.11 &Ref.",
+  "title": "Onward! Christian soldiers",
+  "scripture": "Exd. 14:15",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Onward! Christian soldiers,"
+        },
+        {
+          "dynamic": null,
+          "text": "Marching as to war,"
+        },
+        {
+          "dynamic": null,
+          "text": "With the cross of Jesus"
+        },
+        {
+          "dynamic": null,
+          "text": "Going on before,"
+        },
+        {
+          "dynamic": null,
+          "text": "Christ, the Royal Master."
+        },
+        {
+          "dynamic": null,
+          "text": "Leads against the foe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Forward into battle,"
+        },
+        {
+          "dynamic": null,
+          "text": "See! his banners go:"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "At the sign of triumph"
+        },
+        {
+          "dynamic": null,
+          "text": "Satan’s legions flee;"
+        },
+        {
+          "dynamic": null,
+          "text": "On then, Christian soldiers,"
+        },
+        {
+          "dynamic": null,
+          "text": "On to victory!"
+        },
+        {
+          "dynamic": null,
+          "text": "Hell's foundations quiver"
+        },
+        {
+          "dynamic": null,
+          "text": "At the shout of praise;"
+        },
+        {
+          "dynamic": null,
+          "text": "Brothers, lift your voices,"
+        },
+        {
+          "dynamic": null,
+          "text": "Loud your anthems raise."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Like a mighty army"
+        },
+        {
+          "dynamic": null,
+          "text": "Moves the Church of God;"
+        },
+        {
+          "dynamic": null,
+          "text": "Brothers, we are treading"
+        },
+        {
+          "dynamic": null,
+          "text": "Where the saints have trod."
+        },
+        {
+          "dynamic": "mf",
+          "text": "We are not divided,"
+        },
+        {
+          "dynamic": null,
+          "text": "All one body we,"
+        },
+        {
+          "dynamic": null,
+          "text": "One in hope, in doctrine,"
+        },
+        {
+          "dynamic": null,
+          "text": "One in charity,"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Crowns and thrones may perish,"
+        },
+        {
+          "dynamic": null,
+          "text": "Kingdoms rise and wane,"
+        },
+        {
+          "dynamic": null,
+          "text": "But the Church of Jesus"
+        },
+        {
+          "dynamic": null,
+          "text": "Constant will remain;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gates of hell can never"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Gainst that Church prevail;"
+        },
+        {
+          "dynamic": null,
+          "text": "We have Christ’s own promise,"
+        },
+        {
+          "dynamic": null,
+          "text": "And that cannot fail."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Onward, then, ye people!"
+        },
+        {
+          "dynamic": null,
+          "text": "Join our happy throng;"
+        },
+        {
+          "dynamic": null,
+          "text": "Blend with ours your voices"
+        },
+        {
+          "dynamic": null,
+          "text": "In the triumph song:"
+        },
+        {
+          "dynamic": null,
+          "text": "Glory, laud, and honour"
+        },
+        {
+          "dynamic": null,
+          "text": "Unto Christ the King"
+        },
+        {
+          "dynamic": null,
+          "text": "This, through countless ages,"
+        },
+        {
+          "dynamic": null,
+          "text": "Men and angels sing:"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "Onward! Christian soldiers,"
+      },
+      {
+        "dynamic": null,
+        "text": "Marching as to war,"
+      },
+      {
+        "dynamic": null,
+        "text": "With the cross of Jesus"
+      },
+      {
+        "dynamic": null,
+        "text": "Going on before."
+      }
+    ]
+  }
+}

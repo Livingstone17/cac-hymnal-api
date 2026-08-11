@@ -1,0 +1,138 @@
+{
+  "id": 945,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IKU, ISINKU ATI IRETI AJINDE",
+  "meter": "C.M.",
+  "title": "Ni kutukutu o li aWO lara, o si dagba soke, li asale, a kee lule, O si ro.",
+  "scripture": "OD. 90:6",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Itana t’o bo’gbe l’aso,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o tutu yoyo be;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Gba doje ba kan, a si ku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Asubu, asiro"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Apere yi ye f’ara wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’or’ Olorun ti wi;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’omode at’agbalagba"
+        },
+        {
+          "dynamic": "p",
+          "text": "Mo, ’ra won l’eweko."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "A! ma gbekele emi re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma pe ’gba re ntire;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Yika l’a nri doje iku,"
+        },
+        {
+          "dynamic": null,
+          "text": "O mbe ’gberun lule."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Eyin t’a dasi di oni,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Laipe, emi y’o pin,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Mura k’e si gbon l’akoko,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’iko iku to de."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Koriko, b’oku ki jimo;"
+        },
+        {
+          "dynamic": null,
+          "text": "E ku lati tun ye;"
+        },
+        {
+          "dynamic": "p",
+          "text": "A! b’iku lo je ’lekun nko"
+        },
+        {
+          "dynamic": null,
+          "text": "S’irora ailopin!"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Oluwa, je k’a jipe Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a kuro n’nu ese;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbat’ a lule bi koriko,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’okan wa yo si O."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,128 @@
+{
+  "id": 706,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "8.8.8.D.",
+  "title": "Oluwa, ko mi ni ilana Re.",
+  "scripture": "OD. 119:64",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu, ailopin ife Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko si b’a ti le royin re,"
+        },
+        {
+          "dynamic": null,
+          "text": "S’okan ope mi ni Tire,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’O si nikan joba nibe!"
+        },
+        {
+          "dynamic": null,
+          "text": "Tire ni mi patapata"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma mu ’fe mi gbona titi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mase je ki ohunkohun"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba mi l’okan ju ’fe Re lo:"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ife Re gbe gbogb’ okan mi!"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o j’ayo; ’sura, ade mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu ’fekufe jinna si mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ero, ise mi je t’ife"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Itansan ’fe, fun mi l’ayo!"
+        },
+        {
+          "dynamic": null,
+          "text": "Irora sa niwaju Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Aniyan, ’banuje y’o lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibi ’tansan ’wosan Re de;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu, jowo ma je ki nfe"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun-kohun kan leyin Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Je ki nma lepa ife yi"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ere giga, lai s’are;"
+        },
+        {
+          "dynamic": null,
+          "text": "So ina mimo yi d’otun"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu emi mi lojojumo;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ajo mi l’osan l’oru je"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati so ‘sura owo na."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

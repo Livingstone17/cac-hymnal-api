@@ -1,0 +1,190 @@
+{
+  "id": 89,
+  "type": "regular",
+  "english": {
+    "id": 89,
+    "language": "english",
+    "type": "regular",
+    "category": "HARVEST AND THANKSGIVING",
+    "meter": "6.7.6.7.6.6.6.6.",
+    "title": "Now thank we all our God",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Now thank we all our God, with heart and hands and voices,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who wondrous things has done, in Whom this world rejoices;"
+          },
+          {
+            "dynamic": null,
+            "text": "Who from our mothers’ arms has blessed us on our way"
+          },
+          {
+            "dynamic": null,
+            "text": "With countless gifts of love, and still is ours today."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O may this bounteous God through all our life be near us,"
+          },
+          {
+            "dynamic": null,
+            "text": "With ever joyful hearts and blessed peace to cheer us;"
+          },
+          {
+            "dynamic": null,
+            "text": "And keep us in His grace, and guide us when perplexed;"
+          },
+          {
+            "dynamic": null,
+            "text": "And free us from all ills, in this world and the next!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All praise and thanks to God the Father now be given;"
+          },
+          {
+            "dynamic": null,
+            "text": "The Son and Holy Ghost, Supreme in highest heaven,"
+          },
+          {
+            "dynamic": null,
+            "text": "The one eternal God, whom earth and Heaven adore;"
+          },
+          {
+            "dynamic": null,
+            "text": "For thus it was, is now, and shall be evermore."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 89,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "6.7.6.7.6.6.6.6.",
+    "title": "Olorun yi, Olorun wa ni lae ati laelae.",
+    "scripture": "OD. 48:14.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "A f’ope f’Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’okan ati l’ohun wa."
+          },
+          {
+            "dynamic": null,
+            "text": "Eni s’ohun ’yanu,"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu eni t’araye nyo;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "’Gbat’a wa L’om’owo"
+          },
+          {
+            "dynamic": null,
+            "text": "On na l’ontoju wa"
+          },
+          {
+            "dynamic": null,
+            "text": "O si nf’ ebun ife"
+          },
+          {
+            "dynamic": null,
+            "text": "Se 'toju wa sibe."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Qba Onib’ore"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma fi wa sile laelae,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayo ti ko l’opin"
+          },
+          {
+            "dynamic": null,
+            "text": "On ’bukun y’o je ti wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Pa wa mo n’nu ore"
+          },
+          {
+            "dynamic": null,
+            "text": "To wa, gb’a ba damu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Yo wa ninu ibi"
+          },
+          {
+            "dynamic": null,
+            "text": "L’aye ati l’orun."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "un",
+            "text": "K’a fiyin on ope,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "I’Olorun, Baba, Omo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati Emi mimo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti Oga julo lorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun kan laelae,"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

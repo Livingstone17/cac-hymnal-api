@@ -1,0 +1,302 @@
+{
+  "id": 9,
+  "type": "various",
+  "english": {
+    "id": 9,
+    "language": "english",
+    "type": "various",
+    "category": "VARIOUS",
+    "meter": null,
+    "title": "Praise to the Holy One",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Praise to the Holy One"
+          },
+          {
+            "dynamic": null,
+            "text": "Praise to the Highest of earth"
+          },
+          {
+            "dynamic": null,
+            "text": "Praise to Jehovah in the high"
+          },
+          {
+            "dynamic": null,
+            "text": "Who gave us His wonderful Son"
+          },
+          {
+            "dynamic": null,
+            "text": "There is call from heaven that \"our King is born\""
+          },
+          {
+            "dynamic": null,
+            "text": "Heavenly hosts are singing glory"
+          },
+          {
+            "dynamic": null,
+            "text": "Glory be unto our God"
+          },
+          {
+            "dynamic": null,
+            "text": "Rejoice for the child, all ye people, rejoice"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus the King is born."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Glory to the Spirit"
+          },
+          {
+            "dynamic": null,
+            "text": "Creator of everything"
+          },
+          {
+            "dynamic": null,
+            "text": "Glory be to the Almighty"
+          },
+          {
+            "dynamic": null,
+            "text": "Who sent Messiah into the world"
+          },
+          {
+            "dynamic": null,
+            "text": "There is call from heaven that \"Our King is born\""
+          },
+          {
+            "dynamic": null,
+            "text": "The angels are singing"
+          },
+          {
+            "dynamic": null,
+            "text": "Peace on earth, goodwill to men"
+          },
+          {
+            "dynamic": null,
+            "text": "Rejoice and be glad with us all people"
+          },
+          {
+            "dynamic": null,
+            "text": "Our Saviour has come to the world"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The work of the Lord is wonderful"
+          },
+          {
+            "dynamic": null,
+            "text": "He virtuously liv'd in virgin's womb"
+          },
+          {
+            "dynamic": null,
+            "text": "He wonderfully brought salvation to world"
+          },
+          {
+            "dynamic": null,
+            "text": "We are now fortunate, we are now fortunate"
+          },
+          {
+            "dynamic": null,
+            "text": "O merciful God, all thanks to Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "A wonderful King is born"
+          },
+          {
+            "dynamic": null,
+            "text": "Heav'nly hosts are singing glory"
+          },
+          {
+            "dynamic": null,
+            "text": "Heav'nly hosts are singing glory"
+          },
+          {
+            "dynamic": null,
+            "text": "Glory be unto our God"
+          },
+          {
+            "dynamic": null,
+            "text": "Rejoice for the child, all ye people, rejoice"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus the King is born."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 9,
+    "language": "yoruba",
+    "type": "various",
+    "category": "ORIN ÌYÌN",
+    "meter": null,
+    "title": "Ìyìn f'Ẹni Mímọ́",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ìyìn f'Ẹni Mímọ́,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ìyìn f'Olú agbáyé,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ìyìn fún Jèhófà l'ókè"
+          },
+          {
+            "dynamic": null,
+            "text": "T'Ó f'Ọmọ ìyanu fún wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ipè ńdùn l'ọ̀run pé; \"a bí Ọba wa\""
+          },
+          {
+            "dynamic": null,
+            "text": "Ogun ọ̀run ńkọrin ògo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ògo ni fún Ọlọ́run,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ẹ kú ayọ̀ Ọmọ, gbogbo ènìyàn"
+          },
+          {
+            "dynamic": null,
+            "text": "A bí Jésù Ọba."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ògo f'Ẹni Mímọ́,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ẹlẹ́dàá ohun gbogbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ògo ni fún Olódùmarè"
+          },
+          {
+            "dynamic": null,
+            "text": "T'Ó rán Mèsáyà w'áyé;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ipè ńdùn l'ọ̀run pé: a bí Ọmọ Ọba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Áńgẹ́lì ńkọrin pé:"
+          },
+          {
+            "dynamic": null,
+            "text": "\"Àlàáfíà fún ènìyàn\""
+          },
+          {
+            "dynamic": null,
+            "text": "Ẹ bá wa yọ̀ o, gbogbo ènìyàn"
+          },
+          {
+            "dynamic": null,
+            "text": "Olùgbàlà wá wá s'áyé."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Iṣẹ́ Olúwa, ìyanu ni"
+          },
+          {
+            "dynamic": null,
+            "text": "Iṣẹ́ Olúwa, ìyanu ni"
+          },
+          {
+            "dynamic": null,
+            "text": "Iṣẹ́ Olúwa, ìyanu ni"
+          },
+          {
+            "dynamic": null,
+            "text": "Ó gbé'nú Wúńdíá ṣọlá,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ó gb'ọ̀nà ìyanu mú 'gbàlà w'áyé"
+          },
+          {
+            "dynamic": null,
+            "text": "Ènìyàn ṣorire, ènìyàn ṣorire,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ẹlẹ́rùníyìn, O má ṣe o,"
+          },
+          {
+            "dynamic": null,
+            "text": "A bí Ọba'ìyanu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ipè ńdùn l'ọ̀run pé: \"a bí Olúwa wa\""
+          },
+          {
+            "dynamic": null,
+            "text": "Ogun ọ̀run nrin ògo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ògo ni fún Ọlọ́run;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ẹ kú ayọ̀ Ọmọ, gbogbo ènìyàn"
+          },
+          {
+            "dynamic": null,
+            "text": "A bí Jésù Ọba."
+          },
+          {
+            "dynamic": null,
+            "text": "Àmín."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

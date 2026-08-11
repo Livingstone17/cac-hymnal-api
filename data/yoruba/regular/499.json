@@ -1,0 +1,128 @@
+{
+  "id": 499,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "7.7.7.D.",
+  "title": "Enyin fi iku Oluwa han titi yio fide.",
+  "scripture": "I Kor. 11:26",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "K’On t’o de, — je k’oro yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma dun titi l’eti re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki sa a die t’o ku"
+        },
+        {
+          "dynamic": null,
+          "text": "Han gbangba daju fun O;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ronu b’orun on ile"
+        },
+        {
+          "dynamic": "di",
+          "text": "‘Ti d’ehin gbat’O ba de."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Gbat’ awon ti a feran"
+        },
+        {
+          "dynamic": null,
+          "text": "BO si ’sinmi won loke,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o je pe aye wa pin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti adun re si koro;"
+        },
+        {
+          "dynamic": "di",
+          "text": "E dakun, e ma b’ohun"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Kiki k’On to de so ni."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ibanuje yi wa ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "A ha fe k’o dinku bi?"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo eru iponju"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo ofo aye yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iku, ofo on ’boji"
+        },
+        {
+          "dynamic": "p",
+          "text": "Nso jeje pe, ’K’ On t’o de."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wo tabil’ ife t’a te,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu waini, si j’akara;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Ranti didun, k’Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "To pe wa s’onje orun,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ni lat’aye ’mi l’orun,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Wo on pinya tit’ On fi de."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

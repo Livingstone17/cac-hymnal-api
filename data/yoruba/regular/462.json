@@ -1,0 +1,96 @@
+{
+  "id": 462,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "C.M",
+  "title": "Oro mi ki yio pada sodo Mi lofo.",
+  "scripture": "Isa. 55:11",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olorun, a SO Oro Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi ’rugbin lor’ ile;"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’iri orun se sile"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko mu ipa re wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "K’ota Kristi on Eniyan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma se sa 'rugbin na"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o f idi, mule l’okan wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o dagba ni ife"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ma je ki aniyan aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi irugbin yi je;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o si so eso ororun,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’alafia at’ayo!"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Olorun, jo, sokale wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’agbara f’oro Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki gbogbo okan to gba O"
+        },
+        {
+          "dynamic": null,
+          "text": "Le mo igbala Re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

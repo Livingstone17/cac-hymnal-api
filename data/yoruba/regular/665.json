@@ -1,0 +1,94 @@
+{
+  "id": 665,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBEKELE",
+  "meter": "8.8.8.6.",
+  "title": "Sugbon emi gbekele le O Oluwa; Emi ni IWO ni Olorun mi.",
+  "scripture": "OD. 31:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu, mo gbeke mi le O;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife Re si mi ti po to;"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo l’agbara emi mi."
+        },
+        {
+          "dynamic": null,
+          "text": "Eyi da mi loju."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ife o fi npase Tire,"
+        },
+        {
+          "dynamic": null,
+          "text": "Owo jeje l’O fi nto ni;"
+        },
+        {
+          "dynamic": null,
+          "text": "Otito Re ni mo di mu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyi da mi loju."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Momo pe un o wo ’nu ogo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o ma gbe ’nu ile didan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbagbo lilo y’o dopin."
+        },
+        {
+          "dynamic": null,
+          "text": "Eyi da mi loju."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Tire nikan l’emi,"
+      },
+      {
+        "dynamic": null,
+        "text": "Loni titi lae;"
+      },
+      {
+        "dynamic": null,
+        "text": "O feran mi Oluwa"
+      },
+      {
+        "dynamic": null,
+        "text": "Eyi da mi loju."
+      }
+    ]
+  }
+}

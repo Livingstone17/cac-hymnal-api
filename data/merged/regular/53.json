@@ -1,0 +1,196 @@
+{
+  "id": 53,
+  "type": "regular",
+  "english": {
+    "id": 53,
+    "language": "english",
+    "type": "regular",
+    "category": "THE LORD'S DAY & WORSHIP",
+    "meter": "C.M",
+    "title": "The Lord of Sabbath let us praise",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Lord of Sabbath let us praise"
+          },
+          {
+            "dynamic": null,
+            "text": "In concert with the blest,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who, joyful, in harmonious lays"
+          },
+          {
+            "dynamic": null,
+            "text": "Employ an endless rest."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thus, Lord, while we remember Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "We blest and pious grow;"
+          },
+          {
+            "dynamic": null,
+            "text": "By hymns of praise we learn to be"
+          },
+          {
+            "dynamic": null,
+            "text": "Triumphant here below."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "On this glad day a brighter scene"
+          },
+          {
+            "dynamic": null,
+            "text": "Of glory was displayed,"
+          },
+          {
+            "dynamic": null,
+            "text": "By God, th'etemal Word, than when"
+          },
+          {
+            "dynamic": null,
+            "text": "This universe was made."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He rises, who mankind has bough"
+          },
+          {
+            "dynamic": null,
+            "text": "With grief and pain extreme:"
+          },
+          {
+            "dynamic": null,
+            "text": "‘T w'as great to speak a word from nought,"
+          },
+          {
+            "dynamic": null,
+            "text": "T was greater to redeem!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 53,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "C.M",
+    "title": "Mo wa ninu emi li ojo Oluwa.",
+    "scripture": "Ifi. 1:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Je k’a yin Oluwa ‘simi"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu awon mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti n f’ayo at’orin didun"
+          },
+          {
+            "dynamic": null,
+            "text": "Lo ‘simi ailopin"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oluwa, b’a ti nranti Re"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ibukun wa npo si;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa orin iyin l’a nko"
+          },
+          {
+            "dynamic": null,
+            "text": "B’a ti y’ayo ‘segun"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lojo ayo yi l’Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oro ayeraye,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ise nla han, t’o logo ju"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti iseda aye"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "O jinde, eni f’irora"
+          },
+          {
+            "dynamic": "Di",
+            "text": "Ra gbogb’eda pada;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ise nla ni dida aye,"
+          },
+          {
+            "dynamic": "P",
+            "text": "Idande ju yi lo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "id": 18,
+  "type": "various",
+  "english": {
+    "id": 18,
+    "language": "english",
+    "type": "various",
+    "category": "VARIOUS",
+    "meter": null,
+    "title": "Standing on the promises of Christ thy King",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Standing on the promises of Christ thy King"
+          },
+          {
+            "dynamic": null,
+            "text": "Thro' eternal ages let His praises ring:"
+          },
+          {
+            "dynamic": null,
+            "text": "Glory in the highest, I will shout and sing"
+          },
+          {
+            "dynamic": null,
+            "text": "Standing on the promises of God"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Standing on the promises that cannot fail"
+          },
+          {
+            "dynamic": null,
+            "text": "When the howling storms of doubt and fear assail"
+          },
+          {
+            "dynamic": null,
+            "text": "By the living word of God I shall prevail"
+          },
+          {
+            "dynamic": null,
+            "text": "Standing on the promises of God"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Standing on the promises I now can see"
+          },
+          {
+            "dynamic": null,
+            "text": "Perfect, present cleansing in the blood for me"
+          },
+          {
+            "dynamic": null,
+            "text": "Standing on the liberty where Christ makes free"
+          },
+          {
+            "dynamic": null,
+            "text": "Standing on the promises of God"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Standing on the promises of Christ the Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "Bound to Him eternally by love's strong cord"
+          },
+          {
+            "dynamic": null,
+            "text": "Overcoming daily with the Spirits sword"
+          },
+          {
+            "dynamic": null,
+            "text": "Standing on the promises of God."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Standing, standing"
+        },
+        {
+          "dynamic": null,
+          "text": "Standing on the promises of God my Saviour"
+        },
+        {
+          "dynamic": null,
+          "text": "Standing, standing"
+        },
+        {
+          "dynamic": null,
+          "text": "I'm standing on the promises of God."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 18,
+    "language": "yoruba",
+    "type": "various",
+    "category": "ORIN ÌYÌN",
+    "meter": null,
+    "title": "Mo dúró lórí ìlérí Krist' Ọba",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mo dúró lórí ìlérí Krist' Ọba"
+          },
+          {
+            "dynamic": null,
+            "text": "Ẹni tí a ó máa yìn títí láéláé"
+          },
+          {
+            "dynamic": null,
+            "text": "Ògo f'Ọlọ́run, èmi yóò máa kọrin"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo dúró lórí ìlérí Rẹ."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mo dúró lé ìlérí tí kò lè yẹ̀"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbàtí ìjì 'yèméjì àt'ẹ̀rù bá dé"
+          },
+          {
+            "dynamic": null,
+            "text": "Nípa Ọ̀rọ̀ Rẹ li èmi yóò ṣẹ́gun"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo dúró lórí ìlérí Rẹ."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ìlérí Rẹ là mí lójú láti rí"
+          },
+          {
+            "dynamic": null,
+            "text": "Ìwẹ̀nùmọ́ pípé nínú ẹ̀jẹ̀ Rẹ"
+          },
+          {
+            "dynamic": null,
+            "text": "Ìlérí Rẹ sọ ọkàn mi d'ómìnira"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo dúró lórí ìlérí Rẹ."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mo dúró lé ìlérí Krist' Olúwa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ìfẹ́ ló fi so mí pọ̀ mọ́ ara Rẹ"
+          },
+          {
+            "dynamic": null,
+            "text": "Nípa ọ̀rọ̀ Rẹ mo nṣẹ́gun lójojúmọ́"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo dúró lórí ìlérí Rẹ."
+          },
+          {
+            "dynamic": null,
+            "text": "Àmín."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Èmi ndúró..."
+        },
+        {
+          "dynamic": null,
+          "text": "(Mo ndúró de 'lérí, Mo ndúró de 'lérí)"
+        },
+        {
+          "dynamic": null,
+          "text": "Èmi ndúró lórí ìlérí Olúwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Èmi ndúró... Èmi ndúró..."
+        },
+        {
+          "dynamic": null,
+          "text": "Èmi ndúró lórí ìlérí Rẹ."
+        }
+      ]
+    }
+  }
+}

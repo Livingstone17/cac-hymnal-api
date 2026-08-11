@@ -1,0 +1,174 @@
+{
+  "id": 203,
+  "type": "regular",
+  "english": {
+    "id": 203,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "8.6.8.6.4.",
+    "title": "Return, O wanderer, to thy home",
+    "scripture": "Hosea 14:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Return, O wanderer, to thy home,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy Father calls for thee"
+          },
+          {
+            "dynamic": null,
+            "text": "No longer now an exile roam"
+          },
+          {
+            "dynamic": null,
+            "text": "In guilt and misery."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Return O wanderer, to thy home,"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Tis Jesus calls for thee:"
+          },
+          {
+            "dynamic": null,
+            "text": "The Spirit and the bride say, Come,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, now for refuge flee:"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Return, O wanderer, to thy home,"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Tis madness to delay;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "There are no pardons in the tomb,"
+          },
+          {
+            "dynamic": null,
+            "text": "And brief is mercy’s day:"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Return, return."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 203,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE SI IRONUPIWADA",
+    "meter": "8.6.8.6.4.",
+    "title": "Israeli, yipada si Oluwa Olorun Re.",
+    "scripture": "Hos. 14:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Pada, asako s'ile re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Baba re l’o npe o,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mase alarinkiri mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "N’n’ese at’osi re;"
+          },
+          {
+            "dynamic": "pp",
+            "text": "Pada; pada."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Pada, asako s’ile re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu l’O sa npe o,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Emi pelu Ijo si npe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yara, sa asala;"
+          },
+          {
+            "dynamic": "pp",
+            "text": "Pada, pada."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Pada, asako s’ile re;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Were ni, b’o ba pe,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Ko si ’dariji n’iboji;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ojo anu kuru;"
+          },
+          {
+            "dynamic": "pp",
+            "text": "Pada, pada."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

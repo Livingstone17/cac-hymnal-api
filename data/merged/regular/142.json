@@ -1,0 +1,260 @@
+{
+  "id": 142,
+  "type": "regular",
+  "english": {
+    "id": 142,
+    "language": "english",
+    "type": "regular",
+    "category": "SECOND COMING",
+    "meter": "6.6.6.6.8.8",
+    "title": "The night is almost gone",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The night is almost gone"
+          },
+          {
+            "dynamic": null,
+            "text": "The day is near at hand"
+          },
+          {
+            "dynamic": null,
+            "text": "The veil will soon be rent"
+          },
+          {
+            "dynamic": null,
+            "text": "That veils the Saviour's face"
+          },
+          {
+            "dynamic": null,
+            "text": "The huge clouds that cover our sight"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall soon be swept off from our view."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lift up your heads, for your"
+          },
+          {
+            "dynamic": null,
+            "text": "Salvation draweth nigh"
+          },
+          {
+            "dynamic": null,
+            "text": "See the sun in splendour"
+          },
+          {
+            "dynamic": null,
+            "text": "Behold the sky grows bright"
+          },
+          {
+            "dynamic": null,
+            "text": "Ye saints of God, rejoice be glad"
+          },
+          {
+            "dynamic": null,
+            "text": "The Lord our God will soon appear."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "If men in mockery, laugh"
+          },
+          {
+            "dynamic": null,
+            "text": "If they would not believe"
+          },
+          {
+            "dynamic": null,
+            "text": "But, you believe His word"
+          },
+          {
+            "dynamic": null,
+            "text": "He cannot deceive you"
+          },
+          {
+            "dynamic": null,
+            "text": "And when the world will pass away"
+          },
+          {
+            "dynamic": null,
+            "text": "Ye shall behold His glory then."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Lord has provided"
+          },
+          {
+            "dynamic": null,
+            "text": "for you a mansion bright"
+          },
+          {
+            "dynamic": null,
+            "text": "There is no sorrow there"
+          },
+          {
+            "dynamic": null,
+            "text": "But joy forever more"
+          },
+          {
+            "dynamic": null,
+            "text": "Ye saints of' God, your joys begin"
+          },
+          {
+            "dynamic": null,
+            "text": "Ye shall soon hear the angels' songs."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 142,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADETI OLUWA",
+    "meter": "6.6.6.6.8.8.",
+    "title": "Oru bukoja tan, ile si fere mo.",
+    "scripture": "Rom. 13:12",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oru bu koja tan"
+          },
+          {
+            "dynamic": null,
+            "text": "Qsan ku si dede;"
+          },
+          {
+            "dynamic": null,
+            "text": "Iboju fere ya"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o bo Olugbala;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sanma ti o di wa loju"
+          },
+          {
+            "dynamic": null,
+            "text": "L’a fere tu kakiri na."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "E gb’ori yin soke,"
+          },
+          {
+            "dynamic": null,
+            "text": "Igbala sunmo ’le,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo biorun ti ran,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oju orun mole;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Eniyan mimo, e si ma so;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa fere fara han."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "B’eniyan nrerin yin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti won ko fe gbagbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyin gb’oro Re gbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "On ko le tan yin je"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigbati aye ba koja,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyin o ri ogo Re na."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fun yin ni Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pese ile didan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko si ’kanu nibe"
+          },
+          {
+            "dynamic": null,
+            "text": "Kik’ ayo l’okun ’be;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Eyin mimo, bere si ’yo,"
+          },
+          {
+            "dynamic": null,
+            "text": "E fere gbohun Angel’ na."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "id": 490,
+  "type": "regular",
+  "english": {
+    "id": 490,
+    "language": "english",
+    "type": "regular",
+    "category": "THE BLOOD OF CHRIST",
+    "meter": "9.7.10.7.&Ref.",
+    "title": "I know there is pow’r in Jesus’ blood",
+    "scripture": "1 John 1:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I know there is pow’r in Jesus’ blood,"
+          },
+          {
+            "dynamic": null,
+            "text": "For He wash'd my sins away,"
+          },
+          {
+            "dynamic": null,
+            "text": "And I know there is joy in serving Him,"
+          },
+          {
+            "dynamic": null,
+            "text": "For He turned my night to day."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I know there is pow’r in Jesus’ blood,"
+          },
+          {
+            "dynamic": null,
+            "text": "From my guilt He set me free;"
+          },
+          {
+            "dynamic": null,
+            "text": "When I came unto Him with all my sins,"
+          },
+          {
+            "dynamic": null,
+            "text": "And His blood availed for me."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I know there is pow’r in Jesus’ blood,"
+          },
+          {
+            "dynamic": null,
+            "text": "For all things have been made new,"
+          },
+          {
+            "dynamic": null,
+            "text": "Since His own precious blood has been applied,"
+          },
+          {
+            "dynamic": null,
+            "text": "And has cleansed me through and through."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "There is power, power, wonder working power,"
+        },
+        {
+          "dynamic": null,
+          "text": "There is power, power, purifying power,"
+        },
+        {
+          "dynamic": null,
+          "text": "There is power in Jesus' blood."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 490,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "9.7.10.7. & Ref.",
+    "title": "Eje Jesu Kristi Omo Re ni nwe wa nu kuro ninu ese wa gbogbo.",
+    "scripture": "IJn. 1:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Agbara mbe n’nu eje Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Tori o w’ese mi nu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo si mo pe isin Re li ayo,"
+          },
+          {
+            "dynamic": null,
+            "text": "O s’okun mi di ’mole"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Agbara mbe n’nu eje Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "O gba mi LOWO ebi,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbati mo k’eru ese mi to wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Eje Re si we mi mo"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Emi mo ire t’eje na nje,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ti so wa di titun"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa eje Re iyebiye na,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo di mimo titi lae."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Agbara mbe, agbara t’o sise ’yanu"
+        },
+        {
+          "dynamic": null,
+          "text": "Agbara mbe; agbara ti o nwe wa mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Mbe ninu eje Jesu."
+        }
+      ]
+    }
+  }
+}

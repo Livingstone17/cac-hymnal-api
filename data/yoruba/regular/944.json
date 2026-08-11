@@ -1,0 +1,96 @@
+{
+  "id": 944,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IKU, ISINKU ATI IRETI AJINDE",
+  "meter": "L.M.",
+  "title": "Emi nku li ojojumo.",
+  "scripture": "IKor. 15:31",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Bi agogo ofo t’a nlu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti npe okan yi koja lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’olukuluku bi ’ra re,"
+        },
+        {
+          "dynamic": null,
+          "text": "“Mo ha setan b’iku pe mi?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Kin fohun ti mo fe sile,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nlo si d’ite idajo?"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ngbohun Onidajo na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti y’o so ipo mi fun mi.”"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ara mi ha gba, b’o wipe,"
+        },
+        {
+          "dynamic": null,
+          "text": "“Lo lodo mi eni egun?”"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Sinu ina t’a ti pese"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun Esu ati ogun re?”"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jesu Oluwa, jo gba mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo ni mo gbeke mi le;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko mi ki nr’ona ewu yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko mi ki mba O gbe titi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

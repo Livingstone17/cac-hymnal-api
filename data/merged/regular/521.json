@@ -1,0 +1,280 @@
+{
+  "id": 521,
+  "type": "regular",
+  "english": {
+    "id": 521,
+    "language": "english",
+    "type": "regular",
+    "category": "CHILDREN & YOUTH",
+    "meter": "6.5.6.5.",
+    "title": "Little drops of water",
+    "scripture": "Zechariah 4:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Little drops of water,"
+          },
+          {
+            "dynamic": null,
+            "text": "Little grains of sand,"
+          },
+          {
+            "dynamic": null,
+            "text": "Make the mighty ocean"
+          },
+          {
+            "dynamic": null,
+            "text": "And the beauteous land."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And the little moments,"
+          },
+          {
+            "dynamic": null,
+            "text": "Humble though they be,"
+          },
+          {
+            "dynamic": null,
+            "text": "Make the mighty ages"
+          },
+          {
+            "dynamic": null,
+            "text": "Of eternity."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Little deeds of kindness,"
+          },
+          {
+            "dynamic": null,
+            "text": "Little words of love,"
+          },
+          {
+            "dynamic": null,
+            "text": "Make our earth an Eden,"
+          },
+          {
+            "dynamic": null,
+            "text": "Like the Heaven above."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "So our little errors"
+          },
+          {
+            "dynamic": null,
+            "text": "Lead the soul astray"
+          },
+          {
+            "dynamic": null,
+            "text": "From the paths of virtue"
+          },
+          {
+            "dynamic": null,
+            "text": "Into sin to stray."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Little seeds of mercy"
+          },
+          {
+            "dynamic": null,
+            "text": "Sown by youthful hands,"
+          },
+          {
+            "dynamic": null,
+            "text": "Grow to bless the nations"
+          },
+          {
+            "dynamic": null,
+            "text": "Far in heathen lands."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Little ones in glory"
+          },
+          {
+            "dynamic": null,
+            "text": "Swell the angels’ song;"
+          },
+          {
+            "dynamic": null,
+            "text": "Make us meet, dear Saviour,"
+          },
+          {
+            "dynamic": null,
+            "text": "For their holy throng."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 521,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN FUN AWON OMODE",
+    "meter": "6.5.6.5",
+    "title": "Tani ha kegan ojo ohun kekere?",
+    "scripture": "Sek. 4:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Opo ikan omi,"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Yanrin kekere,"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Wonyi l’od’okun nla"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ile aye."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Iseju wa kokan"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti a ko ka si"
+          },
+          {
+            "dynamic": "cr",
+            "text": "L’o nd’odun aimoye"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ainipekun."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Iwa ore die,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oro’fe die,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "L’o ns’aye di Eden"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi oke orun."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Isise kekeke"
+          },
+          {
+            "dynamic": null,
+            "text": "L’o n m’okan sina,"
+          },
+          {
+            "dynamic": null,
+            "text": "Kuro l’ona rere"
+          },
+          {
+            "dynamic": null,
+            "text": "Si ipa ese."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ise anu die"
+          },
+          {
+            "dynamic": null,
+            "text": "T’a se l’omode"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Di ’bukun forile"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o jinna rere."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Awon ewe l’ogo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ngberin angeli;"
+          },
+          {
+            "dynamic": null,
+            "text": "Se wa ye, Oluwa"
+          },
+          {
+            "dynamic": "p",
+            "text": "F’egbe mimo won."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

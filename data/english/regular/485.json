@@ -1,0 +1,75 @@
+{
+  "id": 485,
+  "language": "english",
+  "type": "regular",
+  "category": "BAPTISM",
+  "meter": "L.M.",
+  "title": "Have we e’er heard those weighty words",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Have we e’er heard those weighty words,"
+        },
+        {
+          "dynamic": null,
+          "text": "That we are buried with the Lord,"
+        },
+        {
+          "dynamic": null,
+          "text": "Planted together in his death,"
+        },
+        {
+          "dynamic": null,
+          "text": "That body of sin be destroyed."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Our hearts receive a new spirit,"
+        },
+        {
+          "dynamic": null,
+          "text": "As it is raised up from the dead;"
+        },
+        {
+          "dynamic": null,
+          "text": "So Christ also rose from the grave,"
+        },
+        {
+          "dynamic": null,
+          "text": "And lives in heav’n above with God."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Therefore, let not the devil reign"
+        },
+        {
+          "dynamic": null,
+          "text": "No more in your mortal body;"
+        },
+        {
+          "dynamic": null,
+          "text": "All sins that have bound us before,"
+        },
+        {
+          "dynamic": null,
+          "text": "They shall no more have dominion."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

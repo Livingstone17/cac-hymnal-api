@@ -1,0 +1,196 @@
+{
+  "id": 748,
+  "type": "regular",
+  "english": {
+    "id": 748,
+    "language": "english",
+    "type": "regular",
+    "category": "ASPIRATION AND HOLINESS",
+    "meter": "L.M.",
+    "title": "What is the thing that I long for?",
+    "scripture": "Ps. 39:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "What is the thing that I long for?"
+          },
+          {
+            "dynamic": null,
+            "text": "What is my hope or my desire?"
+          },
+          {
+            "dynamic": null,
+            "text": "How I crave to follow the Lamb"
+          },
+          {
+            "dynamic": null,
+            "text": "And His image to adopt."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All my hope, Lord on Thee is stayed"
+          },
+          {
+            "dynamic": null,
+            "text": "I long to be the one you love"
+          },
+          {
+            "dynamic": null,
+            "text": "I want to be saved here on earth"
+          },
+          {
+            "dynamic": null,
+            "text": "And fellowship with Thee above."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I hunger for the Lord of life"
+          },
+          {
+            "dynamic": null,
+            "text": "Who died for me, on Calvary"
+          },
+          {
+            "dynamic": null,
+            "text": "For the source of water and blood"
+          },
+          {
+            "dynamic": null,
+            "text": "That from Thy wounded side which flow’d."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I desire Thy water of love"
+          },
+          {
+            "dynamic": null,
+            "text": "Spirit of joy that’s yet unknown"
+          },
+          {
+            "dynamic": null,
+            "text": "Grant that I may yet drink above"
+          },
+          {
+            "dynamic": null,
+            "text": "As it does stream forth from Thy throne."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 748,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "L.M.",
+    "title": "Nje nisisiyi, Oluwa, kini moduro de? Ireti mi mbe li Odo Re",
+    "scripture": "OD. 39:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Kili ohun ti mo nlepa?"
+          },
+          {
+            "dynamic": null,
+            "text": "Kini ’reti at’ife mi?"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ntele odagutan na,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nma lepa aworan Re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Gbogbo ’reti mi mbe n’nu Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe ki ntun je eni t’O fe;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ki nri igbala Re laye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nsi je adun Re l’oke."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "di",
+            "text": "Mo npongbe f’Oluwa iye"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Ti o ku l’oke Kalfari;"
+          },
+          {
+            "dynamic": null,
+            "text": "F’orisun omi, on eje"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nti ’ha Imanuel jade."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Mo npongbe f’omi ife Re:"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi ayo ti a ko mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki emi si tun mu l’oke"
+          },
+          {
+            "dynamic": "p",
+            "text": "B’o ti nsun l’at’ ori ite."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

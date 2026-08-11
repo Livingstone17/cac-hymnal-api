@@ -1,0 +1,123 @@
+{
+  "id": 686,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE JESU",
+  "meter": "D.C.M.",
+  "title": "E teti lele, ki e si wa sodo mi.",
+  "scripture": "Isa. 55:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo gb’ohun Jesu t’o wipe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa simi lodo Mi;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "’Wo alare, gbe ori re"
+        },
+        {
+          "dynamic": null,
+          "text": "Le okan-aya Mi!"
+        },
+        {
+          "dynamic": "mp",
+          "text": "N’nu are on ibinuje,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni mo to Jesu wa;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Lodo Re, mo r’ibi-’simi,"
+        },
+        {
+          "dynamic": null,
+          "text": "On si mu ’nu mi dun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo gb’ohun Jesu to wipe,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Iwo ti ongbe ngbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o fomi’ye fun o l’ofe"
+        },
+        {
+          "dynamic": null,
+          "text": "Bere, mu, ko si ye!"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo to Jesu wa, mo si mu"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu omi iye na;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Okan mi tutu, o soji,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo d’alaye n’nu Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo gb’ohun Jesu to wipe,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Mole aye l’Emi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo mi, orun re yo si la,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo re yo dara"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo wa Jesu n’nu Re mo ri"
+        },
+        {
+          "dynamic": null,
+          "text": "’Rawo at’Orun mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu’ mole Re l’emi yo pin"
+        },
+        {
+          "dynamic": null,
+          "text": "Tit’ajo mi yo pin."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

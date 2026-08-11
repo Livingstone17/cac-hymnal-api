@@ -1,0 +1,118 @@
+{
+  "id": 403,
+  "language": "english",
+  "type": "regular",
+  "category": "THE WORD OF GOD",
+  "meter": "8.6.8.6.6:6. & Ref",
+  "title": "Sing them over again to me",
+  "scripture": "Heb. 4:12",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Sing them over again to me,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wonderful words of life;"
+        },
+        {
+          "dynamic": null,
+          "text": "Let me more of their beauty see,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wonderful words of Life."
+        },
+        {
+          "dynamic": "mf",
+          "text": "Words of life and beauty,"
+        },
+        {
+          "dynamic": null,
+          "text": "Teach me faith and duty."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Christ, the blessed One, gives to all"
+        },
+        {
+          "dynamic": null,
+          "text": "Wonderful words of Life;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sinner, list to the loving call,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wonderful words of Life."
+        },
+        {
+          "dynamic": null,
+          "text": "All so freely given,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wooing us to Heaven."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Sweetly echo the gospel call,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wonderful words of Life;"
+        },
+        {
+          "dynamic": null,
+          "text": "Offer pardon and peace to all,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wonderful Words of Life."
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus, only Saviour,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sanctify for ever."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Beautiful words, wonderful words,"
+      },
+      {
+        "dynamic": null,
+        "text": "Wonderful words of Life,"
+      },
+      {
+        "dynamic": null,
+        "text": "Beautiful words, wonderful Words,"
+      },
+      {
+        "dynamic": null,
+        "text": "Wonderful words of Life."
+      }
+    ]
+  }
+}

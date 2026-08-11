@@ -1,0 +1,158 @@
+{
+  "id": 466,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "7.6.7.6.D. & Ref.",
+  "title": "Ki o si gbo gbogbo eyiti Oluwa Olorun wa yio wi.",
+  "scripture": "Deut. 5:27",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Bami soro Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Soro l’ohun jeje"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ngbo ohun ife Re:"
+        },
+        {
+          "dynamic": null,
+          "text": "“Emi wa pelu re”"
+        },
+        {
+          "dynamic": null,
+          "text": "Lu mi ni ookan aya"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nyara gbohun Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’orin ’yin kun okan mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nl’ayo ninu Re"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Wa b’awon ’mo Re soro"
+        },
+        {
+          "dynamic": null,
+          "text": "To won s’ona mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ayo kun okan won;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi adura ko won;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won fara won rubo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won faye won ji"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ijoba Re yarade,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’oju wa le ri O."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Soro bi ti igbani,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ife Re han wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nmo gbogbo ise mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nmu ase Re se;"
+        },
+        {
+          "dynamic": null,
+          "text": "To mi ki ngb’ogo Re ga,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nfi iyin Re han,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nma fayo jise Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ngbe O ga titi."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "pp",
+        "text": "Wi fun mi l’ohun jeje"
+      },
+      {
+        "dynamic": null,
+        "text": "Ohun ife didun,"
+      },
+      {
+        "dynamic": null,
+        "text": "Pe “un o ju asegun lo,"
+      },
+      {
+        "dynamic": null,
+        "text": "Un o bo patapata"
+      },
+      {
+        "dynamic": null,
+        "text": "’Jojumo ki nle ma gbo"
+      },
+      {
+        "dynamic": null,
+        "text": "Ohun Emi didun"
+      },
+      {
+        "dynamic": null,
+        "text": "Soro na fun mi loni;"
+      },
+      {
+        "dynamic": null,
+        "text": "“Emi wa pelu re”"
+      }
+    ]
+  }
+}

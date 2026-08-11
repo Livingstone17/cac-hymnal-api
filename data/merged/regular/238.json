@@ -1,0 +1,318 @@
+{
+  "id": 238,
+  "type": "regular",
+  "english": {
+    "id": 238,
+    "language": "english",
+    "type": "regular",
+    "category": "REPENTANCE",
+    "meter": "8.8.8.5.",
+    "title": "No, not despairingly come I to Thee",
+    "scripture": "1 John 1:9",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "No, not despairingly come I to Thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "No, not distrustingly bend I the knee:"
+          },
+          {
+            "dynamic": null,
+            "text": "Sin hath gone over me, yet is this still my plea,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus hath died."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ah! Mine iniquity crimson hath been,"
+          },
+          {
+            "dynamic": null,
+            "text": "Infinite, infinite—sin upon sin:"
+          },
+          {
+            "dynamic": null,
+            "text": "Sin of not loving Thee, sin of not trusting Thee—"
+          },
+          {
+            "dynamic": null,
+            "text": "Infinite sin."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord, I confess to Thee sadly my sin;"
+          },
+          {
+            "dynamic": null,
+            "text": "All I am tell with Thee, all I have been:"
+          },
+          {
+            "dynamic": null,
+            "text": "Purge Thou my sin away, wash Thou my soul this day;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lord, make me clean."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Faithful and just art Thou, forgiving all;"
+          },
+          {
+            "dynamic": null,
+            "text": "Loving and kind art Thou when poor ones call:"
+          },
+          {
+            "dynamic": null,
+            "text": "Lord, let the cleansing blood, blood of the Lamb of God,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pass o’er my soul."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Then all is peace and light this soul within;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thus shall I walk with Thee, the loved Unseen;"
+          },
+          {
+            "dynamic": null,
+            "text": "Leaning on Thee, my God, guided along the road,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nothing between."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 238,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "6.4.6.4.6.6.6.4.",
+    "title": "Nitori oruko Re, dari ese miji.",
+    "scripture": "OD. 25:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ki ’sel’aini ’reti"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni mo to ’wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki’se laini’gbagbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni mo kunle,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ese ti g’ ori mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyi sa l’ebe mi,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Eyi sa l’ebe mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu ti ku."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "A! Ese ni ipo ju,"
+          },
+          {
+            "dynamic": null,
+            "text": "O pon koka"
+          },
+          {
+            "dynamic": null,
+            "text": "Ada le, ada le"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni mond’ese;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ese aiferan Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ese aigba O gbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ese aigbo O gbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ese nlanla."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Oluwa, mo jewo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ese nla mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "' O mo bi mo ti ri,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi mo ti wa;"
+          },
+          {
+            "dynamic": "p",
+            "text": "JO, we ese mi nu,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’okan mi mo loni,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’okan mi mo loni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ndi mimo."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olododo ni O,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ndariji"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ese agbelebu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni mo wole;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Jek’eje iwenu"
+          },
+          {
+            "dynamic": null,
+            "text": "Eje od’agutan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eje od’agutan,"
+          },
+          {
+            "dynamic": null,
+            "text": "We okan mi."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "’Gbana alafia"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o d’okan jni,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbana uno ba 0 rin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ore airi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ore airi;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Em’ o f’ara ti O;"
+          },
+          {
+            "dynamic": null,
+            "text": "JO ma to mi S'ONA,"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi aye."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

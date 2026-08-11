@@ -1,0 +1,138 @@
+{
+  "id": 819,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "10.10.11.11",
+  "title": "Alabukun fun li awon ti ko ri mi ti won si gbagbo.",
+  "scripture": "Jn. 20:29",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Aigbagbo bila! Temi l’Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "On O si dide fun igbala mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nsa ma gbadura, On O se ’ranwo,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba Krist’ wa lodo mi ifoya ko si."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "B’ona mi ba su, On l’O sa nto mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nsa gboran sa, On o si pese;"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi iranlowo eda gbogbo saki,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro t’enu Re so, yo bori dandan."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ife t’O fihan ko je ki nro pe"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’O fi mi sile ninu wahala;"
+        },
+        {
+          "dynamic": null,
+          "text": "Iranwo ti mo si nri lojojumo,"
+        },
+        {
+          "dynamic": null,
+          "text": "O nki mi l’aya pe, emi o la ja."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Emi o se kun ’tori iponju,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tabi irora, O ti so tele,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo m’oro Re p’awon ajogun ’gbala,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won ko le sai koja larin wahala."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Eda ko le so kikoro ago"
+        },
+        {
+          "dynamic": null,
+          "text": "T’Olugbala mu k’elese le ye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Aye Re tile buru ju temi lo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu ha le jiya, kemi si ma sa?"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Nje b’ohun gbogbo ti nsise ire,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun awon to duro de Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’ oni tile koro, sa ko ni pe mo,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "’Gba na orin’segun yio ti dun to?"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

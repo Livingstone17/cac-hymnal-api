@@ -1,0 +1,184 @@
+{
+  "id": 555,
+  "type": "regular",
+  "english": {
+    "id": 555,
+    "language": "english",
+    "type": "regular",
+    "category": "SUNDAY SCHOOL",
+    "meter": "10.10.",
+    "title": "Jesus our King, our lesson now is o'er",
+    "scripture": "Matthew 13:19",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus our King, our lesson now is o'er"
+          },
+          {
+            "dynamic": null,
+            "text": "Do not allow the devil pick it up."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus our King, we give our thanks to Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "As Thou has given us the bread of life."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus our King, no teaching is like Thine."
+          },
+          {
+            "dynamic": null,
+            "text": "Thy testimonies are so sweet to us."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus our King, unto Thee we shall look"
+          },
+          {
+            "dynamic": null,
+            "text": "Thus Thou has taught us to do in Thy word."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus our King, as we depart for home,"
+          },
+          {
+            "dynamic": null,
+            "text": "We pray, keep us safely under Thy wings."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus our King, keep us throughout the week,"
+          },
+          {
+            "dynamic": null,
+            "text": "And bring us back again the coming week."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 555,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN FUN AWON OMODE",
+    "meter": "10.10.",
+    "title": "Nigbana li eni-buburu ni wa, a si mu eyi ti a fun si aiya re kuro.",
+    "scripture": "Mat. 13:19",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu Oba, a pari eko wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma jeki Esu sa je l’okan wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Jesu Oba, a s’ope l’owo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "T’O ti fun wa li onje Orun je."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesu Oba, ko s’eko bi Tire."
+          },
+          {
+            "dynamic": null,
+            "text": "Ihin Re dun pupo li eti wa."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesu Oba, IWO li ao ma wo,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ti ko wa be ninu Oro Re."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Jesu Oba, n’ijade wa lo yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "A be O k’O dabobo gbogbo wa."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesu Oba, ninu gbogb’ ose yi,"
+          },
+          {
+            "dynamic": "p",
+            "text": "SO wa, si mu wa ri ose ti mbo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": 913,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE SI ISE IRANSE",
+  "meter": "S.M",
+  "title": "Sugbon nitori oro re, emi o ju awon Na si isale",
+  "scripture": "Lk. 5:5",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesu, b’a nfurugbin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro ‘ye lase Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "B’a ti owo Re b’omirin,"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Rugbin na y’o dagba"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ipa or’ofe Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o mu bisi pupo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o so oloto di pupo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nwa fun ogo Re"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ro ojo ibukun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ihin rere Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’agbara ti ny’okan pada"
+        },
+        {
+          "dynamic": null,
+          "text": "Ba iran Re gbe"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Fun opo eniyan"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ife isodotun;"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ayo or’ofe pese won"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ayo kikun loke"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

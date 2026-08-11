@@ -1,0 +1,96 @@
+{
+  "id": 10,
+  "language": "english",
+  "type": "regular",
+  "category": "MORNING HYMNS",
+  "meter": "6.5.6.5.",
+  "title": "Holy Father, hear me",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Holy Father, hear me;"
+        },
+        {
+          "dynamic": null,
+          "text": "Thou art my defender;"
+        },
+        {
+          "dynamic": null,
+          "text": "Be thou ever near me,"
+        },
+        {
+          "dynamic": null,
+          "text": "Loving, true, and tender."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesus, blessed master,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lord of life and glory,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bid the hours fly faster,"
+        },
+        {
+          "dynamic": null,
+          "text": "Till I kneel before thee."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Comforter, divinest,"
+        },
+        {
+          "dynamic": null,
+          "text": "Who abiding in me,"
+        },
+        {
+          "dynamic": null,
+          "text": "All my need divinest,"
+        },
+        {
+          "dynamic": null,
+          "text": "Move me, draw me, win me."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Holy, Holy, Holy,"
+        },
+        {
+          "dynamic": null,
+          "text": "Come and leave me never,"
+        },
+        {
+          "dynamic": null,
+          "text": "Thine abode, though lowly,"
+        },
+        {
+          "dynamic": null,
+          "text": "Only Thine for ever."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

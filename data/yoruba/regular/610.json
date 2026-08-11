@@ -1,0 +1,127 @@
+{
+  "id": 610,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IWOSAN",
+  "meter": "13.13.12.12.",
+  "title": "Nitori Emi ni Oluwa ti o mu o larada.",
+  "scripture": "Eks. 15:26",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gbo iro ese Jesu, O nkoja lo bayi,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ni ‘tura f’agbogbe, O ns’awotan arun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Bo ti so f’alaisan ni leti adagun,"
+        },
+        {
+          "dynamic": null,
+          "text": "O nwi be nisisiyi, “O nfe ‘wosan bi?”"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ohun Olugbala ni, ipe anu Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu igbala ofe wa fun gbogbo eniyan;"
+        },
+        {
+          "dynamic": null,
+          "text": "O npe gbogbo okan ti eru ese npa,"
+        },
+        {
+          "dynamic": null,
+          "text": "O nfi ife bere pe: “O nfe ‘wosan bi?”"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ara nni o, eru ese nwo o l’orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ko ha le wonu omi ni bi o ti nru?"
+        },
+        {
+          "dynamic": "f",
+          "text": "Wo Oluwa nduro lati fun o l’okun,"
+        },
+        {
+          "dynamic": null,
+          "text": "O si nfi ‘fe bere pe: “O nfe ‘wosan bi?”"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ran wa lowo Jesu ka gbeke l’oro Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki emi iwosan be le wa loni yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "We abawon ese nu, si s’akoso wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "So f’okan to nwa o pe: “O nfe ‘wosan bi?”"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "O nfe ‘wosan bi?"
+      },
+      {
+        "dynamic": null,
+        "text": "O nfe ‘wosan bi?"
+      },
+      {
+        "dynamic": "p",
+        "text": "Wa, alailera, wa;"
+      },
+      {
+        "dynamic": null,
+        "text": "Wa, elese wa;"
+      },
+      {
+        "dynamic": "f",
+        "text": "Wo omi iye ti nsan,"
+      },
+      {
+        "dynamic": null,
+        "text": "Omi iwenumo,"
+      },
+      {
+        "dynamic": null,
+        "text": "Wo inu re, iwo yo si ‘wosan."
+      }
+    ]
+  }
+}

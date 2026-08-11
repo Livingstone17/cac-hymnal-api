@@ -1,0 +1,123 @@
+{
+  "id": 626,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBEKELE",
+  "meter": "8.4.8.4.8.8.8.4.",
+  "title": "Alafia kio wa bi? Alafia ni.",
+  "scripture": "II A. Qba 4:26",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "N ipa ife Olugbala,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki y’o si nkan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oju rere Re ki pada,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki y’o si nkan;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Owon l’eje t’o wo wa san;"
+        },
+        {
+          "dynamic": null,
+          "text": "Pipe l’edidi or’ofe;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Agbara l’owo t’o gba ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko le si nkan."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Bi a wa ninu iponju,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ki y’o si nkan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbala kikun ni tiwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki y’o si nkan,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Igbekele Olorun dun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbigbe inu Kristi l’ere,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi si nso wa di mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko le si nkan."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ojo ola yio dara,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki y’o si nkan,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "’Gbagbo le korin n’nu ’ponju"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki y’o si nkan,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Agbekele ’fe Baba wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu nfun wa l’ohun gbogbo"
+        },
+        {
+          "dynamic": "di",
+          "text": "Ni yiye tabi ni kiku;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ko le si nkan."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

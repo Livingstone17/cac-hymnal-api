@@ -1,0 +1,234 @@
+{
+  "id": 567,
+  "type": "regular",
+  "english": {
+    "id": 567,
+    "language": "english",
+    "type": "regular",
+    "category": "GUIDANCE",
+    "meter": "8.7.8.7.D.",
+    "title": "Saviour, like a shepherd lead us",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Saviour, like a shepherd lead us,"
+          },
+          {
+            "dynamic": null,
+            "text": "Much we need Thy tender care;"
+          },
+          {
+            "dynamic": null,
+            "text": "In Thy pleasant pastures feed us,"
+          },
+          {
+            "dynamic": null,
+            "text": "For our use Thy folds prepare;"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We are Thine; do Thou befriend us,"
+          },
+          {
+            "dynamic": null,
+            "text": "Be the Guardian of our way,"
+          },
+          {
+            "dynamic": null,
+            "text": "Keep Thy flock, from sin defend us"
+          },
+          {
+            "dynamic": null,
+            "text": "Seek us when we go astray;"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou hast promised to receive us"
+          },
+          {
+            "dynamic": null,
+            "text": "Poor and sinful though we be;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou has mercy to relieve us,"
+          },
+          {
+            "dynamic": null,
+            "text": "Grace to cleanse, and make us free;"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Early let us seek Thy favour;"
+          },
+          {
+            "dynamic": null,
+            "text": "Early let us do Thy will;"
+          },
+          {
+            "dynamic": null,
+            "text": "Blessed Lord and Only Saviour;"
+          },
+          {
+            "dynamic": null,
+            "text": "With Thy Love our bosoms fill;"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Blessed Jesus, Blessed Jesus,"
+        },
+        {
+          "dynamic": null,
+          "text": "Thou hast bought us, Thine we are."
+        },
+        {
+          "dynamic": null,
+          "text": "Blessed Jesus, Blessed Jesus,"
+        },
+        {
+          "dynamic": null,
+          "text": "Thou hast bought us, Thine we are."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 567,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA & IPARI ISIN",
+    "meter": "8.7.8.7.D.",
+    "title": "Oluwa yio ma to o nigbagbogbo.",
+    "scripture": "Isa. 58:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oluso-agutan,to wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa fe itoju Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun wa ni ibukun t’a nfe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si pese aye fun wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Tire ni wa; li wa s’ore,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma se amona fun wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba agbo Re lowo ese."
+          },
+          {
+            "dynamic": null,
+            "text": "Wa wa gbat’ a ba sina."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "'Wo ti leri lati gba wa"
+          },
+          {
+            "dynamic": null,
+            "text": "B’a tile je elese;"
+          },
+          {
+            "dynamic": null,
+            "text": "Anu, ore, agbara Re"
+          },
+          {
+            "dynamic": null,
+            "text": "To fun 'dande elese."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Je k’a tete wa oju Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je k’a tele se’fe Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa at' Olugbala,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi 'fe Re kun okan wa."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesu mimo, Jesu mimo, O ra wa, Tire ni wa."
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu mimo, Jesu mimo, Gbo tiwa, gba t’a mbebe."
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu mimo, Jesu mimo, Je ka tete ro mo O."
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu mimo, Jesu mimo, Olufe, ma fe wa si."
+        }
+      ]
+    }
+  }
+}

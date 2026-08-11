@@ -1,0 +1,192 @@
+{
+  "id": 196,
+  "type": "regular",
+  "english": {
+    "id": 196,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "P.M.",
+    "title": "Come oh come when Christ is Calling,",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come oh come when Christ is Calling,"
+          },
+          {
+            "dynamic": null,
+            "text": "Linger not in paths of sin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sever ev’ry tie that binds you,"
+          },
+          {
+            "dynamic": null,
+            "text": "And the heav’nly race begin,"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come oh come, while Christ is Pleading"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, what love his tones convey!"
+          },
+          {
+            "dynamic": null,
+            "text": "Will you slight His proffer’d mercy,"
+          },
+          {
+            "dynamic": null,
+            "text": "Will you longer from him stray!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, oh come, delay no longer,"
+          },
+          {
+            "dynamic": null,
+            "text": "For th’ accepted time is now;"
+          },
+          {
+            "dynamic": null,
+            "text": "Yield, oh yield yourself to Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "And before his sceptre bow."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Calling now, calling now,"
+        },
+        {
+          "dynamic": null,
+          "text": "Hear the saviour calling now,"
+        },
+        {
+          "dynamic": null,
+          "text": "Calling now, calling now,"
+        },
+        {
+          "dynamic": null,
+          "text": "Hear the saviour calling now."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 196,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE SI IRONUPIWADA",
+    "meter": "7.8.7. & Ref.",
+    "title": "Loni, bi enyin ba gbo ohun Re e mase se aya yin le.",
+    "scripture": "Heb. 4:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Wa, nigbati Kristi npe o"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa, ma rin ’na ese mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa, tu gbogb’ ohun t’o de O"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa, bere ’re ’je t’orun."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Wa, nigbati Kristi mbebe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa, gbo ohun ife Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "’WO o ko ohun ife Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo o si ma sako ese"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Wa, mase f’akoko d’ola,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa, ojo ’gbala ni ’yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa fi ara re fun Kristi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa wo ’le niwaju Re."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "O npe o nisiyi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbo b’Olugbala ti npe,"
+        },
+        {
+          "dynamic": null,
+          "text": "O npe o nisiyi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbo b’Olugbala ti npe."
+        }
+      ]
+    }
+  }
+}

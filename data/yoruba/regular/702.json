@@ -1,0 +1,117 @@
+{
+  "id": 702,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "C.M.",
+  "title": "Ki Kristi ki o le ma gbe inu okan nyin nipa igbagbo.",
+  "scripture": "Efe. 3:17",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu, kiki ironu Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ayo kun okan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon k’a ri O l’o dun ju,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a simi l’odo Re"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Enu ko so, eti ko gbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko t’okan jade ri:"
+        },
+        {
+          "dynamic": null,
+          "text": "Oko t’o s’owon, t’o dun bi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti Jesu Oluwa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ireti okan ti nkanu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo onirele"
+        },
+        {
+          "dynamic": "cr",
+          "text": "O seun f’awon ti nwa O"
+        },
+        {
+          "dynamic": "f",
+          "text": "Awon t’o ri O yo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ayo won, enu ko le so"
+        },
+        {
+          "dynamic": null,
+          "text": "Eda ko le rohin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife Jesu b’o ti po to"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon Tire l’o mo."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jesu, ’WO ma je ayo wa"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo sa ni ere wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma je ogo wa nisiyi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati titi laelae."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

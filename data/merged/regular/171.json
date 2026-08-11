@@ -1,0 +1,324 @@
+{
+  "id": 171,
+  "type": "regular",
+  "english": {
+    "id": 171,
+    "language": "english",
+    "type": "regular",
+    "category": "NEW YEAR / CONSECRATION",
+    "meter": "7.5.7.5.D.",
+    "title": "Father, let me dedicate",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Father, let me dedicate"
+          },
+          {
+            "dynamic": null,
+            "text": "All this year to Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "In whatever worldly state"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou wilt have me be;"
+          },
+          {
+            "dynamic": null,
+            "text": "Not from sorrow, pain, or care"
+          },
+          {
+            "dynamic": null,
+            "text": "Freedom dare I claim;"
+          },
+          {
+            "dynamic": null,
+            "text": "This alone shall be my pray’r"
+          },
+          {
+            "dynamic": null,
+            "text": "Glorify Thy name."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Can a child presume to choose"
+          },
+          {
+            "dynamic": null,
+            "text": "Where or how to live?"
+          },
+          {
+            "dynamic": null,
+            "text": "Can a father’s love refuse"
+          },
+          {
+            "dynamic": null,
+            "text": "All the best to give?"
+          },
+          {
+            "dynamic": null,
+            "text": "More Thou givest every day"
+          },
+          {
+            "dynamic": null,
+            "text": "Than the best can claim."
+          },
+          {
+            "dynamic": null,
+            "text": "Nor withholdest aught that may"
+          },
+          {
+            "dynamic": null,
+            "text": "Glorify thy name."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "If in mercy thou wilt spare"
+          },
+          {
+            "dynamic": null,
+            "text": "Joys that yet are mine;"
+          },
+          {
+            "dynamic": null,
+            "text": "If on life, serene and fair"
+          },
+          {
+            "dynamic": null,
+            "text": "Brighter rays may shine;"
+          },
+          {
+            "dynamic": null,
+            "text": "Let my glad heart , while it sings,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thee in proclaim."
+          },
+          {
+            "dynamic": null,
+            "text": "And whate’er the future brings,"
+          },
+          {
+            "dynamic": null,
+            "text": "Glorify Thy name."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "If thou callest o the cross,"
+          },
+          {
+            "dynamic": null,
+            "text": "And its shadow shall come,"
+          },
+          {
+            "dynamic": null,
+            "text": "Turning all my gain to loss."
+          },
+          {
+            "dynamic": null,
+            "text": "Shrouding heart and home;"
+          },
+          {
+            "dynamic": null,
+            "text": "Let me think how Thy dear Son"
+          },
+          {
+            "dynamic": null,
+            "text": "To His glory fame,"
+          },
+          {
+            "dynamic": null,
+            "text": "And in deepest woe pray on,"
+          },
+          {
+            "dynamic": null,
+            "text": "“Glorify thy name”"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 171,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN ODUN TITUN",
+    "meter": "7.5.7.5. D.",
+    "title": "Ki a le ma yin Olorun l’ogo li ohun gbogbo nipa Jesu Kristi",
+    "scripture": "I Pet. 4:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Baba je nya Odun yi"
+          },
+          {
+            "dynamic": null,
+            "text": "Si mimo fun O,"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ipokipo t’o wu O"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati fi mi si,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nko gbodo ko ’banuje"
+          },
+          {
+            "dynamic": null,
+            "text": "Tabi irora,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyi sa l’adura mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo Toko Re"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Om’ owo ha le pase"
+          },
+          {
+            "dynamic": null,
+            "text": "Biti on y’o gbe?"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife Baba le du ni"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ebun rere bi?"
+          },
+          {
+            "dynamic": null,
+            "text": "’Jojumo n’lwo nfun wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ju b’a ti bere,"
+          },
+          {
+            "dynamic": null,
+            "text": "Laidu wa l’ohun t’o le"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbe oko Re ga."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Ninu anu, b’Iwo ba"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun mi, li ayo,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o je k’ewa aye mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Tubo tan jade,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je k’okan mi ma f’ayo"
+          },
+          {
+            "dynamic": null,
+            "text": "Korin iyin Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun t’ola ba mu wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "“Ogo f’oko Re.”"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "B’O mu ’ponju wa ba mi"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ona mi s’okun"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ere mi di adanu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ilemi kan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ki nranti bi Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "Se de ’nu ogo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ngbadura n’nu ’ponju,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "“Ogo f’oko Re.”"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

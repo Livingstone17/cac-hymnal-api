@@ -1,0 +1,138 @@
+{
+  "id": 77,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "C.M",
+  "title": "Oun li Oluwa awon luwa ati Oba awon oba.",
+  "scripture": "Ifi. 17:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gbogbo aye, gbe Jesu ga,"
+        },
+        {
+          "dynamic": "Di",
+          "text": "Angel’, e wole fun;"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "E mu ade Oba Re wa,"
+        },
+        {
+          "dynamic": "F",
+          "text": "Se l’Oba awon Oba"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "E se l’Oba ein Martyr,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti npe ni pepe Re;"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "Gbe gbongbo igi, Jese ga"
+        },
+        {
+          "dynamic": "F",
+          "text": "Se L’Oba awon oba"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Eyin iru omo Israeli’,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti a ti rapada;"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "E ki Eni t’o gba yin la,"
+        },
+        {
+          "dynamic": "F",
+          "text": "Se l’Oba awon oba."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Gbogbo eniyan elese"
+        },
+        {
+          "dynamic": null,
+          "text": "Ranti ‘banuje yin;"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "E ti ‘kogun yin s’ese Re,"
+        },
+        {
+          "dynamic": "F",
+          "text": "Se l’Oba awon oba"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Ki gbogbo orile ede,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni gbogbo agbaye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won ki, ‘”kabiyesile”"
+        },
+        {
+          "dynamic": null,
+          "text": "Se l’Oba awon oba"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A ba le pel’awon t’orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati ma juba Re;"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "K’a bale jo jumo korin,"
+        },
+        {
+          "dynamic": "Ff",
+          "text": "Se l’Oba awon oba"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

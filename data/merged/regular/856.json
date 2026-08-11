@@ -1,0 +1,217 @@
+{
+  "id": 856,
+  "type": "regular",
+  "english": {
+    "id": 856,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER AND SUPPLICATION",
+    "meter": "11.10.11.10.",
+    "title": "Lord of our life, and God of our salvation",
+    "scripture": "Ps. 33:20",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord of our life, and God of our salvation,"
+          },
+          {
+            "dynamic": null,
+            "text": "Star of our night, and Hope of every nation,"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear and receive Thy church’s supplication,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lord God Almighty."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "See round Thine ark the hungry billows curling!"
+          },
+          {
+            "dynamic": null,
+            "text": "See how Thy foes their banners are unfurling!"
+          },
+          {
+            "dynamic": null,
+            "text": "Lord, while their darts envenomed they are hurling,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou canst preserve us."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord, Thou canst help when earthly armour faileth;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lord, Thou canst save when sin itself assaileth;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lord, o’er Thy rock nor death nor hell prevaileth;"
+          },
+          {
+            "dynamic": null,
+            "text": "Grant us Thy peace, Lord."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Peace, in our hearts, our evil thoughts assuaging,"
+          },
+          {
+            "dynamic": null,
+            "text": "Peace, in Thy church, where brothers are engaging,"
+          },
+          {
+            "dynamic": null,
+            "text": "Peace, when the world its busy war is waging;"
+          },
+          {
+            "dynamic": null,
+            "text": "Calm thy foes raging!"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Grant us Thy help till backward they are driven;"
+          },
+          {
+            "dynamic": null,
+            "text": "Grant them Thy truth, that they may be forgiven;"
+          },
+          {
+            "dynamic": null,
+            "text": "Grant peace on earth, or after we have striven,"
+          },
+          {
+            "dynamic": null,
+            "text": "Peace in Thy heaven."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 856,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "11.11.11.5",
+    "title": "Okan wa duro de Oluwa: On ni iranlowo 'wa ati asa wa.",
+    "scripture": "OD. 33:20",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olorun emi wa at’igbala wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Mole okunkun on ’reti gbogb’aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbo, ki O si gba ebe ijo Re yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olodumare."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Wo bi ibinu ti yi Ijo Re ka,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo b’awon ota Re ti nt’asia won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi won si ti nju oko oloro won,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo le pa wa mo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "’Wo le ’ranwo b’iranwo aye ye,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo le gba ni low’ese ti npa ni run,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Iku at’esu ko le bor’ijo Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "F’alafia fun wa."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ran wa lowo tit’ ota o pehinda"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun won l’oto Re, k’a le dariji won"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a r’alafia l’aye, leyin ija wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Alafia l’orun."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "id": 953,
+  "type": "regular",
+  "english": {
+    "id": 953,
+    "language": "english",
+    "type": "regular",
+    "category": "THE SECOND COMING",
+    "meter": "15.11.15.11.& Ref.",
+    "title": "When the trumpet of the Lord shall sound",
+    "scripture": "I Cor. 15:52",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When the trumpet of the Lord shall sound, and time shall be no more,"
+          },
+          {
+            "dynamic": null,
+            "text": "And the morning, breaks, eternal, bright and fair;"
+          },
+          {
+            "dynamic": null,
+            "text": "When the saved of earth shall gather over on the other shore,"
+          },
+          {
+            "dynamic": null,
+            "text": "And the roll is called up yonder, I’ll be there."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "On that bright and cloudless morning when the dead in Christ shall rise,"
+          },
+          {
+            "dynamic": null,
+            "text": "And the glory of His resurrection share;"
+          },
+          {
+            "dynamic": null,
+            "text": "When His chosen ones shall gather to their home beyond the skies,"
+          },
+          {
+            "dynamic": null,
+            "text": "And the roll is called up yonder, I’ll be there."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let us labour for the Master from the dawn till setting sun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let us talk of all His wondrous love and care;"
+          },
+          {
+            "dynamic": null,
+            "text": "Then when all of life is over, and our work on earth is done,"
+          },
+          {
+            "dynamic": null,
+            "text": "And the roll is called up yonder, I’ll be there."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "When the roll is called up yonder,"
+        },
+        {
+          "dynamic": null,
+          "text": "When the roll is called up yonder,"
+        },
+        {
+          "dynamic": null,
+          "text": "When the roll is called up yonder,"
+        },
+        {
+          "dynamic": null,
+          "text": "When the roll is called up yonder, I'll be there."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 953,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN NIPA AWON ENIA OLORUN",
+    "meter": "15.11.15.11.& Ref.",
+    "title": "Nitori ipeyo dun, a o siji awon oku dide.",
+    "scripture": "I Kor. 15:52",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Gbati ipe Oluwa ba dun, t’aye y’o si fo Lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti imole Ojo titun y’o si de;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigbati awon omo igbala ba pejo l’oke,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’a ba si p’oruko nibe, uno wa m’be,"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "L’oro ojo na t’awon oku n’nu Kristi y’o jinde,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti won y’o si pin n’nu ogo ajinde;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbati awon ayanfe y’o peji si ode orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’a ba si p’oruko l’ohun, un o wa n’be."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Jeki a fi gbogbo akoko wa sise f’Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "Jeki a royin ife iyanu Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigbati a ba si pari ire ije wa l’aye,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "T’a'ba si p’oruko l’ohun, un o wa n’be."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "’Gbat’ a ba p’oruko l’ohun,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ a ba p’oruko l’ohun,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ a ba p’oruko l’ohun,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Nipa ore-ofe nikan, un o wa n’be."
+        }
+      ]
+    }
+  }
+}

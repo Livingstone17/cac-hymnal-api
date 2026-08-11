@@ -1,0 +1,142 @@
+{
+  "id": 148,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IBI KRISTI",
+  "meter": "8.8.8.6.8.8.8.8. & Ref.",
+  "title": "Ogo ni fun Olorun loke orun.",
+  "scripture": "Lk. 2:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ogo f’Olorun lok’orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo; ogo ni fQlorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo f’Olorun lok’orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Li orin wa loni"
+        },
+        {
+          "dynamic": null,
+          "text": "Orin ti owuro ayo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti a bi Omo Dafidi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ogun orun ko; awa."
+        },
+        {
+          "dynamic": null,
+          "text": "Si fe dapo mo ogun na."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ogo f Olorun lok’orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo, ogo ni f’Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo f’Olorun lok’orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Li orin wa loni."
+        },
+        {
+          "dynamic": null,
+          "text": "Anu ti a nri gba fi han"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi ife Re ti tobi to."
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki a gb’ohun wa soke"
+        },
+        {
+          "dynamic": null,
+          "text": "Korin iyin Olugbala."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ogo f’Olorun lok’orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo, ogo ni f’Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo f’Olorun lok’orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Li orin wa loni."
+        },
+        {
+          "dynamic": "p",
+          "text": "Je ki awa le duro pe"
+        },
+        {
+          "dynamic": null,
+          "text": "Niwaju ’te Olugbala"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a korin pe l’awon angel’,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’awon eni ’rapada."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Ogo, fOlorun lok’orun"
+      },
+      {
+        "dynamic": null,
+        "text": "Ogo, fOlorun lok’orun"
+      },
+      {
+        "dynamic": null,
+        "text": "Ogo, ogo, ogo, ogo,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ogo, fOlorun loke."
+      }
+    ]
+  }
+}

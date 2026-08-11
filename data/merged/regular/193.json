@@ -1,0 +1,268 @@
+{
+  "id": 193,
+  "type": "regular",
+  "english": {
+    "id": 193,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION / TESTIMONY",
+    "meter": "7.6.8.6.7.6.11. & Ref.",
+    "title": "I have a precious Saviour,",
+    "scripture": "I Tim: 1:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I have a precious Saviour,"
+          },
+          {
+            "dynamic": null,
+            "text": "He came from Heav’n above"
+          },
+          {
+            "dynamic": null,
+            "text": "And died for me on Calvary,"
+          },
+          {
+            "dynamic": null,
+            "text": "To prove His matchless love"
+          },
+          {
+            "dynamic": null,
+            "text": "This love so freely given,"
+          },
+          {
+            "dynamic": null,
+            "text": "He offers now to you;"
+          },
+          {
+            "dynamic": null,
+            "text": "Won’t you let my Saviour be your Saviour too?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I have a loving Saviour,"
+          },
+          {
+            "dynamic": null,
+            "text": "He hears me when I call;"
+          },
+          {
+            "dynamic": null,
+            "text": "He helps to bear each load of care,"
+          },
+          {
+            "dynamic": null,
+            "text": "And lifts me when I fall;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "So kind is He, so tender,"
+          },
+          {
+            "dynamic": null,
+            "text": "Compassionate and true,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won’t you let my Saviour be your Saviour too?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I have a faithful Saviour,"
+          },
+          {
+            "dynamic": null,
+            "text": "With me He will abide,"
+          },
+          {
+            "dynamic": null,
+            "text": "And hold my hand until I land"
+          },
+          {
+            "dynamic": null,
+            "text": "Upon the other side"
+          },
+          {
+            "dynamic": null,
+            "text": "Someday in all His glory,"
+          },
+          {
+            "dynamic": null,
+            "text": "My Saviour I shall view"
+          },
+          {
+            "dynamic": null,
+            "text": "Brother, won’t you let Him be your Saviour too?"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Won’t you let Him be your Saviour too?"
+        },
+        {
+          "dynamic": null,
+          "text": "He would prove a faithful friend to you;"
+        },
+        {
+          "dynamic": null,
+          "text": "He would purify your soul,"
+        },
+        {
+          "dynamic": null,
+          "text": "Keep you ever pure and whole,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won’t you let my Saviour be you Saviour too"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 193,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE SI IRONUPIWADA",
+    "meter": "7.6.8.6.7.6.11. & Ref.",
+    "title": "Pe Kristi Jesu wa si aye lati gba eleese la.",
+    "scripture": "I Tim. 1:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo ni Olugbala kan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Owa lati orun,"
+          },
+          {
+            "dynamic": "p",
+            "text": "O ku fun mi ni Kalfari"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati fi ’fe Re han,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Iru’fe t’On isimi"
+          },
+          {
+            "dynamic": null,
+            "text": "O nna ’wo Re si o,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo ko ha ni gba Jesu ni nitire"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Mo l’Olugbala rere,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ngb’ ohun ipe mi,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "O nru gbogbo wahala mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Om’ese mi duro,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "O s’oninure to be,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ol’anu at’oto,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo ko ha ni gba Jesu mi nitire?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Mo l’Olugbala toto,"
+          },
+          {
+            "dynamic": null,
+            "text": "On y’o ma ba mi gbe,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Yio si di owo mi mu"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi uno fi gunle,"
+          },
+          {
+            "dynamic": "mp",
+            "text": "L’ojo kan n’nu ogo Re"
+          },
+          {
+            "dynamic": "f",
+            "text": "Uno r’Olugbala mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ara, ’wo ko ha ni gba A l’Oluwa."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wo ko ha ni je ki O gba o,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oun y’O je ore toto fun o,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yio we okan re mo, yio si so di pipe"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo ko ha ni gba Jesu mi ni tire?"
+        }
+      ]
+    }
+  }
+}

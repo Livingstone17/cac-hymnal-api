@@ -1,0 +1,117 @@
+{
+  "id": 578,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "S.M.",
+  "title": "Igboiya lati wo inu ibi mimo nipase Eje Jesu.",
+  "scripture": "Heb. 10:19",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Sa wo ite-anu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro Re pe mi wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibe Jesu foju ’re han"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati gbo adura."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Eje etutu ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti a ti ta sile"
+        },
+        {
+          "dynamic": null,
+          "text": "Pese ebe t’o le bori"
+        },
+        {
+          "dynamic": null,
+          "text": "F’awon t’o nt’Olorun."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Bere ohun t’o fe,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo ko le bere ju;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’O t’eje Re sile"
+        },
+        {
+          "dynamic": null,
+          "text": "Kini y’o fi du o?"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ife Re le fun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ju bi mo ti fe lo;"
+        },
+        {
+          "dynamic": null,
+          "text": "A ma fun eni t’o bere"
+        },
+        {
+          "dynamic": null,
+          "text": "Ju bi won ti n felo."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Fun wa l’aworan Re"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ oju-rere Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki nle sin O nihinyi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki mba le ba O gbe."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

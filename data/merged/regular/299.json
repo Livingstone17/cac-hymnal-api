@@ -1,0 +1,196 @@
+{
+  "id": 299,
+  "type": "regular",
+  "english": {
+    "id": 299,
+    "language": "english",
+    "type": "regular",
+    "category": "CHRIST'S PASSION",
+    "meter": "C.M.",
+    "title": "Behold the Saviour of mankind",
+    "scripture": "John 19:30",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Behold the Saviour of mankind"
+          },
+          {
+            "dynamic": null,
+            "text": "Nailed to the shameful tree!"
+          },
+          {
+            "dynamic": null,
+            "text": "How vast the love that Him inclined"
+          },
+          {
+            "dynamic": null,
+            "text": "To bleed and die for thee!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hark, how He groans, while nature shakes,"
+          },
+          {
+            "dynamic": null,
+            "text": "And earth’s strong pillars bend;"
+          },
+          {
+            "dynamic": null,
+            "text": "The temple’s veil in sunder breaks,"
+          },
+          {
+            "dynamic": null,
+            "text": "The solid marbles rend."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "“’Tis done!” The precious ransom’s paid,"
+          },
+          {
+            "dynamic": null,
+            "text": "“Receive My soul,” He cries!"
+          },
+          {
+            "dynamic": null,
+            "text": "See where He bows His sacred head!"
+          },
+          {
+            "dynamic": null,
+            "text": "He bows His head, and dies!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "But soon He’ll break death’s envious chain,"
+          },
+          {
+            "dynamic": null,
+            "text": "And in full glory shine:"
+          },
+          {
+            "dynamic": null,
+            "text": "O Lamb of God! was ever pain,"
+          },
+          {
+            "dynamic": null,
+            "text": "Was ever love, like Thine?"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 299,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IJIYA ATI AGBELEBU KRISTI",
+    "meter": "C.M.",
+    "title": "Sa ro ti Eniti O farada iru isoro-odi yi lati odo awon elese si ara won.",
+    "scripture": "Heb. 12:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Wo Olugbala araye"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ A kan m’agbelebu!"
+          },
+          {
+            "dynamic": null,
+            "text": "Ifena ti po to, t’O fe"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati wa ku fun O!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Gbo’kerora Re! bo ti ke,"
+          },
+          {
+            "dynamic": null,
+            "text": "Isele nla-nla se;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ikele tempil pin me j i,"
+          },
+          {
+            "dynamic": "pp",
+            "text": "Okuta re sisan."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Opari! Ati san’gbese,"
+          },
+          {
+            "dynamic": "di",
+            "text": "O ke, ‘ ‘gba emi Mi”;"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo b’O ti te ori Re ba,"
+          },
+          {
+            "dynamic": "pp",
+            "text": "O te ba O si ku."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Laipe, y’O ja ide iku"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo Re y’o si tan;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Olugbala, ko Ji ’rora;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Tabi ’fe bi Tire."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "id": 626,
+  "type": "regular",
+  "english": {
+    "id": 626,
+    "language": "english",
+    "type": "regular",
+    "category": "ASSURANCE & TRUST",
+    "meter": "8.4.8.4.8.8.8.4.",
+    "title": "Through the love of God our Saviour",
+    "scripture": "2 Kings 4:26",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Through the love of God our Saviour"
+          },
+          {
+            "dynamic": null,
+            "text": "All win be well;"
+          },
+          {
+            "dynamic": null,
+            "text": "Free and changeless is His favour"
+          },
+          {
+            "dynamic": null,
+            "text": "All, is well"
+          },
+          {
+            "dynamic": null,
+            "text": "Precious is the blood that heal'd in"
+          },
+          {
+            "dynamic": null,
+            "text": "Perfect is the grace that seal'd us"
+          },
+          {
+            "dynamic": null,
+            "text": "Strong the hand stretch'd forth to shield us,"
+          },
+          {
+            "dynamic": null,
+            "text": "All, all is well."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Though we pass through tribulation,"
+          },
+          {
+            "dynamic": null,
+            "text": "All win be well;"
+          },
+          {
+            "dynamic": null,
+            "text": "Christ hath purchased full salvation,"
+          },
+          {
+            "dynamic": null,
+            "text": "All, all is well;"
+          },
+          {
+            "dynamic": null,
+            "text": "Happy still in God confiding;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fruitful, if in Christ abiding,"
+          },
+          {
+            "dynamic": null,
+            "text": "Holy, through the spirit’s guiding,"
+          },
+          {
+            "dynamic": null,
+            "text": "All must be well."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We expect a bright tomorrow;"
+          },
+          {
+            "dynamic": null,
+            "text": "All will be well;"
+          },
+          {
+            "dynamic": null,
+            "text": "Faith can sing through days of sorrow,"
+          },
+          {
+            "dynamic": null,
+            "text": "All, all is well;"
+          },
+          {
+            "dynamic": null,
+            "text": "On our Father’s love relying,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus every need supplying."
+          },
+          {
+            "dynamic": null,
+            "text": "Then in living or in dying"
+          },
+          {
+            "dynamic": null,
+            "text": "All must be well."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 626,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBEKELE",
+    "meter": "8.4.8.4.8.8.8.4.",
+    "title": "Alafia kio wa bi? Alafia ni.",
+    "scripture": "II A. Qba 4:26",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "N ipa ife Olugbala,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki y’o si nkan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oju rere Re ki pada,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki y’o si nkan;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Owon l’eje t’o wo wa san;"
+          },
+          {
+            "dynamic": null,
+            "text": "Pipe l’edidi or’ofe;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Agbara l’owo t’o gba ni"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko le si nkan."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Bi a wa ninu iponju,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ki y’o si nkan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Igbala kikun ni tiwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki y’o si nkan,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Igbekele Olorun dun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbigbe inu Kristi l’ere,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi si nso wa di mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko le si nkan."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ojo ola yio dara,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki y’o si nkan,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "’Gbagbo le korin n’nu ’ponju"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki y’o si nkan,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Agbekele ’fe Baba wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu nfun wa l’ohun gbogbo"
+          },
+          {
+            "dynamic": "di",
+            "text": "Ni yiye tabi ni kiku;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ko le si nkan."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

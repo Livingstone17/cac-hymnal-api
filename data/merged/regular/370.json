@@ -1,0 +1,322 @@
+{
+  "id": 370,
+  "type": "regular",
+  "english": {
+    "id": 370,
+    "language": "english",
+    "type": "regular",
+    "category": "THE HOLY SPIRIT",
+    "meter": "C.M.",
+    "title": "When God of old came down from heav’n",
+    "scripture": "Gen. 1:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When God of old came down from heav’n,"
+          },
+          {
+            "dynamic": null,
+            "text": "In pow'r and wrath He came;"
+          },
+          {
+            "dynamic": null,
+            "text": "Before His feet the clouds were riven,"
+          },
+          {
+            "dynamic": null,
+            "text": "Half darkness and half flame."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "But when He came the second time"
+          },
+          {
+            "dynamic": null,
+            "text": "He came in pow’r and love;"
+          },
+          {
+            "dynamic": null,
+            "text": "Softer than gale at morning prime"
+          },
+          {
+            "dynamic": null,
+            "text": "Hovered His holy Dove."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The fires that rush’d on Sinai down"
+          },
+          {
+            "dynamic": null,
+            "text": "In sadden torrents dread"
+          },
+          {
+            "dynamic": null,
+            "text": "Now gently light, a glorious crown,"
+          },
+          {
+            "dynamic": null,
+            "text": "On every sainted head."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And as on Israel's awe-struck ear"
+          },
+          {
+            "dynamic": null,
+            "text": "The voice exceeding loud,"
+          },
+          {
+            "dynamic": null,
+            "text": "The trump that angels quake to hear,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thrill’d from the deep, dark cloud:"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "So, when the Spirit of our God"
+          },
+          {
+            "dynamic": null,
+            "text": "Came down His flock to find,"
+          },
+          {
+            "dynamic": null,
+            "text": "A voice from heav’n was heard, abroad,"
+          },
+          {
+            "dynamic": null,
+            "text": "A rushing mighty wind."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "It fills the Church of God; it fills"
+          },
+          {
+            "dynamic": null,
+            "text": "The sinful world around;"
+          },
+          {
+            "dynamic": null,
+            "text": "Only in stubborn hearts and wills"
+          },
+          {
+            "dynamic": null,
+            "text": "No place for it is found."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, Lord; come, Wisdom, Love, and Pow’r,"
+          },
+          {
+            "dynamic": null,
+            "text": "Open our ears to hear;"
+          },
+          {
+            "dynamic": null,
+            "text": "Let us not miss the accepted hour:"
+          },
+          {
+            "dynamic": null,
+            "text": "Save, Lord, by love or fear."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 370,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "EMI MIMO",
+    "meter": "C.M.",
+    "title": "Emi Olorun si nrababa loju omi.",
+    "scripture": "Gen. 1:2.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "’G banit’ Olorun sokale,"
+          },
+          {
+            "dynamic": null,
+            "text": "O wa ni ibinu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ara si nsan niwaju Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Okunkun oun ina."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Nigbat’O wa nigba keji,"
+          },
+          {
+            "dynamic": null,
+            "text": "O wa ninu ife;"
+          },
+          {
+            "dynamic": "pp",
+            "text": "Emi Re si ntu ni lara"
+          },
+          {
+            "dynamic": null,
+            "text": "B’afefe owuro"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ina Sinai ijo kini,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’OWO re mbu s’oke,"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Sokale jeje bi ade,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si ori gbogbo won."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Bi ohun eru na ti dun"
+          },
+          {
+            "dynamic": null,
+            "text": "L’eti Israeli,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’iro ipe, ti angeli"
+          },
+          {
+            "dynamic": null,
+            "text": "Wariri lati gbo"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Be gege nigbat’ Emi wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Bale awon Tire,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Iro kan si ti orun wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Iro iji lile."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "O nkun ijo Jesu, o nkun"
+          },
+          {
+            "dynamic": null,
+            "text": "Aye ese yi ka,"
+          },
+          {
+            "dynamic": "mp",
+            "text": "L’okan alaigboran nikan"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni aye ko si fun."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Wa, ogbon, Ife at’ Ipa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun wa leti igbo;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ka ma so akoko wa nu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ’fe Re le gba wa."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "id": 880,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "D.C.M.",
+  "title": "IWO ni ibi ipamo.",
+  "scripture": "OD. 32:7",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu,’Wo n’ibi ;sadi mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo ni mo gbekele;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro Re n’iranlowo mi"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Emi alailera,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nko ni ejo lati ro"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’ohun ti un o wi;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Eyi to pe, Jesu mi ku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu mi ku fun mi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Igba iji’danwo ba nja,"
+        },
+        {
+          "dynamic": null,
+          "text": "T'ota ndoju ko mi"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ite anu n’isadi mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibe n’ireti mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan mi yio sa t’O wa"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba’banuje ba de;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ayo okan mi l’eyi pe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu mi ku fun mi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Larin iyonu t’o wuwo"
+        },
+        {
+          "dynamic": null,
+          "text": "T’eniyan ko le gba;"
+        },
+        {
+          "dynamic": null,
+          "text": "Larin ibanuje okan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati ’rora ara,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ki lole fun mi n’isimi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati suru b’eyi?"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o ns’eleri l’okan mi pe"
+        },
+        {
+          "dynamic": "f",
+          "text": "Jesu mi ku fun mi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

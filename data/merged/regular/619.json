@@ -1,0 +1,196 @@
+{
+  "id": 619,
+  "type": "regular",
+  "english": {
+    "id": 619,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER & AFFLICTION",
+    "meter": "7.7.7.7.",
+    "title": "O Almighty, used Thy rod",
+    "scripture": "Ps. 6:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Almighty, used Thy rod"
+          },
+          {
+            "dynamic": null,
+            "text": "To touch thou my head gently,"
+          },
+          {
+            "dynamic": null,
+            "text": "Make Thou Thine anger to cease,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let me not fall under it."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Heal Thou my infirmity"
+          },
+          {
+            "dynamic": null,
+            "text": "Look on me, I seek Thy grace;"
+          },
+          {
+            "dynamic": null,
+            "text": "This alone, my only plea"
+          },
+          {
+            "dynamic": null,
+            "text": "Look on me in Thy mercy."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Who is it, deep in the grave"
+          },
+          {
+            "dynamic": null,
+            "text": "Who can talk of deliverance?"
+          },
+          {
+            "dynamic": null,
+            "text": "O Lord, sustain Thou my soul,"
+          },
+          {
+            "dynamic": null,
+            "text": "Utter Thy voice, I will live."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Look! He comes He heard my plea,"
+          },
+          {
+            "dynamic": null,
+            "text": "Here He comes, and shadows flee!"
+          },
+          {
+            "dynamic": null,
+            "text": "What glory surrounds me now!"
+          },
+          {
+            "dynamic": null,
+            "text": "O my soul, arise, and sing."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 619,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA FUN ANU",
+    "meter": "7.7.7.7.",
+    "title": "Oluwa, mase ba mi wi ni ibinu Re.",
+    "scripture": "OD. 6:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olorun, fi opa Re"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ba mi li ori jeje."
+          },
+          {
+            "dynamic": null,
+            "text": "Dawo ’binu Re duro,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nma subu labe re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Wo ailera mi yi san,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo mi, mo nwa ore Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyi nikan l’ebe mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo mi, nipa anu Re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Tal’ o wa n’isa-oku,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o le so ti gbala Re?"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa, d’okan mi ro,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Fohun, emi o si ye."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Wo! o de! o gb’ebe mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "O de! ojiji koja;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo si tun yi mi ka,"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan mi, dide, k’o yin."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

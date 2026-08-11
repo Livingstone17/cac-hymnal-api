@@ -1,0 +1,114 @@
+{
+  "id": 842,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "8.8.8.",
+  "title": "Oluwa mbe fun mi, emi ki yio beru: kili eniyan le fe si mi?",
+  "scripture": "OD. 118:6",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Un o se foya ojo ibi?"
+        },
+        {
+          "dynamic": null,
+          "text": "Tabi ki nma beru ota"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu papa ni odi mi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Bo ti wu k’ija gbona to!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka mase gbo pe emi nsa;"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Tori Jesu l’apata mi"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Nko m’ohun to le de, nko mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi nki yo ti se wa l’aini"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Jesu l’O mo; Y’O si pese"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Bi mo kun f’ese at’osi,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Mo le sunmo ite-anu"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Tori Jesu l’ododo mi"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "B’adura mi ko nilari,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Sibe ’reti mi ki o ye;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Tori Jesu mbebe loke"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Aye at’esu nde si mi;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Sugbon Olorun wa fun mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu l’ohun gbogbo fun mi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

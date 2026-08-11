@@ -1,0 +1,196 @@
+{
+  "id": 345,
+  "type": "regular",
+  "english": {
+    "id": 345,
+    "language": "english",
+    "type": "regular",
+    "category": "THE RESURRECTION",
+    "meter": "S.M.",
+    "title": "The Lord is risen indeed",
+    "scripture": "I Cor. 15:20",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Lord is risen indeed"
+          },
+          {
+            "dynamic": null,
+            "text": "Is the glad message true?"
+          },
+          {
+            "dynamic": null,
+            "text": "Those who saw that the Saviour died"
+          },
+          {
+            "dynamic": null,
+            "text": "Saw Him also risen."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Lord is risen indeed"
+          },
+          {
+            "dynamic": null,
+            "text": "This is the truth indeed"
+          },
+          {
+            "dynamic": null,
+            "text": "Mercy and truth in warm embrace"
+          },
+          {
+            "dynamic": null,
+            "text": "They were past enemies."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Lord is risen indeed"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy work is now complete"
+          },
+          {
+            "dynamic": null,
+            "text": "Our Saviour broke the sting of death"
+          },
+          {
+            "dynamic": null,
+            "text": "And pow’r of death vanquished."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "“The Lord is risen indeed\""
+          },
+          {
+            "dynamic": null,
+            "text": "The grave cannot hold Him"
+          },
+          {
+            "dynamic": null,
+            "text": "The saints who died also arose"
+          },
+          {
+            "dynamic": null,
+            "text": "And they shall no more die."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 345,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "AJINDE",
+    "meter": "S.M.",
+    "title": "Kristi ti jinde kuro ninu oku",
+    "scripture": "I. Kor. 15:20.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "“O luwa ji loto,”"
+          },
+          {
+            "dynamic": null,
+            "text": "Ihin na ha s'oto?"
+          },
+          {
+            "dynamic": "p",
+            "text": "Won ti ri p’Olugbala ku,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Won ri l’aye pelu."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "“Oluwa ji loto”"
+          },
+          {
+            "dynamic": null,
+            "text": "Oto ko fe ju yi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Anu at’otito pade,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti won ti ns’ota ri."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "“Oluwa ji loto,”"
+          },
+          {
+            "dynamic": null,
+            "text": "Ise Re l’o setan;"
+          },
+          {
+            "dynamic": "f",
+            "text": "A da ide onigbowo,"
+          },
+          {
+            "dynamic": null,
+            "text": "A se apa iku."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "“Oluwa ji loto,”"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Boji ko le se mo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon t’o ku si ji pelu,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Won ki o si ku mo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

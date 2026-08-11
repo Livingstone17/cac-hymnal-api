@@ -1,0 +1,117 @@
+{
+  "id": 50,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "7.7.7.7",
+  "title": "Nitorina, isimi kan ku fun awon eniyan Olorun.",
+  "scripture": "Heb. 4:9",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "K’ojo ‘simi yi to tan,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a to lo f’ara le le,"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "Awa wole lese Re,"
+        },
+        {
+          "dynamic": "Di",
+          "text": "A nkorin iyin si O."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Fun anu ojo oni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun isimi l’ona wa,"
+        },
+        {
+          "dynamic": "F",
+          "text": "‘Wo nikan l’a f’ope fun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa at’Oba wa,"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Isin wa ko nilari"
+        },
+        {
+          "dynamic": null,
+          "text": "Aura wa lu m’ese,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon ‘Wo l’o nfese ji"
+        },
+        {
+          "dynamic": null,
+          "text": "Or’-ofe Re to fun wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Je k’ife Re ma to wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’a ti rin ‘nu aye yi,"
+        },
+        {
+          "dynamic": "Mp",
+          "text": "Nigbat’ajo wa ba pin,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a le simi l’odo Re."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "K’ojo ‘simi wonyi je"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibere ayo orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’a ti nrin ajo wa lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ‘simi ti ko lopin."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

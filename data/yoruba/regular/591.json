@@ -1,0 +1,138 @@
+{
+  "id": 591,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "C.M.",
+  "title": "Emi o gbe oju mi si ori oke wonni nibiti iranlowo mi ti nwa.",
+  "scripture": "OD. 121:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ran wa lowo, Oluwa wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Li akoko aini;"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ero, l’oro ati n’ise,"
+        },
+        {
+          "dynamic": null,
+          "text": "Li ojo wa gbogbo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Nigbati irobinuje"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu k’okan wa gbogbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’okan wa si tutu si O"
+        },
+        {
+          "dynamic": null,
+          "text": "Jowo, ran wa lowo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mu ki igbagbo wa po si,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa adura wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "B’igbagbo wa ba ti po to,"
+        },
+        {
+          "dynamic": null,
+          "text": "Be ni a o ri gba to."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "B’awa’do Re bi alejo,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a wole, t’antoro."
+        },
+        {
+          "dynamic": null,
+          "text": "Erun ori tabili Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iba eyini to."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Sugbon, Oluwa alanu,"
+        },
+        {
+          "dynamic": null,
+          "text": "O kio s’aifun wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Erun ori tabili Re"
+        },
+        {
+          "dynamic": null,
+          "text": "J’ayo, ’mole iye."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ran wa lowo lat’ oke wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ao ni ’ranwo miran;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ran wa lowo k’a je Tire"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ aye ati l’orun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

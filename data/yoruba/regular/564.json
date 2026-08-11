@@ -1,0 +1,218 @@
+{
+  "id": 564,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "8.7.8.7.6.7.",
+  "title": "Ojo ibukun yo si ro",
+  "scripture": "Esek. 34:26",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Oluwa, mo gbo pe, Iwo"
+        },
+        {
+          "dynamic": null,
+          "text": "Nro ojo ’bukun kiri;"
+        },
+        {
+          "dynamic": null,
+          "text": "Itunu fun okan are,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ro ojo na s’ori mi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ma koja, Baba Olore,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi ese mi tile po,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo le fi mi sile, sugbon"
+        },
+        {
+          "dynamic": "p",
+          "text": "Je k’anu Re ba le mi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ma koja, mi, Olugbala,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’emi le ro mo O,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Emi nwa oju rere Re,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Pe mi mo awon t’O npe,"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ma koja mi, Emi mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "’WO le laju afoju,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eleri itoye Jesu,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Soro ase na simi,"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Mo ti sun fonfon nin’ese,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo bi O ninu koja,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Aye ti de okan mi, jo,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Tu mi, k’O dariji mi,"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ife Olorun, ti ki ye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eje Krist’ iyebiye,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Ore-Ofe alaini won"
+        },
+        {
+          "dynamic": "di",
+          "text": "Gbe gbogbo re ga n’nu mi."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ma koja mi, dariji mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fa mi mora, Oluwa,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "’Gba O nfi’bukun felomi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma sai f’ibukun fun mi,"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "An’ emi, an’emi"
+      },
+      {
+        "dynamic": "pp",
+        "text": "Ro ojo na s’ori mi."
+      },
+      {
+        "dynamic": null,
+        "text": "An’ emi, an’emi"
+      },
+      {
+        "dynamic": null,
+        "text": "Je k’anu Re ba le mi."
+      },
+      {
+        "dynamic": null,
+        "text": "An’ emi, an’emi"
+      },
+      {
+        "dynamic": null,
+        "text": "Pe mi mo awon t’O npe."
+      },
+      {
+        "dynamic": null,
+        "text": "An’ emi, an’ emi"
+      },
+      {
+        "dynamic": null,
+        "text": "Soro ase na simi."
+      },
+      {
+        "dynamic": null,
+        "text": "An’emi, an’emi"
+      },
+      {
+        "dynamic": null,
+        "text": "Tu mi, k’O dariji mi."
+      },
+      {
+        "dynamic": null,
+        "text": "An’ emi, an’emi"
+      },
+      {
+        "dynamic": null,
+        "text": "Gbe gbogbo re ga n’nu mi."
+      },
+      {
+        "dynamic": null,
+        "text": "An’emi, an’ emi"
+      },
+      {
+        "dynamic": "p",
+        "text": "Ma sai fi’bukun fun mi."
+      }
+    ]
+  }
+}

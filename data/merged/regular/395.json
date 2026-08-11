@@ -1,0 +1,322 @@
+{
+  "id": 395,
+  "type": "regular",
+  "english": {
+    "id": 395,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "8.5.8.3.",
+    "title": "Art thou weary, art thou languid",
+    "scripture": "Heb. 11:6",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Art thou weary, art thou languid,"
+          },
+          {
+            "dynamic": null,
+            "text": "Art thou sore distressed?"
+          },
+          {
+            "dynamic": null,
+            "text": "“Come to Me,” saith One, “and coming,"
+          },
+          {
+            "dynamic": null,
+            "text": "Be at rest.”"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hath He marks to lead me to Him,"
+          },
+          {
+            "dynamic": null,
+            "text": "If He be my Guide?"
+          },
+          {
+            "dynamic": null,
+            "text": "In His feet and hands are wound prints,"
+          },
+          {
+            "dynamic": null,
+            "text": "And His side."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hath He diadem, as monarch,"
+          },
+          {
+            "dynamic": null,
+            "text": "That His brow adorns?"
+          },
+          {
+            "dynamic": null,
+            "text": "Yes, a crown in very surety,"
+          },
+          {
+            "dynamic": null,
+            "text": "But of thorns."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "If I find Him, if I follow,"
+          },
+          {
+            "dynamic": null,
+            "text": "What His guerdon here?"
+          },
+          {
+            "dynamic": null,
+            "text": "Many a sorrow, many a labor,"
+          },
+          {
+            "dynamic": null,
+            "text": "Many a tear."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "If I still hold closely to Him,"
+          },
+          {
+            "dynamic": null,
+            "text": "What hath He at last?"
+          },
+          {
+            "dynamic": null,
+            "text": "Sorrow vanquished, labor ended,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jordan passed."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "If I ask Him to receive me,"
+          },
+          {
+            "dynamic": null,
+            "text": "Will He say me nay?"
+          },
+          {
+            "dynamic": null,
+            "text": "Not till earth and not till Heaven"
+          },
+          {
+            "dynamic": null,
+            "text": "Pass away."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Finding, following, keeping, struggling,"
+          },
+          {
+            "dynamic": null,
+            "text": "Is He sure to bless?"
+          },
+          {
+            "dynamic": null,
+            "text": "Saints, apostles, prophets, martyrs,"
+          },
+          {
+            "dynamic": null,
+            "text": "Answer, Yes!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 395,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IHINRERE",
+    "meter": "8.5.8.3.",
+    "title": "On ni olusesan fun awon ti ofi arabale wa.",
+    "scripture": "Heb. 11:6.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Are mu o, aye su o,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lala po fun o?"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Jesu ni “Wa si odo Mi,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ko simi”"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ami wo l’emi o fi mo"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe On l’O npe mi?"
+          },
+          {
+            "dynamic": "p",
+            "text": "Am’iso wa lowo ati"
+          },
+          {
+            "dynamic": null,
+            "text": "Ese Re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "O Ha ni ade bi Oba"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti mo le fi mo?"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Toto ade wa l’ori Re,"
+          },
+          {
+            "dynamic": "p",
+            "text": "T’egun ni."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Bi mo ba ri, bi mo tele,"
+          },
+          {
+            "dynamic": null,
+            "text": "Kini ere mi?"
+          },
+          {
+            "dynamic": "p",
+            "text": "Opolopo iya ati"
+          },
+          {
+            "dynamic": null,
+            "text": "’Banuje"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Bi mo tele tit’aye mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Kini un o ri gba?"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ekun a d’opin un o simi"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Tit’aye."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Bi mo bere pe k’Ogbami"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’O ko fun mi bi?"
+          },
+          {
+            "dynamic": "f",
+            "text": "B’orun at’aye nkoja lo"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ko je ko."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Bi mo ba ri bi mo tele,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’O ha bukun mi?"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Awon ogun orun wipe,"
+          },
+          {
+            "dynamic": null,
+            "text": "“Yio se”."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

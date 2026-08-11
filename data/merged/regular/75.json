@@ -1,0 +1,280 @@
+{
+  "id": 75,
+  "type": "regular",
+  "english": {
+    "id": 75,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE AND ADORATION",
+    "meter": null,
+    "title": "Oh for a thousand tongues to sing",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh for a thousand tongues to sing"
+          },
+          {
+            "dynamic": null,
+            "text": "My dear Redeemer’s praise,"
+          },
+          {
+            "dynamic": null,
+            "text": "The glories of my God and King,"
+          },
+          {
+            "dynamic": null,
+            "text": "The triumphs of His grace !"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus the name that charms our fears"
+          },
+          {
+            "dynamic": null,
+            "text": "That bids our sorrows cease;"
+          },
+          {
+            "dynamic": null,
+            "text": "Tis music in the sinners ears;"
+          },
+          {
+            "dynamic": null,
+            "text": "Tis life, and health, and peace."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He breaks the pow'r of cancell’d sin"
+          },
+          {
+            "dynamic": null,
+            "text": "And sets the prisoner free;"
+          },
+          {
+            "dynamic": null,
+            "text": "His blood can make the foulest clean;"
+          },
+          {
+            "dynamic": null,
+            "text": "His blood avail’d for me."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He speaks and, listening to His voice,"
+          },
+          {
+            "dynamic": null,
+            "text": "New life the dead receive;"
+          },
+          {
+            "dynamic": null,
+            "text": "The mournful broken hearts rejoice,"
+          },
+          {
+            "dynamic": null,
+            "text": "The humble poor believe."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hear Him, ye deaf; His praise, ye dumb,"
+          },
+          {
+            "dynamic": null,
+            "text": "Your loosen’d tongues employ;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ye blind, behold your Saviour come."
+          },
+          {
+            "dynamic": null,
+            "text": "And leap, ye lame, for joy!"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My gracious Master and my God"
+          },
+          {
+            "dynamic": null,
+            "text": "Assist me to proclaim"
+          },
+          {
+            "dynamic": null,
+            "text": "And spread through all the earth abroad"
+          },
+          {
+            "dynamic": null,
+            "text": "The honours of Thy name,"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 75,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "C.M",
+    "title": "Emi mi si yo si Oorun Olugbala mi.",
+    "scripture": "Lk. 1:47",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Emi ‘ba n’egberun ahon,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ‘yin Olugbala,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo Olorun Oba mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Isegun ore Re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Jesu t’o seru wa d’ayo"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o mu banuje tan"
+          },
+          {
+            "dynamic": null,
+            "text": "Orin ni l’eti elese"
+          },
+          {
+            "dynamic": "Cr",
+            "text": "iey at’ilera"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "O segun agbara ese"
+          },
+          {
+            "dynamic": null,
+            "text": "O da onde sile,"
+          },
+          {
+            "dynamic": "Di",
+            "text": "Eje Re le w’eleri mo,"
+          },
+          {
+            "dynamic": "P",
+            "text": "Eje Re seun fun mi"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "O soro, oku gb’ohun Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "O gba emi titun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Onirobinuje y’ayo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Otosi si gbagbo"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Odi, e korin iyin re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Aditi, gbohun Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Afoju, Olugbala de,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayaro, fo f’ayo"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Baba mi at’Olorun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun mi ni ‘ranwo Re;"
+          },
+          {
+            "dynamic": "Ff",
+            "text": "Ki nle ro ka gbogbo aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ola oruko Re."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

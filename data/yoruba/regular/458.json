@@ -1,0 +1,138 @@
+{
+  "id": 458,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "6.6.6.6.",
+  "title": "Oro Re ni fitila fun ese mi ati imolesi ipa ona mi.",
+  "scripture": "OD. 119:105",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu oro Re ye,"
+        },
+        {
+          "dynamic": null,
+          "text": "O si nto ’sise wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’o ba gba gbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o l’ayo on ’mole."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Nigb’ota sunmo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro Re l’odi wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro itunu ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iko igbala ni."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "B’igbi at’okunkun"
+        },
+        {
+          "dynamic": null,
+          "text": "Tile bo wa mole;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "’Mole Re yo to wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o si dabobo wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Tani le so ayo,"
+        },
+        {
+          "dynamic": null,
+          "text": "To le ka isura"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti oro Re nfi fun"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan onirele"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oro anu o nfi"
+        },
+        {
+          "dynamic": null,
+          "text": "’Lera fun alaye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro iye o nfi"
+        },
+        {
+          "dynamic": "p",
+          "text": "Itunu feni nku."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Awa iba le mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Eko ti O nkoni;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki a ba le fe O."
+        },
+        {
+          "dynamic": null,
+          "text": "K’a si le sunmo O."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,91 @@
+{
+  "id": 125,
+  "language": "english",
+  "type": "regular",
+  "category": "ADVENT",
+  "meter": "8.7.8.7.",
+  "title": "Come, Thou long expected Jesus",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Come, Thou long expected Jesus"
+        },
+        {
+          "dynamic": null,
+          "text": "Born to set Thy people free;"
+        },
+        {
+          "dynamic": null,
+          "text": "From our fears and sins release us,"
+        },
+        {
+          "dynamic": null,
+          "text": "Let us find our rest in Thee."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Israel’s Strength and Consolation,"
+        },
+        {
+          "dynamic": null,
+          "text": "Hope of all the earth Thou art;"
+        },
+        {
+          "dynamic": null,
+          "text": "Dear Desire of every nation,"
+        },
+        {
+          "dynamic": null,
+          "text": "Joy of every longing heart."
+        },
+        {
+          "dynamic": null,
+          "text": "Born Thy people to deliver,"
+        },
+        {
+          "dynamic": null,
+          "text": "Born a child and yet a King,"
+        },
+        {
+          "dynamic": null,
+          "text": "Born to reign in us forever,"
+        },
+        {
+          "dynamic": null,
+          "text": "Now Thy gracious kingdom bring."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "By Thine own eternal Spirit"
+        },
+        {
+          "dynamic": null,
+          "text": "Rule in all our hearts alone;"
+        },
+        {
+          "dynamic": null,
+          "text": "By Thine all sufficient merit,"
+        },
+        {
+          "dynamic": null,
+          "text": "Raise us to Thy glorious throne."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

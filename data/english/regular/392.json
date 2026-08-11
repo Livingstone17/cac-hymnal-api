@@ -1,0 +1,94 @@
+{
+  "id": 392,
+  "language": "english",
+  "type": "regular",
+  "category": "INVITATION",
+  "meter": "S.M. & Ref.",
+  "title": "I am the Way, the Saviour said",
+  "scripture": "John 14:6",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "“I am the Way,” the Saviour said,"
+        },
+        {
+          "dynamic": null,
+          "text": "And I would follow on,"
+        },
+        {
+          "dynamic": null,
+          "text": "Content to know that after night"
+        },
+        {
+          "dynamic": null,
+          "text": "Shall break a glorious dawn."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "“I am the Truth,\" then Truth shall be"
+        },
+        {
+          "dynamic": null,
+          "text": "A beacon light to guide,"
+        },
+        {
+          "dynamic": null,
+          "text": "My bark across the stormy sea"
+        },
+        {
+          "dynamic": null,
+          "text": "To where still waters glide."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "“I am the Life,” there is no death,"
+        },
+        {
+          "dynamic": null,
+          "text": "For me to fear, nor dread,"
+        },
+        {
+          "dynamic": null,
+          "text": "Since by His all atoning blood,"
+        },
+        {
+          "dynamic": null,
+          "text": "My life to His is wed."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "I am the Way, the Truth and the Life,"
+      },
+      {
+        "dynamic": null,
+        "text": "No man cometh unto the Father but by me,"
+      },
+      {
+        "dynamic": null,
+        "text": "I am the Way, the Truth and the Life,"
+      },
+      {
+        "dynamic": null,
+        "text": "No man cometh unto the Father but by me."
+      }
+    ]
+  }
+}

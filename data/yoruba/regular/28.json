@@ -1,0 +1,146 @@
+{
+  "id": 28,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ALE",
+  "meter": "8.8.8.D",
+  "title": "Nitori Oluwa yio je imole ainipekun Fun O.",
+  "scripture": "Isa. 60:20",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu, bukun wa k’a to lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbin oro Re si wa lokan;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o si mu k’ife gbigbona"
+        },
+        {
+          "dynamic": null,
+          "text": "Kun okan ilowowo wa,"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "Nigba yiye at’iku wa,"
+        },
+        {
+          "dynamic": "P",
+          "text": "Jesu jare, se ‘mole wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ile ti su, orun ti wo,"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Wo si ti siro iwa wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Die nisegun wa loni,,"
+        },
+        {
+          "dynamic": null,
+          "text": "Isubu wa lo p’apoju"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu, dariji wa, fun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ayo ati eru mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "At’okan ti ko l’abawon,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka ba le jo Ol’ajo tan."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Lala dun, tori’Wo se ri;"
+        },
+        {
+          "dynamic": null,
+          "text": "Aniyan fere, O se ri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma je k’a gbo t’ara nikan,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ma bo sinu idewo"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "A mbe O ‘awon alaini,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’elese at’awon t’a fe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki anu Re mu wa yo,"
+        },
+        {
+          "dynamic": null,
+          "text": "‘wo Jesu l’ohun gbogbo wa."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu bukun wa, ile su,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tikara Re, wa ba wa gbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Angel’ ere nso ile wa"
+        },
+        {
+          "dynamic": null,
+          "text": "A tun f’ojo kan sunmo O"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

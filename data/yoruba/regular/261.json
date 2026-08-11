@@ -1,0 +1,136 @@
+{
+  "id": 261,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORE-OFE ATI IGBALA",
+  "meter": "S.M. & Ref.",
+  "title": "Ore ofe Jesu Kristi Oluwa ki o pelu nyin.",
+  "scripture": "IKor. 16:23",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ore-ofe, l’ oko"
+        },
+        {
+          "dynamic": null,
+          "text": "Adun ni l’eti wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbohun-gbohun re y’o gba orun kan"
+        },
+        {
+          "dynamic": null,
+          "text": "Aye y’o gbo pelu."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ore-ofe l’o ko"
+        },
+        {
+          "dynamic": null,
+          "text": "Oruko mi l’orun"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o fi mi fun Od’agutan,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O gba iya mi je-"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ore-Ofe to mi"
+        },
+        {
+          "dynamic": null,
+          "text": "S’ona alafia,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ntoju mi l’ojojumo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni irin ajo mi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ore-ofe ko mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi a ti ’gbadura;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "O pa mi mo titi d’oni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Kosi je ki nsako."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Je k’ ore-ofe yi"
+        },
+        {
+          "dynamic": null,
+          "text": "F’agbara fokan mi;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ki nle fi gbogbo ipa mi"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ ojo mi fun O"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "Ore-Ofe sa"
+      },
+      {
+        "dynamic": null,
+        "text": "N’igbekele mi,"
+      },
+      {
+        "dynamic": "p",
+        "text": "Jesu ku fun araye,"
+      },
+      {
+        "dynamic": "pp",
+        "text": "O ku fun mi pelu."
+      }
+    ]
+  }
+}

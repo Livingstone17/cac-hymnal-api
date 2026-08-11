@@ -1,0 +1,280 @@
+{
+  "id": 369,
+  "type": "regular",
+  "english": {
+    "id": 369,
+    "language": "english",
+    "type": "regular",
+    "category": "THE HOLY SPIRIT",
+    "meter": "8.6.8.4.",
+    "title": "Our blest Redeemer, ere He breathed",
+    "scripture": "John 14:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Our blest Redeemer, ere He breathed"
+          },
+          {
+            "dynamic": null,
+            "text": "His tender last farewell,"
+          },
+          {
+            "dynamic": null,
+            "text": "A Guide, a Comforter bequeath'd,"
+          },
+          {
+            "dynamic": null,
+            "text": "With us to dwell."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He came an semblance of a dove,"
+          },
+          {
+            "dynamic": null,
+            "text": "With shearing wings outspread,"
+          },
+          {
+            "dynamic": null,
+            "text": "The holy balm of peace and love"
+          },
+          {
+            "dynamic": null,
+            "text": "On each to shed."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He comes sweet influence to impart,"
+          },
+          {
+            "dynamic": null,
+            "text": "A gracious, willing guest,"
+          },
+          {
+            "dynamic": null,
+            "text": "While He can find one humble heart"
+          },
+          {
+            "dynamic": null,
+            "text": "Wherein to rest."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And His that gentle voice we hear,"
+          },
+          {
+            "dynamic": null,
+            "text": "Soft as the breath of even,"
+          },
+          {
+            "dynamic": null,
+            "text": "That checks each fault, that calms each fear,"
+          },
+          {
+            "dynamic": null,
+            "text": "And speaks of heaven."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And every virtue we possess,"
+          },
+          {
+            "dynamic": null,
+            "text": "And every conquest won,"
+          },
+          {
+            "dynamic": null,
+            "text": "And every thought of holiness,"
+          },
+          {
+            "dynamic": null,
+            "text": "Are His alone."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Spirit of purity and grace,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our weakness, pitying see;"
+          },
+          {
+            "dynamic": null,
+            "text": "O make our hearts Thy dwelling place,"
+          },
+          {
+            "dynamic": null,
+            "text": "And worthier Thee."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 369,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "EMI MIMO",
+    "meter": "8.6.8.4.",
+    "title": "Emi o si bere lowo Baba On o si fun nyin li Olutunu miran ki o le ba nyin gbe titi.",
+    "scripture": "Jn. 14:16,",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Olurapada wa, k’On to"
+          },
+          {
+            "dynamic": null,
+            "text": "Dagbere ikehin,"
+          },
+          {
+            "dynamic": null,
+            "text": "O fi Olutunu fun ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti mba wa gbe."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "O wa ni awo adaba,"
+          },
+          {
+            "dynamic": null,
+            "text": "O na iye bo wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Otan ’fe on alafia"
+          },
+          {
+            "dynamic": null,
+            "text": "S’ori aye."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "O de, O mu ’wa rere wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Alejo Olore;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbat’ O ba r’okan irele"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati magbe."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Tire l’ohun jeje tangbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun kelekele;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti mbani wi, ti nl’eru lo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nso t’orun."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Gbogbo iwa rere ta nhu"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo isegun wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo ero iwa mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "Tire ni won."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Emi Mimo Olutunu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi ’yonu be wa wo,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Jo s’okan wa ni ’bugbe"
+          },
+          {
+            "dynamic": null,
+            "text": "Re Koye fun O."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

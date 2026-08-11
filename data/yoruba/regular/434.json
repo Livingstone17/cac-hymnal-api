@@ -1,0 +1,131 @@
+{
+  "id": 434,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "8.8.8.6. & Ref.",
+  "title": "E ji iji ododo.",
+  "scripture": "IKor.l5:34",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ji, so agbara Re d’otun"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbe ’hamora ogun re WO;"
+        },
+        {
+          "dynamic": null,
+          "text": "A o segun gbogbo ota,"
+        },
+        {
+          "dynamic": null,
+          "text": "Kristi yo si joba."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "O ti pe t’awon Omo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nse ’yapa lori eko;"
+        },
+        {
+          "dynamic": null,
+          "text": "Won gbagbe pe l’ori ’sokan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni On lo aye Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "E papo li agbara Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Aye yin yo ,si je ere;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Laipe e o ni isegun,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Tori Krist’ y'o joba."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "O ye ka sise f’Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ise wa ko ni je asan;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "A ko gbodo pada s'ehin,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Tori Krist’ y’o joba."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "Krist’ y’o joba"
+      },
+      {
+        "dynamic": null,
+        "text": "Krist’ y’o joba,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ireti wa n’nu Re ko ye;"
+      },
+      {
+        "dynamic": null,
+        "text": "Krist’ y’o joba,"
+      },
+      {
+        "dynamic": null,
+        "text": "Krist’ y’o joba,"
+      },
+      {
+        "dynamic": null,
+        "text": "Krist’ y’o joba,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ireti wan’nu Re ko ye"
+      },
+      {
+        "dynamic": null,
+        "text": "Krist’ y’o joba."
+      }
+    ]
+  }
+}

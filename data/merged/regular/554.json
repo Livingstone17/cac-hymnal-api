@@ -1,0 +1,280 @@
+{
+  "id": 554,
+  "type": "regular",
+  "english": {
+    "id": 554,
+    "language": "english",
+    "type": "regular",
+    "category": "SUNDAY SCHOOL",
+    "meter": null,
+    "title": "After six days that he has worked",
+    "scripture": "Exodus 20:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "After six days that he has worked"
+          },
+          {
+            "dynamic": null,
+            "text": "He rested on the seventh day"
+          },
+          {
+            "dynamic": null,
+            "text": "He commanded us to do the same"
+          },
+          {
+            "dynamic": null,
+            "text": "And keep that day hollow’d for him."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We want to fulfill that command"
+          },
+          {
+            "dynamic": null,
+            "text": "In this thy holy house today"
+          },
+          {
+            "dynamic": null,
+            "text": "As long as we are here today"
+          },
+          {
+            "dynamic": null,
+            "text": "Let us know that thou are here too."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "As we open thy holy book"
+          },
+          {
+            "dynamic": null,
+            "text": "Let us read with humility"
+          },
+          {
+            "dynamic": null,
+            "text": "Let us know that thou speaks to us"
+          },
+          {
+            "dynamic": null,
+            "text": "And let us listen to thy word."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Show us the meaning by Thyself"
+          },
+          {
+            "dynamic": null,
+            "text": "We are so simple and unwise"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy words are very deep indeed"
+          },
+          {
+            "dynamic": null,
+            "text": "And our understanding is small."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come and be with all our teachers"
+          },
+          {
+            "dynamic": null,
+            "text": "Anoint them with the Holy Ghost"
+          },
+          {
+            "dynamic": null,
+            "text": "Give them the understanding Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "However deep Thy word may be."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And when we shall depart this place"
+          },
+          {
+            "dynamic": null,
+            "text": "Please Lord be with us on Thy way"
+          },
+          {
+            "dynamic": null,
+            "text": "That we may keep remembering Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Until another Sunday School."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 554,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN FUN AWON OMODE",
+    "meter": "L.M.",
+    "title": "Ranti ojo isimi lati ya si mimo",
+    "scripture": "Eks. 20:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "L eyin ’jo mefa t’ o sise,"
+          },
+          {
+            "dynamic": null,
+            "text": "O simi ni ijo keje,"
+          },
+          {
+            "dynamic": null,
+            "text": "O pase fun wa k’ a se be,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki a si pa OJO na mo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A wa lati m’ase na se,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu ile Re yi loni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Niwon ’gbat’ a mbe nihinyi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jek’a mo p’O mbe lodo wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Bi ao ti s’ iwe mimo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jek’ ale ka pelu ’rele,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a le mo pe ’Wo l’o nsoro,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ateti si eko Re."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Tumo re fun wa fun’ra Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Alailogbon sa li awa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oro Re sa jinle pupo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oye wa ko si to fun u."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Pelu awon oluko wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi Emi Mimo Re fun won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki O ma ko won n’itumo,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’o ti wu k’ijinle na to."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Nigbat’ a ba kuro nihin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jo masai pelu ona wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a le ma se iranti Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi ojo’simi miran."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

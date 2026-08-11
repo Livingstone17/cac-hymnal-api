@@ -1,0 +1,324 @@
+{
+  "id": 451,
+  "type": "regular",
+  "english": {
+    "id": 451,
+    "language": "english",
+    "type": "regular",
+    "category": "THE WORD OF GOD",
+    "meter": null,
+    "title": "Shine Thou upon us, Lord",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Shine Thou upon us, Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "True light of men, to-day;"
+          },
+          {
+            "dynamic": null,
+            "text": "And through the written word"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy very self display;"
+          },
+          {
+            "dynamic": null,
+            "text": "That so, from hearts which burn"
+          },
+          {
+            "dynamic": null,
+            "text": "With gazing on Thy face,"
+          },
+          {
+            "dynamic": null,
+            "text": "The little ones may learn"
+          },
+          {
+            "dynamic": null,
+            "text": "The wonders of thy grace."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Breathe Thou upon us, Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy Spirit’s living flame,"
+          },
+          {
+            "dynamic": null,
+            "text": "That so with one accord"
+          },
+          {
+            "dynamic": null,
+            "text": "Our lips may tell Thy name;"
+          },
+          {
+            "dynamic": null,
+            "text": "Give Thou the hearing ear,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fix Thou the wandering thought,"
+          },
+          {
+            "dynamic": null,
+            "text": "That those we teach may hear"
+          },
+          {
+            "dynamic": null,
+            "text": "The great things Thou has wrought."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Speak Thou for us, O Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "In all we say of Thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "According to Thy word"
+          },
+          {
+            "dynamic": null,
+            "text": "Let all our teaching be;"
+          },
+          {
+            "dynamic": null,
+            "text": "That so Thy lambs may know"
+          },
+          {
+            "dynamic": null,
+            "text": "Their own true Shepherd’s voice,"
+          },
+          {
+            "dynamic": null,
+            "text": "Where’er He leads them go,"
+          },
+          {
+            "dynamic": null,
+            "text": "And in His love rejoice."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Live Thou within us, Lord;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy mind and will be ours;"
+          },
+          {
+            "dynamic": null,
+            "text": "Be Thou belov’d, adored,"
+          },
+          {
+            "dynamic": null,
+            "text": "And served, with all our pow’rs;"
+          },
+          {
+            "dynamic": null,
+            "text": "That so our lives may teach"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy children what Thou art,"
+          },
+          {
+            "dynamic": null,
+            "text": "And plead, by more than speech,"
+          },
+          {
+            "dynamic": null,
+            "text": "For Thee with every heart."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 451,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "6.6.6.6.D.",
+    "title": "Emi o si pelu enu re, Emi o si ko o li eyiti iwo o wi.",
+    "scripture": "Eks. 4:12",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Tan ’mole Re si wa"
+          },
+          {
+            "dynamic": null,
+            "text": "L’oni yi, Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi ara Re han wa"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu oro mimo Re:"
+          },
+          {
+            "dynamic": null,
+            "text": "Jo m’okan wa gbona,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ka ma wo oju Re"
+          },
+          {
+            "dynamic": null,
+            "text": "K’awon ’mode le ko"
+          },
+          {
+            "dynamic": null,
+            "text": "Iyanu ore Re"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Mi si wa, Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ina emi mimo;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ka le fi okan kan"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbe oruko Re ga;"
+          },
+          {
+            "dynamic": null,
+            "text": "JO fi eti igbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’okan ironu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun awon ti a nko"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ohun nla t’O ti se."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ba ni so Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oro Re ti a nso;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jeki eko wa je"
+          },
+          {
+            "dynamic": null,
+            "text": "Gegebi oro Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’awon agutan Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Le ma mo ohun Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ibit’Onto won si"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ki won si le ma yo."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Gbe ’nu wa Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ife Re je tiwa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo nikan la o fi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ipa wa gbogbo sin;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’iwa wa je eko,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun awon omo Re,"
+          },
+          {
+            "dynamic": "di",
+            "text": "Ko si ma kede Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu gbogbo okan."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

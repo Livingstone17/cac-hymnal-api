@@ -1,0 +1,196 @@
+{
+  "id": 212,
+  "type": "regular",
+  "english": {
+    "id": 212,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "L.M.",
+    "title": "Ho! every one that thirsts, draw nigh!",
+    "scripture": "Isaiah 55:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ho! every one that thirsts, draw nigh!"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Tis God invites the fallen race:"
+          },
+          {
+            "dynamic": null,
+            "text": "Mercy and free salvation buy;"
+          },
+          {
+            "dynamic": null,
+            "text": "Buy wine, and milk, and gospel grace."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come to the living waters, come!"
+          },
+          {
+            "dynamic": null,
+            "text": "Sinners, obey your Maker’s call,"
+          },
+          {
+            "dynamic": null,
+            "text": "Return, ye weary wanderers, home,"
+          },
+          {
+            "dynamic": null,
+            "text": "And find My grace is free for all!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "See from the Rock a fountain rise!"
+          },
+          {
+            "dynamic": null,
+            "text": "For you in healing streams it rolls;"
+          },
+          {
+            "dynamic": null,
+            "text": "Money ye need not bring nor price,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ye lab'ring, burden’d, sin-sick souls."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Nothing ye in exchange shall give,"
+          },
+          {
+            "dynamic": null,
+            "text": "Leave all you have and are behind;"
+          },
+          {
+            "dynamic": null,
+            "text": "Frankly the gift of God receive,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pardon and peace in Jesus find."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 212,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "L.M.",
+    "title": "Nje gbogbo eniti ongbe ngbe, e wa si ibi omi.",
+    "scripture": "Isa. 55:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Gbogbo eni t’ongbe ngbe, wa!"
+          },
+          {
+            "dynamic": "f",
+            "text": "Olorun npe gbogb’ elese;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ran anu on ’gbala lofe;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ra or’-ofe ihinrere."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Wa s’ibi omi iye, wa!"
+          },
+          {
+            "dynamic": null,
+            "text": "Elese, je ’pe Eleda,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pada, asako, bo wa ’le,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ofeni ore mi fun yin!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Wo apatati nsun jade!"
+          },
+          {
+            "dynamic": null,
+            "text": "Isun ’marale nsan fun o,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyin ti eru ese npa,"
+          },
+          {
+            "dynamic": null,
+            "text": "E wa, laimu owo L’OWO."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ko s’iparo t’e le mu wa,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "E f ini yin gbogbo seyin,"
+          },
+          {
+            "dynamic": "f",
+            "text": "F’igboya gb’ebun Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni idariji n’nu Jesu."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

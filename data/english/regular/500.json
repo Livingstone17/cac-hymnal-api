@@ -1,0 +1,54 @@
+{
+  "id": 500,
+  "language": "english",
+  "type": "regular",
+  "category": "THE LORD'S SUPPER",
+  "meter": "C.M.",
+  "title": "Be known to us in breaking bread",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Be known to us in breaking bread,"
+        },
+        {
+          "dynamic": null,
+          "text": "But do not then depart;"
+        },
+        {
+          "dynamic": null,
+          "text": "Saviour, abide with us, and spread"
+        },
+        {
+          "dynamic": null,
+          "text": "Thy table in our heart."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "There sup with us in love divine;"
+        },
+        {
+          "dynamic": null,
+          "text": "Thy body and Thy blood,"
+        },
+        {
+          "dynamic": null,
+          "text": "That living bread, that heavenly wine,"
+        },
+        {
+          "dynamic": null,
+          "text": "Be our immortal food."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

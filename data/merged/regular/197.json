@@ -1,0 +1,334 @@
+{
+  "id": 197,
+  "type": "regular",
+  "english": {
+    "id": 197,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "10.10.10.10.",
+    "title": "Yet there is room",
+    "scripture": "Luk 14:22",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "“Yet there is room” The Lamb's bright hall of song,"
+          },
+          {
+            "dynamic": null,
+            "text": "With its fair glory, beckons thee along:"
+          },
+          {
+            "dynamic": null,
+            "text": "Room, room, still room! oh, enter, enter now!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Day is declining, and the sun is low;"
+          },
+          {
+            "dynamic": null,
+            "text": "The shadows lengthen, light makes haste to go"
+          },
+          {
+            "dynamic": null,
+            "text": "Room, room, still room! oh, enter, enter now!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The bridal hall is filling for the feast"
+          },
+          {
+            "dynamic": null,
+            "text": "Pass in, pass in, and be the Bridegroom's guest."
+          },
+          {
+            "dynamic": null,
+            "text": "Room, room, still room! oh, enter, enter now!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Yet there is room! still open stands the gate-"
+          },
+          {
+            "dynamic": null,
+            "text": "The gate of love; it is not yet too late:"
+          },
+          {
+            "dynamic": null,
+            "text": "Room, room, still room! oh, enter, enter now!"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Pass in! pass in! That banquet is for thee:"
+          },
+          {
+            "dynamic": null,
+            "text": "That cup of everlasting love is free;"
+          },
+          {
+            "dynamic": null,
+            "text": "Room, room, still room, oh, enter, enter now!"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All heav’n is there! all joy! Go in, go in!"
+          },
+          {
+            "dynamic": null,
+            "text": "The angels beckon thee the prize to win:"
+          },
+          {
+            "dynamic": null,
+            "text": "Room, room, still room, oh, enter, enter now!"
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Louder and sweeter sounds the loving call;"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, ling’rer, come! enter that festal hall:"
+          },
+          {
+            "dynamic": null,
+            "text": "Room, room, still room, oh, enter, enter now!"
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "It fills, it fills, that hall of jubilee!"
+          },
+          {
+            "dynamic": null,
+            "text": "Make haste, make haste! 'tis not too full for thee!"
+          },
+          {
+            "dynamic": null,
+            "text": "Room, room, still room, oh enter, enter now!"
+          }
+        ]
+      },
+      {
+        "no": 9,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ere night that gate may close, and seal thy doom,"
+          },
+          {
+            "dynamic": null,
+            "text": "Then the last, low, long cry, \"No room, no room!”"
+          },
+          {
+            "dynamic": null,
+            "text": "No room, no room! oh, woeful cry! No room!”"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 197,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE SI IRONUPIWADA",
+    "meter": "10.10.10.",
+    "title": "A se bi O ti wi tan, aye si mbe sibe.",
+    "scripture": "Lk. 14:22",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "“Aye si mbe!” ile Od’agutan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ewa ogo re npe o pe “Ma bo”"
+          },
+          {
+            "dynamic": "p",
+            "text": "Wole, wole, wole nisisiyi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ojo lo tan, orun si fere wo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Okunkun de tan, ’mole nkoja lo,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Wole, wole, wole nisisiyi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ile iyawo na kun fun ase;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Wole, wole to oko ’yawo lo;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Wole, wole, wole nisisiyi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "O nkun! o nkun! ile ayo na nkun"
+          },
+          {
+            "dynamic": null,
+            "text": "Yara! mase pe ko kun ju fun O!"
+          },
+          {
+            "dynamic": "p",
+            "text": "Wole, wole, wole nisisiyi."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "“Aye si mbe” ilekun si sile,"
+          },
+          {
+            "dynamic": null,
+            "text": "llekun ife, iwo ko pe ju,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Wole, wole, wole nisisiyi."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Wole, wole! tire ni Ase na."
+          },
+          {
+            "dynamic": null,
+            "text": "Wa gb’ebun ’fe ayeraye lofe!"
+          },
+          {
+            "dynamic": "p",
+            "text": "Wole, Wole, wole nisisiyi."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Kiki ayo lo wa nibe, wole!"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon angeli npe o fun ade,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Wole, wole, wole nisisiyi."
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": "ff",
+            "text": "L’ohun rara n’ipe ife na ndun!"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Wa ma jafara, Wole, ase na!"
+          },
+          {
+            "dynamic": "p",
+            "text": "Wole, wole, wole nisisiyi."
+          }
+        ]
+      },
+      {
+        "no": 9,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "K’ile to su, ilekun na le ti"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbanao k’abamo! “o se! o se!”"
+          },
+          {
+            "dynamic": "cr",
+            "text": "O se, o se, ko s’aye mo; o se!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

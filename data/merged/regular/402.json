@@ -1,0 +1,226 @@
+{
+  "id": 402,
+  "type": "regular",
+  "english": {
+    "id": 402,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "8.8.8.6.&Ref.",
+    "title": "Jesus, my Lord, to Thee I cry",
+    "scripture": "Ps. 51:17",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, my Lord, to Thee I cry;"
+          },
+          {
+            "dynamic": null,
+            "text": "Unless Thou help me, I must die;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, bring Thy free salvation nigh,"
+          },
+          {
+            "dynamic": null,
+            "text": "And take me as I am."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Helpless I am, and full of guilt;"
+          },
+          {
+            "dynamic": null,
+            "text": "But yet for me Thy blood was spilt,"
+          },
+          {
+            "dynamic": null,
+            "text": "And Thou canst make me what Thou wilt,"
+          },
+          {
+            "dynamic": null,
+            "text": "And take me as I am."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "No preparation can I make,"
+          },
+          {
+            "dynamic": null,
+            "text": "My best resolves I only break;"
+          },
+          {
+            "dynamic": null,
+            "text": "Yet save me for Thine own name’s sake,"
+          },
+          {
+            "dynamic": null,
+            "text": "And take me as I am!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Behold me Saviour, at Thy feet,"
+          },
+          {
+            "dynamic": null,
+            "text": "Deal with me as Thou seest meet;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy work begin, Thy work complete,"
+          },
+          {
+            "dynamic": null,
+            "text": "But take me as I am!"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "And take me as I am!"
+        },
+        {
+          "dynamic": null,
+          "text": "And take me as I am!"
+        },
+        {
+          "dynamic": null,
+          "text": "My only plea—Christ died for me!"
+        },
+        {
+          "dynamic": null,
+          "text": "Oh, take me as I am!"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 402,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "8.8.8.6. & Ref.",
+    "title": "Ebo Olorun ni irobinuje okan.",
+    "scripture": "OD. 51:17",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Oluwa mi, mo ke pe 0;"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o ku, b’O ko ran mi lowo"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu igbala Re to mi wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba mi bi mo ti ri,"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "pp",
+            "text": "Mo s’ailokun, ebi mi po;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ota ’je Re sile fun mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "O le se mi b’O ba ti fe,"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Ko si ohun ti mo le se,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nko le duro ti ’pinnu mi;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Jo, gba mi n’tori oko Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba mi bi mo ti ri."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Wo mi, mo wole l’ese Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Semi b’Oti to loju Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "S ise Re l’ase pari,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba mi bi mo tiri."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Gba mi bi mo ti ri (2)"
+        },
+        {
+          "dynamic": null,
+          "text": "Kristi ku fun mi l’ebe mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba mi bi mo ti ri."
+        }
+      ]
+    }
+  }
+}

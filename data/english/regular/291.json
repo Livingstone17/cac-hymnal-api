@@ -1,0 +1,54 @@
+{
+  "id": 291,
+  "language": "english",
+  "type": "regular",
+  "category": "CHRIST'S TRIUMPHAL ENTRY",
+  "meter": "7.6.8.6.",
+  "title": "Hosanna unto David’s son",
+  "scripture": "Matthew 21:9",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Hosanna unto David’s son,"
+        },
+        {
+          "dynamic": null,
+          "text": "Hosanna, raise the strain."
+        },
+        {
+          "dynamic": null,
+          "text": "For blessed is he that will come,"
+        },
+        {
+          "dynamic": null,
+          "text": "In the name of the Lord."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Hosanna unto David’s son"
+        },
+        {
+          "dynamic": null,
+          "text": "The angel host did sing;"
+        },
+        {
+          "dynamic": null,
+          "text": "All creatures, join the loud refrain,"
+        },
+        {
+          "dynamic": null,
+          "text": "Hosanna to our King."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

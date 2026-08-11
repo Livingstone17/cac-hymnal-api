@@ -1,0 +1,142 @@
+{
+  "id": 657,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IKORE ATI IDUPE",
+  "meter": "7.6.7.6.D.",
+  "title": "Niwon igba ti aye yio wa, igba irugbin ati ikore ki yio dopin.",
+  "scripture": "Gen. 8:22",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Aroko, a funrugbin"
+        },
+        {
+          "dynamic": null,
+          "text": "Sinu oko gbogbo,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Sugbpn owo Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o mu ’rugbin dagba;"
+        },
+        {
+          "dynamic": null,
+          "text": "O ran otu at’oru"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati mu eso pon,"
+        },
+        {
+          "dynamic": null,
+          "text": "Efufu ati orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ojo t’o nrinle."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "On nikan li Eleda"
+        },
+        {
+          "dynamic": null,
+          "text": "Orun ati aye;"
+        },
+        {
+          "dynamic": null,
+          "text": "O fun itanna l’ewa,"
+        },
+        {
+          "dynamic": null,
+          "text": "O mu irawo tan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Iji gba ohun Re gbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "O mbo awon eye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Paapaa awa omo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "L’O mbo lojojumo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Baba, a sope fun O,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ohun rere gbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ’gba ’rugbin on ’kore"
+        },
+        {
+          "dynamic": null,
+          "text": "F’emi ’lera, onje;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba ebun ti a mu wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun iseun-ife Re."
+        },
+        {
+          "dynamic": null,
+          "text": "Si gba okan ope wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo sa fe eyi ju."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "Ebun rere gbogbo"
+      },
+      {
+        "dynamic": null,
+        "text": "Lati orun wa ni;"
+      },
+      {
+        "dynamic": null,
+        "text": "Sope f’Oluwa, e sope"
+      },
+      {
+        "dynamic": null,
+        "text": "Fun gbogbo ife Re."
+      }
+    ]
+  }
+}

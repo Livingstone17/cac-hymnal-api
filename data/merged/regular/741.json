@@ -1,0 +1,280 @@
+{
+  "id": 741,
+  "type": "regular",
+  "english": {
+    "id": 741,
+    "language": "english",
+    "type": "regular",
+    "category": "CONSECRATION AND SERVICE",
+    "meter": "L.M.",
+    "title": "What shall we offer our good Lord",
+    "scripture": "Ps. 100:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "What shall we offer our good Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "Poor nothings, for His boundless grace?"
+          },
+          {
+            "dynamic": null,
+            "text": "Fain would we His great name record"
+          },
+          {
+            "dynamic": null,
+            "text": "And worthily set forth His praise."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Great object of our growing love,"
+          },
+          {
+            "dynamic": null,
+            "text": "To whom our more than all we owe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Open the fountain from above,"
+          },
+          {
+            "dynamic": null,
+            "text": "And let it our full souls o’erflow."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "So shall our lives Thy pow’r proclaim,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy grace for every sinner free;"
+          },
+          {
+            "dynamic": null,
+            "text": "Till all mankind shall learn Thy name,"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall all stretch out their hands to Thee."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Open a door which earth and hell"
+          },
+          {
+            "dynamic": null,
+            "text": "May strive to shut, but strive in vain;"
+          },
+          {
+            "dynamic": null,
+            "text": "Let Thy word richly in us dwell,"
+          },
+          {
+            "dynamic": null,
+            "text": "And let our gracious fruit remain."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O multiply the sower’s seed!"
+          },
+          {
+            "dynamic": null,
+            "text": "And fruit we every hour shall bear,"
+          },
+          {
+            "dynamic": null,
+            "text": "Throughout the world Thy gospel spread"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy everlasting' truth declare."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We all, in perfect love renown'd,"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall know the greatness of Thy pow’r,"
+          },
+          {
+            "dynamic": null,
+            "text": "Stand in the temple of our God"
+          },
+          {
+            "dynamic": null,
+            "text": "As pillars, and go out no more."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 741,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "L.M.",
+    "title": "E fi ayo sin Oluwa.",
+    "scripture": "OD. 100:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ki l’awa y’o fun Olorun"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun gbogbo ore Re si wa?"
+          },
+          {
+            "dynamic": "f",
+            "text": "A o f’ayo ranti Oko Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "A o si fi iyin Re han."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "IWO li olu ife wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’odo Re l’a nr’ohun gbogbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Si orisun lat’oke wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je k’o san si okan gbogbo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Be l’ao kede agbara Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ or’-ofe Re f’elese;"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi gbogb’ eda y’o mo O"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti won o si tewo si O."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Silekun sile fun ‘se Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’aye at’esu ki o le si,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je k’oro Re ma gbe ’nu wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki eso na k’o wa titi."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "’Bukun eso afunrugbin,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a le ma so eso titi;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a tan ’hinrere Re k’aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati otito Re titi."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "A o mo titobi ipa Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gba t’a ba se wa pe n’ife;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi owon n’ile Olorun."
+          },
+          {
+            "dynamic": null,
+            "text": "L’ao duro, t’ao ni jade mo"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

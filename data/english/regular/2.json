@@ -1,0 +1,123 @@
+{
+  "id": 2,
+  "language": "english",
+  "type": "regular",
+  "category": "MORNING HYMNS",
+  "meter": "8.7.8.7.D.",
+  "title": "Love divine, all loves excelling",
+  "scripture": "Ps. 106:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Love divine, all loves excelling,"
+        },
+        {
+          "dynamic": null,
+          "text": "Joy of heaven to earth come down;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fix in us thy humble dwelling;"
+        },
+        {
+          "dynamic": null,
+          "text": "All thy faithful mercies crown!"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus, Thou art all compassion,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pure unbounded love Thou art;"
+        },
+        {
+          "dynamic": null,
+          "text": "Visit us with Thy salvation;"
+        },
+        {
+          "dynamic": null,
+          "text": "Enter every trembling heart."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Come, Almighty to deliver,"
+        },
+        {
+          "dynamic": null,
+          "text": "Let us all Thy life receive;"
+        },
+        {
+          "dynamic": null,
+          "text": "Suddenly return and never,"
+        },
+        {
+          "dynamic": null,
+          "text": "Never more Thy temples leave."
+        },
+        {
+          "dynamic": null,
+          "text": "Thee we would be always blessing,"
+        },
+        {
+          "dynamic": null,
+          "text": "Serve Thee as Thy hosts above,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pray and praise Thee without ceasing,"
+        },
+        {
+          "dynamic": null,
+          "text": "Glory in Thy perfect love."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Finish, then, Thy new creation;"
+        },
+        {
+          "dynamic": null,
+          "text": "Pure and spotless let us be."
+        },
+        {
+          "dynamic": null,
+          "text": "Let us see Thy great salvation"
+        },
+        {
+          "dynamic": null,
+          "text": "Perfectly restored in Thee;"
+        },
+        {
+          "dynamic": null,
+          "text": "Changed from glory into glory,"
+        },
+        {
+          "dynamic": null,
+          "text": "Till in heaven we take our place,"
+        },
+        {
+          "dynamic": null,
+          "text": "Till we cast our crowns before Thee,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lost in wonder, love, and praise."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

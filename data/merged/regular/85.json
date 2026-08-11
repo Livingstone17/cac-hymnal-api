@@ -1,0 +1,292 @@
+{
+  "id": 85,
+  "type": "regular",
+  "english": {
+    "id": 85,
+    "language": "english",
+    "type": "regular",
+    "category": "THE HOLY TRINITY",
+    "meter": "6.6.4.6.6.6.4.",
+    "title": "Father of heav’n above",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Father of heav’n above,"
+          },
+          {
+            "dynamic": null,
+            "text": "Dwelling in light and love,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ancient of days,"
+          },
+          {
+            "dynamic": null,
+            "text": "Light unapproachable,"
+          },
+          {
+            "dynamic": null,
+            "text": "Love inexpressible,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thee, the invisible,"
+          },
+          {
+            "dynamic": null,
+            "text": "Laud we and praise."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Christ the eternal Word,"
+          },
+          {
+            "dynamic": null,
+            "text": "Christ the incarnate Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "Saviour of all,"
+          },
+          {
+            "dynamic": null,
+            "text": "High throned above all height"
+          },
+          {
+            "dynamic": null,
+            "text": "God of God, Light of Light"
+          },
+          {
+            "dynamic": null,
+            "text": "Increate infinite,"
+          },
+          {
+            "dynamic": null,
+            "text": "On Thee we call."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O God the Holy Ghost"
+          },
+          {
+            "dynamic": null,
+            "text": "Whose fires of Pentecost"
+          },
+          {
+            "dynamic": null,
+            "text": "Burn evermore"
+          },
+          {
+            "dynamic": null,
+            "text": "In this far wilderness"
+          },
+          {
+            "dynamic": null,
+            "text": "Leave us not comfortless"
+          },
+          {
+            "dynamic": null,
+            "text": "Thee we love, Thee we bless"
+          },
+          {
+            "dynamic": null,
+            "text": "Thee we adore"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Strike your harps, heav’nly pow’rs"
+          },
+          {
+            "dynamic": null,
+            "text": "With your glad chants shall ours"
+          },
+          {
+            "dynamic": null,
+            "text": "Trembling ascend"
+          },
+          {
+            "dynamic": null,
+            "text": "All praise, O God to Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Three in One, One in Three"
+          },
+          {
+            "dynamic": null,
+            "text": "Praise everlastingly,"
+          },
+          {
+            "dynamic": null,
+            "text": "World without end"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 85,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "6.6.4.6.6.6.4.",
+    "title": "Tani ki yio beru, Oluwa ti ki yio si fi ogo fun oruko Re? Nitoripe iwo nikan soso ni Mimo.",
+    "scripture": "Ifi. 15:4.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Baba oke orun"
+          },
+          {
+            "dynamic": null,
+            "text": "T’imole at’ ife"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni ’gbani"
+          },
+          {
+            "dynamic": null,
+            "text": "’MOLE t’a ko le wo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife t’a ko le so"
+          },
+          {
+            "dynamic": null,
+            "text": "IWO Oba airi"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa yin O."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Kristi Omo laelae"
+          },
+          {
+            "dynamic": null,
+            "text": "’WO l’o di eniyan"
+          },
+          {
+            "dynamic": null,
+            "text": "Olugbala"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni giga julo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun Imole"
+          },
+          {
+            "dynamic": null,
+            "text": "Ai da at’ailopin"
+          },
+          {
+            "dynamic": null,
+            "text": "A ke pe O."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Iwo Emi Mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ina Pentikosi Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ntan titi lae."
+          },
+          {
+            "dynamic": null,
+            "text": "Ma sai tu wa ninu"
+          },
+          {
+            "dynamic": "p",
+            "text": "L’aye aginju yi"
+          },
+          {
+            "dynamic": "cr",
+            "text": "’Wo l’a fe, ’Wo la nyin"
+          },
+          {
+            "dynamic": null,
+            "text": "A juba Re."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Angel e lu duru,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’orin t’awa, ti nyin"
+          },
+          {
+            "dynamic": "p",
+            "text": "Jumo dalu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo fun Olorun"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Metalokan soso;"
+          },
+          {
+            "dynamic": null,
+            "text": "A yin O tit’ aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Ainipekun."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

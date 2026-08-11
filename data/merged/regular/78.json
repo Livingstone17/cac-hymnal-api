@@ -1,0 +1,260 @@
+{
+  "id": 78,
+  "type": "regular",
+  "english": {
+    "id": 78,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE AND ADORATION",
+    "meter": null,
+    "title": "Alleluia Song of Sweetness",
+    "scripture": "Rev 19:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Alleluia Song of Sweetness"
+          },
+          {
+            "dynamic": null,
+            "text": "Voice of joy that cannot dry"
+          },
+          {
+            "dynamic": null,
+            "text": "Alleluia is the anthem"
+          },
+          {
+            "dynamic": null,
+            "text": "Ever dear to choirs high"
+          },
+          {
+            "dynamic": null,
+            "text": "In the house of God abiding"
+          },
+          {
+            "dynamic": null,
+            "text": "Thus they sing eternally"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Alleluia church victorious"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou mayest lift the joyful strain"
+          },
+          {
+            "dynamic": null,
+            "text": "Alleluia songs of triumph"
+          },
+          {
+            "dynamic": null,
+            "text": "Well befit the ransomed train"
+          },
+          {
+            "dynamic": null,
+            "text": "Faint and feeble are out praises"
+          },
+          {
+            "dynamic": null,
+            "text": "While in exile we remain"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Alleluia may not always"
+          },
+          {
+            "dynamic": null,
+            "text": "Be our song while here below"
+          },
+          {
+            "dynamic": null,
+            "text": "Alleluia our transgressions"
+          },
+          {
+            "dynamic": null,
+            "text": "Make us for a while forgo"
+          },
+          {
+            "dynamic": null,
+            "text": "For the solemn time is coming"
+          },
+          {
+            "dynamic": null,
+            "text": "When our tears for sin must flow"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Therefore in our hymns we pray thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Grant us Blessed Trinity"
+          },
+          {
+            "dynamic": null,
+            "text": "At the last to keep Thine Easter"
+          },
+          {
+            "dynamic": null,
+            "text": "In our home beyond the sky"
+          },
+          {
+            "dynamic": null,
+            "text": "There to thee forever singing"
+          },
+          {
+            "dynamic": null,
+            "text": "Alleluia joyfully"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 78,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "8.7.8.7.8.7",
+    "title": "Mo gbohun nla kan ti opolopo eniyan Lorun, wipe Aleluya.",
+    "scripture": "Ifi 19:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Aleluya! Orin t’o dun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun ayo ti ki ku;"
+          },
+          {
+            "dynamic": null,
+            "text": "Aleluya! Orin didun,"
+          },
+          {
+            "dynamic": null,
+            "text": "A’won t’o wa lorun fe;"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ile ti Olorun mi ngbe"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni won nko tosantoru"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Aleluya! Ijo t’orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "E le korin ayo na"
+          },
+          {
+            "dynamic": null,
+            "text": "Aleluya! Orin ‘Segun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ye awon ta rapada"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa ero at’aljo"
+          },
+          {
+            "dynamic": "Di",
+            "text": "Iyin wa ko nilari"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Aleluya! Orin ayo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko ye wa nigba gbogbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Aleluya! Ohun aro,"
+          },
+          {
+            "dynamic": null,
+            "text": "Da mo orin ayo wa;"
+          },
+          {
+            "dynamic": "P",
+            "text": "Gba t’awa laye osi yi"
+          },
+          {
+            "dynamic": "Di",
+            "text": "A ni gbawe f’ese wa"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Iyin dapo m’adura wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbo tiwa, metalokan!"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu wa de ‘waju Re layo"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ar’Od’aguntan t’apa"
+          },
+          {
+            "dynamic": "F",
+            "text": "K’a le ma ko Aleluya"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibe lae ati laelae"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

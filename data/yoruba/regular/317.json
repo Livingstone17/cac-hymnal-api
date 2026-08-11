@@ -1,0 +1,117 @@
+{
+  "id": 317,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IYA JESU",
+  "meter": "7.7.7.8.",
+  "title": "A kegan Re, a si koo lodo awon eniyan.",
+  "scripture": "Isa. 53:3.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "E ni ’kanu! - oruko"
+        },
+        {
+          "dynamic": "cr",
+          "text": "T’a npe Omo Olorun;"
+        },
+        {
+          "dynamic": "f",
+          "text": "T’O wa gba elese la!"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Aleluya! Olugbala!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O farada eleya,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ada lebi nipomi!"
+        },
+        {
+          "dynamic": null,
+          "text": "Eje Re setu fun mi"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Aleluya! Olugbala!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Oto s’elese ni wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Alailabawon li On:"
+        },
+        {
+          "dynamic": null,
+          "text": "Nje loto lO setutu?"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Aleluya! Olugbala!"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "A gbe ko sori igi,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Okepe, Oti pari!"
+        },
+        {
+          "dynamic": null,
+          "text": "A gbe ga lorun n’isiyi:"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Aleluya! Olugbala!"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Gbat’ Oba Ogo b'a de,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Lati m’eni Re re ’le"
+        },
+        {
+          "dynamic": null,
+          "text": "Ao ko orin yi lotun"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Aleluya! Olugbala!"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

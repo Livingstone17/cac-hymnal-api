@@ -1,0 +1,280 @@
+{
+  "id": 709,
+  "type": "regular",
+  "english": {
+    "id": 709,
+    "language": "english",
+    "type": "regular",
+    "category": "WORSHIP AND PRAISE",
+    "meter": "S.M.",
+    "title": "Oh, bless the Lord, my soul!",
+    "scripture": "Ps 103:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh, bless the Lord, my soul!"
+          },
+          {
+            "dynamic": null,
+            "text": "His-grace to thee proclaim,"
+          },
+          {
+            "dynamic": null,
+            "text": "And all that is within me join"
+          },
+          {
+            "dynamic": null,
+            "text": "To bless His Holy Name."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh bless the Lord, my soul!"
+          },
+          {
+            "dynamic": null,
+            "text": "His mercies bear in mind"
+          },
+          {
+            "dynamic": null,
+            "text": "Forget not all His benefits;"
+          },
+          {
+            "dynamic": null,
+            "text": "The Lord to thee is kind."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He will not always chide;"
+          },
+          {
+            "dynamic": null,
+            "text": "He will with patience wait;"
+          },
+          {
+            "dynamic": null,
+            "text": "His wrath is ever slow to rise"
+          },
+          {
+            "dynamic": null,
+            "text": "And ready to abate."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He pardons all thy sins,"
+          },
+          {
+            "dynamic": null,
+            "text": "Prolongs thy feeble breath;"
+          },
+          {
+            "dynamic": null,
+            "text": "He healeth thine infirmities,"
+          },
+          {
+            "dynamic": null,
+            "text": "And ransoms thee from death."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He clothes thee with His love,"
+          },
+          {
+            "dynamic": null,
+            "text": "Upholds thee with His truth,"
+          },
+          {
+            "dynamic": null,
+            "text": "And, like the eagle, He renews"
+          },
+          {
+            "dynamic": null,
+            "text": "The vigour of thy youth."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Then bless His holy Name,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whose grace hath made thee whole."
+          },
+          {
+            "dynamic": null,
+            "text": "Whose loving-kindness crowns thy days:"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, bless the Lord, my soul!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 709,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "S.M.",
+    "title": "Fi ibukun fun Oluwa, iwo okan mi, ma si se gbagbe gbogbo ore Re",
+    "scripture": "OD. 103:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "F’ibukun f’Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "Yin ore-ofe Re."
+          },
+          {
+            "dynamic": "f",
+            "text": "Gbogb’ ohun ti mbe ninu mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Yin oko Re mimo"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "F’ibukun f’Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun opo anu Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mase gbagbe lati dupe"
+          },
+          {
+            "dynamic": null,
+            "text": "Inu’re Re si O."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Loto, O mba ni wi"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ise nigba gbogbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "O nse suru, O si nlora"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati binu si wa."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "O f’ese re ji O"
+          },
+          {
+            "dynamic": null,
+            "text": "O lora emi re,"
+          },
+          {
+            "dynamic": null,
+            "text": "O wo gbogbo arun re san,"
+          },
+          {
+            "dynamic": null,
+            "text": "O gba o lowo ’ku."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "O d’aso’ fe bo o,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oro Re gbe o ro,"
+          },
+          {
+            "dynamic": null,
+            "text": "O SO agbara re d’otun"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi ti eye idi,"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Yin Oruko Re nla,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni t’O wo o san,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’iseun ’fe Re de o l’ade,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ibukun f’Oluwa."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

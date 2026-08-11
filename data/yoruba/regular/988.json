@@ -1,0 +1,160 @@
+{
+  "id": 988,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORUN - ILE IBUKUN",
+  "meter": "7.6.8.6.D.",
+  "title": "Iwo si ti if eje Re si irapada Eniyan si Olorun lati inu eya gbogbo.",
+  "scripture": "Ifi 1:9",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Egbegberun aimoye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won wo aso ala;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogun awon t’a rapada"
+        },
+        {
+          "dynamic": null,
+          "text": "Won kun ’bi ’mole na;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ija won pelu ese"
+        },
+        {
+          "dynamic": null,
+          "text": "At’iku ti pari;"
+        },
+        {
+          "dynamic": null,
+          "text": "E s’ilekun wura sile"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun awon asegun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Iro Aleluya won"
+        },
+        {
+          "dynamic": null,
+          "text": "Lo gb’aye, orun kan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Iro egbegberun harpu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ndun pe segun de tan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo t’as’eda aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a da orile ede,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo nla pa ’banuje re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti a fun ni kikun."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A! ayo t’a ko le so"
+        },
+        {
+          "dynamic": null,
+          "text": "Leti bebe Kenan’:"
+        },
+        {
+          "dynamic": null,
+          "text": "Idapo nla wo lo to’yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibi t’a ki npinya;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oju to kun fekun ri"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o tan ’mole ayo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki y’o si alaini baba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Opo ki y’o si mo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mu ’gbala nla Re fun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Od’agutan t’apa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko ’ruko awon ayanfe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu’pa Re k’o joba;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa ife orile ede,"
+        },
+        {
+          "dynamic": null,
+          "text": "Da onde Re sile;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa fi ami ’leri Re han"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, Olugbala wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

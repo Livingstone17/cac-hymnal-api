@@ -1,0 +1,140 @@
+{
+  "id": 285,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IRAPADA ATI EJE KRISTI",
+  "meter": "C.M. & Ref.",
+  "title": "O fi orin titun si mi li enu",
+  "scripture": "OD, 40:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "M o ni orin kan ti mo fe,"
+        },
+        {
+          "dynamic": null,
+          "text": "'Gbat O ra mi pada:"
+        },
+        {
+          "dynamic": null,
+          "text": "T’Olurapada, Oba mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbat’ O ra mi pada."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Mo ni Kristi t’O to fun mi,"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Gbat’ O ra mi pada;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sise ’fe Re, ’yebiye ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbat’ O ra mi pada."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo ni eri nin’ okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbat’ O ra mi pada;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ole ’yemeji, eru lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbat’ O ra ’mi pada."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Mo ni ayo ti nko le so,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbat’ O rami pada:"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Nipa eje ton we mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbat’ O ra mi pada."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O pese ’bugbe kan fun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbat’ O ra mi p'ada."
+        },
+        {
+          "dynamic": null,
+          "text": "Nibi uno gbe tit’aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbat’O ra mi pada."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "Gbat’ O ra mi pada"
+      },
+      {
+        "dynamic": null,
+        "text": "Gbat’ O ra mi pada"
+      },
+      {
+        "dynamic": "ff",
+        "text": "Uno s’ ogo n’nu oko Re,"
+      },
+      {
+        "dynamic": null,
+        "text": "Gbat’ O ra mi pada;"
+      },
+      {
+        "dynamic": null,
+        "text": "Un o s’ogo n’n’ oko Olugbala."
+      }
+    ]
+  }
+}

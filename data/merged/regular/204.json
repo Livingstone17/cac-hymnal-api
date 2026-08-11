@@ -1,0 +1,238 @@
+{
+  "id": 204,
+  "type": "regular",
+  "english": {
+    "id": 204,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "L.M.",
+    "title": "Sinners, obey the gospel word",
+    "scripture": "Luke 14:17",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Sinners, obey the gospel word;"
+          },
+          {
+            "dynamic": null,
+            "text": "Haste to the supper of the Lord!"
+          },
+          {
+            "dynamic": null,
+            "text": "Be wise to know your gracious day;"
+          },
+          {
+            "dynamic": null,
+            "text": "All things are ready, come away!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ready the Father is to own"
+          },
+          {
+            "dynamic": null,
+            "text": "And kiss His late-returning son;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ready your loving Saviour stands,"
+          },
+          {
+            "dynamic": null,
+            "text": "And spreads for you His bleeding hands."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ready the Spirit of His love"
+          },
+          {
+            "dynamic": null,
+            "text": "Just now the hardness to remove,"
+          },
+          {
+            "dynamic": null,
+            "text": "To apply, and witness with the blood,"
+          },
+          {
+            "dynamic": null,
+            "text": "And wash and seal the sons of God."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ready for you the angels wait,"
+          },
+          {
+            "dynamic": null,
+            "text": "To triumph in your blest estate,"
+          },
+          {
+            "dynamic": null,
+            "text": "Turning their harps, they long to praise"
+          },
+          {
+            "dynamic": null,
+            "text": "The wonders of redeeming grace."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Father, Son, and Holy Ghost"
+          },
+          {
+            "dynamic": null,
+            "text": "Is ready, with the shining host;"
+          },
+          {
+            "dynamic": null,
+            "text": "All heav’n is ready to rejoice:"
+          },
+          {
+            "dynamic": null,
+            "text": "The dead’s alive, the lost is found!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 204,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE SI IRONUPIWADA",
+    "meter": "L.M.",
+    "title": "E wa nitori ohun gbogbo fetan.",
+    "scripture": "Lk. 14:17",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "E lese, gba ’hinrere gbo!"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa si ase Oluwa mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbo, k’o si m’ojo ore re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun gbogbo set an, ma bo!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Baba mura tan lati gba"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon ’mo Re t’o pada wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Olugbala re mura tan,"
+          },
+          {
+            "dynamic": null,
+            "text": "O na ’wo ogbe Re si O."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Emi ife Re mura tan"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati m’okan lile kuro,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati feje na s’eleri,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a we O, k’a so o d’omo."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Awon angeli mura tan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati y’ayo ibukun re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Won y’o fi duru korin ’yin"
+          },
+          {
+            "dynamic": null,
+            "text": "Ore-efe irapada."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Baba, Omo, Emi Mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "Mura pelu om’ogun Re"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Gbogbo orun y’o si ho pe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oku ye, a ri eni nu!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

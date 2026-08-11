@@ -1,0 +1,167 @@
+{
+  "id": 121,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "D.S.M. & Ref",
+  "title": "Nitoto Emi mbo kankan.",
+  "scripture": "Amin Ifi. 22:20.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ijo ti nduro pe"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati ri Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "O si wa bakan na sibe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’alabaro fun!"
+        },
+        {
+          "dynamic": null,
+          "text": "Odun nyi lu Odun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo ngori ojo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sibe lairi Oluwa re,"
+        },
+        {
+          "dynamic": null,
+          "text": "O wa ninu ofo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Awon mimo l’aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Opo won l’oti ku;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Bi won si ti nlo l’okankan"
+        },
+        {
+          "dynamic": null,
+          "text": "L’a te won gbe ’ra won;"
+        },
+        {
+          "dynamic": "pp",
+          "text": "A te won lati sun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki se l’ainireti;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "A te won lati r’eju ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ile ogo to mo,"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Awon ota npo si,"
+        },
+        {
+          "dynamic": null,
+          "text": "Agbara esu nga;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogun ngbona, igbagbo nku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife si di tutu"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Y’o ti pe to! Baba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oloto, Olore!"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo ki y’okoya omije"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ eje Ijo Re,"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A nfe gbo ohun Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "A nfe foju kan 0."
+        },
+        {
+          "dynamic": null,
+          "text": "K’a le gba ade at’ogo"
+        },
+        {
+          "dynamic": null,
+          "text": "B’ati ngba ore Re;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Jo, wa m’ese kuro,!"
+        },
+        {
+          "dynamic": null,
+          "text": "At’egun at’eri,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o si so aye osi yi"
+        },
+        {
+          "dynamic": null,
+          "text": "D’aye rere Tire"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Ma bo, Jesu, ma bo."
+      }
+    ]
+  }
+}

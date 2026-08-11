@@ -1,0 +1,280 @@
+{
+  "id": 497,
+  "type": "regular",
+  "english": {
+    "id": 497,
+    "language": "english",
+    "type": "regular",
+    "category": "THE LORD'S SUPPER",
+    "meter": "10.10.10.10.",
+    "title": "Here, O my Lord, I see Thee face to Face",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Here, O my Lord, I see Thee face to face;"
+          },
+          {
+            "dynamic": null,
+            "text": "Here would I touch and handle things unseen,"
+          },
+          {
+            "dynamic": null,
+            "text": "Here grasp with firmer hand the eternal grace,"
+          },
+          {
+            "dynamic": null,
+            "text": "And all my weariness upon Thee lean."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Here would I feed upon the bread of God,"
+          },
+          {
+            "dynamic": null,
+            "text": "Here drink with thee the royal wine of heav’n;"
+          },
+          {
+            "dynamic": null,
+            "text": "Here would I lay aside each earthly load,"
+          },
+          {
+            "dynamic": null,
+            "text": "Here taste afresh the calm of sin forgiven."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I have no help but thine; nor do I need"
+          },
+          {
+            "dynamic": null,
+            "text": "Another arm save thee to lean upon;"
+          },
+          {
+            "dynamic": null,
+            "text": "It is enough, my Lord, enough indeed;"
+          },
+          {
+            "dynamic": null,
+            "text": "My strength is in thy might, thy might alone."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mine is the sin, but thine the righteousness;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mine is the guilt, but thine the cleansing-blood;"
+          },
+          {
+            "dynamic": null,
+            "text": "Here is my robe, my refuge, and my peace;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy blood, Thy righteousness, O Lord, my God."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Too soon we rise; the symbols disappear;"
+          },
+          {
+            "dynamic": null,
+            "text": "The feast, though not the love, is passed and gone;"
+          },
+          {
+            "dynamic": null,
+            "text": "The bread and wine remove, but Thou art there,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nearer than ever, still my shield and sun."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Feast after feast thus comes and passes by,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yet, passing, points to the glad feast above,"
+          },
+          {
+            "dynamic": null,
+            "text": "Giving sweet foretaste of the festal joy,"
+          },
+          {
+            "dynamic": null,
+            "text": "The Lamb’s great bridal feast of bliss and love."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 497,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "10.10.10.10.",
+    "title": "Emi o siferan Re, emi o si fi ara mi han fun U.",
+    "scripture": "Jn. 14:21",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oluwa, mo mba O pade nihin"
+          },
+          {
+            "dynamic": null,
+            "text": "Igbagbo mu mi wo ohun orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Uno fi agbara ro mo ore Re,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Uno si fi ara are mi ti O."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Emi’O je akara Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi o mu waini orun pelu Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nihin, un o so eru aye kale,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nihin, un o gba idariji ese"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Emi ko ni ’ranwo mi lehin Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Apa re l’o to lati f’arati,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "O to wayi, Oluwa mi, o to,"
+          },
+          {
+            "dynamic": null,
+            "text": "Agbara mi mbe ninu ipa Re."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Temi ni ese, Tire l’ododo,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Temi l’ebi, Tire l’eje ’wenu,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Ewu abo, on alafia mi"
+          },
+          {
+            "dynamic": null,
+            "text": "L’eje at’ododo Re Oluwa."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Gbat’ a ba dide t’a si palemo"
+          },
+          {
+            "dynamic": null,
+            "text": "T’a ko akara ati wain’ kuro;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sibe IWO wa nihin, Oluwa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati je orun ati asa mi."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "di",
+            "text": "Bi ase yi ti nde ti o si nlo,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "O n ran wa leti ase nla t’orun;"
+          },
+          {
+            "dynamic": "f",
+            "text": "O nfi ayo didun ase na han"
+          },
+          {
+            "dynamic": null,
+            "text": "Ase ayo, ’yawo Od’ Agutan."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

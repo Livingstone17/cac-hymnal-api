@@ -1,0 +1,159 @@
+{
+  "id": 912,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE SI ISE IRANSE",
+  "meter": "L.M",
+  "title": "Won tete ko fi awon tikarawon fun Oluwa.",
+  "scripture": "II Kor 8:5",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "K’emi n’tori eru eniyan"
+        },
+        {
+          "dynamic": null,
+          "text": "Da se Emi druo n’nu mi?"
+        },
+        {
+          "dynamic": null,
+          "text": "Tabi ki njeri f’Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "L’oro on ise, laifoya?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ifajuro eniyan le"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu mi pa or’Olorun mo?"
+        },
+        {
+          "dynamic": "di",
+          "text": "Bawo l’emi y’o ti se le"
+        },
+        {
+          "dynamic": null,
+          "text": "Duro loju ibinu Re?"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "K’emi ha din oro Re ku,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o le ba ti aye lara;"
+        },
+        {
+          "dynamic": null,
+          "text": "Tabi, ki nsa f’agbelebu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nle jere ohun aye?"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Olugbala, oju Re ri"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo ero ‘nu okan mi;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ohun kan ha gba mi laya"
+        },
+        {
+          "dynamic": null,
+          "text": "Faji aye tab’iyin re?"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ife Krist ni o nro mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati wa emi t’o sako;"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Ki nfi ebe ati ekun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ja won l’enu isa oku"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Mo m’emi atara mi wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi won le wulo f’oto Re;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Mu imo Re se, Oluwa;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a se ‘fe Re, k’a juba Re,"
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Fun mi l’agbara, Olorun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Iji ba ja, ara ‘ba san,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eleri ooto ni un o je"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo le s’ohun gbogbo n’nu Re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

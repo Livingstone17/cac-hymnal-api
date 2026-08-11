@@ -1,0 +1,98 @@
+{
+  "id": 38,
+  "language": "yoruba",
+  "type": "various",
+  "category": "ORIN ÌYÌN",
+  "meter": null,
+  "title": "Ilé kan mbẹ t'ó dára jùlọ",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ilé kan mbẹ t'ó dára jùlọ"
+        },
+        {
+          "dynamic": null,
+          "text": "A lè f'ìgbàgbọ́ ní ilé náà"
+        },
+        {
+          "dynamic": null,
+          "text": "Níbití Bàbá ndúró dè wá"
+        },
+        {
+          "dynamic": null,
+          "text": "Láti fún wá n'íbùgbé níbẹ̀."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "A ó kọrin l'ébúté dídán wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Orin t'àwọn alabukunfún"
+        },
+        {
+          "dynamic": null,
+          "text": "Kò ní s'ìbànújẹ́ fún wa mọ́"
+        },
+        {
+          "dynamic": null,
+          "text": "Kìkì 'sinmi dídùn àt'ayọ̀."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "A ó kọrin ìyìn sí Bàbá wá"
+        },
+        {
+          "dynamic": null,
+          "text": "Fún oore ọ̀fẹ́ Rẹ lórí wá"
+        },
+        {
+          "dynamic": null,
+          "text": "Fún ẹ̀bùn ọ̀fẹ́ tí Ọmọ Rẹ"
+        },
+        {
+          "dynamic": null,
+          "text": "Àt'ìbùkún t'a kò lè kà tán."
+        },
+        {
+          "dynamic": null,
+          "text": "Àmín."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Pẹ̀l'ayọ̀.....nígbàṣe"
+      },
+      {
+        "dynamic": null,
+        "text": "L'a ó pàdé l'ébúté dídán wá"
+      },
+      {
+        "dynamic": null,
+        "text": "Pẹ̀l'ayọ̀....nígbàṣe"
+      },
+      {
+        "dynamic": null,
+        "text": "L'a ó pàdé l'ébúté dídán wá."
+      }
+    ]
+  }
+}

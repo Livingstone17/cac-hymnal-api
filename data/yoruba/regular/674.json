@@ -1,0 +1,123 @@
+{
+  "id": 674,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ITONI OLORUN",
+  "meter": "7.8.7.8.7.7.7.8.",
+  "title": "Oluwa li Oluso-agutan mi.",
+  "scripture": "OD. 23:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "‘Bolus’agutan rere"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Jesu nto wa, Jesu nto wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si papa oko tutu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu nto wa, O nto wa"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Bi’kuku ba bo ona,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ewu si yi agbo ka,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ki y’o je ki won sina,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu nto wa, O nto wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ninu wahala aye,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Jesu nto wa, Jesu nto wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi ao fi de oke,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu nto wa, O nto wa."
+        },
+        {
+          "dynamic": null,
+          "text": "O ti rin ona na ri,"
+        },
+        {
+          "dynamic": null,
+          "text": "O si nko agutan Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lo sinu agbo t’orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu nto wa, O nto wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ninu ’mole aye yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu nto wa, Jesu nto wa"
+        },
+        {
+          "dynamic": null,
+          "text": "L’arin ogun at’ija"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu nto wa, O nto wa"
+        },
+        {
+          "dynamic": "cr",
+          "text": "’Gbat’ a ba d'odo Jordan"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibiti ajo wa pin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o si pin omi n’iya."
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu nto wa, O nto wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,86 @@
+{
+  "id": 470,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "11.10.11.10. & Ref",
+  "title": "E ma wa inu iwe mimo",
+  "scripture": "Jn. 5:39",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Di Bibeli mu b’ohun miran kuna,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma so ilana Re to s’owo nu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ihin ayo Re njo okan ti ntogbe"
+        },
+        {
+          "dynamic": null,
+          "text": "Iye si ni ‘leri re je fun o"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Di Bibeli mu, ‘sura ‘yebiye ni;"
+        },
+        {
+          "dynamic": null,
+          "text": "O nf’iye anipekun f’araye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko si ida na to le won iye re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa ibukun re nigba to le ri"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "‘Mole ni fun gbogbo awon asako,"
+        },
+        {
+          "dynamic": null,
+          "text": "Amona fun odo t’iba subu;"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Reti f’elese t’aye re ti daru,"
+        },
+        {
+          "dynamic": null,
+          "text": "Opa f’ogbo iwe to dara ju."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "Di Bibeli mu! Di Bebeli mu!"
+      },
+      {
+        "dynamic": null,
+        "text": "Oluto, amoona lo je fun wa"
+      }
+    ]
+  }
+}

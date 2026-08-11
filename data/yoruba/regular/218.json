@@ -1,0 +1,128 @@
+{
+  "id": 218,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE ATI IGBALA",
+  "meter": "8.7.8.7.4.7.",
+  "title": "Nitori bayi li Oluwa wi fun ile Isreali, e wa mi, enyin o si ye.",
+  "scripture": "Amo. 5:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Elese o ha gan ise"
+        },
+        {
+          "dynamic": null,
+          "text": "T’afanu ran lat’ oke;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun jeje l’o fi ranse"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro Re kun fun ife;"
+        },
+        {
+          "dynamic": null,
+          "text": "Te ti lele,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ise Re kun fun ife"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gbo awon ojise rere,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won nj’ise Oba Sion;"
+        },
+        {
+          "dynamic": null,
+          "text": "“Idariji fun elese"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ofe l’oruko Jesu”"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Botipoto."
+        },
+        {
+          "dynamic": "p",
+          "text": "’Dariji l’oruko Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "F’okan itanje at’eru"
+        },
+        {
+          "dynamic": null,
+          "text": "Won mu ’bale aya wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won wa fi ise itunu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Le omije yin kuro;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ojise ’re,"
+        },
+        {
+          "dynamic": "pp",
+          "text": "Nu omije nu kuro."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Tani ti gba ihin wa gbo?"
+        },
+        {
+          "dynamic": null,
+          "text": "Tani gb’oro ayo na?"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o gba ihin ’dariji mu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti Oluwa na si yin?"
+        },
+        {
+          "dynamic": null,
+          "text": "E ha le gan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore anu Oluwa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

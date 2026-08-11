@@ -1,0 +1,96 @@
+{
+  "id": 473,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "C.M.",
+  "title": "Nipa ewo li odomokunrin yio fi mu ona re mo? Nipa ikiyesi gege bi oro re.",
+  "scripture": "OD. 119:9",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Bawo ni awon ewe wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’otima soro won?"
+        },
+        {
+          "dynamic": null,
+          "text": "Bikose “nipa’kiyesi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gege bi oro Re.”"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "’Gba oro na wo’nu okan,"
+        },
+        {
+          "dynamic": null,
+          "text": "A tan imole ka;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro na ko ope l’ogbon,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ imo Olorun."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Orun ni, imole wa ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Amona wa l’osan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fitila ti nfonahan wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ewu oru."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oro Re oto ni titi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mimo ni gbogbo re:"
+        },
+        {
+          "dynamic": null,
+          "text": "Amona wa l’ojo ewe."
+        },
+        {
+          "dynamic": null,
+          "text": "Opa l’ojo ogbo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

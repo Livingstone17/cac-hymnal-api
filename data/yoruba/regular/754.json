@@ -1,0 +1,128 @@
+{
+  "id": 754,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "8.8.8. D.",
+  "title": "Ni igbona okan, e ma sin Oluwa.",
+  "scripture": "Rom. 12:11",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Oluwa, wo iranse Re!"
+        },
+        {
+          "dynamic": null,
+          "text": "Mas’ aifi oju Re to mi,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ki ngbo, ki npa Oro Re mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nwadi, ki nsi se ’fe Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nma se gbekele ’se mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon ki nmu ododo se"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "B’ or’-ofe Re ba je lo mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi eni ainilari,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Yan ’se on akoko fun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jeki nso eso ninu Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jeki ns’ise mi pelu Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ba mi se li asepe."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ailera ni gbogb’ ero mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Se b’o ti ye li oju Re;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Jesu, ki’se mi je Tire!"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa, pipe n’ise Re."
+        },
+        {
+          "dynamic": null,
+          "text": "O si to loju Baba Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Rere ni gbogbo ise Re"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Mo fara mi le O lowo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Se mi b’o ti to loju Re!"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ami Re si ara mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si jeki nmu Oro Re se."
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ki nsin O pelu okan kan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nwa, ki nku fun ogo Re"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,115 @@
+{
+  "id": 410,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "11.10.11.11. & Ref",
+  "title": "O je ki o mu oyin lati inu apata wa.",
+  "scripture": "Deut. 32:13",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "N in’ aginju ese, Jesu wa mi ri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ogbun ese. ainireti;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jeje lona idariji l’O nto mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "O si nfi onje bo mi li aginju."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ninu oro ore ofe lo nfun mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ’bukun ’yanu lo mayo mi kun,"
+        },
+        {
+          "dynamic": null,
+          "text": "’ Jojumo lo nfi ’sura Re bokan mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Oyin, waru at’eso to daraju."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "A ko le so gbogb’ayo ti 'rapada,"
+        },
+        {
+          "dynamic": null,
+          "text": "A ko le so ‘daji ’sura’bukun;"
+        },
+        {
+          "dynamic": null,
+          "text": "A ko le so won ’bukun to wa n’nu nini"
+        },
+        {
+          "dynamic": null,
+          "text": "Imo 'dariji at’alafia lae."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Wa, elese, ipe nla ni eyi je,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa pel’okan t’eru npa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki o ba le ni ipin ninu ayo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ta se l’eri re fun awon oloto."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "Pel’oyin ’n’apata lo fi mbo awon Tire,"
+      },
+      {
+        "dynamic": null,
+        "text": "Oyin didun lati ’nu apata,"
+      },
+      {
+        "dynamic": null,
+        "text": "Pel’oyin ’n’apata l’O fi mbo awon Tire,"
+      },
+      {
+        "dynamic": null,
+        "text": "Didun l’ebun olprun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": 571,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "10.10.",
+  "title": "O ye ki enia ma gbadura nigbagbogbo laisimi ati lai sare",
+  "scripture": "Lk. 18:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ma gbadura; Emi mbebe, n’nu re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun gbogbo aini re igba-gbogbo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ma gbadura; l’abe eru ese,"
+        },
+        {
+          "dynamic": null,
+          "text": "Adura nri eje Jesu ti nsan."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ma gbadura; b’are tile mu O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Adura ngbe wa s’eba ’te Baba."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ma gbadura; n’nu wahala aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Adura l’o nfun okan n’isimi."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ma gbadura; b’ayo ba yi o ka,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Adura nlu harp o nkorin angel’."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ma gbadura b’awon t’o feran ku,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Adura mba won mu omi iye."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "Gbogb’ ohun aye y’o b’aye koja,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Adura wa titi; ma gbadura."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

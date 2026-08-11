@@ -1,0 +1,123 @@
+{
+  "id": 445,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "7.6.7.6.D.",
+  "title": "Beli awa, eniyan Re ati agutan papa Re yio mafi ope fun O lailai, awa o ma fi iyin Re han lati irandiran.",
+  "scripture": "OD. 79:13",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Oorun igbala wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi at’iye wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ilera at’abo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ alafia wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa omo Re duro"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati f’iyin fun O"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ebun nla t’O fun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu Kristi Jesu."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Okan wa kun fun ope"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ’toju ’gbagbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ori awon omo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni gbogbo agbaye."
+        },
+        {
+          "dynamic": "mf",
+          "text": "Awa mbe O jek’awa"
+        },
+        {
+          "dynamic": null,
+          "text": "Le duro n’nu’fe Re;"
+        },
+        {
+          "dynamic": "f",
+          "text": "K’imole wa le ma tan"
+        },
+        {
+          "dynamic": null,
+          "text": "Yi gbogbo aye ka."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Ogo f’Olorun Baba,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ Olorun Omo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu Olorun Emi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Metalokan laelae;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jo gba orin iyin wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati adura wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ebun nla t’O fun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu Kristi Jesu."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

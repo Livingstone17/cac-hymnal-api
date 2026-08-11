@@ -1,0 +1,238 @@
+{
+  "id": 113,
+  "type": "regular",
+  "english": {
+    "id": 113,
+    "language": "english",
+    "type": "regular",
+    "category": "THE TRINITY",
+    "meter": null,
+    "title": "Almighty God of creation",
+    "scripture": "Isa 9:6",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Almighty God of creation"
+          },
+          {
+            "dynamic": null,
+            "text": "Father son Holy Ghost"
+          },
+          {
+            "dynamic": null,
+            "text": "Whose face no human eye can see"
+          },
+          {
+            "dynamic": null,
+            "text": "The invisible God"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou Father our Almighty God"
+          },
+          {
+            "dynamic": null,
+            "text": "We tremble before thee"
+          },
+          {
+            "dynamic": null,
+            "text": "All nations here shall worship thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Before thine altar Lord"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord Jesus our own dear friend"
+          },
+          {
+            "dynamic": null,
+            "text": "Redemption thou has brought"
+          },
+          {
+            "dynamic": null,
+            "text": "Forsake us not Saviour Divine"
+          },
+          {
+            "dynamic": null,
+            "text": "But save us to the end"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh Holy Ghost Spirit divine"
+          },
+          {
+            "dynamic": null,
+            "text": "Full of heavens grace thou art"
+          },
+          {
+            "dynamic": null,
+            "text": "Bestow thy wisdom from above"
+          },
+          {
+            "dynamic": null,
+            "text": "To know that God is love"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Three in One, yet One in Three,"
+          },
+          {
+            "dynamic": null,
+            "text": "The Trinity Divine"
+          },
+          {
+            "dynamic": null,
+            "text": "The mystery unsearchable"
+          },
+          {
+            "dynamic": null,
+            "text": "The Trinity Divine."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 113,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "CM.",
+    "title": "A o si ma pe oruko Re ni Iyanu.",
+    "scripture": "Isa. 9:6",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Olorun Olodumare,"
+          },
+          {
+            "dynamic": null,
+            "text": "Baba, Omo, Emi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Riri Eni t’a ko le mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni t’a ko le ri."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ye! Baba Olodumare,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a wariri fun O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni gbogbo orile-ede,"
+          },
+          {
+            "dynamic": null,
+            "text": "Li a o ma sin O."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Olorun Omo, Qre wa,"
+          },
+          {
+            "dynamic": "p",
+            "text": "’WO t’o ra wa pada"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma JOWO wa, Olugbala!"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba wa patapata."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A! Olorun Emi Mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "’WO olore-ofe;"
+          },
+          {
+            "dynamic": null,
+            "text": "A be O, fun wa ni imo,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a m’Olorun n’ife."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Okansoso sugbon meta,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni Metalokan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun awamaridi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni Metalokan!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "id": 423,
+  "type": "regular",
+  "english": {
+    "id": 423,
+    "language": "english",
+    "type": "regular",
+    "category": "MISSIONS",
+    "meter": null,
+    "title": "From Greenland’s, icy mountains",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "From Greenland’s, icy mountains,"
+          },
+          {
+            "dynamic": null,
+            "text": "From India’s coral strand,"
+          },
+          {
+            "dynamic": null,
+            "text": "Where Afric’s sunny fountains"
+          },
+          {
+            "dynamic": null,
+            "text": "Roll down their golden sand,"
+          },
+          {
+            "dynamic": null,
+            "text": "From many an ancient river,"
+          },
+          {
+            "dynamic": null,
+            "text": "From many a palmy plain,"
+          },
+          {
+            "dynamic": null,
+            "text": "They call us to deliver"
+          },
+          {
+            "dynamic": null,
+            "text": "Their land from error’s chain."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "What though the spicy breezes"
+          },
+          {
+            "dynamic": null,
+            "text": "Blow soft o’er Ceylon’s isle,"
+          },
+          {
+            "dynamic": null,
+            "text": "Though ev’ry prospect pleases,"
+          },
+          {
+            "dynamic": null,
+            "text": "And only man is vile;"
+          },
+          {
+            "dynamic": null,
+            "text": "In vain with lavish kindness,"
+          },
+          {
+            "dynamic": null,
+            "text": "The gifts of God are strown,"
+          },
+          {
+            "dynamic": null,
+            "text": "The heathen in his blindness"
+          },
+          {
+            "dynamic": null,
+            "text": "Bows down to wood and stone."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Can we, whose souls are lighted"
+          },
+          {
+            "dynamic": null,
+            "text": "With wisdom from on high,"
+          },
+          {
+            "dynamic": null,
+            "text": "Can we to men benighted"
+          },
+          {
+            "dynamic": null,
+            "text": "The lamp of life deny?"
+          },
+          {
+            "dynamic": null,
+            "text": "The joyful sound proclaim,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till each remotest nation"
+          },
+          {
+            "dynamic": null,
+            "text": "Has learnt Messiah’s name."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Waft, waft, ye winds, His story,"
+          },
+          {
+            "dynamic": null,
+            "text": "And you, ye waters, roll,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till, like a sea of glory,"
+          },
+          {
+            "dynamic": null,
+            "text": "It spreads from pole to pole;"
+          },
+          {
+            "dynamic": null,
+            "text": "Till o’er our ransomed nature"
+          },
+          {
+            "dynamic": null,
+            "text": "The Lamb for sinners slain,"
+          },
+          {
+            "dynamic": null,
+            "text": "Redeemer, King, Creator,"
+          },
+          {
+            "dynamic": null,
+            "text": "In bliss returns to reign."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 423,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "7.6.7.6.D.",
+    "title": "Wa, ki o si ran wa lowo",
+    "scripture": "lse. A. 16:9",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Lat’oke tutu Grinland,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati okun India;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni b'odo orun Afrik’"
+          },
+          {
+            "dynamic": null,
+            "text": "Nsan 'yanrin wura won;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lat’ opo odo ’gbani;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati igbe ope,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wpn npe wa k'agba le won,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ewon sina won."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Afefe orun didun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nfe je ni Srilanka;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi ohun ta nri dara."
+          },
+          {
+            "dynamic": "di",
+            "text": "Eniyan lo buru;"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Lasan, lasan l'Olorun"
+          },
+          {
+            "dynamic": null,
+            "text": "Nt’ebun Re gbogbo Ka!"
+          },
+          {
+            "dynamic": null,
+            "text": "Keferi, ni ’foju won"
+          },
+          {
+            "dynamic": null,
+            "text": "Nwole bo okuta."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Nje awa ti a moye"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa ogbon orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "O to ka f’imole du"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon to wa l’okun"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Igbala A! Igbala!"
+          },
+          {
+            "dynamic": null,
+            "text": "Fon rere ayo na"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi gbogbo orile"
+          },
+          {
+            "dynamic": null,
+            "text": "Yoo mo Messiah."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Efufu, mu ’hin re lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati eyin odo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi bi okun ogo"
+          },
+          {
+            "dynamic": null,
+            "text": "Yo tan yi aye ka;"
+          },
+          {
+            "dynamic": null,
+            "text": "Tit’Odagutan ta pa"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun irapada wa"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Yio pada wa joba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lalafia laelae."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

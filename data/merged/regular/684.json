@@ -1,0 +1,289 @@
+{
+  "id": 684,
+  "type": "regular",
+  "english": {
+    "id": 684,
+    "language": "english",
+    "type": "regular",
+    "category": "SALVATION",
+    "meter": null,
+    "title": "Full salvation! Full salvation!",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Full salvation! Full salvation!"
+          },
+          {
+            "dynamic": null,
+            "text": "Lo! The fountain open’d wide"
+          },
+          {
+            "dynamic": null,
+            "text": "Streams through ev’ry land and nation"
+          },
+          {
+            "dynamic": null,
+            "text": "From the saviour’s wounded side."
+          },
+          {
+            "dynamic": null,
+            "text": "Full salvation!"
+          },
+          {
+            "dynamic": null,
+            "text": "Streams an endless crimson tide."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh! The glorious revelation!"
+          },
+          {
+            "dynamic": null,
+            "text": "See the cleaning current flow;"
+          },
+          {
+            "dynamic": null,
+            "text": "Washing stains of condemnation"
+          },
+          {
+            "dynamic": null,
+            "text": "Whiter than the driven snow;"
+          },
+          {
+            "dynamic": null,
+            "text": "Full salvation!"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh! The rapt’rous bliss to know!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Love’s restless current sweeping"
+          },
+          {
+            "dynamic": null,
+            "text": "All the regions deep within;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thought and wish and senses keeping"
+          },
+          {
+            "dynamic": null,
+            "text": "Now, and every instant, clean;"
+          },
+          {
+            "dynamic": null,
+            "text": "Full salvation!"
+          },
+          {
+            "dynamic": null,
+            "text": "From the guilt and pow’r of sin."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Life immortal, heav’n descending,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lo! My heart he Spirit’s shrine!"
+          },
+          {
+            "dynamic": null,
+            "text": "God and man in oneness blending-"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, what fellowship is mine!"
+          },
+          {
+            "dynamic": null,
+            "text": "Full salvation!"
+          },
+          {
+            "dynamic": null,
+            "text": "Rais’d in Christ to life divine!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 684,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBALA KIKUN",
+    "meter": "8.7.8.7.4.7.",
+    "title": "Ki a si pa emi ati okan ati ara nyin mo patapata li ailabuku.",
+    "scripture": "I Tes. 5:23",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Orisun igbala kikun"
+          },
+          {
+            "dynamic": null,
+            "text": "Si sile fun gbogbo wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Lat’ Odo Olugbala wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Lo nsan yi gbogb’ aye ka;"
+          },
+          {
+            "dynamic": null,
+            "text": "O nsan sibe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Isun igbala kikun."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Iran ologo li eyi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Isun iwenu ni o nsan,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "O nwe gbogbo abawon nu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti idalebi ese,"
+          },
+          {
+            "dynamic": null,
+            "text": "O nsan sibe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eje ti nwe mo laulau."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Isun ijinle ife Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Nsan ni inu okan wa;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "O nwe gbogbo ero aimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a le wa lailabawon,"
+          },
+          {
+            "dynamic": null,
+            "text": "O nsan sibe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Isun igbala kikun."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Isun iye ainipekun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati orun nsan si wa,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Olorun dapo pelu wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Idapo t’odun julo;"
+          },
+          {
+            "dynamic": null,
+            "text": "O nsan sibe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Isun igbala kikun."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Eru’banuje ti fo lo"
+          },
+          {
+            "dynamic": null,
+            "text": "Aniyan on ’yemeji,"
+          },
+          {
+            "dynamic": null,
+            "text": "Igbagbo ko beru ola"
+          },
+          {
+            "dynamic": null,
+            "text": "Tor’ Oluwa nsamona,"
+          },
+          {
+            "dynamic": null,
+            "text": "O nsan sibe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Isun igbala kikun."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

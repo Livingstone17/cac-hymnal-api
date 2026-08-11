@@ -1,0 +1,96 @@
+{
+  "id": 84,
+  "language": "english",
+  "type": "regular",
+  "category": "THE HOLY TRINITY",
+  "meter": "11.12.12.10.",
+  "title": "Holy, holy, holy, Lord God Almighty!",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Holy, holy, holy, Lord God Almighty!"
+        },
+        {
+          "dynamic": null,
+          "text": "Early in the morning our song shall rise to Thee;"
+        },
+        {
+          "dynamic": null,
+          "text": "Holy, holy, holy merciful and mighty,"
+        },
+        {
+          "dynamic": null,
+          "text": "God in Three persons, blessed Trinity!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Holy, holy, holy! All the saints adore Thee,"
+        },
+        {
+          "dynamic": null,
+          "text": "Casting down their golden crowns around the glassy sea;"
+        },
+        {
+          "dynamic": null,
+          "text": "Cherubim and seraphim falling down before Thee,"
+        },
+        {
+          "dynamic": null,
+          "text": "Which wert and art, and evermore shalt be."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Holy, holy, holy! Though the darkness hide thee,"
+        },
+        {
+          "dynamic": null,
+          "text": "Though the eye of sinful man Thy glory may not see,"
+        },
+        {
+          "dynamic": null,
+          "text": "Only thou art holy, there is none beside Thee,"
+        },
+        {
+          "dynamic": null,
+          "text": "Perfect in pow’r, in love, and purity."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Holy, holy, holy, Lord God Almighty!"
+        },
+        {
+          "dynamic": null,
+          "text": "All thy works shall praise thy Name in earth and sky and sea;"
+        },
+        {
+          "dynamic": null,
+          "text": "Holy, holy, holy, merciful and mighty,"
+        },
+        {
+          "dynamic": null,
+          "text": "God in Three persons, blessed Trinity!"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

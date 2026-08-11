@@ -1,0 +1,86 @@
+{
+  "id": 289,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "OSE MIMO",
+  "meter": "7.7.7.7. & Ref.",
+  "title": "Lati enu awon omo owo ati omo omu ni Iwo ti mu iyin pe",
+  "scripture": "Mat. 21:16",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Awon ewe Salemu,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Korin yin oko Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa ewe t’isiyi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jumo yin Olugbala"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A ko wa k’a f’Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’asi ma ka oro Re,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "A f ona orun han wa!"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ogo ni fun Olorun!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "K’oluko, t’agba t’ewe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jumo gbe orin na ga,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Loke-loke, k’o ma ho"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki Hosana de orun."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Gbo, b’awon ewe ti nko"
+      },
+      {
+        "dynamic": null,
+        "text": "Hosana si Oba wa."
+      }
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "id": 343,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AJINDE",
+  "meter": "6.6.6.6.8.8.",
+  "title": "Awon Oba aye kese jo, ati awon ijoye ngbimo po si Oluwa.",
+  "scripture": "OD. 2:2.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "B’elese s’owopo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti won nde s’Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Dimo si Kristi Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati gan Oba na,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’aye sata,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu Esu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eke ni won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won nse lasan."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olugbala joba!"
+        },
+        {
+          "dynamic": null,
+          "text": "Lori oke Sion;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ase ti Oluwa,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Gbe Omo Tire ro:"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati boji"
+        },
+        {
+          "dynamic": null,
+          "text": "O ni k’O nde,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’O si goke,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’O gba ni la."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "F’eru sin Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si bowo fase Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ayo wa sodo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’iwariri duro;"
+        },
+        {
+          "dynamic": "p",
+          "text": "E kunle fun Un"
+        },
+        {
+          "dynamic": null,
+          "text": "K’e teriba;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sot’ipa Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki Omo na!"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

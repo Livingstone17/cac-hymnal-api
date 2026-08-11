@@ -1,0 +1,96 @@
+{
+  "id": 221,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE ATI IGBALA",
+  "meter": "7.7.7.7.",
+  "title": "E wa Oluwa nigbati e le ri i, Epe E nigbatio wa nitosi.",
+  "scripture": "Isa. 55:6",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "O jo nsure, o nkoja;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Iku nsure, o de tan;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Elese nsawada ni!"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ojo at’ iku nwo o"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Emi nsure, t’o ba pin."
+        },
+        {
+          "dynamic": "cr",
+          "text": "’ Wo ko le pada mo lae;"
+        },
+        {
+          "dynamic": null,
+          "text": "'WOO bo s’ainipekun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko ha ye k’ iwo ronu?'"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olorun ngbo, gbadura,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki igba re to.koja;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ Ite ’dajo Re to de,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ anu to tan k’ esan de."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mura giri, iku mbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’o ba duro, o segbe;"
+        },
+        {
+          "dynamic": "di",
+          "text": "Ma sun mo, dide, sare;"
+        },
+        {
+          "dynamic": null,
+          "text": "Olugbala nreti re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

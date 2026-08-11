@@ -1,0 +1,157 @@
+{
+  "id": 630,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO",
+  "meter": "8.8.8.D.",
+  "title": "Alabukun li awon ti ko ri Mi, sugbon ti nwon gbagbo.",
+  "scripture": "Jn. 20:29",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Om’Olorun, a ko ri O,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba t’O wa s’aye, iku yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa ko ri ibugbe Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni Nasareti ti a gan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon a gbagbo p’ese Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti te ita Re kakiri."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "A ko ri O lori igi"
+        },
+        {
+          "dynamic": null,
+          "text": "T’eyan buburu kan O mo"
+        },
+        {
+          "dynamic": null,
+          "text": "A ko gbo igbe Re, wipe"
+        },
+        {
+          "dynamic": null,
+          "text": "“Dariji won, tor’ aimo won”"
+        },
+        {
+          "dynamic": "f",
+          "text": "Sibe, a gbagbo pe: 'ku Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Mi aye, o si m'orun su."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A ko duro l'eti 'boji"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibiti a gbe te O si;"
+        },
+        {
+          "dynamic": null,
+          "text": "A ko joko ’nu yara ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "A ko ri O l’oju ona"
+        },
+        {
+          "dynamic": "f",
+          "text": "Sugbon a gbagbo p’angeli"
+        },
+        {
+          "dynamic": null,
+          "text": "Wipe, “lwo ti ji dide”."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Akor’awon wonni t’O yan"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati ri ’goke - r’orun Re;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Won ko fi iyanu woke"
+        },
+        {
+          "dynamic": "p",
+          "text": "Won si feru dojubole"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon a gbagbo pe won ri O"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi O ti n goke lo s’orun."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Iwo njoba l’oke loni,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo si nbukun awon Tire"
+        },
+        {
+          "dynamic": "di",
+          "text": "Imole ogo Re ko tan"
+        },
+        {
+          "dynamic": null,
+          "text": "Si aginju aye wa yi,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Sugbon, a gba oro Re gbo Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olurapada wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

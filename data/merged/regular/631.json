@@ -1,0 +1,280 @@
+{
+  "id": 631,
+  "type": "regular",
+  "english": {
+    "id": 631,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH",
+    "meter": null,
+    "title": "Faith is the ladder that connects",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Faith is the ladder that connects"
+          },
+          {
+            "dynamic": null,
+            "text": "The heaven and the earth,"
+          },
+          {
+            "dynamic": null,
+            "text": "Through faith, the many miracles"
+          },
+          {
+            "dynamic": null,
+            "text": "Were wrought on earth by Christ."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Enoch rode chariot of fire"
+          },
+          {
+            "dynamic": null,
+            "text": "By which he went to heav’n,"
+          },
+          {
+            "dynamic": null,
+            "text": "It saved the three Hebrew children"
+          },
+          {
+            "dynamic": null,
+            "text": "And Daniel from the den."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "By faith Noah prepared an Ark"
+          },
+          {
+            "dynamic": null,
+            "text": "The ark of salvation;"
+          },
+          {
+            "dynamic": null,
+            "text": "The pow’r that took Elijah up"
+          },
+          {
+            "dynamic": null,
+            "text": "In chariots of fire."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Faith is the foundation of hope"
+          },
+          {
+            "dynamic": null,
+            "text": "It can perform great things,"
+          },
+          {
+            "dynamic": null,
+            "text": "Faith brings something out of nothing,"
+          },
+          {
+            "dynamic": null,
+            "text": "Can do the impossible."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "By faith, God spoke the Word of pow’r:"
+          },
+          {
+            "dynamic": null,
+            "text": "And lo, the world was made!"
+          },
+          {
+            "dynamic": null,
+            "text": "By the same pow’r of faith, at last"
+          },
+          {
+            "dynamic": null,
+            "text": "The sinner shall be sav’d."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "“Be it unto you as your faith”"
+          },
+          {
+            "dynamic": null,
+            "text": "the Saviour always said:"
+          },
+          {
+            "dynamic": null,
+            "text": "Give me a heart that will believe"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy words of promise, Lord."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 631,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO",
+    "meter": "C.M.",
+    "title": "Laisi, igbagbo, o soro lati wu u.",
+    "scripture": "Heb. 11:6",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Igbagbo l’ategun t’o so"
+          },
+          {
+            "dynamic": null,
+            "text": "Orun at’aye po;"
+          },
+          {
+            "dynamic": null,
+            "text": "On l’Olugbala fi sise"
+          },
+          {
+            "dynamic": null,
+            "text": "Iyanu Re l’aye."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Igbagbo ni keke Enok’"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti o gun lo s’orun;"
+          },
+          {
+            "dynamic": null,
+            "text": "On l’o gba Ju meta ni la,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’o gba Daniel’ pelu."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Lor’ igbagbo ni Noa ko"
+          },
+          {
+            "dynamic": null,
+            "text": "Oko igbala ni;"
+          },
+          {
+            "dynamic": null,
+            "text": "On l’agbara t’o gb’ Elija"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo inu sanma lo."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Igbagbo n’ipile ’reti,"
+          },
+          {
+            "dynamic": null,
+            "text": "O le se ohun nla;"
+          },
+          {
+            "dynamic": null,
+            "text": "Otito igbagbo le mu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun ti ko si wa."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "On l’agbara ase ’kini"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o mu ki aye wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "On l’agbara ikeyin ti"
+          },
+          {
+            "dynamic": null,
+            "text": "Yo gba elese la."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "“K’ori fun o b’igbagbo re”"
+          },
+          {
+            "dynamic": null,
+            "text": "L’Olugbala wawi;"
+          },
+          {
+            "dynamic": null,
+            "text": "A! je ki ngba ohun nla gbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Si O, Oluwa mi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

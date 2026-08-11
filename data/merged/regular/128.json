@@ -1,0 +1,238 @@
+{
+  "id": 128,
+  "type": "regular",
+  "english": {
+    "id": 128,
+    "language": "english",
+    "type": "regular",
+    "category": "ADVENT",
+    "meter": "L.M.",
+    "title": "On Jordan’s bank the Baptist’s cry",
+    "scripture": "John 14:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "On Jordan’s bank the Baptist’s cry"
+          },
+          {
+            "dynamic": null,
+            "text": "Announces that the Lord is nigh;"
+          },
+          {
+            "dynamic": null,
+            "text": "Come then and hearken, for he brings"
+          },
+          {
+            "dynamic": null,
+            "text": "Glad tidings from the King of kings."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Then cleans’d be every breast from sin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Make straight the way for God within;"
+          },
+          {
+            "dynamic": null,
+            "text": "Prepare we in our hearts a home,"
+          },
+          {
+            "dynamic": null,
+            "text": "Where such a mighty Guest may come."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "For Thou art our salvation, Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our refuge, and our great reward;"
+          },
+          {
+            "dynamic": null,
+            "text": "Without thy grace we waste away,"
+          },
+          {
+            "dynamic": null,
+            "text": "Like flow'rs that wither and decay."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Stretch forth thine hand, to heal our sore,"
+          },
+          {
+            "dynamic": null,
+            "text": "And make us rise to fall no more;"
+          },
+          {
+            "dynamic": null,
+            "text": "Once more upon thy people shine,"
+          },
+          {
+            "dynamic": null,
+            "text": "And fill the world with love divine."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All praise, eternal Son, to thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Whose advent sets thy people free,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whom with the Father we adore."
+          },
+          {
+            "dynamic": null,
+            "text": "And Holy Ghost, for evermore."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 128,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADETI OLUWA",
+    "meter": "L.M.",
+    "title": "Emi o si tun pada wa.",
+    "scripture": "Jn. 14:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "L ’eba odo Jordani ni"
+          },
+          {
+            "dynamic": null,
+            "text": "Oni ’ribomi nke wipe"
+          },
+          {
+            "dynamic": "f",
+            "text": "Oluwa mbo! Oluwa mbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "E gbo ’hin ayo! Qba mbo!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "K’ese tan ni gbogbo okan,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’Olorun ba le ba wa gbe;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a pa ile okan wa mo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki alejo nla yi to de."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesu, IWO n’igbala wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Esan, ati alabo wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’itanna l’awa ba segbe"
+          },
+          {
+            "dynamic": null,
+            "text": "Bikose t’ore-ofe Re."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "S’awotan awon aisan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gb’elese to subu dide,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tan ’mole Re ka bi gbogbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu ewa aye bo s’ipo."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "K’a fiyin f’omo Olorun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bibo eni mu dande wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni t’a nsin pelu Baba"
+          },
+          {
+            "dynamic": null,
+            "text": "At’Olorun Emi Mimo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": 224,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE ATI IGBALA",
+  "meter": "S.M.",
+  "title": "Ema gba ara nyin niyanju lojojumo nigbati a npe loni.",
+  "scripture": "Heb. 3:13",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "T ire l’ola Baba,"
+        },
+        {
+          "dynamic": null,
+          "text": "O wa n’ikawo Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "B’ojum’ Ola si mo ba ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa ase Re ni."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Akoko yi nfo lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ngbe emi wa lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa, mu ’ranse Re gbon,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won le wa fun O."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Akoko to nlo yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ayeraye ro mo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi agbara Re Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ji agba at’ewe."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "On kan l’aba ma du;"
+        },
+        {
+          "dynamic": null,
+          "text": "T’aba ma lepa re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe k’igba ’bewo wa ma LO,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lai tun pada mo."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Je ka sa to Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a si sure tete;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’emi wa ma ba ku k’o ri"
+        },
+        {
+          "dynamic": "p",
+          "text": "S’okun biribiri."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

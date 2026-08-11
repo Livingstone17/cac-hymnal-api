@@ -1,0 +1,102 @@
+{
+  "id": 581,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "8.7.8.7.8.7.",
+  "title": "Ki ore-ofe Oluwa wa Jesu Kristi ki o wa pelu nyin.",
+  "scripture": "I Tes. 5:28",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Fi ibukun Re tu wa ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ayo kun okan wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’olukuluku mo ’fe Re"
+        },
+        {
+          "dynamic": "f",
+          "text": "K’a l’ayo n’nu ore Re;"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ope at’iyin l’a nfun O"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ihinrere ayo;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Je ki eso igbala Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Po l’okan at’iwa wa;"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Nje n’igbat’aba sipe wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati f’aye yi sile"
+        },
+        {
+          "dynamic": "cr",
+          "text": "K’ Angeli gbe wa lo s’orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ayo ni k’a j’ipe na;"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Tu wa lara tu wa l’ara"
+      },
+      {
+        "dynamic": null,
+        "text": "La aginju aye ja."
+      },
+      {
+        "dynamic": "cr",
+        "text": "Ki oju Re, ki oju Re"
+      },
+      {
+        "dynamic": null,
+        "text": "Ma ba wa gbe titi lo."
+      },
+      {
+        "dynamic": "f",
+        "text": "K’a si joba, k’a si joba"
+      },
+      {
+        "dynamic": null,
+        "text": "Pelu Kristi titi lae."
+      }
+    ]
+  }
+}

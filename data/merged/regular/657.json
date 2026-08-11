@@ -1,0 +1,293 @@
+{
+  "id": 657,
+  "type": "regular",
+  "english": {
+    "id": 657,
+    "language": "english",
+    "type": "regular",
+    "category": "HARVEST & THANKSGIVING",
+    "meter": "7.6.7.6.D.&.Ref",
+    "title": "We plough the fields, and scatter",
+    "scripture": "Gen. 8:22",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We plough the fields, and scatter"
+          },
+          {
+            "dynamic": null,
+            "text": "The good seed on the land,"
+          },
+          {
+            "dynamic": null,
+            "text": "But it is fed and watered"
+          },
+          {
+            "dynamic": null,
+            "text": "By God’s almighty hand;"
+          },
+          {
+            "dynamic": null,
+            "text": "He sends the snow in winter,"
+          },
+          {
+            "dynamic": null,
+            "text": "The warmth to swell the grain"
+          },
+          {
+            "dynamic": null,
+            "text": "The breezes, and the sunshine,"
+          },
+          {
+            "dynamic": null,
+            "text": "And soft refreshing rain."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He only is the Maker"
+          },
+          {
+            "dynamic": null,
+            "text": "Of all things near and far,"
+          },
+          {
+            "dynamic": null,
+            "text": "He paints the wayside flower,"
+          },
+          {
+            "dynamic": null,
+            "text": "He lights the evening star,"
+          },
+          {
+            "dynamic": null,
+            "text": "The winds and waves obey Him,"
+          },
+          {
+            "dynamic": null,
+            "text": "By Him the birds are fed;"
+          },
+          {
+            "dynamic": null,
+            "text": "Much more to us, His children,"
+          },
+          {
+            "dynamic": null,
+            "text": "He gives our daily bread."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We thank Thee then; O Father,"
+          },
+          {
+            "dynamic": null,
+            "text": "For all things bright and good,"
+          },
+          {
+            "dynamic": null,
+            "text": "The seed-time and the harvest,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our life, our health, our food;"
+          },
+          {
+            "dynamic": null,
+            "text": "Accept the gifts we offer"
+          },
+          {
+            "dynamic": null,
+            "text": "For all Thy love imparts,"
+          },
+          {
+            "dynamic": null,
+            "text": "And, what Thou most desirest,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our humble, thankful hearts."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "All good gifts around us"
+        },
+        {
+          "dynamic": null,
+          "text": "Are sent from heaven above;"
+        },
+        {
+          "dynamic": null,
+          "text": "Then thank the Lord,"
+        },
+        {
+          "dynamic": null,
+          "text": "O thank the Lord,"
+        },
+        {
+          "dynamic": null,
+          "text": "For all His love."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 657,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IKORE ATI IDUPE",
+    "meter": "7.6.7.6.D.",
+    "title": "Niwon igba ti aye yio wa, igba irugbin ati ikore ki yio dopin.",
+    "scripture": "Gen. 8:22",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Aroko, a funrugbin"
+          },
+          {
+            "dynamic": null,
+            "text": "Sinu oko gbogbo,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Sugbpn owo Olorun"
+          },
+          {
+            "dynamic": null,
+            "text": "L’o mu ’rugbin dagba;"
+          },
+          {
+            "dynamic": null,
+            "text": "O ran otu at’oru"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati mu eso pon,"
+          },
+          {
+            "dynamic": null,
+            "text": "Efufu ati orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ojo t’o nrinle."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "On nikan li Eleda"
+          },
+          {
+            "dynamic": null,
+            "text": "Orun ati aye;"
+          },
+          {
+            "dynamic": null,
+            "text": "O fun itanna l’ewa,"
+          },
+          {
+            "dynamic": null,
+            "text": "O mu irawo tan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Iji gba ohun Re gbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "O mbo awon eye;"
+          },
+          {
+            "dynamic": null,
+            "text": "Paapaa awa omo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "L’O mbo lojojumo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Baba, a sope fun O,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ohun rere gbogbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ’gba ’rugbin on ’kore"
+          },
+          {
+            "dynamic": null,
+            "text": "F’emi ’lera, onje;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba ebun ti a mu wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun iseun-ife Re."
+          },
+          {
+            "dynamic": null,
+            "text": "Si gba okan ope wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo sa fe eyi ju."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ebun rere gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati orun wa ni;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sope f’Oluwa, e sope"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun gbogbo ife Re."
+        }
+      ]
+    }
+  }
+}

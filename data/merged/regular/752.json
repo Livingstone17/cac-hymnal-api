@@ -1,0 +1,112 @@
+{
+  "id": 752,
+  "type": "regular",
+  "english": {
+    "id": 752,
+    "language": "english",
+    "type": "regular",
+    "category": "ASPIRATION AND HOLINESS",
+    "meter": "S.M.",
+    "title": "Jesus, I fain would find",
+    "scripture": "Luke 17:5",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, I fain would find"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy zeal for God in me,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy yearning pity for mankind"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy burning charity."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In me Thy Spirit dwell;"
+          },
+          {
+            "dynamic": null,
+            "text": "In me Thy mercies move:"
+          },
+          {
+            "dynamic": null,
+            "text": "So shall the fervour of my zeal"
+          },
+          {
+            "dynamic": null,
+            "text": "Be the pure flame of love."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 752,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "S.M.",
+    "title": "Busi igbagbo wa.",
+    "scripture": "Lk. 17:5",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jenu, emi fe ri"
+          },
+          {
+            "dynamic": null,
+            "text": "Itura Re n’nu mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ajo anu Re f’araye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife gbigbona Re"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "K’Emi Re gbe ’nu mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’inu Re yo si mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Beni ’gbona itara mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o je ife mimo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

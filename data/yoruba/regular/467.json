@@ -1,0 +1,96 @@
+{
+  "id": 467,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "C.M",
+  "title": "La mi li oju ki emi ki o le ma wo ohun iyanu wonni lati inu ofin re",
+  "scripture": "OD 119:18",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Baba eda, n’nu Eni ti"
+        },
+        {
+          "dynamic": null,
+          "text": "A wa, a nrin, a nmi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ran ‘tansan orun sokale,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa mu wa laraya"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "‘Gbat’ a nwa O n’nu oro Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu iwariri"
+        },
+        {
+          "dynamic": null,
+          "text": "La wa l’oju, si je k’ a ri"
+        },
+        {
+          "dynamic": null,
+          "text": "Iyanu ofin Re"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Jeki Okunkun wa le ri"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Mole ti ntan sansan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ran Emi ‘fihan sokale,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun wa l’eti ‘gboran"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Mu ore Re ti a gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Koja niwaju wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jek’ a r’oju Re n’nu Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ko ohun aye."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

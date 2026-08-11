@@ -1,0 +1,115 @@
+{
+  "id": 407,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "12.8.12.8 & Ref",
+  "title": "Bi enikeni ba wa ninu Krisit, O di eda titun.",
+  "scripture": "II Kor. 5:17",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Iyipada ‘yanu l’aye mi lati se"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Gba Jesu wonu okan mi;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Imole nla ti de ti mo ti nwa kiri"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Gba Jesu wonu okan mi"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Mo ti f’opin si’rinkiri ati’sina,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba Jesu wonu Okan mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ese mi to si po lati fonu kuro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba Jesu wonu okan mi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo ni’reti kan to ni idaniloju,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba Jesu wonu okan mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko sohun to le mu mi siyemeji mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba Jesu wonu okan mi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Emi yo si ma gbe ni ’lu na ti mo mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba Jesu wonu okan mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Inu mi si ndun, mo si nyo bi mo ti nlo."
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba Jesu wonu okan mi."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "‘Gba Jesu wonu (wonu) okan mi,"
+      },
+      {
+        "dynamic": null,
+        "text": "‘Gba Jesu wonu (wonu) okan mi"
+      },
+      {
+        "dynamic": null,
+        "text": "Odo ayo nsan l’okan mi b’igbi okun"
+      },
+      {
+        "dynamic": null,
+        "text": "‘Gba jesu wonu okan mi"
+      }
+    ]
+  }
+}

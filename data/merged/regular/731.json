@@ -1,0 +1,196 @@
+{
+  "id": 731,
+  "type": "regular",
+  "english": {
+    "id": 731,
+    "language": "english",
+    "type": "regular",
+    "category": "PERSEVERANCE AND FAITH",
+    "meter": "C.M.",
+    "title": "Awake, my soul, stretch every nerve",
+    "scripture": "Phil 3:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Awake, my soul, stretch every nerve,"
+          },
+          {
+            "dynamic": null,
+            "text": "And press with vigour on;"
+          },
+          {
+            "dynamic": null,
+            "text": "A heavenly race demands thy zeal,"
+          },
+          {
+            "dynamic": null,
+            "text": "And an immortal crown,"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A cloud of witnesses around"
+          },
+          {
+            "dynamic": null,
+            "text": "Hold thee in full survey;"
+          },
+          {
+            "dynamic": null,
+            "text": "Forget the steps already trod,"
+          },
+          {
+            "dynamic": null,
+            "text": "And onward urge thy way,"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "’Tis God’s all animating voice"
+          },
+          {
+            "dynamic": null,
+            "text": "That calls thee from on high;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Tis His own hand presents the prize"
+          },
+          {
+            "dynamic": null,
+            "text": "To thine aspiring eye,"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Blest saviour introduced by thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Have I my race begun"
+          },
+          {
+            "dynamic": null,
+            "text": "And crowned with victory at Thy feet"
+          },
+          {
+            "dynamic": null,
+            "text": "I’ll lay my honours down"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 731,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "C.M.",
+    "title": "Emi nlepa lati de opin ire-ije ni fun ere ipe giga Olorun.",
+    "scripture": "Fili. 3:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ji, okan mi dide giri,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma lepa nso kikan;"
+          },
+          {
+            "dynamic": null,
+            "text": "F’itara sure ije yi,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Fun ade ti ki sa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Awosanma t’o yi wa ka,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni eleri ’se re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbagbe irin at’eyin wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sa ma tesiwaju."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Olorun nfohun isoji"
+          },
+          {
+            "dynamic": null,
+            "text": "Ke si o lat’ oke;"
+          },
+          {
+            "dynamic": null,
+            "text": "Tika Re l’O npin ere na,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’oju t’o ns’aferi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olugbala, ’Wo l’o mu mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Bere ’re ’je mi yi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigbat’ a ba de mi l’ade,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o wole l’ese Re."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "id": 998,
+  "type": "regular",
+  "english": {
+    "id": 998,
+    "language": "english",
+    "type": "regular",
+    "category": "JESUS CHRIST",
+    "meter": "8.7.8.7.D. & Ref.",
+    "title": "Jesus only is our message",
+    "scripture": "Act 8.35",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus only is our message,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus all our theme shall be,"
+          },
+          {
+            "dynamic": null,
+            "text": "We will lift up Jesus ever,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus only will we see."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus only is our Saviour,"
+          },
+          {
+            "dynamic": null,
+            "text": "All our guilt He bore away,"
+          },
+          {
+            "dynamic": null,
+            "text": "All our righteousness He gives us,"
+          },
+          {
+            "dynamic": null,
+            "text": "All our strength from day to day."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus is our Sanctifier,"
+          },
+          {
+            "dynamic": null,
+            "text": "Cleansing us from self and sin,"
+          },
+          {
+            "dynamic": null,
+            "text": "And with all His Spirit’s fullness,"
+          },
+          {
+            "dynamic": null,
+            "text": "Filling all our hearts within."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus only is our Healer,"
+          },
+          {
+            "dynamic": null,
+            "text": "All our sickness he bare,"
+          },
+          {
+            "dynamic": null,
+            "text": "And His risen life and fullness,"
+          },
+          {
+            "dynamic": null,
+            "text": "All His members still may share."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus only is our Power,"
+          },
+          {
+            "dynamic": null,
+            "text": "He is the gift of Pentecost;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus, breathe Thy power upon us,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fill us with the Holy Ghost."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And for Jesus we are waiting,"
+          },
+          {
+            "dynamic": null,
+            "text": "Listening for the Advent call,"
+          },
+          {
+            "dynamic": null,
+            "text": "But ‘twill still be Jesus only,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus ever, all in all."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesus only, Jesus ever,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus all in all we sing;"
+        },
+        {
+          "dynamic": null,
+          "text": "Saviour, Sanctifier, Healer,"
+        },
+        {
+          "dynamic": null,
+          "text": "Glorious Lord and coming King."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 998,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORUN - ILE IBUKUN",
+    "meter": null,
+    "title": "Nigbana li a o si gba awa ti o wa laye ti o si ku lehin soke pelu won sinu awonsanma",
+    "scripture": "Thess. 4:17",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Eje k’a korin ti y'o da wa laraya"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko ni pe mo ti ao fi de 'le"
+          },
+          {
+            "dynamic": null,
+            "text": "Ile y’o su a o si ji si ayeraye"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko ni pe mo ti a o fi de 'le."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Jek’a gbiyanju k’a sise tokan –tokan"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko ni pe mo ti ao fi de 'le"
+          },
+          {
+            "dynamic": null,
+            "text": "Ore ofe Re o s'agbara wa d'otun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko ni po mo ti ao fi d'le"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "E je k'a ran awon alailera lowo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko ni pe mo ti ao fi de 'le"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a fi ife f’awon asako s’odo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko ni pe mo ti ao fi de 'le"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Isimi daju a o bo lowo aniyan"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko ni pe mo ti ao fi de 'le"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko si ekun l'ebute daradara na"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko ni pe mo ti ao fi de 'le"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Laipe ao de ’le, laipe ao de 'le"
+        },
+        {
+          "dynamic": null,
+          "text": "T'awa ti Balogun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ao segun iku, ao pade lai pinya mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko ni pe mo ti ao fi de ’le"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "id": 22,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ALE",
+  "meter": "10.10.10.10",
+  "title": "Ba wa duro: nitori o di ojo ale.",
+  "scripture": "Lk 24:29",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wabami gbe, ale fere le tan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Okunkun nsu, Oluwa ba mi gbe"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi Oluranlowo, miran ba ye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iranwo alaini, Wa ba mi gbe."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ojo aye mi nsare lo s’opin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo aye nku, ogo re nwomi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayida at’ibaje ni mo n ri,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "‘Wo ti ki yipada, wa ba mi gbe."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ma wa l’eru b’Oba awon oba"
+        },
+        {
+          "dynamic": null,
+          "text": "B’oninure, wa pelu ‘wosan Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki O si ma kanu fun egbe mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, Ore elese, wa ba mi gbe."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo n fe O ri, ni wakati gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Kilo le segun esu b’ore Re?"
+        },
+        {
+          "dynamic": null,
+          "text": "Tal’o le se amona mi bi Re?"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu ‘banuje at’ayo ba mi gbe."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Pelu ‘bukun Re, eru ko ba mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibi ko wuwo, ekun ko koro,"
+        },
+        {
+          "dynamic": "F",
+          "text": "Oro iku da? Segun isa da?"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o segun sibe, b’Iwo ba mi gbe"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Wa ba mi gbe, ni wakati iku,"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "Se ‘mole mi si toka si orun"
+        },
+        {
+          "dynamic": "F",
+          "text": "B’aye ti nkoja, k’ile orun mo,"
+        },
+        {
+          "dynamic": "Fp.mp",
+          "text": "Ni yiye, ni kiju, wa ba mi gbe."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

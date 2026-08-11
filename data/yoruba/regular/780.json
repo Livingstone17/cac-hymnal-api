@@ -1,0 +1,138 @@
+{
+  "id": 780,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "C.M",
+  "title": "Enoku si ba Olorun rin.",
+  "scripture": "Gen. 5:24",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "E mi ’ba le fiwa pele"
+        },
+        {
+          "dynamic": null,
+          "text": "Ba Olorun mi rin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki n ni imole ti nto mi"
+        },
+        {
+          "dynamic": null,
+          "text": "S’odo Od’agutan!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ibukun ti mo ni ha da"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba mo ko mo Jesu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Itura okan nu ha da"
+        },
+        {
+          "dynamic": null,
+          "text": "T’oro Kristi fun mi"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Alafia mi nigbana,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Ranti re ti dun to!"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbpn won ti f’aro sile"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti aye kole di."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Pada, Emi mimo, pada"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojise itunu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ko ese t’o bi O n’nu,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o le O l’okan mi."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O sa ti mo fe rekoja,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun to wu ko je,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ba mi yo kuro l’okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nle sin ’Wo nikan."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Beni un o fifara bale"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ba Olorun mi rin;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Mole orun yo ma to mi"
+        },
+        {
+          "dynamic": null,
+          "text": "S’odo Od’agutan."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

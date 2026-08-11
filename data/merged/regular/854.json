@@ -1,0 +1,192 @@
+{
+  "id": 854,
+  "type": "regular",
+  "english": {
+    "id": 854,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": null,
+    "title": "Amid the trials that I met",
+    "scripture": "1 Pet 5:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Amid the trials that I met"
+          },
+          {
+            "dynamic": null,
+            "text": "Amid the thorns that pierce my feet"
+          },
+          {
+            "dynamic": null,
+            "text": "One thought remains supremely sweet"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou thinkest Lord of me."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The cares of life com thronging fast"
+          },
+          {
+            "dynamic": null,
+            "text": "Upon my soul their shadows cast"
+          },
+          {
+            "dynamic": null,
+            "text": "Their gloom reminds my heart at last"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou thinkest Lord of me."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let shadows come let shadows go"
+          },
+          {
+            "dynamic": null,
+            "text": "Let life be bright or dark with woe"
+          },
+          {
+            "dynamic": null,
+            "text": "I am content for this I know"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou thinkest Lord of me."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Thou thinkest Lord of me"
+        },
+        {
+          "dynamic": null,
+          "text": "Thou thinkest Lord of me"
+        },
+        {
+          "dynamic": null,
+          "text": "What need I fear when thou art near"
+        },
+        {
+          "dynamic": null,
+          "text": "And thinkest Lord of me?"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 854,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "8.8.8.6. & Ref.",
+    "title": "Nitori ti Oun nse itoju n yin",
+    "scripture": "I Pet. 5:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "N’nu gbogbo ’danwo ti mba mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Larin idamu aye yi;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Iro kan lo nmu ’nu mi dun"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Baba ngbero fun mi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "’Gbat’ igbi aniyan ba de"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati teri okan mi ba;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Sibe mo ranti ohun kan"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Pe: ’Wo ngbero fun mi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Ohunkohun to wu ko de;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayo tabi ibanuje,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun kan sa da mi loju"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Pe: ’Wo ngbero fun mi."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Baba ngbero fun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Baba ngbero fun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eese ti un o tun ma beru?"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbat’O ngbero fun mi."
+        }
+      ]
+    }
+  }
+}

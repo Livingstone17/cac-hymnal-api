@@ -1,0 +1,117 @@
+{
+  "id": 136,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADETI OLUWA",
+  "meter": "8.7.8.7.",
+  "title": "Ki enyin ki o mura sile; nitori ni wakati ti enyin ko ro tele li Omo-eniyan yio de.",
+  "scripture": "Mat. 24:44",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Aye ha nsaferi nipa"
+        },
+        {
+          "dynamic": null,
+          "text": "Bibo Krist’ nigba keji?"
+        },
+        {
+          "dynamic": "f",
+          "text": "Bi orun on aye koja,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro na ki y’o ye lae."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gege bi ojo Noa ti ri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Beni wiwa Omo Eniyan;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Torina e je ka mura,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki oko ’yawo to de."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Alabukun ni fun eni"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti Kristi ba ti n sna;"
+        },
+        {
+          "dynamic": null,
+          "text": "On y’o si fi se olori,"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu ’joba ayeraye."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "A! ayo ojo ajinde!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo na y’o ti po to!"
+        },
+        {
+          "dynamic": null,
+          "text": "T’oko, aya, omo, ara,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yoo maa korin ’rapada."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Jesu Oluwa ka wa ye"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ’joba ologo yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka le dapo m’awon t’orun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati ma yin O laelae."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

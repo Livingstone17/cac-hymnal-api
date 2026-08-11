@@ -1,0 +1,94 @@
+{
+  "id": 800,
+  "language": "english",
+  "type": "regular",
+  "category": "DISCIPLESHIP",
+  "meter": null,
+  "title": "Down in the valley with my Saviour I would go",
+  "scripture": "Ps 84:6",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Down in the valley with my Saviour I would go"
+        },
+        {
+          "dynamic": null,
+          "text": "Where the sweet flowers are blooming and the sweet waters flow"
+        },
+        {
+          "dynamic": null,
+          "text": "Everywhere He leads me I would follow, follow on"
+        },
+        {
+          "dynamic": null,
+          "text": "Walking in His footsteps till the crown be won"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Down in the valley with my Saviour I would go"
+        },
+        {
+          "dynamic": null,
+          "text": "Where the storms are sweeping and the dark waters flow"
+        },
+        {
+          "dynamic": null,
+          "text": "With His hand to lead me I will never, never fear"
+        },
+        {
+          "dynamic": null,
+          "text": "Danger cannot fright me if my Lord is near"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Down in the valley or upon the mountain steep"
+        },
+        {
+          "dynamic": null,
+          "text": "Close beside my Saviour would my soul ever keep"
+        },
+        {
+          "dynamic": null,
+          "text": "He will lead me safely in the path that He has trod"
+        },
+        {
+          "dynamic": null,
+          "text": "Up to where they gather on the hills of God"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Follow! Follow! I will follow Jesus"
+      },
+      {
+        "dynamic": null,
+        "text": "Anywhere, everywhere, I will follow on"
+      },
+      {
+        "dynamic": null,
+        "text": "Follow! Follow! I will follow Jesus"
+      },
+      {
+        "dynamic": null,
+        "text": "Everywhere He leads me I will follow on"
+      }
+    ]
+  }
+}

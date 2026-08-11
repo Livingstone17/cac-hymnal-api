@@ -1,0 +1,115 @@
+{
+  "id": 567,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "8.7.8.7.D.",
+  "title": "Oluwa yio ma to o nigbagbogbo.",
+  "scripture": "Isa. 58:11",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluso-agutan,to wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa fe itoju Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun wa ni ibukun t’a nfe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si pese aye fun wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Tire ni wa; li wa s’ore,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma se amona fun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba agbo Re lowo ese."
+        },
+        {
+          "dynamic": null,
+          "text": "Wa wa gbat’ a ba sina."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "'Wo ti leri lati gba wa"
+        },
+        {
+          "dynamic": null,
+          "text": "B’a tile je elese;"
+        },
+        {
+          "dynamic": null,
+          "text": "Anu, ore, agbara Re"
+        },
+        {
+          "dynamic": null,
+          "text": "To fun 'dande elese."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Je k’a tete wa oju Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’a tele se’fe Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa at' Olugbala,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi 'fe Re kun okan wa."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Jesu mimo, Jesu mimo, O ra wa, Tire ni wa."
+      },
+      {
+        "dynamic": null,
+        "text": "Jesu mimo, Jesu mimo, Gbo tiwa, gba t’a mbebe."
+      },
+      {
+        "dynamic": null,
+        "text": "Jesu mimo, Jesu mimo, Je ka tete ro mo O."
+      },
+      {
+        "dynamic": null,
+        "text": "Jesu mimo, Jesu mimo, Olufe, ma fe wa si."
+      }
+    ]
+  }
+}

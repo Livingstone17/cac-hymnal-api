@@ -1,0 +1,119 @@
+{
+  "id": 22,
+  "language": "english",
+  "type": "various",
+  "category": "VARIOUS",
+  "meter": null,
+  "title": "Let us sing a song that will cheer us by the way",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Let us sing a song that will cheer us by the way"
+        },
+        {
+          "dynamic": null,
+          "text": "In a little while we're going home"
+        },
+        {
+          "dynamic": null,
+          "text": "For the night will end in the everlasting day"
+        },
+        {
+          "dynamic": null,
+          "text": "In a little while we're going home."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "We will do the work that our hands may to do"
+        },
+        {
+          "dynamic": null,
+          "text": "In a little while we're going Home"
+        },
+        {
+          "dynamic": null,
+          "text": "And the grace of God will our daily strength renew"
+        },
+        {
+          "dynamic": null,
+          "text": "In a little while we're going home."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "We will smooth the path, for some,weary, way worn feet"
+        },
+        {
+          "dynamic": null,
+          "text": "In a little while we're going home"
+        },
+        {
+          "dynamic": null,
+          "text": "O may loving hearts spread round an influence sweet"
+        },
+        {
+          "dynamic": null,
+          "text": "In a little while we're going home."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "There's a rest beyond, there's relief from ev'ry care"
+        },
+        {
+          "dynamic": null,
+          "text": "In a little while we're going home"
+        },
+        {
+          "dynamic": null,
+          "text": "And no tears shall fall in that city bright and fair"
+        },
+        {
+          "dynamic": null,
+          "text": "In a little while we're going home."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "In a little while, In a little while"
+      },
+      {
+        "dynamic": null,
+        "text": "We shall cross the billow's foam"
+      },
+      {
+        "dynamic": null,
+        "text": "We shall meet at last,"
+      },
+      {
+        "dynamic": null,
+        "text": "When the stormy winds are past"
+      },
+      {
+        "dynamic": null,
+        "text": "In a little while we're going homes"
+      }
+    ]
+  }
+}

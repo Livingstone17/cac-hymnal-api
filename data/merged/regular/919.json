@@ -1,0 +1,226 @@
+{
+  "id": 919,
+  "type": "regular",
+  "english": {
+    "id": 919,
+    "language": "english",
+    "type": "regular",
+    "category": "THE MINISTRY",
+    "meter": "6.6.4.4.6.6.",
+    "title": "Holy and gracious Lord",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Holy and gracious Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "By heav’nly hosts ador’d"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear us, we pray"
+          },
+          {
+            "dynamic": null,
+            "text": "Cherubims, seraphims"
+          },
+          {
+            "dynamic": null,
+            "text": "And all the angel hosts"
+          },
+          {
+            "dynamic": null,
+            "text": "Unto Thee they all bring"
+          },
+          {
+            "dynamic": null,
+            "text": "Their hymns of praise."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Give might unto thy word"
+          },
+          {
+            "dynamic": null,
+            "text": "Bless this Thy servant, Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "Accept His work"
+          },
+          {
+            "dynamic": null,
+            "text": "And as thou Lord follows"
+          },
+          {
+            "dynamic": null,
+            "text": "His messages with Thy signs"
+          },
+          {
+            "dynamic": null,
+            "text": "Send Thy Holy Spirit"
+          },
+          {
+            "dynamic": null,
+            "text": "To shew it forth."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "As year rolls into year"
+          },
+          {
+            "dynamic": null,
+            "text": "Let their joy be increased"
+          },
+          {
+            "dynamic": null,
+            "text": "Far more than now"
+          },
+          {
+            "dynamic": null,
+            "text": "Add more unto Thy fold"
+          },
+          {
+            "dynamic": null,
+            "text": "Send help to thy servant"
+          },
+          {
+            "dynamic": null,
+            "text": "That all accept thy truth"
+          },
+          {
+            "dynamic": null,
+            "text": "Our blest Saviour."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 919,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE SI ISE IRANSE",
+    "meter": "6.6.4.6.6.6.4.",
+    "title": "Oluwa si mba won sise",
+    "scripture": "Mk. 16:20.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Oluwa wa mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ogun orun nyin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Masai gbo wa:"
+          },
+          {
+            "dynamic": null,
+            "text": "Kerubu, Serafu,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ awon angeli,"
+          },
+          {
+            "dynamic": null,
+            "text": "S’odo Re ni won nmu"
+          },
+          {
+            "dynamic": null,
+            "text": "Iyin won wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Fun oro Re n’ipa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bukun ’ranse Re yi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba ise re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi Jesu si ti nfi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ami si Oro re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ran Emi Re mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati fi han."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "B’odun ti nrekoja,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ayo ma po si"
+          },
+          {
+            "dynamic": null,
+            "text": "Ju t’oni lo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Yan kun ’nu ilena,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ran ’ranse Re lowo,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’aye gba oto Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa wa."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "id": 33,
+  "language": "yoruba",
+  "type": "various",
+  "category": "ORIN ÌYÌN",
+  "meter": null,
+  "title": "Gbọ́ b'Ó ti wí 'Èmi kì y'ó gbàgbé rẹ'",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Gbọ́ b'Ó ti wí 'Èmi kì y'ó gbàgbé rẹ'"
+        },
+        {
+          "dynamic": null,
+          "text": "Kò sí ohun t'ó lè dáàmú ọkàn mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Bí mo tilẹ̀ nrin ní àfonífojì"
+        },
+        {
+          "dynamic": null,
+          "text": "Ìmọ́lẹ̀ aiyérayé kò ní pẹ́ mọ́."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Èmi ó ṣe fi ìmọ̀rẹ mi hàn fún?"
+        },
+        {
+          "dynamic": null,
+          "text": "Ìfẹ́ àt'ìtọ́jú Rẹ pọ̀ lórí mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Èmi kì yíó gbàgbé rẹ káàkiri"
+        },
+        {
+          "dynamic": null,
+          "text": "Kí nwọ́n lè ní ìpín n'nú ìlérí Rẹ."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ngó rọ̀mọ́ ìlérí yìí bí mo ti nlọ"
+        },
+        {
+          "dynamic": null,
+          "text": "'Èmi kò gbàgbé rẹ, nkò fi ọ sílẹ̀'"
+        },
+        {
+          "dynamic": null,
+          "text": "Ngó máa tẹ̀síwájú, ngó sì máa kọrin"
+        },
+        {
+          "dynamic": null,
+          "text": "Bí aiyé nkẹ́gàn mi, Jésù súnmọ́ mi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "'Gbàtí mo bá gúnlẹ̀ s'ébúté ògo"
+        },
+        {
+          "dynamic": null,
+          "text": "T'ìdàmú on 'pọ́njú mi sì kọjá lọ"
+        },
+        {
+          "dynamic": null,
+          "text": "Y'ó ti dùn tó láti gbọ́hùn Rẹ dídùn"
+        },
+        {
+          "dynamic": null,
+          "text": "'Kábọ̀ ọmọ rere, s'ínú ayọ̀ rẹ.'"
+        },
+        {
+          "dynamic": null,
+          "text": "Àmín."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Èmi kì yíó gbàgbé rẹ láí"
+      },
+      {
+        "dynamic": null,
+        "text": "Mo gbé ọ l'apá, mo f'ọwọ́ mi dì ọ́ mú"
+      },
+      {
+        "dynamic": null,
+        "text": "Èmi kì yíó gbàgbé rẹ láí"
+      },
+      {
+        "dynamic": null,
+        "text": "Èmi Olùgbàlà y'ó ṣe 'tọ́jú rẹ."
+      }
+    ]
+  }
+}

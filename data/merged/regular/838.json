@@ -1,0 +1,280 @@
+{
+  "id": 838,
+  "type": "regular",
+  "english": {
+    "id": 838,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER AND SUPPLICATION",
+    "meter": "C.M.",
+    "title": "As pants the hart for cooling streams",
+    "scripture": "Ps 42:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "As pants the hart for cooling streams"
+          },
+          {
+            "dynamic": null,
+            "text": "When heated in the chase"
+          },
+          {
+            "dynamic": null,
+            "text": "So longs my soul O God for Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "And Thy refreshing grace."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "For Thee, my God, the living God"
+          },
+          {
+            "dynamic": null,
+            "text": "My thirsty soul doth pine"
+          },
+          {
+            "dynamic": null,
+            "text": "O when shall I behold Thy face"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou Majesty divine."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Why restless, why cast down, my soul"
+          },
+          {
+            "dynamic": null,
+            "text": "Trust God who will employ"
+          },
+          {
+            "dynamic": null,
+            "text": "His aid for thee and change these sighs"
+          },
+          {
+            "dynamic": null,
+            "text": "To thankful hymns of joy."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "God of my strength how long shall I"
+          },
+          {
+            "dynamic": null,
+            "text": "Like one forgotten mourn"
+          },
+          {
+            "dynamic": null,
+            "text": "Forlorn, forsaken and exposed"
+          },
+          {
+            "dynamic": null,
+            "text": "To my oppressors scorn."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Why restless, why cast down my soul"
+          },
+          {
+            "dynamic": null,
+            "text": "Hope still and thou shalt sing"
+          },
+          {
+            "dynamic": null,
+            "text": "The praise of Him who is Thy God"
+          },
+          {
+            "dynamic": null,
+            "text": "The health’s eternal spring."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The father son and Holy Ghost"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou God that we worship"
+          },
+          {
+            "dynamic": null,
+            "text": "Worthy of glory and honour"
+          },
+          {
+            "dynamic": null,
+            "text": "For evermore to be praised."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 838,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "C.M.",
+    "title": "Ongbe Olprun ngbe okan mi.",
+    "scripture": "OD. 42:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Bi agbonrin ti nmi hele"
+          },
+          {
+            "dynamic": null,
+            "text": "S’ipa odo omi,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Beni okan mi nmi si O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo Olorun mi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Orungbe Re ngbe okan mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun alaye:"
+          },
+          {
+            "dynamic": "p",
+            "text": "Nigba wo ni un o r’oju Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun Olanla?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Okan mi o se rewesi?"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbekele Olorun"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Eni ti y’O re ekun re"
+          },
+          {
+            "dynamic": null,
+            "text": "D’orin ayo fun o."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Y’o ti pe to Olorun mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti un o deni 'gbagbe;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ta o ma ti mi sihin, sohun"
+          },
+          {
+            "dynamic": null,
+            "text": "B’eni ko ni ’bugbe."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Okan mi o se rewesi?"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Gbagbo ’wo o si ko"
+          },
+          {
+            "dynamic": "f",
+            "text": "Orin iyin s’Olorun re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Orisun emi re."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Si Baba, Omo at’Emi"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun ti a nsin"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ogo ati ola ye fun"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi ayeraye."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

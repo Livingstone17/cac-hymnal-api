@@ -1,0 +1,123 @@
+{
+  "id": 330,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AJINDE",
+  "meter": "7.6.7.6.D.",
+  "title": "Wo o, Jesu pade won, O wipe Alafia",
+  "scripture": "Mat. 28:9.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Eyi l’ojo ajinde,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wi kakiri aye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Irekoja didun ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’Olorun Olore;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’ Inu iku s’iye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat'aye si orun,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Ni Krist’ ti mu wa koja,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pel’ orin isegun"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluwa we okan wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko ba le mo toto;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka ba le ri Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu ’mole ajinde;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ka si feti sohun Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ndun lohunjeje,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe “Alafia fun yin”"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka nde, ka si tele."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Eyin orun, bu sayo"
+        },
+        {
+          "dynamic": null,
+          "text": "K’aye bere gberin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki gbogbo aye yika"
+        },
+        {
+          "dynamic": null,
+          "text": "Dapo lati gberin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eda nla ati wewe,"
+        },
+        {
+          "dynamic": null,
+          "text": "E gbohun yin soke,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "’Tori Kristi ti jinde,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo wa ki yo pin."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

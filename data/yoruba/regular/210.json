@@ -1,0 +1,179 @@
+{
+  "id": 210,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE ATI IGBALA",
+  "meter": "7.7.8.7.6.7.8.7. & Ref.",
+  "title": "Nitori Olorun fe araye tobe ge, ti o fi Ome bibi Re kan soso fun ni",
+  "scripture": "Jn. 3:16",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Agogoihinrere"
+        },
+        {
+          "dynamic": null,
+          "text": "Nlu lat’ilu de ilu,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Bukun ati ’gbala ofe"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni won fun o at’emi,"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Olorun f’ araye"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o fi Omo Re fun wa;"
+        },
+        {
+          "dynamic": "f",
+          "text": "F’enikeni ti o gb’A gbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o ni ’ye ainipekun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Agogo ihinrere"
+        },
+        {
+          "dynamic": null,
+          "text": "Npe wa si ase nla na,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Jo, ma ko ipe Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma si ko ’pe or’ofe,"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Akara ’ye l’Emi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je n’nu re okan ebi,"
+        },
+        {
+          "dynamic": "p",
+          "text": "B’ese re pon bi ododo"
+        },
+        {
+          "dynamic": "mf",
+          "text": "’Won y’o funfun bi owu."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Agogo na nma nkilo"
+        },
+        {
+          "dynamic": null,
+          "text": "B’o ti nlu lojojumo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni p’ohun to le de b’awon"
+        },
+        {
+          "dynamic": null,
+          "text": "To f akoko jafara"
+        },
+        {
+          "dynamic": "f",
+          "text": "S’asala f’emi re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma duro ni petele"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Mase b’oju wo eyin re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki egbe ma se ba o."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ayo ni agogo na,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Fi nlu kakiri aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "NSO nipa ti idariji"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti Jesu y’o fi fun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "’Hinrere t’ayo nla"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o mu wa fun gbogb’ eniyan,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Fun ol’abi Olugbala"
+        },
+        {
+          "dynamic": null,
+          "text": "Krist’ Oluwa at’Oba."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "’Hinrere b’o ti ndun"
+      },
+      {
+        "dynamic": null,
+        "text": "Lati ilu de ilu,"
+      },
+      {
+        "dynamic": null,
+        "text": "’Hinrere l’ofe ni,"
+      },
+      {
+        "dynamic": null,
+        "text": "’Hinrere to n’ibukun."
+      }
+    ]
+  }
+}

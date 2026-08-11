@@ -1,0 +1,196 @@
+{
+  "id": 728,
+  "type": "regular",
+  "english": {
+    "id": 728,
+    "language": "english",
+    "type": "regular",
+    "category": "CHRISTIAN WARFARE",
+    "meter": "S.M.",
+    "title": "Be watchful Thou my soul",
+    "scripture": "Mk. 14:38",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Be watchful Thou my soul"
+          },
+          {
+            "dynamic": null,
+            "text": "The enemies arise"
+          },
+          {
+            "dynamic": null,
+            "text": "The host of sin are well prepared"
+          },
+          {
+            "dynamic": null,
+            "text": "To see you are fallen."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fight on and keep praying"
+          },
+          {
+            "dynamic": null,
+            "text": "And do not be dismayed"
+          },
+          {
+            "dynamic": null,
+            "text": "Request from heaven everyday"
+          },
+          {
+            "dynamic": null,
+            "text": "Your strength to be renewed."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Never think you’ve conquered"
+          },
+          {
+            "dynamic": null,
+            "text": "And do not take your ease,"
+          },
+          {
+            "dynamic": null,
+            "text": "Your work will not come to an end"
+          },
+          {
+            "dynamic": null,
+            "text": "Till you have won the crown."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fight on, fight on, my soul"
+          },
+          {
+            "dynamic": null,
+            "text": "Until death will stop you"
+          },
+          {
+            "dynamic": null,
+            "text": "And God shall take you to your home"
+          },
+          {
+            "dynamic": null,
+            "text": "When soul and body part."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 728,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "S.M.",
+    "title": "E ma sona ki e si ma gbadura, ki e ma ba bo sinu idewo.",
+    "scripture": "Mk. 14:38",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "M a SO ’ra, okan mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon ota dide;"
+          },
+          {
+            "dynamic": "di",
+            "text": "Ogun ese si mura tan"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati fa O lu ’le."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Maja’ ma gbadura,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mase so ’reti nu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bere l’otun l’ojoiumo."
+          },
+          {
+            "dynamic": null,
+            "text": "Tor’ agbara loke."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ma ro p’o ti segun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma si se tu ’ra ’le;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ise re ki o pin titi"
+          },
+          {
+            "dynamic": null,
+            "text": "IWO o fi gb’ade."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ma ja lo okan mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tit’ iku y’o fi de;"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun y'o mu o lo 'le,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gb’emi re ba pinya."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

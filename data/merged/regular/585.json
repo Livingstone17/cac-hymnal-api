@@ -1,0 +1,280 @@
+{
+  "id": 585,
+  "type": "regular",
+  "english": {
+    "id": 585,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER & SUPPLICATION",
+    "meter": "L.M.",
+    "title": "When at Thy footstool, Lord, I bend",
+    "scripture": "Job 33:24",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When at Thy footstool, Lord, I bend,"
+          },
+          {
+            "dynamic": null,
+            "text": "And plead with thee for mercy there,"
+          },
+          {
+            "dynamic": null,
+            "text": "Think of the sinner’s dying Friend,"
+          },
+          {
+            "dynamic": null,
+            "text": "And for His sake receive my prayer."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh think not of my shame and guilt,"
+          },
+          {
+            "dynamic": null,
+            "text": "My thousand stains of deepest dye;"
+          },
+          {
+            "dynamic": null,
+            "text": "Think of the blood which Jesus spilt"
+          },
+          {
+            "dynamic": null,
+            "text": "My pardon and my life to buy."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Think, Lord, how I am still Thine own,"
+          },
+          {
+            "dynamic": null,
+            "text": "The trembling creature of Thy hand;"
+          },
+          {
+            "dynamic": null,
+            "text": "Think how my heart to sin is prone,"
+          },
+          {
+            "dynamic": null,
+            "text": "And what temptations round me stand."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh think upon Thy holy word,"
+          },
+          {
+            "dynamic": null,
+            "text": "And every plighted promise there;"
+          },
+          {
+            "dynamic": null,
+            "text": "How pray’r should evermore be heard,"
+          },
+          {
+            "dynamic": null,
+            "text": "And how Thy glory is to spare."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh think not of my doubts and fears,"
+          },
+          {
+            "dynamic": null,
+            "text": "My strivings with Thy grace divine;"
+          },
+          {
+            "dynamic": null,
+            "text": "Think upon Jesus' woes and tears,"
+          },
+          {
+            "dynamic": null,
+            "text": "And let His merits stand for mine."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thine eye, Thine ear, they are not dull;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thine arm can never shortened be;"
+          },
+          {
+            "dynamic": null,
+            "text": "Behold me here, my heart, is full;"
+          },
+          {
+            "dynamic": null,
+            "text": "Behold, and spare, and succour me."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 585,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA & IPARI ISIN",
+    "meter": "L.M.",
+    "title": "Nigbana ni O sore-ofe fun un, O si wipe, Gbaa kuro ninu lilo sinu iho, emi ti ri irapada!",
+    "scripture": "Jobu 33:24",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Bi mo ti kunle, Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti mo nbe f’anu l’odo Re,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Wo t’Ore ’lese ti nku lo"
+          },
+          {
+            "dynamic": null,
+            "text": "Si tori Re gb’adura mi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Ma ro ’tiju at’ebi mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ aimoye abawon mi,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Rot’ejeti Jesu ta’le"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ’dariji on iye mi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ranti bi mo ti je Tire,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ti mo je eda owo Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ro b’okan mi ti fa s’ese"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi ’danwo si ti yi mi ka."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "A! ronu Oro mimo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati gbogbo ileri Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe, WO O gbo adua titi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo Re ni lati dasi."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "A! ma ro ti ’yemeji mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati ailo or’-ofe Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ro ti omije Jesu mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si fi ’toye Re di t’emi."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oju on eti Re ko se,"
+          },
+          {
+            "dynamic": null,
+            "text": "Agbara Re ko le ye lae"
+          },
+          {
+            "dynamic": null,
+            "text": "JO wo mi, okan mi wuwo,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Da mi si, k’O ran mi lowo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

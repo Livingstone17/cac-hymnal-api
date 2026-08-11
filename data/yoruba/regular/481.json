@@ -1,0 +1,117 @@
+{
+  "id": 481,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "S.M.",
+  "title": "Dide, ki a si baptisi re.",
+  "scripture": "Ise A. 22:15",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Duro, om’ogun Krist’,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’enu re SO f’aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si jeje pe, “ofol’aye”"
+        },
+        {
+          "dynamic": null,
+          "text": "Nitori Jesu re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Dide, ka baptis’ re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko we esere nu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa b’Olorun da majemu"
+        },
+        {
+          "dynamic": null,
+          "text": "Jewo igbagbo re"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "’Wo ki se t’ara re"
+        },
+        {
+          "dynamic": null,
+          "text": "Bikose ti Kristi;"
+        },
+        {
+          "dynamic": null,
+          "text": "A ko oruko re po mo"
+        },
+        {
+          "dynamic": null,
+          "text": "T’awon mimo ’gbani."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ni’hamora Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "Kojuja si esu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Bo ti wu k’ogun na le to"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa ni yo segun."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ade didara ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Orin na, didun ni;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba ta ba ko ikogun JO"
+        },
+        {
+          "dynamic": null,
+          "text": "S’ese Olugbala."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

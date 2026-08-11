@@ -1,0 +1,128 @@
+{
+  "id": 115,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "6.6.6.6.8.8.",
+  "title": "Oluwa, IWO li o ye loti gba ogo, ati Ola, ati agbara.",
+  "scripture": "Ifi. 4:11.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Baba, Eleda wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbo orin iyin wa"
+        },
+        {
+          "dynamic": null,
+          "text": "L’aye ati lorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Baba Olubukun:"
+        },
+        {
+          "dynamic": "cr",
+          "text": "IWO L’ogo ati iyin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ope, ati ola ye fun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "’WO Olorun Omo,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O ku lati gba wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’O ji dide,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti O si goke lo:"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Iwo l’ogo, ati iyin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ope, ati Ola ye fun."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Si O Emi Mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni a korin iyin:"
+        },
+        {
+          "dynamic": null,
+          "text": "IWO t’o f’imole"
+        },
+        {
+          "dynamic": null,
+          "text": "Iye si okan wa;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "IWO L’ogo, ati iyin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ope ati ola ye fun."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Mimo, mimo, mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "N’iyin Metalokan:"
+        },
+        {
+          "dynamic": null,
+          "text": "L’aye ati l’orun,"
+        },
+        {
+          "dynamic": "f",
+          "text": "L’a o ma korin pe,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "IWO L’ogo, ati iyin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ope ati ola ye fun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,157 @@
+{
+  "id": 385,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "EMI MIMO",
+  "meter": "7.7.7.D.",
+  "title": "Emi otito ni yio si wa ninu yin.",
+  "scripture": "Jn. 14:17.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Emi Ore, bami gbe!"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi o si d’olore,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu oro isore"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni un o fi emi Re han,"
+        },
+        {
+          "dynamic": null,
+          "text": "N’igboya at'irele"
+        },
+        {
+          "dynamic": null,
+          "text": "L’emi o soro Kristi"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "Emi Oto, bu min gbe!"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi o si d'oloto,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu ogbon to daju"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni un o fi emi Re han"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ife arakunrin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni un o s’oto Oluwa"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Emi Tutu, ba mi gbe!"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi o si di tutu:"
+        },
+        {
+          "dynamic": null,
+          "text": "f’okan mi mo b’itanna"
+        },
+        {
+          "dynamic": null,
+          "text": "Li akoko idanwo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Si sile n’gba orun nran,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’orun, didun yin ’fe Re"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Emi Ipa, ba mi gbe!"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi o si lagbara,"
+        },
+        {
+          "dynamic": null,
+          "text": "Agbara lati bori"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibi ti ipa eeyan pin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o si ma tesiwaju"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ‘reti titi lae"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Emi Mimo, ba mi gbe!"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi o si di mimo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi o ya fun ese"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi yan ohun ’re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun ti mo ba si ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o fun Eni to dami."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,238 @@
+{
+  "id": 384,
+  "type": "regular",
+  "english": {
+    "id": 384,
+    "language": "english",
+    "type": "regular",
+    "category": "THE HOLY SPIRIT",
+    "meter": "L.M.",
+    "title": "Burn, fire of God! my ransomed soul possessing",
+    "scripture": "Heb. 12:29",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Burn, fire of God! my ransomed soul possessing;"
+          },
+          {
+            "dynamic": null,
+            "text": "Pure fire Thou art, and I would dwell in Thee."
+          },
+          {
+            "dynamic": null,
+            "text": "Light of my life, true source of ev’ry blessing,"
+          },
+          {
+            "dynamic": null,
+            "text": "Grant all my days one holy flame to be."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Burn, fire of God! Thy grace and glory knowing,"
+          },
+          {
+            "dynamic": null,
+            "text": "My cleansed heart shall be all fire within,"
+          },
+          {
+            "dynamic": null,
+            "text": "Love all-constraining, tenderness o'erflowing,"
+          },
+          {
+            "dynamic": null,
+            "text": "One kindling passion other lives to win."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Burn, fire of God! Thy cloven tongue bestowing,"
+          },
+          {
+            "dynamic": null,
+            "text": "Baptizing me with heavenly energy,"
+          },
+          {
+            "dynamic": null,
+            "text": "Touched with live coals from off Thine altar glowing,"
+          },
+          {
+            "dynamic": null,
+            "text": "My purged lips shall speak alone of Thee."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Burn, fire of God! with seven-fold refining,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till, mirrored from my deeps Thine eyes shall see"
+          },
+          {
+            "dynamic": null,
+            "text": "In purest gold Thy perfect image shining;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy Christ revealed in clear transparency."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Burn, fire of God! by Thine own Love transcending,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let all I hold be Thine, and Thine alone!"
+          },
+          {
+            "dynamic": null,
+            "text": "Heart, mind and will, a sacrifice ascending,"
+          },
+          {
+            "dynamic": null,
+            "text": "Consumed by fire from out Thy fiery throne."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 384,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "EMI MIMO",
+    "meter": "11.10.11.10.",
+    "title": "Nitoripe Olorun wa, ina ti ijonirun ni.",
+    "scripture": "Heb. 12:29.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ina Emi orun, ma jo ninu mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Da 'na iwa mimo si okan mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Orisun ’mole at’ibukun gbogbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "So aye mi di t’imole titi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Ina Emi Orun, je k’ogo Re tan,"
+          },
+          {
+            "dynamic": null,
+            "text": "S’okan mi di mimo fun ogo Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa da ’na ife orun si okan mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife ti njere okan f’Oluwa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ina Emi orun, ba le mi loni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ela ahon bi t’ina ba le mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu eyin-ina lati pepe orun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi kan mi l’enu ki njise fun O,"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ina Emi Orun, ni igba meje"
+          },
+          {
+            "dynamic": null,
+            "text": "We mi, tun mi we, ki nle r’oju Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi aworan Re yo han lara mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nle ri iran Kristi ju be LO"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "ff",
+            "text": "Ina Emi Orun f’ife Re kun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki gbogbo aye mi le di Tire;"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi, okan, ara mo fi won rubo."
+          },
+          {
+            "dynamic": null,
+            "text": "Ran ina sori ebo na loni."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": 642,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IDAPO AWON MIMO",
+  "meter": "C.M.",
+  "title": "Kiyesii, o ti dara, o si ti dun to fun awon ara lati ma jumo gbe ni irepo.",
+  "scripture": "OD. 133:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wo b’o tidun, t’o si dara"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati gbe ni ‘repo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Be l’o ye fun awon ara"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati jumo gbe po."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O dabi ororo didun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni irungbon Aaron;"
+        },
+        {
+          "dynamic": null,
+          "text": "Kikan re m’aso re run ‘re"
+        },
+        {
+          "dynamic": null,
+          "text": "O san s’agbada re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "O dara b’iri owuro"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o nse s’oke Sion;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibi t’Olorun f’ogo han,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iye ainipekun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

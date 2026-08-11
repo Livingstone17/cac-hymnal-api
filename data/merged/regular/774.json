@@ -1,0 +1,238 @@
+{
+  "id": 774,
+  "type": "regular",
+  "english": {
+    "id": 774,
+    "language": "english",
+    "type": "regular",
+    "category": "ASPIRATION AND HOLINESS",
+    "meter": "C.M.",
+    "title": "Lord I desire a sinless heart",
+    "scripture": "Ezek. 36:26",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord I desire a sinless heart"
+          },
+          {
+            "dynamic": null,
+            "text": "With which to praise my God"
+          },
+          {
+            "dynamic": null,
+            "text": "A heart that knows Thy cleansing blood"
+          },
+          {
+            "dynamic": null,
+            "text": "That was shed free for me."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A heart of patience and meekness"
+          },
+          {
+            "dynamic": null,
+            "text": "My dear Redeemer’s throne"
+          },
+          {
+            "dynamic": null,
+            "text": "Where Christ is in perfect control"
+          },
+          {
+            "dynamic": null,
+            "text": "And absolutely reigns."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A humble heart that flees from sin"
+          },
+          {
+            "dynamic": null,
+            "text": "Full of faith and is clean"
+          },
+          {
+            "dynamic": null,
+            "text": "That life nor death can separate"
+          },
+          {
+            "dynamic": null,
+            "text": "From Christ who dwells within."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A heart that’s entirely holy"
+          },
+          {
+            "dynamic": null,
+            "text": "That’s full of Divine love"
+          },
+          {
+            "dynamic": null,
+            "text": "Perfect honest holy and good,"
+          },
+          {
+            "dynamic": null,
+            "text": "And image, Lord, of Thee."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord I desire a life like Thine"
+          },
+          {
+            "dynamic": null,
+            "text": "Come quickly down I pray"
+          },
+          {
+            "dynamic": null,
+            "text": "And write a new name in my heart"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy name, O love divine."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 774,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "C.M.",
+    "title": "Emi o fi okan titun fun yin pelu.",
+    "scripture": "Esek. 36:26",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo fe okan laini ese,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati yin Oluwa;"
+          },
+          {
+            "dynamic": "di",
+            "text": "Okan li o mo eje Re"
+          },
+          {
+            "dynamic": null,
+            "text": "T’a ta sile lofe"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Okun suru, to si tutu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ite Oludande,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibi Kristi nikan nsoro,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti O nikan njoba."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Okun ’rele ti nsa fese."
+          },
+          {
+            "dynamic": null,
+            "text": "To gbagbo, to si mo;"
+          },
+          {
+            "dynamic": null,
+            "text": "T’iku tab’iye ko le ya"
+          },
+          {
+            "dynamic": null,
+            "text": "Lodo Krist’ ti ngbe be."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Okan titun patapata,"
+          },
+          {
+            "dynamic": null,
+            "text": "To kun fun ’fe orun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Pipe, tito, mimo, rere"
+          },
+          {
+            "dynamic": null,
+            "text": "Aworan Re, Jesu."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oluwa, f'iwa Re fun mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Jo sokale kankan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko oko titun s’aya mi,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Oruko Re t’ife"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

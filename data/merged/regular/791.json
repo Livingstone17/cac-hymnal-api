@@ -1,0 +1,274 @@
+{
+  "id": 791,
+  "type": "regular",
+  "english": {
+    "id": 791,
+    "language": "english",
+    "type": "regular",
+    "category": "DISCIPLESHIP",
+    "meter": null,
+    "title": "Be loyal to the Master",
+    "scripture": "Ps. 100:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Be loyal to the Master"
+          },
+          {
+            "dynamic": null,
+            "text": "Who gave His life to you"
+          },
+          {
+            "dynamic": null,
+            "text": "In peril and disaster"
+          },
+          {
+            "dynamic": null,
+            "text": "Be faithful, brave and true"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Be loyal where He needs you"
+          },
+          {
+            "dynamic": null,
+            "text": "Thro sunshine or thro rain"
+          },
+          {
+            "dynamic": null,
+            "text": "And follow where He leads you"
+          },
+          {
+            "dynamic": null,
+            "text": "In pleasure or in pain."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Half hearted measure scorning"
+          },
+          {
+            "dynamic": null,
+            "text": "Stand steadfast in His might"
+          },
+          {
+            "dynamic": null,
+            "text": "And help to bring the morning"
+          },
+          {
+            "dynamic": null,
+            "text": "The day with vict’ry bright"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Be loyal though around you"
+          },
+          {
+            "dynamic": null,
+            "text": "The pow’rs of evil throng"
+          },
+          {
+            "dynamic": null,
+            "text": "His angels surround you"
+          },
+          {
+            "dynamic": null,
+            "text": "His strength shall be your song."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Be loyal to Jesus"
+        },
+        {
+          "dynamic": null,
+          "text": "Uphold His banner ev’ry where"
+        },
+        {
+          "dynamic": null,
+          "text": "Be loyal to Jesus"
+        },
+        {
+          "dynamic": null,
+          "text": "Be strong in Him to do and dare"
+        },
+        {
+          "dynamic": null,
+          "text": "When fierce the battle rages"
+        },
+        {
+          "dynamic": null,
+          "text": "Just trust the God from of ages"
+        },
+        {
+          "dynamic": null,
+          "text": "Good service bring"
+        },
+        {
+          "dynamic": null,
+          "text": "His glory sing"
+        },
+        {
+          "dynamic": null,
+          "text": "Be loyal to your King."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 791,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "7.6.7.6. & Ref.",
+    "title": "Efi ayo sin Oluwa.",
+    "scripture": "OD. 100:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "J e oloto s’Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "T’O femi Re fun o;"
+          },
+          {
+            "dynamic": null,
+            "text": "'Ninu ewu at’ibi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je akoni toto."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "J’oloto nibikibi,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ojo tabi l’erun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lo sibi to nto O si;"
+          },
+          {
+            "dynamic": null,
+            "text": "N’igbadun, n’irora."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Mase sise imele."
+          },
+          {
+            "dynamic": "mf",
+            "text": "Duro gbonin n’ipa Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu oro na yara de"
+          },
+          {
+            "dynamic": null,
+            "text": "Tao ni ’segun pipe."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "J’oloto bi agbara"
+          },
+          {
+            "dynamic": null,
+            "text": "Okunkun yi o ka;"
+          },
+          {
+            "dynamic": null,
+            "text": "Angel Re y’o ma so o,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ipa Re l’orin re."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "J’oloto si Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gb’asia Re soke n’bi gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "J’oloto si Jesu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Je akoni lati sise;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Nigba t’ija ba sile"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbekele Olorun Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sise rere;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Korin ’yin Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "J’oloto s’Oba re."
+        }
+      ]
+    }
+  }
+}

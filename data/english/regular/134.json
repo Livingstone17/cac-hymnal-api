@@ -1,0 +1,115 @@
+{
+  "id": 134,
+  "language": "english",
+  "type": "regular",
+  "category": "SECOND COMING",
+  "meter": "5.7.6.4.& Ref.",
+  "title": "The Bridegroom comes",
+  "scripture": "Matt. 25:6",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "The Bridegroom comes"
+        },
+        {
+          "dynamic": null,
+          "text": "O Bride of the Lamb awake"
+        },
+        {
+          "dynamic": null,
+          "text": "The midnight cry is heard"
+        },
+        {
+          "dynamic": null,
+          "text": "Thy sleep forsake"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "The marriage day"
+        },
+        {
+          "dynamic": null,
+          "text": "Has come lift up thy head"
+        },
+        {
+          "dynamic": null,
+          "text": "Prepare to enter in"
+        },
+        {
+          "dynamic": null,
+          "text": "The feast is spread."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Shake off earth’s dust"
+        },
+        {
+          "dynamic": null,
+          "text": "And wash thy weary feet"
+        },
+        {
+          "dynamic": null,
+          "text": "Arise, make haste, go forth"
+        },
+        {
+          "dynamic": null,
+          "text": "The Bridegroom greet."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "The new song sing"
+        },
+        {
+          "dynamic": null,
+          "text": "Thy triumph has begun"
+        },
+        {
+          "dynamic": null,
+          "text": "Thy tears are wiped away"
+        },
+        {
+          "dynamic": null,
+          "text": "Thy night is done."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Behold the Bridegroom cometh"
+      },
+      {
+        "dynamic": null,
+        "text": "Behold the Bridegroom cometh"
+      },
+      {
+        "dynamic": null,
+        "text": "Behold the Bridegroom cometh"
+      },
+      {
+        "dynamic": null,
+        "text": "Go ye out to meet Him."
+      }
+    ]
+  }
+}

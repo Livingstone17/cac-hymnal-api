@@ -1,0 +1,96 @@
+{
+  "id": 482,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "8.7.8.7.",
+  "title": "Nitorina e LO, e ma ko orile-ede gbogbo, ki e si ma baptisi won ni oruko Baba, ati ni ti Omo ati ni ti Emi Mimo",
+  "scripture": "Mat. 28:19",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "E ni ’rele t’o nwa ’gbulu"
+        },
+        {
+          "dynamic": null,
+          "text": "Nip’eje Od’-agutan."
+        },
+        {
+          "dynamic": null,
+          "text": "E gbo ohun isipaya,"
+        },
+        {
+          "dynamic": null,
+          "text": "Erin ’na ti Jesu rin."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gbo Olugbala t’O npe yin,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’eti s’ohun Re orun,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Ma beru ibi t’o le de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbat’ eyan onu Re"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu wipe, “Se ’tebomi"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun awon t’o gba Mi gbo;’’"
+        },
+        {
+          "dynamic": null,
+          "text": "A te On papa bo ’mi ri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu odo Jordani."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Eto ipase Re nihin,"
+        },
+        {
+          "dynamic": null,
+          "text": "To lehin laiduro pe;"
+        },
+        {
+          "dynamic": null,
+          "text": "E fi ayo gba ase Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo! Olori yin saju."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

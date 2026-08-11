@@ -1,0 +1,96 @@
+{
+  "id": 549,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "C.M.",
+  "title": "Iwo Olorun ninu ore Re li o ti npese fun awon talaka",
+  "scripture": "OD. 68:10",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olorun, ite ogo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yio wa titi lae;"
+        },
+        {
+          "dynamic": null,
+          "text": "Obi wa, talaka ni won,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ibukun Re fun wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O wu O ni, lati se wa"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ni talaka; sugbon"
+        },
+        {
+          "dynamic": null,
+          "text": "Maa se alabojuto wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbati a wal’aye."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "A mo, b’atile je Tire,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ a j' oruko mo O,"
+        },
+        {
+          "dynamic": null,
+          "text": "A j'alejo; sugbon se wa"
+        },
+        {
+          "dynamic": null,
+          "text": "L’omo asayan Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oluso agutan wa, wo"
+        },
+        {
+          "dynamic": null,
+          "text": "Agbo kekere Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "F’Ogo at’opa Re to wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Omo agbo Tire."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

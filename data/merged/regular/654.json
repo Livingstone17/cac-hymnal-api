@@ -1,0 +1,256 @@
+{
+  "id": 654,
+  "type": "regular",
+  "english": {
+    "id": 654,
+    "language": "english",
+    "type": "regular",
+    "category": "HARVEST & THANKSGIVING",
+    "meter": null,
+    "title": "Lord of the harvest Thee we hail",
+    "scripture": "Isa. 9:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord of the harvest Thee we hail;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thine ancient promise doth not fail;"
+          },
+          {
+            "dynamic": null,
+            "text": "The varying seasons haste their round"
+          },
+          {
+            "dynamic": null,
+            "text": "With goodness all our years are crown’d"
+          },
+          {
+            "dynamic": null,
+            "text": "Our thanks we pay This holy day;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh let our hearts in tune be found."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "If spring doth wake the song of mirth;"
+          },
+          {
+            "dynamic": null,
+            "text": "If summer warms the fruitful earth;"
+          },
+          {
+            "dynamic": null,
+            "text": "When winter sweeps the naked plain,"
+          },
+          {
+            "dynamic": null,
+            "text": "Still do we sing to Thee, our King;"
+          },
+          {
+            "dynamic": null,
+            "text": "Through all their changes Thou dost reign."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "But chiefly, when Thy liberal hand"
+          },
+          {
+            "dynamic": null,
+            "text": "Scatters new plenty o’er the land,"
+          },
+          {
+            "dynamic": null,
+            "text": "When sounds of music fill the air,"
+          },
+          {
+            "dynamic": null,
+            "text": "As homeward all their treasures bear:"
+          },
+          {
+            "dynamic": null,
+            "text": "We too will raise our hymn of praise,"
+          },
+          {
+            "dynamic": null,
+            "text": "For we Thy common bounties share."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord of the harvest, all is Thine:"
+          },
+          {
+            "dynamic": null,
+            "text": "The rains hat fall, the suns that shine"
+          },
+          {
+            "dynamic": null,
+            "text": "The seed once hidden in the ground,"
+          },
+          {
+            "dynamic": null,
+            "text": "The skill that makes our fruits abound;"
+          },
+          {
+            "dynamic": null,
+            "text": "New every year Thy gifts appear;"
+          },
+          {
+            "dynamic": null,
+            "text": "New praises from our lips shall sound."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 654,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IKORE ATI IDUPE",
+    "meter": "8.8.8.8.8.8.",
+    "title": "Won nyo niwaju re gege bi ayo ikore.",
+    "scripture": "Isa. 9:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oluwa ’kore, ’Wo l’a yin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ileri Re ’gbani ko ye"
+          },
+          {
+            "dynamic": null,
+            "text": "Orisi igba si nyipo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ododun kun fun ore Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ojo oni, awa dupe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je k’iyin gba okan wa kan."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "B’akoko’rugbin mu wa yo;"
+          },
+          {
+            "dynamic": null,
+            "text": "B’igba erun nmu oru wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbat’ owo ojo ba nrinle;"
+          },
+          {
+            "dynamic": null,
+            "text": "Tab’ igbati ’kore ba pon,"
+          },
+          {
+            "dynamic": "f",
+            "text": "’WO Oba wa l’a o ma yin;"
+          },
+          {
+            "dynamic": null,
+            "text": "’WO l’alakoso gbogbo won."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ju gbogbo re lo, nigbati"
+          },
+          {
+            "dynamic": null,
+            "text": "Owo re fun opo kale"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbati ohun ayo gb’ile"
+          },
+          {
+            "dynamic": null,
+            "text": "B’eda ti nko ire won jo;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Awa pelu y’o ma yin O"
+          },
+          {
+            "dynamic": null,
+            "text": "Oore Re ni gbogbo wa npin."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oluwa ’kore, Tire ni"
+          },
+          {
+            "dynamic": null,
+            "text": "Ojo ti nro, orun ti nran;"
+          },
+          {
+            "dynamic": null,
+            "text": "Irugbin ti a ngbin sile,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tire l’ogbon ti nmu dagba;"
+          },
+          {
+            "dynamic": null,
+            "text": "Otun l'ebun Re l’ododun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Otun n’iyin Re l’enu wa."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

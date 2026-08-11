@@ -1,0 +1,280 @@
+{
+  "id": 161,
+  "type": "regular",
+  "english": {
+    "id": 161,
+    "language": "english",
+    "type": "regular",
+    "category": "CHRISTMAS",
+    "meter": null,
+    "title": "Hear the chorus of the angels",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hear the chorus of the angels"
+          },
+          {
+            "dynamic": null,
+            "text": "That sound around the world"
+          },
+          {
+            "dynamic": null,
+            "text": "Saviour is born into the world"
+          },
+          {
+            "dynamic": null,
+            "text": "He becomes son of man."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord Jesus Christ is born truly"
+          },
+          {
+            "dynamic": null,
+            "text": "Unto all human race"
+          },
+          {
+            "dynamic": null,
+            "text": "To save us from the satan’s pow’r"
+          },
+          {
+            "dynamic": null,
+            "text": "And from perdition way."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All the hosts of heaven appear’d"
+          },
+          {
+            "dynamic": null,
+            "text": "To view the coming light"
+          },
+          {
+            "dynamic": null,
+            "text": "Glory to God in the highest"
+          },
+          {
+            "dynamic": null,
+            "text": "And unto men be peace."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "How ‘tis to know how difficult"
+          },
+          {
+            "dynamic": null,
+            "text": "His throne in heav’n to leave"
+          },
+          {
+            "dynamic": null,
+            "text": "To drink the cup of agony"
+          },
+          {
+            "dynamic": null,
+            "text": "For redemption of men."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let us give praises to our Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "For His great love to us"
+          },
+          {
+            "dynamic": null,
+            "text": "He sent th’only begotten son"
+          },
+          {
+            "dynamic": null,
+            "text": "Into this world of woe."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou son of God that’s born today"
+          },
+          {
+            "dynamic": null,
+            "text": "For the peace of the world"
+          },
+          {
+            "dynamic": null,
+            "text": "Abide with us Lord, with thy grace"
+          },
+          {
+            "dynamic": null,
+            "text": "And the Joy of thy birth."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 161,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IBI ATI ISE JESU",
+    "meter": "C.M.",
+    "title": "Lati wasu ihinrere fun awon otosi, lati se awotan awon onirobinuje Okan, lati kede idasile fun awon igbekun.",
+    "scripture": "Isa. 61:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Gbo iro orin angeli"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ndun yi aye ka;"
+          },
+          {
+            "dynamic": null,
+            "text": "A bi Olugbala s’aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Om’Olorun d’eniyan."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A bi Olugbala loto"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun gbogbo agbaye;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati da wa n’de low’esu"
+          },
+          {
+            "dynamic": null,
+            "text": "Kuro ninu egbe."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Opo ogun orun si yo"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ’Mole to deyi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo f’Olorun lok’orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Alafia f’eniyan."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A ha mo b’o ti soro to"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati f’ite sile,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati mu ago kikoro"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ’rapada en’yan!"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "E fi ope fun Olorun"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ife nlanla yi"
+          },
+          {
+            "dynamic": null,
+            "text": "To ran Omo Re kansoso"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa s’aye osi yi."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "’Wo Omo nat’a bi loni"
+          },
+          {
+            "dynamic": null,
+            "text": "F’alafia fun aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ore-ofe Re ba wa gbe"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ayo ibi Re."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

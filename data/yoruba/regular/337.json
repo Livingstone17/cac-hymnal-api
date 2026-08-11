@@ -1,0 +1,117 @@
+{
+  "id": 337,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AJINDE",
+  "meter": "C.M.",
+  "title": "Nigbati Jesu gbo, O da li ohun pe: Ma beru.",
+  "scripture": "Lk. 8:50.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Eyin ti e nwa Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma jek’eru ba yin;"
+        },
+        {
+          "dynamic": null,
+          "text": "E fayo bojuwo ibi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ta ti te Jesu si."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Oluwa lye di oku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ise ife l’eyi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Idake iku gba l’aya"
+        },
+        {
+          "dynamic": null,
+          "text": "To fi gbogbe fun O."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gb’oju soke, korin iyin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Olugbala tun ye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo agbara ’ku ko to"
+        },
+        {
+          "dynamic": null,
+          "text": "Da Asegun duro."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ga ju gbogbo angeli lo"
+        },
+        {
+          "dynamic": null,
+          "text": "L’O gb’ori Re soke;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’O gbe aarin oku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Joba ayeraye."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Awon mimo yo ji dide"
+        },
+        {
+          "dynamic": null,
+          "text": "Pel’a yo bi Tire!;"
+        },
+        {
+          "dynamic": null,
+          "text": "Won o si b’Oluwa goke"
+        },
+        {
+          "dynamic": null,
+          "text": "LO s’aye ailopin."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

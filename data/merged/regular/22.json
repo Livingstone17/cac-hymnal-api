@@ -1,0 +1,339 @@
+{
+  "id": 22,
+  "type": "regular",
+  "english": {
+    "id": 22,
+    "language": "english",
+    "type": "regular",
+    "category": "EVENING HYMNS",
+    "meter": null,
+    "title": "Abide with me!",
+    "scripture": "Lk 24:29",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Abide with me!"
+          },
+          {
+            "dynamic": null,
+            "text": "Fast falls the eventide."
+          },
+          {
+            "dynamic": null,
+            "text": "The darkness deepens;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lord, with me abide!"
+          },
+          {
+            "dynamic": null,
+            "text": "When other helpers fail"
+          },
+          {
+            "dynamic": null,
+            "text": "And comforts flee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Help of the helpless,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh abide with me!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Swift to its close ebbs out"
+          },
+          {
+            "dynamic": null,
+            "text": "Life's little day."
+          },
+          {
+            "dynamic": null,
+            "text": "Earth's joys grow dim;"
+          },
+          {
+            "dynamic": null,
+            "text": "Its glories pass away."
+          },
+          {
+            "dynamic": null,
+            "text": "Change and decay"
+          },
+          {
+            "dynamic": null,
+            "text": "In all around I see;"
+          },
+          {
+            "dynamic": null,
+            "text": "O Thou, who changest not,"
+          },
+          {
+            "dynamic": null,
+            "text": "Abide with me!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I need Thy presence"
+          },
+          {
+            "dynamic": null,
+            "text": "Every passing hour."
+          },
+          {
+            "dynamic": null,
+            "text": "What but Thy grace"
+          },
+          {
+            "dynamic": null,
+            "text": "Can foil the tempter's power?"
+          },
+          {
+            "dynamic": null,
+            "text": "Who, like thyself,"
+          },
+          {
+            "dynamic": null,
+            "text": "My guide and stay can be?"
+          },
+          {
+            "dynamic": null,
+            "text": "Through cloud and sunshine,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lord, abide with me."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I fear no foe,"
+          },
+          {
+            "dynamic": null,
+            "text": "With Thee at hand to bless;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ills have no weight,"
+          },
+          {
+            "dynamic": null,
+            "text": "And tears no bitterness."
+          },
+          {
+            "dynamic": null,
+            "text": "Where is death's sting?"
+          },
+          {
+            "dynamic": null,
+            "text": "Where, grave, thy victory?"
+          },
+          {
+            "dynamic": null,
+            "text": "I triumph still,"
+          },
+          {
+            "dynamic": null,
+            "text": "If Thou abide with me."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hold Thou Thy cross"
+          },
+          {
+            "dynamic": null,
+            "text": "Before my closing eyes;"
+          },
+          {
+            "dynamic": null,
+            "text": "Shine through the gloom"
+          },
+          {
+            "dynamic": null,
+            "text": "And point me to the skies."
+          },
+          {
+            "dynamic": null,
+            "text": "Heaven's morning breaks,"
+          },
+          {
+            "dynamic": null,
+            "text": "And earth's vain shadows flee!"
+          },
+          {
+            "dynamic": null,
+            "text": "In life, in death,"
+          },
+          {
+            "dynamic": null,
+            "text": "O Lord, abide with me!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 22,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN ALE",
+    "meter": "10.10.10.10",
+    "title": "Ba wa duro: nitori o di ojo ale.",
+    "scripture": "Lk 24:29",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Wabami gbe, ale fere le tan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Okunkun nsu, Oluwa ba mi gbe"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi Oluranlowo, miran ba ye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iranwo alaini, Wa ba mi gbe."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Ojo aye mi nsare lo s’opin"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayo aye nku, ogo re nwomi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayida at’ibaje ni mo n ri,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "‘Wo ti ki yipada, wa ba mi gbe."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ma wa l’eru b’Oba awon oba"
+          },
+          {
+            "dynamic": null,
+            "text": "B’oninure, wa pelu ‘wosan Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki O si ma kanu fun egbe mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa, Ore elese, wa ba mi gbe."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mo n fe O ri, ni wakati gbogbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Kilo le segun esu b’ore Re?"
+          },
+          {
+            "dynamic": null,
+            "text": "Tal’o le se amona mi bi Re?"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu ‘banuje at’ayo ba mi gbe."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Pelu ‘bukun Re, eru ko ba mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ibi ko wuwo, ekun ko koro,"
+          },
+          {
+            "dynamic": "F",
+            "text": "Oro iku da? Segun isa da?"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o segun sibe, b’Iwo ba mi gbe"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Wa ba mi gbe, ni wakati iku,"
+          },
+          {
+            "dynamic": "Cr",
+            "text": "Se ‘mole mi si toka si orun"
+          },
+          {
+            "dynamic": "F",
+            "text": "B’aye ti nkoja, k’ile orun mo,"
+          },
+          {
+            "dynamic": "Fp.mp",
+            "text": "Ni yiye, ni kiju, wa ba mi gbe."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

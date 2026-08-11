@@ -1,0 +1,196 @@
+{
+  "id": 278,
+  "type": "regular",
+  "english": {
+    "id": 278,
+    "language": "english",
+    "type": "regular",
+    "category": "REPENTANCE",
+    "meter": "8.6.8.6.",
+    "title": "My load of guilt doth weigh me down",
+    "scripture": "Matthew 9:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My load of guilt doth weigh me down,"
+          },
+          {
+            "dynamic": null,
+            "text": "It has bowed down my head;"
+          },
+          {
+            "dynamic": null,
+            "text": "O Lord, remove my stony heart,"
+          },
+          {
+            "dynamic": null,
+            "text": "Give me a heart of flesh."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Weighed down beneath a load of sin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Death makes me sore afraid;"
+          },
+          {
+            "dynamic": null,
+            "text": "Do wash me in Thy precious blood,"
+          },
+          {
+            "dynamic": null,
+            "text": "And drive my fears away."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My heart cannot find peace and rest"
+          },
+          {
+            "dynamic": null,
+            "text": "Until I cry to Thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "Beneath the cross to plead and say"
+          },
+          {
+            "dynamic": null,
+            "text": "That, “Jesus died for me”."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Grant that I may have faith, dear Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "Obtain this experience;"
+          },
+          {
+            "dynamic": null,
+            "text": "Until old things shall pass away"
+          },
+          {
+            "dynamic": null,
+            "text": "And all things become new."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 278,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IRONUPIWADA ATI IDARIJI",
+    "meter": "C.M.",
+    "title": "Omokonrin, tujuka, a dari ese re ji o.",
+    "scripture": "Mat. 9:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "E bi ese npa mi l’eru,"
+          },
+          {
+            "dynamic": null,
+            "text": "O te ori mi ba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa fi okan eran"
+          },
+          {
+            "dynamic": null,
+            "text": "Paro t’okuta mi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mo de, eru ese npa mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iku mba mi l’eru;"
+          },
+          {
+            "dynamic": null,
+            "text": "F’eje Re te ’dariji mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si le eru mi lo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Okan mi ke le r’isimi"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi uno fi kigbe"
+          },
+          {
+            "dynamic": "p",
+            "text": "Li abe agbelebu Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe, “Jesu ku fun mi,”"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fun mi lati ni igbagbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati iriri yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi iwa ogbo yoo lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’okan mi yoo d’otun."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

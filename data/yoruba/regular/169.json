@@ -1,0 +1,96 @@
+{
+  "id": 169,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IBI ATI ISE JESU",
+  "meter": "8.7.8.7.",
+  "title": "Emi Mimo yio to O wa, ati agbara Oga-Ogo yio siji bo O.",
+  "scripture": "Lk. 1:35",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Mawo ‘le, Jesu t’a nreti,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a bi lati gba ni la!"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba wa l’ow’ese at’eru;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a r’isimi ninu Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ipa at’itunu Israel’;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ireti awon mimo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Olufe gbogbo orile,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo okan ti nreti."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A bi 0 lati gb’eda la,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eniyan-sugbon Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati joba lae ninu wa,"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Mu ’joba rere Re wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Nipa Emi Re t’o wa lae,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nikan joba ninu wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa ’toye Re t’o po to,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbe wa s’ite ogo Re"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

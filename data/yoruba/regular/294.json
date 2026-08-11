@@ -1,0 +1,119 @@
+{
+  "id": 294,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IJIYA ATI AGBELEBU KRISTI",
+  "meter": "9.6.10.7.& Ref.",
+  "title": "WON kigbe wipe, kan a mo agbelebu, kan a mo agbelebu.",
+  "scripture": "Jn. 19:6",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "O ti ka itan agbelebu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibiti Jesu ku;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibiti eje Re iyebiye"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti san gbogbo gbese re?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O ti ka b’a ti fade egun"
+        },
+        {
+          "dynamic": null,
+          "text": "De ori Re fun o;"
+        },
+        {
+          "dynamic": "mp",
+          "text": "’Gbat’O gbadura pe,"
+        },
+        {
+          "dynamic": null,
+          "text": "“Dariji won Won"
+        },
+        {
+          "dynamic": null,
+          "text": "Won se alaimokan sa ni.”"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O ti ka b’O ti gb’ole ni la"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o n ku lo lor’igi;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Nigbati o fi ikanu wipe,"
+        },
+        {
+          "dynamic": "mp",
+          "text": "“Oluwa, jo ranti mi.”"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O ti ka b’Otigb’ojusoke"
+        },
+        {
+          "dynamic": "f",
+          "text": "TO wipe, “O pari”"
+        },
+        {
+          "dynamic": "ff",
+          "text": "O ti so pe, “Mo dupe Oluwa,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Nitori Oku fun mi”."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "pp",
+        "text": "O ku iku ’banuje fun o,"
+      },
+      {
+        "dynamic": null,
+        "text": "O ku iku ’banuje;"
+      },
+      {
+        "dynamic": "mf",
+        "text": "A! ife iyanu fun o,"
+      },
+      {
+        "dynamic": "cr",
+        "text": "O ku iku ’banuje."
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": 229,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE ATI IGBALA",
+  "meter": "12.12.12.13. & Ref.",
+  "title": "Nigbati awa je elese. Kristi ku fun wa.",
+  "scripture": "Rom. 5:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Lekan, oju mi ti fo s’ogo Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ekan, eti mi ti di s’ohun oro Re"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ekan, mo te ade egun mo li ori,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon O ti dariji mi, ko tun si nkan mo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Lekan ri, mo fe aye ati ogo re"
+        },
+        {
+          "dynamic": null,
+          "text": "Adun aye yi ti de mi ni igbekun"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon On de n’jo kan l’ona ti nko le SO"
+        },
+        {
+          "dynamic": null,
+          "text": "O fi eje Re bo ese mi, ko si nkan mo"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ohun rere ni lati wa l’odo Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbati ’danwo de, ti oju mi si sokun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nsa ri owo ife Re li ori mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nsi gbo ohun jeje Re wipe: ko si nkan."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Ko si nkan mo, beni, ko si nkan mo"
+      },
+      {
+        "dynamic": null,
+        "text": "O ti gbo adura mi, ko si nkan"
+      },
+      {
+        "dynamic": null,
+        "text": "Ko si nkan mo, beni ko si nkan mo"
+      },
+      {
+        "dynamic": null,
+        "text": "O ti bo gbogb’ ese mi, ko tun si nkan."
+      }
+    ]
+  }
+}

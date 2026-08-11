@@ -1,0 +1,128 @@
+{
+  "id": 692,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IFE ARA",
+  "meter": "8.7.8.7.D.",
+  "title": "Eniti o ba fe Olorun, o fe arakunrin re.",
+  "scripture": "I Jn. 4:21",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ara, e je k’a jumo rin"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ife on alafia;"
+        },
+        {
+          "dynamic": null,
+          "text": "A ha le ma tun bere pe,"
+        },
+        {
+          "dynamic": null,
+          "text": "O to k’a ba f’ija mo?"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ni repo ni irepo"
+        },
+        {
+          "dynamic": null,
+          "text": "l’ayo, ife, y’o fi po."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "B’a ti nrin lo sile, je k’a"
+        },
+        {
+          "dynamic": null,
+          "text": "Ran ’ra wa lowo lona;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ota ka wa nibi gbogbo;"
+        },
+        {
+          "dynamic": "mp",
+          "text": "S’ona gbogbo l’a dekun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ise wa ni, Ise wa ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ma ran ’ra wa l’eru."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Nigbat’ a r’ohun Baba se,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o ti fi ji, t’o nfiji,"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Ara, ko to k’awa k’o ko"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati ma fija sile?"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a mu kuro, k’a mu kuro."
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun ’ba mu ’binu wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "K’a gb’omonikeji wa ga,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ju b’a ba ti gbe’ra wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "K'a fi keta gbogbo sile,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’okan wa si kun fun ’fe;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Yio ro wa, Yio ro wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’a wa n’ireo l’aye."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

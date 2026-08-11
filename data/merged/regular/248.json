@@ -1,0 +1,364 @@
+{
+  "id": 248,
+  "type": "regular",
+  "english": {
+    "id": 248,
+    "language": "english",
+    "type": "regular",
+    "category": "REPENTANCE",
+    "meter": "S.M.",
+    "title": "Ah! whither should I go",
+    "scripture": "2 Corinthians 5:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ah! whither should I go,"
+          },
+          {
+            "dynamic": null,
+            "text": "Burdened and sick and faint?"
+          },
+          {
+            "dynamic": null,
+            "text": "To whom should I my troubles show,"
+          },
+          {
+            "dynamic": null,
+            "text": "And pour out my complaint?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My Saviour bids me come;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ah! why do I delay?"
+          },
+          {
+            "dynamic": null,
+            "text": "He calls the weary sinner home,"
+          },
+          {
+            "dynamic": null,
+            "text": "And yet from Him I stay!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "What is it keeps me back,"
+          },
+          {
+            "dynamic": null,
+            "text": "From which I cannot part,"
+          },
+          {
+            "dynamic": null,
+            "text": "Which will not let my Saviour take"
+          },
+          {
+            "dynamic": null,
+            "text": "Possession of my heart?"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Some cursed thing unknown"
+          },
+          {
+            "dynamic": null,
+            "text": "Must surely lurk within,"
+          },
+          {
+            "dynamic": null,
+            "text": "Some idol which I will not own,"
+          },
+          {
+            "dynamic": null,
+            "text": "Some secret bosom-sin."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus the hindrance show"
+          },
+          {
+            "dynamic": null,
+            "text": "Which I have feared to see;"
+          },
+          {
+            "dynamic": null,
+            "text": "Yet let me now consent to know"
+          },
+          {
+            "dynamic": null,
+            "text": "What keeps me out of Thee."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Searcher of hearts in mine"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy trying power display;"
+          },
+          {
+            "dynamic": null,
+            "text": "Into its darkest corners shine,"
+          },
+          {
+            "dynamic": null,
+            "text": "And take the veil away."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I now believe in thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Compassion reigns alone;"
+          },
+          {
+            "dynamic": null,
+            "text": "According to my faith to me,"
+          },
+          {
+            "dynamic": null,
+            "text": "O let it, Lord be done!"
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In me is all the bar"
+          },
+          {
+            "dynamic": null,
+            "text": "Which thou wouldst fain remove;"
+          },
+          {
+            "dynamic": null,
+            "text": "Remove it, and I shall declare"
+          },
+          {
+            "dynamic": null,
+            "text": "That God is only love."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 248,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "S.M",
+    "title": "Nitori ife Kristi nro wa.",
+    "scripture": "IIKor. 5:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A! nibo ni mba lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu ese nla mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Tani mba f’ iponju mi han"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti mba ro ’jo mi fun?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Olugbala npe mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ese ti mo duro?"
+          },
+          {
+            "dynamic": null,
+            "text": "O npe elese t’are mu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sibe mo fa seyin"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ki l’o fa mi seyin"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nko le fi sile"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ki o jek’ Olugbala"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba gbogbo okan mi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ohun egun aimo"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o sa lumo ninu"
+          },
+          {
+            "dynamic": null,
+            "text": "Orisa ti nko fe jewo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ese ’koko n’nu mi."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesu, fi’dena na"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nko fe ri, han mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jeki nle wadi ohun na"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nle mi l’odo Re."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oluwa di okan"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ ipa Re han n’nu mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Tan ’mole si okunkun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "'K’o si ’boju kuro."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mo gbagbe wayi pe ."
+          },
+          {
+            "dynamic": null,
+            "text": "Anu mbe ninu Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa, jek’ o ri fun mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Gege b’igbagbo mi!"
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Iwo nfe mu’dena"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti njbe n’nu mi kuro;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu kuro, un o si jewo pe"
+          },
+          {
+            "dynamic": null,
+            "text": "Kiki ’fe l’Olorun"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

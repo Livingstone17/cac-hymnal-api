@@ -1,0 +1,138 @@
+{
+  "id": 492,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "C.M.",
+  "title": "E ma se eyi ni iranti mi.",
+  "scripture": "Lk. 22:19",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gege bi oro ore Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu irele nla;"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi o se yi Oluwa,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Emi o ranti Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ara Re ti a bu fun mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Yio o je ounje mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Uno gba ago ibukun Re"
+        },
+        {
+          "dynamic": "p",
+          "text": "Lati se ranti Re"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Mo le gbagbo Gethsemane,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mo r’ijamu Re,"
+        },
+        {
+          "dynamic": "pp",
+          "text": "Iya on ogun eje Re,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ki nma si ranti Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Gba mo ba nwo agbelebu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni oke Kalfari;"
+        },
+        {
+          "dynamic": null,
+          "text": "’WO Od’agutan Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Dandan, un o ranti Re"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Un o ranti gbogbo ’rora Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ ife Re si mi,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Bi o ku emi kan fun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi o ranti Re."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "pp",
+          "text": "Gbati enu mi ba pamo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti lye mi ba ra;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ti o ba de n’ijoba Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu jo ranti mi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

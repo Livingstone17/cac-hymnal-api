@@ -1,0 +1,107 @@
+{
+  "id": 178,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ODUN TITUN",
+  "meter": "11.11.11.11. & Ref.",
+  "title": "IWO ma beru, nitori mo wa pelu re.",
+  "scripture": "Isa. 41:10",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "N’ibere odun yi, odun titun yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro itunu de, ti nle eru lo"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ohun keje jeje ti Baba Orun"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ododo l’oro na, ti nm’okan wa yo"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "“Ma beru” l’oro na, “Mo wa pelu yin”"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi n’iranwo yin at’agbara yin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi y’o di yin mu, li owo ’tun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo pe yin, mo yan yin, lati je temi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Fun opo odun ti mbe niwaju wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Opo ni ipese t’o ti seleri:"
+        },
+        {
+          "dynamic": null,
+          "text": "Ipese f’alaini, f’awon elese."
+        },
+        {
+          "dynamic": null,
+          "text": "F’awon t’a npon loju, fun alailera."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ko je fi wa sile, ko si ni ko wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Majemu Re daju ti ko le ye lae"
+        },
+        {
+          "dynamic": "ff",
+          "text": "A ro mo ’le riyi, eru ko bawa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun wa ti to, fun odun ti mbo."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "E ma tesiwaju, Omo imole,"
+      },
+      {
+        "dynamic": null,
+        "text": "Oro Re ko le ye, O nduro titi."
+      }
+    ]
+  }
+}

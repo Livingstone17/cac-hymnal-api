@@ -1,0 +1,94 @@
+{
+  "id": 808,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "13.13.13.13. & Ref.",
+  "title": "Eyi ha ise akoko atigba fadaka Ati lati gba ASO?",
+  "scripture": "II A. Oba 5:26",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluwa nko bere fun fadaka on wura"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o jijakadi f’orun un o si wo ’nu agbo"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu iwe ijoba Re ti o lewa pupo"
+        },
+        {
+          "dynamic": null,
+          "text": "So fun mi, Oluwa mi, ooko mi ha wa nbe"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Oluwa ese mi po bi iyanrin okun"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon eje Re, Jesu, tito fun gbogbo re"
+        },
+        {
+          "dynamic": null,
+          "text": "’Tori ’Wo ti se ’leri ninu oro Re pe,"
+        },
+        {
+          "dynamic": null,
+          "text": "“B’ese re pon b’ododo, un o fo won fun bi aso."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ni ’lu daradara ni, ibugbe imole,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibi t’awon mimo wa, nin’asp funfun won"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ohun-eri ko le de lati b’ewa re je"
+        },
+        {
+          "dynamic": null,
+          "text": "N’bi t’awon Angeli nso, ooko mi ha wa mbe"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "cr",
+        "text": "Ooko mi ha wa mbe"
+      },
+      {
+        "dynamic": null,
+        "text": "Ninu iwe nla ni"
+      },
+      {
+        "dynamic": null,
+        "text": "Iwe ti ijoba Re"
+      },
+      {
+        "dynamic": null,
+        "text": "Ooko mi ha wa mbe."
+      }
+    ]
+  }
+}

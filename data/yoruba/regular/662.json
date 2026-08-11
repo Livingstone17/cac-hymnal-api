@@ -1,0 +1,201 @@
+{
+  "id": 662,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORE-SISE",
+  "meter": "8.8.8.4.",
+  "title": "Nitori ohun gbogbo odo Re ni o ti wa, ati ninu ohun owo Re li awa tifi fun o.",
+  "scripture": "I Kro. 29:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Oluwa orun oun aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Wo n’iyin at’ope ye fun fun:"
+        },
+        {
+          "dynamic": null,
+          "text": "Bawo la ba ti fe O to!"
+        },
+        {
+          "dynamic": null,
+          "text": "Onibu ore."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Orun ti nran, at’afefe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo eweko nso ’ fe Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo l’O nmu irugbin dara,"
+        },
+        {
+          "dynamic": null,
+          "text": "Onibu ore."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Fun ara lile wa gbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun gbogbo ibukun aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa yin O a si dupe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Onibu ore."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "O ko du wa li Omo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "O fi fun aye ese yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu Re l’ofe l’o nfun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ohun gbogbo."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O fun wa l’Emi Mimo Re."
+        },
+        {
+          "dynamic": null,
+          "text": "Emi iye at’ agbara,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ro ’jo ekun ’bukun Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Le wa l’ori."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Fun idariji ese wa,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ati fun ireti orun,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Kil’ ohun t’a ba fifun O?"
+        },
+        {
+          "dynamic": null,
+          "text": "Onibu ore."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Owo ti a nna ofo ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbpn eyi t’a fi fun O,"
+        },
+        {
+          "dynamic": null,
+          "text": "O je isura tit’ aye."
+        },
+        {
+          "dynamic": null,
+          "text": "Onibu ore."
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ohun t’a bun O, Oluwa"
+        },
+        {
+          "dynamic": "cr",
+          "text": "’Wo O san le pada fun wa,"
+        },
+        {
+          "dynamic": "f",
+          "text": "L’ayo l’a o ta O lore"
+        },
+        {
+          "dynamic": null,
+          "text": "Onibu ore."
+        }
+      ]
+    },
+    {
+      "no": 9,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ni odo Re l’a ti san wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun Olodumare,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’ale ba O gbe titi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Onibu ore."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,117 @@
+{
+  "id": 868,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA FUN IJO ATI Orile-EDE",
+  "meter": "C.M.",
+  "title": "Mase je ki awon ti nwa O ki o damu.",
+  "scripture": "OD. 69:6",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wo bi awa eniyan Re"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ti wole l’ese Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun! kiki anu Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni igbekele wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Idajo t’o banileru,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nfi agbara Re han;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sibe, anu da lu wa si,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa si ngbadura."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olorun, ose da wa si,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa alaimore?"
+        },
+        {
+          "dynamic": null,
+          "text": "Jo, je k’agbo ikilo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbati anu wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Iwa buburu ti po to,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yika ile wa yi!"
+        },
+        {
+          "dynamic": null,
+          "text": "’Bukun ile wa lo to yi!"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo b’o ti buru to."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Oluwa, fi ore ofe"
+        },
+        {
+          "dynamic": null,
+          "text": "Yi wa l’okan pada!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki a le gba oro Re gbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a si wa oju Re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

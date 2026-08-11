@@ -1,0 +1,96 @@
+{
+  "id": 109,
+  "language": "english",
+  "type": "regular",
+  "category": "THE TRINITY",
+  "meter": null,
+  "title": "Give glory to the Father",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Give glory to the Father"
+        },
+        {
+          "dynamic": null,
+          "text": "By whom we are made to live,"
+        },
+        {
+          "dynamic": null,
+          "text": "He hears the prayers of youths"
+        },
+        {
+          "dynamic": null,
+          "text": "He listens to their sweet songs"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Give glory unto the son"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus Christ Thou art our King"
+        },
+        {
+          "dynamic": null,
+          "text": "Come ye sing aloud the song"
+        },
+        {
+          "dynamic": null,
+          "text": "Unto the Lamb of sinners"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Glory be to Holy Ghost"
+        },
+        {
+          "dynamic": null,
+          "text": "Like the day of Pentecost"
+        },
+        {
+          "dynamic": null,
+          "text": "Stir up the souls of the youths"
+        },
+        {
+          "dynamic": null,
+          "text": "Fill their lips with holy songs"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Glory be to God on high"
+        },
+        {
+          "dynamic": null,
+          "text": "Three in one and one in three"
+        },
+        {
+          "dynamic": null,
+          "text": "For the gospel of our Lord"
+        },
+        {
+          "dynamic": null,
+          "text": "And our God’s eternal love."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,131 @@
+{
+  "id": 284,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IRAPADA ATI EJE KRISTI",
+  "meter": "C.M. & Ref.",
+  "title": "Isun kan yio si silefun ati fun iwa aimo",
+  "scripture": "Sek. 13:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Isun kan wa to kun feje,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’oti’ha Jesu yo;"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Elese mokun ninu re,"
+        },
+        {
+          "dynamic": null,
+          "text": "O bo ninu ebi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ole ni lor’agbelebu,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "YO lati ri ’sun na,"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Bi mo kun fese bi tire,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Mo le we n’n’ eje na."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Gba mo figbagbo r’isun na"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ti nsan fun eje Re"
+        },
+        {
+          "dynamic": "f",
+          "text": "Irapada d’orin fun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti un o ma ko titi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Agbara to wa n’n’eje yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Yo wa titi laelae,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Tit’awon eni ’rapada,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y o bo sinu ogo."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "A sa l’ogbe, n’tori ’rekoja,"
+      },
+      {
+        "dynamic": null,
+        "text": "A si pa lara, n’tori ese wa,"
+      },
+      {
+        "dynamic": "cr",
+        "text": "Ina alafia wa mbe l’ara Re"
+      },
+      {
+        "dynamic": "mf",
+        "text": "Ina Re lo nwo wa san;"
+      },
+      {
+        "dynamic": "mp",
+        "text": "A sa l’ogbe n’tori ’rekoja,"
+      },
+      {
+        "dynamic": null,
+        "text": "A sa l’ogbe n’tori ’rekoja,"
+      },
+      {
+        "dynamic": "ff",
+        "text": "Ina Re lo nwo wa san,"
+      },
+      {
+        "dynamic": "mf",
+        "text": "Ina Re nwo wa san."
+      }
+    ]
+  }
+}

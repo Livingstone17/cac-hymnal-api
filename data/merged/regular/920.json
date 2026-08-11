@@ -1,0 +1,196 @@
+{
+  "id": 920,
+  "type": "regular",
+  "english": {
+    "id": 920,
+    "language": "english",
+    "type": "regular",
+    "category": "THE MINISTRY",
+    "meter": "L.M.",
+    "title": "Let all Zion’s watchmen arise",
+    "scripture": "Isa. 40:6",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let all Zion’s watchmen arise"
+          },
+          {
+            "dynamic": null,
+            "text": "And answer their own calls"
+          },
+          {
+            "dynamic": null,
+            "text": "Let them, their own combination take"
+          },
+          {
+            "dynamic": null,
+            "text": "Themselves from the Lord’s mouth."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "It’s a very great work indeed"
+          },
+          {
+            "dynamic": null,
+            "text": "For which we need watchmen"
+          },
+          {
+            "dynamic": null,
+            "text": "It’s a burden on angel’s heart"
+          },
+          {
+            "dynamic": null,
+            "text": "And it fill the Lord’s hands."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "They watch over one soul, for whom"
+          },
+          {
+            "dynamic": null,
+            "text": "The Lord left His glory"
+          },
+          {
+            "dynamic": null,
+            "text": "A soul who will have to be in"
+          },
+          {
+            "dynamic": null,
+            "text": "Eternal joy or loss."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "So, they also may see Jesus"
+          },
+          {
+            "dynamic": null,
+            "text": "As their Lord and Saviour"
+          },
+          {
+            "dynamic": null,
+            "text": "In watching their footsteps daily"
+          },
+          {
+            "dynamic": null,
+            "text": "Their hearts are kept for Him."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 920,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE SI ISE IRANSE",
+    "meter": "C.M.",
+    "title": "Ohun na wipe, Kigbe.",
+    "scripture": "Isa. 40:6.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jek’ alore Sion dide"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba ipe fun ’ra won;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jeki won gba ase wuwo"
+          },
+          {
+            "dynamic": null,
+            "text": "Lat’enu Oluwa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ki ’se ise kekere ni"
+          },
+          {
+            "dynamic": null,
+            "text": "A nfe oluso si;"
+          },
+          {
+            "dynamic": null,
+            "text": "O to kun angeli l’okan,"
+          },
+          {
+            "dynamic": null,
+            "text": "O kun Jesu lowo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Won nso okan ti Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ogo orun ’le fun"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan ti yio wa titi lae"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu ayo tab’egbe."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "K’awon pa le ri Jesu na"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi Olugbala won;"
+          },
+          {
+            "dynamic": null,
+            "text": "Si s’okan won l’ojojumo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki won le SO fun O"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

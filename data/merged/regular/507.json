@@ -1,0 +1,192 @@
+{
+  "id": 507,
+  "type": "regular",
+  "english": {
+    "id": 507,
+    "language": "english",
+    "type": "regular",
+    "category": "CONSECRATION",
+    "meter": null,
+    "title": "My life, my love, I give to Thee",
+    "scripture": "Matthew 19:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My life, my love, I give to Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou Lamb of God who died for me;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, may I ever faithful be,"
+          },
+          {
+            "dynamic": null,
+            "text": "My Saviour and my God!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I now believe Thou dost receive"
+          },
+          {
+            "dynamic": null,
+            "text": "for Thou hast died that I might live"
+          },
+          {
+            "dynamic": null,
+            "text": "and now henceforth I'll trust in thee"
+          },
+          {
+            "dynamic": null,
+            "text": "My Saviour and my God!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Thou who died on Calvary,"
+          },
+          {
+            "dynamic": null,
+            "text": "To save my soul and make me free,"
+          },
+          {
+            "dynamic": null,
+            "text": "That I may ever live for Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "My Saviour and my God!"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I'll live for Him who died for me,"
+        },
+        {
+          "dynamic": null,
+          "text": "How happy then my life shall be!"
+        },
+        {
+          "dynamic": null,
+          "text": "I'll live for Him who died for me,"
+        },
+        {
+          "dynamic": null,
+          "text": "My Saviour and my God!"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 507,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ONJE ALE OLUWA",
+    "meter": "8.8.8.6. & Ref.",
+    "title": "Wo o, awa ti fi gbogbo re sile",
+    "scripture": "Mat. 19:27",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Mo faye at’ife mi fun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Od’agutan t’o ku fun mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ki nleje olotito"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu Olorun mi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Mo gbagbo pe Iwo ngba ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Tori ’Wo ku, k’emi le la;"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi y’o si gbekele O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu Olorun mi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Iwo t’O ku ni Kalfari"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati so mi d’ominira;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo yara mi s’oto fun O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu Olorun mi."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Un o wa f’Eni t’O ku fun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Aye mi yo si dun pupo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o wa f’Eni t’O ku fun mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu Olorun mi."
+        }
+      ]
+    }
+  }
+}

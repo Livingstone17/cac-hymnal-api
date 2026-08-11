@@ -1,0 +1,280 @@
+{
+  "id": 823,
+  "type": "regular",
+  "english": {
+    "id": 823,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": "C.M.",
+    "title": "God moves in a mysterious way",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "God moves in a mysterious way"
+          },
+          {
+            "dynamic": null,
+            "text": "His wonders to perform;"
+          },
+          {
+            "dynamic": null,
+            "text": "He plants His footsteps in the sea"
+          },
+          {
+            "dynamic": null,
+            "text": "And rides upon the storm."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Deep in unfathomable mines"
+          },
+          {
+            "dynamic": null,
+            "text": "Of never failing skill"
+          },
+          {
+            "dynamic": null,
+            "text": "He treasures up His bright designs"
+          },
+          {
+            "dynamic": null,
+            "text": "And works His sovereign will."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ye fearful saints, fresh courage take;"
+          },
+          {
+            "dynamic": null,
+            "text": "The clouds ye so much dread"
+          },
+          {
+            "dynamic": null,
+            "text": "Are big with mercy and shall break"
+          },
+          {
+            "dynamic": null,
+            "text": "In blessings on your head."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Judge not the Lord by feeble sense,"
+          },
+          {
+            "dynamic": null,
+            "text": "But trust Him for His grace;"
+          },
+          {
+            "dynamic": null,
+            "text": "Behind a frowning providence"
+          },
+          {
+            "dynamic": null,
+            "text": "He hides a smiling face."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "His purposes will ripen fast,"
+          },
+          {
+            "dynamic": null,
+            "text": "Unfolding every hour;"
+          },
+          {
+            "dynamic": null,
+            "text": "The bud may have a bitter taste,"
+          },
+          {
+            "dynamic": null,
+            "text": "But sweet will be the flow’r."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Blind unbelief is sure to err"
+          },
+          {
+            "dynamic": null,
+            "text": "And scan His work in vain;"
+          },
+          {
+            "dynamic": null,
+            "text": "God is His own interpreter,"
+          },
+          {
+            "dynamic": null,
+            "text": "And He will make it plain."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 823,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "C.M",
+    "title": "Ipase Re li a ko si mo.",
+    "scripture": "OD. 77:19",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ona ara l’Olorun wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ngba sise Re l’aye;"
+          },
+          {
+            "dynamic": null,
+            "text": "A nri ’pase Re lor’okun,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ngun igbi l’esin."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ona Re, enikan ko mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awamaridi ni;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "O pa ise ijinle mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oba awon oba."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ma beru mo, eyin mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Orun to su be ni,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "O kun fun anu yo rojo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ibukun s’ori yin."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Mase da Oluwa l’ejo"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon gbeke re le;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbati o ro pe O nbinu,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Inu Re yo sio."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ise Re fere ye wa na,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o ma han siwaju;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi o tile koro loni,"
+          },
+          {
+            "dynamic": null,
+            "text": "O mbo wa dun lola."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Afoju ni alaigbagbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko mo ’se Olorun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun ni Olutumo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’O m’ona Re ye ni."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

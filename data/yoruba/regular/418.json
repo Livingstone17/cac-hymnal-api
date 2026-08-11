@@ -1,0 +1,111 @@
+{
+  "id": 418,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "12.12.12.6.D.",
+  "title": "Emi o si bere lowo Baba, On O si fun yin li Olutunu miran",
+  "scripture": "Jn. 14:16",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Tan ihin na kale, jakejado aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’awon ti eru npa, mo pe igbala de:"
+        },
+        {
+          "dynamic": "mf",
+          "text": "K’awon ti se ti Krist’, so ihin ayo na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olutunu ti de."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oba awon oba, wa fiwosan fun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "O wa ja ide wa, O mu igbala wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’olukuluku wa, korin isegun pe: Olutunu ti de."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Ife iyanu nla, a! mba le royin na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun gbogbo eniyan, ebun or’-ofe Re;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Emi omo egbe, di omo igbala,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olutunu ti de"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gbe orin ’yin soke, s’Olurapada wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’awon mimo loke, jumo ba wa gberin"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Yin ife Re titi, ife ti ko le ku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olutunu ti de."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "Olutunu ti de, Olutunu ti de,"
+      },
+      {
+        "dynamic": null,
+        "text": "Emi lat-oke wa, ileri Baba wa;"
+      },
+      {
+        "dynamic": "f",
+        "text": "fan ihin na kale, jakejado aye,"
+      },
+      {
+        "dynamic": null,
+        "text": "Olutunu ti de."
+      }
+    ]
+  }
+}

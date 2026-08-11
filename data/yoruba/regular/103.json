@@ -1,0 +1,117 @@
+{
+  "id": 103,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "8.8.8.5.",
+  "title": "Gbe Oluwa ga pelu mi, ki a si jumo gbe oruko Re leke.",
+  "scripture": "OD. 34:3.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Yin Oluwa, eyin mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa ti je ni ’gbese to?"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’a mu gbogbo ini wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa pelu ayo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu l’Oko t’o daraju"
+        },
+        {
+          "dynamic": null,
+          "text": "O nfun wa l’okun l’oju ’ja"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibi kan ko le de ba wa"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ a gbekele."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Gbeke yin le, eyin mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "Olododo l’Olorun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’ohun to le, ya awon"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ O fe l’odo Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "F’ore ofe Re pa wa mo"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a le tubo faramo O"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi ao fi de ’nu ogo"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ ayo l’orun."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "’Gbana l’ao de ibi mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbana l’a o si di mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo nla ti a ko le so"
+        },
+        {
+          "dynamic": null,
+          "text": "Niy’ojetiwa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

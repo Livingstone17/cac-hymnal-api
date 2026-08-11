@@ -1,0 +1,111 @@
+{
+  "id": 122,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "8.7.8.7.8.8.7,",
+  "title": "Ohun eniti o mi aye nigbana.",
+  "scripture": "Heb. 12:26.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Oluwa, agbara fo ’hun"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi ara l’oke Sinai,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon Israeli gb’ohun Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won si gbon fun iberu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Okunkun su biribiri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati l’otun atil’osi"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Awon apata n faya"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Oluwa ife je irora"
+        },
+        {
+          "dynamic": null,
+          "text": "Lori oke Kalfari,"
+        },
+        {
+          "dynamic": null,
+          "text": "O gbe oju soke orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’akoko wahala Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun wa lo ru eru egbe"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun wa l’o teje Re sile,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o si tu Baba l’oju."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oba ife at’agbara"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa eda gbogbo"
+        },
+        {
+          "dynamic": "cr",
+          "text": "O npada bo ninu ogo"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati wa gba ijoba;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Ipe y’odun, angel’ y’o ho,"
+        },
+        {
+          "dynamic": null,
+          "text": "Aleluya y’o j’orin won,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ori esu at’iku."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,264 @@
+{
+  "id": 50,
+  "type": "various",
+  "english": {
+    "id": 50,
+    "language": "english",
+    "type": "various",
+    "category": "VARIOUS",
+    "meter": null,
+    "title": "Angel, voices, ever singing",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Angel, voices, ever singing"
+          },
+          {
+            "dynamic": null,
+            "text": "Round Thy throne of light,"
+          },
+          {
+            "dynamic": null,
+            "text": "Angel harps, for ever ringing,"
+          },
+          {
+            "dynamic": null,
+            "text": "Rest not day nor night;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thousands only live to bless Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "And confess thee Lord of might."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou who art beyond the farthest"
+          },
+          {
+            "dynamic": null,
+            "text": "Mortal eys can scan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Can it be that thou regardest"
+          },
+          {
+            "dynamic": null,
+            "text": "Songs of sinful man?"
+          },
+          {
+            "dynamic": null,
+            "text": "Can we know that Thou art near us"
+          },
+          {
+            "dynamic": null,
+            "text": "And wilt hear us? Yea, we can."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In Thy house, great God, we offer"
+          },
+          {
+            "dynamic": null,
+            "text": "Of Thine own to Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "And for Thine acceptance proffer,"
+          },
+          {
+            "dynamic": null,
+            "text": "All unworthy"
+          },
+          {
+            "dynamic": null,
+            "text": "Hearts, and minds, and hands and voices"
+          },
+          {
+            "dynamic": null,
+            "text": "In our choicest Psalmody."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Honour, glory, might and merit"
+          },
+          {
+            "dynamic": null,
+            "text": "Thine shall ever be,"
+          },
+          {
+            "dynamic": null,
+            "text": "Father, Son, and Holy Spirit,"
+          },
+          {
+            "dynamic": null,
+            "text": "Blessed Trinity,"
+          },
+          {
+            "dynamic": null,
+            "text": "Of the best that Thou has given"
+          },
+          {
+            "dynamic": null,
+            "text": "Earth and heaven render Thee."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 50,
+    "language": "yoruba",
+    "type": "various",
+    "category": "ORIN ÌYÌN",
+    "meter": null,
+    "title": "Gbọ́ orin àwọn Ańgẹ́lì",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Gbọ́ orin àwọn Ańgẹ́lì"
+          },
+          {
+            "dynamic": null,
+            "text": "Yíká ìtẹ́ Rẹ"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo wọ́n nlù dùrù wúrà"
+          },
+          {
+            "dynamic": null,
+            "text": "L'ọ̀sán àt'òru"
+          },
+          {
+            "dynamic": null,
+            "text": "Ẹgbẹgbẹ̀rún àwọn mímọ́"
+          },
+          {
+            "dynamic": null,
+            "text": "Njẹ́wọ́ pé Jésù l'Ọba."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ìwọ tí ngbé n'nú mọ́lẹ̀ ńlá"
+          },
+          {
+            "dynamic": null,
+            "text": "T'ẹ̀dá kò lè wò"
+          },
+          {
+            "dynamic": null,
+            "text": "Síbé ìwọ nfẹ́ láti gbọ́"
+          },
+          {
+            "dynamic": null,
+            "text": "Orin ìyìn wá"
+          },
+          {
+            "dynamic": null,
+            "text": "A bè lé mọ́ p'Ó súnmọ́ wá"
+          },
+          {
+            "dynamic": null,
+            "text": "Láti gbọ́ àdúrà wá."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A f'ara wá rúbọ fún O"
+          },
+          {
+            "dynamic": null,
+            "text": "Nínú ilé Rẹ"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbà ọkàn wá, ọwọ́, ẹsẹ̀,"
+          },
+          {
+            "dynamic": null,
+            "text": "Àti ohùn wá"
+          },
+          {
+            "dynamic": null,
+            "text": "Yà wọ́n sí mímọ́ fún lílò"
+          },
+          {
+            "dynamic": null,
+            "text": "L'aiyé yìí àti l'ọ̀run."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ògo, ọlá àti ìyìn"
+          },
+          {
+            "dynamic": null,
+            "text": "L'a ó máa fi fún O"
+          },
+          {
+            "dynamic": null,
+            "text": "Baba, Ọmọ àti Ẹ̀mí"
+          },
+          {
+            "dynamic": null,
+            "text": "Mẹ́ta n'nú ọ̀kan"
+          },
+          {
+            "dynamic": null,
+            "text": "Ọpọ̀ 'bùkún t'ó nfi fún wá"
+          },
+          {
+            "dynamic": null,
+            "text": "L'àwa tún nfun O padà."
+          },
+          {
+            "dynamic": null,
+            "text": "Àmín."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

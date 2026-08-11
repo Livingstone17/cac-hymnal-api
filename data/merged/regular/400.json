@@ -1,0 +1,284 @@
+{
+  "id": 400,
+  "type": "regular",
+  "english": {
+    "id": 400,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "10.6.10.6. & Ref.",
+    "title": "Once more, my soul, thy Saviour, thro’ the Word",
+    "scripture": "Ps. 57:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Once more, my soul, thy Saviour, thro’ the Word,"
+          },
+          {
+            "dynamic": null,
+            "text": "Is offer’d full and free;"
+          },
+          {
+            "dynamic": null,
+            "text": "And now, O Lord, I must, I must decide:"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall I accept of Thee?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "By grace I will Thy mercy now receive,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy love my heart hath won;"
+          },
+          {
+            "dynamic": null,
+            "text": "On Thee, O Christ, I will, I will believe,"
+          },
+          {
+            "dynamic": null,
+            "text": "And trust in Thee alone!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou knowest, Lord, how very weak I am,"
+          },
+          {
+            "dynamic": null,
+            "text": "And how I fear to stray;"
+          },
+          {
+            "dynamic": null,
+            "text": "For strength to serve I look to Thee alone-"
+          },
+          {
+            "dynamic": null,
+            "text": "The strength Thou must supply!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And now, O Lord, give all with us today"
+          },
+          {
+            "dynamic": null,
+            "text": "The grace to join our song;"
+          },
+          {
+            "dynamic": null,
+            "text": "And from the heart to gladly with us say:"
+          },
+          {
+            "dynamic": null,
+            "text": "“I will to Christ belong!\""
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "To all who came, when Thou wast here below"
+          },
+          {
+            "dynamic": null,
+            "text": "And said, “O Lord, wilt Thou?”"
+          },
+          {
+            "dynamic": null,
+            "text": "To them, “I will!\" was ever Thy reply:"
+          },
+          {
+            "dynamic": null,
+            "text": "We rest upon it now."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I will! I will!"
+        },
+        {
+          "dynamic": null,
+          "text": "I will, God helping me,"
+        },
+        {
+          "dynamic": null,
+          "text": "I will, O Lord, be Thine!"
+        },
+        {
+          "dynamic": null,
+          "text": "Thy precious blood was shed to purchase me-"
+        },
+        {
+          "dynamic": null,
+          "text": "I will be wholly Thine!"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 400,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYASOTO",
+    "meter": "10.6.10.6. & Ref.",
+    "title": "Okan mi ti mura, Olorun okan mi ti mura.",
+    "scripture": "OD. 57 : 7.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Okan mi, a tun fi Jesu lo o"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ekan si n’nu oro Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nisisiyi, Oluwa, un o pinnu"
+          },
+          {
+            "dynamic": null,
+            "text": "Nki o ha gba Tire?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Nipa or’-ofe l’em’o r’anu gba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo jere ife Re."
+          },
+          {
+            "dynamic": null,
+            "text": "Kristi IWO li emi o gbagbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Uno si gbekele O."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Oluwa, IWO MO ailera mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi nko ti fe sako,"
+          },
+          {
+            "dynamic": null,
+            "text": "’WO nikan lo le fun mi l’agbara"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati josin fun O."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oluwa f or’ofe fun wa loni"
+          },
+          {
+            "dynamic": null,
+            "text": "Ka le jumo'korin:"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki gbogbo wa SO tokantokan pe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emiyo je ti Krist’."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Awon to t’o O wa nigba aye Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati toro ’bukun,"
+          },
+          {
+            "dynamic": null,
+            "text": "“Mo fe” ni idahun ti won ri gba:"
+          },
+          {
+            "dynamic": null,
+            "text": "On na la gbokan le."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo fe, mo fe"
+        },
+        {
+          "dynamic": null,
+          "text": "B’Olorun se ’ranwo"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi fe je tire"
+        },
+        {
+          "dynamic": null,
+          "text": "Eje Re ’yebiye lo fi ra mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi yo je Tire"
+        }
+      ]
+    }
+  }
+}

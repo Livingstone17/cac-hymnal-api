@@ -1,0 +1,91 @@
+{
+  "id": 633,
+  "language": "english",
+  "type": "regular",
+  "category": "VICTORY & TEMPTATION",
+  "meter": "11.11.11.11 & Ref.",
+  "title": "Yield not to temptation, for yielding is sin",
+  "scripture": "Eph.4:27",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Yield not to temptation, for yielding is sin"
+        },
+        {
+          "dynamic": null,
+          "text": "Each victory will help you some other to win"
+        },
+        {
+          "dynamic": null,
+          "text": "Fight manfully onward, dark passions subdue."
+        },
+        {
+          "dynamic": null,
+          "text": "Look ever to Jesus, He'll carry you through."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Shun evil companions, bad language disdain"
+        },
+        {
+          "dynamic": null,
+          "text": "God’s name hold in reverence, nor take it in vain,"
+        },
+        {
+          "dynamic": null,
+          "text": "Be thoughtful and earnest, kind hearted and true,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Look ever to Jesus, He’ll carry you through."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "To him that o’er cometh, God giveth a crown."
+        },
+        {
+          "dynamic": null,
+          "text": "Through faith we shall conquer, though often cast down,"
+        },
+        {
+          "dynamic": null,
+          "text": "He who is our Saviour, our strength will renew"
+        },
+        {
+          "dynamic": null,
+          "text": "Look ever to Jesus, Hell carry you through."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "no": null,
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Ask the Saviour to help you, comfort, strengthen and keep you."
+      },
+      {
+        "dynamic": null,
+        "text": "He is willing to aid you,"
+      },
+      {
+        "dynamic": null,
+        "text": "He will carry you through."
+      }
+    ]
+  }
+}

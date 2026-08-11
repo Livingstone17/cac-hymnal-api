@@ -1,0 +1,376 @@
+{
+  "id": 96,
+  "type": "regular",
+  "english": {
+    "id": 96,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE AND ADORATION",
+    "meter": "8.7.8.7.4.7.",
+    "title": "God the Lord is King: before Him",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "God the Lord is King: before Him"
+          },
+          {
+            "dynamic": null,
+            "text": "Earth with all thy nations, wait!"
+          },
+          {
+            "dynamic": null,
+            "text": "Where the cherubim adore Him,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sitteth He in royal state:"
+          },
+          {
+            "dynamic": null,
+            "text": "He is holy; He is Holy;"
+          },
+          {
+            "dynamic": null,
+            "text": "Blessed, only Potentate!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "God the Lord is King of glory,"
+          },
+          {
+            "dynamic": null,
+            "text": "Zion, tell the world His fame;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ancient Israel, the story"
+          },
+          {
+            "dynamic": null,
+            "text": "Of His faithfulness proclaim:"
+          },
+          {
+            "dynamic": null,
+            "text": "He is holy; He is holy;"
+          },
+          {
+            "dynamic": null,
+            "text": "Holy is His aweful Name."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In old times when dangers darkened,"
+          },
+          {
+            "dynamic": null,
+            "text": "When, invoked by priest and seer,"
+          },
+          {
+            "dynamic": null,
+            "text": "To His people’s cry He hearkened,"
+          },
+          {
+            "dynamic": null,
+            "text": "Answered them in all their fear;"
+          },
+          {
+            "dynamic": null,
+            "text": "He is holy, He is holy;"
+          },
+          {
+            "dynamic": null,
+            "text": "As they called, they found Him near."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Laws divine to them were spoken"
+          },
+          {
+            "dynamic": null,
+            "text": "From the pillar of the cloud;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sacred precepts, quickly broken!"
+          },
+          {
+            "dynamic": null,
+            "text": "Fiercely then His vengeance flowed:"
+          },
+          {
+            "dynamic": null,
+            "text": "He is holy; He is holy;"
+          },
+          {
+            "dynamic": null,
+            "text": "To the dust their hearts were bowed."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "But their Father God forgave them"
+          },
+          {
+            "dynamic": null,
+            "text": "When they sought His face once more:"
+          },
+          {
+            "dynamic": null,
+            "text": "Ever ready was to save them,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tenderly did He restore:"
+          },
+          {
+            "dynamic": null,
+            "text": "He is holy; He is holy;"
+          },
+          {
+            "dynamic": null,
+            "text": "We too will His grace implore."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "God in Christ is all forgiving,"
+          },
+          {
+            "dynamic": null,
+            "text": "Waits His promise to fulfill;"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, exalt Him, all the living,"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, ascend His holy hill;"
+          },
+          {
+            "dynamic": null,
+            "text": "He is holy; He is holy;"
+          },
+          {
+            "dynamic": null,
+            "text": "Worship at His holy hill."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 96,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "8.7.8.7.4.7.",
+    "title": "Oluwa jOba: O joko larin a won Kerubu.",
+    "scripture": "OD. 99:1.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Olorun Oluwa l’Oba"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Aye mbe niwaju Re:"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibi t’awon angel’ nsin I,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’O gunwa ni ite Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni mimo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Obangiji, On l’Oba."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Oba ogo li Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sion, royin Re k’aye;"
+          },
+          {
+            "dynamic": null,
+            "text": "Isra-eli ti igbani,"
+          },
+          {
+            "dynamic": null,
+            "text": "Kede itan oto Re:"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mimo li oruko Re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Li atijo, ni ’gba ewu"
+          },
+          {
+            "dynamic": null,
+            "text": "T’awon ojise Re be,"
+          },
+          {
+            "dynamic": null,
+            "text": "O gbo ’gbe awon eniyan Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu eru Won, O dahun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni mimo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Won ri n’tosi’gba won p’E."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Awon l’afun 1’ofin mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "Lat’ inu awosanma;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ilana mimo ti won ru,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Mu ki O binu si won:"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni mimo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Won kanu fun ese won."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Sugbon Baba won fiji won,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gba won tun saferi Re"
+          },
+          {
+            "dynamic": "mf",
+            "text": "O mura tan lati gba won"
+          },
+          {
+            "dynamic": "f",
+            "text": "O f’ife gba won pada:"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni mimo;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Awa na nw’ or’-ofe Re."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Baba wa n’iyonu n’nu Krist’,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o mu ileri e? se:"
+          },
+          {
+            "dynamic": "f",
+            "text": "Wa, k’a gbe ga, gbogb’alaye;"
+          },
+          {
+            "dynamic": null,
+            "text": "E wa soke mimo Re!"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni mimo;"
+          },
+          {
+            "dynamic": null,
+            "text": "E sin loke mimo Re"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

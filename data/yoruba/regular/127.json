@@ -1,0 +1,128 @@
+{
+  "id": 127,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADETI OLUWA",
+  "meter": "8.8.8.8.8.8.",
+  "title": "Olurapada yio si wa si Sioni.",
+  "scripture": "Isa. 59-20",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Sum’odo wa Imanuel’,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa ra Israeli pada,"
+        },
+        {
+          "dynamic": "p",
+          "text": "T’o nsofo li oko eru,"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi Jesu y’o tun pada."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wa, opa Alade Jese,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o gba wa l’owo ota wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba wa l’ow’ orun apadi."
+        },
+        {
+          "dynamic": null,
+          "text": "Fun wa ni ’segun l’ori ’ku."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Sunmo wa,’WO ila orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki bibo Re se ’tunu wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tu gbogbo isudede ka"
+        },
+        {
+          "dynamic": null,
+          "text": "M’ese ati egbe kuro."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wa, Omo, ’lekun Dafidi,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Lekun orun y’o si fun O"
+        },
+        {
+          "dynamic": null,
+          "text": "Tun ona orun se fun wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "JO se ona osi fun wa."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Wa Oluwa alagbara,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o f’ofin fun eniyan Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbani, l’or’ oke Sinai,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu olanla pel’ eru."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "Eyo, e yo! Imanuel’,"
+      },
+      {
+        "dynamic": null,
+        "text": "Y’o wa s’odo wa, Israel"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "id": 701,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "8.8.8.D",
+  "title": "Ngo fe O Oluwa agbara mi.",
+  "scripture": "OD. 18:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Un o feran Re, ’Wo odi mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o feran Re, ’Wo ayo mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o feran Repatapata,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo nikan, pelu ’se Re"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Un o feran Re, tit’ okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o fi kun fun ife rere."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Iwo orun ti a ko da,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo s’ope fun imole Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo s’ope t’O segun ota"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O wo ogbe okan mi san"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo s’ope n’tori ohun Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Nmu okan mi yo ninu Re"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gbe mi ro n’nu ’re ije yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma je k’emi tun sako lo;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Fun ese mi l’okun, lati"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma te siwaju l’ona Re,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "’Wo Oluwa, Alagbara"
+        },
+        {
+          "dynamic": null,
+          "text": "F’imole Re te mi lorun."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Un o feran Re, ’WO ade mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o feran Re, Oluwa mi;"
+        },
+        {
+          "dynamic": "di",
+          "text": "Un o feran Re nigba gbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ojo ibi, l’ojo ire,"
+        },
+        {
+          "dynamic": "p",
+          "text": "’Gbati ojo iku, ba de,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Un o feran Re titi laelae."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

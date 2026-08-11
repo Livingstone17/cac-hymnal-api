@@ -1,0 +1,107 @@
+{
+  "id": 992,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN IDILE KRISTIAN",
+  "meter": null,
+  "title": "Matha gba a sile re Maria si gbo oro Re",
+  "scripture": "Luk. 10:38 & 39",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Fun wa ni 'le Kristian"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile ti a nkeko Bibelt"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile ti a nlepa ’fe baba"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Lati 'fe Re F’ewa de lade"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Fun wa ni 'le Kristian"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibiti bale je oloto"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile to bo lowo asise"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile ti nyo fun ‘fe at' orin"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Fun wa ni 'le Kristian"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibi t’iya ile b'ayaba"
+        },
+        {
+          "dynamic": null,
+          "text": "Nfihan p'ona Re lo dara ju"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile t'a gb'Olugbala l'aye"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Fun wa ni 'le Kristian"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibiti anto awon 'mode"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati mo Kristi to feran won"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile ti a ntanna adura"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "p",
+        "text": "Olorun Baba wa"
+      },
+      {
+        "dynamic": null,
+        "text": "Fun wa n'ile Kristian."
+      }
+    ]
+  }
+}

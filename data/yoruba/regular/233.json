@@ -1,0 +1,117 @@
+{
+  "id": 233,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE ATI IGBALA",
+  "meter": "C.M.",
+  "title": "Nitorina ejeki a wa si ibi ite ore-ofe pelu igboya ,",
+  "scripture": "Heb. 4:16",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O kan mi, sunmo ’te anu,"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ ibi Jesu ngb’ebe,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ irele wole lese Re."
+        },
+        {
+          "dynamic": null,
+          "text": "A ko segbe n’ be"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ileri Re ni ebe mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyi ni mo mu wa"
+        },
+        {
+          "dynamic": null,
+          "text": "IWO npe okan t'eru npa"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi emi Oluwa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Eru ese WO mi l’or un,"
+        },
+        {
+          "dynamic": null,
+          "text": "Esu nse mi n’ise;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogun l’ode eru ninu"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo wa isimi mi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "se apata at’ asami,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nfi O se abo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nd’oju ti Olufisun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nso pe, “Kristi ku”"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ife iyanu! IWO ku,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "IWO ru itiju"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki elese b’iru emi"
+        },
+        {
+          "dynamic": null,
+          "text": "Le be l’oruko Re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

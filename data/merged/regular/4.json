@@ -1,0 +1,280 @@
+{
+  "id": 4,
+  "type": "regular",
+  "english": {
+    "id": 4,
+    "language": "english",
+    "type": "regular",
+    "category": "MORNING HYMNS",
+    "meter": "L.M.",
+    "title": "Forth in Thy name, O Lord, I go",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Forth in Thy name, O Lord, I go,"
+          },
+          {
+            "dynamic": null,
+            "text": "My daily labour to pursue,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thee, only Thee, resolved to know"
+          },
+          {
+            "dynamic": null,
+            "text": "In all I think, or speak, or do."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The task Thy wisdom hath assigned"
+          },
+          {
+            "dynamic": null,
+            "text": "O let me cheerfully fulfil,"
+          },
+          {
+            "dynamic": null,
+            "text": "In all my works Thy presence find,"
+          },
+          {
+            "dynamic": null,
+            "text": "And prove Thy acceptable will."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Preserve me from my calling’s snare,"
+          },
+          {
+            "dynamic": null,
+            "text": "And hide my simple heart above,"
+          },
+          {
+            "dynamic": null,
+            "text": "Above the thorns of choking care,"
+          },
+          {
+            "dynamic": null,
+            "text": "The gilded baits of worldly love."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thee may I set at my right hand,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whose eyes my inmost substance see,"
+          },
+          {
+            "dynamic": null,
+            "text": "And labour on at Thy command,"
+          },
+          {
+            "dynamic": null,
+            "text": "And offer all my works to Thee."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Give me to bear Thy easy yoke,"
+          },
+          {
+            "dynamic": null,
+            "text": "And every moment watch and pray,"
+          },
+          {
+            "dynamic": null,
+            "text": "And still to things eternal look,"
+          },
+          {
+            "dynamic": null,
+            "text": "And hasten to Thy glorious day."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "For Thee delightfully employ"
+          },
+          {
+            "dynamic": null,
+            "text": "Whate’er Thy bounteous grace hath giv’n,"
+          },
+          {
+            "dynamic": null,
+            "text": "And run my course with even joy,"
+          },
+          {
+            "dynamic": null,
+            "text": "And closely walk with Thee to heaven."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 4,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN OWURO",
+    "meter": "L.M",
+    "title": "Ma rin niwaji mi, ki iwo ki o si pe.",
+    "scripture": "Gen. 17:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oluwa mi, mo njade lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati se ise oojo mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo nikan l’emi o mo"
+          },
+          {
+            "dynamic": null,
+            "text": "Loro, lero, ati n’ise"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ise t’o yan mi l’anu Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jeki nle se tayo tayo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nr’oju Re n’nu ise mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’emi si le fi ‘fe Re han"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Dabobo mi lowo danwo,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’opa okan mi mo kuro"
+          },
+          {
+            "dynamic": null,
+            "text": "Lowo aniyan aye yi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati gbogbo ifekufe."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Iwo t’oju Re r’okan mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma wa l’ow’otun mi titi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nma sise lo l’ase Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nfise mi gbogbo fun O."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Je ki nreru Re t’o fuye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nma sora nigba gbogbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nma f’oju si nkan t’orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nsi mura d’ojo’ogo."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ohunkohun t’O fi fun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ki nle lo fun ogo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki n f’ayo sure ije mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nba O rin titi d’orun"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

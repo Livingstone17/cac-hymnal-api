@@ -1,0 +1,54 @@
+{
+  "id": 480,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "L.M.",
+  "title": "Baptist won li oruko Baba ati ni ti Omo ati ni ti Emi mimo.",
+  "scripture": "Mat. 28:19",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wa Emi Mimo sokale"
+        },
+        {
+          "dynamic": null,
+          "text": "Oni baptisi okan wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "M’edidi majemu Re wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’O si se eri omi yi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Tu agbara nla Re jade,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’O si won eje etutu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki Baba, Omo at’Emi,"
+        },
+        {
+          "dynamic": null,
+          "text": "S’awon yi d’omo Olorun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

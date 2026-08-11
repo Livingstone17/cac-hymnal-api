@@ -1,0 +1,238 @@
+{
+  "id": 868,
+  "type": "regular",
+  "english": {
+    "id": 868,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER AND SUPPLICATION",
+    "meter": "C.M.",
+    "title": "Behold, as we kneel before Thee",
+    "scripture": "Ps. 69:6",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Behold, as we kneel before Thee."
+          },
+          {
+            "dynamic": null,
+            "text": "Our Master and our Friend."
+          },
+          {
+            "dynamic": null,
+            "text": "O God be merciful to us"
+          },
+          {
+            "dynamic": null,
+            "text": "And bid us safely go."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The fierce judgment that we could see"
+          },
+          {
+            "dynamic": null,
+            "text": "Manifesting Thy pow’r"
+          },
+          {
+            "dynamic": null,
+            "text": "And with compassion spare our land."
+          },
+          {
+            "dynamic": null,
+            "text": "When we pray unto Thee."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Lord, in His mercy sav’d us"
+          },
+          {
+            "dynamic": null,
+            "text": "Though, ungrateful, we are"
+          },
+          {
+            "dynamic": null,
+            "text": "Let us listen to Thy command"
+          },
+          {
+            "dynamic": null,
+            "text": "And Thy mercy to have."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Our evils are so much abound"
+          },
+          {
+            "dynamic": null,
+            "text": "Every where in the land"
+          },
+          {
+            "dynamic": null,
+            "text": "Behold the treasure of our land"
+          },
+          {
+            "dynamic": null,
+            "text": "And see how ill they are."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Saviour, now Thy grace we want"
+          },
+          {
+            "dynamic": null,
+            "text": "For a change of our heart"
+          },
+          {
+            "dynamic": null,
+            "text": "That we may put our trust"
+          },
+          {
+            "dynamic": null,
+            "text": "And seek always Thy face."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 868,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA FUN IJO ATI Orile-EDE",
+    "meter": "C.M.",
+    "title": "Mase je ki awon ti nwa O ki o damu.",
+    "scripture": "OD. 69:6",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Wo bi awa eniyan Re"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ti wole l’ese Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun! kiki anu Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni igbekele wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Idajo t’o banileru,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nfi agbara Re han;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sibe, anu da lu wa si,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa si ngbadura."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olorun, ose da wa si,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa alaimore?"
+          },
+          {
+            "dynamic": null,
+            "text": "Jo, je k’agbo ikilo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigbati anu wa."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Iwa buburu ti po to,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yika ile wa yi!"
+          },
+          {
+            "dynamic": null,
+            "text": "’Bukun ile wa lo to yi!"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo b’o ti buru to."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Oluwa, fi ore ofe"
+          },
+          {
+            "dynamic": null,
+            "text": "Yi wa l’okan pada!"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki a le gba oro Re gbe,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a si wa oju Re."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,322 @@
+{
+  "id": 840,
+  "type": "regular",
+  "english": {
+    "id": 840,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER AND SUPPLICATION",
+    "meter": "8.8.8.4.",
+    "title": "My God, my Father, while I stray",
+    "scripture": "Matt 26:42",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My God, my Father, while I stray"
+          },
+          {
+            "dynamic": null,
+            "text": "far from my home, on life's rough way,"
+          },
+          {
+            "dynamic": null,
+            "text": "O teach me from my heart to say,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy will be done!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Though dark my path, and sad my lot,"
+          },
+          {
+            "dynamic": null,
+            "text": "let me be still and murmur not,"
+          },
+          {
+            "dynamic": null,
+            "text": "or breathe the prayer divinely taught,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy will be done!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "What though in lonely grief I sigh"
+          },
+          {
+            "dynamic": null,
+            "text": "for friends beloved, no longer nigh,"
+          },
+          {
+            "dynamic": null,
+            "text": "submissive still would I reply,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy will be done!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "If Thou shoulds't call me to resign"
+          },
+          {
+            "dynamic": null,
+            "text": "what most I prize, it ne'er was mine:"
+          },
+          {
+            "dynamic": null,
+            "text": "I only yield thee what is thine;"
+          },
+          {
+            "dynamic": null,
+            "text": "thy will be done!"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let but my fainting heart be blest"
+          },
+          {
+            "dynamic": null,
+            "text": "with thy sweet Spirit for its guest,"
+          },
+          {
+            "dynamic": null,
+            "text": "my God, to thee I leave the rest;"
+          },
+          {
+            "dynamic": null,
+            "text": "thy will be done!"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Renew my will from day to day;"
+          },
+          {
+            "dynamic": null,
+            "text": "blend it with thine, and take away"
+          },
+          {
+            "dynamic": null,
+            "text": "all that now makes it hard to say,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy will be done!"
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Then, when on earth I breathe no more"
+          },
+          {
+            "dynamic": null,
+            "text": "the prayer oft mixed with tears before,"
+          },
+          {
+            "dynamic": null,
+            "text": "I'll sing upon a happier shore,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy will be done!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 840,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "C.M.",
+    "title": "Ife Tire ni ki a se,",
+    "scripture": "Mat. 26:42",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Baba mi ’gba mba nsako lo"
+          },
+          {
+            "dynamic": null,
+            "text": "Kuro l’ona Re laye yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko mi ki nle wi bayi pe:"
+          },
+          {
+            "dynamic": "p",
+            "text": "“Se ’fe Tire.”"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "B’ipin mi l’aye ba buru,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko mi ki ngba, ki nmase kun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ngbadura to ko mi, wipe:"
+          },
+          {
+            "dynamic": "p",
+            "text": "“Se ’feTire”."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "B’o ku emi nikansoso,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ara on ore ko si;"
+          },
+          {
+            "dynamic": null,
+            "text": "N’iteriba un o ma wipe:"
+          },
+          {
+            "dynamic": null,
+            "text": "“Se ’feTire.”"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "B’O fe gba ohun owo mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun to se owon fun mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Uno fi fun O, se Tire ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "“Se,’fe Tire.”"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Sa fi Emi Re tu mi n’nu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki On ko si ma ba mi gbe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyit’o ku, o d’owo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "“Se ’feTire.”"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Tun ’fe mi se lojojumo"
+          },
+          {
+            "dynamic": null,
+            "text": "K’O si mu ohun na kuro"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ko je kemi le wipe:"
+          },
+          {
+            "dynamic": null,
+            "text": "“Se ’fe Tire.”"
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "’Gba t’emi mi ba pin l’aye,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "N’ilu to daraju aye"
+          },
+          {
+            "dynamic": "f",
+            "text": "L’emi o ma korin na titi"
+          },
+          {
+            "dynamic": null,
+            "text": "“Se ’fe Tire.”"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

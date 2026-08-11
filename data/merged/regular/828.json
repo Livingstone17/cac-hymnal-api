@@ -1,0 +1,234 @@
+{
+  "id": 828,
+  "type": "regular",
+  "english": {
+    "id": 828,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": "11.11.11.11. & Ref.",
+    "title": "When upon life’s billows you are tempest tossed",
+    "scripture": "Rom. 8:18",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When upon life’s billows you are tempest tossed,"
+          },
+          {
+            "dynamic": null,
+            "text": "When you are discouraged, thinking all is lost,"
+          },
+          {
+            "dynamic": null,
+            "text": "Count your many blessings, name them one by one,"
+          },
+          {
+            "dynamic": null,
+            "text": "And it will surprise you what the Lord hath done."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Are you ever burdened with a load of care?"
+          },
+          {
+            "dynamic": null,
+            "text": "Does the cross seem heavy you are called to bear?"
+          },
+          {
+            "dynamic": null,
+            "text": "Count your many blessings, every doubt will fly,"
+          },
+          {
+            "dynamic": null,
+            "text": "And you will be singing as the days go by."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When you look at others with their lands and gold,"
+          },
+          {
+            "dynamic": null,
+            "text": "Think that Christ has promised you His wealth untold;"
+          },
+          {
+            "dynamic": null,
+            "text": "Count your many blessings, money can not buy"
+          },
+          {
+            "dynamic": null,
+            "text": "Your reward in Heaven, nor your home on high."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "So, amid the conflict, whether great or small,"
+          },
+          {
+            "dynamic": null,
+            "text": "Do not discouraged, God is over all;"
+          },
+          {
+            "dynamic": null,
+            "text": "Count your many blessings, angels will attend,"
+          },
+          {
+            "dynamic": null,
+            "text": "Help and comfort give you to your journey’s end."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Count your blessings, name them one by one,"
+        },
+        {
+          "dynamic": null,
+          "text": "Count your blessings, see what God hath done;"
+        },
+        {
+          "dynamic": null,
+          "text": "Count your blessings, name them one by one,"
+        },
+        {
+          "dynamic": null,
+          "text": "Count your many blessings, see what God hath done."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 828,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "11.11.11.11 & Ref",
+    "title": "lya igba isisiyi ko ye latifi se aka we ogo ti a ofi han wa.",
+    "scripture": "Rom. 8:18",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Nigbati ‘gbi aye yi ba nyi lu o,"
+          },
+          {
+            "dynamic": null,
+            "text": "To si dabi enipe gbogbo re pin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ka ibukun re, siro won l’okokan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ise Oluwa yo je ’yanu fun o"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Eru aniyan ha nwo ’kan re l’orun!"
+          },
+          {
+            "dynamic": null,
+            "text": "Ise t’a pe o si ha soro fun O;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ka ’bukun re, ’yemeji yo si fo lo,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Orin iyin ni yo si gb’enu re kan."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "’Gbat’ o ba nwo awon oloro aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ronu oro ti Jesu ti se leri;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ka ibukun re, owo ko le ra won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ere re l’orun ati ’le re l’oke."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ninu gbogbo ayidayida aye,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Mase foya, Olorun tobi julo;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ka ’bukun re, awon angel’ yo to o"
+          },
+          {
+            "dynamic": null,
+            "text": "Won yo si ran o lowo titi d’opin."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ka ’bukun re, ka won l’okokan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka ’bukun re, wo ’se Olorun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka ’bukun re, ka won l’okokan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka ’bukun re, wa ri ’se t’Olorun se."
+        }
+      ]
+    }
+  }
+}

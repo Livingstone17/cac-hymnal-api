@@ -1,0 +1,117 @@
+{
+  "id": 329,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AJINDE",
+  "meter": "7.8.7.8.4.",
+  "title": "Kiyesi i, Emi mbe laye titi lae Amin.",
+  "scripture": "Ifi. 1:18.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jesu ye titi aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eru iku ko ba mi mo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu ye; nitorina"
+        },
+        {
+          "dynamic": null,
+          "text": "Isa oku ko n’ipa mo — Aleluya."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu ye, lat’ oni lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iku je ona si iye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyi y’o je ’tunu wa"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ akoko iku ba de — Aleluya."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Jesu ye; fun wa lo ku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nje Tire, ni a o ma se;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "A o f okan funfunsin,"
+        },
+        {
+          "dynamic": null,
+          "text": "A o f ogo fOlugbala — Aleluya."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesu ye; eyi daju,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iku at’ipa okunkun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki yo le ya ni kuro"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ife nla ti Jesu — Aleluya."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesu ye; gbogbo ’joba"
+        },
+        {
+          "dynamic": null,
+          "text": "L’orun, li aye, di Tire;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Eje kia ma tele,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ki a le joba pelu Re— Aleluya."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

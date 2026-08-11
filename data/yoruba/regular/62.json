@@ -1,0 +1,117 @@
+{
+  "id": 62,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "L.M",
+  "title": "Ni ijo mefa ni iwo o sise.",
+  "scripture": "Eks. 20:9",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ojo isimi Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo ti o dara julo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti Olorun ti fun wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’awa k’o simi ninu re"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ijo mefa l’O fi fun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a fi se ise wa gbogbo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon ojo keje yato,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo ‘simi Olorun ni"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "K’a fi ‘se asan wa sile,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti awa nse n’ijo mefa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mimo ni ise ti ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti Olorun Oluwa wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A para di nissiyi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ile Olorun wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jek’a korin didun si I,"
+        },
+        {
+          "dynamic": null,
+          "text": "Li owuro ojo oni."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ni kutukutu ‘jo keje"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ojo simi mimo"
+        },
+        {
+          "dynamic": "Ff",
+          "text": "Jek’a jumo korin didun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’a si jumo gbadura."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

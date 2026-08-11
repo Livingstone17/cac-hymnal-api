@@ -1,0 +1,123 @@
+{
+  "id": 300,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IJIYA ATI AGBELEBU KRISTI",
+  "meter": "8.7.8.7.D.",
+  "title": "On o ru aisedede won wonni.",
+  "scripture": "Isa. 53:11",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "W ’Olori Alufa giga,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’o ti gbe ebe wa LO;"
+        },
+        {
+          "dynamic": "p",
+          "text": "L’ogba O fikedun wole"
+        },
+        {
+          "dynamic": null,
+          "text": "O feru d’oju bole;"
+        },
+        {
+          "dynamic": null,
+          "text": "Angeli fidamu duro"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati ri Eleda be;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Awa o ha wa l’aigb’ogbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a mo pe ’tori wa ni?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Kiki eje Jesu nikan"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o le yi okan pada;"
+        },
+        {
+          "dynamic": null,
+          "text": "On lo le gba wa n’nu ebi,"
+        },
+        {
+          "dynamic": null,
+          "text": "On lo le m’okan wa ro;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ofin at’ikilo ko to,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won ko si le nikan se;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ero yi lo m’okan ro;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa ku dipo mi;"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu, gbogbo itunu wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’ odo Re lo ti nwa;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ife, gbagbo, ’reti, suru.'"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo re l’eje Re ra;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Lat’ inu ekun Re l’a ngba,"
+        },
+        {
+          "dynamic": null,
+          "text": "A ko da ohun kan ni;"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ofe n’iwo nfi won tore"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun awon t’o s’alaini."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

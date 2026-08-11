@@ -1,0 +1,123 @@
+{
+  "id": 388,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "EMI MIMO",
+  "meter": "7.6.7.6.D.",
+  "title": "Ongbe re ngbe okan mi, Bi ile gbigbe.",
+  "scripture": "OD. 143:6.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Emi Mimo sokale,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ohun orun han;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o mu imole w’aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ara eniyan"
+        },
+        {
+          "dynamic": null,
+          "text": "K’awa t’a wa l’okunkun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki o le ma riran,"
+        },
+        {
+          "dynamic": "p",
+          "text": "’Tori Jesu Kristi ku"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun gbogbo eniyan"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "K’o fi han pe elese"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni emi nse papa;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’emi k’o le gbeke mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Le Olugbala mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbati a we mi nu"
+        },
+        {
+          "dynamic": null,
+          "text": "Kuro ninu ese"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi o le fi ogo"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun Eni-mimo na."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "K’o mu mi se aferi"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati to Jesu lo;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o joba ni okan mi."
+        },
+        {
+          "dynamic": null,
+          "text": "K’o so mi di mimo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ara ati okan,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o dapo lati sin"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun Eni-mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "Meta-lo-kan-soso."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

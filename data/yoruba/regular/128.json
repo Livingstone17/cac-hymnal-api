@@ -1,0 +1,117 @@
+{
+  "id": 128,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADETI OLUWA",
+  "meter": "L.M.",
+  "title": "Emi o si tun pada wa.",
+  "scripture": "Jn. 14:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "L ’eba odo Jordani ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Oni ’ribomi nke wipe"
+        },
+        {
+          "dynamic": "f",
+          "text": "Oluwa mbo! Oluwa mbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "E gbo ’hin ayo! Qba mbo!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "K’ese tan ni gbogbo okan,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’Olorun ba le ba wa gbe;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a pa ile okan wa mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki alejo nla yi to de."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesu, IWO n’igbala wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Esan, ati alabo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’itanna l’awa ba segbe"
+        },
+        {
+          "dynamic": null,
+          "text": "Bikose t’ore-ofe Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "S’awotan awon aisan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gb’elese to subu dide,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tan ’mole Re ka bi gbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu ewa aye bo s’ipo."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "K’a fiyin f’omo Olorun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Bibo eni mu dande wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’a nsin pelu Baba"
+        },
+        {
+          "dynamic": null,
+          "text": "At’Olorun Emi Mimo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

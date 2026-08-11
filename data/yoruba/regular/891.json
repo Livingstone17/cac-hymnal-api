@@ -1,0 +1,75 @@
+{
+  "id": 891,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AYO IGBALA ATI ISEGUn",
+  "meter": "C.M",
+  "title": "Bikose a tun eniyan bi, on kole ri ijoba Olorun.",
+  "scripture": "Jn. 3:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Okan mi bale, mo soji"
+        },
+        {
+          "dynamic": null,
+          "text": "N’gbati mo mo Jesu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo ese mi l’O fi ji;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo f’Atobiju"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "L’ojo kan l’awa y’o d’orun:"
+        },
+        {
+          "dynamic": null,
+          "text": "Wahala y’o d’opin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibanuje ko ni si mo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo y’o je tiwa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gbogbo aye ba je temi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Asan ni eyi je;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro ti kole dibaje"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o mbe fun mi loke."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

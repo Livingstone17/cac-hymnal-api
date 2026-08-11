@@ -1,0 +1,280 @@
+{
+  "id": 644,
+  "type": "regular",
+  "english": {
+    "id": 644,
+    "language": "english",
+    "type": "regular",
+    "category": "FELLOWSHIP & LOVE",
+    "meter": "S.M.",
+    "title": "Blest be the tie that binds",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Blest be the tie that binds"
+          },
+          {
+            "dynamic": null,
+            "text": "Our hearts in Christian love;"
+          },
+          {
+            "dynamic": null,
+            "text": "The fellowship of kindred minds"
+          },
+          {
+            "dynamic": null,
+            "text": "Is like to that above."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Before our Father’s throne"
+          },
+          {
+            "dynamic": null,
+            "text": "We pour our ardent prayers;"
+          },
+          {
+            "dynamic": null,
+            "text": "Our fears, our hopes, our aims are one"
+          },
+          {
+            "dynamic": null,
+            "text": "Our comforts and our cares."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We share each other’s woes,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our mutual burdens bear;"
+          },
+          {
+            "dynamic": null,
+            "text": "And often for each other flows"
+          },
+          {
+            "dynamic": null,
+            "text": "The sympathizing tear."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When we asunder part,"
+          },
+          {
+            "dynamic": null,
+            "text": "It gives us inward pain;"
+          },
+          {
+            "dynamic": null,
+            "text": "But we shall still be joined in heart,"
+          },
+          {
+            "dynamic": null,
+            "text": "And hope to meet again."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "This glorious hope revives"
+          },
+          {
+            "dynamic": null,
+            "text": "Our courage by the way;"
+          },
+          {
+            "dynamic": null,
+            "text": "While each in expectation lives,"
+          },
+          {
+            "dynamic": null,
+            "text": "And longs to see the day."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "From sorrow, toil and pain,"
+          },
+          {
+            "dynamic": null,
+            "text": "And sin, we shall be free,"
+          },
+          {
+            "dynamic": null,
+            "text": "And perfect love and friendship reign"
+          },
+          {
+            "dynamic": null,
+            "text": "Through all eternity."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 644,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IDAPO AWON MIMO",
+    "meter": "S.M.",
+    "title": "Ijo awon ti o gbagbo si wa li okan kan ati inu kan.",
+    "scripture": "Ise A. 4:32",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Awa wa yin ife Re"
+          },
+          {
+            "dynamic": null,
+            "text": "To so okan wa po,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’a njumo n’idapo didun"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi won ti nse loke."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Nib’ ite Baba wa,"
+          },
+          {
+            "dynamic": "f",
+            "text": "A nf’itara bebe;"
+          },
+          {
+            "dynamic": null,
+            "text": "A njumo so edun wa fun,"
+          },
+          {
+            "dynamic": null,
+            "text": "A si nr’itunu gba."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "A mb’ara wa kedun"
+          },
+          {
+            "dynamic": null,
+            "text": "A mb’ara wa y’ayo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohunkohun t’o wu ko de,"
+          },
+          {
+            "dynamic": null,
+            "text": "A njumo f’ife pin."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "B’ipinya base de,"
+          },
+          {
+            "dynamic": null,
+            "text": "O mba wa ninu je;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Ibi kan wa fun idapo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ore nri ‘ra won."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Eyi n’ireti wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nso okan wa ji;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Pe ao pade lai pinya"
+          },
+          {
+            "dynamic": null,
+            "text": "l’ese Jesu l’oke."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "A o bo low’aniyan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ao o lowo ese,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife pipe y’o so wa po"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi ayeraye."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

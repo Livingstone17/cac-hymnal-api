@@ -1,0 +1,320 @@
+{
+  "id": 466,
+  "type": "regular",
+  "english": {
+    "id": 466,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER AND COMMUNION",
+    "meter": "7.6.7.6.D. & Ref.",
+    "title": "Speak to my soul Lord Jesus",
+    "scripture": "Deut 5:27",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Speak to my soul Lord Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "Speak now in tend’rest tone;"
+          },
+          {
+            "dynamic": null,
+            "text": "Whisper in loving-kindness;"
+          },
+          {
+            "dynamic": null,
+            "text": "“Thou art not left alone”."
+          },
+          {
+            "dynamic": null,
+            "text": "Open my heart to hear Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Quickly to hear Thy voice,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fill Thou my soul with praises,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let me in Thee rejoice."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Speak to Thy children ever,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lead in the holy way;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fill them with joy and gladness,"
+          },
+          {
+            "dynamic": null,
+            "text": "Teach them to watch and pray."
+          },
+          {
+            "dynamic": null,
+            "text": "May they in consecration"
+          },
+          {
+            "dynamic": null,
+            "text": "Yield their whole lives to Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Hasten Thy coming kingdom,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till our dear Lord we see."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Speak now as in the old time"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou didst reveal Thy will;"
+          },
+          {
+            "dynamic": null,
+            "text": "Let me know all my duty,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let me Thy law fulfil."
+          },
+          {
+            "dynamic": null,
+            "text": "Lead me to glorify Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Help me to show Thy praise,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gladly to do Thy bidding,"
+          },
+          {
+            "dynamic": null,
+            "text": "Honour Thee all my days."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Speak Thou in softest whispers,"
+        },
+        {
+          "dynamic": null,
+          "text": "Whispers of love to me;"
+        },
+        {
+          "dynamic": null,
+          "text": "“Thou shalt be always conq’ror,"
+        },
+        {
+          "dynamic": null,
+          "text": "Thou shalt be always free”."
+        },
+        {
+          "dynamic": null,
+          "text": "Speak Thou to me each day, Lord,"
+        },
+        {
+          "dynamic": null,
+          "text": "Always in tend’rest tone;"
+        },
+        {
+          "dynamic": null,
+          "text": "Let me now hear Thy whisper,"
+        },
+        {
+          "dynamic": null,
+          "text": "“Thou art not left alone”."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 466,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "7.6.7.6.D. & Ref.",
+    "title": "Ki o si gbo gbogbo eyiti Oluwa Olorun wa yio wi.",
+    "scripture": "Deut. 5:27",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Bami soro Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "Soro l’ohun jeje"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ngbo ohun ife Re:"
+          },
+          {
+            "dynamic": null,
+            "text": "“Emi wa pelu re”"
+          },
+          {
+            "dynamic": null,
+            "text": "Lu mi ni ookan aya"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nyara gbohun Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’orin ’yin kun okan mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nl’ayo ninu Re"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Wa b’awon ’mo Re soro"
+          },
+          {
+            "dynamic": null,
+            "text": "To won s’ona mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi ayo kun okan won;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi adura ko won;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki won fara won rubo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki won faye won ji"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ijoba Re yarade,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’oju wa le ri O."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Soro bi ti igbani,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi ife Re han wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nmo gbogbo ise mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nmu ase Re se;"
+          },
+          {
+            "dynamic": null,
+            "text": "To mi ki ngb’ogo Re ga,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nfi iyin Re han,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nma fayo jise Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ngbe O ga titi."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "pp",
+          "text": "Wi fun mi l’ohun jeje"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun ife didun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe “un o ju asegun lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o bo patapata"
+        },
+        {
+          "dynamic": null,
+          "text": "’Jojumo ki nle ma gbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun Emi didun"
+        },
+        {
+          "dynamic": null,
+          "text": "Soro na fun mi loni;"
+        },
+        {
+          "dynamic": null,
+          "text": "“Emi wa pelu re”"
+        }
+      ]
+    }
+  }
+}

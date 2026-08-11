@@ -1,0 +1,192 @@
+{
+  "id": 264,
+  "type": "regular",
+  "english": {
+    "id": 264,
+    "language": "english",
+    "type": "regular",
+    "category": "CHRIST THE HIGH PRIEST",
+    "meter": "C.M.",
+    "title": "With joy we meditate the grace",
+    "scripture": "Hebrews 4:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "With joy we meditate the grace"
+          },
+          {
+            "dynamic": null,
+            "text": "Of our High Priest above;"
+          },
+          {
+            "dynamic": null,
+            "text": "His heart is made of tenderness,"
+          },
+          {
+            "dynamic": null,
+            "text": "And ever yearns with love."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Touched with a sympathy within,"
+          },
+          {
+            "dynamic": null,
+            "text": "He knows our feeble frame;"
+          },
+          {
+            "dynamic": null,
+            "text": "He knows what sore temptations mean,"
+          },
+          {
+            "dynamic": null,
+            "text": "For He hath felt the same."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He in the days of feeble flesh"
+          },
+          {
+            "dynamic": null,
+            "text": "Poured out His cries and tears;"
+          },
+          {
+            "dynamic": null,
+            "text": "And, though exalted, feels afresh"
+          },
+          {
+            "dynamic": null,
+            "text": "What every member bears."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Then let our humble faith address"
+          },
+          {
+            "dynamic": null,
+            "text": "His mercy and His power:"
+          },
+          {
+            "dynamic": null,
+            "text": "We shall obtain delivering grace"
+          },
+          {
+            "dynamic": null,
+            "text": "In the distressing hour."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 264,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORE-OFE ATI IGBALA",
+    "meter": "C.M.",
+    "title": "Olori Alufa to ba ni kedun ni inu ailera wa.",
+    "scripture": "Heb. 4:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Afayo ro ore-ofe"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ Alufa giga wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan Re kun fun iyonu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Inu Renyo fun ’fe."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Tinu-tinu l’On daro wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "O mo ailera wa:"
+          },
+          {
+            "dynamic": null,
+            "text": "O mo bi idanwo ti ri, Nitori O ti ri."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "On papa lojo aye Re"
+          },
+          {
+            "dynamic": "p",
+            "text": "O sokun kikoro;"
+          },
+          {
+            "dynamic": null,
+            "text": "O mba olukuluku pin"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu iya ti nje."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jek’ a figbagbo, irele"
+          },
+          {
+            "dynamic": null,
+            "text": "W’anu at’ipa Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa o si ri igbala"
+          },
+          {
+            "dynamic": null,
+            "text": "L’akoko iyonu."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

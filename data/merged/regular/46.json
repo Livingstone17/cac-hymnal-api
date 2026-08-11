@@ -1,0 +1,250 @@
+{
+  "id": 46,
+  "type": "regular",
+  "english": {
+    "id": 46,
+    "language": "english",
+    "type": "regular",
+    "category": "THE LORD'S DAY & WORSHIP",
+    "meter": "6.6.6.6.D.",
+    "title": "Jesus we love to meet",
+    "scripture": "Exd. 16:25",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus we love to meet"
+          },
+          {
+            "dynamic": null,
+            "text": "On this Thy holy day"
+          },
+          {
+            "dynamic": "mf",
+            "text": "We gather round Thy throne"
+          },
+          {
+            "dynamic": null,
+            "text": "On this Thy holy day,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Thou art our heav’nly Friend"
+          },
+          {
+            "dynamic": null,
+            "text": "Our pray’rs ascend to Thee"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Look on our spirits, Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "On this Thy holy day."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let us shake off dull sloth"
+          },
+          {
+            "dynamic": null,
+            "text": "On this Thy holy day"
+          },
+          {
+            "dynamic": null,
+            "text": "We kneel in reverence, Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "On this Thy holy day"
+          },
+          {
+            "dynamic": null,
+            "text": "Our sins may Thou forgive"
+          },
+          {
+            "dynamic": null,
+            "text": "And may Thou teach us, Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "To worship as we ought"
+          },
+          {
+            "dynamic": null,
+            "text": "On this Thy holy day."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We listen to Thy word"
+          },
+          {
+            "dynamic": null,
+            "text": "On this Thy holy day"
+          },
+          {
+            "dynamic": null,
+            "text": "Bless all the word we hear"
+          },
+          {
+            "dynamic": null,
+            "text": "On this Thy holy day"
+          },
+          {
+            "dynamic": null,
+            "text": "As we part, be with us"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy salvation impart"
+          },
+          {
+            "dynamic": null,
+            "text": "To every heart, dear Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "On this Thy holy day."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 46,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "6.6.6.6.D",
+    "title": "Oni li ojo isimi fun Oluwa.",
+    "scripture": "Eks. 16:25",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu, a fe pade"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ojo re mimoyi,"
+          },
+          {
+            "dynamic": "Mf",
+            "text": "A si ‘ite Re ka"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ojo Re mimo yi"
+          },
+          {
+            "dynamic": "Ff",
+            "text": "Wo ore wa orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Adura wa mbo wa,"
+          },
+          {
+            "dynamic": "Mf",
+            "text": "Bojuwa emi wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ojo Re mimo yi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "A ko gbodo lora"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ojo Re mimo yi"
+          },
+          {
+            "dynamic": null,
+            "text": "Li eru a kunle"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ojo Re mimo yi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma to gbogb’ero wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’Iwo k’o si ko wa"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a sin O b’oti ye"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ojo Re mimo yi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "A teti s’oro Re"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ojo Re mimo yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Buku oro t’a gbo"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ojo Re mimo yi,"
+          },
+          {
+            "dynamic": "Ff",
+            "text": "Ba wa lo ‘gbat’a lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ore igbala Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Si aya wa gbogbo"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ojo Re mimo yi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

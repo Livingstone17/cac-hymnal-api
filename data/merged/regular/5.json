@@ -1,0 +1,238 @@
+{
+  "id": 5,
+  "type": "regular",
+  "english": {
+    "id": 5,
+    "language": "english",
+    "type": "regular",
+    "category": "MORNING HYMNS",
+    "meter": "L.M.",
+    "title": "Come to me, Lord, when first I wake",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come to me, Lord, when first I wake,"
+          },
+          {
+            "dynamic": null,
+            "text": "As the faint lights of morning break;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bid purest thoughts within me rise,"
+          },
+          {
+            "dynamic": null,
+            "text": "Like crystal dew-drops to the skies."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come to me in the sultry noon,"
+          },
+          {
+            "dynamic": null,
+            "text": "Or earth’s low communing will soon"
+          },
+          {
+            "dynamic": null,
+            "text": "Of thy dear face, eclipse the light,"
+          },
+          {
+            "dynamic": null,
+            "text": "And change my fairest day to night."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come to me in the evening shade,"
+          },
+          {
+            "dynamic": null,
+            "text": "And if my heart from thee hath strayed,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh bring it back, and from afar"
+          },
+          {
+            "dynamic": null,
+            "text": "Smile on me like thine ev’ning star."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come to me in the midnight hour,"
+          },
+          {
+            "dynamic": null,
+            "text": "When sleep withholds its balmy pow’r;"
+          },
+          {
+            "dynamic": null,
+            "text": "Let my lone spirit find her rest,"
+          },
+          {
+            "dynamic": null,
+            "text": "Like John, upon my Saviour’s breast."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come to me through life’s varied way,"
+          },
+          {
+            "dynamic": null,
+            "text": "And when its pulses ceases to play,"
+          },
+          {
+            "dynamic": null,
+            "text": "Then, Saviour, bid me come to thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "That where thou art, thy child may be."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 5,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN OWURO",
+    "meter": "L.M",
+    "title": "Nigbawo ni ikwo o to mi wa?",
+    "scripture": "OD. 101:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Wa s’odo mi, Oluwa mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni kutukutu owuro,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu k’ero rere so jade,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lat’inu mi s’oke orun"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Wa s’odo mi, Oluwa mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni wakati osan gangan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ‘yonu ma ba se mi mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o si so osan mi d’oru."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Wa s’odo mi, Oluwa mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigbati ale ba nle lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi okan mi ba nsako lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu pada, f’oju ‘re wo mi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Wa s’odo mi, Oluwa mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’oru, nigbat’oru ko si,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Je ki okan aisimi mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Simi le okan aya Re."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Wa s’oso mi, Oluwa mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni gbogbo ojo aye mi,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Nigbati emi mi ba pin"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ki nle n’ibugbe l’odo Re."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

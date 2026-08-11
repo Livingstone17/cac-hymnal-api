@@ -1,0 +1,115 @@
+{
+  "id": 194,
+  "language": "english",
+  "type": "regular",
+  "category": "INVITATION",
+  "meter": "P.M.",
+  "title": "Do you hear the voice of Jesus",
+  "scripture": "John 8:11",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Do you hear the voice of Jesus"
+        },
+        {
+          "dynamic": null,
+          "text": "Bid you leave your life of sin"
+        },
+        {
+          "dynamic": null,
+          "text": "He has offered free salvation"
+        },
+        {
+          "dynamic": null,
+          "text": "If you’ll turn and follow Him"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Why not give your heart to Jesus"
+        },
+        {
+          "dynamic": null,
+          "text": "He who suffered on the tree"
+        },
+        {
+          "dynamic": null,
+          "text": "He has said I freely pardon"
+        },
+        {
+          "dynamic": null,
+          "text": "Take your cross and follow me"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I will come to Thee dear Jesus"
+        },
+        {
+          "dynamic": null,
+          "text": "And my life I’ll give to Thee"
+        },
+        {
+          "dynamic": null,
+          "text": "I will always love and serve Thee"
+        },
+        {
+          "dynamic": null,
+          "text": "O dear Lord just now take me"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesus saves me yes he saves me"
+        },
+        {
+          "dynamic": null,
+          "text": "As He promised He would do"
+        },
+        {
+          "dynamic": null,
+          "text": "All the load of sin is lifted"
+        },
+        {
+          "dynamic": null,
+          "text": "Come and He will save you too"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "O come and follow your Saviour"
+      },
+      {
+        "dynamic": null,
+        "text": "Comforter gladly receive"
+      },
+      {
+        "dynamic": null,
+        "text": "His voice is calling you wanderer"
+      },
+      {
+        "dynamic": null,
+        "text": "‘Tis only ask and believe"
+      }
+    ]
+  }
+}

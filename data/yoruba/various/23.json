@@ -1,0 +1,113 @@
+{
+  "id": 23,
+  "language": "yoruba",
+  "type": "various",
+  "category": "ORIN ÌYÌN",
+  "meter": null,
+  "title": "Ìgbàlà kíkún ní Ọlọ́run ṣe 'lérí",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ìgbàlà kíkún ní Ọlọ́run ṣe 'lérí"
+        },
+        {
+          "dynamic": null,
+          "text": "F'ẹnití ó bá gba Jésù Ọmọ Rẹ gbọ́."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Bí ọ̀nà mi tilẹ̀ kún fún ewu púpọ̀"
+        },
+        {
+          "dynamic": null,
+          "text": "Dájúdájú Jésù yóò mú mi làjà."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Olùfẹ́ púpọ̀ ni mo ní l'óde ọ̀run"
+        },
+        {
+          "dynamic": null,
+          "text": "Nwọ́n wà nínú ògo, èyí sì l'orin wọ́n."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Àwọn ọmọdé dúró l'ẹ́gbẹ́ Ọba wọn"
+        },
+        {
+          "dynamic": null,
+          "text": "Ó ńrẹ́rìn-ín sí wọ́n bí wọ́n ti ńkọrin wọ́n."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Wòlíì àt' Ọba wà ní ìpèjọpọ̀ náà"
+        },
+        {
+          "dynamic": null,
+          "text": "Nwọ́n ńkọrin bí wọ́n ti nlá 'tà wúrà kọjá."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Àwa pẹ̀lú ní láti kọ́ n'nú orin náà"
+        },
+        {
+          "dynamic": null,
+          "text": "Ọ̀rọ̀ orin ìyìn wa títí láé léyìí."
+        },
+        {
+          "dynamic": null,
+          "text": "Àmín."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Alelúyà: Ó parí mo gba Ọmọ gbọ́"
+      },
+      {
+        "dynamic": null,
+        "text": "Mo rí 'gbàlà nínú ẹ̀jẹ̀ Olùgbàlà."
+      },
+      {
+        "dynamic": null,
+        "text": "Alelúyà; ó parí mo gba Ọmọ gbọ́."
+      },
+      {
+        "dynamic": null,
+        "text": "Mo rí 'gbàlà nínú ẹ̀jẹ̀ Olùgbàlà."
+      }
+    ]
+  }
+}

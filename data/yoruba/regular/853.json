@@ -1,0 +1,158 @@
+{
+  "id": 853,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AYO IGBALA ATI ISEGUn",
+  "meter": "8.7.10.7.D. & Ref.",
+  "title": "Bi igi Opoto ki yio tile tanna, sibe emi o mayo ninu Olorun igbala mi.",
+  "scripture": "Hab. 3:17 & 18",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Mole kan mbe leyin ’kuku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogb’egun lo n’itanna,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbati Oluwa wa nitosi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan wa k’yo sofo mo;"
+        },
+        {
+          "dynamic": "f",
+          "text": "’Mole ayo Orun kan wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi ’mole miran kuna,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbat’ a mo ife Oba orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife ti yo bori lae."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "’Leri Olorun lao fi bo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogbun ’banuje mole;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro Re daju, o wa titi lae"
+        },
+        {
+          "dynamic": "mf",
+          "text": "’Reti, ayo lo ntan ka;"
+        },
+        {
+          "dynamic": null,
+          "text": "A si mo P’OJO ola yo"
+        },
+        {
+          "dynamic": null,
+          "text": "Dan ju ’mole osan lo,"
+        },
+        {
+          "dynamic": "f",
+          "text": "B’imole de, okunkun parada!"
+        },
+        {
+          "dynamic": null,
+          "text": "Beni yo wa titi lae"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ki ’mole orun dari wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka f’ayo rin l’ona na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki erin wa je ti ore-ofe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun awon alailera;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ao wa fun Jesu nikanso"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo Re l’agbara wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tit’ao fi pade leyin aye yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ao ri ewa oju Re"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "Aleluya! Aleluya!"
+      },
+      {
+        "dynamic": null,
+        "text": "O si ti dariji wa,"
+      },
+      {
+        "dynamic": null,
+        "text": "Aleluya! Aleluya!"
+      },
+      {
+        "dynamic": null,
+        "text": "Alafia ngbe n’nu wa,"
+      },
+      {
+        "dynamic": null,
+        "text": "A layo n’nu Olugbala,"
+      },
+      {
+        "dynamic": null,
+        "text": "A si nyo ninu ’fe Re,"
+      },
+      {
+        "dynamic": null,
+        "text": "Aleluya! Aleluya!"
+      },
+      {
+        "dynamic": null,
+        "text": "S’Oluwa Olubukun."
+      }
+    ]
+  }
+}

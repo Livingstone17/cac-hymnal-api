@@ -1,0 +1,324 @@
+{
+  "id": 357,
+  "type": "regular",
+  "english": {
+    "id": 357,
+    "language": "english",
+    "type": "regular",
+    "category": "THE ASCENSION",
+    "meter": "7.6.7.6.D.",
+    "title": "O Christ, Thou hast ascended",
+    "scripture": "Ps. 68:18",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Christ, Thou hast ascended"
+          },
+          {
+            "dynamic": null,
+            "text": "Triumphantly on high,"
+          },
+          {
+            "dynamic": null,
+            "text": "By cherub guards attended"
+          },
+          {
+            "dynamic": null,
+            "text": "And armies of the sky;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Let earth tell forth the story,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our very flesh and bone,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emmanuel, in glory,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ascends His Father’s throne."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Heav’ns gates unfold above Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "But canst Thou, Lord, forget"
+          },
+          {
+            "dynamic": null,
+            "text": "The little band who love Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "And gaze from Olivet?"
+          },
+          {
+            "dynamic": null,
+            "text": "Nay, on Thy breast engraven"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou bearest every name,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our Priest in earth and heaven"
+          },
+          {
+            "dynamic": null,
+            "text": "Eternally the same."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There, there Thou standest pleading"
+          },
+          {
+            "dynamic": null,
+            "text": "The virtue of Thy blood,"
+          },
+          {
+            "dynamic": null,
+            "text": "For sinners interceding,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our Advocate with God;"
+          },
+          {
+            "dynamic": null,
+            "text": "And every changeful fashion"
+          },
+          {
+            "dynamic": null,
+            "text": "Of our brief joys and cares"
+          },
+          {
+            "dynamic": null,
+            "text": "Finds thought in Thy compassion"
+          },
+          {
+            "dynamic": null,
+            "text": "And echo in Thy prayers."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh, for the priceless merit"
+          },
+          {
+            "dynamic": null,
+            "text": "Of Thy redeeming cross,"
+          },
+          {
+            "dynamic": null,
+            "text": "Vouchsafe Thy sev’n fold Spirit"
+          },
+          {
+            "dynamic": null,
+            "text": "And turn to gain our loss;"
+          },
+          {
+            "dynamic": null,
+            "text": "Till we by strong endeavour"
+          },
+          {
+            "dynamic": null,
+            "text": "In heart and mind ascend"
+          },
+          {
+            "dynamic": null,
+            "text": "And dwell with Thee for ever"
+          },
+          {
+            "dynamic": null,
+            "text": "In glories without end."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 357,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGOKE RE ORUN",
+    "meter": "7.6.7.6.D.",
+    "title": "IWO ti goke si ibi giga.",
+    "scripture": "OD. 68:18.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Kristi, l’ehin isegun"
+          },
+          {
+            "dynamic": null,
+            "text": "IWO ti goke lo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Kerub’ at’ogun orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa sin O goke lo;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "K’aye so ’tan na jade,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Imanueli wa,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ti s’ara iy’ara wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gori ite Baba."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’Lekun orun si sile,"
+          },
+          {
+            "dynamic": null,
+            "text": "IWO ha le gbagbe"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon to fe 0, Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti iwo lat’Olifi?"
+          },
+          {
+            "dynamic": null,
+            "text": "L’okan aya Re la ko"
+          },
+          {
+            "dynamic": null,
+            "text": "Oruko gbogbo si;"
+          },
+          {
+            "dynamic": null,
+            "text": "Alufa l’aye, l’orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan nal’ailopin."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Nibe lo duro, to nso di"
+          },
+          {
+            "dynamic": null,
+            "text": "Agbara eje Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "O mbebe fun elese,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo alagbawi wa,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Gbogbo ayida aye"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ayo, t’aniyan wa"
+          },
+          {
+            "dynamic": "cr",
+            "text": "N’iwo nse iyonu si,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’iwo si mbebe fun."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Nitori itoye nla"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti agbelebu Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’O fi Emi Mimo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "So ofo wa d’ere,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa igbiyanju wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan wa o goke;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati ba O gbe titi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Li,ayo ailopin."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

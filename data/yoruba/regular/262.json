@@ -1,0 +1,123 @@
+{
+  "id": 262,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORE-OFE ATI IGBALA",
+  "meter": "D.L.M.",
+  "title": "Ki ise nipa ise ti awa se ninu ododo, sugbon gegebi anu Re li o gba wa la.",
+  "scripture": "Titu 3:5",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ajigbese opo anu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o korin iyin anu Re,"
+        },
+        {
+          "dynamic": "f",
+          "text": "ASO ododo Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni mo gbe wO; eru ko si;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ofin ko le da mi l’ebi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore-Ofe so mi d’ominira,"
+        },
+        {
+          "dynamic": null,
+          "text": "Igboran Olugbala mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ eje Re, bo ese mi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ise rere t’oti bere,"
+        },
+        {
+          "dynamic": null,
+          "text": "Apa Re y’o se l’asepe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo ileri rere Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Beni, Amin! ni titi lae;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Tani le ya wa ninu Krist’?"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun ti mbo, t’isisiyi?"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko si l’aye, ko si l’orun"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o le mu ipinu Re ye"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Oruko mi mbe LOWO Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Nko r’eni ti o le pare,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ami or’ ofe lara mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo wa li okan aya Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Uno foriti titi d’opin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo d’ohun ini Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo orun mbe l’okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pel’ awon t’a ti se Togo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

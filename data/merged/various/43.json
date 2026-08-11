@@ -1,0 +1,318 @@
+{
+  "id": 43,
+  "type": "various",
+  "english": {
+    "id": 43,
+    "language": "english",
+    "type": "various",
+    "category": "VARIOUS",
+    "meter": null,
+    "title": "My heart and voice I raise",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My heart and voice I raise,"
+          },
+          {
+            "dynamic": null,
+            "text": "To spread Messiah's praise:"
+          },
+          {
+            "dynamic": null,
+            "text": "Messiah's praise let all repeat;"
+          },
+          {
+            "dynamic": null,
+            "text": "The universal Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "By whose almighty word"
+          },
+          {
+            "dynamic": null,
+            "text": "Creation rose in form complete"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A servant's form he wore"
+          },
+          {
+            "dynamic": null,
+            "text": "And in His body bore"
+          },
+          {
+            "dynamic": null,
+            "text": "Our dreadful curse on calvary:"
+          },
+          {
+            "dynamic": null,
+            "text": "He threw their empire"
+          },
+          {
+            "dynamic": null,
+            "text": "And pour'd His sacred blood"
+          },
+          {
+            "dynamic": null,
+            "text": "To set the guilty captives free."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "But soon the victor rose,"
+          },
+          {
+            "dynamic": null,
+            "text": "Triumphant o'er His foes,"
+          },
+          {
+            "dynamic": null,
+            "text": "And led the vanquish'd host in chains"
+          },
+          {
+            "dynamic": null,
+            "text": "He threw their empire down,"
+          },
+          {
+            "dynamic": null,
+            "text": "His foes compell'd to own,"
+          },
+          {
+            "dynamic": null,
+            "text": "O'er all the great Messiah reigns."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "With mercy's mildest grace,"
+          },
+          {
+            "dynamic": null,
+            "text": "He governs all our race,"
+          },
+          {
+            "dynamic": null,
+            "text": "In wisdom, righteousness, and love."
+          },
+          {
+            "dynamic": null,
+            "text": "Who to Messiah fly"
+          },
+          {
+            "dynamic": null,
+            "text": "And all His great salvation prove."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hail, Salvation, Prince of Peace!"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy kingdom shall increase,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till all the world Thy glory see"
+          },
+          {
+            "dynamic": null,
+            "text": "And righteousness abound,"
+          },
+          {
+            "dynamic": null,
+            "text": "As the great deep profound,"
+          },
+          {
+            "dynamic": null,
+            "text": "And fill the earth with purity!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 43,
+    "language": "yoruba",
+    "type": "various",
+    "category": "ORIN ÌYÌN",
+    "meter": null,
+    "title": "Ọkàn àt'ohùn mi",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ọkàn àt'ohùn mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni ngó fi yin Jésù"
+          },
+          {
+            "dynamic": null,
+            "text": "Kí gbogb' aiyé yin Olúwa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ó njọba ní gbogbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Aiyé àti ọ̀run"
+          },
+          {
+            "dynamic": null,
+            "text": "Ẹnit' ó dá ohun gbogbo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ó wá bí ìránṣẹ́"
+          },
+          {
+            "dynamic": null,
+            "text": "Nínú àwò ẹ̀dá"
+          },
+          {
+            "dynamic": null,
+            "text": "Ó gba ègún wá s'orí Rẹ̀"
+          },
+          {
+            "dynamic": null,
+            "text": "Ó fi 'ra Rẹ̀ rúbọ"
+          },
+          {
+            "dynamic": null,
+            "text": "Ó ta 'jẹ̀ Rẹ̀ sílẹ̀"
+          },
+          {
+            "dynamic": null,
+            "text": "Láti sọ wá d'ómìnira."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Aṣẹ́gun ti jíǹde"
+          },
+          {
+            "dynamic": null,
+            "text": "Ó bórí ọ̀tá Rẹ̀"
+          },
+          {
+            "dynamic": null,
+            "text": "Ó sì dì wọ́n ní ìgbèkùn"
+          },
+          {
+            "dynamic": null,
+            "text": "Ó fọ́ ìjọba wọn"
+          },
+          {
+            "dynamic": null,
+            "text": "Ó mú wọ́n jẹ́wọ́ pé"
+          },
+          {
+            "dynamic": null,
+            "text": "Kristi l'Ọba gbogbo aiyé."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Nínú àánú Rẹ ńlá"
+          },
+          {
+            "dynamic": null,
+            "text": "L'ó fi njọba l'aiyé"
+          },
+          {
+            "dynamic": null,
+            "text": "Nínú ọgbọ́n àt'òdodo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ẹni tó Jésù wá"
+          },
+          {
+            "dynamic": null,
+            "text": "Y'ó tọ́ ìfẹ́ Rẹ̀ wò"
+          },
+          {
+            "dynamic": null,
+            "text": "Y'ó rí 'gbàlà ńlá gbà l'ọ́fẹ́."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ọba àlàáfíà"
+          },
+          {
+            "dynamic": null,
+            "text": "Kí ìjọba Rẹ dé"
+          },
+          {
+            "dynamic": null,
+            "text": "Kí gbogb' aiyé rí ògo Rẹ"
+          },
+          {
+            "dynamic": null,
+            "text": "Títí òdodo Rẹ"
+          },
+          {
+            "dynamic": null,
+            "text": "Àti ìwà mímọ́"
+          },
+          {
+            "dynamic": null,
+            "text": "Y'ó gbìlẹ̀ nínú aiyé yìí."
+          },
+          {
+            "dynamic": null,
+            "text": "Àmín."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

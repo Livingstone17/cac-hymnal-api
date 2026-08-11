@@ -1,0 +1,198 @@
+{
+  "id": 804,
+  "type": "regular",
+  "english": {
+    "id": 804,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": "10.4.10.4.10.4.",
+    "title": "O Lord, my God, do Thou Thy holy will",
+    "scripture": "Luk. 22:42",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Lord, my God, do Thou Thy holy will;"
+          },
+          {
+            "dynamic": null,
+            "text": "I will lie still"
+          },
+          {
+            "dynamic": null,
+            "text": "I will not stir, lest I forsake Thine arm,"
+          },
+          {
+            "dynamic": null,
+            "text": "And break the charm,"
+          },
+          {
+            "dynamic": null,
+            "text": "Which lulls me, clinging to my Father’s breast,"
+          },
+          {
+            "dynamic": null,
+            "text": "In perfect rest."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "To the sill wrestling of the lonely heart"
+          },
+          {
+            "dynamic": null,
+            "text": "Doth Christ impart"
+          },
+          {
+            "dynamic": null,
+            "text": "The virtue of His midnight agony,"
+          },
+          {
+            "dynamic": null,
+            "text": "When none was nigh,"
+          },
+          {
+            "dynamic": null,
+            "text": "Save God and one good angel, to The tempest’s rage."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "\"O Father, not My will, but Thine, be done,\""
+          },
+          {
+            "dynamic": null,
+            "text": "So spake the Son"
+          },
+          {
+            "dynamic": null,
+            "text": "Be this our charm, mellowing earth’s ruder noise"
+          },
+          {
+            "dynamic": null,
+            "text": "Of griefs and joys;"
+          },
+          {
+            "dynamic": null,
+            "text": "That we may cling for ever to Thy breast"
+          },
+          {
+            "dynamic": null,
+            "text": "In perfect rest."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 804,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "10.4.10.4.10.4.",
+    "title": "Sugbon ife ti emi ko, bikose Tire ni ki a fe.",
+    "scripture": "Lk. 22:42",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Oluwa, Olorun mi, se ’fe Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nki o mi ra,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Nko ni dide, ki nma ba sesi ta"
+          },
+          {
+            "dynamic": null,
+            "text": "Owo na nu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nmu mi ro mo aya"
+          },
+          {
+            "dynamic": null,
+            "text": "Baba mi Ni isimi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Okan ti nj’ ijakadi ni Kristi"
+          },
+          {
+            "dynamic": null,
+            "text": "Nfun l’agbara;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Iwaya ija Re oru ’gbati"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko s’enikan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ju Baba, at’angeli rere kan"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nt’U ninu."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "“Baba, ’fe mi ko, Tire ni k’ase"
+          },
+          {
+            "dynamic": null,
+            "text": "Be l’Omo wi,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "K’eyi j’asiri wa larin gbogbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Lala aye,"
+          },
+          {
+            "dynamic": "p",
+            "text": "K’a le ro mo aya"
+          },
+          {
+            "dynamic": null,
+            "text": "Re titi lae Ni isimi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

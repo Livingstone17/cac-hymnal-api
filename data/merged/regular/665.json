@@ -1,0 +1,193 @@
+{
+  "id": 665,
+  "type": "regular",
+  "english": {
+    "id": 665,
+    "language": "english",
+    "type": "regular",
+    "category": "TRUST & ASSURANCE",
+    "meter": null,
+    "title": "Lord, my trust I repose on Thee",
+    "scripture": "Ps. 31:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord, my trust I repose on Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, how great it is Thy love to me!"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, how the strength of my life shall be:"
+          },
+          {
+            "dynamic": null,
+            "text": "This I know! This, I know!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou dost lead with a sweet command,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou dost lead with a gentle hand:"
+          },
+          {
+            "dynamic": null,
+            "text": "On the rock of Thy truth I stand:"
+          },
+          {
+            "dynamic": null,
+            "text": "This I know! This I know!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I shall rise to a world of light,"
+          },
+          {
+            "dynamic": null,
+            "text": "I shall rest in a mansion bright;"
+          },
+          {
+            "dynamic": null,
+            "text": "Then my faith shall be lost in sight:"
+          },
+          {
+            "dynamic": null,
+            "text": "This I know, this I know."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Thine! Thine and only Thine,"
+        },
+        {
+          "dynamic": null,
+          "text": "Now and ever Thine!"
+        },
+        {
+          "dynamic": null,
+          "text": "Thou dost love me, Saviour mine!"
+        },
+        {
+          "dynamic": null,
+          "text": "This I know, this I know."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 665,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBEKELE",
+    "meter": "8.8.8.6.",
+    "title": "Sugbon emi gbekele le O Oluwa; Emi ni IWO ni Olorun mi.",
+    "scripture": "OD. 31:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu, mo gbeke mi le O;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife Re si mi ti po to;"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo l’agbara emi mi."
+          },
+          {
+            "dynamic": null,
+            "text": "Eyi da mi loju."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ife o fi npase Tire,"
+          },
+          {
+            "dynamic": null,
+            "text": "Owo jeje l’O fi nto ni;"
+          },
+          {
+            "dynamic": null,
+            "text": "Otito Re ni mo di mu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyi da mi loju."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Momo pe un o wo ’nu ogo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o ma gbe ’nu ile didan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Igbagbo lilo y’o dopin."
+          },
+          {
+            "dynamic": null,
+            "text": "Eyi da mi loju."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Tire nikan l’emi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Loni titi lae;"
+        },
+        {
+          "dynamic": null,
+          "text": "O feran mi Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyi da mi loju."
+        }
+      ]
+    }
+  }
+}

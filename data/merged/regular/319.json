@@ -1,0 +1,280 @@
+{
+  "id": 319,
+  "type": "regular",
+  "english": {
+    "id": 319,
+    "language": "english",
+    "type": "regular",
+    "category": "THE PASSION",
+    "meter": "L.M.",
+    "title": "Jesus, Thy blood and righteousness",
+    "scripture": "1 Cor. 1:30",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, Thy blood and righteousness"
+          },
+          {
+            "dynamic": null,
+            "text": "My beauty are, my glorious dress;"
+          },
+          {
+            "dynamic": null,
+            "text": "Midst flaming worlds, in these arrayed,"
+          },
+          {
+            "dynamic": null,
+            "text": "With joy shall I lift up my head."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Bold shall I stand in Thy great day;"
+          },
+          {
+            "dynamic": null,
+            "text": "For who aught to my charge shall lay?"
+          },
+          {
+            "dynamic": null,
+            "text": "Fully absolved through these I am,"
+          },
+          {
+            "dynamic": null,
+            "text": "From sin and fear, from guilt and shame."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The holy, meek, unspotted Lamb,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who from the Father’s bosom came,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who died for me, ev’n me, to atone,"
+          },
+          {
+            "dynamic": null,
+            "text": "Now for my Lord and God I own."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord, I believe Thy precious blood,"
+          },
+          {
+            "dynamic": null,
+            "text": "Which at the mercy-seat of God"
+          },
+          {
+            "dynamic": null,
+            "text": "For ever doth for sinners plead,"
+          },
+          {
+            "dynamic": null,
+            "text": "For me, ev’n for my soul, was shed."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord, I believe, were sinners more"
+          },
+          {
+            "dynamic": null,
+            "text": "Than sands upon the ocean shore,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou hast for all a ransom paid,"
+          },
+          {
+            "dynamic": null,
+            "text": "For all a full atonement made."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When from the dust of death I rise"
+          },
+          {
+            "dynamic": null,
+            "text": "To claim my mansion in the skies,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ev’n then this shall be all my plea,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus hath lived, hath died for me!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 319,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IYA JESU",
+    "meter": "L.M.",
+    "title": "Kristi Jesu, eniti Olorun fi fe Ogbon ati ododo, ati isodi mimo ati idandefun wa.",
+    "scripture": "IKor. 1:30.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu, eje ododo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Li ewa ati aso mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi mba WO won, b’aye ngbina"
+          },
+          {
+            "dynamic": "f",
+            "text": "Uno f ayo gb’ori mi soke."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Uno ni ’gboya l’ojo ’dajo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Tani ’ba ka si mi lorun?"
+          },
+          {
+            "dynamic": null,
+            "text": "A we mi mo patapata"
+          },
+          {
+            "dynamic": null,
+            "text": "Kuro l’ese, l’eru, l’ebi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Alailegan Od’agutan"
+          },
+          {
+            "dynamic": null,
+            "text": "T’O t’okan-aya Baba wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’O ku lati setu fun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni mo yan ni Olorun mi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Oluwa, emi gbagbo pe"
+          },
+          {
+            "dynamic": null,
+            "text": "Eje Re nib’ite-anu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nsipe lae fun elese"
+          },
+          {
+            "dynamic": "p",
+            "text": "L’a ta sile fun emi mi."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oluwa, mo si gbagbo pe"
+          },
+          {
+            "dynamic": null,
+            "text": "B’elese Po bi iyanrin,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo ti ra gbogbo wpo pada,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "’Wo ti setu fun gbogbo won."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’Gba mba jinde ninu oku"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati gba ’bugbe mi lorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyi ni yo je ebe mi,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Jesu w’aye, O ku fun mi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": 598,
+  "language": "english",
+  "type": "regular",
+  "category": "GUIDANCE",
+  "meter": "8.7.8.7.D. & Ref.",
+  "title": "Thou my everlasting Portion",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Thou my everlasting Portion"
+        },
+        {
+          "dynamic": null,
+          "text": "More than friend or life to me"
+        },
+        {
+          "dynamic": null,
+          "text": "All along my pilgrim journey"
+        },
+        {
+          "dynamic": null,
+          "text": "Saviour, let me walk with Thee."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Not for ease or worldly pleasure"
+        },
+        {
+          "dynamic": null,
+          "text": "Nor for fame my prayer shall be"
+        },
+        {
+          "dynamic": null,
+          "text": "Gladly will I toil and suffer"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Only let me walk with Thee."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Lead me through the vale of shadows"
+        },
+        {
+          "dynamic": null,
+          "text": "Bear me o’er life’s fitful sea"
+        },
+        {
+          "dynamic": null,
+          "text": "Then the gate of life eternal"
+        },
+        {
+          "dynamic": "mp",
+          "text": "May I enter, Lord with Thee."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Close to Thee, close to Thee,"
+      },
+      {
+        "dynamic": null,
+        "text": "All along my pilgrim journey"
+      },
+      {
+        "dynamic": null,
+        "text": "Saviour, let me walk with Thee."
+      }
+    ]
+  }
+}

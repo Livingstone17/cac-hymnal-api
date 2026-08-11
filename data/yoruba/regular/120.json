@@ -1,0 +1,176 @@
+{
+  "id": 120,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "8.7.8.8.7.7.7.7.7.",
+  "title": "Ati emi, ati iyawo wipe, Ma bo",
+  "scripture": "Ifi. 22:17.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Iwo mbo wa, Oluwa mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "IWO mbo wa, Qba mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu itansan ewa Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu titayo ogo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ye k’a yo, k’a korin;"
+        },
+        {
+          "dynamic": "pcr",
+          "text": "O mbo ni ila orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon akede npo si,"
+        },
+        {
+          "dynamic": "pcr",
+          "text": "O mbo: Alufa ogo;"
+        },
+        {
+          "dynamic": null,
+          "text": "A ko ha ngbo ago Re?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "IWO mbo wa, IWO mbo wa"
+        },
+        {
+          "dynamic": null,
+          "text": "A o pade Re l’ona"
+        },
+        {
+          "dynamic": "cr",
+          "text": "A o ri O, a o mo O,"
+        },
+        {
+          "dynamic": null,
+          "text": "A o yin O: gbogbo okan"
+        },
+        {
+          "dynamic": null,
+          "text": "L’a o sipaya fun O;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Orin ki leyi o je"
+        },
+        {
+          "dynamic": null,
+          "text": "Orin t’o dun rekoja;"
+        },
+        {
+          "dynamic": null,
+          "text": "A o tu ’fe wa jade"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ese Re. Ologo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "IWO mbo wa, ni tabil’ Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’awa njeri si eyi;"
+        },
+        {
+          "dynamic": "p",
+          "text": "T’a mo p’O npade okan wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni idapo mimo julo"
+        },
+        {
+          "dynamic": null,
+          "text": "Eri ibukun ti mbo"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ko f’iku Re nikan han,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ife titobi Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon bibo Re pelu"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a nfe, t’a si nduro de."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Y’o dun lati ri O njoba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa mi, Olufe;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ki gbogbo ahon jewo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iyin, Ola, ati ogo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won jumo fi fun O;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "’WO Oga mi, Ore mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o segun k’o si gunwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi de opin aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ogo at’ola."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

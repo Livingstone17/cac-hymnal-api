@@ -1,0 +1,123 @@
+{
+  "id": 46,
+  "language": "english",
+  "type": "regular",
+  "category": "THE LORD'S DAY & WORSHIP",
+  "meter": "6.6.6.6.D.",
+  "title": "Jesus we love to meet",
+  "scripture": "Exd. 16:25",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesus we love to meet"
+        },
+        {
+          "dynamic": null,
+          "text": "On this Thy holy day"
+        },
+        {
+          "dynamic": "mf",
+          "text": "We gather round Thy throne"
+        },
+        {
+          "dynamic": null,
+          "text": "On this Thy holy day,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Thou art our heav’nly Friend"
+        },
+        {
+          "dynamic": null,
+          "text": "Our pray’rs ascend to Thee"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Look on our spirits, Lord"
+        },
+        {
+          "dynamic": null,
+          "text": "On this Thy holy day."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Let us shake off dull sloth"
+        },
+        {
+          "dynamic": null,
+          "text": "On this Thy holy day"
+        },
+        {
+          "dynamic": null,
+          "text": "We kneel in reverence, Lord"
+        },
+        {
+          "dynamic": null,
+          "text": "On this Thy holy day"
+        },
+        {
+          "dynamic": null,
+          "text": "Our sins may Thou forgive"
+        },
+        {
+          "dynamic": null,
+          "text": "And may Thou teach us, Lord"
+        },
+        {
+          "dynamic": null,
+          "text": "To worship as we ought"
+        },
+        {
+          "dynamic": null,
+          "text": "On this Thy holy day."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "We listen to Thy word"
+        },
+        {
+          "dynamic": null,
+          "text": "On this Thy holy day"
+        },
+        {
+          "dynamic": null,
+          "text": "Bless all the word we hear"
+        },
+        {
+          "dynamic": null,
+          "text": "On this Thy holy day"
+        },
+        {
+          "dynamic": null,
+          "text": "As we part, be with us"
+        },
+        {
+          "dynamic": null,
+          "text": "Thy salvation impart"
+        },
+        {
+          "dynamic": null,
+          "text": "To every heart, dear Lord"
+        },
+        {
+          "dynamic": null,
+          "text": "On this Thy holy day."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

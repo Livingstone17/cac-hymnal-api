@@ -1,0 +1,138 @@
+{
+  "id": 709,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "S.M.",
+  "title": "Fi ibukun fun Oluwa, iwo okan mi, ma si se gbagbe gbogbo ore Re",
+  "scripture": "OD. 103:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "F’ibukun f’Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Yin ore-ofe Re."
+        },
+        {
+          "dynamic": "f",
+          "text": "Gbogb’ ohun ti mbe ninu mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Yin oko Re mimo"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "F’ibukun f’Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun opo anu Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mase gbagbe lati dupe"
+        },
+        {
+          "dynamic": null,
+          "text": "Inu’re Re si O."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Loto, O mba ni wi"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ise nigba gbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "O nse suru, O si nlora"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati binu si wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "O f’ese re ji O"
+        },
+        {
+          "dynamic": null,
+          "text": "O lora emi re,"
+        },
+        {
+          "dynamic": null,
+          "text": "O wo gbogbo arun re san,"
+        },
+        {
+          "dynamic": null,
+          "text": "O gba o lowo ’ku."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "O d’aso’ fe bo o,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro Re gbe o ro,"
+        },
+        {
+          "dynamic": null,
+          "text": "O SO agbara re d’otun"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi ti eye idi,"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Yin Oruko Re nla,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’O wo o san,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’iseun ’fe Re de o l’ade,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ibukun f’Oluwa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

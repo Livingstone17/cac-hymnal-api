@@ -1,0 +1,229 @@
+{
+  "id": 994,
+  "type": "regular",
+  "english": {
+    "id": 994,
+    "language": "english",
+    "type": "regular",
+    "category": "HEAVEN",
+    "meter": "C.M. & Ref.",
+    "title": "There is a land of pure delight",
+    "scripture": "Isa. 33:17",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There is a land of pure delight;"
+          },
+          {
+            "dynamic": null,
+            "text": "Where saints immortal reign,"
+          },
+          {
+            "dynamic": null,
+            "text": "Infinite day excludes the night,"
+          },
+          {
+            "dynamic": null,
+            "text": "And pleasures banish pain."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There everlasting spring abides,"
+          },
+          {
+            "dynamic": null,
+            "text": "And never withering flowers;"
+          },
+          {
+            "dynamic": null,
+            "text": "Death, like a narrow sea, divides;"
+          },
+          {
+            "dynamic": null,
+            "text": "This heavenly land fron ours."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O could we make our doubts remove;"
+          },
+          {
+            "dynamic": null,
+            "text": "Those gloomy thoughts that rise,"
+          },
+          {
+            "dynamic": null,
+            "text": "And see the Canaan that we love,"
+          },
+          {
+            "dynamic": null,
+            "text": "With unbeclouded eyes."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Could we but climb where Moses stood;"
+          },
+          {
+            "dynamic": null,
+            "text": "And view the landscape o’er,"
+          },
+          {
+            "dynamic": null,
+            "text": "Not Jordan’s stream, nor death’s cold flood,"
+          },
+          {
+            "dynamic": null,
+            "text": "Should fright us from the shore."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "We’re feeding on the living Bread,"
+        },
+        {
+          "dynamic": null,
+          "text": "We’re drinking at the fountain head;"
+        },
+        {
+          "dynamic": null,
+          "text": "And whoso drinketh, Jesus said,"
+        },
+        {
+          "dynamic": null,
+          "text": "Shall never, never thirst again."
+        },
+        {
+          "dynamic": null,
+          "text": "What! never thirst again? No, never thirst again!"
+        },
+        {
+          "dynamic": null,
+          "text": "What! never thirst again? No, never thirst again!"
+        },
+        {
+          "dynamic": null,
+          "text": "And whoso drinketh, Jesus said,"
+        },
+        {
+          "dynamic": null,
+          "text": "Shall never, never thirst again."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 994,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IYIN ATI OPE",
+    "meter": null,
+    "title": "Ounje mi ni temi emi si ni tire",
+    "scripture": "O Sol. 2:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "O damiloju, mo ni Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "Itowo adun orun l'eyi je"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo di ajogun igbala nla"
+          },
+          {
+            "dynamic": null,
+            "text": "Eje re we mi, a tun mi bi,"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Un o teriba fun tayotayo"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo le ri iran ogo bibo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Angeli nmu ihin didun wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ife at’anu Re si mi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Un o teriba fun, un o simi le"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo di ti Jesu mo d' eni 'bukun ."
+          },
+          {
+            "dynamic": null,
+            "text": "Un o ma sora, un o si gbadura"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ore Re ma fi mi sile."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Un o so itan na, un o korin na"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o yin Olugbala mi titi"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o SO itan na, un o korin na"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o yin Olugbala mi titi."
+        }
+      ]
+    }
+  }
+}

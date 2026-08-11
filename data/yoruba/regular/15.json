@@ -1,0 +1,128 @@
+{
+  "id": 15,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN OWURO",
+  "meter": "6.6.11.D",
+  "title": "A ti tan ife Olorun ka okan wa lati odo Emi Mimo wa ti a fi fun wa.",
+  "scripture": "Rom. 5:5",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ife orun Sokale,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tan ka okan mi yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki o si f’ore-ofe Re gbogbo Be wo;"
+        },
+        {
+          "dynamic": "F",
+          "text": "Olutunu Orun,"
+        },
+        {
+          "dynamic": "Mf",
+          "text": "Farahan n’n’Okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si mu ki ina mimo Re mu soji"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Je ko ma jo gere,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ‘fekufe d’eru"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ise iyangbo ni waju afefe;"
+        },
+        {
+          "dynamic": "F",
+          "text": "Ki ‘mole ologo"
+        },
+        {
+          "dynamic": "Mf",
+          "text": "Tire tan yi mi ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ona mi ati aye mi gbogbo"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Fi ife mimo se"
+        },
+        {
+          "dynamic": null,
+          "text": "Ewu agbada mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati iwa ‘rele, awotele mi;"
+        },
+        {
+          "dynamic": "F",
+          "text": "Fokan mimo toto"
+        },
+        {
+          "dynamic": "Mf",
+          "text": "Ti irele okan"
+        },
+        {
+          "dynamic": "Mp",
+          "text": "Tinsokun fun ese mi gbogbo Kun mi"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "‘Gbana okan mi yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o di alagbara"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati se ‘fe Re ju b’a ti lero lo;"
+        },
+        {
+          "dynamic": "F",
+          "text": "Ko s’eda na t’o mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Tor’ofe okan wa"
+        },
+        {
+          "dynamic": "Mf",
+          "text": "Titi y’o fi di ite Emi mimo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

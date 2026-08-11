@@ -1,0 +1,117 @@
+{
+  "id": 31,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ALE",
+  "meter": "8.8.8.4",
+  "title": "Oorun ki yio pa o nigba Osan, tabi osupa nigba oru.",
+  "scripture": "OD 121:6",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oro didan ti rekoja;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wawa l’akoko na fo lo,"
+        },
+        {
+          "dynamic": "Di",
+          "text": "Bi osan si ti nkoja lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nile nsu bo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Kukuru, l’ojo aye wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Were l’osan re nde opin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Krist’ Wo ti se Ona iye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sin wa de ‘le."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Jo fi ore-ofe Re nla"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbe okan wa b’ilu t’erun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’a ma wo ‘le didan ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mbe l’oke."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Nibi ‘mole, iye ayo"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ alafia gbe njoba,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’awon  angel’ ko dekun ‘ko"
+        },
+        {
+          "dynamic": null,
+          "text": "Orin iyin."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "T’awon mimo wa ‘so ala,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti okunkun ale ki su,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ‘Wo ‘Mole ayeraye"
+        },
+        {
+          "dynamic": null,
+          "text": "Je Oluwa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

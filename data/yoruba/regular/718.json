@@ -1,0 +1,112 @@
+{
+  "id": 718,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "8.8.8.9.D.",
+  "title": "Gbe agbelebu re ki o si ma to mi lehin.",
+  "scripture": "Mat. 16:24",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Mo gbo Olugbala mi npe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo gbo Olugbala mi npe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo gbo Olugbala mi npe,"
+        },
+        {
+          "dynamic": null,
+          "text": "“Gb’agbelebu re si te le mi”"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Ona t’O la l’emi o rin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ona t’O la l’emi o rin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ona t’O la l’emi o rin"
+        },
+        {
+          "dynamic": null,
+          "text": "Em’o tele, tele titi lae."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Em’o ba koja ogba ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Em’o ba koja ogba ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Em’o ba koja ogba ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Em’o tele, tele titi lae."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Em’o ba koja idajo"
+        },
+        {
+          "dynamic": null,
+          "text": "Em’o ba koja idajo"
+        },
+        {
+          "dynamic": null,
+          "text": "Em’o ba koja idajo"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi o tele; tele titi lae."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Y’o fun mi l’ore at’ogo"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o fun mi l’ore at’ogo"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o fun mi l’ore at’ogo"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o je t’emi t’emi titi lae."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

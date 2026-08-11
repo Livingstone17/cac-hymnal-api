@@ -1,0 +1,322 @@
+{
+  "id": 530,
+  "type": "regular",
+  "english": {
+    "id": 530,
+    "language": "english",
+    "type": "regular",
+    "category": "CHRISTIAN LIFE",
+    "meter": "C.M.",
+    "title": "There is a path that leads to God",
+    "scripture": "Matthew 7:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There is a path that leads to God,"
+          },
+          {
+            "dynamic": null,
+            "text": "All others go astray;"
+          },
+          {
+            "dynamic": null,
+            "text": "Narrow but pleasant is the road,"
+          },
+          {
+            "dynamic": null,
+            "text": "And Christians love the way."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "It leads straight through this world of sin,"
+          },
+          {
+            "dynamic": null,
+            "text": "And dangers must be pass’d;"
+          },
+          {
+            "dynamic": null,
+            "text": "But those who boldly walk therein"
+          },
+          {
+            "dynamic": null,
+            "text": "Will get to heav’n at last."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "How shall an infant pilgrim dare"
+          },
+          {
+            "dynamic": null,
+            "text": "This dangerous path to tread?"
+          },
+          {
+            "dynamic": null,
+            "text": "For on the way's many a snare"
+          },
+          {
+            "dynamic": null,
+            "text": "For youthful travellers spread."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "While the broad road, where thousands go,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lies near and opens fair,"
+          },
+          {
+            "dynamic": null,
+            "text": "And many turn aside, I know,"
+          },
+          {
+            "dynamic": null,
+            "text": "To walk with sinners there."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "But lest my feeble steps should slide,"
+          },
+          {
+            "dynamic": null,
+            "text": "Or wander from Thy way,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lord, condescend to be my guide,"
+          },
+          {
+            "dynamic": null,
+            "text": "And I shall never stray."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Then I may go without alarm"
+          },
+          {
+            "dynamic": null,
+            "text": "And trust His word of old"
+          },
+          {
+            "dynamic": null,
+            "text": "The lambs, He’ll gather with His arm,"
+          },
+          {
+            "dynamic": null,
+            "text": "And lead them to the fold.\""
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thus I may safely venture through"
+          },
+          {
+            "dynamic": null,
+            "text": "Beneath my Shepherd’s care;"
+          },
+          {
+            "dynamic": null,
+            "text": "And keep the gate of heav’n in view,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till I shall enter there."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 530,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN FUN AWON OMODE",
+    "meter": "C.M.",
+    "title": "Nitori ibi hiha li enu ona na ati toro loju ona na ti o lo si ibi iye",
+    "scripture": "Mat. 7:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ona kan lo ntoka s’orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Isina ni ’yoku"
+          },
+          {
+            "dynamic": null,
+            "text": "Hiha si l’oju ona na,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon Kristian lo fe."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lat’ aye o lo tarata"
+          },
+          {
+            "dynamic": null,
+            "text": "O si la ewu lo;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Awon ti nfi ’gboya rin in,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o d’orun nikehin."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Awon ewe yo ha ti se"
+          },
+          {
+            "dynamic": null,
+            "text": "Le la ewu yi ja;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Tori idekun po l'ona"
+          },
+          {
+            "dynamic": null,
+            "text": "F’awon odomode."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Gbigboro l’ona t’opo nrin"
+          },
+          {
+            "dynamic": null,
+            "text": "O si teju pelu"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo si mo pe lati d’ese"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni won se nrin nibe."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Sugbon kese mi ma ba ye"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nma si sako lo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa jo s’oluto mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi ki o sina."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Nje mo le lo laisi ’ foya"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ngbekel’ oro Re"
+          },
+          {
+            "dynamic": "p",
+            "text": "Apa Re y’o s’agutan Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’O si ko won dele."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Beni uno la ewu yi ja"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa itoju Re;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Un o tejumo ’bode orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi uno fi wole."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

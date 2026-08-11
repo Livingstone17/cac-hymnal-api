@@ -1,0 +1,75 @@
+{
+  "id": 35,
+  "language": "english",
+  "type": "regular",
+  "category": "EVENING HYMNS",
+  "meter": null,
+  "title": "We lift up our eyes to Thee",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "We lift up our eyes to Thee,"
+        },
+        {
+          "dynamic": null,
+          "text": "And our hands and all or hearts,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lord accept the pray’r we make,"
+        },
+        {
+          "dynamic": null,
+          "text": "Though unworthy, weak and faint"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Lord grant that we may know Thee"
+        },
+        {
+          "dynamic": null,
+          "text": "Mau we all know Thy great name"
+        },
+        {
+          "dynamic": null,
+          "text": "Help us here to do Thy will,"
+        },
+        {
+          "dynamic": null,
+          "text": "As is done up there in heav’n"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "When we sleep, at dead of night,"
+        },
+        {
+          "dynamic": null,
+          "text": "Guard us, keep and stand by us,"
+        },
+        {
+          "dynamic": null,
+          "text": "When breaks forth morning light,"
+        },
+        {
+          "dynamic": null,
+          "text": "Let us wake, and praise Thy name."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

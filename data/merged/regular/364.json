@@ -1,0 +1,154 @@
+{
+  "id": 364,
+  "type": "regular",
+  "english": {
+    "id": 364,
+    "language": "english",
+    "type": "regular",
+    "category": "THE HOLY SPIRIT",
+    "meter": "11.11.11.11.",
+    "title": "The spirit O sinner in mercy doth move",
+    "scripture": "I Thess. 5:19",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The spirit O sinner in mercy doth move"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy heart so long hardened of sin to reprove"
+          },
+          {
+            "dynamic": null,
+            "text": "Resist not the spirit nor longer delay"
+          },
+          {
+            "dynamic": null,
+            "text": "God’s gracious entreaties may end with today."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O child of the Kingdom, from sin’s service cease"
+          },
+          {
+            "dynamic": null,
+            "text": "Be filled with the spirit, with comfort and peace"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, grieve not the spirit, thy Teacher is He,"
+          },
+          {
+            "dynamic": null,
+            "text": "That Jesus thy Saviour may glorified be."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Defiled is the temple, its beauty laid low"
+          },
+          {
+            "dynamic": null,
+            "text": "On God's holy altar the embers faint glow"
+          },
+          {
+            "dynamic": null,
+            "text": "By love yet rekindled, a flame may be fann'd"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, quench not the spirit, the Lord is at hand."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 364,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "EMI MIMO",
+    "meter": "11.11.11.11.",
+    "title": "E mase pa ina Emi.",
+    "scripture": "I Tes. 5:19.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "IWO elese, Emi nfi anu pe"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan re to ti yigbi ninu ese;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mase ba Emi ja, ma pe titi mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ebe Olorun re le pari loni."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Omo Ijoba, ma s’eru ese mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gb’ebun Emi Mimo ati itunu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma bi Emi ninu, Oluko re ni;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ka ba le se Olugbala re l’ogo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Tempili d’ibaje, ewa re d’ile,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ina pepe Olorun fere ku tan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi a fi ife da, o si le tun ran,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mase pa ’na Emi, Oluwa mbo wa."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

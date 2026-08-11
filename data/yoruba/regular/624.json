@@ -1,0 +1,96 @@
+{
+  "id": 624,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IYIN FUN IWOSAN",
+  "meter": "C.M.",
+  "title": "Eniti o si tan gbogbo arun re.",
+  "scripture": "OD. 103:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Eni t’O la ’ju afoju,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti O mu ope gbon,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ eni t’O da imole,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun eni okunkun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Eni t’O le fi agbara"
+        },
+        {
+          "dynamic": null,
+          "text": "F’awon olokunrun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti O si fi emi iye"
+        },
+        {
+          "dynamic": "p",
+          "text": "Fun awon t’o ti ku."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Eni fi ’dasile f’okan,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O gb’ eni subu nde,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O si pa ibinuje da"
+        },
+        {
+          "dynamic": null,
+          "text": "S’ orin pelu iyin."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "WO Onisegun okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si O l’awa nkorin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi aye o fi d’opin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tire l’ope O se."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

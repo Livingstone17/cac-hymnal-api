@@ -1,0 +1,260 @@
+{
+  "id": 926,
+  "type": "regular",
+  "english": {
+    "id": 926,
+    "language": "english",
+    "type": "regular",
+    "category": "TRAVEL & GUIDANCE",
+    "meter": "8.8.8.8.8.8.",
+    "title": "Eternal Father, strong to save",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Eternal Father, strong to save,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whose arm doth bind the restless wave,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who bidd’st the mighty ocean deep"
+          },
+          {
+            "dynamic": null,
+            "text": "Its own appointed limits keep:"
+          },
+          {
+            "dynamic": null,
+            "text": "O hear us when we cry to Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "For those in peril on the sea!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O saviour, whose almighty word"
+          },
+          {
+            "dynamic": null,
+            "text": "The winds and waves submissive heard,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who walked’st on the foaming deep,"
+          },
+          {
+            "dynamic": null,
+            "text": "And calm amid its rage didst sleep:"
+          },
+          {
+            "dynamic": null,
+            "text": "O hear us when we cry to Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "For those in peril on the sea!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Sacred Spirit, who didst brood"
+          },
+          {
+            "dynamic": null,
+            "text": "Upon the chaos dark and rude,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who bad’st its angry tumult cease."
+          },
+          {
+            "dynamic": null,
+            "text": "And gravest light, and life, and peace"
+          },
+          {
+            "dynamic": null,
+            "text": "O hear us when we cry to Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "For those in peril on the sea!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Trinity of love and pow’r,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our brethren shield in danger’s hour;"
+          },
+          {
+            "dynamic": null,
+            "text": "From rock and tempest, fire and foe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Protect them wheresoe’er they go;"
+          },
+          {
+            "dynamic": null,
+            "text": "And ever let there rise to Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Glad hymns of praise from land and sea."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 926,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA FUN ARINRIN-AJO ATI IPINYA",
+    "meter": "8.8.8.D.",
+    "title": "Awon ti o nsise ninu omi nla won ri ife Oluwa, ati ise iyanu Re ninu ibu.",
+    "scripture": "OD. 107:23-24.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Baba wa Olodumare,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo t’O kawo igbi omi,"
+          },
+          {
+            "dynamic": null,
+            "text": "’WO t’O ti f’ipo okun fun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ko le re ibe koja;"
+          },
+          {
+            "dynamic": "p,cr",
+            "text": "Gbo tiwa, ’gbat’a nkepe O"
+          },
+          {
+            "dynamic": "di",
+            "text": "F’awon t’o wa l’oju omi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olugbala ’Wo t’oro Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu igbi omi pa roro,"
+          },
+          {
+            "dynamic": null,
+            "text": "IWO t’O rin l’ori omi,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’O sun b’enipe ko si nkan"
+          },
+          {
+            "dynamic": "p,cr",
+            "text": "Gbo ti wa, ’gbat’ a nkepe O"
+          },
+          {
+            "dynamic": "di",
+            "text": "F’awon t’o wa l’oju omi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’WO Emi Mimo, t’o rado"
+          },
+          {
+            "dynamic": null,
+            "text": "B’omi aye ni ’jo kini;"
+          },
+          {
+            "dynamic": null,
+            "text": "T’O mu ’binu re pa roro"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa ’mole at’iye"
+          },
+          {
+            "dynamic": "p,cr",
+            "text": "Gbo tiwa, ’gbat’a nkepe O"
+          },
+          {
+            "dynamic": "di",
+            "text": "F’awon t’o wa l’oju omi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Metalokan, alagbara;"
+          },
+          {
+            "dynamic": null,
+            "text": "Dabobo won ninu ewu,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’OWO apata at’iji,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’OWO ina ati ota;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Si je k’a maa korin ’ yin Re"
+          },
+          {
+            "dynamic": "di",
+            "text": "L’or’ ile ati lor’ omi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

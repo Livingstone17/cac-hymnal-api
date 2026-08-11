@@ -1,0 +1,276 @@
+{
+  "id": 843,
+  "type": "regular",
+  "english": {
+    "id": 843,
+    "language": "english",
+    "type": "regular",
+    "category": "JOY AND ASSURANCE",
+    "meter": "9.7.9.7. &Ref",
+    "title": "There's within my heart a melody",
+    "scripture": "Matt. 28:20",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There's within my heart a melody"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus whispers sweet and low"
+          },
+          {
+            "dynamic": null,
+            "text": "“Fear not, I am with thee, peace be still\""
+          },
+          {
+            "dynamic": null,
+            "text": "In all of life’s ebb and flow."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All my life was wrecked by sin and strife"
+          },
+          {
+            "dynamic": null,
+            "text": "Discord filled my heart with pain"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus Swept across the broken strings"
+          },
+          {
+            "dynamic": null,
+            "text": "Stirred the slumb'ring chords again."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Feasting on the riches of His grace"
+          },
+          {
+            "dynamic": null,
+            "text": "Resting ‘neath His shelt‘ring wing"
+          },
+          {
+            "dynamic": null,
+            "text": "Always locating on His Smiling face"
+          },
+          {
+            "dynamic": null,
+            "text": "That is why I shout and sing."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Though sometimes He leads through waters deep"
+          },
+          {
+            "dynamic": null,
+            "text": "Trials fall across the way"
+          },
+          {
+            "dynamic": null,
+            "text": "Though sometimes the path seems rough and steep"
+          },
+          {
+            "dynamic": null,
+            "text": "See His footprints all the way."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Soon He's coming back to welcome me"
+          },
+          {
+            "dynamic": null,
+            "text": "Far beyond the starry sky;"
+          },
+          {
+            "dynamic": null,
+            "text": "I shall wing my flight to worlds unknown;"
+          },
+          {
+            "dynamic": null,
+            "text": "I shall reign with Him on high."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesus, Jesus, Jesus"
+        },
+        {
+          "dynamic": null,
+          "text": "Sweetest name I know"
+        },
+        {
+          "dynamic": null,
+          "text": "Fills my ev’ry longing"
+        },
+        {
+          "dynamic": null,
+          "text": "Keeps me singing as I go."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 843,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "AYO IGBALA ATI ISEGUn",
+    "meter": "9.1.9.1. & Ref.",
+    "title": "Emi wa pelu yin nigbagbogbo, Titi o fi de opin aye.",
+    "scripture": "Mat. 28:20",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Orin kan wa ninu okan mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu so jeje wipe;"
+          },
+          {
+            "dynamic": "mp",
+            "text": "“Mase beru, mo wa pelu re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu ’gbi aye gbogbo”."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Ese ti ba ’gbe aye mi je,"
+          },
+          {
+            "dynamic": null,
+            "text": "Irora kun okan mi;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Jesu ti mu gbogbo re kuro,"
+          },
+          {
+            "dynamic": null,
+            "text": "O tun ji mi nin’orun"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fun ipese ore-ofe Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun isimi l’abe Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun oju rere Re ’gba gbogbo"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ni mo se nkorin kikan."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Bi mo tile nla omi ko ja,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti wahala wa lona;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ona ko si ni igbadun,"
+          },
+          {
+            "dynamic": null,
+            "text": "On sa wa ni iwaju."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ni aipe titi, y’O to mi wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Lat’orun giga l’oke;"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o fo ba lo si orun mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o ma ba joba l’oke"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jesu, Jesu, Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti o dun julo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba gbogbo ife mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "O si nmu mi korin lo"
+        }
+      ]
+    }
+  }
+}

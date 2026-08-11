@@ -1,0 +1,94 @@
+{
+  "id": 38,
+  "language": "english",
+  "type": "various",
+  "category": "VARIOUS",
+  "meter": null,
+  "title": "There's a land that is fairer than day",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "There's land that is fairer than day,"
+        },
+        {
+          "dynamic": null,
+          "text": "And by faith we can see it afar:"
+        },
+        {
+          "dynamic": null,
+          "text": "For the Father waits over the way,"
+        },
+        {
+          "dynamic": null,
+          "text": "To prepare us a dwelling place there."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "We shall sing on that beautiful shore."
+        },
+        {
+          "dynamic": null,
+          "text": "The melodious songs of the blest,"
+        },
+        {
+          "dynamic": null,
+          "text": "And our Spirit shall sorrow no more,"
+        },
+        {
+          "dynamic": null,
+          "text": "Not a sigh for the blessing of rest."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "To our bountiful Father above,"
+        },
+        {
+          "dynamic": null,
+          "text": "We will offer our tribute of praise,"
+        },
+        {
+          "dynamic": null,
+          "text": "For the glorious gift of His love,"
+        },
+        {
+          "dynamic": null,
+          "text": "And the blessing that hallow our days."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "In the sweet by and by,"
+      },
+      {
+        "dynamic": null,
+        "text": "We shall meet on that beautiful shore:"
+      },
+      {
+        "dynamic": null,
+        "text": "In the sweet by and by,"
+      },
+      {
+        "dynamic": null,
+        "text": "We shall meet on that beautiful shore."
+      }
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "id": 30,
+  "language": "english",
+  "type": "various",
+  "category": "VARIOUS",
+  "meter": null,
+  "title": "I must have the Saviour with me",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I must have the Saviour with me"
+        },
+        {
+          "dynamic": null,
+          "text": "For I dare not walk alone"
+        },
+        {
+          "dynamic": null,
+          "text": "I must feel His presence near me"
+        },
+        {
+          "dynamic": null,
+          "text": "And His arm around me thrown"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I must have the Saviour with me"
+        },
+        {
+          "dynamic": null,
+          "text": "For my faith at best is weak"
+        },
+        {
+          "dynamic": null,
+          "text": "He can whisper words of comfort"
+        },
+        {
+          "dynamic": null,
+          "text": "That no other voice can speak"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I must have the Saviour with me"
+        },
+        {
+          "dynamic": null,
+          "text": "In the onward march of life"
+        },
+        {
+          "dynamic": null,
+          "text": "Thro' the tempest and the sunshine"
+        },
+        {
+          "dynamic": null,
+          "text": "Thro' the battle and the strife"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I must have the Saviour with me"
+        },
+        {
+          "dynamic": null,
+          "text": "And His eye the way must guide"
+        },
+        {
+          "dynamic": null,
+          "text": "Till I reach the vale of Jordan"
+        },
+        {
+          "dynamic": null,
+          "text": "Till I cross the rolling tide."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Then my soul shall fear no ill"
+      },
+      {
+        "dynamic": null,
+        "text": "Let Him lead me where He will"
+      },
+      {
+        "dynamic": null,
+        "text": "I will go without a murmur"
+      },
+      {
+        "dynamic": null,
+        "text": "And His footsteps follow still"
+      }
+    ]
+  }
+}

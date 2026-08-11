@@ -1,0 +1,196 @@
+{
+  "id": 462,
+  "type": "regular",
+  "english": {
+    "id": 462,
+    "language": "english",
+    "type": "regular",
+    "category": "THE WORD OF GOD",
+    "meter": null,
+    "title": "Almighty God Thy word is cast",
+    "scripture": "Isa 55:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Almighty God Thy word is cast"
+          },
+          {
+            "dynamic": null,
+            "text": "Like seed into the ground;"
+          },
+          {
+            "dynamic": null,
+            "text": "Now let the dew of heaven descend"
+          },
+          {
+            "dynamic": null,
+            "text": "And righteous fruits abound."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let not the foe of Christ and man"
+          },
+          {
+            "dynamic": null,
+            "text": "This holy seed remove;"
+          },
+          {
+            "dynamic": null,
+            "text": "But give it root in every heart"
+          },
+          {
+            "dynamic": null,
+            "text": "To bring forth fruits of love."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let not the world's deceitful cares"
+          },
+          {
+            "dynamic": null,
+            "text": "The rising plant destroy;"
+          },
+          {
+            "dynamic": null,
+            "text": "But let it yield a hundredfold"
+          },
+          {
+            "dynamic": null,
+            "text": "The fruits of peace and joy."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oft as the precious seed is sown,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy quickening grace bestow;"
+          },
+          {
+            "dynamic": null,
+            "text": "That all whose souls the truth receive,"
+          },
+          {
+            "dynamic": null,
+            "text": "Its saving power may know."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 462,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "C.M",
+    "title": "Oro mi ki yio pada sodo Mi lofo.",
+    "scripture": "Isa. 55:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olorun, a SO Oro Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi ’rugbin lor’ ile;"
+          },
+          {
+            "dynamic": null,
+            "text": "Je k’iri orun se sile"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko mu ipa re wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "K’ota Kristi on Eniyan"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma se sa 'rugbin na"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o f idi, mule l’okan wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o dagba ni ife"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Ma je ki aniyan aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi irugbin yi je;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o si so eso ororun,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’alafia at’ayo!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Olorun, jo, sokale wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’agbara f’oro Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki gbogbo okan to gba O"
+          },
+          {
+            "dynamic": null,
+            "text": "Le mo igbala Re."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

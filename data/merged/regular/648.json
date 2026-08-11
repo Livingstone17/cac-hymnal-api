@@ -1,0 +1,364 @@
+{
+  "id": 648,
+  "type": "regular",
+  "english": {
+    "id": 648,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE & FELLOWSHIP",
+    "meter": "7.7.7.7.",
+    "title": "Come and let us sweetly join",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come and let us sweetly join,"
+          },
+          {
+            "dynamic": null,
+            "text": "Christ to praise in hymns divine;"
+          },
+          {
+            "dynamic": null,
+            "text": "Give we all with one accord"
+          },
+          {
+            "dynamic": null,
+            "text": "Glory to our common Lord."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hands, and hearts and voices raise;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sing as in the ancient days"
+          },
+          {
+            "dynamic": null,
+            "text": "Antedates the joy above"
+          },
+          {
+            "dynamic": null,
+            "text": "Celebrate the feast of love."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Strive we, in affection strive;"
+          },
+          {
+            "dynamic": null,
+            "text": "Let the purer flame revive,"
+          },
+          {
+            "dynamic": null,
+            "text": "Such as in the martyrs glowed,"
+          },
+          {
+            "dynamic": null,
+            "text": "Dying champions for their God."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We, like them, may live and love;"
+          },
+          {
+            "dynamic": null,
+            "text": "Called we are their joys to prove,"
+          },
+          {
+            "dynamic": null,
+            "text": "Saved with them from future wrath,"
+          },
+          {
+            "dynamic": null,
+            "text": "Partners of like precious faith."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Sing we then in Jesus’ Name,"
+          },
+          {
+            "dynamic": null,
+            "text": "Now as yesterday the same;"
+          },
+          {
+            "dynamic": null,
+            "text": "One in every time and place,"
+          },
+          {
+            "dynamic": null,
+            "text": "Full for all of truth and grace."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We for Christ, our Master, stand,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lights in a benighted land:"
+          },
+          {
+            "dynamic": null,
+            "text": "We our dying Lord confess;"
+          },
+          {
+            "dynamic": null,
+            "text": "We are Jesus’ witnesses."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Witnesses that Christ hath died,"
+          },
+          {
+            "dynamic": null,
+            "text": "We with Him are crucified;"
+          },
+          {
+            "dynamic": null,
+            "text": "Christ hath burst the bands of death,"
+          },
+          {
+            "dynamic": null,
+            "text": "We His quick’ning Spirit breathe."
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Christ is now gone up on high,"
+          },
+          {
+            "dynamic": null,
+            "text": "Where to Him our wishes fly;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sits at God’s right hand above;"
+          },
+          {
+            "dynamic": null,
+            "text": "There with Him we reign in love!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 648,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IDAPO AWON MIMO",
+    "meter": "7.7.7.7.",
+    "title": "E wa, e je ki a korin si Oluwa.",
+    "scripture": "OD. 95:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "E wa, e jek’a jumo"
+          },
+          {
+            "dynamic": null,
+            "text": "F’orin mimo yin Kristi;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a f ohun kan fi ogo"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun Oluwa gbogbo wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "K’agb’okan at’ohun wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Soke bi t’aye ’gbani;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a bere ayo orun;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a s’ajo ase-ife."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A ngbiyanju n’nu ife;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Jek’ ina ife soji,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti njo n’nu awon martyr"
+          },
+          {
+            "dynamic": null,
+            "text": "T’oku n’tori Olorun."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Awa le ni’fe bi won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ale pin n’nu ayo won,"
+          },
+          {
+            "dynamic": null,
+            "text": "A gba wa lowo.’ binu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa igbagbo kanna."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "A nkorin iyin Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Okanna l’ana, l’oni;"
+          },
+          {
+            "dynamic": null,
+            "text": "Okanna nigbagbogbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olore-ofe julo."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A duro f’Oluwa wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi ’mole ni’le okun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ajewo Jesu t’o ku"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa ni eleri Re."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Eleri pe, Krist’ ti ku,"
+          },
+          {
+            "dynamic": null,
+            "text": "A kan awa Re mo ’gi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Krist’ ti da ide iku,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi iye Re l’a nmi;"
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Krist’ti goke lo s’orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "On ni ife wa nfa si;"
+          },
+          {
+            "dynamic": null,
+            "text": "O wa l’otun Olorun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibe l’ao ba joba."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

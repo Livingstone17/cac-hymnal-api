@@ -1,0 +1,128 @@
+{
+  "id": 654,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IKORE ATI IDUPE",
+  "meter": "8.8.8.8.8.8.",
+  "title": "Won nyo niwaju re gege bi ayo ikore.",
+  "scripture": "Isa. 9:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluwa ’kore, ’Wo l’a yin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ileri Re ’gbani ko ye"
+        },
+        {
+          "dynamic": null,
+          "text": "Orisi igba si nyipo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ododun kun fun ore Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ojo oni, awa dupe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’iyin gba okan wa kan."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "B’akoko’rugbin mu wa yo;"
+        },
+        {
+          "dynamic": null,
+          "text": "B’igba erun nmu oru wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ owo ojo ba nrinle;"
+        },
+        {
+          "dynamic": null,
+          "text": "Tab’ igbati ’kore ba pon,"
+        },
+        {
+          "dynamic": "f",
+          "text": "’WO Oba wa l’a o ma yin;"
+        },
+        {
+          "dynamic": null,
+          "text": "’WO l’alakoso gbogbo won."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ju gbogbo re lo, nigbati"
+        },
+        {
+          "dynamic": null,
+          "text": "Owo re fun opo kale"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbati ohun ayo gb’ile"
+        },
+        {
+          "dynamic": null,
+          "text": "B’eda ti nko ire won jo;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Awa pelu y’o ma yin O"
+        },
+        {
+          "dynamic": null,
+          "text": "Oore Re ni gbogbo wa npin."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluwa ’kore, Tire ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo ti nro, orun ti nran;"
+        },
+        {
+          "dynamic": null,
+          "text": "Irugbin ti a ngbin sile,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tire l’ogbon ti nmu dagba;"
+        },
+        {
+          "dynamic": null,
+          "text": "Otun l'ebun Re l’ododun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Otun n’iyin Re l’enu wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

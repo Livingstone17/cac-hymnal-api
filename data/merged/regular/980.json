@@ -1,0 +1,260 @@
+{
+  "id": 980,
+  "type": "regular",
+  "english": {
+    "id": 980,
+    "language": "english",
+    "type": "regular",
+    "category": "HEAVEN",
+    "meter": "11.11.11.10. & Ref",
+    "title": "Hark! hark, my soul! angelic songs are swelling",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hark! hark, my soul! angelic songs are swelling,"
+          },
+          {
+            "dynamic": null,
+            "text": "o'er earth's green fields and ocean's wave-beat shore:"
+          },
+          {
+            "dynamic": null,
+            "text": "how sweet the truth those blessed strains are telling"
+          },
+          {
+            "dynamic": null,
+            "text": "of that new life when sin shall be no more!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Onward we go, for still we hear them singing,"
+          },
+          {
+            "dynamic": null,
+            "text": "\"Come, weary souls, for Jesus bids you come\";"
+          },
+          {
+            "dynamic": null,
+            "text": "And through the dark, its echoes sweetly ringing,"
+          },
+          {
+            "dynamic": null,
+            "text": "the music of the gospel leads us home."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Far, far away, like bells at evening pealing,"
+          },
+          {
+            "dynamic": null,
+            "text": "the voice of Jesus sounds o'er land and sea;"
+          },
+          {
+            "dynamic": null,
+            "text": "and laden souls, by thousands meekly stealing,"
+          },
+          {
+            "dynamic": null,
+            "text": "kind Shepherd, turn their weary steps to Thee."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Rest comes at length: though life be long and dreary,"
+          },
+          {
+            "dynamic": null,
+            "text": "the day must dawn, and darksome night be past;"
+          },
+          {
+            "dynamic": null,
+            "text": "faith's journeys end in welcome to the weary,"
+          },
+          {
+            "dynamic": null,
+            "text": "and heaven, the heart's true home, will come at last."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Angels, sing on, your faithful watches keeping;"
+          },
+          {
+            "dynamic": null,
+            "text": "sing us sweet fragments of the songs above,"
+          },
+          {
+            "dynamic": null,
+            "text": "till morning's joy shall end the night of weeping,"
+          },
+          {
+            "dynamic": null,
+            "text": "and life's long shadows break in cloudless love."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Angels of Jesus, angels of light,"
+        },
+        {
+          "dynamic": null,
+          "text": "singing to welcome the pilgrims of the night!"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 980,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN ANGELI",
+    "meter": "11.10.11.10.9.11.",
+    "title": "Angeli Oluwa wipe lo so gbogbo oro ipe yi.",
+    "scripture": "Ise A. 5:20",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Gbo, okan mi, bi angeli ti nkorin"
+          },
+          {
+            "dynamic": null,
+            "text": "Yika orun ati yika aye;"
+          },
+          {
+            "dynamic": null,
+            "text": "E gbo bi oro orin won ti dun to!"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nso’gbati ese ki o si mo;"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "B’asi ti nlo, be l’a si n gbo orin won:"
+          },
+          {
+            "dynamic": "p",
+            "text": "Wa, alare, Jesu l’o ni k’e wa:"
+          },
+          {
+            "dynamic": "cr",
+            "text": "L’okunkun ni a ngbo orin didun won"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Ohun orin won ni f’ona han wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Ohun Jesu ni a ngbo l’ona rere,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun na ndun b’agogo y’aye ka;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Egbegberun awon t’o gbo ni si mbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu won w’odo Re, Olugbala wa."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Isimi de, bi wahala tile po,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ile y’o mo, l’eyin okun aye;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Irin ajo pari f’awpn alare,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won o d’orun ’bi ’simi nikeyin."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ma korin nso, eyin angeli rere,"
+          },
+          {
+            "dynamic": null,
+            "text": "E ma korin didun k’a ba ma gbo"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Tit’ao fi nu omije oju wa nu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti a o si ma yo titi laelae."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Angeli Jesu, angel’ ’mole,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won nkorin ayo pade ero l’ona,"
+        }
+      ]
+    }
+  }
+}

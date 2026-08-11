@@ -1,0 +1,136 @@
+{
+  "id": 966,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN NIPA AWON ENIA OLORUN",
+  "meter": "C.M. & Ref.",
+  "title": "Mo ni ife lati lo ki emi wa lodo Kristi.",
+  "scripture": "Fili. 1:23",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Paradise; paradise,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tani ko fe ’simi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tani ko fe ’le ayo na"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile alabukun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Paradise! Paradise!"
+        },
+        {
+          "dynamic": "p",
+          "text": "Aye ndarugbo lo."
+        },
+        {
+          "dynamic": null,
+          "text": "Tani ko si fe lo simi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nib’ife ki tutu."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Paradise! Paradise"
+        },
+        {
+          "dynamic": "p",
+          "text": "Mo fe ki nye d’ese"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo fe ki nwa lodo Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "Li ebute mimo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Paradise! Paradise!"
+        },
+        {
+          "dynamic": null,
+          "text": "Un ko ni duro pe mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Nisiyi b’enipe mo ngbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun orin orun."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jesu Oba Paradise"
+        },
+        {
+          "dynamic": null,
+          "text": "Pa mi mo n’nu ‘fe Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu mi de ile ayo na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nib’isimi l’oke."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Ni b’awon oloto"
+      },
+      {
+        "dynamic": null,
+        "text": "Wa lae ninu ’mole"
+      },
+      {
+        "dynamic": null,
+        "text": "Won nyo nigbagbogbo"
+      },
+      {
+        "dynamic": null,
+        "text": "Niwaju Olorun."
+      }
+    ]
+  }
+}

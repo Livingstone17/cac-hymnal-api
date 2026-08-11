@@ -1,0 +1,128 @@
+{
+  "id": 742,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "8.8.6.D.",
+  "title": "E ma ni igbona okan, e ma sin Oluwa.",
+  "scripture": "Rom. 12:11",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu inu wa ti dun to,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe, a je omo eyin Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa t’a nf’aye wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbo t’Olorun ati t’eda,"
+        },
+        {
+          "dynamic": null,
+          "text": "A n f’osan se ise rere"
+        },
+        {
+          "dynamic": null,
+          "text": "A n f’oru gbadura."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "A ko r’aye fun iroju,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tabi fun imele sise;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa nte siwaju;"
+        },
+        {
+          "dynamic": null,
+          "text": "Are ara ko si rara,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’eni ti o nsin Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o mo Iwo nikan."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "T’ojo, t’erun l’o nyara lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Akoko na ko to fun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati korin ’yin Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wakati ayo na ko to,"
+        },
+        {
+          "dynamic": null,
+          "text": "A fedapo m’ogun orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Korin ayeraye."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Awa nfe lati ma yin O,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Pelu awon ogun orun;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Awon egbe didan"
+        },
+        {
+          "dynamic": "di",
+          "text": "Ti nke Mimo, Mimo, Mimo!"
+        },
+        {
+          "dynamic": "f",
+          "text": "K’a ma korin y’ite Re ka,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Orin ayeraye."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,171 @@
+{
+  "id": 151,
+  "language": "english",
+  "type": "regular",
+  "category": "CHRISTMAS",
+  "meter": "7.7.7.7.D.",
+  "title": "Hark! the herald angels sing,",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Hark! the herald angels sing,"
+        },
+        {
+          "dynamic": null,
+          "text": "\"Glory to the new born King,"
+        },
+        {
+          "dynamic": null,
+          "text": "peace on earth, and mercy mild,"
+        },
+        {
+          "dynamic": null,
+          "text": "God and sinners reconciled!\""
+        },
+        {
+          "dynamic": null,
+          "text": "Joyful, all ye nations rise,"
+        },
+        {
+          "dynamic": null,
+          "text": "join the triumph of the skies;"
+        },
+        {
+          "dynamic": null,
+          "text": "with th' angelic host proclaim,"
+        },
+        {
+          "dynamic": null,
+          "text": "\"Christ is born in Bethlehem!\""
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Christ, by highest heaven adored;"
+        },
+        {
+          "dynamic": null,
+          "text": "Christ, the everlasting Lord;"
+        },
+        {
+          "dynamic": null,
+          "text": "late in time behold him come,"
+        },
+        {
+          "dynamic": null,
+          "text": "offspring of a virgin's womb."
+        },
+        {
+          "dynamic": null,
+          "text": "Veiled in flesh the Godhead see;"
+        },
+        {
+          "dynamic": null,
+          "text": "hail th' incarnate Deity,"
+        },
+        {
+          "dynamic": null,
+          "text": "pleased with us in flesh to dwell,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus, our Emmanuel."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Hail the heaven-born Prince of Peace!"
+        },
+        {
+          "dynamic": null,
+          "text": "Hail the Sun of Righteousness!"
+        },
+        {
+          "dynamic": null,
+          "text": "Light and life to all he brings,"
+        },
+        {
+          "dynamic": null,
+          "text": "risen with healing in his wings."
+        },
+        {
+          "dynamic": null,
+          "text": "Mild he lays his glory by,"
+        },
+        {
+          "dynamic": null,
+          "text": "born that we no more may die,"
+        },
+        {
+          "dynamic": null,
+          "text": "born to raise us from the earth,"
+        },
+        {
+          "dynamic": null,
+          "text": "born to give us second birth."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Come, Desire of nations, come,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fix in us Thy humble home;"
+        },
+        {
+          "dynamic": null,
+          "text": "Rise, the woman’s conquering Seed,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bruise in us the serpent’s head."
+        },
+        {
+          "dynamic": null,
+          "text": "Adam’s likeness now efface,"
+        },
+        {
+          "dynamic": null,
+          "text": "Stamp Thine image in its place:"
+        },
+        {
+          "dynamic": null,
+          "text": "Second Adam from above,"
+        },
+        {
+          "dynamic": null,
+          "text": "Reinstate us in thy love,"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Hark! the herald angels sing,"
+      },
+      {
+        "dynamic": null,
+        "text": "\"Glory to the new born King!\""
+      }
+    ]
+  }
+}

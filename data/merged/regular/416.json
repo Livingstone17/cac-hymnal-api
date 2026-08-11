@@ -1,0 +1,238 @@
+{
+  "id": 416,
+  "type": "regular",
+  "english": {
+    "id": 416,
+    "language": "english",
+    "type": "regular",
+    "category": "CONSECRATION",
+    "meter": "C.M.",
+    "title": "We love all the things of the world",
+    "scripture": "1 John 2:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We love all the things of the world,"
+          },
+          {
+            "dynamic": null,
+            "text": "They are good before us;"
+          },
+          {
+            "dynamic": null,
+            "text": "We love to stay long in the world,"
+          },
+          {
+            "dynamic": null,
+            "text": "Not wanting to leave them."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Why should we love all earthly things,"
+          },
+          {
+            "dynamic": null,
+            "text": "When there’s one world above?"
+          },
+          {
+            "dynamic": null,
+            "text": "There shall no sin or evil found,"
+          },
+          {
+            "dynamic": null,
+            "text": "There is no peril there."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The world that exists in the high,"
+          },
+          {
+            "dynamic": null,
+            "text": "O that it’s known to us;"
+          },
+          {
+            "dynamic": null,
+            "text": "There is joy, love and charity,"
+          },
+          {
+            "dynamic": null,
+            "text": "All these are found up there."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In this world, there are death, around,"
+          },
+          {
+            "dynamic": null,
+            "text": "There is no death in heav’n;"
+          },
+          {
+            "dynamic": null,
+            "text": "Only the saints of God stay there,"
+          },
+          {
+            "dynamic": null,
+            "text": "In the immortal world."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let’s follow the path of Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "Which He hath giv’n to us;"
+          },
+          {
+            "dynamic": null,
+            "text": "Unto the good and resting place,"
+          },
+          {
+            "dynamic": null,
+            "text": "In the house of but God."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 416,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "C.M.",
+    "title": "E mase fe aiye.",
+    "scripture": "1 Jn. 2:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Awa fe ohun aye yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won dara l’oju wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "A fe k’a duro pe titi"
+          },
+          {
+            "dynamic": null,
+            "text": "Laifi won sile lo"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Nitori kini a nse bee?"
+          },
+          {
+            "dynamic": null,
+            "text": "Aye kan wa loke;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibe l’ese on buburu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati ewu ko si."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Aye t’o wa loke orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa iba je mo!"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayo, ife, inu rere,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo re wa nibe"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Iku, o wani aye yi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko si loke orun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Eniyan Olorun wa mbe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni aye, ni aiku."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "K’a ba ona ti Jesu lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyi t’O la fun wa;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Sibi rere, sibi ’simi,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "S’ile Olorun wa."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

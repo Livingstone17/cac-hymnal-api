@@ -1,0 +1,128 @@
+{
+  "id": 78,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "8.7.8.7.8.7",
+  "title": "Mo gbohun nla kan ti opolopo eniyan Lorun, wipe Aleluya.",
+  "scripture": "Ifi 19:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Aleluya! Orin t’o dun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun ayo ti ki ku;"
+        },
+        {
+          "dynamic": null,
+          "text": "Aleluya! Orin didun,"
+        },
+        {
+          "dynamic": null,
+          "text": "A’won t’o wa lorun fe;"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ile ti Olorun mi ngbe"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni won nko tosantoru"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Aleluya! Ijo t’orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "E le korin ayo na"
+        },
+        {
+          "dynamic": null,
+          "text": "Aleluya! Orin ‘Segun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ye awon ta rapada"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa ero at’aljo"
+        },
+        {
+          "dynamic": "Di",
+          "text": "Iyin wa ko nilari"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Aleluya! Orin ayo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko ye wa nigba gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Aleluya! Ohun aro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Da mo orin ayo wa;"
+        },
+        {
+          "dynamic": "P",
+          "text": "Gba t’awa laye osi yi"
+        },
+        {
+          "dynamic": "Di",
+          "text": "A ni gbawe f’ese wa"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Iyin dapo m’adura wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbo tiwa, metalokan!"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu wa de ‘waju Re layo"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ar’Od’aguntan t’apa"
+        },
+        {
+          "dynamic": "F",
+          "text": "K’a le ma ko Aleluya"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibe lae ati laelae"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,119 @@
+{
+  "id": 31,
+  "language": "yoruba",
+  "type": "various",
+  "category": "ORIN ÌYÌN",
+  "meter": null,
+  "title": "Gbọ́ bí Olúwa ti ńpè l'óhùn jẹ́jẹ́",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Gbọ́ bí Olúwa ti ńpè l'óhùn jẹ́jẹ́"
+        },
+        {
+          "dynamic": null,
+          "text": "Ó nké sí ọ, àt' èmi"
+        },
+        {
+          "dynamic": null,
+          "text": "Wò ó! Ó nfi sùúrù dúró l'ẹ́nu ọ̀nà"
+        },
+        {
+          "dynamic": null,
+          "text": "Ndúró de t'èmi tìrẹ."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ẹ̀ṣẹ̀ t'a fi nlọ́ra 'gbà Jésù nṣípè"
+        },
+        {
+          "dynamic": null,
+          "text": "Nṣípè fún t'èmi tìrẹ"
+        },
+        {
+          "dynamic": null,
+          "text": "Ẹ̀ṣẹ̀ t'a fi nkẹ́gàn ọpọ̀ àánú Rẹ?"
+        },
+        {
+          "dynamic": null,
+          "text": "Àánú fún t'èmi tìrẹ."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Wò ó! b'àkókò ti nsúré t'ó nkọjá lọ"
+        },
+        {
+          "dynamic": null,
+          "text": "Nkọjá fún t'èmi tìrẹ"
+        },
+        {
+          "dynamic": null,
+          "text": "Ọjọ́ ogbó dé tán ikú nsúnmọ́lé"
+        },
+        {
+          "dynamic": null,
+          "text": "Ikú mbọ̀ fún ọ f'èmí."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "A! ìfẹ́ 'yànu t'ó ti ṣe ìlérí"
+        },
+        {
+          "dynamic": null,
+          "text": "'Lérí fún t'èmi tìrẹ"
+        },
+        {
+          "dynamic": null,
+          "text": "Bí a tilẹ̀ d'ẹ̀ṣẹ̀, ìdáríjì mbẹ"
+        },
+        {
+          "dynamic": null,
+          "text": "Ó mbẹ fún ọ àt'èmi."
+        },
+        {
+          "dynamic": null,
+          "text": "Àmín."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Wá 'lé... wá 'lé...."
+      },
+      {
+        "dynamic": null,
+        "text": "Ẹ̀yin t'arẹ mú, wá 'lé"
+      },
+      {
+        "dynamic": null,
+        "text": "Tìfẹ́tìfẹ́ li Olùgbàlà nkígbe"
+      },
+      {
+        "dynamic": null,
+        "text": "Ó npè ẹlẹ́sẹ̀ wá 'lé."
+      }
+    ]
+  }
+}

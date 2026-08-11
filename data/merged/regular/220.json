@@ -1,0 +1,196 @@
+{
+  "id": 220,
+  "type": "regular",
+  "english": {
+    "id": 220,
+    "language": "english",
+    "type": "regular",
+    "category": "REPENTANCE",
+    "meter": "8.6.8.6.",
+    "title": "Herein doth perfect rest abide",
+    "scripture": "1 John 1:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Herein doth perfect rest abide"
+          },
+          {
+            "dynamic": null,
+            "text": "By His side where blood flows;"
+          },
+          {
+            "dynamic": null,
+            "text": "This alone is my only hope"
+          },
+          {
+            "dynamic": null,
+            "text": "That Jesus died for me."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, my Saviour and my Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "The fountain for my sins,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sprinkle me with thy precious blood"
+          },
+          {
+            "dynamic": null,
+            "text": "That I may be made pure."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Wash me, Lord, and make me Thine Own,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wash me, and be Thou mine;"
+          },
+          {
+            "dynamic": null,
+            "text": "Wash me, and not my feet alone,"
+          },
+          {
+            "dynamic": null,
+            "text": "My hands and my heart too."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Work thou in my heart, Lord Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till faith comes to an end,"
+          },
+          {
+            "dynamic": null,
+            "text": "And until hope comes to an end,"
+          },
+          {
+            "dynamic": null,
+            "text": "And my heart comes to rest."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 220,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "CM.",
+    "title": "Eje Jesu Kristi Omo re ni n we wanu kuro ninu ese wa gbogbo.",
+    "scripture": "I Jn. 1:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Nihinyi n’isimi gbe wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Niha re t’ eje nsan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyi nikan n’ireti mi,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Pe Jesu ku fun mi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Olugbala, Olorun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Orisun f’ese mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma f’eje Re won mi titi,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ emi le di mimo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "We mi, si se mi ni Tire,"
+          },
+          {
+            "dynamic": null,
+            "text": "We mi, si je temi;"
+          },
+          {
+            "dynamic": null,
+            "text": "We mi, k’ is’ ese mi nikan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Owo at’ okan mi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ma sise l’okan mi, Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi ’gbagbo y’o pin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Tit’ ireti y’o fi dopin,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ okan mi y’o simi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

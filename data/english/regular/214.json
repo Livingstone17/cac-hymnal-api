@@ -1,0 +1,95 @@
+{
+  "id": 214,
+  "language": "english",
+  "type": "regular",
+  "category": "INVITATION",
+  "meter": "11.11.11.5. & Ref.",
+  "title": "Come to the Savior, make no delay",
+  "scripture": "Mark 10:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Come to the Savior, make no delay;"
+        },
+        {
+          "dynamic": null,
+          "text": "Here in His Word He has shown us the way;"
+        },
+        {
+          "dynamic": null,
+          "text": "Here in our midst He’s standing today,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tenderly saying, “Come!”"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "“Suffer the children!” oh, hear His voice!"
+        },
+        {
+          "dynamic": null,
+          "text": "Let ev’ry heart leap forth and rejoice;"
+        },
+        {
+          "dynamic": null,
+          "text": "And let us freely make Him our choice;"
+        },
+        {
+          "dynamic": null,
+          "text": "Do not delay, but come."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Think once again, He’s with us today;"
+        },
+        {
+          "dynamic": null,
+          "text": "Heed now His blest command, and obey;"
+        },
+        {
+          "dynamic": null,
+          "text": "Hear now His accents tenderly say,"
+        },
+        {
+          "dynamic": null,
+          "text": "“Will you, My children, come?”"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "no": null,
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Joyful, joyful will the meeting be,"
+      },
+      {
+        "dynamic": null,
+        "text": "When from sin our hearts are pure and free;"
+      },
+      {
+        "dynamic": null,
+        "text": "And we shall gather, Savior, with Thee,"
+      },
+      {
+        "dynamic": null,
+        "text": "In our eternal home."
+      }
+    ]
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": 517,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBEYAWO",
+  "meter": "C.M.",
+  "title": "A si pe Jesu ati awon omo ehin re pelu si ibi iyawo.",
+  "scripture": "Jn. 2:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "N’ilu Kana ti Galili,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nib’ ase ’gbeyawo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu fara Re han nibe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pel’awon ’mo-ehin."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Jesu masai fara Re han"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibi ’gbeyawo yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’O si fi ibukun Re fun"
+        },
+        {
+          "dynamic": null,
+          "text": "Oko ati aya."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Jeki won lewa n’irepo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ojo aye won;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ife at’orun wa so won,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’aye ma le ja won."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ki won ma ran ’ra won lowo"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa ajumose;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi alafia Re kun won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun won n’i telorun."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Gege b’ire ojo kini,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ogba Edeni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won ma bi, ki won ma re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tit’ opin emi won;"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

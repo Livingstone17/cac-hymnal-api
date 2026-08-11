@@ -1,0 +1,128 @@
+{
+  "id": 515,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBEYAWO",
+  "meter": "7.7.7.D.",
+  "title": "Nitori eyi li okunrin yio se fi baba ati iya re sile, on o si dapo mo aya re.",
+  "scripture": "Efe. 5:31",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluwa, f’ase Re si"
+        },
+        {
+          "dynamic": null,
+          "text": "Idapo t’a njeri yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ola Re ba wa pejo,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ileri ’fe won mule;"
+        },
+        {
+          "dynamic": null,
+          "text": "So ’dapo yi di mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun won ati lodo Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "’Wo fara han ni Kana"
+        },
+        {
+          "dynamic": null,
+          "text": "N’igbeyawo bi eyi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ba wa pade nihinyi,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo orisun ibukun!"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ayo t’aye ko ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Se ’gbeyawo yi l’oso."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A ko fe ise ’yanu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe ki omi di waini;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo ife okan wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni, k’a to ife Re wo;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’agbara lat’oke wa"
+        },
+        {
+          "dynamic": null,
+          "text": "So ’fe aye di mimo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Lat’ oni lo, Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jek’ ajo t’oko t’aya,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’oti le wu k’o gun to,"
+        },
+        {
+          "dynamic": null,
+          "text": "De opin li odo Re;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ni ile isimi ni,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ni ile Re li orun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

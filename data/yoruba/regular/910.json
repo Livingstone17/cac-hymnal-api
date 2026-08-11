@@ -1,0 +1,117 @@
+{
+  "id": 910,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE SI ISE IRANSE",
+  "meter": "C.M",
+  "title": "Ke enyin fi ara nyin rubo si Olorun, Eyi ni ise isin nyin ti o tona",
+  "scripture": "Rom. 12:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Onise Olorun, dide!"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo riri Olorun"
+        },
+        {
+          "dynamic": "cr",
+          "text": "B’o ti wu k’ogun gboan to"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Wo o ja b’akoni"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ilopo ibukun ni fun"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan eni t’O so"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe Olorun mbe l’oju ‘ja,"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Gbat’ oju wa ko ri"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olorun ju b’a ti ro lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Giga si l’ona Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni n’ife ewe l’okan,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o le ri ona na"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Mase ka iyin eda si,"
+        },
+        {
+          "dynamic": null,
+          "text": "Padanu f’Olorun,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Jesu jer’aye nipa egan,"
+        },
+        {
+          "dynamic": null,
+          "text": "o npe o s’ona Re,"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oto ni y’o leke dandan"
+        },
+        {
+          "dynamic": null,
+          "text": "Niwon t’Olorun mbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Isolete ni iyemeji;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ese n’ifasehin."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

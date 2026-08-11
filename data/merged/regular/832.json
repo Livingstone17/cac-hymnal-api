@@ -1,0 +1,234 @@
+{
+  "id": 832,
+  "type": "regular",
+  "english": {
+    "id": 832,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": "8.7.8.7. & Ref.",
+    "title": "Be not dismayed whate’er betide",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Be not dismayed whate’er betide,"
+          },
+          {
+            "dynamic": null,
+            "text": "God will take care of you;"
+          },
+          {
+            "dynamic": null,
+            "text": "Beneath His wings of love abide,"
+          },
+          {
+            "dynamic": null,
+            "text": "God will take care of you."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Through days of toil when heart doth fail,"
+          },
+          {
+            "dynamic": null,
+            "text": "God will take care of you;"
+          },
+          {
+            "dynamic": null,
+            "text": "When dangers fierce your path assail,"
+          },
+          {
+            "dynamic": null,
+            "text": "God will take care of you."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All you may need He will provide,"
+          },
+          {
+            "dynamic": null,
+            "text": "God will take care of you;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nothing you ask will be denied,"
+          },
+          {
+            "dynamic": null,
+            "text": "God will take care of you."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "No matter what may be the test,"
+          },
+          {
+            "dynamic": null,
+            "text": "God will take care of you;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lean, weary one, upon His breast,"
+          },
+          {
+            "dynamic": null,
+            "text": "God will take care of you."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "God will take care of you,"
+        },
+        {
+          "dynamic": null,
+          "text": "Through every day, over all the way;"
+        },
+        {
+          "dynamic": null,
+          "text": "He will take care of you,"
+        },
+        {
+          "dynamic": null,
+          "text": "God will take care of you."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 832,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "C.M. & Ref.",
+    "title": "Oluwa yio ma to o nigbagbogbo.",
+    "scripture": "Isa. 58:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mase foya ohunkohun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun y’O to o:"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma gbe ibi ikoko Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun y’O to o ."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "’Gbati okan re ba damu,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Olorun y’O to o;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "’Gbat’ ewu ba wa l’ona re"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Olorun y’O to o ."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "On y’O pese fun aini re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun y’O to o;"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’O si mu ibere re se,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun y’O to o."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "B’o ti wu k’idanwo po to,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun y’O to o;"
+          },
+          {
+            "dynamic": null,
+            "text": "Simi, alare l’aya Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun y’Oto o."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olorun y’O t o o;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lojojumo, l’ona gbogbo;"
+        },
+        {
+          "dynamic": null,
+          "text": "On y’O ma toju re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun y’O to o ."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "id": 714,
+  "type": "regular",
+  "english": {
+    "id": 714,
+    "language": "english",
+    "type": "regular",
+    "category": "SERVICE AND STEWARDSHIP",
+    "meter": "S.M.",
+    "title": "We give Thee but Thine own",
+    "scripture": "Gal. 6:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We give Thee but Thine own,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whate'er the gift may be;"
+          },
+          {
+            "dynamic": null,
+            "text": "All that we have is Thine alone,"
+          },
+          {
+            "dynamic": null,
+            "text": "A trust, O Lord, from Thee."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "May we Thy bounties thus"
+          },
+          {
+            "dynamic": null,
+            "text": "As stewards true receive,"
+          },
+          {
+            "dynamic": null,
+            "text": "And gladly, as Thou blessest us,"
+          },
+          {
+            "dynamic": null,
+            "text": "To Thee, our first-fruits give."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O hearts are bruis’d and dead,"
+          },
+          {
+            "dynamic": null,
+            "text": "And homes are bare and cold,"
+          },
+          {
+            "dynamic": null,
+            "text": "And lambs, for whom the Shephered bled"
+          },
+          {
+            "dynamic": null,
+            "text": "Are saying from the fold."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "To comfort and to bless"
+          },
+          {
+            "dynamic": null,
+            "text": "To find a balm for woe,"
+          },
+          {
+            "dynamic": null,
+            "text": "To tend the lone and fatherless"
+          },
+          {
+            "dynamic": null,
+            "text": "Is angels work below."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The captive to release,"
+          },
+          {
+            "dynamic": null,
+            "text": "To God the lost to bring,"
+          },
+          {
+            "dynamic": null,
+            "text": "To teach the way of life and peace,"
+          },
+          {
+            "dynamic": null,
+            "text": "It is a Christ-like thing."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And we believe Thy word"
+          },
+          {
+            "dynamic": null,
+            "text": "Though dim our faith may be;"
+          },
+          {
+            "dynamic": null,
+            "text": "Whate’er for Thine we do, O Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "We do it unto Thee."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 714,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "S.M.",
+    "title": "E je ki a maa sore fun gbogbo eniyan.",
+    "scripture": "Gal 6:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ohun t’a fi fun O Tire ni, Oluwa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo ohun ti a si ni;"
+          },
+          {
+            "dynamic": null,
+            "text": "Owo Re l’o tiwa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Je k’a gba ebun Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi iriju rere;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi o si ti nbukun wa to,"
+          },
+          {
+            "dynamic": null,
+            "text": "Be l’a o fi fun O"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Opo ni ise n se,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti won ko r’ounje je"
+          },
+          {
+            "dynamic": null,
+            "text": "Opo l’o si ti sako lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Kuro l’agbo Jesu."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "K’a ma tu ni ninu,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a ma re ni ’lekun,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a ma bo alaini baba"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ise t’a ba ma se."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "K’a tu onde sile,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a mu asako bo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ka ko ni l’ona Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’iwa Kristi l’o ri."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "A gba oro Re gbo,"
+          },
+          {
+            "dynamic": "di",
+            "text": "Busi igbagbo wa,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ohun t’a se fun eni Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu, ase fun O."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

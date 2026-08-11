@@ -1,0 +1,117 @@
+{
+  "id": 276,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IRONUPIWADA ATI IDARIJI",
+  "meter": "S.M.",
+  "title": "Okari mi nfa nitoto, o tile pe ongbe fun agbala Oluwa: aya mi ati ara mi nkigbe si Olorun alaye.",
+  "scripture": "OD. 84:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "‘Wo Oluwa oke,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati abe sanma;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo dobale li ese Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo nke fun anu Re"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Dari’were ji mi."
+        },
+        {
+          "dynamic": null,
+          "text": "Ese ti mo ti da;"
+        },
+        {
+          "dynamic": null,
+          "text": "SO fun okan ofo, po ye"
+        },
+        {
+          "dynamic": null,
+          "text": "Nip’ Omo bibi Re"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ebi, bi eru nla"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa l’ori Okan mi."
+        },
+        {
+          "dynamic": null,
+          "text": "IWO ni mo ro edun fun,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo ni mo sokun ba."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Inira ti mori,"
+        },
+        {
+          "dynamic": null,
+          "text": "’WO lo le mu kuro;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa f’idariji han,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ opo ife Re."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Oju anu Re kan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko f’aya mi bale"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki nmo pe adariji mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o d’alabukun fun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,96 @@
+{
+  "id": 201,
+  "language": "english",
+  "type": "regular",
+  "category": "INVITATION",
+  "meter": "7.7.7.7.",
+  "title": "Hasten, sinner, to be wise!",
+  "scripture": "Ecclesiastes 9:10",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Hasten, sinner, to be wise!"
+        },
+        {
+          "dynamic": null,
+          "text": "Stay not for the morrow’s sun:"
+        },
+        {
+          "dynamic": null,
+          "text": "Wisdom, if you still despise,"
+        },
+        {
+          "dynamic": null,
+          "text": "Harder is it to be won."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Hasten, mercy to implore!"
+        },
+        {
+          "dynamic": null,
+          "text": "Stay not for the morrow’s sun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lest thy season should be o’er,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ere this evening’s stage be run."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Hasten, sinner, to return!"
+        },
+        {
+          "dynamic": null,
+          "text": "Stay not for the morrow’s sun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lest thy lamp should fail to burn"
+        },
+        {
+          "dynamic": null,
+          "text": "Ere salvation’s work is done."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Hasten, sinner, to be blest!"
+        },
+        {
+          "dynamic": null,
+          "text": "Stay not for the morrow’s sun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lest perdition thee arrest,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ere the morrow is begun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

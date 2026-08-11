@@ -1,0 +1,242 @@
+{
+  "id": 824,
+  "type": "regular",
+  "english": {
+    "id": 824,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": "12.12.12.7.&Ref.",
+    "title": "The God who led His people thro’ the parted sea",
+    "scripture": "Mal 3:6",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The God who led His people thro’ the parted sea,"
+          },
+          {
+            "dynamic": null,
+            "text": "And from Egyptian bondage set His children free,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who rain’d down bread from heaven all the pilgrim way"
+          },
+          {
+            "dynamic": null,
+            "text": "Is the God to whom I pray."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The God who rescued Daniel from the lion’s den,"
+          },
+          {
+            "dynamic": null,
+            "text": "And from the fiery furnace sav’d the three young men,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who speaks, and constellations will His voice obey"
+          },
+          {
+            "dynamic": null,
+            "text": "Is the God to whom I pray."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The God who stills the tempest with a word divine,"
+          },
+          {
+            "dynamic": null,
+            "text": "And on the clouds of sorrow, makes His rainbows shine,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who from the tomb of Jesus rolled the stone away,"
+          },
+          {
+            "dynamic": null,
+            "text": "Is the God to whom I pray."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The God who clothes the lily in its robe of snow"
+          },
+          {
+            "dynamic": null,
+            "text": "Who in the barren desert makes His rivers flow,"
+          },
+          {
+            "dynamic": null,
+            "text": "The God who lifts the sinner from the miry clay,"
+          },
+          {
+            "dynamic": null,
+            "text": "Is the God to whom I pray."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Just the same today, just the same today,"
+        },
+        {
+          "dynamic": null,
+          "text": "As when He led His people thro’ the sea,"
+        },
+        {
+          "dynamic": null,
+          "text": "His trustful child I’ll be, For in His word I see,"
+        },
+        {
+          "dynamic": null,
+          "text": "The God who doeth wonders, Is just the same today."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 824,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "12.12.12.7. & Ref.",
+    "title": "Nitori Emi li Oluwa, Emi koyipada.",
+    "scripture": "Mal. 3:6",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olorun t’O mu Israel la okun ja"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti O si gba won kuro li oko eru;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti O ro ’jo onje sile lati orun,"
+          },
+          {
+            "dynamic": "f",
+            "text": "On ni mo ngbadura si."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olorun t’O gba Daniel lowo kiniun,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’O si yo awon meta n’nu ina ’leru,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni ti awon irawo ngba Tire gbo,"
+          },
+          {
+            "dynamic": "f",
+            "text": "On ni mo ngbadura si."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olorun t’O f’oro Re d’afefe duro,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’O si nso ’banuje oni d’ayo lola,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni ti O yi okuta ’boji kuro,"
+          },
+          {
+            "dynamic": "f",
+            "text": "On ni mo ngbadura si."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olorun t’O wo itanna igbe l’aso,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni t’O mu omi san n’iyangbe ile"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti O we elese mo ninu eri re,"
+          },
+          {
+            "dynamic": "f",
+            "text": "On ni mo ngbadura si."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Okan na loni, okan na loni,"
+        },
+        {
+          "dynamic": null,
+          "text": "(Bakan na ni Olorun ti mo ngbadura si)"
+        },
+        {
+          "dynamic": null,
+          "text": "B’ akoko t’O sin Israel la okun"
+        },
+        {
+          "dynamic": null,
+          "text": "(La okun ja)"
+        },
+        {
+          "dynamic": null,
+          "text": "Omo Re ni un o je, ’tori oro Re so"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe, okan na ni Olorun Iyanu loni."
+        }
+      ]
+    }
+  }
+}

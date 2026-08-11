@@ -1,0 +1,90 @@
+{
+  "id": 794,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "11.11.11.11. & Ref.",
+  "title": "Emi o ma too lehin nibikibi ti iwo nlo.",
+  "scripture": "Mat. 8:19",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "‘Bikibi ti Jesu wa, ewu ko si,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Bikibi t’O to mi si n’nu aye yi;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Laisi Re, ayo turn ko le dun mo mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Bikibi ti Jesu wa, eru ko si."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Bikibi pelu Jesu ayo lo je,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’ore miran ko mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "On ko je ko mi;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Bo tile mu mi koju isan ’danwo,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Bikibi pelu Jesu ayo lo je"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Bikibi pelu Jesu ni mo le sun,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’o tile jepe okunkun yi mi ka,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Mo mo pe un o ji si iye pelu Re."
+        },
+        {
+          "dynamic": null,
+          "text": "’Bikibi ti Jesu wa, ile lo je"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "’Bikibi.........pelu Re, kil’a o beru"
+      },
+      {
+        "dynamic": null,
+        "text": "'Bikibi ti Jesu wa, ewu ko si."
+      }
+    ]
+  }
+}

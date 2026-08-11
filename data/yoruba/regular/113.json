@@ -1,0 +1,117 @@
+{
+  "id": 113,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "CM.",
+  "title": "A o si ma pe oruko Re ni Iyanu.",
+  "scripture": "Isa. 9:6",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olorun Olodumare,"
+        },
+        {
+          "dynamic": null,
+          "text": "Baba, Omo, Emi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Riri Eni t’a ko le mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’a ko le ri."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ye! Baba Olodumare,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a wariri fun O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni gbogbo orile-ede,"
+        },
+        {
+          "dynamic": null,
+          "text": "Li a o ma sin O."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olorun Omo, Qre wa,"
+        },
+        {
+          "dynamic": "p",
+          "text": "’WO t’o ra wa pada"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma JOWO wa, Olugbala!"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba wa patapata."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "A! Olorun Emi Mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "’WO olore-ofe;"
+        },
+        {
+          "dynamic": null,
+          "text": "A be O, fun wa ni imo,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a m’Olorun n’ife."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Okansoso sugbon meta,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni Metalokan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun awamaridi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni Metalokan!"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

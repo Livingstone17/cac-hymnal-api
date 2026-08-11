@@ -1,0 +1,138 @@
+{
+  "id": 911,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE SI ISE IRANSE",
+  "meter": "C.M",
+  "title": "Ibukun Re si mbe lara awon Eniyan Re.",
+  "scripture": "OD 3:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Iwo t’o nmu okan mole"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa ‘mole at’orun wa;"
+        },
+        {
+          "dynamic": "di",
+          "text": "T’o si nse iri ibukun"
+        },
+        {
+          "dynamic": null,
+          "text": "So’rawon ti nsaferi Re"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jo masai fi ibukun Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun oluko at’akeko"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ijo Re le je mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’atupa Re majo gere"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "F’okan mimo fun oluko,"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbagbo, ‘reti at’ife,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won je ‘nit’Iwo ti ko,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won le j’Oluko rere"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "F’eti igboran f’akeko,"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan ‘rele at’ailetan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Talaka t’o kun f’ebun yi"
+        },
+        {
+          "dynamic": null,
+          "text": "San ju oba aye yi lo"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Bukun oluso at’agutan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won j’okan labe ‘so Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won ma f’okan kan sona"
+        },
+        {
+          "dynamic": null,
+          "text": "Tit’aye osi yi y’o pin"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Baba b’awa n’nu ore Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ay yi l’a o ti logo;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a to koja s’oke orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Lao mo ohun ti aiku je"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

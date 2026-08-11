@@ -1,0 +1,138 @@
+{
+  "id": 406,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "C.M.",
+  "title": "Emi ni Olorun Olodumare: ma rin niwaju mi, ki iwo ki o si pe",
+  "scripture": "Gen. 17:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "K i n’ireti ipe wa je"
+        },
+        {
+          "dynamic": null,
+          "text": "Leyin iwa-mimo?"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun eyi ni mo nwo Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mo si duro je."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Mo duro, tit’On yo we mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti yo fiye fun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’igbagbo ti nle ese"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nso ’kan di mimo"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Or’ofe ’rapada l’eyi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ofe ni felese;"
+        },
+        {
+          "dynamic": null,
+          "text": "Loto yo se lori emi"
+        },
+        {
+          "dynamic": null,
+          "text": "Olori elese"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "On yo ra okan mi pada."
+        },
+        {
+          "dynamic": null,
+          "text": "Kuro n’nu gbogb’ese;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo gba Jesu gbo nitoto."
+        },
+        {
+          "dynamic": null,
+          "text": "Mo fi ara mi fun."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Nigba Jesubangbe’numi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogb’ese mi yo lo;"
+        },
+        {
+          "dynamic": "f",
+          "text": "O wipe, Wo! Mo mbo kankan"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati kun okan re."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ko ri gegebi Oro Re!"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba mi lowo ese,"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan mi nfe lati gba O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wole, Oluwa mi!"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

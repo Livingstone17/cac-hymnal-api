@@ -1,0 +1,253 @@
+{
+  "id": 749,
+  "type": "regular",
+  "english": {
+    "id": 749,
+    "language": "english",
+    "type": "regular",
+    "category": "CONSECRATION AND SURRENDER",
+    "meter": null,
+    "title": "My spirit soul and body",
+    "scripture": "Rom 12:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My spirit soul and body"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus I give to thee"
+          },
+          {
+            "dynamic": null,
+            "text": "A consecrated off’ring"
+          },
+          {
+            "dynamic": null,
+            "text": "Thine evermore to be"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Jesus mighty Saviour"
+          },
+          {
+            "dynamic": null,
+            "text": "I trust in Thy great name"
+          },
+          {
+            "dynamic": null,
+            "text": "I look for Thy salvation"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy promise now I claim"
+          },
+          {
+            "dynamic": null,
+            "text": "Now Lord, I yield my members"
+          },
+          {
+            "dynamic": null,
+            "text": "From sin's dominion free"
+          },
+          {
+            "dynamic": null,
+            "text": "For warfare and for triumph"
+          },
+          {
+            "dynamic": null,
+            "text": "As weapons unto Thee"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh blissful self-surrender"
+          },
+          {
+            "dynamic": null,
+            "text": "To live my Lord by Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Now Son of God my Saviour"
+          },
+          {
+            "dynamic": null,
+            "text": "Live out Thy life in me"
+          },
+          {
+            "dynamic": null,
+            "text": "I’m Thine o blessed Jesus"
+          },
+          {
+            "dynamic": null,
+            "text": "Wash’d in Thy precious blood"
+          },
+          {
+            "dynamic": null,
+            "text": "Sealed by Thy Holy Spirit"
+          },
+          {
+            "dynamic": null,
+            "text": "A sacrifice to God"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "My all is on the altar"
+        },
+        {
+          "dynamic": null,
+          "text": "Lord, I am all Thine own"
+        },
+        {
+          "dynamic": null,
+          "text": "Oh may my faith ne’er falter"
+        },
+        {
+          "dynamic": null,
+          "text": "Lord, keep me Thine alone"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 749,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "7.6.7.6.D.",
+    "title": "Ki eyin ki o fi ara nyin fun Olorun li ebo aaye",
+    "scripture": "Rom. 12:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Emi, okan at’ara;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu mo fi fun O;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ebo mimo lati"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma je Tire titi,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Mo fi ara mi rubo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu Tire l’emi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ’gbagbo mi mase ye"
+          },
+          {
+            "dynamic": "di",
+            "text": "Se mi n’tire nikan."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu, Olugbala nla,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo gbeke mi le O;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo wa igbala nla Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo bere ’leri Re;"
+          },
+          {
+            "dynamic": "di",
+            "text": "Mo gba aya ara mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Kuro labe ese;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo fi fun b’ohun elo"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati lo si segun."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Mo f’ise t’ara sile"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nle wa l’odo RE,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu Olugbala mi,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "F’emi Re sinu mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Tire li emi, Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’a f’eje Re we mo"
+          },
+          {
+            "dynamic": null,
+            "text": "T’Emi ti ya si mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ebo fun Olorun."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

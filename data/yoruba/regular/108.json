@@ -1,0 +1,96 @@
+{
+  "id": 108,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "7.7.7.7.",
+  "title": "A wa si nyin oruke re laelae.",
+  "scripture": "OD. 44:8.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "F’oruk’ Olorun loke,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O lagbara at’ola,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun ibigbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "N’iyin ati ogo wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "F’oruko Krist’ Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Om’Olorun ti a bi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Krist’ t’O da ohun gbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni k’a san ’yin ailopin."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "F’Olorun Emi Mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni k’iyin pipe wa lae,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu Baba at’Omo."
+        },
+        {
+          "dynamic": null,
+          "text": "Okan l’oruko, Togo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Orin t’a ti ko koja,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ao si ma ko lae leyi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki awon iran ti mbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Dapo korin didun na."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

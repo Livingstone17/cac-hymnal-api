@@ -1,0 +1,364 @@
+{
+  "id": 940,
+  "type": "regular",
+  "english": {
+    "id": 940,
+    "language": "english",
+    "type": "regular",
+    "category": "DEATH & BURIAL",
+    "meter": "S.M.",
+    "title": "Hush! blessed are the dead",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hush! blessed are the dead"
+          },
+          {
+            "dynamic": null,
+            "text": "In Jesus’ arms who rest,"
+          },
+          {
+            "dynamic": null,
+            "text": "And lean their weary head"
+          },
+          {
+            "dynamic": null,
+            "text": "Forever on His breast."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh beatific sight!"
+          },
+          {
+            "dynamic": null,
+            "text": "No darkling veil between,"
+          },
+          {
+            "dynamic": null,
+            "text": "They see the Light of Light,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whom here they loved unseen."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "For them the wild is past"
+          },
+          {
+            "dynamic": null,
+            "text": "with all its toil and care;"
+          },
+          {
+            "dynamic": null,
+            "text": "Its with’ring midnight blast,"
+          },
+          {
+            "dynamic": null,
+            "text": "Its fiery noonday glare!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Them the Good Shepherd leads,"
+          },
+          {
+            "dynamic": null,
+            "text": "Where storms are never rife,"
+          },
+          {
+            "dynamic": null,
+            "text": "In tranquil dewy meads"
+          },
+          {
+            "dynamic": null,
+            "text": "Beside the Fount of Life."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Our only are the tears,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who weep around their tomb;"
+          },
+          {
+            "dynamic": null,
+            "text": "The light of bygone years"
+          },
+          {
+            "dynamic": null,
+            "text": "And shadowing year is to me."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Their voice, their touch, their smile,"
+          },
+          {
+            "dynamic": null,
+            "text": "Those love springs flowing o’er;"
+          },
+          {
+            "dynamic": null,
+            "text": "Earth for its little while"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall never know them more."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O tender hearts and true,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our long last vigil kept,"
+          },
+          {
+            "dynamic": null,
+            "text": "We weep and mourn for you;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nor blame us: Jesus wept."
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "But soon at break of day"
+          },
+          {
+            "dynamic": null,
+            "text": "His calm almighty voice,"
+          },
+          {
+            "dynamic": null,
+            "text": "Stronger than death, shall say,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awake,-Arise, - Rejoice."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 940,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IKÚ, ISINKU ATI IRETI AJINDE",
+    "meter": "6.6.6.6",
+    "title": "Ibukun ni fun oku ti o ku nipa ti Oluwa.",
+    "scripture": "Ifi. 14:13.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Ibukun ni f’oku"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o simi le Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon t’o gb’ori won"
+          },
+          {
+            "dynamic": null,
+            "text": "Le okan aya Re"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Iran ’bukun l’eyi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko si b’oju l’arin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won ri Eni ’mole"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti won ti fe l’airi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Won bo lowo aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu aniyan re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Won bo lowo ewu"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o rin l’osan, l’oru."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Oluso-Agutan"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibit’ iji ki ja,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu won lo si papa"
+          },
+          {
+            "dynamic": null,
+            "text": "L’eba omi iye."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lor’ iboji won"
+          },
+          {
+            "dynamic": null,
+            "text": "L’awa nsokun loni"
+          },
+          {
+            "dynamic": null,
+            "text": "Won j’en ’ire fun wa"
+          },
+          {
+            "dynamic": null,
+            "text": "T’a ki y’o gbagbe lae."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "A k’y’o gb’ohun won mo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun ife didun"
+          },
+          {
+            "dynamic": null,
+            "text": "Lat’ oni lo, aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki o tun mo won mo"
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Eyin oninure,"
+          },
+          {
+            "dynamic": null,
+            "text": "E fi wa sile lo"
+          },
+          {
+            "dynamic": "f",
+            "text": "A o sokun yin titi"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Jesu pa sokun ri."
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Sugbon a fe gb'ohub"
+          },
+          {
+            "dynamic": null,
+            "text": "Olodumare na;"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o ko, y’o si wipe,"
+          },
+          {
+            "dynamic": null,
+            "text": "\"E jinde, e si yo”"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

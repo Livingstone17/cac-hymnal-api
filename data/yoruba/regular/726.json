@@ -1,0 +1,180 @@
+{
+  "id": 726,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "C.M.",
+  "title": "Awon ogun orun si nto O lehin.",
+  "scripture": "Ifi. 19:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Omo Olorun nip s’ogun,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ati gb’ade Oba;"
+        },
+        {
+          "dynamic": null,
+          "text": "Opagun Re si nfe lele."
+        },
+        {
+          "dynamic": null,
+          "text": "Ta lo ’s’om’ ogun Re?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Eni t’o le mu ago na,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o le bori ’rora,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "T’o le gbe agbelebu Re,"
+        },
+        {
+          "dynamic": "f",
+          "text": "On ni om’ ogun Re"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ajeriku ti o ko ku,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o r’orun si sile;"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o ri Oluwa Re loke,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o pe k’O gba On la."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "Pelu idariji l’enu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ’rora iku,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "O bebe f’awon t’o np’a lo,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Tani le se bi Re?"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Egbe mimo; awon wonni;"
+        },
+        {
+          "dynamic": null,
+          "text": "T’Emi Mimo ba le,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon akoni mejila;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ko ka iku si."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Won f’aya ran ida ota,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won ba eranko ja,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Won f’orun won lele fun’ku"
+        },
+        {
+          "dynamic": null,
+          "text": "Tani le se bi won?"
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Egbe ogun t’agba t’ewe,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’okunrin l’obinrin"
+        },
+        {
+          "dynamic": null,
+          "text": "Won y’ite Olugbala ka."
+        },
+        {
+          "dynamic": null,
+          "text": "Won wo aso funfun."
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Won de oke orun giga,"
+        },
+        {
+          "dynamic": "di",
+          "text": "N’nu ewu on 'ponju:"
+        },
+        {
+          "dynamic": "p",
+          "text": "Olorun fun wa l’agbara"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki a le se bi won."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,115 @@
+{
+  "id": 831,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "9.9.9.8. & Ref.",
+  "title": "Ore ofe mi to fun o.",
+  "scripture": "II Kor. 12:9",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Awon to gbekele Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Yio bori igbi idanwo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nitori ileri yi daju,"
+        },
+        {
+          "dynamic": null,
+          "text": "“Ore-ofe mi to fun o”"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Manna lat’orun li eyi je"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun awon ero mimo l’ona"
+        },
+        {
+          "dynamic": null,
+          "text": "T’eru npa, to si nwa isimi,"
+        },
+        {
+          "dynamic": null,
+          "text": "“Ore-ofe Mi to fun o”"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Larin ire ije ti iye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi are tile mu o subu:"
+        },
+        {
+          "dynamic": null,
+          "text": "Tun dide, ko si te siwaju;"
+        },
+        {
+          "dynamic": null,
+          "text": "“Ore-ofe Mi to fun o”"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Idanwo ati iyemeji"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ewu ko le ba ni l’eru;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Tori mo di ileri yi mu:"
+        },
+        {
+          "dynamic": null,
+          "text": "“Ore-ofe Mi to fun O”."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Ore-ofe mi to fun o"
+      },
+      {
+        "dynamic": null,
+        "text": "Ore-ofe mi to fun o"
+      },
+      {
+        "dynamic": null,
+        "text": "Ore-ofe ti ko l’egbe:"
+      },
+      {
+        "dynamic": null,
+        "text": "Ore-ofe mi to fun o."
+      }
+    ]
+  }
+}

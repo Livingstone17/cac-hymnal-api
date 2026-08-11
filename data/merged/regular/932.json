@@ -1,0 +1,280 @@
+{
+  "id": 932,
+  "type": "regular",
+  "english": {
+    "id": 932,
+    "language": "english",
+    "type": "regular",
+    "category": "FELLOWSHIP & PARTING",
+    "meter": "S.M.",
+    "title": "With the sweet word of peace",
+    "scripture": "II Thess. 3:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "With the sweet word of peace"
+          },
+          {
+            "dynamic": null,
+            "text": "We bid our brethren go;"
+          },
+          {
+            "dynamic": null,
+            "text": "Peace, as a river, to increase"
+          },
+          {
+            "dynamic": null,
+            "text": "And ceaseless flow."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "With the calm word of pray’r"
+          },
+          {
+            "dynamic": null,
+            "text": "We earnestly commend"
+          },
+          {
+            "dynamic": null,
+            "text": "Our brethren to Thy watchful care,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eternal Friend!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "With the dear word of love"
+          },
+          {
+            "dynamic": null,
+            "text": "We give our brief farewell;"
+          },
+          {
+            "dynamic": null,
+            "text": "Our love below, and Thine above,"
+          },
+          {
+            "dynamic": null,
+            "text": "With them shall dwell."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "With the strong word of faith"
+          },
+          {
+            "dynamic": null,
+            "text": "We stay ourselves on Thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "That Thou, O Lord, in life and death"
+          },
+          {
+            "dynamic": null,
+            "text": "Their help shall be."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Then the bright word of hope"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall on our parting gleam,"
+          },
+          {
+            "dynamic": null,
+            "text": "And tell of joys beyond the scope"
+          },
+          {
+            "dynamic": null,
+            "text": "Of earth-born dream."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Farewell; in hope, and love,"
+          },
+          {
+            "dynamic": null,
+            "text": "In faith, and peace, and prayer,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till He whose home is ours above"
+          },
+          {
+            "dynamic": null,
+            "text": "Unite us there."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 932,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA FUN ARINRIN-AJO ATI IPINYA",
+    "meter": "6.6.8.4.",
+    "title": "Ki Oluwa alafia tikarare, ma fun yin ni alafia nigbagbogbo.",
+    "scripture": "II Tes. 3:16.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Oro alafia"
+          },
+          {
+            "dynamic": null,
+            "text": "L’a fi sin yin, ara,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "K’ alafia bi odo nla"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma ba yin lo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "N’nu oro adura,"
+          },
+          {
+            "dynamic": null,
+            "text": "A fawon ara wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Le iso Oluwa lowo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ore tooto."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oro ife didun"
+          },
+          {
+            "dynamic": null,
+            "text": "L’a fi p’odigbose,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife wa ati t’Olorun"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o ba won gbe."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Oro ’gbagbo lile,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni igbekele wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe, Oluwa y’o se ’ranwo"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigba gbogbo."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oro ’reti didun"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o mu ’pinya wa dun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o SO ayo t’o le dun ju"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayo t’aye."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "O digbose ara;"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ife ati ’gbagbo"
+          },
+          {
+            "dynamic": "p",
+            "text": "Tit’ao fi tun pade l’oke"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ile l’orun."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

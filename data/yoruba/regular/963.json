@@ -1,0 +1,154 @@
+{
+  "id": 963,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN NIPA AWON ENIA OLORUN",
+  "meter": "6.6.6.6.8.8.",
+  "title": "Sugbon nisisiyi won nfe ilu kan ti O dara ju belo.",
+  "scripture": "Heb. 11:16",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jerusalem’ t’orun"
+        },
+        {
+          "dynamic": null,
+          "text": "L’orin mi, ilu mi!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile mi bi mba ku;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ekun ibukun mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibi ayo!"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbawo ni"
+        },
+        {
+          "dynamic": null,
+          "text": "U n o r’oju Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun mi?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Nibe l’Oba mi wa,"
+        },
+        {
+          "dynamic": "p",
+          "text": "T’a da l’ebi l’aye;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Angeli nkorin fun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won si nteriba fun."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Patriark igbani,"
+        },
+        {
+          "dynamic": null,
+          "text": "Par’ayo won nibe"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon woli, won nwo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Omo Alade won!"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Nibe ni mo le ri"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon Aposteli;"
+        },
+        {
+          "dynamic": null,
+          "text": "At’awon akorin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nlu harpu wura"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ni agbala wonni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni awon Martir wa;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Won wo aso ala,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo bo ogbe won."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "T’emi yi sa su mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mo ngb’ago Kedar;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko si ’ru yi loke,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibe ni mo fe lo"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

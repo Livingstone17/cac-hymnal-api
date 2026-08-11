@@ -1,0 +1,96 @@
+{
+  "id": 449,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "8.7.8.7.",
+  "title": "Oluwa wipe, wa nisisiyi Bi nyin ba ri bi ododo, nwon fun bi sno.",
+  "scripture": "Isa. 1:18",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Elese wa sodo"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu Eni t’o wa gba o la;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’o gbe ara re wo"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati ru irora re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Olodumare ni Eni"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o fi emi Re fun o;"
+        },
+        {
+          "dynamic": null,
+          "text": "Orun at’aye y’o koja"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon On wa titi lae"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ki ojo aye re to pin,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’iku to p’oju re de,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Yara, wa Olugbala re,"
+        },
+        {
+          "dynamic": "f",
+          "text": "K’akoko na to koja."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Gbo b’ohun Re ti nkepe o,"
+        },
+        {
+          "dynamic": null,
+          "text": "“Elese wa sodo Mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko eru re na to Mi wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbagbo, reti, ma beru’’"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

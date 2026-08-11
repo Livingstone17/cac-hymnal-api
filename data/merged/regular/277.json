@@ -1,0 +1,238 @@
+{
+  "id": 277,
+  "type": "regular",
+  "english": {
+    "id": 277,
+    "language": "english",
+    "type": "regular",
+    "category": "REGENERATION",
+    "meter": "8.6.8.6.",
+    "title": "This is Jehovah’s great command",
+    "scripture": "John 3:5",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "This is Jehovah’s great command,"
+          },
+          {
+            "dynamic": null,
+            "text": "And ever it shall be,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let sinners like you and like me"
+          },
+          {
+            "dynamic": null,
+            "text": "Be regenerated."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Our paths no doubt, shall be darken’d"
+          },
+          {
+            "dynamic": null,
+            "text": "If we are still in sin;"
+          },
+          {
+            "dynamic": null,
+            "text": "His kingdom then we cannot see"
+          },
+          {
+            "dynamic": null,
+            "text": "If we’re not born again."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "If we are baptised many times,"
+          },
+          {
+            "dynamic": null,
+            "text": "Vanity shall they be;"
+          },
+          {
+            "dynamic": null,
+            "text": "It cannot wash away our sins"
+          },
+          {
+            "dynamic": null,
+            "text": "If we’re not born again."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All the evil works that we do"
+          },
+          {
+            "dynamic": null,
+            "text": "Without the help of God,"
+          },
+          {
+            "dynamic": null,
+            "text": "They cannot renew all our hearts"
+          },
+          {
+            "dynamic": null,
+            "text": "If we ‘re not born again."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Depart from thy daily sins now,"
+          },
+          {
+            "dynamic": null,
+            "text": "Cut satan’s chain away;"
+          },
+          {
+            "dynamic": null,
+            "text": "Believe the Lord with all thy hearts,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou shalt be born again."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 277,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ATUNBI",
+    "meter": "C.M.",
+    "title": "Bikosepe a tun eniyan bi nipa omi ati nipa Emi on ki yoo le WO ijoba Olorun.",
+    "scripture": "Jn. 3:5",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Eyi l’ase nla Jehofa"
+          },
+          {
+            "dynamic": null,
+            "text": "Yoo wa titi lae"
+          },
+          {
+            "dynamic": null,
+            "text": "Elese b’iwo at’ emi,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a tun gbogbo wa bi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Okunkun y’o je ipa wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ a wa ninu ese;"
+          },
+          {
+            "dynamic": null,
+            "text": "A ki o ri ijoba Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi a ko d’ atunbi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Bi baptisi wa je ’gbarun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Asan ni gbogbo re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyi ko le w’ ese wa nu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi a ko tun wa bi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Wo ise were ti a nse,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko ni iranwo Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Won ko s’okan wa di otun,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ awa ko d’atunbi."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "LO kuro ninu ese re"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ja ewon Esu nu;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Gba Kristi gbo tokantokan"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Iwo o d’atunbi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

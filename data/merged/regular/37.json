@@ -1,0 +1,238 @@
+{
+  "id": 37,
+  "type": "regular",
+  "english": {
+    "id": 37,
+    "language": "english",
+    "type": "regular",
+    "category": "THE LORD'S DAY & WORSHIP",
+    "meter": "13.10.13.10.",
+    "title": "O worship the Lord in the beauty of holiness!",
+    "scripture": "Ps. 96:9",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O worship the Lord in the beauty of holiness!"
+          },
+          {
+            "dynamic": null,
+            "text": "Bow down before Him, His glory proclaim;"
+          },
+          {
+            "dynamic": null,
+            "text": "With gold of obedience and incense of lowliness."
+          },
+          {
+            "dynamic": null,
+            "text": "Kneel and adore Him, the Lord is His name."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Low at His feet lay thy burden of carefulness,"
+          },
+          {
+            "dynamic": null,
+            "text": "High on His heart He will bear it for thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Comfort thy sorrows, and answer thy prayerfulness,"
+          },
+          {
+            "dynamic": null,
+            "text": "Guiding thy steps as may best for thee be."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fear not to enter His courts in the slenderness."
+          },
+          {
+            "dynamic": null,
+            "text": "Of the poor wealth thou wouldst reckon as thine:"
+          },
+          {
+            "dynamic": null,
+            "text": "Truth in its beauty and love in its tenderness;"
+          },
+          {
+            "dynamic": null,
+            "text": "These are the offerings to lay on His shine."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "These, though we bring them in trembling and fearfulness,"
+          },
+          {
+            "dynamic": null,
+            "text": "He will accept for the name that is dear;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mornings of joy give for evenings of tearfulness."
+          },
+          {
+            "dynamic": null,
+            "text": "Trust for our trembling, and hope for our fear."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "0 worship the Lord in the beauty of holiness!"
+          },
+          {
+            "dynamic": null,
+            "text": "Bow down before Him. His glory proclaim:"
+          },
+          {
+            "dynamic": null,
+            "text": "With gold of obedience and incense of lowliness,"
+          },
+          {
+            "dynamic": null,
+            "text": "Kneel, and adore Him, the Lord In His name."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 37,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN ALE",
+    "meter": "13.10.13.10",
+    "title": "E ma sin Oluw Ewa iwa mimo.",
+    "scripture": "OD 96:9",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "E sin Oluwa ninu ewa iwa mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "Wole fun k’esi pokik’ ogo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu wura ‘gboran ati turari ‘rele"
+          },
+          {
+            "dynamic": null,
+            "text": "W wole fun Un k’e si juba Re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Gbe eru aniyan yin lele lese Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o si ti ka Re ba yin gbe d’ori;"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o tu o ninu, yo si gbo adura re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o to ‘sise re bo ti to fun o"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ma beru lati wo agbala Re, pelu"
+          },
+          {
+            "dynamic": null,
+            "text": "Kiun ninu oro t’o le pe n tire;"
+          },
+          {
+            "dynamic": "Cr",
+            "text": "Ewa otito ati ife owuro,"
+          },
+          {
+            "dynamic": "F",
+            "text": "ebo wonyi la nbere lowo re"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "B’a tile m’awon wonyi wa ni ‘wariri"
+          },
+          {
+            "dynamic": "Cr",
+            "text": "On y’o gba won l’oruko to sowon,"
+          },
+          {
+            "dynamic": "F",
+            "text": "ayo owuro y’o dipo ekun ale"
+          },
+          {
+            "dynamic": null,
+            "text": "Ireti kikun y’o dipo eru."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "E sin Oluwa ninu ewa iwa mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wole fun k’e si pokik’ogo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu wura ‘gboran ati turari ‘rele."
+          },
+          {
+            "dynamic": null,
+            "text": "E wole fun Un ke si juba Re."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

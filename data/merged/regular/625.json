@@ -1,0 +1,243 @@
+{
+  "id": 625,
+  "type": "regular",
+  "english": {
+    "id": 625,
+    "language": "english",
+    "type": "regular",
+    "category": "TRUST & PROVIDENCE",
+    "meter": "11.12.11.&.Ref.",
+    "title": "In some way or other the Lord will provide",
+    "scripture": "Ps 34:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In some way or other the"
+          },
+          {
+            "dynamic": null,
+            "text": "Lord will provide"
+          },
+          {
+            "dynamic": null,
+            "text": "It may not be my way, it may"
+          },
+          {
+            "dynamic": null,
+            "text": "not be thy way"
+          },
+          {
+            "dynamic": null,
+            "text": "And yet, in His own way, the"
+          },
+          {
+            "dynamic": null,
+            "text": "Lord will provide."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "At some time or other,"
+          },
+          {
+            "dynamic": null,
+            "text": "The Lord will provide,"
+          },
+          {
+            "dynamic": null,
+            "text": "It may not be my time,"
+          },
+          {
+            "dynamic": null,
+            "text": "It may lot be thy time,"
+          },
+          {
+            "dynamic": null,
+            "text": "And yet, in His own time,"
+          },
+          {
+            "dynamic": null,
+            "text": "The Lord will provide."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Despond then no longer,"
+          },
+          {
+            "dynamic": null,
+            "text": "The Lord will provide"
+          },
+          {
+            "dynamic": null,
+            "text": "And this be the token,"
+          },
+          {
+            "dynamic": null,
+            "text": "No ward He hath spoken"
+          },
+          {
+            "dynamic": null,
+            "text": "Was ever yet broken"
+          },
+          {
+            "dynamic": null,
+            "text": "The Lord will provide."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "March on then right boldly,"
+          },
+          {
+            "dynamic": null,
+            "text": "The sea shall divide,"
+          },
+          {
+            "dynamic": null,
+            "text": "The pathway made glorious,"
+          },
+          {
+            "dynamic": null,
+            "text": "With shouting victorious"
+          },
+          {
+            "dynamic": null,
+            "text": "Well join in die chorus,"
+          },
+          {
+            "dynamic": null,
+            "text": "The Lord will provide."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Then we’ll trust in the Lord, and"
+        },
+        {
+          "dynamic": null,
+          "text": "He will provide;"
+        },
+        {
+          "dynamic": null,
+          "text": "Yes, well trust in the Lord, and"
+        },
+        {
+          "dynamic": null,
+          "text": "He will provide."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 625,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBEKELE",
+    "meter": "11.12.11.",
+    "title": "Awon ti n wa Oluwa ki yio se alaini ohun ti o dara.",
+    "scripture": "OD. 34:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Li onakona, “Oluwa y’o pese”"
+          },
+          {
+            "dynamic": null,
+            "text": "O le s’ais’ ona mi, o le sai se tire,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon l’ona ara Re li On o pese!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "L’akoko t’o ye, “Oluwa y’o pese”"
+          },
+          {
+            "dynamic": null,
+            "text": "O le ma se ’gba mi, o le ma se ’gba re,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’akoko Tire, “Oluwa y’o pese.”"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ma beru tori “Oluwa y’o pese”"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyi ni ’leri Re, ko s’oro ti O SO"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti si yipada: “Oluwa y’o pese”."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Yan lo l’aibikita okun y’o pinya"
+          },
+          {
+            "dynamic": null,
+            "text": "A o f’orin isegun se ona Re l’ogo"
+          },
+          {
+            "dynamic": null,
+            "text": "A o jumo gberin, “Oluwa y’o pese”."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "A o gbeke l’Oluwa On y’o si pese;"
+        },
+        {
+          "dynamic": null,
+          "text": "Loto, ao gbeke l’E On y’o si pese."
+        }
+      ]
+    }
+  }
+}

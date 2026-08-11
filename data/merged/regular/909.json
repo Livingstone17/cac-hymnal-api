@@ -1,0 +1,324 @@
+{
+  "id": 909,
+  "type": "regular",
+  "english": {
+    "id": 909,
+    "language": "english",
+    "type": "regular",
+    "category": "THE MINISTRY",
+    "meter": "7.6.7.6.D.",
+    "title": "Lord of the living harvest",
+    "scripture": "I Cor. 15:58",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord of the living harvest"
+          },
+          {
+            "dynamic": null,
+            "text": "That whitens o’er the plain,"
+          },
+          {
+            "dynamic": null,
+            "text": "Where angels soon shall gather"
+          },
+          {
+            "dynamic": null,
+            "text": "Their sheaves of golden grain,"
+          },
+          {
+            "dynamic": null,
+            "text": "Accept these hands to labor,"
+          },
+          {
+            "dynamic": null,
+            "text": "These hearts to trust and love,"
+          },
+          {
+            "dynamic": null,
+            "text": "And deign with them to hasten"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy kingdom from above."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "As labourers in Thy vineyard,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lord, send them out to be"
+          },
+          {
+            "dynamic": null,
+            "text": "Content to bear the burden"
+          },
+          {
+            "dynamic": null,
+            "text": "Of weary days for Thee."
+          },
+          {
+            "dynamic": null,
+            "text": "To ask no other wages"
+          },
+          {
+            "dynamic": null,
+            "text": "When Thou shalt call them home"
+          },
+          {
+            "dynamic": null,
+            "text": "But to have shared the travail"
+          },
+          {
+            "dynamic": null,
+            "text": "that makes Thy kingdom come."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Be with them, God the Father;"
+          },
+          {
+            "dynamic": null,
+            "text": "Be with them, God the Son;"
+          },
+          {
+            "dynamic": null,
+            "text": "And God the Holy Spirit,"
+          },
+          {
+            "dynamic": null,
+            "text": "Most blessed Three in One."
+          },
+          {
+            "dynamic": null,
+            "text": "Make them Thy faithful servants"
+          },
+          {
+            "dynamic": null,
+            "text": "Thee rightly to adore"
+          },
+          {
+            "dynamic": null,
+            "text": "And fill them with Thy fullness"
+          },
+          {
+            "dynamic": null,
+            "text": "now and evermore."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O come, Thou Holy Spirit,"
+          },
+          {
+            "dynamic": null,
+            "text": "And fill our souls with light;"
+          },
+          {
+            "dynamic": null,
+            "text": "Clothe us in spotless raiment,"
+          },
+          {
+            "dynamic": null,
+            "text": "In linen clean and white;"
+          },
+          {
+            "dynamic": null,
+            "text": "Within Thy sacred temple"
+          },
+          {
+            "dynamic": null,
+            "text": "Be with us, where we stand,"
+          },
+          {
+            "dynamic": null,
+            "text": "And sanctify Thy people"
+          },
+          {
+            "dynamic": null,
+            "text": "Throughout this happy land."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 909,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE SI ISE IRANSE",
+    "meter": "7.6.7.6.d",
+    "title": "E ma duro sinsin laiyese. Ki e si mapo Si ni ise Oluwa nigbagbogbo",
+    "scripture": "I Kor. 15:58",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oluwa ‘kore emi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu oko aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibi t’awon angeli,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o ko iti won jo,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Gb’awon wonyi fun ‘se Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi ife s’okan won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je k’a ti owo won mu,"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Joba Re yara de."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Fi won se alagbase"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ogba Re, Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun won ni itelorun"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati sise fun O;"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Gbat’ O ba pe won rele"
+          },
+          {
+            "dynamic": "di",
+            "text": "Je k’o te won lorun"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe awon pin n’nu lala"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nmu ‘joba Re bo"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ma wa pelu won, Baba"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma ba won gbe Omo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma so won, Emi Mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "Metalokan laelae"
+          },
+          {
+            "dynamic": "di",
+            "text": "Fi won joye alufa"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati f’oto sin O"
+          },
+          {
+            "dynamic": null,
+            "text": "Si fi ore re kun won"
+          },
+          {
+            "dynamic": null,
+            "text": "Loni ati laelae"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Wa, iwo Emi Mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi imole kun wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi ewu ailabawon"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo wa ka fun alulau,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu wa b’a ti duro"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu ile mimo Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ya eeyan Re si mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni gbogbo ile yi"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

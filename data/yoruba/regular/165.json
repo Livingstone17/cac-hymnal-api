@@ -1,0 +1,186 @@
+{
+  "id": 165,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IBI ATI ISE JESU",
+  "meter": "8.7.8.7.8.7.",
+  "title": "A wa si wa foribale fun",
+  "scripture": "Mat. 2:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Onigbagbo, e bu s’ayo!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo nla l’eyi fun wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’orun fayo korin kikan,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ igbo at’odan gberin."
+        },
+        {
+          "dynamic": "ff",
+          "text": "Eho! Eyo! Eho! eyo!"
+        },
+        {
+          "dynamic": null,
+          "text": "Okun at’odo gbogbo!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "E jumo yo, gbogbo eda,"
+        },
+        {
+          "dynamic": null,
+          "text": "Laye ati lorun;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ki gbogbo ohun alaye"
+        },
+        {
+          "dynamic": null,
+          "text": "Nile loke yin Jesu."
+        },
+        {
+          "dynamic": null,
+          "text": "E f’ogo fun, E f’ogo fun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oba nla t’a bi loni!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Gb’ohun yin ga, “Omo Afrik”"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyin iran Yoruba;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ke ‘Hosana!” l’ohun goro"
+        },
+        {
+          "dynamic": null,
+          "text": "Jake-jado ile wa."
+        },
+        {
+          "dynamic": null,
+          "text": "K’oba gbogbo, K’oba gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Juba Jesu Oba wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "E damuso! E damuso!"
+        },
+        {
+          "dynamic": "ff",
+          "text": "E ho ye! k’e si ma yo."
+        },
+        {
+          "dynamic": null,
+          "text": "Itegun esu fo wayi,"
+        },
+        {
+          "dynamic": null,
+          "text": "“Iru-omobirin” de!"
+        },
+        {
+          "dynamic": null,
+          "text": "Aleluya! Aleluya!"
+        },
+        {
+          "dynamic": null,
+          "text": "Olurapada, Oba."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "E gb’ohun yin ga,"
+        },
+        {
+          "dynamic": null,
+          "text": "Serafu, Kerubu, leba ite;"
+        },
+        {
+          "dynamic": null,
+          "text": "Angeli at’ eyin mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu gbogbo ogun orun,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ebawayo! Ebawayo!"
+        },
+        {
+          "dynamic": null,
+          "text": "Odun idasile de."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Metalokan, Eni Mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Baba, Olodumare,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi Mimo, Olutunu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu, Olurapada,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba iyin wa, Gba iyin wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo nikan l’ogo ye fun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

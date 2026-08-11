@@ -1,0 +1,159 @@
+{
+  "id": 973,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN NIPA AWON ENIA OLORUN",
+  "meter": "10.10.10.10.",
+  "title": "Isimi kan ku fun awon eniyan Olorun",
+  "scripture": "Heb. 4:9",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Kini ’simi ayo; ailopin ni"
+        },
+        {
+          "dynamic": null,
+          "text": "T’awon angel at’awon mimo ni?"
+        },
+        {
+          "dynamic": "mp",
+          "text": "’Simi f’alare, f’awon asegun,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Nibe l’Olorun je ohun gbogbo"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Tal’Oba na, tani yi ’te Re ka?"
+        },
+        {
+          "dynamic": "p",
+          "text": "Irora itura Re ha ti ri?"
+        },
+        {
+          "dynamic": "mf",
+          "text": "So fun ni, eyin ti njosin nibe"
+        },
+        {
+          "dynamic": null,
+          "text": "B’ahon le so titobi ayo na"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jerusalem toto ilu mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’alafia re j’ayo ailopin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ar’ohun t’a nfe n’nu re, ka to wi,"
+        },
+        {
+          "dynamic": null,
+          "text": "A si rigba ju eyit’ a nfe lo"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "L’agbara Oba wa, wahala tan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Laiberu, l’a o ma korin Sion"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa; niwaju Re, l’ao ma fi"
+        },
+        {
+          "dynamic": null,
+          "text": "Idahun ’fe han f’ebun ife Re"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "'Simi ko le tele, ’simi nibe"
+        },
+        {
+          "dynamic": null,
+          "text": "Enikan ni ’simi ti nw’ oju re,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Nibe, orin Jubeli ko le tan;"
+        },
+        {
+          "dynamic": "mp",
+          "text": "T’awon mimo at’angeli y’o ko."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "L’aye yi, pelu ’gbagbo at’adua"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ao ma s’aferi ’le Baba orun"
+        },
+        {
+          "dynamic": "f",
+          "text": "Bi igbekun ti nti Babiloni"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Pada lo si ilu Jerusalem."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Nisiyi, a wole niwaju Re."
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ti Eni ti ohun gbogbo ise"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ninu eni ti Baba at’Omo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati Emi je okansoso."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

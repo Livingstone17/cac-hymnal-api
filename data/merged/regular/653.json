@@ -1,0 +1,275 @@
+{
+  "id": 653,
+  "type": "regular",
+  "english": {
+    "id": 653,
+    "language": "english",
+    "type": "regular",
+    "category": "HOPE & SECOND COMING",
+    "meter": "6.4.6.7.7. & Ref.",
+    "title": "Jesus may come today",
+    "scripture": "James 5:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus may come today"
+          },
+          {
+            "dynamic": null,
+            "text": "Glad day, glad day!"
+          },
+          {
+            "dynamic": null,
+            "text": "And I would see my Friend"
+          },
+          {
+            "dynamic": null,
+            "text": "Dangers and troubles would end"
+          },
+          {
+            "dynamic": null,
+            "text": "If Jesus should come today."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I may go home today"
+          },
+          {
+            "dynamic": null,
+            "text": "Glad day, glad day!"
+          },
+          {
+            "dynamic": null,
+            "text": "Seemeth I hear their song"
+          },
+          {
+            "dynamic": null,
+            "text": "Hail to the radiant throng"
+          },
+          {
+            "dynamic": null,
+            "text": "If I should go home today."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Why should I anxious be?"
+          },
+          {
+            "dynamic": null,
+            "text": "Glad day, glad day!"
+          },
+          {
+            "dynamic": null,
+            "text": "Lights appear on the shore"
+          },
+          {
+            "dynamic": null,
+            "text": "Storms will affright nevermore"
+          },
+          {
+            "dynamic": null,
+            "text": "For He is “at hand\" today."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Faithful Till be today"
+          },
+          {
+            "dynamic": null,
+            "text": "Glad day, glad day!"
+          },
+          {
+            "dynamic": null,
+            "text": "And I will freely tell"
+          },
+          {
+            "dynamic": null,
+            "text": "Why I should love Him so well"
+          },
+          {
+            "dynamic": null,
+            "text": "For He is my all today."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Glad day, glad day!"
+        },
+        {
+          "dynamic": null,
+          "text": "Is it the crowning day?"
+        },
+        {
+          "dynamic": null,
+          "text": "I'll live for today, nor anxious be"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus my Lord I soon shall see"
+        },
+        {
+          "dynamic": null,
+          "text": "Glad day, glad day!"
+        },
+        {
+          "dynamic": null,
+          "text": "Is it the crowning day?"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 653,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IRETI ORUN",
+    "meter": "6.4.6.7.7.",
+    "title": "E fi okan nyin bale; nitori ipadawa Oluwa ku si dede.",
+    "scripture": "Jak. 5:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu le de loni"
+          },
+          {
+            "dynamic": null,
+            "text": "Ojo ayo!"
+          },
+          {
+            "dynamic": "f",
+            "text": "Un o si ri Ore mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo wahala y’o tan"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi Jesu ba de loni."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Boya un o lo loni"
+          },
+          {
+            "dynamic": null,
+            "text": "Ojo ayo!"
+          },
+          {
+            "dynamic": "f",
+            "text": "Dabi eni ngb’ohun"
+          },
+          {
+            "dynamic": null,
+            "text": "Orin awon ayanfe"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi pe loni ni uno lo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Emi o se kanju"
+          },
+          {
+            "dynamic": null,
+            "text": "Ojo ayo?"
+          },
+          {
+            "dynamic": "f",
+            "text": "Eru ’ji ko ba mi"
+          },
+          {
+            "dynamic": null,
+            "text": "’Mole tan l’ebute na"
+          },
+          {
+            "dynamic": null,
+            "text": "Nitori O wa n’tosi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Un o maje oloto,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ojo ayo!"
+          },
+          {
+            "dynamic": "f",
+            "text": "Un o si makede Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi mo ti feran Re to,"
+          },
+          {
+            "dynamic": null,
+            "text": "On l’ohun gbogbo fun mi."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ojo ayo! Ojo nla Ologo."
+        },
+        {
+          "dynamic": "mp",
+          "text": "Un o fi suru duro d’ojo na"
+        },
+        {
+          "dynamic": null,
+          "text": "Laipe un o ri Oluwa mi"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ojo ayo! Ojo nla Ologo."
+        }
+      ]
+    }
+  }
+}

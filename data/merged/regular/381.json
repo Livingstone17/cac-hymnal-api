@@ -1,0 +1,318 @@
+{
+  "id": 381,
+  "type": "regular",
+  "english": {
+    "id": 381,
+    "language": "english",
+    "type": "regular",
+    "category": "THE HOLY SPIRIT",
+    "meter": "8.8.8.8.8.8.",
+    "title": "Lord, in Thy presence we are met",
+    "scripture": "Act. 4:30",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord, in Thy presence we are met,"
+          },
+          {
+            "dynamic": null,
+            "text": "A full salvation to proclaim;"
+          },
+          {
+            "dynamic": null,
+            "text": "To testify of grace received,"
+          },
+          {
+            "dynamic": null,
+            "text": "Or offered now in Jesus’ Name;"
+          },
+          {
+            "dynamic": null,
+            "text": "Dear Lord, to Thee our Spirits cry,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our every longing satisfy."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We ask Thee, Lord-for Thou art here-"
+          },
+          {
+            "dynamic": null,
+            "text": "Make this a Pentecostal hour,"
+          },
+          {
+            "dynamic": null,
+            "text": "When hung’ring souls from Thee receive"
+          },
+          {
+            "dynamic": null,
+            "text": "Pardon, or purity, or pow’r;"
+          },
+          {
+            "dynamic": null,
+            "text": "Unstop deaf ears, let blind eyes see,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bring souls into Thy liberty."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou knowest sin-sick souls are here,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sick with depravity within,"
+          },
+          {
+            "dynamic": null,
+            "text": "Restless, discouraged, wearied ones,"
+          },
+          {
+            "dynamic": null,
+            "text": "And Thou art here to cleanse from sin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh! speak the word “I will; be whole”"
+          },
+          {
+            "dynamic": null,
+            "text": "And save and sanctify each soul."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Grant to Thy servants boldness now,"
+          },
+          {
+            "dynamic": null,
+            "text": "That faithful they speak Thy Word,"
+          },
+          {
+            "dynamic": null,
+            "text": "By stretching forth Thy hand to heal,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let signs and wonders from the Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "Here in our midst to-day be done,"
+          },
+          {
+            "dynamic": null,
+            "text": "So, Father, glorify Thy Son."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We wait-according to Thy Word,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lord, let it to Thy servants be;"
+          },
+          {
+            "dynamic": null,
+            "text": "May nothing-self; pride, prejudice,"
+          },
+          {
+            "dynamic": null,
+            "text": "Or unbelief-still hinder Thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bless’d Spirit, have unhindered way"
+          },
+          {
+            "dynamic": null,
+            "text": "In yielded hearts and lives to-day."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 381,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "EMI MIMO",
+    "meter": "8.8.8.8.8.8.",
+    "title": "Ki ise ami ati ise iyanu ki o ma se li Oruko Jesu",
+    "scripture": "Ise A. 4:30.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Awa pejo s’iwaju Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati kede ’gbala kikun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati jewo ore ta gba"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa Oruko nla Jesu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Tewo gb’ope wa, Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "Te ongbe okan wa lorun."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Awa mbe O, lakoko yi"
+          },
+          {
+            "dynamic": null,
+            "text": "F’agbara Pentikpsti han;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbati awon ti ongbe ngbe"
+          },
+          {
+            "dynamic": null,
+            "text": "Ri ’dariji on ’wenumo,"
+          },
+          {
+            "dynamic": null,
+            "text": "La oju awon afoju,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si eti awon to di ’ti."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Awon ti eru ese npa"
+          },
+          {
+            "dynamic": null,
+            "text": "Mbe nihin lati gba ’wosan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo awon ta npon loju"
+          },
+          {
+            "dynamic": null,
+            "text": "Lo wa fun idasile won"
+          },
+          {
+            "dynamic": null,
+            "text": "Soro ’wosan ki gbogbo won"
+          },
+          {
+            "dynamic": null,
+            "text": "Le gba iwenumo okan."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "F’igboya fawon ’ranse Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki won wasu tokan tokan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Na owo Re lati wosan"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ise ‘yanu se l’oko Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ka ri agbara Re loni"
+          },
+          {
+            "dynamic": null,
+            "text": "Ka le gbe oruko Re ga."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Awa nduro bi O ti wi"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ko ri fun wa b’oro Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’aigbagbo tab’ igberaga"
+          },
+          {
+            "dynamic": null,
+            "text": "Mase dena agbara Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Joba ninu okan gbogbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa mbe O. Emi Mimo"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

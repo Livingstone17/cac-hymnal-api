@@ -1,0 +1,75 @@
+{
+  "id": 341,
+  "language": "english",
+  "type": "regular",
+  "category": "THE RESURRECTION",
+  "meter": null,
+  "title": "Heaven sing, ye earth rejoice",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Heaven sing, ye earth rejoice,"
+        },
+        {
+          "dynamic": null,
+          "text": "Men and angels join the strain"
+        },
+        {
+          "dynamic": null,
+          "text": "Come, surround Him as He rose"
+        },
+        {
+          "dynamic": null,
+          "text": "Sing the praise of Jesus name."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "The son broke the serpents head"
+        },
+        {
+          "dynamic": null,
+          "text": "Death and Satan all vanquished"
+        },
+        {
+          "dynamic": null,
+          "text": "Captive led captivity"
+        },
+        {
+          "dynamic": null,
+          "text": "By the ascended Saviour."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Thy strife and Thy fight is o’er"
+        },
+        {
+          "dynamic": null,
+          "text": "Enter Thou into thy joy"
+        },
+        {
+          "dynamic": null,
+          "text": "For His own, He intercedes"
+        },
+        {
+          "dynamic": null,
+          "text": "At His Father’s throne on high."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

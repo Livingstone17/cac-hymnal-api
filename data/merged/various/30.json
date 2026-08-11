@@ -1,0 +1,238 @@
+{
+  "id": 30,
+  "type": "various",
+  "english": {
+    "id": 30,
+    "language": "english",
+    "type": "various",
+    "category": "VARIOUS",
+    "meter": null,
+    "title": "I must have the Saviour with me",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I must have the Saviour with me"
+          },
+          {
+            "dynamic": null,
+            "text": "For I dare not walk alone"
+          },
+          {
+            "dynamic": null,
+            "text": "I must feel His presence near me"
+          },
+          {
+            "dynamic": null,
+            "text": "And His arm around me thrown"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I must have the Saviour with me"
+          },
+          {
+            "dynamic": null,
+            "text": "For my faith at best is weak"
+          },
+          {
+            "dynamic": null,
+            "text": "He can whisper words of comfort"
+          },
+          {
+            "dynamic": null,
+            "text": "That no other voice can speak"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I must have the Saviour with me"
+          },
+          {
+            "dynamic": null,
+            "text": "In the onward march of life"
+          },
+          {
+            "dynamic": null,
+            "text": "Thro' the tempest and the sunshine"
+          },
+          {
+            "dynamic": null,
+            "text": "Thro' the battle and the strife"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I must have the Saviour with me"
+          },
+          {
+            "dynamic": null,
+            "text": "And His eye the way must guide"
+          },
+          {
+            "dynamic": null,
+            "text": "Till I reach the vale of Jordan"
+          },
+          {
+            "dynamic": null,
+            "text": "Till I cross the rolling tide."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Then my soul shall fear no ill"
+        },
+        {
+          "dynamic": null,
+          "text": "Let Him lead me where He will"
+        },
+        {
+          "dynamic": null,
+          "text": "I will go without a murmur"
+        },
+        {
+          "dynamic": null,
+          "text": "And His footsteps follow still"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 30,
+    "language": "yoruba",
+    "type": "various",
+    "category": "ORIN ÌYÌN",
+    "meter": null,
+    "title": "Mo ní láti ní O, Jésù",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mo ní láti ní O, Jésù"
+          },
+          {
+            "dynamic": null,
+            "text": "Nkòjẹ́ dá ọ̀nà yìí rìn"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo nfẹ́ rí O nítòsí mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi ọwọ́ Rẹ yí mi ká."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mo ní láti ní O, Jésù"
+          },
+          {
+            "dynamic": null,
+            "text": "Ìgbàgbọ́ mi kò tó nkankan"
+          },
+          {
+            "dynamic": null,
+            "text": "Ọ̀rọ̀ ìtùnú Rẹ nìkan"
+          },
+          {
+            "dynamic": null,
+            "text": "Ló lè fún mi l'agbára."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mo ní láti ní O, Jésù"
+          },
+          {
+            "dynamic": null,
+            "text": "L'Ọ́nà àjò mi s'ọ̀run"
+          },
+          {
+            "dynamic": null,
+            "text": "Nínú òjò tàbí ìjì"
+          },
+          {
+            "dynamic": null,
+            "text": "Nínú ogun gbígbóná."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mo ní láti ní O, Jésù"
+          },
+          {
+            "dynamic": null,
+            "text": "Kí ojú Rẹ máa tọ́ mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Títí un ó dé odò Jọ́dánì"
+          },
+          {
+            "dynamic": null,
+            "text": "Tí un ó gúnlẹ̀ sọ́dọ̀ Rẹ."
+          },
+          {
+            "dynamic": null,
+            "text": "Àmín."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Èmi k' yóò bẹ̀rùkẹ̀rù"
+        },
+        {
+          "dynamic": null,
+          "text": "Tọ́ mi síbi t'Ó bá fẹ́"
+        },
+        {
+          "dynamic": null,
+          "text": "Tayọ̀tayọ̀ l'èmi yóò lọ"
+        },
+        {
+          "dynamic": null,
+          "text": "Un ó máa tọ 'paṣẹ Rẹ lọ."
+        }
+      ]
+    }
+  }
+}

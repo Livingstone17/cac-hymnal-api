@@ -1,0 +1,98 @@
+{
+  "id": 649,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AYO IGBALA",
+  "meter": "8.7.8.7.",
+  "title": "Oluwa, Iwo ni ipin mi.",
+  "scripture": "OD. 119:57",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Kristi ni ipin mi titi,"
+        },
+        {
+          "dynamic": null,
+          "text": "On l’o ngba mi nin’ese."
+        },
+        {
+          "dynamic": null,
+          "text": "O je ona igbala mi,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Eri yi wa l’okan mi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "On ni odi agbara mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Amona at’Oba mi"
+        },
+        {
+          "dynamic": null,
+          "text": "On si ni Olupamo mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nje mo ’le fayo korin."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Iyin fun Eni t’O ra mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iyin f’Eni ti a pa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nje emi bo, Aleluya!"
+        },
+        {
+          "dynamic": null,
+          "text": "Iyin fun oro’yanu."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Eri yi wa l’okan mi, (L’okan mi)"
+      },
+      {
+        "dynamic": null,
+        "text": "Jesu gba mi low’ese (Low’ ese)"
+      },
+      {
+        "dynamic": "ff",
+        "text": "Mo l’ayo laya Re,"
+      },
+      {
+        "dynamic": null,
+        "text": "Or’-ofe Re gba mi,"
+      },
+      {
+        "dynamic": null,
+        "text": "Eri yi si wa lokan mi (L'okan mi)."
+      }
+    ]
+  }
+}

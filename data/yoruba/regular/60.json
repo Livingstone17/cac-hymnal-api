@@ -1,0 +1,99 @@
+{
+  "id": 60,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "6.6.6.6.8.8.",
+  "title": "Ki eniyan ki o si ma pa ojo isimi mi mo, ki eniyan ki o si b’owo fun ibi mimo mi; Emi ni Oluwa.",
+  "scripture": "Lef. 19:30",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ji, eyin mimo ji,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ek’ojo owo yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "E fi orin iyin"
+        },
+        {
+          "dynamic": null,
+          "text": "A’tayo juba Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa bukun ojo t’a bukun"
+        },
+        {
+          "dynamic": null,
+          "text": "Eya isimi ti orun"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ni oro rere yi"
+        },
+        {
+          "dynamic": null,
+          "text": "L’Oluwa ji dide,"
+        },
+        {
+          "dynamic": null,
+          "text": "O fo ‘lekun iku,"
+        },
+        {
+          "dynamic": null,
+          "text": "O segun ota wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "O si ngb’ejo wa ro loke,"
+        },
+        {
+          "dynamic": null,
+          "text": "O nkore eso ife Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Kabiyesi, Oba!"
+        },
+        {
+          "dynamic": null,
+          "text": "Hosana ndun loke;"
+        },
+        {
+          "dynamic": null,
+          "text": "Aye l’ohun ‘rele;"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ngba iyin Re ko;"
+        },
+        {
+          "dynamic": null,
+          "text": "Yiye ‘Od’aguntan t’a pa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati wa, lati joba lea"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

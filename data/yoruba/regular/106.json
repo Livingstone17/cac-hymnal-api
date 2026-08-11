@@ -1,0 +1,117 @@
+{
+  "id": 106,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "P.M.",
+  "title": "Ewe ati agba, nwon duro niwaju ite .",
+  "scripture": "Ifi. 20:12.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A wa fori bale fun / O Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo ti s’Olori Ijo awon / eniyan Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ijo ti mbe laye yi ati lo / run pelu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ale/luya."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "'Wo t’oku, t’o si jin/de fun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o mbe lodo Baba bi Ala/gbawi wa"
+        },
+        {
+          "dynamic": null,
+          "text": "K'OGO at’olanla/je Tire"
+        },
+        {
+          "dynamic": null,
+          "text": "Ale/luya."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ati li ojo nla Pen/tikosti"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti o ran Parakliti / si aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Olutunu nla Re ti/ mba wa gbe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ale/luya"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Lat’ ori ite Re l’o/ke orun"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o si nwo gbogbo awon o/jise Re"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o si nsike gbogbo awon Aje/riku Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ale/luya"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A fi iyin at’ olanla f’o/ruko Re,"
+        },
+        {
+          "dynamic": "p",
+          "text": "N’tori iku gbogbo awon o/jise Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbogbo ile Yo/rubi yi:"
+        },
+        {
+          "dynamic": null,
+          "text": "Ale/luya"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

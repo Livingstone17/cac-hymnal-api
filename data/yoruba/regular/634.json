@@ -1,0 +1,75 @@
+{
+  "id": 634,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO",
+  "meter": "C.M.",
+  "title": "Ki o ri fun nyin, gege bi igbagbo nyin.",
+  "scripture": "Mat. 9:29",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Igbagbo t’ori ’leri na"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ko ka soro si,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o nwo Olorun nikan,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o nwipe, “Ao segun”."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "A! Eyi koja oye mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon nki yo beru"
+        },
+        {
+          "dynamic": null,
+          "text": "Tor’ Oluwa ti se ’leri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro Re ki tase."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Igbagbo nla ti ki tase"
+        },
+        {
+          "dynamic": null,
+          "text": "Baba jo fi fun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbagbo to duro gangan"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi y’o fi segun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

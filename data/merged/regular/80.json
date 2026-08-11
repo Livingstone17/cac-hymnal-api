@@ -1,0 +1,238 @@
+{
+  "id": 80,
+  "type": "regular",
+  "english": {
+    "id": 80,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE AND ADORATION",
+    "meter": null,
+    "title": "Awake, my soul, to joyful lays",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Awake, my soul, to joyful lays,"
+          },
+          {
+            "dynamic": null,
+            "text": "And sing thy great Redeemer’s praise;"
+          },
+          {
+            "dynamic": null,
+            "text": "He justly claims a song from me -"
+          },
+          {
+            "dynamic": null,
+            "text": "His loving kindness, O how free!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He saw me ruined in the fall,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yet loved me notwithstanding all;"
+          },
+          {
+            "dynamic": null,
+            "text": "He saved me from my lost estate -"
+          },
+          {
+            "dynamic": null,
+            "text": "His loving kindness, O how great!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Though numerous hosts of mighty foes,"
+          },
+          {
+            "dynamic": null,
+            "text": "Though earth and hell my way oppose,"
+          },
+          {
+            "dynamic": null,
+            "text": "He safely leads my soul along -"
+          },
+          {
+            "dynamic": null,
+            "text": "His loving kindness, O how strong!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When trouble, like a gloomy cloud,"
+          },
+          {
+            "dynamic": null,
+            "text": "Has gathered thick and thundered loud,"
+          },
+          {
+            "dynamic": null,
+            "text": "He near my soul has always stood -"
+          },
+          {
+            "dynamic": null,
+            "text": "His loving kindness, O how good!"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Often I feel my sinful heart"
+          },
+          {
+            "dynamic": null,
+            "text": "Prone from my Jesus to depart;"
+          },
+          {
+            "dynamic": null,
+            "text": "But though I have him oft forgot,"
+          },
+          {
+            "dynamic": null,
+            "text": "His loving kindness changes not."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 80,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "L.M",
+    "title": "Emi o so ti iseun ife Oluwa.",
+    "scripture": "Isa. 63:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ji, Okan mi, dide l’ayo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Korin iyin Olugbala,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ola Re bere orin mi;"
+          },
+          {
+            "dynamic": "p",
+            "text": "‘Seun ife Re ti po to!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "O ri, mo segbe n’isubu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sibe O fe mi l’a fe tan"
+          },
+          {
+            "dynamic": null,
+            "text": "O yo mi ninu osi mi;"
+          },
+          {
+            "dynamic": "p",
+            "text": "‘Seun ‘fe Re ti tobi to!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ogun ota dide simi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Aye at’esu ndena mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "On mu mila gbogbo Re ja"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Sun ‘fe Re ti n’ipa to!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "‘gba ‘yonu de b’awosanma"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o su dudu t’o nsan ara"
+          },
+          {
+            "dynamic": null,
+            "text": "O duro ti mi larin re;"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Seun ‘fe Re ti dara to!"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "‘Gba gbogbo l’okan ese mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nfe ya l’eyin Oluwa mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon bi mo ti ngbagbe Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Iseun Ife Re ki ye"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

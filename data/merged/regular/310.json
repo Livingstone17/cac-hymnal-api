@@ -1,0 +1,196 @@
+{
+  "id": 310,
+  "type": "regular",
+  "english": {
+    "id": 310,
+    "language": "english",
+    "type": "regular",
+    "category": "THE PASSION",
+    "meter": "L.M.",
+    "title": "When I survey the wondrous Cross",
+    "scripture": "Gal. 6:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When I survey the wondrous Cross"
+          },
+          {
+            "dynamic": null,
+            "text": "On which the Prince of Glory died,"
+          },
+          {
+            "dynamic": null,
+            "text": "My richest gain I count but loss,"
+          },
+          {
+            "dynamic": null,
+            "text": "And pour contempt on all my pride."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Forbid it, Lord, that I should boast"
+          },
+          {
+            "dynamic": null,
+            "text": "Save in the death of Christ, my God;"
+          },
+          {
+            "dynamic": null,
+            "text": "All the vain things that charm me most"
+          },
+          {
+            "dynamic": null,
+            "text": "I sacrifice them to His blood."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "See from His head, His hands, His feet,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sorrow and love flow mingled down;"
+          },
+          {
+            "dynamic": null,
+            "text": "Did e’er such love and sorrow meet,"
+          },
+          {
+            "dynamic": null,
+            "text": "Or thorns compose so rich a crown?"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Were the whole realm of nature mine,"
+          },
+          {
+            "dynamic": null,
+            "text": "That were an offering far too small;"
+          },
+          {
+            "dynamic": null,
+            "text": "Love so amazing, so divine,"
+          },
+          {
+            "dynamic": null,
+            "text": "Demands my soul, my life, my all."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 310,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IJIYA ATI AGBELEBU KRISTI",
+    "meter": "L.M.",
+    "title": "Sugbon ki a mase ri pe, emi nsogo Biko se ninu agbelebu Jesu Kristi Oluwa wa.",
+    "scripture": "Gal. 6:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "‘Gbati mo ri agbelebu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti a kan Oba Ogo mo"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo ka gbogbo oro s’ofo"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo kegan gbogbo ogo mi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "K’a mase gbo pe mo nhale"
+          },
+          {
+            "dynamic": null,
+            "text": "B’o ye n’iku Oluwa mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo nkan asan ti mo fe"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo da sile fun eje Re"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Wo, lat’ ori, OWO, ese"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ikanu at’ife ti nsan;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "’Banuje at’ ife papo,"
+          },
+          {
+            "dynamic": null,
+            "text": "A fegun se ade ogo"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Gbogbo aye ’baje t’emi."
+          },
+          {
+            "dynamic": null,
+            "text": "Ebun abere ni fun mi;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ife nla ti nyanilenu"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba gbogbo okan, emi mi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

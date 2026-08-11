@@ -1,0 +1,107 @@
+{
+  "id": 390,
+  "language": "english",
+  "type": "regular",
+  "category": "INVITATION",
+  "meter": "8.7.8.7. & Ref.",
+  "title": "By childlike faith in Christ the Lord",
+  "scripture": "Luke 7:50",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "By childlike faith in Christ the Lord"
+        },
+        {
+          "dynamic": null,
+          "text": "We have from sin salvation;"
+        },
+        {
+          "dynamic": null,
+          "text": "By fully trusting in His word,"
+        },
+        {
+          "dynamic": null,
+          "text": "We pass from condemnation."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "How simple is the way of life!"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Tis only to believe Him,"
+        },
+        {
+          "dynamic": null,
+          "text": "Twill end your sorrow and your strife"
+        },
+        {
+          "dynamic": null,
+          "text": "If you will but receive Him."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Thro’ Jesus death the debt was paid,"
+        },
+        {
+          "dynamic": null,
+          "text": "Not feeling, nor emotion;"
+        },
+        {
+          "dynamic": null,
+          "text": "On Him our sin and guilt was laid;"
+        },
+        {
+          "dynamic": null,
+          "text": "O, give Him your devotion."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "We walk by faith and not by sight,"
+        },
+        {
+          "dynamic": null,
+          "text": "How grand is this revealing;"
+        },
+        {
+          "dynamic": null,
+          "text": "Tis God's own way, and must be right,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tis wrong to trust in feeling."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "We walk by faith, and not by sight,"
+      },
+      {
+        "dynamic": null,
+        "text": "We walk by faith, we follow Christ, the Light."
+      }
+    ]
+  }
+}

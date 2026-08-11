@@ -1,0 +1,472 @@
+{
+  "id": 360,
+  "type": "regular",
+  "english": {
+    "id": 360,
+    "language": "english",
+    "type": "regular",
+    "category": "THE ASCENSION",
+    "meter": null,
+    "title": "He is gone, a cloud of light",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He is gone. a cloud of light"
+          },
+          {
+            "dynamic": null,
+            "text": "Has received Him from our sight;"
+          },
+          {
+            "dynamic": null,
+            "text": "High in Heav’n, where eye of men"
+          },
+          {
+            "dynamic": null,
+            "text": "Follows not, nor angels’ ken;"
+          },
+          {
+            "dynamic": null,
+            "text": "Through the veils of time and space,"
+          },
+          {
+            "dynamic": null,
+            "text": "Passed into the holiest place;"
+          },
+          {
+            "dynamic": null,
+            "text": "All the toil, the sorrow done,"
+          },
+          {
+            "dynamic": null,
+            "text": "All the battle fought and won."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He is gone. and we remain"
+          },
+          {
+            "dynamic": null,
+            "text": "In this world of sin and pain:"
+          },
+          {
+            "dynamic": null,
+            "text": "In the void which He has left"
+          },
+          {
+            "dynamic": null,
+            "text": "On this earth, of Him bereft."
+          },
+          {
+            "dynamic": null,
+            "text": "We have still His work to do,"
+          },
+          {
+            "dynamic": null,
+            "text": "We can still His path pursue;"
+          },
+          {
+            "dynamic": null,
+            "text": "Seek Him both in friend and foe,"
+          },
+          {
+            "dynamic": null,
+            "text": "In ourselves His image show."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He is gone. we heard Him say,"
+          },
+          {
+            "dynamic": null,
+            "text": "“Good that I should go away,”"
+          },
+          {
+            "dynamic": null,
+            "text": "Gone is that dear form and face,"
+          },
+          {
+            "dynamic": null,
+            "text": "But not gone His present grace;"
+          },
+          {
+            "dynamic": null,
+            "text": "Though Himself no more we see,"
+          },
+          {
+            "dynamic": null,
+            "text": "Comfortless we cannot be:"
+          },
+          {
+            "dynamic": null,
+            "text": "No, His Spirit still is ours,"
+          },
+          {
+            "dynamic": null,
+            "text": "Quickening, freshening all ours powers."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He is gone. towards their goal"
+          },
+          {
+            "dynamic": null,
+            "text": "World and church must onward roll;"
+          },
+          {
+            "dynamic": null,
+            "text": "Far behind we leave the past;"
+          },
+          {
+            "dynamic": null,
+            "text": "Forward are our glances cast:"
+          },
+          {
+            "dynamic": null,
+            "text": "Still His words before us range"
+          },
+          {
+            "dynamic": null,
+            "text": "Through the ages as they change:"
+          },
+          {
+            "dynamic": null,
+            "text": "Wheresoe’er the truth shall lead,"
+          },
+          {
+            "dynamic": null,
+            "text": "He will give whate’er we need."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He is gone. but we once more"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall behold Him as before;"
+          },
+          {
+            "dynamic": null,
+            "text": "In the heaven of heavens the same,"
+          },
+          {
+            "dynamic": null,
+            "text": "As on earth He went and came;"
+          },
+          {
+            "dynamic": null,
+            "text": "In the many mansions there,"
+          },
+          {
+            "dynamic": null,
+            "text": "Place for us He will prepare;"
+          },
+          {
+            "dynamic": null,
+            "text": "In that world unseen, unknown,"
+          },
+          {
+            "dynamic": null,
+            "text": "He and we shall yet be one."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He is gone. but not in vain,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wait until He comes again:"
+          },
+          {
+            "dynamic": null,
+            "text": "He is risen, He is not here,"
+          },
+          {
+            "dynamic": null,
+            "text": "Far above this earthly sphere;"
+          },
+          {
+            "dynamic": null,
+            "text": "Evermore in heart and mind"
+          },
+          {
+            "dynamic": null,
+            "text": "There our peace in Him we find:"
+          },
+          {
+            "dynamic": null,
+            "text": "To our own eternal Friend,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thitherward let us ascend."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 360,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGOKE RE ORUN",
+    "meter": "7.7.7.7.D.",
+    "title": "A gbe E soke; awosanmo si gba A kuro li oju won.",
+    "scripture": "Ise A. 1:9.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "O ti lo, awosanmo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti gba kuro loju wa"
+          },
+          {
+            "dynamic": "f",
+            "text": "Soke orun, nibiti"
+          },
+          {
+            "dynamic": null,
+            "text": "Oju wa ko le tele;"
+          },
+          {
+            "dynamic": null,
+            "text": "O ti kuro l’aye yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ti de ibi mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lala ati ’rora tan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ija tan, O si segun."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "O ti lo, awa si wa"
+          },
+          {
+            "dynamic": null,
+            "text": "L’aye ese at’ iku,"
+          },
+          {
+            "dynamic": null,
+            "text": "A ni ’se lati se fun,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’aye to ti fi sile"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ka si tele ona Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ka tele tokan tokan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ka s’ota Re di ore,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ka fi Krist’ han n’iwa wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "O ti lo, On ti wipe,"
+          },
+          {
+            "dynamic": null,
+            "text": "“Odara ki Emi lo”"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni ara sa lo ya wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon or’ofe Re wa,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "On ni awa ko ri mo"
+          },
+          {
+            "dynamic": null,
+            "text": "A ni olutunu Re;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Emi Re si jo ti wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ns’agbara wa d’otun."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "O ti lo, l’ona kanna"
+          },
+          {
+            "dynamic": null,
+            "text": "Lo ye k’Ijo Re ma LO"
+          },
+          {
+            "dynamic": null,
+            "text": "Ka gbagbe ohun ehin"
+          },
+          {
+            "dynamic": "f",
+            "text": "Kasi mate siwaju,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oro Re ni ’mole wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi de opin aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibiti oto Re wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Yo pese fun aini wa."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "O ti lo l’ekan si i"
+          },
+          {
+            "dynamic": null,
+            "text": "A o tun foju wa ri;"
+          },
+          {
+            "dynamic": null,
+            "text": "O wa bakanna lorun"
+          },
+          {
+            "dynamic": null,
+            "text": "Gege b’o ti wa l’aye;"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu ’bugbe to wa nibe"
+          },
+          {
+            "dynamic": null,
+            "text": "Yo pese aye fun wa;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ninu aye ti mbo wa"
+          },
+          {
+            "dynamic": null,
+            "text": "A o j’okan pelu Re,"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "O ti lo fun ire wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "E jeki a duro de,"
+          },
+          {
+            "dynamic": "f",
+            "text": "O jinde ko si nihin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oti goke re orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ka gb’okan wa soke"
+          },
+          {
+            "dynamic": null,
+            "text": "Sibiti Jesu ti lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si odo Olorun wa."
+          },
+          {
+            "dynamic": "ff",
+            "text": "Nibe l’alafia wa."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

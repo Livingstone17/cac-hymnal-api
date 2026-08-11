@@ -1,0 +1,260 @@
+{
+  "id": 636,
+  "type": "regular",
+  "english": {
+    "id": 636,
+    "language": "english",
+    "type": "regular",
+    "category": "THE GOOD SHEPHERD",
+    "meter": "8.7.8.7.87.",
+    "title": "Jesus Saviour is my Shepherd",
+    "scripture": "Ps. 23:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus Saviour is my Shepherd"
+          },
+          {
+            "dynamic": null,
+            "text": "Then, fear and distrust remove"
+          },
+          {
+            "dynamic": null,
+            "text": "From the lion and the wild bear"
+          },
+          {
+            "dynamic": null,
+            "text": "And from wild and evil beasts"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus will guard His lonely sheep"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus will care for His own."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Satan nearly o’er power’d me"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus said, \"this is my sheep\""
+          },
+          {
+            "dynamic": null,
+            "text": "He died in order to save me"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus, what great love is this?"
+          },
+          {
+            "dynamic": null,
+            "text": "With Jesus, victory is sure"
+          },
+          {
+            "dynamic": null,
+            "text": "There’s nought Him can overcome."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He leads me in the way of Life,"
+          },
+          {
+            "dynamic": null,
+            "text": "Near the gently flowing stream;"
+          },
+          {
+            "dynamic": null,
+            "text": "He makes me rest in green pastures"
+          },
+          {
+            "dynamic": null,
+            "text": "Where pois’nous weeds do not grow,"
+          },
+          {
+            "dynamic": null,
+            "text": "There I hear the voice of Jesus"
+          },
+          {
+            "dynamic": null,
+            "text": "There He makes my heart rejoice."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When I walk the valley of death"
+          },
+          {
+            "dynamic": null,
+            "text": "And there’s fear along my way"
+          },
+          {
+            "dynamic": null,
+            "text": "I shall not fear any evil."
+          },
+          {
+            "dynamic": null,
+            "text": "For my Shepherd is so near"
+          },
+          {
+            "dynamic": null,
+            "text": "His rod and staff they comfort me"
+          },
+          {
+            "dynamic": null,
+            "text": "For they make His sheep rejoice."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 636,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "OLUSAGUTAN RERE",
+    "meter": "8.7.8.7.8.7.",
+    "title": "Oluwa li Oluso-agutan mi.",
+    "scripture": "OD. 23:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Jesu l’Olusagutan mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nje k’iberu lo jina:"
+          },
+          {
+            "dynamic": null,
+            "text": "LOWO kiniun at’ ekun,"
+          },
+          {
+            "dynamic": null,
+            "text": "LOWO eranko ibi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yio so agutan Tire,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu y’o pa Tire mo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Nigb’ ota fe lati mu mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "On ni: Agutan mi ni,"
+          },
+          {
+            "dynamic": "p",
+            "text": "O si ku, lati gba wa la;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu ife kil’ eyi?"
+          },
+          {
+            "dynamic": null,
+            "text": "Isegun ni ona Tire,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko s’ohun t’o le se e."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lona iye l’o ndari mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let’ isan t’o nsan pele;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu oko tutu yoyo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nib’ ewe oro ki hu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibe ni mo gbohun Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibe l’o m’okan mi yo."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Oba mo ba nlo s’isa oku,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’eru tile wa l’ona,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi ki o berukeru,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tor’ Olusagutan wa;"
+          },
+          {
+            "dynamic": "f",
+            "text": "’Gba mo r’ogo at’opa Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo mo p’agutan Re yo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

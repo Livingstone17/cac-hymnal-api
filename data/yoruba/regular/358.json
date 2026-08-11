@@ -1,0 +1,146 @@
+{
+  "id": 358,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGOKE RE ORUN",
+  "meter": "6.6.6.6.8.8.",
+  "title": "E ho iho ayo si Oluwa, Enyin ile gbogbo.",
+  "scripture": "OD. 100:1.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olorun goke lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu ariwo nla,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon ipe orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Nf’ayo angeli han;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Gbogbo aye yo, ke gberin"
+        },
+        {
+          "dynamic": null,
+          "text": "E f’ogo fun Oba Ogo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "O j’eniyan laye,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Oba wa ni loke;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki gbogbo ile mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife nla Jesu wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Baba fi agbara"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun, Jesu Oluwa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogun angel’ mbo O;"
+        },
+        {
+          "dynamic": null,
+          "text": "On l’Oba nla orun."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "L’or’ite Re mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "O gb’opa ododo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo ota Re ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Yio ku LO bere."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ota Re l’ota wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Esu, aye,ese;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon yo rehin won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ijoba Re yo de."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Titi gbogbo aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Ta fododo tun bi"
+        },
+        {
+          "dynamic": null,
+          "text": "Yo ba ogun orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbe orin ayo nla."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

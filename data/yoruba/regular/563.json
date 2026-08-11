@@ -1,0 +1,117 @@
+{
+  "id": 563,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "L.M.",
+  "title": "Nibiti eni meji, tabi meta ba ko ara won JO li oruko Mi, nibe li Emi o wa li arin won.",
+  "scripture": "Mat. 18:20",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu, ni b’eni Re pade,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibe, won r’ite anu Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibe, won wa O, won ri O"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibikibi ni ’le owo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ko s’ogiri t’o se O mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ngbe inu onirele;"
+        },
+        {
+          "dynamic": null,
+          "text": "Won mu O wa! bi won ba wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba won nlo ‘le, won mu O lo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olus’agutan eni Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "SO anu Re ’gbani d’otun"
+        },
+        {
+          "dynamic": "cr",
+          "text": "SO adun oruko nla Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun okan ti nwa oju Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Je k’a ripa adua nihin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati so ’gbagbo di lile"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati gbe ife wa soke,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati gb’orun ka ’waju wa."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Oluwa’WO wa nitosi,"
+        },
+        {
+          "dynamic": null,
+          "text": "N’apa Re, de ’ti Re sile;"
+        },
+        {
+          "dynamic": null,
+          "text": "Si orun, sokale kankan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Se gbogbo okan ni Tire."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

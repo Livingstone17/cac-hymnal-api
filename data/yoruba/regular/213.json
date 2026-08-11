@@ -1,0 +1,123 @@
+{
+  "id": 213,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE ATI IGBALA",
+  "meter": "7.7.7.7.D.",
+  "title": "E wa SODO mi gbogbo enyin ti nsise, ti a si di eru wuwo le lori",
+  "scripture": "Mat. 11:28",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wa, alaare, elese,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Eyin t’eru ese npa;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Jesu np’asako wa ’le,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa ’fiji lod’ Olorun!"
+        },
+        {
+          "dynamic": "di",
+          "text": "Eyin ti ese te ba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ipe Olugbala Wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa un o fun yin ni ’simi"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, uno gba gbogbo yin la."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu t’o kun fun oto"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Awa gba oro Re gbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi oto anu Re han,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko eru ese wa LO;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa fe gbokanle O,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a k’aniyan wa le O"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a sa s’abe anu Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ar’isimi l’odo Re"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ibanuje te wa ba,"
+        },
+        {
+          "dynamic": "pp",
+          "text": "Ese wa wo wa lorun,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Aigbagbo bo wa mole"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu ’binu Olorun;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Wo! a to wa fun ’rora,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo Oloto Olore,"
+        },
+        {
+          "dynamic": null,
+          "text": "Da emi are wan’de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ’dariji fokan wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

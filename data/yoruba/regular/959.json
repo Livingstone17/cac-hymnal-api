@@ -1,0 +1,160 @@
+{
+  "id": 959,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN NIPA AWON ENIA OLORUN",
+  "meter": "6.6.6.D.",
+  "title": "Ninu ile Baba mi opolopo ibugbe lo wa.",
+  "scripture": "Jn. 14:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ile ’bukun kan wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Leyin aye wa yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wahala, irora,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ekun ki de ’be"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Igbagbo y’o d’opin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ao de’reti l’ade,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Imole ailopin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni gbogbo ibe je"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ile kan si tun mbe"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile alafia"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Awon Angeli rere"
+        },
+        {
+          "dynamic": null,
+          "text": "Nkorin n’nu re laelae;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Yi’te ogo Re ka"
+        },
+        {
+          "dynamic": null,
+          "text": "L’awon egbe mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "Nwole, won nteriba"
+        },
+        {
+          "dynamic": null,
+          "text": "F’eni Metalokan."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ayo won ti po to;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Awon t’o ri Jesu,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Nibit’o gbe gunwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a si nfi ogo fun,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Won nkorin iyin Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati t’isegun Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Won ko dekun royin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun nla t’o ti se."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "W’oke, eyin mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "E le iberu lo,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ona hiha kan na"
+        },
+        {
+          "dynamic": null,
+          "text": "L’Olugbala ti gba;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "E fi suru duro"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun igba die sa;"
+        },
+        {
+          "dynamic": "f",
+          "text": "T’erin-t’erin l’On o"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi gba yin s’odo Re"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

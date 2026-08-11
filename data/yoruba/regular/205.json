@@ -1,0 +1,128 @@
+{
+  "id": 205,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE SI IRONUPIWADA",
+  "meter": "7.7.7.D.",
+  "title": "Oluwa-odo Re ni mo sapamo si.",
+  "scripture": "OD. 143:9",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Emi are ti nsako"
+        },
+        {
+          "dynamic": null,
+          "text": "Kuro li arin ayo,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Wo Jesu t’a kan mo 'gi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa lo s’ibi ogbe Re:"
+        },
+        {
+          "dynamic": null,
+          "text": "Ri n’nu eje ’wenuno,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Dide si iwa-mimo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "N’nu Kristi l’alafia wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Alafia t’a ko le so;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Rora Ren’itura re"
+        },
+        {
+          "dynamic": null,
+          "text": "Iku Re ni iye re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Dide nipa ’rele Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun gbogbo mbe n’nu Kristi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gba eri otito gbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyin t’a fi Jesu fun!"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyin si le kun fayo,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’e m’adun orun l’aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki igbe aye yin je"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ife t’o kun f’ogo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Eyi l’ alafia na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ta pese fun gbogb’ eda,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ileri Olorun ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ebun Re ran araye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba ’bukun yi ninu"
+        },
+        {
+          "dynamic": null,
+          "text": "Krist Nisiyi ati laelae."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

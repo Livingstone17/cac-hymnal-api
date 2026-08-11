@@ -1,0 +1,138 @@
+{
+  "id": 23,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ALE",
+  "meter": "L.M",
+  "title": "Emi o dubule pelu li alafia, emi o si sin.",
+  "scripture": "OD 4:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Iwo imole okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni odo Re, oru ko si,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki kuku aye ma bo O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Kuro l’oju iranse Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "pp",
+          "text": "Ni gbat’orun ale didun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ba npa ipenpe ‘ju mi de,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ero mi je lati simi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lae l’aya Olugbala mi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ba mi gbe l’oro tit’ale"
+        },
+        {
+          "dynamic": null,
+          "text": "Laisi Re, emi ko le wa,"
+        },
+        {
+          "dynamic": "P",
+          "text": "Ba mi gbe ‘gbat’ile ba nsu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Laisi Re, emi ko ke ku."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Bi otosi omo Re kan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ba tapa s’oro Re loni,"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "Oluwa, sise ore Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma je k’o sun ninu ese"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Bukun fun awon alaisan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pese fun awon talaka,"
+        },
+        {
+          "dynamic": "Di",
+          "text": "K’orun onirobinuje"
+        },
+        {
+          "dynamic": "Pp",
+          "text": "Dabi orun omo titun"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Sure fun wa ni gbat’a ji"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka to m’ohun aye yi se"
+        },
+        {
+          "dynamic": "F",
+          "text": "Titi awa de ‘b’ife"
+        },
+        {
+          "dynamic": null,
+          "text": "Ta o si de Ijoba Re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

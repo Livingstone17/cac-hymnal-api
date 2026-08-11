@@ -1,0 +1,376 @@
+{
+  "id": 94,
+  "type": "regular",
+  "english": {
+    "id": 94,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE AND ADORATION",
+    "meter": "S.M.D.",
+    "title": "Crown him with many crowns",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Crown him with many crowns, the Lamb upon his throne,"
+          },
+          {
+            "dynamic": null,
+            "text": "Hark! how the heavenly anthem drowns all music but its own."
+          },
+          {
+            "dynamic": null,
+            "text": "Awake, my soul, and sing of him who died for thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "and hail him as thy matchless King through all eternity."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Crown Him the virgin’s Son, The God incarnate born,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whose arm those crimson trophies won Which now His brow adorn:"
+          },
+          {
+            "dynamic": null,
+            "text": "Fruit of the mystic Rose, As of that Rose the Stem:"
+          },
+          {
+            "dynamic": null,
+            "text": "The Root whence mercy ever flows, The Babe of Bethlehem."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Crown him the Lord of life, who triumphed o'er the grave,"
+          },
+          {
+            "dynamic": null,
+            "text": "and rose victorious in the strife for those he came to save."
+          },
+          {
+            "dynamic": null,
+            "text": "His glories now we sing, who died, and rose on high,"
+          },
+          {
+            "dynamic": null,
+            "text": "who died, eternal life to bring, and lives that death may die."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Crown him the Lord of peace, whose power a scepter sways"
+          },
+          {
+            "dynamic": null,
+            "text": "from pole to pole, that wars may cease, and all be prayer and praise."
+          },
+          {
+            "dynamic": null,
+            "text": "His reign shall know no end, and round his pierced feet"
+          },
+          {
+            "dynamic": null,
+            "text": "fair flowers of paradise extend their fragrance ever sweet."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Crown him the Lord of love; behold his hands and side,"
+          },
+          {
+            "dynamic": null,
+            "text": "those wounds, yet visible above, in beauty glorified."
+          },
+          {
+            "dynamic": null,
+            "text": "All hail, Redeemer, hail! For thou hast died for me;"
+          },
+          {
+            "dynamic": null,
+            "text": "thy praise and glory shall not fail throughout eternity."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Crown him the Lord of years, The Potentate of time,"
+          },
+          {
+            "dynamic": null,
+            "text": "Creator of the rolling spheres, Ineffably sublime:"
+          },
+          {
+            "dynamic": null,
+            "text": "All hail, Redeemer, hail! For thou hast died for me;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy praise shall never, never fail Throughout eternity."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 94,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "D.S.M.",
+    "title": "Li ori Re re li ade pupo wa.",
+    "scripture": "Ifi. 19:12.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "E de l’ade pupo"
+          },
+          {
+            "dynamic": null,
+            "text": "Od’agutan Baba;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbo bi orin orun ti bo"
+          },
+          {
+            "dynamic": null,
+            "text": "Orin gbogbo mole:"
+          },
+          {
+            "dynamic": null,
+            "text": "Ji, okan mi korin"
+          },
+          {
+            "dynamic": null,
+            "text": "T’Eni to ku fun O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Se l’Oba re togajulo"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi ati laelae."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "S’Omo Wundia l’Qba!"
+          },
+          {
+            "dynamic": null,
+            "text": "Om’Olorun t’a bi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ade Re n mi legbe fun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ami isegun R?;"
+          },
+          {
+            "dynamic": null,
+            "text": "Silo ti a so tele,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eka igi Jese,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olus’agutan agbo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Omo ti Betlehem'."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "S’Oluwa ye l’Oba"
+          },
+          {
+            "dynamic": null,
+            "text": "To segun iboji"
+          },
+          {
+            "dynamic": null,
+            "text": "To si ji dide ni ‘SEGUN"
+          },
+          {
+            "dynamic": null,
+            "text": "F’awon to wa ‘gbala"
+          },
+          {
+            "dynamic": null,
+            "text": "Orin ogo la nko yi"
+          },
+          {
+            "dynamic": null,
+            "text": "T’Eni to ku, to ji"
+          },
+          {
+            "dynamic": null,
+            "text": "O ku ko ba mu iye wa"
+          },
+          {
+            "dynamic": null,
+            "text": "O ye ki ‘ku le ku"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Se l'Oba alafia!"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Joba Re k’ yo lopin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibiti ogun wole fun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife titi iyin"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati yika ese"
+          },
+          {
+            "dynamic": null,
+            "text": "Re ti a kan niso"
+          },
+          {
+            "dynamic": null,
+            "text": "Egberun ede ni ’dapo"
+          },
+          {
+            "dynamic": null,
+            "text": "Yo korin didun si."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Oluwa loba"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti O gunwa loke"
+          },
+          {
+            "dynamic": null,
+            "text": "Se l’Oba ti a fun l’oko"
+          },
+          {
+            "dynamic": null,
+            "text": "lyanu ’ti Ife;"
+          },
+          {
+            "dynamic": null,
+            "text": "E de l’ade pupo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon ti ngbe aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati gbogbo oba aye."
+          },
+          {
+            "dynamic": null,
+            "text": "N’ tor’On l’Oba eda."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Se l’Oba gbogbo’gba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Qba ayeraye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eleda gbogbo irawo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Agba ’yanu leyi:"
+          },
+          {
+            "dynamic": null,
+            "text": "Olurapada wa!"
+          },
+          {
+            "dynamic": null,
+            "text": "To ku nitori mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Iyin Re ki yo lopin"
+          },
+          {
+            "dynamic": null,
+            "text": "lae Laelae ati laelae."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

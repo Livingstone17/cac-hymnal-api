@@ -1,0 +1,160 @@
+{
+  "id": 690,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IDUPE",
+  "meter": "8.7.8.7.D.",
+  "title": "Iwo li o da mi ni ide ninu iponju.",
+  "scripture": "OD. 4:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Baba orun, Wo l’o mu wa"
+        },
+        {
+          "dynamic": null,
+          "text": "D’ojo oni f’alafia,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pele l’Onto isise wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O si nf’iso Re so wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo Ore at’ Amona wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "A fe fi ope fun O;"
+        },
+        {
+          "dynamic": null,
+          "text": "A o se le yin O b’o ti ye"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ’fe Re ti ki pada?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ni gbogbo igba t’o koja"
+        },
+        {
+          "dynamic": null,
+          "text": "L’a nri anu gba lotun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Itoju on iseun-ife"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko fi igba kan jin na."
+        },
+        {
+          "dynamic": null,
+          "text": "Ife ati aba orun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mba wa gbe tosan-toru"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibukun t’a ko le siro"
+        },
+        {
+          "dynamic": null,
+          "text": "Ntan imole s’ona wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "N’nu ’danwo nla l’a ti koja"
+        },
+        {
+          "dynamic": null,
+          "text": "Iji ’ponju ti lu wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Idamu ti sokun bo wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Tobe t’a ko fi ri O;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Sibe ife Re ko ko wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Sibe n’nu ’banuje wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iranwo t’a nse f’ara wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa agbara Re ni."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "pp",
+          "text": "Opo awon olufe wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti de opin ajo won;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ara, omo ati ore."
+        },
+        {
+          "dynamic": null,
+          "text": "Nwonaa lati pade wa"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Nigba t'ajo wa ba pari,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti a si se alaisi,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Baba, mu wa la okun ja"
+        },
+        {
+          "dynamic": null,
+          "text": "Sinu ’mole ailopin."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

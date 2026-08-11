@@ -1,0 +1,103 @@
+{
+  "id": 820,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "10.10.",
+  "title": "IWQ o pa a mo li alafia pipe.",
+  "scripture": "Isa. 26:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Alafia li aye ese yi?"
+        },
+        {
+          "dynamic": null,
+          "text": "Eje Jesu nwipe, “Alafia”."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Alafia ninu opo lala?"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati se ife Jesu, ni simi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Alafia n’nu igbi ’banuje?"
+        },
+        {
+          "dynamic": null,
+          "text": "L’aya Jesu ni ’dake roro wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Alafia, ’gb’ara wa wa l’ajo?"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ’pamo Jesu iberu ko si."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Alafia, ba ko tile m’ola?"
+        },
+        {
+          "dynamic": null,
+          "text": "A mo pe Jesu joba titi lae."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Alafia, nigb’akoko iku?"
+        },
+        {
+          "dynamic": null,
+          "text": "Olugbala wa ti segun iku."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "O to! jakadi aye fere pin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu y’O pe wa s’orun alafia."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

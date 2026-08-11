@@ -1,0 +1,234 @@
+{
+  "id": 410,
+  "type": "regular",
+  "english": {
+    "id": 410,
+    "language": "english",
+    "type": "regular",
+    "category": "TESTIMONY AND PRAISE",
+    "meter": "11.10.11.11.&.Ref",
+    "title": "Out in the desert of sin Jesus found me",
+    "scripture": "Deut. 32:13",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Out in the desert of sin Jesus found me,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lost in the depths of a sinner despair;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gently through paths of forgiveness He led me,"
+          },
+          {
+            "dynamic": null,
+            "text": "Spreading a feast in the wilderness rare."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Now from the riches of grace He’s bestowing,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wonderful blessings my joy to complete;"
+          },
+          {
+            "dynamic": null,
+            "text": "Feeding my soul everyday with His bounty,"
+          },
+          {
+            "dynamic": null,
+            "text": "Honey and milk and the best of the wheat."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "No one can tell the joy of redemption,"
+          },
+          {
+            "dynamic": null,
+            "text": "No one describe half the blessings in store;"
+          },
+          {
+            "dynamic": null,
+            "text": "No one can measure the bliss of possessing"
+          },
+          {
+            "dynamic": null,
+            "text": "Knowledge of pardon and peace evermore."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come sinner come, there's a wide invitation,"
+          },
+          {
+            "dynamic": null,
+            "text": "Come with your sin burdened hungering heart;"
+          },
+          {
+            "dynamic": null,
+            "text": "Think of the joy that is promised the faithful,"
+          },
+          {
+            "dynamic": null,
+            "text": "In all this blessedness you have a part."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "With honey from the rock, He is feeding His people,"
+        },
+        {
+          "dynamic": null,
+          "text": "Honey from the rock,"
+        },
+        {
+          "dynamic": null,
+          "text": "With honey from the rock He is feeding His people,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sweet are the gifts of God."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 410,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "11.10.11.11. & Ref",
+    "title": "O je ki o mu oyin lati inu apata wa.",
+    "scripture": "Deut. 32:13",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "N in’ aginju ese, Jesu wa mi ri,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu ogbun ese. ainireti;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jeje lona idariji l’O nto mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "O si nfi onje bo mi li aginju."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ninu oro ore ofe lo nfun mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni ’bukun ’yanu lo mayo mi kun,"
+          },
+          {
+            "dynamic": null,
+            "text": "’ Jojumo lo nfi ’sura Re bokan mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Oyin, waru at’eso to daraju."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "ff",
+            "text": "A ko le so gbogb’ayo ti 'rapada,"
+          },
+          {
+            "dynamic": null,
+            "text": "A ko le so ‘daji ’sura’bukun;"
+          },
+          {
+            "dynamic": null,
+            "text": "A ko le so won ’bukun to wa n’nu nini"
+          },
+          {
+            "dynamic": null,
+            "text": "Imo 'dariji at’alafia lae."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Wa, elese, ipe nla ni eyi je,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa pel’okan t’eru npa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki o ba le ni ipin ninu ayo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ta se l’eri re fun awon oloto."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Pel’oyin ’n’apata lo fi mbo awon Tire,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oyin didun lati ’nu apata,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pel’oyin ’n’apata l’O fi mbo awon Tire,"
+        },
+        {
+          "dynamic": null,
+          "text": "Didun l’ebun olprun."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": 42,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "C.M",
+  "title": "Eyi li ojo ti Oluwa da.",
+  "scripture": "OD 118:24",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wa, je k’a jumo f’ohun kan"
+        },
+        {
+          "dynamic": null,
+          "text": "Korin yi ite ka;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oni l’ojo t’Oluwa da"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o si pe ni Tire."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ojo yi l’Olorun bukun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Larin ojo meje;"
+        },
+        {
+          "dynamic": null,
+          "text": "Apere ‘simi ailopin"
+        },
+        {
+          "dynamic": null,
+          "text": "T’awon t’orun ngbadun,"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Nje k’a ma korin oko Re"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ma reti ojo"
+        },
+        {
+          "dynamic": null,
+          "text": "T’Oludande y’o sokale"
+        },
+        {
+          "dynamic": null,
+          "text": "T’asan aye y’o pin."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Lojojumo titi aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ki a ma korin;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ma yo ninu Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi ayeraye."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

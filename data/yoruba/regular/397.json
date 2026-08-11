@@ -1,0 +1,134 @@
+{
+  "id": 397,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IFE",
+  "meter": "7.6.7.6.8.8.8.7 & Ref",
+  "title": "E wo iru ife ti Baba fife wa",
+  "scripture": "Jn. 3:1.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Itan iyanu t’ife!"
+        },
+        {
+          "dynamic": null,
+          "text": "SO fun mi l’ekun si,"
+        },
+        {
+          "dynamic": null,
+          "text": "Itan iyanu t'ife"
+        },
+        {
+          "dynamic": null,
+          "text": "E gbe orin n aga!"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon Angeli nroyin Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon Oluso si gbagbo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Elese, iwo ki yo gbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Itan iyanu t’ife"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Itan iyanu t’ife"
+        },
+        {
+          "dynamic": null,
+          "text": "B’iwo tile sako;"
+        },
+        {
+          "dynamic": null,
+          "text": "Itan iyanu t’ife,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sibe o npe loni;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Lat’ori oke Kalfari,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati orisun didun ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati isedale aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Itan iyanu t’ife."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Itan iyanu t’ife,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu ni isimi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Itan iyanu t’ife,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun awon oloto"
+        },
+        {
+          "dynamic": null,
+          "text": "To sun ni ile nla orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Pel’awon to saju wa lo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Won nko orin ayo orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Itan iyanu t’ife."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "Iyan! Iyanu! Iyanu!"
+      },
+      {
+        "dynamic": null,
+        "text": "Itan Iyanu t’ife"
+      }
+    ]
+  }
+}

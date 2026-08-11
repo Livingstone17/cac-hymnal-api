@@ -1,0 +1,112 @@
+{
+  "id": 480,
+  "type": "regular",
+  "english": {
+    "id": 480,
+    "language": "english",
+    "type": "regular",
+    "category": "BAPTISM",
+    "meter": "L.M.",
+    "title": "Come holy ghost descend from high",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come holy ghost descend from high,"
+          },
+          {
+            "dynamic": null,
+            "text": "Baptizer of our spirits thou;"
+          },
+          {
+            "dynamic": null,
+            "text": "The sacramental seal apply,"
+          },
+          {
+            "dynamic": null,
+            "text": "And witness with the water now."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Pour forth thy energy divine,"
+          },
+          {
+            "dynamic": null,
+            "text": "And sprinkle the atoning blood;"
+          },
+          {
+            "dynamic": null,
+            "text": "May Father, Son and Spirit join"
+          },
+          {
+            "dynamic": null,
+            "text": "To seal this child, a child of God."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 480,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "L.M.",
+    "title": "Baptist won li oruko Baba ati ni ti Omo ati ni ti Emi mimo.",
+    "scripture": "Mat. 28:19",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Wa Emi Mimo sokale"
+          },
+          {
+            "dynamic": null,
+            "text": "Oni baptisi okan wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "M’edidi majemu Re wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’O si se eri omi yi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "ff",
+            "text": "Tu agbara nla Re jade,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’O si won eje etutu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki Baba, Omo at’Emi,"
+          },
+          {
+            "dynamic": null,
+            "text": "S’awon yi d’omo Olorun."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

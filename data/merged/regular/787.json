@@ -1,0 +1,238 @@
+{
+  "id": 787,
+  "type": "regular",
+  "english": {
+    "id": 787,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND TRUST",
+    "meter": "L.M.",
+    "title": "Great God, indulge my humble claim",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Great God, indulge my humble claim,"
+          },
+          {
+            "dynamic": null,
+            "text": "Be thou my hope, my joy, my rest:"
+          },
+          {
+            "dynamic": null,
+            "text": "The glories that compose thy name"
+          },
+          {
+            "dynamic": null,
+            "text": "Stand all engaged to make me blessed."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou great and good, thou just and wise,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou art my Father and my God;"
+          },
+          {
+            "dynamic": null,
+            "text": "And I am thine, by sacred ties,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy son, thy servant bought with blood."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "With fainting heart, and lifted hands,"
+          },
+          {
+            "dynamic": null,
+            "text": "For thee I long, to thee I look,"
+          },
+          {
+            "dynamic": null,
+            "text": "As travellers in thirsty lands"
+          },
+          {
+            "dynamic": null,
+            "text": "Pant for the cooling water-brook."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Should I from thee, my God, remove,"
+          },
+          {
+            "dynamic": null,
+            "text": "Life could no lasting bliss afford;"
+          },
+          {
+            "dynamic": null,
+            "text": "My joy, the sense of pardoning love,"
+          },
+          {
+            "dynamic": null,
+            "text": "My guard, the presence of my Lord."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I'll lift my hands, I'll raise my voice,"
+          },
+          {
+            "dynamic": null,
+            "text": "While I have breath to pray or praise;"
+          },
+          {
+            "dynamic": null,
+            "text": "This work shall make my heart rejoice,"
+          },
+          {
+            "dynamic": null,
+            "text": "And fill the circle of my days."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 787,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "L.M.",
+    "title": "Sa wo, awa to O wa. nitori iwo li Oluwa Olorun wa!",
+    "scripture": "Jer. 3:22",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Obangiji, gbo ebe mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ’feti, ayo, ’simi mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa ogo oruko Re"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ao fi so mi d'alabukun."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "di",
+            "text": "Rere ni O, at’Ologbon,"
+          },
+          {
+            "dynamic": null,
+            "text": "’WO Baba at’Olorun mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Tire l’emi, n’ife mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iranse Re ta f’eje ra."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "di",
+            "text": "L’are okan, mo tewo mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "’WO ni mo nwa, ’WO ni mo nwo"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi ero n’iyangbe ile"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nwa odo-omi tutu."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Bi mba fi O sile, Baba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko le sanfani f okan mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife ’dariji l’ayo mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oju Oluwa n’iso mi."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Un o gb’owo at’ohun soke,"
+          },
+          {
+            "dynamic": null,
+            "text": "Niwon ti mo ba wa laye;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Ise yi yo fun mi l’ayo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o gba gbogb’ojo aye mi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

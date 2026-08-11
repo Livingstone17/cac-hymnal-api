@@ -1,0 +1,117 @@
+{
+  "id": 460,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "C.M.",
+  "title": "Oluwa ise Re ti PO to!",
+  "scripture": "OD. 104:24",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Iwe kan wa ti kika re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko soro fun eeyan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogbon ti awon to ka nfe"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni Okan ti o mo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ise gbogbo t’Olorun se"
+        },
+        {
+          "dynamic": null,
+          "text": "L’oke nile, n’nu wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "A ko won sinu iwe na"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati f’Olorun han."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Awosanma t’o ga julo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Dabi ’fe Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Labe eyi ti gbogb’eda"
+        },
+        {
+          "dynamic": null,
+          "text": "Mbe li alafia."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Okun, lati ayeraye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nfi egbarun ahon"
+        },
+        {
+          "dynamic": null,
+          "text": "Kede oko to ga julo"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu awon angeli."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Iwo ti O jeki nle ri"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun to dara yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun mi l’okan lati wa O,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ri O nibi gbogbo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

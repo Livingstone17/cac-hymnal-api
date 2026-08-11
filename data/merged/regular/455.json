@@ -1,0 +1,260 @@
+{
+  "id": 455,
+  "type": "regular",
+  "english": {
+    "id": 455,
+    "language": "english",
+    "type": "regular",
+    "category": "THE WORD OF GOD",
+    "meter": null,
+    "title": "When quiet in my house I sit",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When quiet in my house I sit,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy Book be my companion still;"
+          },
+          {
+            "dynamic": null,
+            "text": "My joy Thy sayings to repeat,"
+          },
+          {
+            "dynamic": null,
+            "text": "Talk o’er the records of Thy will,"
+          },
+          {
+            "dynamic": null,
+            "text": "And search the oracles divine,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till every heartfelt word be mine."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O may the gracious word divine,"
+          },
+          {
+            "dynamic": null,
+            "text": "Subject of all my converse be!"
+          },
+          {
+            "dynamic": null,
+            "text": "So will the Lord His follower join,"
+          },
+          {
+            "dynamic": null,
+            "text": "And walk and talk Himself with me;"
+          },
+          {
+            "dynamic": null,
+            "text": "So shall my heart His presence prove,"
+          },
+          {
+            "dynamic": null,
+            "text": "And burn with everlasting love."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oft as I lay me down to rest,"
+          },
+          {
+            "dynamic": null,
+            "text": "O may the reconciling word"
+          },
+          {
+            "dynamic": null,
+            "text": "Sweetly compose my weary breast!"
+          },
+          {
+            "dynamic": null,
+            "text": "While, on the bosom of my Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "I sink in blissful dreams away,"
+          },
+          {
+            "dynamic": null,
+            "text": "And visions of eternal day."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Rising to sing my Saviour’s praise,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thee may I publish all day long;"
+          },
+          {
+            "dynamic": null,
+            "text": "And let Thy precious word of grace"
+          },
+          {
+            "dynamic": null,
+            "text": "Flow from my heart, and fill my tongue;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fill all my life with purest love,"
+          },
+          {
+            "dynamic": null,
+            "text": "And join me to the Church above."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 455,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "8.8.8.D.",
+    "title": "Ki iwo ki o si ma fi won ko awon omo re nigbati iwo bajoko ninu ile re.",
+    "scripture": "Deut. 6:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Nigba mo joko n’ile mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki iwe Re se ’keji mi;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ki nma f’ayo ka oro Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nsi ma rohun ife Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nwadi oro mimo na"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi yoo fi je temi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jek’oro ore-ofe Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Je kiki oro enu mi!"
+          },
+          {
+            "dynamic": null,
+            "text": "Be l’Oluwa yo ba mi rin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o tikare ba mi soro"
+          },
+          {
+            "dynamic": null,
+            "text": "Be l’okan mi yo m’oju Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o si kun fun ’fe ailopin."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Nigbati mo ba dubule,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jeki oro ilana na"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki o fi aya mi bale,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nsimi laya Baba mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nsun fonfon ki nsi l’ayo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nsi r’iran ayeraye."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ki nyin Oluwa ’gba mba ji,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nkede Re l’ojo gbogbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nje k’oro or’-ofe Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Kun okan ati ahon mi;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "K’ife Re gba emi mi kan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si ka mi mo ijo t’oke."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

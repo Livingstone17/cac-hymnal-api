@@ -1,0 +1,179 @@
+{
+  "id": 750,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "6.5.6.5.D. & Ref.",
+  "title": "Nigbana li emi wipe, Emi niyi: ran mi.",
+  "scripture": "Isa. 6:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Gbe ewa Re wo mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi mo ti njosin,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Mo jewo ara mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun O Oluwa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ewu ogo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Se oso fun mi;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ki nle di asegun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni gbogb’ aye mi,"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Fun mi ni iran na"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti o ngoke lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ibi ite Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nye s’aniyan,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ohun gbogbo y’o si"
+        },
+        {
+          "dynamic": null,
+          "text": "Sise fun ire;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogb’ ohun t’o diju"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o ye mi gbangba."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Nibi agbelebu"
+        },
+        {
+          "dynamic": null,
+          "text": "Jo, fa mi mora,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nmo agbara Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ese mi mule,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, we mi mo laulau,"
+        },
+        {
+          "dynamic": null,
+          "text": "M’abawon kuro;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ese nso mi d’eru,"
+        },
+        {
+          "dynamic": null,
+          "text": "So mi d’omnira."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Fun mi l’okan mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "At’inu funfun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nsa le ma segun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni gbogb’aye mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "B’ogun tile gbona"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ija na si le,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Pelu Re, Asegun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Isegun daju."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Emi pelu Jesu,"
+      },
+      {
+        "dynamic": null,
+        "text": "Idapo didun;"
+      },
+      {
+        "dynamic": "cr",
+        "text": "Okan ti Jesu njoba"
+      },
+      {
+        "dynamic": null,
+        "text": "L’od’ omnira."
+      }
+    ]
+  }
+}

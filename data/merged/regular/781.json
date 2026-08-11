@@ -1,0 +1,280 @@
+{
+  "id": 781,
+  "type": "regular",
+  "english": {
+    "id": 781,
+    "language": "english",
+    "type": "regular",
+    "category": "WITNESSING AND CONFESSION",
+    "meter": "L.M.",
+    "title": "Jesus! and shall it ever be",
+    "scripture": "Mk. 8:38",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus! and shall it ever be,"
+          },
+          {
+            "dynamic": null,
+            "text": "A mortal man ashamed of Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ashamed of Thee, whom angels praise,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whose glories shine through endless days?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ashamed of Jesus! sooner far"
+          },
+          {
+            "dynamic": null,
+            "text": "Let evening blush to own a star;"
+          },
+          {
+            "dynamic": null,
+            "text": "He sheds the beams of light divine"
+          },
+          {
+            "dynamic": null,
+            "text": "O'er this benighted soul of mine."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ashamed of Jesus! just as soon"
+          },
+          {
+            "dynamic": null,
+            "text": "Let midnight be ashamed of noon;"
+          },
+          {
+            "dynamic": null,
+            "text": "Tis midnight with my soul till He,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bright Morning Star, bid darkness flee"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ashamed of Jesus, that dear Friend"
+          },
+          {
+            "dynamic": null,
+            "text": "On whom my hopes of heaven depend!"
+          },
+          {
+            "dynamic": null,
+            "text": "No! when I blush, be this my shame,"
+          },
+          {
+            "dynamic": null,
+            "text": "That I no more revere His name."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ashamed of Jesus! yes, I may"
+          },
+          {
+            "dynamic": null,
+            "text": "When I’ve no guilt to wash away,"
+          },
+          {
+            "dynamic": null,
+            "text": "No tear to wipe, no good to crave,"
+          },
+          {
+            "dynamic": null,
+            "text": "No fears to quell, no soul to save."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Till then- nor is my boasting vain"
+          },
+          {
+            "dynamic": null,
+            "text": "Till then I boast a Saviour slain;"
+          },
+          {
+            "dynamic": null,
+            "text": "And O may this my glory be,"
+          },
+          {
+            "dynamic": null,
+            "text": "That Christ is not ashamed of me!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 781,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "L.M.",
+    "title": "Enikeni ti o ba tiju mi, Omo eniyan yio tiju re pelu.",
+    "scripture": "Mk. 8:38",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu, O hale je be pe"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ki eni kiku tiju Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Tiju Re, ’Wo t’angeli nyin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo Eni nran titi lae."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ki ntiju Jesu! O san pe"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ale tiju irawo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oun ni ntan imole orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Sinu okan okunkun mi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ki ntiju Jesu! bakanna"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ki oru tiju osan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Okun oru bo okan mi"
+          },
+          {
+            "dynamic": null,
+            "text": "K’irawo oro to tuka."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ki ntiju Jesu! Ore ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni mo nwo lati d’orun!"
+          },
+          {
+            "dynamic": null,
+            "text": "B’o ba ri be, k’oju ti mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe nko b’owo foko Re mo"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ki ntiju Jesu! mo le se,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi nko ba l’ese t’ao wenu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nko l’edun, ti nko l’eru,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nko fe ’re tab’igbala."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Un o ha hale lasan n’gbana"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe mo l’Olugbala t’a pa"
+          },
+          {
+            "dynamic": "f",
+            "text": "A! k’eyi je isogo mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe: Kristi ko si tiju mi"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

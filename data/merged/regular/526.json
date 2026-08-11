@@ -1,0 +1,184 @@
+{
+  "id": 526,
+  "type": "regular",
+  "english": {
+    "id": 526,
+    "language": "english",
+    "type": "regular",
+    "category": "CHILDREN & YOUTH",
+    "meter": "8.6.8.5. & Ref.",
+    "title": "When He cometh, when He cometh",
+    "scripture": "Malachi 3:17",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When He cometh, when He cometh"
+          },
+          {
+            "dynamic": null,
+            "text": "To make up His jewels"
+          },
+          {
+            "dynamic": null,
+            "text": "All His jewels, precious jewels,"
+          },
+          {
+            "dynamic": null,
+            "text": "His loved and His own."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He will gather, He will gather"
+          },
+          {
+            "dynamic": null,
+            "text": "The gems for His Kingdom,"
+          },
+          {
+            "dynamic": null,
+            "text": "All the pure ones, all the bright ones,"
+          },
+          {
+            "dynamic": null,
+            "text": "His loved and His own."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Little children, little children"
+          },
+          {
+            "dynamic": null,
+            "text": "Who love their Redeemer,"
+          },
+          {
+            "dynamic": null,
+            "text": "Are the jewels, precious jewels,"
+          },
+          {
+            "dynamic": null,
+            "text": "His loved and His own."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Like the stars of the morning,"
+        },
+        {
+          "dynamic": null,
+          "text": "His bright Crown adorning,"
+        },
+        {
+          "dynamic": null,
+          "text": "They shall shine in their beauty"
+        },
+        {
+          "dynamic": null,
+          "text": "Bright gems for His Crown."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 526,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN FUN AWON OMODE",
+    "meter": "8.6.8.5. & Ref.",
+    "title": "Nwon o si je temi, li Oluwa awon omo ogun wi, li ojo na nigbati mo ba nsiro oso mi",
+    "scripture": "Mal. 3:17",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "‘Gbat’ O ba t’ O ba de ’gba t’O ba de"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati sir’ oso Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo oso Re iyebiye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon ti O fe."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Yio ko jo, yio ko jo,"
+          },
+          {
+            "dynamic": null,
+            "text": "OSO ijoba Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon mimo, awon didan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon ti O fe."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Awon ewe, awon ewe,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o fe Olugbala;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni oso Re iyebiye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon ti O fe."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Bi irawo owuro, won ns’ade Re loso"
+        },
+        {
+          "dynamic": null,
+          "text": "Ewa won oyo pupo, ewa f’ade Re."
+        }
+      ]
+    }
+  }
+}

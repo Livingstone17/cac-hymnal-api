@@ -1,0 +1,96 @@
+{
+  "id": 152,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IBI KRISTI",
+  "meter": "C.M.",
+  "title": "Oluwa joba",
+  "scripture": "OD. 97:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ayo b’aye! Oluwa de,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’aye gba Oba re?"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ki gbogbo okan mura de,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’aye korin s’oke."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ayo b’aye! Jesu joba,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "E je k’a ho fayo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo igbe, omi, oke,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won ngberin ayo na."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "K’ese on ’yonu pin l’aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’egun ye hu n’ile,"
+        },
+        {
+          "dynamic": null,
+          "text": "O de lati mu ’bukun san,"
+        },
+        {
+          "dynamic": null,
+          "text": "De ’bi t’egun gbe wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O foto at’ife joba,"
+        },
+        {
+          "dynamic": null,
+          "text": "O jek’orile’de"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo, ododo ijoba Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ife ’yanu Re"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

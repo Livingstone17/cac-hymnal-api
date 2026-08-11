@@ -1,0 +1,324 @@
+{
+  "id": 573,
+  "type": "regular",
+  "english": {
+    "id": 573,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER & SUPPLICATION",
+    "meter": null,
+    "title": "Go when the morning shineth",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Go when the morning shineth,"
+          },
+          {
+            "dynamic": null,
+            "text": "Go when the noon is bright,"
+          },
+          {
+            "dynamic": null,
+            "text": "Go when the eve declineth,"
+          },
+          {
+            "dynamic": null,
+            "text": "Go in the hush of night;"
+          },
+          {
+            "dynamic": null,
+            "text": "Go with pure mind and feeling,"
+          },
+          {
+            "dynamic": null,
+            "text": "Put earthly tho'ts away,"
+          },
+          {
+            "dynamic": null,
+            "text": "And in God's presence kneeling,"
+          },
+          {
+            "dynamic": null,
+            "text": "Do thou in secret pray."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Remember all who love thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "All who are loved by thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "Pray, too, for those who hate thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "If any such there be."
+          },
+          {
+            "dynamic": null,
+            "text": "Then for thyself in meekness"
+          },
+          {
+            "dynamic": null,
+            "text": "A blessing humbly claim,"
+          },
+          {
+            "dynamic": null,
+            "text": "And link with each petition,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy great Redeemer's name."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Or if’ tis here denied thee"
+          },
+          {
+            "dynamic": null,
+            "text": "In solitude to pray,"
+          },
+          {
+            "dynamic": null,
+            "text": "Should holy thoughts come o'er thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "When friends are round thy way,"
+          },
+          {
+            "dynamic": null,
+            "text": "E’en then the silent pleading"
+          },
+          {
+            "dynamic": null,
+            "text": "Of thy heart raised above"
+          },
+          {
+            "dynamic": null,
+            "text": "Will reach his throne of glory,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who’s mercy, truth, and love."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh, not a joy or blessing"
+          },
+          {
+            "dynamic": null,
+            "text": "With this can we compare;"
+          },
+          {
+            "dynamic": null,
+            "text": "The pow’r that he has giv’n us"
+          },
+          {
+            "dynamic": null,
+            "text": "To pour our souls in pray’r;"
+          },
+          {
+            "dynamic": null,
+            "text": "Where’er thou pin’st in sadness,"
+          },
+          {
+            "dynamic": null,
+            "text": "Before His footstool fall,"
+          },
+          {
+            "dynamic": null,
+            "text": "Remember in thy gladness"
+          },
+          {
+            "dynamic": null,
+            "text": "His grace who gives thee all."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 573,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA & IPARI ISIN",
+    "meter": "7.6.7.6.D.",
+    "title": "E ma gbadura laisimi.",
+    "scripture": "1 Tes. 5:17",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Lo, l’oro kutukutu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lo, ni osan gangan"
+          },
+          {
+            "dynamic": null,
+            "text": "Lo, ni igba asale,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lo, ’loganjo oru;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lo t’iwo t’inu rere"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbagbe ohun aye"
+          },
+          {
+            "dynamic": "p",
+            "text": "Si kunle n’iyewu re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbadura ni ’koko."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ranti awon t’o fe o"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ awon t’iwo fe"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon t’o korira re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si gbadura fun won;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lehinna, toro ’bukun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ’wo tikalare,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu adura re, ma"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe oruko Jesu."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "B’ aye lati gbadura"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni ’koko ko ba si;"
+          },
+          {
+            "dynamic": null,
+            "text": "T’okan re fe gbadura"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbat’ ore yi o ka,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbana, adura jeje,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati okan re wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o de odo Olorun"
+          },
+          {
+            "dynamic": null,
+            "text": "Alanu, Olufe."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ko si ayo kan l’aye"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o si ju eyi lo"
+          },
+          {
+            "dynamic": null,
+            "text": "Nit’ agbara t’a fun wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati ma gbadura;"
+          },
+          {
+            "dynamic": "p",
+            "text": "’Gbat’inu re k’o ba dun"
+          },
+          {
+            "dynamic": null,
+            "text": "Wole, k’o gbadura,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ninu ayo re gbogbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ranti or’ofe Re."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

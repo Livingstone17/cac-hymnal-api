@@ -1,0 +1,320 @@
+{
+  "id": 606,
+  "type": "regular",
+  "english": {
+    "id": 606,
+    "language": "english",
+    "type": "regular",
+    "category": "CHRISTIAN VIRTUES",
+    "meter": null,
+    "title": "Give me a gentle heart",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Give me a gentle heart"
+          },
+          {
+            "dynamic": null,
+            "text": "Fill’d with meekness,"
+          },
+          {
+            "dynamic": null,
+            "text": "Diligent heart like thine"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus, my Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "Humbleness and patience"
+          },
+          {
+            "dynamic": null,
+            "text": "A heart of compassion"
+          },
+          {
+            "dynamic": null,
+            "text": "In every small detail"
+          },
+          {
+            "dynamic": null,
+            "text": "To be like Him."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Give me a contentment in"
+          },
+          {
+            "dynamic": null,
+            "text": "All conditions"
+          },
+          {
+            "dynamic": null,
+            "text": "Be it e’en humbler than"
+          },
+          {
+            "dynamic": null,
+            "text": "His lowly birth"
+          },
+          {
+            "dynamic": null,
+            "text": "Give me Thou thy comfort"
+          },
+          {
+            "dynamic": null,
+            "text": "Give me also thy help"
+          },
+          {
+            "dynamic": null,
+            "text": "In every small detail"
+          },
+          {
+            "dynamic": null,
+            "text": "To be like Him."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Give me enthusiasm"
+          },
+          {
+            "dynamic": null,
+            "text": "In things of Thine"
+          },
+          {
+            "dynamic": null,
+            "text": "Earnestness and more love"
+          },
+          {
+            "dynamic": null,
+            "text": "For things of heav’n"
+          },
+          {
+            "dynamic": null,
+            "text": "Give me a holy heart"
+          },
+          {
+            "dynamic": null,
+            "text": "Give me hatred for sin"
+          },
+          {
+            "dynamic": null,
+            "text": "In every small detail"
+          },
+          {
+            "dynamic": null,
+            "text": "To be like Him."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Give me a heart of faith"
+          },
+          {
+            "dynamic": null,
+            "text": "A hope in thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Give joy of salvation"
+          },
+          {
+            "dynamic": null,
+            "text": "In Jesus Christ"
+          },
+          {
+            "dynamic": null,
+            "text": "Give me a living soul"
+          },
+          {
+            "dynamic": null,
+            "text": "Give a crown of glory"
+          },
+          {
+            "dynamic": null,
+            "text": "And when I shall awake"
+          },
+          {
+            "dynamic": null,
+            "text": "To be like Him."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 606,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "AFERA-KRISTI",
+    "meter": "6.4.6.4.6.6.6.4.",
+    "title": "Oluwa si nlo niwaju won.",
+    "scripture": "Eks. 13:21",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Fun mi n’iwa pele,"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan tutu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ifarabale bi T’Oluwa mi;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Irele on suru"
+          },
+          {
+            "dynamic": null,
+            "text": "At’opo iyponu,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ninu ohun gbogbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki njo Jesu."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Fun mi n’itelorun"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ipo k’ipo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko le re ’le ju yi"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ a bi Jesu."
+          },
+          {
+            "dynamic": "p",
+            "text": "Fun mi n’itunu Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’iranlowo Re."
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ninu ohun gbogbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki njo Jesu."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Fun mi ni itara"
+          },
+          {
+            "dynamic": null,
+            "text": "S’ipa Tire;"
+          },
+          {
+            "dynamic": null,
+            "text": "Aniyan at’ife"
+          },
+          {
+            "dynamic": null,
+            "text": "S’ohun t’orun;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Fun mi n’iwa mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ikorira ese"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ninu ohun gbogbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki njo Jesu."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Fun mi ni igbagbo;"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ireti;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun mi l’ayo ’gbala"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu Jesu;"
+          },
+          {
+            "dynamic": "f",
+            "text": "F’emi iye fun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun mi l’ade ogo,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "’Gba ti mo ba jinde"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki njo Jesu."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

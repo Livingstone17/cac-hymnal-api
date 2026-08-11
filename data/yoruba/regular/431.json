@@ -1,0 +1,117 @@
+{
+  "id": 431,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "L.M.",
+  "title": "On o joba lot'okun de okun.",
+  "scripture": "OD. 72:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jesu yo joba ni gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibit’aba le ri orun:"
+        },
+        {
+          "dynamic": null,
+          "text": "’Joba Re yo tan kakiri,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Joba Re ki o nipekun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "On li ao ma gbadura si,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon oba yo pe l’Oba;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oruko Re b’orun didun"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o ba ebo oro g’oke."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Gbogbo oniruru ede,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yo fi ’fe Re korin didun;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Awon omode yo jewo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe ’bukun won t’odo Re wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "’Bukun po nibi t’On joba,"
+        },
+        {
+          "dynamic": null,
+          "text": "A tu awon onde sile,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon alare ri ’simi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Alaini si ri ’bukun gba."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Ki gbogbo eda ko dide,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won f’ola fun Oba wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’angel’ tun wa t’awon t’orin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki gbogb’aye jumo gberin."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

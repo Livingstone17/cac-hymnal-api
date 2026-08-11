@@ -1,0 +1,280 @@
+{
+  "id": 157,
+  "type": "regular",
+  "english": {
+    "id": 157,
+    "language": "english",
+    "type": "regular",
+    "category": "CHRISTMAS",
+    "meter": "C.M.",
+    "title": "While shepherds watch'd their flocks by night,",
+    "scripture": "Luke 2:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "While shepherds watch'd their flocks by night,"
+          },
+          {
+            "dynamic": null,
+            "text": "All seated on the ground,"
+          },
+          {
+            "dynamic": null,
+            "text": "The angel of the Lord came down"
+          },
+          {
+            "dynamic": null,
+            "text": "And glory shone around."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "“Fear not,\" said he; for mighty dread"
+          },
+          {
+            "dynamic": null,
+            "text": "Had seized their troubled mind;"
+          },
+          {
+            "dynamic": null,
+            "text": "“Glad tidings of great joy I bring"
+          },
+          {
+            "dynamic": null,
+            "text": "To you and all mankind."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "“To you, in David's town, this day"
+          },
+          {
+            "dynamic": null,
+            "text": "is born of David’s line"
+          },
+          {
+            "dynamic": null,
+            "text": "The Saviour, who is Christ the Lord;"
+          },
+          {
+            "dynamic": null,
+            "text": "And this shall be the sign."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "“The heav’nly Babe you there shall find"
+          },
+          {
+            "dynamic": null,
+            "text": "To human view display'd,"
+          },
+          {
+            "dynamic": null,
+            "text": "All meanly wrapp’d in swathing bands,"
+          },
+          {
+            "dynamic": null,
+            "text": "And in a manger laid.”"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thus spake the seraph; and forthwith"
+          },
+          {
+            "dynamic": null,
+            "text": "Appear’d a shining throng"
+          },
+          {
+            "dynamic": null,
+            "text": "Of angels, praising God, and thus"
+          },
+          {
+            "dynamic": null,
+            "text": "Address’d their joyful song."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All glory be to God on high,"
+          },
+          {
+            "dynamic": null,
+            "text": "And to the earth be peace;"
+          },
+          {
+            "dynamic": null,
+            "text": "Goodwill henceforth from heav'n to men"
+          },
+          {
+            "dynamic": null,
+            "text": "Begin, and never cease."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 157,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IBI KRISTI",
+    "meter": "C.M.",
+    "title": "Nitori a bi Olugbala fun yin loni ni ilu Dafidi, ti ise Kristi Oluwa.",
+    "scripture": "Lk. 2:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Bi awon Olus’agutan"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ns’agbo won l’oru;"
+          },
+          {
+            "dynamic": null,
+            "text": "Angel’ Oluwa sokale,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo ran yin won ka."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Eru ba won pupo, sugbon"
+          },
+          {
+            "dynamic": null,
+            "text": "O ni - “E ma beru,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ihin ayo ni mo mu wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun yin at’araye,”"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fun yin n’iluDafid’, loni,"
+          },
+          {
+            "dynamic": null,
+            "text": "N’idile Dafidi,"
+          },
+          {
+            "dynamic": null,
+            "text": "A bi Olugbala ti se"
+          },
+          {
+            "dynamic": null,
+            "text": "Kristi, Oluwa wa;"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Eyi ni y’o j’ami-Eyin"
+          },
+          {
+            "dynamic": null,
+            "text": "O ri om-Owo na,"
+          },
+          {
+            "dynamic": null,
+            "text": "A fi oja we, a si te"
+          },
+          {
+            "dynamic": null,
+            "text": "Si ibuje eran."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Bi angel’ na ti soro tan"
+          },
+          {
+            "dynamic": null,
+            "text": "Opo awon angel’"
+          },
+          {
+            "dynamic": null,
+            "text": "Fo de, won si nyin Olorun"
+          },
+          {
+            "dynamic": null,
+            "text": "Won nkorin ayo pe"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ogo ni f’Olorun loke"
+          },
+          {
+            "dynamic": null,
+            "text": "Alafia l’aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ife ’nurere s’eniyan"
+          },
+          {
+            "dynamic": null,
+            "text": "Bere, laini opin."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

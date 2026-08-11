@@ -1,0 +1,364 @@
+{
+  "id": 616,
+  "type": "regular",
+  "english": {
+    "id": 616,
+    "language": "english",
+    "type": "regular",
+    "category": "HEALING",
+    "meter": null,
+    "title": "Command thy healing Jesus Christ",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Command thy healing Jesus Christ"
+          },
+          {
+            "dynamic": null,
+            "text": "Which is as same today"
+          },
+          {
+            "dynamic": null,
+            "text": "O let the power of thy name"
+          },
+          {
+            "dynamic": null,
+            "text": "Heal me, and make me whole."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "If thou art still a friend O lord"
+          },
+          {
+            "dynamic": null,
+            "text": "Unto the needy ones"
+          },
+          {
+            "dynamic": null,
+            "text": "Perform thy wondrous work on me"
+          },
+          {
+            "dynamic": null,
+            "text": "That I may praise Thy name."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I call upon thee Lord today"
+          },
+          {
+            "dynamic": null,
+            "text": "Perform thy miracle"
+          },
+          {
+            "dynamic": null,
+            "text": "As leper look thou upon me"
+          },
+          {
+            "dynamic": null,
+            "text": "That kneel down at Thy feet."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My ears are deaf unto Thy laws"
+          },
+          {
+            "dynamic": null,
+            "text": "Open my ears O lord"
+          },
+          {
+            "dynamic": null,
+            "text": "Command and make my wither’d hand"
+          },
+          {
+            "dynamic": null,
+            "text": "To lift it up to Thee."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Like that lame man at Bethsida"
+          },
+          {
+            "dynamic": null,
+            "text": "Let me receive Thy strength"
+          },
+          {
+            "dynamic": null,
+            "text": "Then I will jump to praise like pant"
+          },
+          {
+            "dynamic": null,
+            "text": "Then I will jump up for joy."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I am blind from my mother’s womb"
+          },
+          {
+            "dynamic": null,
+            "text": "My soul is very dark"
+          },
+          {
+            "dynamic": null,
+            "text": "I cannot see the love of God"
+          },
+          {
+            "dynamic": null,
+            "text": "The sins’ worth, I can’t know."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I heard that thou art passing by"
+          },
+          {
+            "dynamic": null,
+            "text": "Come nearer unto me"
+          },
+          {
+            "dynamic": null,
+            "text": "O Jesus, Thou Son of David"
+          },
+          {
+            "dynamic": null,
+            "text": "In mercy, hear me cry."
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Behold, I’m waiting at thy path"
+          },
+          {
+            "dynamic": null,
+            "text": "O Thou the light of heav’n"
+          },
+          {
+            "dynamic": null,
+            "text": "Command, and say Thou unto me"
+          },
+          {
+            "dynamic": null,
+            "text": "Sinner, receive thy sight."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 616,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IWOSAN",
+    "meter": "C.M.",
+    "title": "Jesu Kristi okan na li ana, ati li oni, ati titi lae.",
+    "scripture": "Heb. 13:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Jesu, p’ase iwosan Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Mbe bakanna d’oni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jek’agbara oruko Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo ailera mi san."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "B’Iwo ba nse ore sibe"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun awon alaini"
+          },
+          {
+            "dynamic": null,
+            "text": "Se ise ’yanu Re fun mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nle f’iyin Re han."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Jesu, mo kepe O loni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tun s’ise-’yanu Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "F’anu wo emi adete."
+          },
+          {
+            "dynamic": null,
+            "text": "Mo wole lese Re."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Eti mi di si ofin Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu, si mi l’eti,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pase k’owo mi riro na"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ngbe soke si O."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Bi aro l’eti adagun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jeki nri okun gba;"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o fo soke bi agbonrin"
+          },
+          {
+            "dynamic": null,
+            "text": "Uno fo tayo-tayo."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mo j’afoju lat’inu wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan mi sokunkun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nko le ri ife Olorun"
+          },
+          {
+            "dynamic": null,
+            "text": "Nko mo riri ese."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo gbo pe IWO nkoja lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jo mas’aisunmo mi!"
+          },
+          {
+            "dynamic": "f",
+            "text": "Jesu, Iwo Omo Dafid’,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sanu, gbo ebe mi!"
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Wo, mo duro de O lona,"
+          },
+          {
+            "dynamic": null,
+            "text": "IWO ’mole orun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Pase ka fa mi wa, SO pe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Elese, la ’ju re."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

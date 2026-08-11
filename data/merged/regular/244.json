@@ -1,0 +1,238 @@
+{
+  "id": 244,
+  "type": "regular",
+  "english": {
+    "id": 244,
+    "language": "english",
+    "type": "regular",
+    "category": "ATONEMENT",
+    "meter": "S.M.",
+    "title": "Not all the blood of beasts",
+    "scripture": "Hebrews 9:22",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Not all the blood of beasts"
+          },
+          {
+            "dynamic": null,
+            "text": "On Jewish altars slain"
+          },
+          {
+            "dynamic": null,
+            "text": "Could give the guilty conscience peace"
+          },
+          {
+            "dynamic": null,
+            "text": "Or wash away the stain."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "But Christ, the heav’nly Lamb,"
+          },
+          {
+            "dynamic": null,
+            "text": "Takes all our sins away;"
+          },
+          {
+            "dynamic": null,
+            "text": "A sacrifice of nobler name"
+          },
+          {
+            "dynamic": null,
+            "text": "And richer blood than they."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My faith would lay her hand"
+          },
+          {
+            "dynamic": null,
+            "text": "On that dear head of Thine,"
+          },
+          {
+            "dynamic": null,
+            "text": "While, like a penitent, I stand,"
+          },
+          {
+            "dynamic": null,
+            "text": "And there confess my sin."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My soul looks back to see"
+          },
+          {
+            "dynamic": null,
+            "text": "The burdens Thou didst bear"
+          },
+          {
+            "dynamic": null,
+            "text": "When hanging on the cursed tree,"
+          },
+          {
+            "dynamic": null,
+            "text": "And hopes her guilt was there."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Believing, we rejoice"
+          },
+          {
+            "dynamic": null,
+            "text": "To see the curse remove;"
+          },
+          {
+            "dynamic": null,
+            "text": "We bless the Lamb with cheerful voice,"
+          },
+          {
+            "dynamic": null,
+            "text": "And sing His bleeding love."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 244,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "S.M.",
+    "title": "Lehin igbati o ti ru ebo kan fun ese titi lae, ojoko li OWO Otun Olorun.",
+    "scripture": "Heb. 10:12",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Gbogbo eje eran"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ a pa ni pepe Ju"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ko le fokan l’ alafia,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko le we eri nu."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Krisiti Od’agutan"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko gbogb’ ese wa LO:"
+          },
+          {
+            "dynamic": null,
+            "text": "Ebo t’o n’ iye lori"
+          },
+          {
+            "dynamic": null,
+            "text": "Ju eje eran LO"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Mo fe fi igbugbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Gb’owo le O lori,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nsi f’ ironupiwada"
+          },
+          {
+            "dynamic": null,
+            "text": "Se ’jewe ese mi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Mo fi oju okan"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo O lori igi"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigbat’ O ru ese aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati temi pelu."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Awa yo ni ’gbagbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe, egun ti kuro"
+          },
+          {
+            "dynamic": null,
+            "text": "A sope fun Od’agutan,"
+          },
+          {
+            "dynamic": null,
+            "text": "A gbekele ’ fe Re"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

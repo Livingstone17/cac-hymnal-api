@@ -1,0 +1,96 @@
+{
+  "id": 368,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "EMI MIMO",
+  "meter": "C.M.",
+  "title": "Emi o tu Emi mi jade sara eniyan gbogbo.",
+  "scripture": "Joe. 2:28.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Emi Mimo, mi s’okan wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka mo agbara Re;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Orisun Emi ’so tele,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’imole at’ife"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Emi Mimo l’agbara Re"
+        },
+        {
+          "dynamic": null,
+          "text": "L’awon Woli sise;"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo lo,nfi oto han wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu iwe mimo"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Adaba orun, na ‘ye Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Bo okun eda wa:"
+        },
+        {
+          "dynamic": null,
+          "text": "Jeki ’mole Re tan sori,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Emi aisoto wa"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A o mo. Olorun daju"
+        },
+        {
+          "dynamic": null,
+          "text": "B’Iwo ba mbe n’nu wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ao mo ‘jinle ife mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu awon Tire."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,180 @@
+{
+  "id": 97,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "C.M.",
+  "title": "Emi o ma korin anu Oluwa laelae.",
+  "scripture": "OD. 89:1.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olorun ’gbat’ okan mi wo"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo anu Re nla,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iran na mu ki emi kun"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ’yanu, ’fe iyin."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Itoju Re fi aimoye"
+        },
+        {
+          "dynamic": null,
+          "text": "Itunu f’okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’okan omode mi to mo"
+        },
+        {
+          "dynamic": null,
+          "text": "’Bi ti ’re na ti nsan."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "L’ona yiyo odomode"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo sare laiwoye;"
+        },
+        {
+          "dynamic": null,
+          "text": "'OWO anu Re l’o to mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi mo fi dagba."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Larin ewu, ati iku,"
+        },
+        {
+          "dynamic": null,
+          "text": "O nto isise mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati n’nu ikekun ese"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o li eru julo"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Nigbat’ aisan je mi l’ara,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo tun fun mi lokun"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo f or’-ofe mu mi soji"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbat’ ese bori mi."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Fun egbegberun ebun Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo nsope lojojo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati f’okan t’o m’ ore Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ngba won pel ’ ayo."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ni gbogbo igba aye mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o lepa ore Re;"
+        },
+        {
+          "dynamic": "di",
+          "text": "Leyin iku, l’aye ti mbo,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Un o tun ore Re SO."
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Un ma korin ope si O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi ayeraye;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Sugbon ayeraye ko to"
+        },
+        {
+          "dynamic": null,
+          "text": "So gbogbo iyin Re!"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

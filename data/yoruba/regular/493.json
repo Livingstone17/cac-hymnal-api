@@ -1,0 +1,117 @@
+{
+  "id": 493,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "6.6.6.6.",
+  "title": "Onje na ti emi o si fifunni li ara mi, fun iye araiye.",
+  "scripture": "Jn. 6:51",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Mo nkebi on ongbe,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Jesu, se onje mi;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Tu jade om’iye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’ inu apata."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "’Wo akara t’a bu"
+        },
+        {
+          "dynamic": null,
+          "text": "Te okan mi l’orun,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "B’ati b’okan iye,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Bo mi, ma je ki nku."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "’Wo Ajara iye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki nmo adun Re;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Jo, tun okan mi se,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Fi ife s’aya mi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ona aikuna po,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mo ti rin koja:"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Bo mi Onje Orun,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Gba mi, Om’Olorun."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Aginju wa sibe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti y’o m’ongbe gbe mi;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Eyin omi iye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ema sun ninu mi"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

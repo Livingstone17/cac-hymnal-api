@@ -1,0 +1,96 @@
+{
+  "id": 86,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "7.7.7.5.",
+  "title": "Awon eni-irapada Oluwa yio pada, WON o si wa si Sioni ti awon ti orin; ikanu ati ofo yio fo LO.",
+  "scripture": "Isa. 51:11.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olorun Metalokan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oba ile at’okun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbo ti wa bi a ti nko"
+        },
+        {
+          "dynamic": null,
+          "text": "Orin iyin Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "’Wo imole l’owuro"
+        },
+        {
+          "dynamic": null,
+          "text": "Tan ’mol? Re yi wa ka"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki ebun rere Re"
+        },
+        {
+          "dynamic": "p",
+          "text": "M’aya wa bale."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "’WO ’mole ni gb’orun WO"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ri idariji gba"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki alafia Orun"
+        },
+        {
+          "dynamic": "p",
+          "text": "F’itura fun wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olorun Metalokan!"
+        },
+        {
+          "dynamic": null,
+          "text": "Isin wa l’aye ko to!"
+        },
+        {
+          "dynamic": null,
+          "text": "A nreti lati dapo"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo awon t’orun"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

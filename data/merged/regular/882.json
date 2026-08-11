@@ -1,0 +1,234 @@
+{
+  "id": 882,
+  "type": "regular",
+  "english": {
+    "id": 882,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": "8.7.8.7.D. & Ref.",
+    "title": "’Tis so sweet to trust in Jesus",
+    "scripture": "Joh. 11:40",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "’Tis so sweet to trust in Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "Just to take Him at His Word;"
+          },
+          {
+            "dynamic": null,
+            "text": "Just to rest upon His promise;"
+          },
+          {
+            "dynamic": null,
+            "text": "Just to know, “Thus saith the Lord.\""
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O how sweet to trust in Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "Just to trust His cleansing blood;"
+          },
+          {
+            "dynamic": null,
+            "text": "Just in simple faith to plunge me"
+          },
+          {
+            "dynamic": null,
+            "text": "'Neath the healing, cleansing flood!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Yes, 'tis sweet to trust in Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "Just from sin and self to cease;"
+          },
+          {
+            "dynamic": null,
+            "text": "Just from Jesus simply taking"
+          },
+          {
+            "dynamic": null,
+            "text": "life and rest, and joy and peace."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I’m so glad I learn'd to trust Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Precious Jesus, Saviour, Friend;"
+          },
+          {
+            "dynamic": null,
+            "text": "And I know that Thou art with me,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wilt be with me to the end."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesus, Jesus, how I trust Him!"
+        },
+        {
+          "dynamic": null,
+          "text": "How I’ve proved Him o’er and o’er"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus, Jesus, precious Jesus!"
+        },
+        {
+          "dynamic": null,
+          "text": "O for grace to trust Him more!"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 882,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "AYO IGBALA ATI ISEGUn",
+    "meter": "8.7.8.7.D.",
+    "title": "Bi iwo ba gbagbo, iwo o ri ogo Olorun.",
+    "scripture": "Jn. 11:40",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "B’o ti dun lati gba Jesu"
+          },
+          {
+            "dynamic": "di",
+            "text": "Gbo gegebi oro Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a simi lor’ileri Re,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Sa gbagbo l’Oluwa wi"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "B’o ti dun lati gba Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a gb’eje ’wenumo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Igbagbo ni ki a fi bo"
+          },
+          {
+            "dynamic": null,
+            "text": "Sin ’eje wenumo na."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "B’o ti dun lati gba Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nk’ara ese sile,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ngb’ayo, iye, isimi"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati odo Jesu mi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Mo yo mo gbeke mi le O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu mi, Alabukun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo mo pe O wa pelu mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ntoju mi titi dopin."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jesu, Jesu, emi gbagbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo gbekele n’gba gbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu, Jesu, Alabukun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nle gbekele O si."
+        }
+      ]
+    }
+  }
+}

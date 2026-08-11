@@ -1,0 +1,260 @@
+{
+  "id": 179,
+  "type": "regular",
+  "english": {
+    "id": 179,
+    "language": "english",
+    "type": "regular",
+    "category": "NEW YEAR / PRAISE",
+    "meter": "P.M.",
+    "title": "Almighty Thou God of our peace",
+    "scripture": "Gen 1:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Almighty Thou God of our peace"
+          },
+          {
+            "dynamic": null,
+            "text": "Decreed that the year roll by"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy children have come to thank thee"
+          },
+          {
+            "dynamic": null,
+            "text": "For the New Year begun"
+          },
+          {
+            "dynamic": null,
+            "text": "Praise ye the Lord, praise ye the Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "The great king who spared our lives"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We thank thee for our protection"
+          },
+          {
+            "dynamic": null,
+            "text": "In the year that has just passed"
+          },
+          {
+            "dynamic": null,
+            "text": "We implore thee for thy help Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "For us all in this New Year"
+          },
+          {
+            "dynamic": null,
+            "text": "Let Thy flock here, let thy flock here"
+          },
+          {
+            "dynamic": null,
+            "text": "Keep growing in Jesus Christ"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "May the adults prepare themselves"
+          },
+          {
+            "dynamic": null,
+            "text": "To serve with one heart this year"
+          },
+          {
+            "dynamic": null,
+            "text": "May the young ones too be ready"
+          },
+          {
+            "dynamic": null,
+            "text": "To seek God with all their hearts"
+          },
+          {
+            "dynamic": null,
+            "text": "May the Lords peace, may the Lords peace"
+          },
+          {
+            "dynamic": null,
+            "text": "Be the crown of this new year"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "May the Holy Ghost from on high"
+          },
+          {
+            "dynamic": null,
+            "text": "Come upon us"
+          },
+          {
+            "dynamic": null,
+            "text": "May the pastor and the teacher"
+          },
+          {
+            "dynamic": null,
+            "text": "And all the congregation"
+          },
+          {
+            "dynamic": null,
+            "text": "Prepare themselves, prepare themselves"
+          },
+          {
+            "dynamic": null,
+            "text": "To do service for the Lord"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 179,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN ODUN TITUN",
+    "meter": "8.7.8.7.4.7.",
+    "title": "Olorun si wipe,..... Ki nwon ma wafun ami, akoko ojo ati fun Odun.",
+    "scripture": "Gen. 1:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Oluwa alafia wa"
+          },
+          {
+            "dynamic": null,
+            "text": "L’O pase t’odun yipo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa omo Re wa dupe"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ odun tuntun t’ a bere"
+          },
+          {
+            "dynamic": null,
+            "text": "Yin Oluwa!"
+          },
+          {
+            "dynamic": null,
+            "text": "Oba nla t’O da wa si."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "A dupe fun ipamo wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni odun ti o koja;"
+          },
+          {
+            "dynamic": null,
+            "text": "A mbebe iranlowo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun gbogbo wa l’odun yi."
+          },
+          {
+            "dynamic": null,
+            "text": "Je k’ Ijo wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma dagba ninu Kristi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "K’agba k’o mura lati sin"
+          },
+          {
+            "dynamic": null,
+            "text": "L’okan kan ni odun yi;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’awon omode k’o mura"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati s’aferi Jesu."
+          },
+          {
+            "dynamic": null,
+            "text": "K’alafia"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o se ade odun yi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "K’Emi Mimo lat’oke wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Be le wa ni odun yi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki Alufa at’Oluko,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu gbogbo Ijo wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Mura giri"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati josin f’Oluwa."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

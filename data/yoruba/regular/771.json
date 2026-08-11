@@ -1,0 +1,117 @@
+{
+  "id": 771,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "8.7.8.7",
+  "title": "O si wi fun won pe: e ma to mi lehin, lojukanna nwon si nto O lehin.",
+  "scripture": "Mat. 4:19 & 20",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu npe wa l’osan, l’oru"
+        },
+        {
+          "dynamic": null,
+          "text": "Larin irumi aye;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Lojojumo la ngb’ohun Re"
+        },
+        {
+          "dynamic": "p",
+          "text": "Wipe, “Kristian, tele mi”."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Awon Apostel igbani"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni odo Galili ni;"
+        },
+        {
+          "dynamic": null,
+          "text": "Won ko ile, ona sile,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo won si nto leyin."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesu npe wa kuro ninu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun aye asan yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Larin afe aye O nwi;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Pe: “Kristian, e feran Mi”."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "L’arin ayo at’ekun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’arin lala on ’rorun:"
+        },
+        {
+          "dynamic": null,
+          "text": "Tantan l’O npe l’ohun rara"
+        },
+        {
+          "dynamic": "p",
+          "text": "Pe: “Kristian, e feran Mi”."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Olugbala, nip’anu Re,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Je ki a gbo ipe Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "F’eti ’gboran fun gbogbo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a fe O ju aye lo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

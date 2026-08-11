@@ -1,0 +1,160 @@
+{
+  "id": 459,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "7.6.7.6.D.",
+  "title": "Oro Re ni fitila fun ese mi ati imole si ipa ona mi.",
+  "scripture": "OD. 119:105",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "IWO Oro Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogbon at’oke wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oto ti ki yipada,"
+        },
+        {
+          "dynamic": null,
+          "text": "Imole aye wa:"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Awa nyin O fun 'mole,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’inu iwe mimo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fitila fun ese wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ntan titi aye."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluwa l’O f’ebun yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun Ijo Re l’aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "A ngbe ’mole na soke"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati tan y’aye ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "Apoti wura n’ise,"
+        },
+        {
+          "dynamic": null,
+          "text": "O kun fun otito,"
+        },
+        {
+          "dynamic": null,
+          "text": "Aworun Kristi si ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro iye, loto"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "O nfe lele b’asia"
+        },
+        {
+          "dynamic": null,
+          "text": "T'a ta loju ogun;"
+        },
+        {
+          "dynamic": null,
+          "text": "O ton b'ina alore,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si okunkun aye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Amonu eniyan ni,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ni wahala gbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nin’arin omi aye,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "O nto wa sodo Krist’."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olugbala se’jo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni fitila wura;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati tan Imole Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi aye igbani;"
+        },
+        {
+          "dynamic": null,
+          "text": "KO awon ti o sako,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati lo’mole yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Tit’okun aye y’o pin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti won o r’oju Re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

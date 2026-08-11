@@ -1,0 +1,97 @@
+{
+  "id": 417,
+  "language": "english",
+  "type": "regular",
+  "category": "SALVATION",
+  "meter": null,
+  "title": "A ruler once came",
+  "scripture": "John 3:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "A ruler once came"
+        },
+        {
+          "dynamic": null,
+          "text": "To Jesus by night,"
+        },
+        {
+          "dynamic": null,
+          "text": "To ask Him the way"
+        },
+        {
+          "dynamic": null,
+          "text": "Of salvation and light."
+        },
+        {
+          "dynamic": null,
+          "text": "The Master made answer"
+        },
+        {
+          "dynamic": null,
+          "text": "In words true and plain,"
+        },
+        {
+          "dynamic": null,
+          "text": "\"Ye must be born again.\""
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ye children of men,"
+        },
+        {
+          "dynamic": null,
+          "text": "Attend to the word"
+        },
+        {
+          "dynamic": null,
+          "text": "So solemnly uttered"
+        },
+        {
+          "dynamic": null,
+          "text": "By Jesus, the Lord;"
+        },
+        {
+          "dynamic": null,
+          "text": "And let not this message"
+        },
+        {
+          "dynamic": null,
+          "text": "To you be in vain,"
+        },
+        {
+          "dynamic": null,
+          "text": "\"Ye must be born again.\""
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "\"Ye must be born again;"
+      },
+      {
+        "dynamic": null,
+        "text": "Ye must be born again."
+      },
+      {
+        "dynamic": null,
+        "text": "I verily, verily say unto thee,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ye must be born again.\""
+      }
+    ]
+  }
+}

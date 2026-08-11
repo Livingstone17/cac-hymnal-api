@@ -1,0 +1,225 @@
+{
+  "id": 317,
+  "type": "regular",
+  "english": {
+    "id": 317,
+    "language": "english",
+    "type": "regular",
+    "category": "THE PASSION",
+    "meter": "8.7.8.7. & Ref.",
+    "title": "Man of Sorrows! what a name",
+    "scripture": "Isa. 53:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Man of Sorrows! what a name"
+          },
+          {
+            "dynamic": null,
+            "text": "For the Son of God, who came"
+          },
+          {
+            "dynamic": null,
+            "text": "Ruined sinners to reclaim."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Bearing shame and scoffing rude,"
+          },
+          {
+            "dynamic": null,
+            "text": "In my place condemned He stood;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sealed my pardon with His blood."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Guilty, vile, and helpless we;"
+          },
+          {
+            "dynamic": null,
+            "text": "Spotless Lamb of God was He;"
+          },
+          {
+            "dynamic": null,
+            "text": "“Full atonement!” can it be?"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lifted up was He to die;"
+          },
+          {
+            "dynamic": null,
+            "text": "“It is finished!” was His cry;"
+          },
+          {
+            "dynamic": null,
+            "text": "Now in Heav’n exalted high."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When He comes, our glorious King,"
+          },
+          {
+            "dynamic": null,
+            "text": "All His ransomed home to bring,"
+          },
+          {
+            "dynamic": null,
+            "text": "Then anew His song we’ll sing:"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Hallelujah! What a Saviour!"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 317,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IYA JESU",
+    "meter": "7.7.7.8.",
+    "title": "A kegan Re, a si koo lodo awon eniyan.",
+    "scripture": "Isa. 53:3.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "E ni ’kanu! - oruko"
+          },
+          {
+            "dynamic": "cr",
+            "text": "T’a npe Omo Olorun;"
+          },
+          {
+            "dynamic": "f",
+            "text": "T’O wa gba elese la!"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Aleluya! Olugbala!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "O farada eleya,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ada lebi nipomi!"
+          },
+          {
+            "dynamic": null,
+            "text": "Eje Re setu fun mi"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Aleluya! Olugbala!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Oto s’elese ni wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Alailabawon li On:"
+          },
+          {
+            "dynamic": null,
+            "text": "Nje loto lO setutu?"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Aleluya! Olugbala!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "A gbe ko sori igi,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Okepe, Oti pari!"
+          },
+          {
+            "dynamic": null,
+            "text": "A gbe ga lorun n’isiyi:"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Aleluya! Olugbala!"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’Gbat’ Oba Ogo b'a de,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Lati m’eni Re re ’le"
+          },
+          {
+            "dynamic": null,
+            "text": "Ao ko orin yi lotun"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Aleluya! Olugbala!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

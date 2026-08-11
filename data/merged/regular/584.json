@@ -1,0 +1,102 @@
+{
+  "id": 584,
+  "type": "regular",
+  "english": {
+    "id": 584,
+    "language": "english",
+    "type": "regular",
+    "category": "BENEDICTION & DOXOLOGY",
+    "meter": "8.7.8.7.",
+    "title": "May the grace of Christ our Savior",
+    "scripture": "2 Corinthians 13:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "May the grace of Christ our Savior"
+          },
+          {
+            "dynamic": null,
+            "text": "and the Father's boundless love"
+          },
+          {
+            "dynamic": null,
+            "text": "with the Holy Spirit's favor,"
+          },
+          {
+            "dynamic": null,
+            "text": "rest upon us from above."
+          },
+          {
+            "dynamic": null,
+            "text": "Thus may we abide in union"
+          },
+          {
+            "dynamic": null,
+            "text": "with each other and the Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "and possess, in sweet communion,"
+          },
+          {
+            "dynamic": null,
+            "text": "joys which earth cannot afford."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 584,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA & IPARI ISIN",
+    "meter": "8.7.8.7.D.",
+    "title": "Ore ofe Jesu Kristi Oluwa.",
+    "scripture": "IIKor. 13:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "K ’ore ofe Krist’ Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife Baba ail’opin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oju rere Emi mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o t’oke ba s’ori wa;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Bayi l’a le wa n’irepo"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa ati Oluwa;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a si le ni ’dapo didun,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ayo t’aye ko ni."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

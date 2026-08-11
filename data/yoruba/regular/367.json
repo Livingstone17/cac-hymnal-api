@@ -1,0 +1,138 @@
+{
+  "id": 367,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "EMI MIMO",
+  "meter": "L.M.",
+  "title": "Emi o tu ninu Emi mi jade sara eniyan gbogbo.",
+  "scripture": "Ise. A. 2:17.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluwa, awa gbagbo pe"
+        },
+        {
+          "dynamic": null,
+          "text": "Tiwa ni ’leri igbani;"
+        },
+        {
+          "dynamic": null,
+          "text": "A nret’ agbara Pentikost,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi Mimo lat’oke wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Fun gbogb’eni ti Kristi pe"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ’leri to daju mbe fun;"
+        },
+        {
+          "dynamic": null,
+          "text": "O npe gbogbo eyin Tire"
+        },
+        {
+          "dynamic": null,
+          "text": "E gba oro ti Jesu SO"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Maje kas’ofo pe titi"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ifojusona bibo Re."
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ran Olutunu sokale,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’alejo orun ba wa gbe."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A f okan kan pejo nihin,"
+        },
+        {
+          "dynamic": null,
+          "text": "A nret’ ileri or’-ofe"
+        },
+        {
+          "dynamic": null,
+          "text": "T’iku Oluwa wa ti ra,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi Mimo wa kun ihin."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "B’eni bere ba le ri gba"
+        },
+        {
+          "dynamic": null,
+          "text": "Bo ba mba l’elese sibe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa b’iro efufu lile;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun gbogbo wa l’or’ofe Re"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Sa wo, Iwo l’okan wa nwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "A si npongbe isokan Re;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Da ina iye sinu wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi okan wa se ’bugbe Re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

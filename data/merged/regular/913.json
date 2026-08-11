@@ -1,0 +1,196 @@
+{
+  "id": 913,
+  "type": "regular",
+  "english": {
+    "id": 913,
+    "language": "english",
+    "type": "regular",
+    "category": "THE MINISTRY",
+    "meter": "S.M.",
+    "title": "Lord, if at Thy command",
+    "scripture": "Luke 5:5",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord, if at Thy command"
+          },
+          {
+            "dynamic": null,
+            "text": "The word of life we sow,"
+          },
+          {
+            "dynamic": null,
+            "text": "Watered by Thy almighty hand,"
+          },
+          {
+            "dynamic": null,
+            "text": "The seed shall surely grow."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The virtue of Thy grace"
+          },
+          {
+            "dynamic": null,
+            "text": "A large increase shall give,"
+          },
+          {
+            "dynamic": null,
+            "text": "And multiply the faithful race"
+          },
+          {
+            "dynamic": null,
+            "text": "Who to Thy glory live."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Now then the ceaseless shower"
+          },
+          {
+            "dynamic": null,
+            "text": "Of Gospel blessings send,"
+          },
+          {
+            "dynamic": null,
+            "text": "And let the soul converting power"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy ministers attend."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "On multitudes confer"
+          },
+          {
+            "dynamic": null,
+            "text": "The heart renewing love,"
+          },
+          {
+            "dynamic": null,
+            "text": "And by the joy of grace prepare"
+          },
+          {
+            "dynamic": null,
+            "text": "For fuller joys above."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 913,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE SI ISE IRANSE",
+    "meter": "S.M",
+    "title": "Sugbon nitori oro re, emi o ju awon Na si isale",
+    "scripture": "Lk. 5:5",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesu, b’a nfurugbin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oro ‘ye lase Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "B’a ti owo Re b’omirin,"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Rugbin na y’o dagba"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ipa or’ofe Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o mu bisi pupo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o so oloto di pupo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nwa fun ogo Re"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ro ojo ibukun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ihin rere Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’agbara ti ny’okan pada"
+          },
+          {
+            "dynamic": null,
+            "text": "Ba iran Re gbe"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Fun opo eniyan"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ife isodotun;"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ayo or’ofe pese won"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ayo kikun loke"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

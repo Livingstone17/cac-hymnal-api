@@ -1,0 +1,237 @@
+{
+  "id": 601,
+  "type": "regular",
+  "english": {
+    "id": 601,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER & SUPPLICATION",
+    "meter": null,
+    "title": "Let us go to the mercy seat",
+    "scripture": "Heb. 4:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let us go to the mercy seat,"
+          },
+          {
+            "dynamic": null,
+            "text": "And there commune with Christ,"
+          },
+          {
+            "dynamic": null,
+            "text": "The God of love shows compassion,"
+          },
+          {
+            "dynamic": null,
+            "text": "To those who worship there."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The mercy seat rejoice ye saints."
+          },
+          {
+            "dynamic": null,
+            "text": "We’re free to make approach,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pour out your grief before the Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "And seek His will to do."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We cannot but love mercy seat."
+          },
+          {
+            "dynamic": null,
+            "text": "For so long as we live,"
+          },
+          {
+            "dynamic": null,
+            "text": "Also an interceding Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "Until death sets us free."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In heav’n Christ face will radiate"
+          },
+          {
+            "dynamic": null,
+            "text": "Light round the mercy seat,"
+          },
+          {
+            "dynamic": null,
+            "text": "Then we shall no more be in want;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nor need the mercy seat."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "The mercy seat ev’n the mercy seat,"
+        },
+        {
+          "dynamic": null,
+          "text": "There on our bended knees,"
+        },
+        {
+          "dynamic": null,
+          "text": "God sends the showers of blessing"
+        },
+        {
+          "dynamic": null,
+          "text": "When ever there we meet."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 601,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA ATI ORE-OFE",
+    "meter": "C.M.",
+    "title": "E jeki a fi gboiya wa si ibi ite ore-ofe ki a le ri anu gba.",
+    "scripture": "Heb. 4:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ite anu! e je k’a lo"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati gba adura;"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun ’fe y’o sanu fun"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon t’o nsin nibe."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ite anu! a, n’ite na"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ekun wa ti nkunle;"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun si nro ’jo 'bukun"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigba kugba t’a lo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’Te anu! eyin mimo ye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ite na si sile;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi edun yin han Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si wa ’di ife Re."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A ko le sai fe’te anu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Niwon bi a ti wa,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ati onigbowo, titi"
+          },
+          {
+            "dynamic": null,
+            "text": "Iku y’o pa wa da."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’Gbana oju Jesu yoo tan"
+          },
+          {
+            "dynamic": null,
+            "text": "’Mole y’ite na ka,"
+          },
+          {
+            "dynamic": null,
+            "text": "A ki o si mo aini mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "A k’y’o wa’te anu."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

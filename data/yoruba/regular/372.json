@@ -1,0 +1,128 @@
+{
+  "id": 372,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "EMI MIMO",
+  "meter": "8.8.8.D.",
+  "title": "Emi Olorun si nra baba loju omi.",
+  "scripture": "Gen. 1:2.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Emi Eleda, nipa Re"
+        },
+        {
+          "dynamic": null,
+          "text": "La f’ipile aye sole;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ma sai be gbogbo okan wo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ayo Re si okan wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "YO wa nin’ese at’egbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko fi wa se ibugbe Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Orisun imole ni O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti Baba ti se ileri"
+        },
+        {
+          "dynamic": null,
+          "text": "IWO ina mimo orun"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ife orun kun okan wa;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Jo tu ororo mimo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "S’ori wa bi a ti nkorin."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Da opo ore-ofe Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’ orun s’ori gbogbo wa;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Je ka gba otito Re gbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka si ma saro l’okan wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ara Re han wa ka le ri"
+        },
+        {
+          "dynamic": null,
+          "text": "Baba at’Omo ninu Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ka fi ola ati iyin"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun Baba, Olodumare,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka yin oko Jesu logo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’O ku, lati gba wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Iyin bakanna ni fun O"
+        },
+        {
+          "dynamic": null,
+          "text": "Parakliti ayeraye."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

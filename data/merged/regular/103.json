@@ -1,0 +1,238 @@
+{
+  "id": 103,
+  "type": "regular",
+  "english": {
+    "id": 103,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE AND ADORATION",
+    "meter": "7.8.7.8.",
+    "title": "Praise the Saviour, ye who know Him!",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Praise the Saviour, ye who know Him!"
+          },
+          {
+            "dynamic": null,
+            "text": "Who can tell how much we owe Him?"
+          },
+          {
+            "dynamic": null,
+            "text": "Gladly let us render to Him"
+          },
+          {
+            "dynamic": null,
+            "text": "All we are and have."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "“Jesus” is the name that charms us,"
+          },
+          {
+            "dynamic": null,
+            "text": "He for conflict fits and arms us;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nothing moves and nothing harms us"
+          },
+          {
+            "dynamic": null,
+            "text": "While we trust in Him."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Trust in Him, ye saints, forever;"
+          },
+          {
+            "dynamic": null,
+            "text": "He is faithful, changing never."
+          },
+          {
+            "dynamic": null,
+            "text": "Neither force nor guile can sever"
+          },
+          {
+            "dynamic": null,
+            "text": "Those He loves from Him."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Keep us, Lord, O keep us cleaving"
+          },
+          {
+            "dynamic": null,
+            "text": "to Thyself and still believing;"
+          },
+          {
+            "dynamic": null,
+            "text": "'Til the hour of our receiving,"
+          },
+          {
+            "dynamic": null,
+            "text": "Promised joys with Thee."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Then we shall be where we would be,"
+          },
+          {
+            "dynamic": null,
+            "text": "Then we shall be what we should be;"
+          },
+          {
+            "dynamic": null,
+            "text": "Things that are not now, nor could be,"
+          },
+          {
+            "dynamic": null,
+            "text": "Soon shall be our own."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 103,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "8.8.8.5.",
+    "title": "Gbe Oluwa ga pelu mi, ki a si jumo gbe oruko Re leke.",
+    "scripture": "OD. 34:3.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Yin Oluwa, eyin mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa ti je ni ’gbese to?"
+          },
+          {
+            "dynamic": null,
+            "text": "Je k’a mu gbogbo ini wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa pelu ayo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu l’Oko t’o daraju"
+          },
+          {
+            "dynamic": null,
+            "text": "O nfun wa l’okun l’oju ’ja"
+          },
+          {
+            "dynamic": null,
+            "text": "Ibi kan ko le de ba wa"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbat’ a gbekele."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Gbeke yin le, eyin mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "Olododo l’Olorun wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko s’ohun to le, ya awon"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ O fe l’odo Re."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "F’ore ofe Re pa wa mo"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a le tubo faramo O"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi ao fi de ’nu ogo"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ ayo l’orun."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "’Gbana l’ao de ibi mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbana l’a o si di mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayo nla ti a ko le so"
+          },
+          {
+            "dynamic": null,
+            "text": "Niy’ojetiwa."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

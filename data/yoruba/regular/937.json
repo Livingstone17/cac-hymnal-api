@@ -1,0 +1,117 @@
+{
+  "id": 937,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IKÚ, ISINKU ATI IRETI AJINDE",
+  "meter": "L.M",
+  "title": "Won wo inu alafia; Won simi lori akete won.",
+  "scripture": "Isa. 57:2.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Igba asale ti dun to,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ara tu ohun gbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbati itansan orun ale"
+        },
+        {
+          "dynamic": null,
+          "text": "Ba ntan mole s’ohun gbogbo!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Beni ’keyin onigbagbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "On a simi l’alafia;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "lgbagbo t’o gbona janjan,"
+        },
+        {
+          "dynamic": null,
+          "text": "A mole ninu okan re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Imole kan mo l’oju Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Erin si be ni enu re;"
+        },
+        {
+          "dynamic": null,
+          "text": "O nfede t’ahon wa ko mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Soro ogo t’o sunmo ’le."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "ltansan’mole t’orun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati gba ni ’yanju l’ona"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon angel duro yi ka"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati gbe lo s’ibugbe won"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Oluwa, je k’a lo bayi,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ba O yo, k’a r’oju Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Te aworan Re s’okan wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ko wa b’a ti ba O rin."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

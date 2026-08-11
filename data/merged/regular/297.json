@@ -1,0 +1,196 @@
+{
+  "id": 297,
+  "type": "regular",
+  "english": {
+    "id": 297,
+    "language": "english",
+    "type": "regular",
+    "category": "CHRIST'S PASSION",
+    "meter": "L.M.",
+    "title": "'Tis midnight; and on Olive’s brow",
+    "scripture": "Matthew 26:36",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "'Tis midnight; and on Olive’s brow"
+          },
+          {
+            "dynamic": null,
+            "text": "The star is dimmed that lately shone;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Tis midnight; in the garden now,"
+          },
+          {
+            "dynamic": null,
+            "text": "The suffering Saviour prays alone."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "’Tis midnight; and from all removed,"
+          },
+          {
+            "dynamic": null,
+            "text": "The Saviour wrestles ‘lone with fears;"
+          },
+          {
+            "dynamic": null,
+            "text": "E’en that disciple whom He loved"
+          },
+          {
+            "dynamic": null,
+            "text": "Heeds not his Master’s grief and tears."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "’Tis midnight; and for other’s guilt"
+          },
+          {
+            "dynamic": null,
+            "text": "The Man of Sorrows weeps in blood;"
+          },
+          {
+            "dynamic": null,
+            "text": "Yet He that hath in anguish knelt"
+          },
+          {
+            "dynamic": null,
+            "text": "Is not forsaken by His God."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "’Tis midnight; and from ether-plains"
+          },
+          {
+            "dynamic": null,
+            "text": "Is borne the song that angels know;"
+          },
+          {
+            "dynamic": null,
+            "text": "Unheard by mortals are the strains"
+          },
+          {
+            "dynamic": null,
+            "text": "That sweetly soothe the Saviour’s woe."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 297,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IJIYA ATI AGBELEBU KRISTI",
+    "meter": "L.M.",
+    "title": "Nigbana ni Jesu ba Won wa si ibikan ti a npe ni Getsemane.",
+    "scripture": "Mat. 26:36",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Oganjo gan l’oke Olif,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon irawo si ti wo:"
+          },
+          {
+            "dynamic": null,
+            "text": "Oganjo gan nisisiyi"
+          },
+          {
+            "dynamic": "p",
+            "text": "Krist’ nikan ngbadura l’ogba."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Oganjo gan lair’enikan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu nikan ba eru ja;"
+          },
+          {
+            "dynamic": null,
+            "text": "Omo-eyin t’O fe papa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko nani ibanuje Re"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "L’oganjo fese elomi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni kanu nsokun n’n eje."
+          },
+          {
+            "dynamic": "p",
+            "text": "Sibe, en’ t’o wole l’anu"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun ko je d’ehin Ko"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Oganjo gan; lati papa"
+          },
+          {
+            "dynamic": "f",
+            "text": "A ngb’orin awon angeli."
+          },
+          {
+            "dynamic": "cr",
+            "text": "Orin titun t’a ko gbo ri"
+          },
+          {
+            "dynamic": "p",
+            "text": "L’o tu Olugbala l’ara"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

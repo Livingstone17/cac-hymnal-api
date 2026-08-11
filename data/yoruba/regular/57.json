@@ -1,0 +1,138 @@
+{
+  "id": 57,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "C.M",
+  "title": "Inu mi dun nigbati won wi fun mi pe, E je ka lo sile Oluwa.",
+  "scripture": "OD 122:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Bi mo ti yo lati gb’oro"
+        },
+        {
+          "dynamic": null,
+          "text": "L’enu awon ore;"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe, “Ni Sion’ni k’a pe si"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a p’ojo mimo mo”"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Mo f’onata at’ekun re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile t’a se loso,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile t’a ko fun Olorun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati fi anu han"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "S’agbala ile ayo na,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’eya mimo si lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Omo Dafid’wa lor’ite,"
+        },
+        {
+          "dynamic": null,
+          "text": "O nda ejo nibe."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O gbo iyin at’igbe wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi ohun eru re"
+        },
+        {
+          "dynamic": "Mp",
+          "text": "Ti nya elese sib’egbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "A nyo ni wariri"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "K’ibukun pelu ibe na"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo nigbakugba;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a fi ore ati ore,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’awon ti nsin nibe"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Okan mi bebe fun Sion’"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbati emi wa;"
+        },
+        {
+          "dynamic": "F",
+          "text": "Nibe ni ‘batan at’ore"
+        },
+        {
+          "dynamic": null,
+          "text": "At’Olugbala wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,204 @@
+{
+  "id": 566,
+  "type": "regular",
+  "english": {
+    "id": 566,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER & SUPPLICATION",
+    "meter": null,
+    "title": "Tell it to Jesus, all of thy sorrow",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Tell it to Jesus, all of thy sorrow,"
+          },
+          {
+            "dynamic": null,
+            "text": "All of thy cares what’er they be;"
+          },
+          {
+            "dynamic": null,
+            "text": "Surely and sweetly, He will deliver"
+          },
+          {
+            "dynamic": null,
+            "text": "He will sustain and comfort thee."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Tell it to Jesus, He is thy Saviour,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tell it, and His salvation see;"
+          },
+          {
+            "dynamic": null,
+            "text": "Do not deny Him, do not defy Him"
+          },
+          {
+            "dynamic": null,
+            "text": "He will sustain and comfort thee."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Tell it to Jesus, He is a refuge"
+          },
+          {
+            "dynamic": null,
+            "text": "Into His arms for mercy flee"
+          },
+          {
+            "dynamic": null,
+            "text": "Tell it believing, tell it receiving"
+          },
+          {
+            "dynamic": null,
+            "text": "Grace to sustain and comfort thee."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Tell it to Jesus, tell it to Jesus"
+        },
+        {
+          "dynamic": null,
+          "text": "Tell it to Jesus, He will hear;"
+        },
+        {
+          "dynamic": null,
+          "text": "Only believe Him trust and receive Him"
+        },
+        {
+          "dynamic": null,
+          "text": "He will sustain and comfort thee."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 566,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA & IPARI ISIN",
+    "meter": "10.8.10.8. & Ref.",
+    "title": "E ma ko gbogbo aniyan nyin le e.",
+    "scripture": "I Pet. 5:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "So gbogbo ’banuje re fun Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati gbogbo aniyan re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Dajudaju yio da O n’ide,"
+          },
+          {
+            "dynamic": null,
+            "text": "On yio si tu O ninu."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "So won fun Jesu Olugbala re"
+          },
+          {
+            "dynamic": null,
+            "text": "SO won k’o si ri ’gbala Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mase se Jesu, mase d’oju ti,"
+          },
+          {
+            "dynamic": null,
+            "text": "On yio si tu O ninu."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "So won fun Jesu, On ni abo re,"
+          },
+          {
+            "dynamic": null,
+            "text": "LO si odo Re fun anu;"
+          },
+          {
+            "dynamic": null,
+            "text": "SO fun Jesu, gbagbo ’WO O si ri"
+          },
+          {
+            "dynamic": null,
+            "text": "Ore-ofe ati ’tunu."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "SO won fun Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "SO won fun Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "So won fun Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "On y’o gbo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa gbekele ki"
+        },
+        {
+          "dynamic": null,
+          "text": "O si gba A gbo;"
+        },
+        {
+          "dynamic": null,
+          "text": "On yio si tu O ninu."
+        }
+      ]
+    }
+  }
+}

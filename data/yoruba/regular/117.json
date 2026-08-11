@@ -1,0 +1,160 @@
+{
+  "id": 117,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "10.8.10.7.10.11.10.7.",
+  "title": "Kiyesi i, O mbo ninu awosanma.",
+  "scripture": "Ifi. 1:7.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Jesu mbo l’ofurufu pel’ayo,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ojo ayo! ojo ayo!"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Awon t’o fe yo fo lo pade Re,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ojo ayo! ayo nla."
+        },
+        {
+          "dynamic": null,
+          "text": "Won yo pade Oluwa ni sanma,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo wa pelu Jesu yo wa nibe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ao bo lowo aniyan at’aro;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo ayo! ayo nla!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Awon obi, omo yo tun pade;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ojo ayo! ojo ayo!"
+        },
+        {
+          "dynamic": null,
+          "text": "Arakunrin pelu arabirin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo ayo! Ojo nla"
+        },
+        {
+          "dynamic": null,
+          "text": "Won mbe l’odo Krist’ a ko ri won mo,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ibanuje ni lilo won je fun wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon ao pade laipe pel’ayo,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ojo ayo! ayo nla!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Gbogbo wa ha setan fun bibo Re?"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo ayo! ojo ayo!"
+        },
+        {
+          "dynamic": null,
+          "text": "Qmode ati agba ha se tan!"
+        },
+        {
+          "dynamic": null,
+          "text": "Fojo nla! Ojp ayo!"
+        },
+        {
+          "dynamic": null,
+          "text": "A nfe lati wa l’odo Re laelae"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a le ma wo oju ati ewa Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyin ara, e korin nitori"
+        },
+        {
+          "dynamic": null,
+          "text": "Qjo nla na t’ao pade."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Awon miran ko ni le ba wa ko"
+        },
+        {
+          "dynamic": null,
+          "text": "Orin ayo ti ojo na!"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon gbogbo wa ni ayo mbe fun"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Ojo ayo! ojo nla;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "’Tori Jesu nduro sibesibe,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a le mura tan nipa agbara Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ogo didan Re k’a le ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibugbel’oke orun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

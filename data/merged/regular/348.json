@@ -1,0 +1,196 @@
+{
+  "id": 348,
+  "type": "regular",
+  "english": {
+    "id": 348,
+    "language": "english",
+    "type": "regular",
+    "category": "PUBLIC WORSHIP",
+    "meter": "S.M.",
+    "title": "Welcome, sweet day of rest",
+    "scripture": "Ps. 84:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Welcome, sweet day of rest,"
+          },
+          {
+            "dynamic": null,
+            "text": "That saw the Lord arise;"
+          },
+          {
+            "dynamic": null,
+            "text": "Welcome to this reviving breast,"
+          },
+          {
+            "dynamic": null,
+            "text": "And these rejoicing eyes."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The King Himself comes near,"
+          },
+          {
+            "dynamic": null,
+            "text": "And feasts His saints today,"
+          },
+          {
+            "dynamic": null,
+            "text": "Here may we stay, and see Him here,"
+          },
+          {
+            "dynamic": null,
+            "text": "And love, and praise and pray."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "One day of pray’r and praise"
+          },
+          {
+            "dynamic": null,
+            "text": "His sacred courts within,"
+          },
+          {
+            "dynamic": null,
+            "text": "Is sweeter than ten thousand days"
+          },
+          {
+            "dynamic": null,
+            "text": "In pleasure’s path of sin."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My willing soul would stay"
+          },
+          {
+            "dynamic": null,
+            "text": "In such a frame as this;"
+          },
+          {
+            "dynamic": null,
+            "text": "And wait to hail the brighter day"
+          },
+          {
+            "dynamic": null,
+            "text": "Of everlasting bliss."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 348,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ISIN & ADURA",
+    "meter": "S.M.",
+    "title": "Ojo kan ninu agbala Re san ju egberun ojo lo",
+    "scripture": "OD. 84:10.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Kabo! Ojo’simi"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ or’Oluwa jinde;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma bo wa s’okan ti nsoji,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’oju ti nyo yi!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oba Tika Re wa"
+          },
+          {
+            "dynamic": null,
+            "text": "BO eni Re loni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nihin l’a le joko, k’a ri,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a fe, k’a yin, k’a sin."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ojo kan nibiti"
+          },
+          {
+            "dynamic": null,
+            "text": "’WO, Oluwa mi ngbe;"
+          },
+          {
+            "dynamic": null,
+            "text": "O san j’egberun OJO LO"
+          },
+          {
+            "dynamic": null,
+            "text": "T’a nje faji ese"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Okan mi yo f ayo"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa n’iru ipo yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o joko, y’o ma korin LO"
+          },
+          {
+            "dynamic": null,
+            "text": "Tit’ aye ailopin."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

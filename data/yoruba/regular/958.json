@@ -1,0 +1,117 @@
+{
+  "id": 958,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN NIPA AWON ENIA OLORUN",
+  "meter": "11.11.11.11.",
+  "title": "Eni ti o ba segun ni yio jogun nkan wonyi.",
+  "scripture": "Ifi. 21:7",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ile ewa wonni, b’o ti dara to!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibugbe Olorun, t’oju ko ti ri;"
+        },
+        {
+          "dynamic": null,
+          "text": "Tal’ o fe de ibe, leyin aye yi?"
+        },
+        {
+          "dynamic": null,
+          "text": "Tal’ o fe k’a wo on ni aso funfun?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Awon wonni t’o ji ninu orun won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon t’o ni ’gbagbo si nkan t’a ko ri:"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon t’o k’aniyan won l’Olugbala,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon ti ko tiju agbelebu Krist’."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Awon ti ko nani gbogbo nkan aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon t’o le soto de oju iku."
+        },
+        {
+          "dynamic": null,
+          "text": "Awon t’o nrubo ife l’ojojumo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon t’a f’igbala Jesu rapada."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Itiju ni fun yin, Om’ogun Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyin ara ilu ibugbe orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Kinla! e nfi fere at’ilu sire"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ o ni k’e sise, t’o si pe, “E ja!”"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "B’igbi omi aye si ti nkolu wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu, Oba Ogo, si si wa l’eti;"
+        },
+        {
+          "dynamic": null,
+          "text": "Adun t’o wa l’orun ilu mimo ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibit’ isimi wa, lae ati laelae."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

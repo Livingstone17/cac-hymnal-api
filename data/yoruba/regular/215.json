@@ -1,0 +1,94 @@
+{
+  "id": 215,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE ATI IGBALA",
+  "meter": "9.8.10.8. & Ref.",
+  "title": "Bi enikeni ba nsin mi, ki o ma to mi lehin",
+  "scripture": "Jn. 12:26",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Tani y’o koko tele Jesu?"
+        },
+        {
+          "dynamic": null,
+          "text": "Tani y’o ko gb’agbelebu?"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Enikan se tan, enikan nlora"
+        },
+        {
+          "dynamic": "f",
+          "text": "tani y’o de ade na?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Tani y’o koko tele Jesu?"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa wole leba ese Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tani y’o ko ko aniyan re wa?"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Lese Baba n’ite - anu."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Tani y’o koko tele Jesu?"
+        },
+        {
+          "dynamic": null,
+          "text": "Tani y’o ko ’yin Oko Re?"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Tani nfe ba won korin ’rapada"
+        },
+        {
+          "dynamic": "f",
+          "text": "Orin Aleluya loke."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "Tani y’o ko de ade na?"
+      },
+      {
+        "dynamic": null,
+        "text": "Tani y’o koko tele Jesu?"
+      },
+      {
+        "dynamic": null,
+        "text": "Tani y’o koko tele Jesu n’siyi?"
+      },
+      {
+        "dynamic": null,
+        "text": "Tele de opin?"
+      }
+    ]
+  }
+}

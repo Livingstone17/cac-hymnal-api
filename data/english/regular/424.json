@@ -1,0 +1,75 @@
+{
+  "id": 424,
+  "language": "english",
+  "type": "regular",
+  "category": "MISSIONS",
+  "meter": "L.M.",
+  "title": "The heathen perish; day by day",
+  "scripture": "II Tim. 4:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "The heathen perish; day by day,"
+        },
+        {
+          "dynamic": null,
+          "text": "Thousands on thousands pass away!"
+        },
+        {
+          "dynamic": null,
+          "text": "O Christians, to their rescue fly,"
+        },
+        {
+          "dynamic": null,
+          "text": "Preach Jesus to them ere they die."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Wealth, labour, talents, freely give,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yea, life itself, that they may live;"
+        },
+        {
+          "dynamic": null,
+          "text": "What hath your Saviour done for you?"
+        },
+        {
+          "dynamic": null,
+          "text": "And what for Him will ye not do?"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Thou Spirit of the Lord, go forth,"
+        },
+        {
+          "dynamic": null,
+          "text": "Call in the south, wake up the north;"
+        },
+        {
+          "dynamic": null,
+          "text": "In every clime, from sun to sun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gather God’s children into one."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

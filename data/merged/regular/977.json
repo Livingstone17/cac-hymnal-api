@@ -1,0 +1,318 @@
+{
+  "id": 977,
+  "type": "regular",
+  "english": {
+    "id": 977,
+    "language": "english",
+    "type": "regular",
+    "category": "THE SAINTS TRIUMPHANT",
+    "meter": "8.7.8.7.7.7.",
+    "title": "Who are these like stars appearing",
+    "scripture": "Dan. 12:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Who are these like stars appearing,"
+          },
+          {
+            "dynamic": null,
+            "text": "These, before God’s throne who stand?"
+          },
+          {
+            "dynamic": null,
+            "text": "Each a golden crown is wearing"
+          },
+          {
+            "dynamic": null,
+            "text": "Who are all this glorious band?"
+          },
+          {
+            "dynamic": null,
+            "text": "Halelujah! hark, they sing,"
+          },
+          {
+            "dynamic": null,
+            "text": "Praising loud their heavenly King."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Who are these in dazzling brightness,"
+          },
+          {
+            "dynamic": null,
+            "text": "Clothed in God’s own righteousness;"
+          },
+          {
+            "dynamic": null,
+            "text": "These, whose robes of purest whiteness"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall their lustre still possess,"
+          },
+          {
+            "dynamic": null,
+            "text": "Still untouch’d by time’s rude hand?"
+          },
+          {
+            "dynamic": null,
+            "text": "Whence come all this glorious tend?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "These are they who have contended"
+          },
+          {
+            "dynamic": null,
+            "text": "For their Saviour's honour long."
+          },
+          {
+            "dynamic": null,
+            "text": "Wrestling on till life was ended,"
+          },
+          {
+            "dynamic": null,
+            "text": "Following not the sinful throng;"
+          },
+          {
+            "dynamic": null,
+            "text": "These, who well the fight sustained,"
+          },
+          {
+            "dynamic": null,
+            "text": "Triumph the Lamb have gained."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "These are they whose hearts were riven,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sore with woe and anguish tried;"
+          },
+          {
+            "dynamic": null,
+            "text": "Who in pray'rfull oft have striven"
+          },
+          {
+            "dynamic": null,
+            "text": "With the God they glorified,"
+          },
+          {
+            "dynamic": null,
+            "text": "Now their painful conflicts o’er,"
+          },
+          {
+            "dynamic": null,
+            "text": "God has bid them weep no more."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "These are they who watch'd and waited,"
+          },
+          {
+            "dynamic": null,
+            "text": "Offering up to Christ their will,"
+          },
+          {
+            "dynamic": null,
+            "text": "Soul and body consecrated"
+          },
+          {
+            "dynamic": null,
+            "text": "Day and night to serve Him still;"
+          },
+          {
+            "dynamic": null,
+            "text": "Now win God’s most holy place"
+          },
+          {
+            "dynamic": null,
+            "text": "Blest they stand before His face."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 977,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN NIPA AWON ENIA OLORUN",
+    "meter": "8.7.8.7.7.7.",
+    "title": "A won Ologbon yio si ma tan bi imole ofurufu.",
+    "scripture": "Dan. 12:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Tal’awon wonyi b’irawo"
+          },
+          {
+            "dynamic": null,
+            "text": "Niwaju ite mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti won si de ade wura,"
+          },
+          {
+            "dynamic": null,
+            "text": "Egbe ogo wo l’eyi?"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Gbo won nko Aleluya!"
+          },
+          {
+            "dynamic": null,
+            "text": "Orin iyin Oba won."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Tali awon ti nko’ mana"
+          },
+          {
+            "dynamic": null,
+            "text": "T’a wo l’aso ododo?"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon ti aso funfun won"
+          },
+          {
+            "dynamic": null,
+            "text": "Yio ma funfun laelae,"
+          },
+          {
+            "dynamic": null,
+            "text": "Beni ki y’o gbo laelae,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibo l’egbe yi ti wa?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Awon wonyi l’o ti jagun"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ola Olugbala won;"
+          },
+          {
+            "dynamic": null,
+            "text": "Won jijakadi tit’iku,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won ki b’elese k’egbe"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Wonyi ni ko sa f’ogun,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Won segun nipa Kristi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Wonyi lokan won ti gbogbe"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu ’danwo kikoro"
+          },
+          {
+            "dynamic": null,
+            "text": "Wonyi li o ti f’adura"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu Olorun gbo ti won;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Nisisiyi won segun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun re won l’ekun."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Awon wonyi l’o ti wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti won file won fun Krist’;"
+          },
+          {
+            "dynamic": null,
+            "text": "Won si y’ara won si mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati sin nigbagbogbo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nisisiyi li orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won wa l’ayo l’odo Re"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "id": 151,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IBI KRISTI",
+  "meter": "7777.7777.77.",
+  "title": "Nitori a bi Omo kan fun wa, a fi Omo kunrin kan fun wa.",
+  "scripture": "Isa. 9:6",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Gbo eda orun nkorin:"
+        },
+        {
+          "dynamic": null,
+          "text": "“Ogo fun Oba t’a bi” ."
+        },
+        {
+          "dynamic": "p",
+          "text": "“Alafia l’aye yi”"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Olorun ba wa laja,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Gbogbo eda nde l’ayo,"
+        },
+        {
+          "dynamic": null,
+          "text": "E gberin, at’oke wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Kede pel’angeli pe"
+        },
+        {
+          "dynamic": null,
+          "text": "A bi Kristi ni Betlehem’."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Kristi t’a nyin l’ogo l’orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Kristi Oluwa titi lae,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni igbeyin, wo, o de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Omo inu wundia!"
+        },
+        {
+          "dynamic": null,
+          "text": "W’Olorun di eniyan!"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun di eniyan"
+        },
+        {
+          "dynamic": null,
+          "text": "O dun mi k’o b’eeyan gbe"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu, Imanuel’ wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Wo, Alade alafia!"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo o, orun ododo!"
+        },
+        {
+          "dynamic": null,
+          "text": "Omu ’mole iye wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Lera mbe li apa re,"
+        },
+        {
+          "dynamic": null,
+          "text": "O bo ’go re s’apakan,"
+        },
+        {
+          "dynamic": null,
+          "text": "A bi k’eniyan ma ku;"
+        },
+        {
+          "dynamic": null,
+          "text": "A bi ko gb’eniyan ro,"
+        },
+        {
+          "dynamic": null,
+          "text": "A bi k’o le tun won bi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Wa ’reti oril’ede,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’okan wa se ’bugbe Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nde, Iru Qmo ’birin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Segun esu ninu wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pa aworan Adam re,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’aworan Re dipo re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Adam’ ’keji lat’oke,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba wa pada s’ife re"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Gbo Eda orun nkorin"
+      },
+      {
+        "dynamic": null,
+        "text": "Ogo fun Oba t’a bi."
+      }
+    ]
+  }
+}

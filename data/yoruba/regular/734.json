@@ -1,0 +1,110 @@
+{
+  "id": 734,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "8.7.8.7. & Ref.",
+  "title": "Omo, lo loni ninu ogba ajara mi.",
+  "scripture": "Mat. 21:28",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gbo bi Oluwa ti mbebe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ise wa fun gbogbo wa;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Gbo bi Emi ti nwi pelu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ipe na bayi pe:"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ohun kan npe o nisiyi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi eti si ohun na;"
+        },
+        {
+          "dynamic": "mp",
+          "text": "O n so si o l’eti jeje,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ipe na bayi pe."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "Okan pupo nku n’nu ese,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yara lati se ’ran wo;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Tori akoko nkoja lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "So fun Jesu bayi pe."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "“Mo setan lati sise fun O Jesu,"
+      },
+      {
+        "dynamic": null,
+        "text": "Emi de, ran mi;"
+      },
+      {
+        "dynamic": "cr",
+        "text": "Mo nfe lati se ife Re ni pipe,"
+      },
+      {
+        "dynamic": null,
+        "text": "Un o lo s’ibit’O ba ran mi"
+      },
+      {
+        "dynamic": "f",
+        "text": "Mo setan lati sise fun O Jesu"
+      },
+      {
+        "dynamic": null,
+        "text": "Emi de, ran mi;"
+      },
+      {
+        "dynamic": null,
+        "text": "Bi ona tile sokun, eru ko bami"
+      },
+      {
+        "dynamic": null,
+        "text": "Mo se tan fun ise Jesu."
+      }
+    ]
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "id": 622,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA FUN IWOSAN",
+  "meter": "S.M.",
+  "title": "Alaye, alaye, on ni yio yin O.",
+  "scripture": "Isa. 38:19",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ise Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awamaridi ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun gbogbo ni mu ’re wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’eni to se ’fe Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "O ri ailera mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Aisan at’aigbadun"
+        },
+        {
+          "dynamic": null,
+          "text": "Irora mi losan loru,"
+        },
+        {
+          "dynamic": null,
+          "text": "Orun ko si l’oju."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Wo wahala mi yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo Onisegun nla,"
+        },
+        {
+          "dynamic": null,
+          "text": "So fun mi bi t’ Hesikaya"
+        },
+        {
+          "dynamic": null,
+          "text": "“Mo gbo adura re”."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "W’awon to nsike mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati onisegun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wi fun mi bi t’ Hesikaya,"
+        },
+        {
+          "dynamic": "pp",
+          "text": "“Mo ti r’omije re ”"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ma wo ailera mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Dari ese ji mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo mi san bit’ Hesikaya"
+        },
+        {
+          "dynamic": null,
+          "text": "Si bukun ojo mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si bukun ojo mi."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Mu mi wulo fun O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lehin ilera mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’ise mi l’aye si d’opin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu mi wo ’nu ogo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

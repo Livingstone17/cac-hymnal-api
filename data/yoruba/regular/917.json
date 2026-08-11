@@ -1,0 +1,96 @@
+{
+  "id": 917,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE SI ISE IRANSE",
+  "meter": "C.M",
+  "title": "Niti ise sise, E mase sole.",
+  "scripture": "Rom. 12:11.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A tun pe mi s’idi ’se mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o fayo sa pa mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o fi okan kan se ’se mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa, l’oko Re"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Iwo l’opin gbogbo’se mi’"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo nikan ni mo ri;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Oluwa gba’se mimo mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo ni mo se fun."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Baba, fi oju ife wo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun ti ’se Tire;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu da ebun t’emi yi"
+        },
+        {
+          "dynamic": null,
+          "text": "MO ebo nla Tire"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "B’a ba so ’se mi di yiye,"
+        },
+        {
+          "dynamic": null,
+          "text": "On yio tewo gba"
+        },
+        {
+          "dynamic": null,
+          "text": "Inu Re y’o si dun si mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mo je omo Re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

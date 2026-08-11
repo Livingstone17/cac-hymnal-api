@@ -1,0 +1,272 @@
+{
+  "id": 962,
+  "type": "regular",
+  "english": {
+    "id": 962,
+    "language": "english",
+    "type": "regular",
+    "category": "HEAVEN",
+    "meter": "C.M.",
+    "title": "When shall my labours have an end",
+    "scripture": "Rev. 21:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When shall my labours have an end,"
+          },
+          {
+            "dynamic": null,
+            "text": "In joy, and peace, and thee?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When shall these eyes thy heav’n-built walls"
+          },
+          {
+            "dynamic": null,
+            "text": "And pearly gates behold,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy bulwarks with salvation strong"
+          },
+          {
+            "dynamic": null,
+            "text": "And streets of shining gold?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There happier bowers than Eden’s bloom,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nor sin nor sorrow know:"
+          },
+          {
+            "dynamic": null,
+            "text": "Blest seats, through rude and stormy scenes"
+          },
+          {
+            "dynamic": null,
+            "text": "I onward press to you."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Why should I shrink at pain and woe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Or feel at death dismay?"
+          },
+          {
+            "dynamic": null,
+            "text": "I’ve Canaan’s goodly land in view,"
+          },
+          {
+            "dynamic": null,
+            "text": "And realms of endless day."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Apostles, martyrs, prophets there"
+          },
+          {
+            "dynamic": null,
+            "text": "Around my Saviour stand;"
+          },
+          {
+            "dynamic": null,
+            "text": "And soon my friends in Christ below"
+          },
+          {
+            "dynamic": null,
+            "text": "Will join the glorious hand."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jerusalem, my happy home,"
+          },
+          {
+            "dynamic": null,
+            "text": "My soul still pants, for thee!"
+          },
+          {
+            "dynamic": null,
+            "text": "Then shall my labours have an end"
+          },
+          {
+            "dynamic": null,
+            "text": "When I thy joys shall see."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 962,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN NIPA AWON ENIA OLORUN",
+    "meter": "C.M.",
+    "title": "O si fi ilu nla han mi Jerusalemu mimo",
+    "scripture": "Ifi. 21:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jerusalemu, Ibi ayo,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o se owon fun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbawo n’ise mi o pari"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ayo l’alafia?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’Gbawo ni oju mi y’o ri"
+          },
+          {
+            "dynamic": null,
+            "text": "Enu 'bode pearl re?"
+          },
+          {
+            "dynamic": null,
+            "text": "Odi Re t ’o le fun ’gbala,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ita wura didun"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ogba ti o ju Eden lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ibi ko si ni be;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ilu ayo, mo nlepa re"
+          },
+          {
+            "dynamic": null,
+            "text": "Larin iji aye."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ese t’emi o ko iya."
+          },
+          {
+            "dynamic": null,
+            "text": "Iku ati iponju"
+          },
+          {
+            "dynamic": "f",
+            "text": "Mo nwo ile rere Kenan’"
+          },
+          {
+            "dynamic": null,
+            "text": "Ile mole titi."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Aposteli, martyr, woli"
+          },
+          {
+            "dynamic": null,
+            "text": "Won y’Olugbala ka;"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa tikarawa fere"
+          },
+          {
+            "dynamic": null,
+            "text": "Dapo mo ogun na."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jerusalem, ilu ayo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan mi nfa si o;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "’Gbati mo ba ri ayo re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ise mi y’o pari."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

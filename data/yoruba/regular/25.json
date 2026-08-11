@@ -1,0 +1,96 @@
+{
+  "id": 25,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ALE",
+  "meter": "10.10.10.10",
+  "title": "Emi o dide, emi o si to baba mi lo.",
+  "scripture": "LK 15:18",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Baba, a tun pade l’oko Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "A si wa teriba lab’ese Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "A tun fe gb’ohun wa s’oke si O"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati wa anu, lati korin ‘yin"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ayin O fun itoju ‘gba gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojojumo l’a o ma rohin ‘se Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wiwa laye wa, anu Re ha ko"
+        },
+        {
+          "dynamic": null,
+          "text": "Apa Re ki O fi ngba ‘ni mora."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "O se! A ko ye fun ife nla Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "A sako kuro lodo Re poju,"
+        },
+        {
+          "dynamic": "Mf",
+          "text": "Sugbon kikan kikan ni o si npe"
+        },
+        {
+          "dynamic": null,
+          "text": "Nje a de a pada wa ‘le Baba"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Nipa ooko t’ob’or’ohun gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa ife t’o ta’fe gbogbo yo"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa eje ti a ta fun ese,"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "Silekun anu, si gba ‘ni s’ile"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

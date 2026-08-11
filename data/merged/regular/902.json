@@ -1,0 +1,260 @@
+{
+  "id": 902,
+  "type": "regular",
+  "english": {
+    "id": 902,
+    "language": "english",
+    "type": "regular",
+    "category": "DEDICATION OF A CHURCH",
+    "meter": "8.7.8.7.4.7.",
+    "title": "God Almighty, glorious Father",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "God Almighty, glorious Father"
+          },
+          {
+            "dynamic": null,
+            "text": "Who sits on the throne for aye"
+          },
+          {
+            "dynamic": null,
+            "text": "We thy children bow down our heads,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our eyes, lifted up to Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "O Lord our God (2)"
+          },
+          {
+            "dynamic": null,
+            "text": "Let us thy mercy receive."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "God the son, our Lord and saviour"
+          },
+          {
+            "dynamic": null,
+            "text": "Who stands by the mercy seat,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou had promis’d us thy favour"
+          },
+          {
+            "dynamic": null,
+            "text": "Where ever thy people meet"
+          },
+          {
+            "dynamic": null,
+            "text": "Blessed saviour (2)"
+          },
+          {
+            "dynamic": null,
+            "text": "Bless us as we wait for thee."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "God the spirit who cleanses us"
+          },
+          {
+            "dynamic": null,
+            "text": "Light and life and might and pow’r"
+          },
+          {
+            "dynamic": null,
+            "text": "The glo-rious shekinah on high,"
+          },
+          {
+            "dynamic": null,
+            "text": "Make thy face to shine on us"
+          },
+          {
+            "dynamic": null,
+            "text": "Holy spirit (2)"
+          },
+          {
+            "dynamic": null,
+            "text": "Bless us as we wait for thee."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Father, son and Holy spirit"
+          },
+          {
+            "dynamic": null,
+            "text": "Love and oneness, pray descend;"
+          },
+          {
+            "dynamic": null,
+            "text": "May thy abundant grace to us"
+          },
+          {
+            "dynamic": null,
+            "text": "Make this house Thine own alone,"
+          },
+          {
+            "dynamic": null,
+            "text": "Great Jehovah (2)"
+          },
+          {
+            "dynamic": null,
+            "text": "With thy glory answer us."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 902,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IYASIMIMO ILE OLORUN",
+    "meter": "8.7.8.7.4.7.",
+    "title": "Nitori ile adura li a o ma pe ile mi fun gbogbo eniyan.",
+    "scripture": "Isa. 56:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Olorun Baba, Ologo,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’O joko lor’ite lae"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa omo Re teriba."
+          },
+          {
+            "dynamic": null,
+            "text": "A nw’ojure Re nikan;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Oluwa wa,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Jek’anu Re han si wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Olorun Omo ’Lugbala,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’O duro n’ite anu,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ti jeje ojure Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibit’ eeyan Re ba pe;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Alabukun,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Bukun wab’ati duro."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Olorun emi, to nwe ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Mole, Iye, Agbara,"
+          },
+          {
+            "dynamic": null,
+            "text": "OWO ina mimo loke,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu k’oju Re dan si wa"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Emi Mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "S ago yi ni Tire."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Baba, Omo, ati Emi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife’sokan, so kale;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ore-ofe Re si wa"
+          },
+          {
+            "dynamic": null,
+            "text": "SO ile yi di Tire;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Jehofa nla,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ran ogo ’dahun si wa."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

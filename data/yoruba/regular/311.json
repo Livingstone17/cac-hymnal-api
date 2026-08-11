@@ -1,0 +1,159 @@
+{
+  "id": 311,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IJIYA ATI AGBELEBU KRISTI",
+  "meter": "S.M.",
+  "title": "Opari.",
+  "scripture": "Jn. 19:30",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ife l’o to bayi!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun gbogbo pari,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oti pari gbogbo ise"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O tori re w’aye."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ohun ti Baba fe"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni Jesu ti se tan;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Wahala ati iya Re"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Mu iwe mimo se"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ko s’irora wa kan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti Jesu ko je ri;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo edun at’aniyan"
+        },
+        {
+          "dynamic": null,
+          "text": "L'okan Re si ti mo"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "L’ori t’a f’egun de,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’okan Re mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "L’a ko gbogbo ese wa le"
+        },
+        {
+          "dynamic": "cr",
+          "text": "K’O ba le wo wa san."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ife l’omu k’O ku"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun emi otosi,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "’Wo etutu fese gbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo figbagbo ro mo"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Nigba aini gbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati n’ite ’dajo"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Jesu, ododo Re nikan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni igbekele mi."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jo, sise ninu mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi O ti se fun mi,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Si je ki ife mi si O"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma fi ore Re han."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,70 @@
+{
+  "id": 533,
+  "type": "regular",
+  "english": {
+    "id": 533,
+    "language": "english",
+    "type": "regular",
+    "category": "MEALTIME PRAYER",
+    "meter": "L.M.",
+    "title": "Be present at our table, Lord",
+    "scripture": "Luke 9:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Be present at our table, Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "Be here and everywhere adored;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bless these Thy gifts and grant that we"
+          },
+          {
+            "dynamic": null,
+            "text": "May feast in Paradise with Thee."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 533,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN FUN AWON OMODE",
+    "meter": "L.M.",
+    "title": "O mu isu akara marun ati eja meji, O gbe oju soke, Osure, Osibuu, Osi fi fun awon Omo ehin Re.",
+    "scripture": "Mk. 6:41",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Wa, ba wa jeun, Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "Je k’a ma yin oruko Re;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Wa bu si onje wa, si je"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a le ba O jeun l’orun."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

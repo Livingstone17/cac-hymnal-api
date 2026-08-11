@@ -1,0 +1,147 @@
+{
+  "id": 506,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ONJE ALE OLUWA",
+  "meter": "S.M. & Ref.",
+  "title": "Nitori eyi li eje mi ti majemu titun, ti a ta sile fun opo enia fun imukuro",
+  "scripture": "Mat. 26:28",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Isin ’dapo mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore-ofe l’o je"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a je akara, k’a mu wain’"
+        },
+        {
+          "dynamic": null,
+          "text": "N’iranti Re, Jesu."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Eje ti nsan f’ese"
+        },
+        {
+          "dynamic": null,
+          "text": "L’a r’apere re yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eri si ni li okan wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe Iwo feran wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "A! Eri die yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi o ba dun bayi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o ti dun to loke orun"
+        },
+        {
+          "dynamic": null,
+          "text": "N’gba t’a ba r’oju Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Gbana ao mo daju"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe aworan Re ni wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogb’ona ore ’yanu Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Nkede titi aye."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Fun rant’ ebo mimo na,"
+      },
+      {
+        "dynamic": null,
+        "text": "Mimo na, mimo na,"
+      },
+      {
+        "dynamic": null,
+        "text": "L’awa pejo po fun l’oni"
+      },
+      {
+        "dynamic": null,
+        "text": "Lati f’lku Oluwa han"
+      },
+      {
+        "dynamic": null,
+        "text": "Titi Oun.....y'o fide;"
+      },
+      {
+        "dynamic": null,
+        "text": "Od’lnu Ijoba Baba mi"
+      },
+      {
+        "dynamic": null,
+        "text": "Ki nto tun ba yin mu;"
+      },
+      {
+        "dynamic": null,
+        "text": "N'iru 'dapo be ao ri idande gba"
+      },
+      {
+        "dynamic": null,
+        "text": "N'gba ba ro m’eje na,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ogun esu le nde,"
+      },
+      {
+        "dynamic": null,
+        "text": "A o segun gbogbo won,"
+      },
+      {
+        "dynamic": null,
+        "text": "Nipa eje Jesu, Odagutan."
+      }
+    ]
+  }
+}

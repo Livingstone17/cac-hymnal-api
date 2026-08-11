@@ -1,0 +1,131 @@
+{
+  "id": 552,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "4.4.8.",
+  "title": "Ojo nlo, ojiji ojo ale na jade.",
+  "scripture": "Jer. 6:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Oj’ oni lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu Baba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Boju Re w’emi omo Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "’WO Imole,"
+        },
+        {
+          "dynamic": null,
+          "text": "Se ’toju mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Tan imole Re yi mi ka."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Olugbala,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nko ni beru"
+        },
+        {
+          "dynamic": null,
+          "text": "Nitori O wa lodo mi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Nigba gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni oju Re"
+        },
+        {
+          "dynamic": null,
+          "text": "NSO mi, gbat’ enikan ko si."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Nigba gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni eti Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Nsi si adura omode."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Nitorina"
+        },
+        {
+          "dynamic": null,
+          "text": "Laisi foya,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo sun, mo si simi le O,"
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Baba, Omo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi Mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni iyin ye l’orun l’aye."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

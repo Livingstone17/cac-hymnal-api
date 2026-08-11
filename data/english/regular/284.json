@@ -1,0 +1,132 @@
+{
+  "id": 284,
+  "language": "english",
+  "type": "regular",
+  "category": "ATONEMENT",
+  "meter": "C.M. & Ref.",
+  "title": "There is a fountain fill’d with blood",
+  "scripture": "Zechariah 13:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "There is a fountain fill’d with blood,"
+        },
+        {
+          "dynamic": null,
+          "text": "Drawn from Immanuel’s veins;"
+        },
+        {
+          "dynamic": "mp",
+          "text": "And sinners plung’d beneath that flood,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lose all their guilty stains."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "The dying thief rejoic'd to see"
+        },
+        {
+          "dynamic": null,
+          "text": "That fountain in his day;"
+        },
+        {
+          "dynamic": null,
+          "text": "And there may I, though vile as he,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wash all my sins away."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Thou dying Lamb; Thy precious blood"
+        },
+        {
+          "dynamic": null,
+          "text": "Shall never lose its pow’r,"
+        },
+        {
+          "dynamic": null,
+          "text": "Till all the ransomed Church of God"
+        },
+        {
+          "dynamic": null,
+          "text": "Be saved to sin no more."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Then in a nobler, sweeter song"
+        },
+        {
+          "dynamic": null,
+          "text": "I’ll sing Thy pow’r to save,"
+        },
+        {
+          "dynamic": null,
+          "text": "When this poor, lisping, stamm'ring tongue"
+        },
+        {
+          "dynamic": null,
+          "text": "Lies silent in the grave."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "no": null,
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "He was wounded for our transgressions,"
+      },
+      {
+        "dynamic": null,
+        "text": "He was bruised for our iniquities,"
+      },
+      {
+        "dynamic": null,
+        "text": "The chastisement of our peace was upon Him,"
+      },
+      {
+        "dynamic": null,
+        "text": "And with His stripes we are healed."
+      },
+      {
+        "dynamic": null,
+        "text": "He was wounded for our transgressions,"
+      },
+      {
+        "dynamic": null,
+        "text": "He was wounded for our transgressions,"
+      },
+      {
+        "dynamic": null,
+        "text": "And with His stripes we are heal’d,"
+      },
+      {
+        "dynamic": null,
+        "text": "With His stripes we are heal'd."
+      }
+    ]
+  }
+}

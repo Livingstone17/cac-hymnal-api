@@ -1,0 +1,154 @@
+{
+  "id": 305,
+  "type": "regular",
+  "english": {
+    "id": 305,
+    "language": "english",
+    "type": "regular",
+    "category": "THE PASSION",
+    "meter": null,
+    "title": "Must Jesus bear the cross alone",
+    "scripture": "Phil 3:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Must Jesus bear the cross alone,"
+          },
+          {
+            "dynamic": null,
+            "text": "And all the world go free?"
+          },
+          {
+            "dynamic": null,
+            "text": "No, there’s a cross for ev’ry one,"
+          },
+          {
+            "dynamic": null,
+            "text": "And there’s a cross for me."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Upon the crystal pavement down"
+          },
+          {
+            "dynamic": null,
+            "text": "At Jesus’ pierced feet,"
+          },
+          {
+            "dynamic": null,
+            "text": "Joyful I’ll cast my golden crown"
+          },
+          {
+            "dynamic": null,
+            "text": "And His dear Name repeat."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The consecrated cross I’ll bear"
+          },
+          {
+            "dynamic": null,
+            "text": "Till death shall set me free;"
+          },
+          {
+            "dynamic": null,
+            "text": "And then go home my crown to wear,"
+          },
+          {
+            "dynamic": null,
+            "text": "For there’s a crown for me."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 305,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IJIYA ATI AGBELEBU KRISTI",
+    "meter": "C.M.",
+    "title": "Alabapin ninu iya Re.",
+    "scripture": "Fili. 3:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Ki Jesu ha nikan jiya,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’araye lo l’ofo?"
+          },
+          {
+            "dynamic": "p",
+            "text": "Iya mbe folukuluku"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Iya si mbe fun mi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ayo awon mimo tito"
+          },
+          {
+            "dynamic": null,
+            "text": "T’won banuje l’aye;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nisiyi won ngbe ’nu ife"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ati ayo pipe."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Em’o ru agbelebu mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Tit’iku y’o gba mi,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "’Gbana un o lo ’le lo d’ade"
+          },
+          {
+            "dynamic": null,
+            "text": "Tor’ ade mbe fun mi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

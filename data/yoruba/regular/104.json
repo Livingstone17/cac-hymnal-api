@@ -1,0 +1,115 @@
+{
+  "id": 104,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "C.M. & Ref.",
+  "title": "Eni ti o fe wa, ti o si we wa ninu eje Re kuro ninu ese wa: Tire li ogo ati ijoba lae ati lae:",
+  "scripture": "Amin. Ifi. 1:5-6.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gbo orin awon ayanfe"
+        },
+        {
+          "dynamic": null,
+          "text": "Orin iyin titun;"
+        },
+        {
+          "dynamic": null,
+          "text": "T ’od’agutan t’a se logo"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyi ni orin won:"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A fo aso wa n’n’eje Re"
+        },
+        {
+          "dynamic": null,
+          "text": "O si funfun laulau;"
+        },
+        {
+          "dynamic": null,
+          "text": "Imole t’O tan s’okan wa"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ipa oto Re han."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A segun nipa eje Re"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ esu gbogun de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Agbara otito Kristi"
+        },
+        {
+          "dynamic": null,
+          "text": "Lo f’okun s’apa wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ka juba Od’agutan na"
+        },
+        {
+          "dynamic": null,
+          "text": "Baba ’ye on mole"
+        },
+        {
+          "dynamic": null,
+          "text": "Tire l’ogo, ola, ipa,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Joba at’agbara."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "“Ogo f’Eni to fe wa,"
+      },
+      {
+        "dynamic": null,
+        "text": "To f’eje Re we wa,"
+      },
+      {
+        "dynamic": null,
+        "text": "To w’ese at’ebi wa nu"
+      },
+      {
+        "dynamic": null,
+        "text": "Nibi ’san iye ni.”"
+      }
+    ]
+  }
+}

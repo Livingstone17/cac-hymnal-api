@@ -1,0 +1,260 @@
+{
+  "id": 744,
+  "type": "regular",
+  "english": {
+    "id": 744,
+    "language": "english",
+    "type": "regular",
+    "category": "CONSECRATION AND SERVICE",
+    "meter": "C.M.D.",
+    "title": "Dismiss me not Thy service, Lord",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Dismiss me not Thy service, Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "But train me for Thy will"
+          },
+          {
+            "dynamic": null,
+            "text": "For even I in fields so broad"
+          },
+          {
+            "dynamic": null,
+            "text": "Some duties may fulfil"
+          },
+          {
+            "dynamic": null,
+            "text": "And I will ask for no reward"
+          },
+          {
+            "dynamic": null,
+            "text": "Except to serve Thee still"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "How many serve how many more"
+          },
+          {
+            "dynamic": null,
+            "text": "May to the service come"
+          },
+          {
+            "dynamic": null,
+            "text": "To tend the vines, the grapes to store"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou dost appoint for some"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou hast Thy young men at the war"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy little ones at home"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All works are good, and each is best"
+          },
+          {
+            "dynamic": null,
+            "text": "As most it pleases Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Each worker pleases when the rest"
+          },
+          {
+            "dynamic": null,
+            "text": "He serves in charity"
+          },
+          {
+            "dynamic": null,
+            "text": "And neither man nor work unblest"
+          },
+          {
+            "dynamic": null,
+            "text": "Wilt Thou permit to be"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Our Master all the work hath done"
+          },
+          {
+            "dynamic": null,
+            "text": "He asks for us today"
+          },
+          {
+            "dynamic": null,
+            "text": "Sharing His service every one"
+          },
+          {
+            "dynamic": null,
+            "text": "Share too His Sonship may"
+          },
+          {
+            "dynamic": null,
+            "text": "Lord I would serve and be a son"
+          },
+          {
+            "dynamic": null,
+            "text": "Dismiss me not, I pray. Amen"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 744,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "8.6.8.6.8.6.",
+    "title": "Baba mi nsise titi di isisiyi, emi si nsise",
+    "scripture": "Jn. 5:17",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Jesu ma yo mi n’nu’se Re."
+          },
+          {
+            "dynamic": null,
+            "text": "TO mi fun ife Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "N’tor’ emi ko le sa iri se"
+          },
+          {
+            "dynamic": null,
+            "text": "L’oko tito bi yi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi ko ni bere oya"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nsa ma sin O si."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Opo li awon ti nsin O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Aye wa f’opo si;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ise itoju ajara"
+          },
+          {
+            "dynamic": null,
+            "text": "L’O yan f’awon miran;"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon akoni mbe l’ogun"
+          },
+          {
+            "dynamic": null,
+            "text": "Omode mbe n’ile."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Gbogbo ise li o dara,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’o ba sa ti wu O;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi osise nfife josin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ise re y’o wu O;"
+          },
+          {
+            "dynamic": null,
+            "text": "’WO ki o sai bukun ise"
+          },
+          {
+            "dynamic": null,
+            "text": "At’osise pelu"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesu ti se iru ise;"
+          },
+          {
+            "dynamic": null,
+            "text": "T’On ni k’a se loni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni ba ni’pin n’nu'se Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o ba jogun pelu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o sise ki nle j’omo Re;"
+          },
+          {
+            "dynamic": "di",
+            "text": "Jowo mase yo mi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

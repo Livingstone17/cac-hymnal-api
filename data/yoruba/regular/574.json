@@ -1,0 +1,117 @@
+{
+  "id": 574,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "C.M.",
+  "title": "Oju Oluwa mbe lara awon olododo, Eti Re si si igbe won.",
+  "scripture": "OD. 34:15",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oju kan mbe ti ki togbe"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbat’ ile ba su,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eti kan si mbe ti k’ise"
+        },
+        {
+          "dynamic": null,
+          "text": "'Gbati orun ba wo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Apa kan mbe ti ko le re"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba ’pa eniyan pin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife kan mbe ti ko le ku"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba’fe aye ba ku."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oju na nwo awon Seraf!"
+        },
+        {
+          "dynamic": null,
+          "text": "Apa na d’orun mu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eti na kun f’orin angel’,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife na ga l’oke."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ipa kan l’eniyan le lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ ipa gbogbo pin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati ri oju at’apa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati ife nla na."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ipa na ni adura wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nlo ’waju ite;"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o nmi owo t’o s’aye ro"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati mu ’gbala wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

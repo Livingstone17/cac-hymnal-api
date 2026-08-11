@@ -1,0 +1,260 @@
+{
+  "id": 712,
+  "type": "regular",
+  "english": {
+    "id": 712,
+    "language": "english",
+    "type": "regular",
+    "category": "GUIDANCE AND TRUST",
+    "meter": "L.M. 6l.",
+    "title": "Lord, from this time we cry to Thee",
+    "scripture": "Jer. 3:4",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord, from this time we cry to Thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou of our youth the guide shalt be:"
+          },
+          {
+            "dynamic": null,
+            "text": "Draw near and take us by the hand,"
+          },
+          {
+            "dynamic": null,
+            "text": "And lead into the goodly land;"
+          },
+          {
+            "dynamic": null,
+            "text": "With fire by night and cloud by day"
+          },
+          {
+            "dynamic": null,
+            "text": "Be with us on our pilgrim way."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Forth o the wilderness we go,"
+          },
+          {
+            "dynamic": null,
+            "text": "The tempter’s wiles ordain’d to know;"
+          },
+          {
+            "dynamic": null,
+            "text": "Though weak our arm, and fierce the fight,"
+          },
+          {
+            "dynamic": null,
+            "text": "Still may we conquer through Thy might"
+          },
+          {
+            "dynamic": null,
+            "text": "Till every foul assault subdued,"
+          },
+          {
+            "dynamic": null,
+            "text": "our souls are fed with angels’ food."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In sorrow’s cloud, in trouble’s sea,"
+          },
+          {
+            "dynamic": null,
+            "text": "Baptized afresh O Lord, to Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "While every joy that round us springs"
+          },
+          {
+            "dynamic": null,
+            "text": "A Eucharistic gladness brings,"
+          },
+          {
+            "dynamic": null,
+            "text": "Each journey done each danger past,"
+          },
+          {
+            "dynamic": null,
+            "text": "Receive us to thy rest at last."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Uphold our footsteps in Thy way,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nor suffer us in heart to stray;"
+          },
+          {
+            "dynamic": null,
+            "text": "With patience bear, with counsel guide,"
+          },
+          {
+            "dynamic": null,
+            "text": "From follies wean, from perils hide;"
+          },
+          {
+            "dynamic": null,
+            "text": "In suffering soothe, in want defend,"
+          },
+          {
+            "dynamic": null,
+            "text": "Confirm and stablish to the end."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 712,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "8.8.8.D.",
+    "title": "Baba mi, iwo ni ayanfe igba ewe mi.",
+    "scripture": "Jer. 3:4",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Oluwa, n’igba ewe wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "A mbe O, ma s’Oluto wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sunmo wa si fa wa lowo,"
+          },
+          {
+            "dynamic": null,
+            "text": "To wa lo si ’le rere na;"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu ’mole l’osan l’oru,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa pelu wa l’on’ajo wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Awa nlo sinu aginju,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ao le sairi etan Esu;"
+          },
+          {
+            "dynamic": null,
+            "text": "A ko lokun, ija si le,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Sibe ao segun n’ipa Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi ao bori gbogb’ ota"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ ao fi ounje orun bo wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "’Gba ’banuje on wahala"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu wa sunmo O, Oluwa;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "’Gba ti ayo toyi waka"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu k’okan wa kun fun ope,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "’Gbat’ irin-ajo wa ba pin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba wa sinu isimi Re"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "M’ese wa duro l’ona Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma si jek’ okan wa sako,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi suru se amona wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pa wa mo n’nu ewu gbogbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Bu Iya on aini wa ku,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ese wa mule de opin."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": 948,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN NIPA AWON ENIA OLORUN",
+  "meter": "S.M.",
+  "title": "Awon emi, nipa igbagbo ati suru, li o jogun ileri wonni.",
+  "scripture": "Heb. 6:12",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "F’awon eniyan Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o ti Faye sile;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon t’o mo O, to sin O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba orin iyin wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "F’awon eniyan Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba ohun ope wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon t’o fi O s’esan won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won ku n’igbagbo Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ni gbogbo aye won"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo ni won nwo loju;"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi Mimo Re l’o nko won"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati s’ohun gbogbo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Fun eyi, Oluwa"
+        },
+        {
+          "dynamic": "cr",
+          "text": "A nyin oruko Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’a ma tele iwa won,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Ki a le ku bi won."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

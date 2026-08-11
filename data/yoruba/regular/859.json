@@ -1,0 +1,166 @@
+{
+  "id": 859,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "8.7.9.7.8.6.10.7. & Ref.",
+  "title": "O si ji, O ba afefe na wi.",
+  "scripture": "Mk. 4:39",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Oluwa, iji nja kikan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbi omi nru s’oke;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oju orun pelu su dudu,"
+        },
+        {
+          "dynamic": "p",
+          "text": "’Ranlowo ko si n’tosi;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "’WO ko bere, bi a segbe?"
+        },
+        {
+          "dynamic": null,
+          "text": "’WO y’o ha se le sun"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbati ’seju kokan d’eru ba wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe omi n’iboji wa"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Oluwa, pel’edun emi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo teriba n’ironu;"
+        },
+        {
+          "dynamic": "pp",
+          "text": "Inu okan mi ko ni ‘simi,"
+        },
+        {
+          "dynamic": null,
+          "text": "A! ji k’Ogbami, mo be;"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbi ese on binuje"
+        },
+        {
+          "dynamic": null,
+          "text": "Bo okan mi mole;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Mo segbe, Oluwa mi mo segbe"
+        },
+        {
+          "dynamic": null,
+          "text": "A! yara k’O si gba mi"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluwa, eru ti koju"
+        },
+        {
+          "dynamic": null,
+          "text": "Idakeje si ti de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Orun f’oju han nin’ ndagun"
+        },
+        {
+          "dynamic": null,
+          "text": "Orun si wa l’aya mi;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Duro Olurapada mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma fi mi sile mo;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Pe l’ayo, un o d’ebute ibukun"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o simi l’ebute na"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "Afefe at’igbi y’oje fe mi;"
+      },
+      {
+        "dynamic": "p",
+        "text": "Dakeje:"
+      },
+      {
+        "dynamic": "mp",
+        "text": "Ibase ’binu riru okun,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ibase esu tabi ohunkohun,"
+      },
+      {
+        "dynamic": "f",
+        "text": "Ko si omi t’ole ri oko na,"
+      },
+      {
+        "dynamic": "ff",
+        "text": "Ti Oluwu orun at’aye wa;"
+      },
+      {
+        "dynamic": "cr",
+        "text": "Won y’o finu didun se fe mi,"
+      },
+      {
+        "dynamic": "p",
+        "text": "Dake je, Dake Je"
+      },
+      {
+        "dynamic": "f",
+        "text": "Won y’o finu didun se ’fe Mi"
+      },
+      {
+        "dynamic": "p",
+        "text": "Dake je."
+      }
+    ]
+  }
+}

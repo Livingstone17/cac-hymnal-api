@@ -1,0 +1,115 @@
+{
+  "id": 436,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "D.C.M.",
+  "title": "Ki ife ara Ki o wa titi.",
+  "scripture": "Heb. 13:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ife Olugbala a o f’ayo han,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki gbogb’ aye le ri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo 'simi, alafia"
+        },
+        {
+          "dynamic": null,
+          "text": "T'awon lo t'e O ni."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Je ki le soro ’hinrere"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi gbogb’ okan wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu gbogb’ eni yi wa ka"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o fi gba O l’Oba."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ran wa b’ina at’orun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mole re yo tan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tit’awon to wa n’n’okunkun"
+        },
+        {
+          "dynamic": null,
+          "text": "Yo ri imole na."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Je ki ’yanu or’ofe Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Kun inu okan wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’awa le fi itara lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati se ’ranlowo."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "Gbogbo aye, gbogbo aye,"
+      },
+      {
+        "dynamic": null,
+        "text": "Gbogbo, tile, t’okun (toke),"
+      },
+      {
+        "dynamic": null,
+        "text": "A fe gbogbo aye fun Krist’"
+      },
+      {
+        "dynamic": null,
+        "text": "K’orile d’ominira."
+      }
+    ]
+  }
+}

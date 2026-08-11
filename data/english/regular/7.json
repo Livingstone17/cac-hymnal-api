@@ -1,0 +1,96 @@
+{
+  "id": 7,
+  "language": "english",
+  "type": "regular",
+  "category": "MORNING HYMNS",
+  "meter": "S.M.",
+  "title": "Come to the morning pray'r",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Come to the morning pray’r,"
+        },
+        {
+          "dynamic": null,
+          "text": "Come, let us kneel and pray;"
+        },
+        {
+          "dynamic": null,
+          "text": "Pray’r is the Christian pilgrim’s staff"
+        },
+        {
+          "dynamic": null,
+          "text": "To walk with God all day."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "At noon beneath the rock"
+        },
+        {
+          "dynamic": null,
+          "text": "Of ages rest and pray;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sweet is the shadow from the heat,"
+        },
+        {
+          "dynamic": null,
+          "text": "When the sun smites by the day."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "At eve shut to the door,"
+        },
+        {
+          "dynamic": null,
+          "text": "Round the home-altar pray,"
+        },
+        {
+          "dynamic": null,
+          "text": "And finding there the house of God,"
+        },
+        {
+          "dynamic": null,
+          "text": "At heav’n gate close the day."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "When mid-night seals our eyes,"
+        },
+        {
+          "dynamic": null,
+          "text": "Let each in spirit say,"
+        },
+        {
+          "dynamic": null,
+          "text": "I sleep, but my heart waketh, Lord,"
+        },
+        {
+          "dynamic": null,
+          "text": "With thee to watch and pray."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

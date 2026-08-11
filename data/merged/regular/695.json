@@ -1,0 +1,364 @@
+{
+  "id": 695,
+  "type": "regular",
+  "english": {
+    "id": 695,
+    "language": "english",
+    "type": "regular",
+    "category": "CONSECRATION & OBEDIENCE",
+    "meter": "C.M.",
+    "title": "Jesus the life, the truth the way",
+    "scripture": "Matt. 6:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus the life, the truth the way"
+          },
+          {
+            "dynamic": null,
+            "text": "I put my trust on Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "As Thou hast taught me let me pray"
+          },
+          {
+            "dynamic": null,
+            "text": "I’m hoping to receive."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let me do Thy will here on earth"
+          },
+          {
+            "dynamic": null,
+            "text": "As it is done in heav’n"
+          },
+          {
+            "dynamic": null,
+            "text": "And those that sees Thee on Thy throne"
+          },
+          {
+            "dynamic": null,
+            "text": "They rejoice in Thy love."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Be Thou gracious unto me Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "Let me fulfil Thy love"
+          },
+          {
+            "dynamic": null,
+            "text": "As the angels look unto Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy word, Lord to fulfil."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "A very sinner like me Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "Will serve Thee without fear"
+          },
+          {
+            "dynamic": null,
+            "text": "My soul win no more deceive Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "In false adoration."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When Thou completed all my works"
+          },
+          {
+            "dynamic": null,
+            "text": "I’ll know within myself"
+          },
+          {
+            "dynamic": null,
+            "text": "I will no more sin unto Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "For angels do not sin."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I will no more separate with Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "I’ll betray Thee no more"
+          },
+          {
+            "dynamic": null,
+            "text": "I will love Thee whole heartedly"
+          },
+          {
+            "dynamic": null,
+            "text": "As the angels love Thee."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Henceforth I’ll do Thy holy will"
+          },
+          {
+            "dynamic": null,
+            "text": "A poor sinner like me"
+          },
+          {
+            "dynamic": null,
+            "text": "If I love Thee with all my heart"
+          },
+          {
+            "dynamic": null,
+            "text": "I’ll do Thy will O Lord."
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord give me grace to mend my way"
+          },
+          {
+            "dynamic": null,
+            "text": "To live a holy life"
+          },
+          {
+            "dynamic": null,
+            "text": "And I will live to do Thy will"
+          },
+          {
+            "dynamic": null,
+            "text": "Like angels do in heav’n."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 695,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBORAN",
+    "meter": "C.M.",
+    "title": "Ife tire ni ki a se, bi ti orun, beni li aiye.",
+    "scripture": "Mat. 6:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Jesu, lye, Oto, Ona,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni ti mo gbagbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’O ti ko mi, mo ngbadura,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo nreti ki nri-gba."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jeki nma se ’fe Re laye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi won ti nse l’orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon ti nri O lori ’te"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nsogo n’nu 'fe Re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mo ntoro ore ofe Re."
+          },
+          {
+            "dynamic": null,
+            "text": "Lati le se 'fe Re."
+          },
+          {
+            "dynamic": null,
+            "text": "B’awon angel’ ti nr’oju Re."
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nmu oro Re se."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "di",
+            "text": "Dajudaju, em’ elese"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o sin O laifoya;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Okan mi ko lati tun gba"
+          },
+          {
+            "dynamic": null,
+            "text": "Adura etan mi."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "’Gbat’ O ba s’ise gbogbo tan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi y’o mo n’inu,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Nki o dese l’ohunkohun;"
+          },
+          {
+            "dynamic": null,
+            "text": "N’tori angel’ ki se."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Emi ki o tun ya O mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nki o si da O mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi y’o fe O laisetan;"
+          },
+          {
+            "dynamic": null,
+            "text": "N’tori angel’ ni fe."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Un o ma se ife mimo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Em’ otos’ elese,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gba m’ba fe O tokan-tokan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o ma p’ofin Re mo."
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Or’ofe nipa atunse"
+          },
+          {
+            "dynamic": null,
+            "text": "Li a o fifun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o si ma se’fe Re"
+          },
+          {
+            "dynamic": null,
+            "text": "B’angel’ ti n se."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

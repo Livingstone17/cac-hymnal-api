@@ -1,0 +1,250 @@
+{
+  "id": 880,
+  "type": "regular",
+  "english": {
+    "id": 880,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": "D.C.M.",
+    "title": "Thou art my hiding-place O Lord",
+    "scripture": "Ps. 32:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou art my hiding-place O Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "In Thee I put my trust,"
+          },
+          {
+            "dynamic": null,
+            "text": "Encouraged by Thy holy word,"
+          },
+          {
+            "dynamic": null,
+            "text": "A feeble child of dust,"
+          },
+          {
+            "dynamic": null,
+            "text": "I have no argument beside"
+          },
+          {
+            "dynamic": null,
+            "text": "I urge no other plea,"
+          },
+          {
+            "dynamic": null,
+            "text": "And 'tis enough my Saviour died,"
+          },
+          {
+            "dynamic": null,
+            "text": "My Saviour died for me."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When storms of fierce temptation beat"
+          },
+          {
+            "dynamic": null,
+            "text": "And furious foes assail"
+          },
+          {
+            "dynamic": null,
+            "text": "My refuge is the mercy-seat,"
+          },
+          {
+            "dynamic": null,
+            "text": "My hope within the veil."
+          },
+          {
+            "dynamic": null,
+            "text": "From strife of tongues and bitter words"
+          },
+          {
+            "dynamic": null,
+            "text": "My spirit flies to Thee:"
+          },
+          {
+            "dynamic": null,
+            "text": "Joy to my heart the though! affords,"
+          },
+          {
+            "dynamic": null,
+            "text": "My Saviour died for me."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mid trials, heavy to be borne,"
+          },
+          {
+            "dynamic": null,
+            "text": "When mortal strength is vain,"
+          },
+          {
+            "dynamic": null,
+            "text": "A heart With grief and anguish torn"
+          },
+          {
+            "dynamic": null,
+            "text": "A body rack'd with pain,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ah! what could give the Sufferer rest,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bid every murmur flee,"
+          },
+          {
+            "dynamic": null,
+            "text": "But this, the witness is my breast,"
+          },
+          {
+            "dynamic": null,
+            "text": "My Saviour died for me."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 880,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "D.C.M.",
+    "title": "IWO ni ibi ipamo.",
+    "scripture": "OD. 32:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu,’Wo n’ibi ;sadi mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo ni mo gbekele;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oro Re n’iranlowo mi"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Emi alailera,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nko ni ejo lati ro"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko s’ohun ti un o wi;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Eyi to pe, Jesu mi ku,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu mi ku fun mi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Igba iji’danwo ba nja,"
+          },
+          {
+            "dynamic": null,
+            "text": "T'ota ndoju ko mi"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Ite anu n’isadi mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibe n’ireti mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan mi yio sa t’O wa"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gba’banuje ba de;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ayo okan mi l’eyi pe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu mi ku fun mi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Larin iyonu t’o wuwo"
+          },
+          {
+            "dynamic": null,
+            "text": "T’eniyan ko le gba;"
+          },
+          {
+            "dynamic": null,
+            "text": "Larin ibanuje okan"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati ’rora ara,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ki lole fun mi n’isimi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati suru b’eyi?"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o ns’eleri l’okan mi pe"
+          },
+          {
+            "dynamic": "f",
+            "text": "Jesu mi ku fun mi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

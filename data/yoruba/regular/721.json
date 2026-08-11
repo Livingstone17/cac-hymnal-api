@@ -1,0 +1,128 @@
+{
+  "id": 721,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "11.11.11.11. & Ref.",
+  "title": "SO fun awon omo Israeli ki won ki o tesiwaju",
+  "scripture": "Eks. 14:15",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "E ma te siwaju, Kristian ologun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma tejumo Jesu t’O mbe niwaju,"
+        },
+        {
+          "dynamic": null,
+          "text": "Kristi Oluwa wa ni Balogun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo! Asia Re wa niwaju ogun,"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ni oruko Jesu, ogun esu sa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nje Kristian ologun ma nso si isegun"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Orun apadi mi ni hiho iyin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ara, gb’ohun yin ga, gb’orin yin soke"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Bi egbe ogun nla n’Ijo Olorun,"
+        },
+        {
+          "dynamic": "di",
+          "text": "A ra, a n rin l’ona t’awon mimo nrin;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "A ko ya wa ni ’pa, egbe kan ni wa."
+        },
+        {
+          "dynamic": null,
+          "text": "Okan ni ’reti, ni eko ni ife"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ite at’ijoba wonyi le parun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon Ijo Jesu y’o wa titi lae,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Orun - apadi ko le bor’ ijo yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "A n’ileri Kristi, eyi ko le ye."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "E ma ba mi kalo, eyin eniyan,"
+        },
+        {
+          "dynamic": null,
+          "text": "D’ohun yin po mo wa, l’orin isegun;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ogo, iyin, Ola fun Kristi Oba!"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyi ni y’o maje orin wa titi."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "E ma te siwaju, Kristian ologun"
+      },
+      {
+        "dynamic": null,
+        "text": "Sa tejumo Jesu t’O mbe niwaju"
+      }
+    ]
+  }
+}

@@ -1,0 +1,322 @@
+{
+  "id": 545,
+  "type": "regular",
+  "english": {
+    "id": 545,
+    "language": "english",
+    "type": "regular",
+    "category": "CHILDREN & YOUTH",
+    "meter": "7.7.7.7.",
+    "title": "Gentle Jesus, meek and mild",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Gentle Jesus, meek and mild,"
+          },
+          {
+            "dynamic": null,
+            "text": "look upon a little child;"
+          },
+          {
+            "dynamic": null,
+            "text": "pity my simplicity,"
+          },
+          {
+            "dynamic": null,
+            "text": "suffer me to come to Thee."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fain I would to thee be brought,"
+          },
+          {
+            "dynamic": null,
+            "text": "Blessed God, forbid it not"
+          },
+          {
+            "dynamic": null,
+            "text": "In the Kingdom of Thy grace"
+          },
+          {
+            "dynamic": null,
+            "text": "Give a little child a place."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fain I would be as thou art;"
+          },
+          {
+            "dynamic": null,
+            "text": "give me thine obedient heart;"
+          },
+          {
+            "dynamic": null,
+            "text": "thou art pitiful and kind,"
+          },
+          {
+            "dynamic": null,
+            "text": "let me have thy loving mind."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Above all O Jesus Christ"
+          },
+          {
+            "dynamic": null,
+            "text": "Let me do my Father’s will"
+          },
+          {
+            "dynamic": null,
+            "text": "Not to frustrate the spirit"
+          },
+          {
+            "dynamic": null,
+            "text": "And Thy glory to be shown."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lamb of God, I look to thee"
+          },
+          {
+            "dynamic": null,
+            "text": "thou shalt my example be"
+          },
+          {
+            "dynamic": null,
+            "text": "thou art gentle, meek, and mild"
+          },
+          {
+            "dynamic": null,
+            "text": "thou wast once a little child."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Loving Jesus, gentle Lamb,"
+          },
+          {
+            "dynamic": null,
+            "text": "in thy gracious hands I am;"
+          },
+          {
+            "dynamic": null,
+            "text": "make me, Saviour, what thou art,"
+          },
+          {
+            "dynamic": null,
+            "text": "live thyself within my heart."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thy praise, O Lord will I show"
+          },
+          {
+            "dynamic": null,
+            "text": "I will serve Thee all my days"
+          },
+          {
+            "dynamic": null,
+            "text": "The world shall see Jesus Christ"
+          },
+          {
+            "dynamic": null,
+            "text": "Father’s holy Son in me."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 545,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN FUN AWON OMODE",
+    "meter": "1.1.1.1.",
+    "title": "Jesu si pe omo kekere kan sodo Re",
+    "scripture": "Mat. 18:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Jesu, ’WO onirele,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo mi, emi omode;"
+          },
+          {
+            "dynamic": null,
+            "text": "JO sanu aimokan mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jek’ emi wa sodo Re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "di",
+            "text": "Mo fe k’a mu mi t’O wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa, mase ko mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "F’emi omode l’aye"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ijoba or’-ofe Re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "O wu mi ki ndabi Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun mi l’okan igboran;"
+          },
+          {
+            "dynamic": null,
+            "text": "’WO Alanu, Olore,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’okan ife Re fun mi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Leke gbogbo re, Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je nma se ’fe Baba mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nma b’Emi Re n’inu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nwa f’ogo Re nikan."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Odagutan Olorun"
+          },
+          {
+            "dynamic": null,
+            "text": "’WO ni k’o j’apere mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo tutu, ’Wo tenu;"
+          },
+          {
+            "dynamic": null,
+            "text": "O si ti s’omode ri."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu, Ore omode,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni owo Re ni mo wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Se mi gege b’O ti ri"
+          },
+          {
+            "dynamic": null,
+            "text": "Si ma gbe ’nu mi titi."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Emi y’o fi yin Re han"
+          },
+          {
+            "dynamic": null,
+            "text": "Uno fi aye mi sin O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Aye y’o si ri Kristi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Omo mimo ninu mi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "id": 869,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AYO IGBALA ATI ISEGUn",
+  "meter": "L.M. & Ref.",
+  "title": "Eni ti o si gbekele Oluwa, ibukun nifun.",
+  "scripture": "Owe 16:20",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ojo nla l’ojo ti mo yan"
+        },
+        {
+          "dynamic": null,
+          "text": "Olugbala l’Olorun mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "O ye ki okan mi ma yo,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o si ro ihin na kale"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ise igbala pari na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo di t’Oluwa mi loni;"
+        },
+        {
+          "dynamic": null,
+          "text": "On l’o pe mi, ti mo si je,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Mo f’ayo j’ipe mimo na."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Eje mimo yi ni mo je"
+        },
+        {
+          "dynamic": null,
+          "text": "F’eni to ye lati feran:"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’orin didun kun ‘le RE"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigba mo ba nlo sin nibe"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Simi, aiduro okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Simi le Jesu Oluwa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Tani je wipe aye dun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ju odo awon angeli?"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "’Wp orun t o ngbo eje mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o ma tun gbo lojojump,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Tit’ ojo t’emi mi y’o pin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni un o ma m’eje mi na se"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Ojo nla l’ojo na"
+      },
+      {
+        "dynamic": "p",
+        "text": "Ti Jesu we ese mi nu;"
+      },
+      {
+        "dynamic": null,
+        "text": "O ko mi ki nma gbadura"
+      },
+      {
+        "dynamic": null,
+        "text": "Ki nma sora, ki nsi ma yo,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ojo nla l’ojo na"
+      },
+      {
+        "dynamic": null,
+        "text": "Ti Jesu we ese mi nu."
+      }
+    ]
+  }
+}

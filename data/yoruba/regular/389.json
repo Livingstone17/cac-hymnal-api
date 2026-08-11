@@ -1,0 +1,136 @@
+{
+  "id": 389,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IHINRERE",
+  "meter": "S.M. & Ref.",
+  "title": "Oluwa, mu ise Re Soji.",
+  "scripture": "Hab. 3:2.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ji se Re nde, Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi agbara Re han,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Fo’hun to le j’oku dide,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu k’eniyan Re gbo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ji ’se Re nde, Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu k’ongbe Re gbe wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si mu k’ebi pa okan wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun onje iye na."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ji ’se Re nde, Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbe oruko Rega,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu k’ife Re kun okan wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa Emi Mimo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ji ’se Re nde, Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’agbara f’oro Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka gbo ’hinrere ’bukun Re."
+        },
+        {
+          "dynamic": null,
+          "text": "Ni igbagbo aye."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ji’se Re nde, Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ro ’jo itura Re,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Ogo yo je Tire nikan,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ibukun je tiwa."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Ji ‘se Re nde Jesu,"
+      },
+      {
+        "dynamic": null,
+        "text": "’Gba ta nsin O, nihin,"
+      },
+      {
+        "dynamic": null,
+        "text": "Sokale wa, Olore wa,"
+      },
+      {
+        "dynamic": null,
+        "text": "Si bukun wa nihin."
+      }
+    ]
+  }
+}

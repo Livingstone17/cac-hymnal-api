@@ -1,0 +1,280 @@
+{
+  "id": 76,
+  "type": "regular",
+  "english": {
+    "id": 76,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE AND ADORATION",
+    "meter": null,
+    "title": "O worship the King",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O worship the King, All glorious-above"
+          },
+          {
+            "dynamic": null,
+            "text": "O gratefully sing His pow’r and His love;"
+          },
+          {
+            "dynamic": null,
+            "text": "Our shield and defender The ancient of days;"
+          },
+          {
+            "dynamic": null,
+            "text": "Pavilion’d in splendour, And girded-with praise"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O tell of His might, O sing of His grace,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whose robe is the light, Whose canopy space;"
+          },
+          {
+            "dynamic": null,
+            "text": "His chariots of wrath The deep thunder-clouds form,"
+          },
+          {
+            "dynamic": null,
+            "text": "And dark is His path On the wings of the storm."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The earth with its store Of wonders untold"
+          },
+          {
+            "dynamic": null,
+            "text": "Almighty! Thy pow’r Hath founded of old,"
+          },
+          {
+            "dynamic": null,
+            "text": "Hath stablish’d it fast By a changeless decree,"
+          },
+          {
+            "dynamic": null,
+            "text": "And round it hath cast, Like a mantle, the sea"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thy bountiful care What tongue can recite?"
+          },
+          {
+            "dynamic": null,
+            "text": "It breathes in the air, It shines in the light,"
+          },
+          {
+            "dynamic": null,
+            "text": "It streams from the hills, It descends to the plain,"
+          },
+          {
+            "dynamic": null,
+            "text": "And sweetly distils In the dew and the rain"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Frail children of dust, And feeble as frail,"
+          },
+          {
+            "dynamic": null,
+            "text": "In Thee do we trust, Nor find Thee to fail;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy mercies how tender, How firm to the end,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our Maker, Defender, Redeemer, and Friend!"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O measureless Might! Ineffable love!"
+          },
+          {
+            "dynamic": null,
+            "text": "While angels delight To hymn Thee above,"
+          },
+          {
+            "dynamic": null,
+            "text": "The humbler creation, Though feeble their lays,"
+          },
+          {
+            "dynamic": null,
+            "text": "With true adoration Shall lisp to Thy praise."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 76,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "610.10.11.11",
+    "title": "Oluwa, Olorun mi, Iwo tobi jojo.",
+    "scripture": "OD. 104:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "E wole f’Oba, Ologo, julo,"
+          },
+          {
+            "dynamic": null,
+            "text": "E korin ipa ati ife Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Alabo wa ni at’Eni igbani,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ngbe ‘nu ogo, Eleru ni iyin"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "E so t’ipa Re, e so t’ore Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Mole l’aso Re, gobi Re orun,"
+          },
+          {
+            "dynamic": "Cr",
+            "text": "Ara ti nsan ni keke ‘binu Re je,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ipa ona Re ni a ko si le mo"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "m",
+            "text": "Aye yi pelu ekun ‘yanu Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun agbara Re l’o da won,"
+          },
+          {
+            "dynamic": null,
+            "text": "O fi idi re mule, ko si le yi;"
+          },
+          {
+            "dynamic": null,
+            "text": "O si f’okun se aso igunwa Re"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Enu ha le so ti itoju Re?"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu afefe ninu imole;"
+          },
+          {
+            "dynamic": "Di",
+            "text": "Itoju Re wa nin’odo ti o nsan"
+          },
+          {
+            "dynamic": "P",
+            "text": "O si wa ninu iri ati ojo"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Awa erupe aw’alailera"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Wo l’a gbekele, O ki o da ni"
+          },
+          {
+            "dynamic": "Cr",
+            "text": "Anu Re rorun o si le de opin"
+          },
+          {
+            "dynamic": "F",
+            "text": "Eleda, Alabo, Olugbala wa"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "ff",
+            "text": "‘Wo Alagbara Onife jule"
+          },
+          {
+            "dynamic": null,
+            "text": "B’awon Angeli ti nyin O loke"
+          },
+          {
+            "dynamic": "Di",
+            "text": "Be ‘awa eda Re, niwon t’a le se"
+          },
+          {
+            "dynamic": "Cr",
+            "text": "A o ma juba Re, a o ma yin O"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

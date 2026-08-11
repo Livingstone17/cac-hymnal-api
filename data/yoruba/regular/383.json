@@ -1,0 +1,96 @@
+{
+  "id": 383,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "EMI MIMO",
+  "meter": "S.M.",
+  "title": "O mi si won",
+  "scripture": "Jn. 20:22.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Mi si mi, Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’emi titun fun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nle fe ohun ti O fe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ns’eyi t’O fe se."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mi si mi, Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "S’okan mi di mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ife mi on Tire j’okan"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ero ati n’ise."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mi si mi, Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi un o di Tire,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ara erupe mi yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Yo tan ’mole orun."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Mi si mi, Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi ki yo ku lae,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o ba O gbe n’iwa pipe"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi ayeraye."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,240 @@
+{
+  "id": 874,
+  "type": "regular",
+  "english": {
+    "id": 874,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE TO CHRIST",
+    "meter": "13.11.13.11.& Ref.",
+    "title": "I have found a friend in Jesus",
+    "scripture": "S.Sol. 2:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I have found a friend in Jesus, He's everything to me,"
+          },
+          {
+            "dynamic": null,
+            "text": "He's the fairest of ten thousand to my soul;"
+          },
+          {
+            "dynamic": null,
+            "text": "The Lily of the Valley; in Him alone I see"
+          },
+          {
+            "dynamic": null,
+            "text": "All I need to cleanse and make me fully whole."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He all my griefs has taken, and all my sorrows borne;"
+          },
+          {
+            "dynamic": null,
+            "text": "In temptation He’s my strong and mighty tower;"
+          },
+          {
+            "dynamic": null,
+            "text": "I have all for Him forsaken, and all my idols torn"
+          },
+          {
+            "dynamic": null,
+            "text": "From my heart, and now He keeps me by His power."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He will never, never leave me, nor yet forsake me here,"
+          },
+          {
+            "dynamic": null,
+            "text": "While I live by faith and do His blessed will;"
+          },
+          {
+            "dynamic": null,
+            "text": "A wall of fire about me, I’ve nothing now to fear,"
+          },
+          {
+            "dynamic": null,
+            "text": "With His manna He my hungry soul shall fill."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "In sorrow He’s my comfort, in trouble He’s my stay,"
+        },
+        {
+          "dynamic": null,
+          "text": "He tells me every care on Him to roll:"
+        },
+        {
+          "dynamic": null,
+          "text": "He’s the Lily of the Valley, the Bright and Morning Star,"
+        },
+        {
+          "dynamic": null,
+          "text": "He’s the fairest of ten thousand to my soul."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 874,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "AYO IGBALA ATI ISEGUn",
+    "meter": "13.11.13.11.13.11.14.11.& Rcl",
+    "title": "Emi ni itanna lili awon afonifoji.",
+    "scripture": "O. Sol. 2:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo ti ni Jesu l’ore,"
+          },
+          {
+            "dynamic": null,
+            "text": "O j’ohun gbogbo fun mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "On nikan l’Arewa ti okan mi fe,"
+          },
+          {
+            "dynamic": null,
+            "text": "On n’itanna ipado, On ni Enikan na"
+          },
+          {
+            "dynamic": null,
+            "text": "T’O le we mi nu kuro n’nu ese mi"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Olutunu mi l’O je n’nu gbogbo wahala"
+          },
+          {
+            "dynamic": null,
+            "text": "On ni ki n k’aniyan mi l’Oun lori,"
+          },
+          {
+            "dynamic": "f",
+            "text": "On ni Itanna Ipado, Irawp owuro,"
+          },
+          {
+            "dynamic": null,
+            "text": "On nikan l’Arewa ti okan mi fe"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "O gbe gbogbo ’banuje at’irora mi ru,"
+          },
+          {
+            "dynamic": null,
+            "text": "O j’odi agbara mi n’igba ’danwo;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Tori Re mo k’ohun gbogbo ti mo ti fe sile,"
+          },
+          {
+            "dynamic": null,
+            "text": "O si f agbara Re gbe okan mi ro;"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Bi aye tile ko mi, ti Satani dan mi wo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu yo mu mi d’opin irin mi;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "On ni itanna ipado, irawo owuro,"
+          },
+          {
+            "dynamic": null,
+            "text": "On nikan l’Arewa ti okan mi fe."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "On ki y’o fi mi sile, be k’y’o ko mi nihin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Niwon ti nba fi ’gbagbo p’afin Re mo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oj’odi ’na yi ma ka, n ki y’o berukeru,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o fi manna Re b’okan mi t’ebi npa, ’Gba mba d’ade n’ikeyin, un o r’oju ‘bukun Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti adun Re y’o ma san titi lae,"
+          },
+          {
+            "dynamic": "f",
+            "text": "On ni Itanna Ipado, irawo owuro,"
+          },
+          {
+            "dynamic": null,
+            "text": "On nikan l’Arewa ti okan mi fe"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Olutunu mi l’O je, n’nu gbogbo wahala"
+        },
+        {
+          "dynamic": null,
+          "text": "On ni ki nk’aniyan mi l’On lori;"
+        },
+        {
+          "dynamic": "f",
+          "text": "On ni Itanna ipado, Irawo owuro,"
+        },
+        {
+          "dynamic": null,
+          "text": "On nikan l’Arewa ti okan mi fe."
+        }
+      ]
+    }
+  }
+}

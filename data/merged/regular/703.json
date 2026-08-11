@@ -1,0 +1,238 @@
+{
+  "id": 703,
+  "type": "regular",
+  "english": {
+    "id": 703,
+    "language": "english",
+    "type": "regular",
+    "category": "LOVE AND DEVOTION",
+    "meter": "C.M.",
+    "title": "My blessed saviour is Thy love",
+    "scripture": "Joh 21:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My blessed saviour is Thy love"
+          },
+          {
+            "dynamic": null,
+            "text": "So great so full so free"
+          },
+          {
+            "dynamic": null,
+            "text": "Behold I give my love my heart"
+          },
+          {
+            "dynamic": null,
+            "text": "My life my all to Thee"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I love Thee for the glorious worth"
+          },
+          {
+            "dynamic": null,
+            "text": "Which in Thyself I see"
+          },
+          {
+            "dynamic": null,
+            "text": "I love Thee for that shameful cross"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou hast endured for me"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Though in the very form of God"
+          },
+          {
+            "dynamic": null,
+            "text": "With heav’nly glory crown’d"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou wouldst partake of human flesh"
+          },
+          {
+            "dynamic": null,
+            "text": "Beset with troub’s around"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou wouldst like wretched man be made"
+          },
+          {
+            "dynamic": null,
+            "text": "In everything but sin"
+          },
+          {
+            "dynamic": null,
+            "text": "That we as like Thee might become"
+          },
+          {
+            "dynamic": null,
+            "text": "As we unlike had been"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Like Thee in faith in meekness love"
+          },
+          {
+            "dynamic": null,
+            "text": "In every bounteous grace"
+          },
+          {
+            "dynamic": null,
+            "text": "From glory thus to glory chang’d"
+          },
+          {
+            "dynamic": null,
+            "text": "As we behold Thy face"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 703,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "C.M.",
+    "title": "Beni Oluwa, iwo mo pe, mo feran Re.",
+    "scripture": "Jn. 21:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olugbala mi, ife Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ha tobi be si mi?"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo, mo fife mi, okan mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’aya mi fun O."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mo fe O nitori ’toye"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti mo ri ninu Re,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Mo fe O nitori iya"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o kun fun iyonu."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Bi iwo ti je Olorun"
+          },
+          {
+            "dynamic": null,
+            "text": "T’a f’ogo de lade;"
+          },
+          {
+            "dynamic": "di",
+            "text": "Iwo ko ko awo eeyan"
+          },
+          {
+            "dynamic": null,
+            "text": "O f’ara da iya."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "’Wo je k’abi O l’eniyan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon ’Wo ko l’ese;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "K’a wa le ri b’lwo ti ri,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a le se b’O ti se."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "K’a dabi Re ninu ife;"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ewa ore-ofe;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "B’a ti nwoju Re, k’ama lo"
+          },
+          {
+            "dynamic": null,
+            "text": "L’at’ ogo de ogo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

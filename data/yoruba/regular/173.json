@@ -1,0 +1,117 @@
+{
+  "id": 173,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ODUN TITUN",
+  "meter": "S.M.",
+  "title": "Igba mi mbe li OWO Re.",
+  "scripture": "OD. 31:15",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Igba mi d’owo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo fe k’O wa nibe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo f’ara, ore, emi mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Si abe iso Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Igba mi d’owo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyi t’o wu k'o je,"
+        },
+        {
+          "dynamic": null,
+          "text": "Didun ni tabi kikoro."
+        },
+        {
+          "dynamic": null,
+          "text": "B’O ba ti ri p’o to"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Igbami d’owo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi y’o se beru?"
+        },
+        {
+          "dynamic": "p",
+          "text": "Baba ki o jek'omo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Sokun li anidi"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Igba mi d’owo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu t’a kan mo gi;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Owo na t’ese mi dalu"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa di alabo mi."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Igba mi d’owo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo ni ngo gbekele,"
+        },
+        {
+          "dynamic": null,
+          "text": "Leyin iku, low’ otun Re"
+        },
+        {
+          "dynamic": null,
+          "text": "L’em’ o wa titi lae."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,110 @@
+{
+  "id": 148,
+  "language": "english",
+  "type": "regular",
+  "category": "CHRISTMAS / ANNIVERSARY",
+  "meter": null,
+  "title": "Glory to God in the highest!",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Glory to God in the highest!"
+        },
+        {
+          "dynamic": null,
+          "text": "Shall be our song today"
+        },
+        {
+          "dynamic": null,
+          "text": "The song that woke the glorious morn,"
+        },
+        {
+          "dynamic": null,
+          "text": "When David’s greater son was born"
+        },
+        {
+          "dynamic": null,
+          "text": "Sung by a heav’nly host, and we"
+        },
+        {
+          "dynamic": null,
+          "text": "Would join the angelic company"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Glory to God in the highest!"
+        },
+        {
+          "dynamic": null,
+          "text": "Shall be our song today;"
+        },
+        {
+          "dynamic": null,
+          "text": "Another year’s rich mercies prove"
+        },
+        {
+          "dynamic": null,
+          "text": "His ceaseless care and boundless love;"
+        },
+        {
+          "dynamic": null,
+          "text": "So let our loudest voices raise"
+        },
+        {
+          "dynamic": null,
+          "text": "Our anniversary song of praise."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Glory to God in highest!"
+        },
+        {
+          "dynamic": null,
+          "text": "Shall be our song today"
+        },
+        {
+          "dynamic": null,
+          "text": "O, may we, an unbroken band,"
+        },
+        {
+          "dynamic": null,
+          "text": "Around the throne of Jesus stand"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Glory to God! Glory to God!"
+      },
+      {
+        "dynamic": null,
+        "text": "Glory to God in the highest!"
+      },
+      {
+        "dynamic": null,
+        "text": "Glory! Glory! Glory! Glory!"
+      },
+      {
+        "dynamic": null,
+        "text": "Glory be to God on high."
+      }
+    ]
+  }
+}

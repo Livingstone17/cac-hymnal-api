@@ -1,0 +1,298 @@
+{
+  "id": 288,
+  "type": "regular",
+  "english": {
+    "id": 288,
+    "language": "english",
+    "type": "regular",
+    "category": "CHRIST'S TRIUMPHAL ENTRY",
+    "meter": "7.6.7.6.D.",
+    "title": "All glory, laud, and honour",
+    "scripture": "Matthew 21:9",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All glory, laud, and honour"
+          },
+          {
+            "dynamic": null,
+            "text": "To Thee, Redeemer, King,"
+          },
+          {
+            "dynamic": null,
+            "text": "To whom the lips of children"
+          },
+          {
+            "dynamic": null,
+            "text": "Made sweet hosannas ring!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou art the King of Israel,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou David’s royal Son,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who in the Lord’s name comest,"
+          },
+          {
+            "dynamic": null,
+            "text": "The King and blessed One."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The company of the angels"
+          },
+          {
+            "dynamic": null,
+            "text": "Are praising Thee on high,"
+          },
+          {
+            "dynamic": null,
+            "text": "And mortal men and all things"
+          },
+          {
+            "dynamic": null,
+            "text": "Created make reply."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The people of the Hebrews"
+          },
+          {
+            "dynamic": null,
+            "text": "With palms before Thee went;"
+          },
+          {
+            "dynamic": null,
+            "text": "Our praise, and prayer, and anthems"
+          },
+          {
+            "dynamic": null,
+            "text": "Before Thee we present."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "To Thee before Thy passion"
+          },
+          {
+            "dynamic": null,
+            "text": "They sang their hymns of praise,"
+          },
+          {
+            "dynamic": null,
+            "text": "To Thee now high exalted"
+          },
+          {
+            "dynamic": null,
+            "text": "Our melody we raise."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou didst accept their praises,"
+          },
+          {
+            "dynamic": null,
+            "text": "Accept the prayers we bring,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who in all good delightest,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou good and gracious King."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "All glory, laud, and honour"
+        },
+        {
+          "dynamic": null,
+          "text": "To Thee, Redeemer, King,"
+        },
+        {
+          "dynamic": null,
+          "text": "To Whom the lips of children"
+        },
+        {
+          "dynamic": null,
+          "text": "Made sweet hosannas ring!"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 288,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "OSE MIMO",
+    "meter": "7.6.7.6.D.",
+    "title": "Hosanna fun Omo Dafidi",
+    "scripture": "Mat. 21:9",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’Wo l’Oba Israeli,"
+          },
+          {
+            "dynamic": null,
+            "text": "Om’alade Dafid’"
+          },
+          {
+            "dynamic": null,
+            "text": "T’O wa l’oko Oluwa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oba Olubukun,"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "ff",
+            "text": "Egbe awon Maleka"
+          },
+          {
+            "dynamic": null,
+            "text": "Nyin O l’oke giga;"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa at’eda gbogbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Si dapo gbe ”rin na."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Awon Hebru lo s’aju"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu imo 0pe;"
+          },
+          {
+            "dynamic": null,
+            "text": "Iyin, adua at - orin"
+          },
+          {
+            "dynamic": null,
+            "text": "L’a mu wa ‘waju Re"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Si O s’aju iya Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won korin iyin won!"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo t’agbega nisiyi"
+          },
+          {
+            "dynamic": null,
+            "text": "L’an korin iyin si."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "’WO gba orin iyin won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gb’adura t’a mu wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "’WO ti nyo s’ohun rere,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oba wa Olore,"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Gbogb’ogo, iyin, ola"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun O Oludande,"
+        },
+        {
+          "dynamic": null,
+          "text": "S’Eni t’awon omode"
+        },
+        {
+          "dynamic": null,
+          "text": "Nko Hosanna didun!"
+        }
+      ]
+    }
+  }
+}

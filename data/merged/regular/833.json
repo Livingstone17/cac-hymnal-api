@@ -1,0 +1,302 @@
+{
+  "id": 833,
+  "type": "regular",
+  "english": {
+    "id": 833,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": "6.4.6.4.6.6.4.",
+    "title": "Nearer, my God, to Thee",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Nearer, my God, to Thee, nearer to Thee!"
+          },
+          {
+            "dynamic": null,
+            "text": "E’en though it be a cross that raiseth me,"
+          },
+          {
+            "dynamic": null,
+            "text": "Still all my song shall be, nearer, my God, to Thee."
+          },
+          {
+            "dynamic": null,
+            "text": "Nearer, my God, to Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nearer to Thee!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Though like the wanderer, the sun gone down,"
+          },
+          {
+            "dynamic": null,
+            "text": "Darkness be over me, my rest a stone."
+          },
+          {
+            "dynamic": null,
+            "text": "Yet in my dreams I’d be nearer, my God to Thee."
+          },
+          {
+            "dynamic": null,
+            "text": "Nearer to Thee!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There let the way appear, steps unto Heav’n;"
+          },
+          {
+            "dynamic": null,
+            "text": "All that Thou sendest me, in mercy given;"
+          },
+          {
+            "dynamic": null,
+            "text": "Angels to beckon me nearer, my God, to Thee."
+          },
+          {
+            "dynamic": null,
+            "text": "Nearer to Thee!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Then, with my waking thoughts bright with Thy praise,"
+          },
+          {
+            "dynamic": null,
+            "text": "Out of my stony griefs Bethel I’ll raise;"
+          },
+          {
+            "dynamic": null,
+            "text": "So by my woes to be nearer, my God, to Thee."
+          },
+          {
+            "dynamic": null,
+            "text": "Nearer to Thee!"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Or, if on joyful wing cleaving the sky,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sun, moon, and stars forgot, upward I’ll fly,"
+          },
+          {
+            "dynamic": null,
+            "text": "Still all my song shall be, nearer, my God, to Thee."
+          },
+          {
+            "dynamic": null,
+            "text": "Nearer to Thee!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 833,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "6.4.6.4.6.6.4.",
+    "title": "Fa mi lo ni ile ti o teju.",
+    "scripture": "OD. 143:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Un o sunm’O,Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o sunm’ O"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Bo tile se’ ponju"
+          },
+          {
+            "dynamic": null,
+            "text": "L’O mu mi wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sibe, orin mi je;"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o sunm’O, Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o sunmo O."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Ni ona ajo mi"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ile ba su;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi okuta si je"
+          },
+          {
+            "dynamic": null,
+            "text": "Irori mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sibe, n’nu ala mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o sunm’O, Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o sunmo O."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Nibe, jeki nr’ona"
+          },
+          {
+            "dynamic": null,
+            "text": "Tolo s’orun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogb’ohun t’O fun mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Nin’ anu Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Angel’ lati pe mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sunm’O, Olorun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o sunmo O."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Nje ’gbati mo ba ji"
+          },
+          {
+            "dynamic": null,
+            "text": "Em’o yin O;"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o fakete mi se"
+          },
+          {
+            "dynamic": null,
+            "text": "Betel fun O;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Be, ninu osi mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o sunm’O, Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o sunmo O."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "’Gba mba fi ayo lo"
+          },
+          {
+            "dynamic": null,
+            "text": "S’oke orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Toga ju orun lo"
+          },
+          {
+            "dynamic": null,
+            "text": "S’oke giga;"
+          },
+          {
+            "dynamic": null,
+            "text": "Orin mi yio je!"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o sunm’O, Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o sunmo O."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

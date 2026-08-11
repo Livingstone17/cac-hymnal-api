@@ -1,0 +1,75 @@
+{
+  "id": 36,
+  "language": "english",
+  "type": "regular",
+  "category": "THE LORD'S DAY & WORSHIP",
+  "meter": "6.5.6.5.",
+  "title": "Jesus, stand among us",
+  "scripture": "Jn. 20:26",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesus, stand among us"
+        },
+        {
+          "dynamic": null,
+          "text": "In Thy risen pow’r,"
+        },
+        {
+          "dynamic": null,
+          "text": "Let this time of worship"
+        },
+        {
+          "dynamic": null,
+          "text": "Be a hallowed hour."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Breathe the Holy Spirit"
+        },
+        {
+          "dynamic": null,
+          "text": "Into every heart;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Bid the fears and sorrows"
+        },
+        {
+          "dynamic": null,
+          "text": "From each soul depart."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Thus with quickened footsteps"
+        },
+        {
+          "dynamic": null,
+          "text": "We’ll pursue our way;"
+        },
+        {
+          "dynamic": null,
+          "text": "Watching for the dawning"
+        },
+        {
+          "dynamic": null,
+          "text": "Of eternal day."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

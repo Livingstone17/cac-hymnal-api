@@ -1,0 +1,313 @@
+{
+  "id": 216,
+  "type": "regular",
+  "english": {
+    "id": 216,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "6.5.6.5.D.",
+    "title": "Hark, sinner, while God from on high doth entreat thee",
+    "scripture": "Jeremiah 8:20",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hark, sinner, while God"
+          },
+          {
+            "dynamic": null,
+            "text": "From on high doth entreat thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "And warnings with accents of mercy"
+          },
+          {
+            "dynamic": null,
+            "text": "Doth blend;"
+          },
+          {
+            "dynamic": null,
+            "text": "Give ear to His voice,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lest in judgement He meet thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "“The harvest is passing, the summer will end.”"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Saviour is calling thee"
+          },
+          {
+            "dynamic": null,
+            "text": "From perdition way,"
+          },
+          {
+            "dynamic": null,
+            "text": "He is calling thee with the voice of"
+          },
+          {
+            "dynamic": null,
+            "text": "Mercy;"
+          },
+          {
+            "dynamic": null,
+            "text": "Make haste now and be cover’d"
+          },
+          {
+            "dynamic": null,
+            "text": "Under His love,"
+          },
+          {
+            "dynamic": null,
+            "text": "“The harvest is passing, the summer will end.”"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "How oft of thy danger"
+          },
+          {
+            "dynamic": null,
+            "text": "And guilt he hath told thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "How oft still the message of mercy"
+          },
+          {
+            "dynamic": null,
+            "text": "Doth send;"
+          },
+          {
+            "dynamic": null,
+            "text": "Haste, haste, while he waits in his"
+          },
+          {
+            "dynamic": null,
+            "text": "Arms to enfold thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "“The harvest is passing, the summer will end.”"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Despised and rejected,"
+          },
+          {
+            "dynamic": null,
+            "text": "At length he may leave thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "What anguish and horror thy bosom"
+          },
+          {
+            "dynamic": null,
+            "text": "Will rend;"
+          },
+          {
+            "dynamic": null,
+            "text": "Then haste thee, O sinner, while He"
+          },
+          {
+            "dynamic": null,
+            "text": "Will receive thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "“The harvest is passing, the summer will end.”"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Saviour will call thee"
+          },
+          {
+            "dynamic": null,
+            "text": "In judgement before him,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, bow to his sceptre, and make"
+          },
+          {
+            "dynamic": null,
+            "text": "Him thy friend;"
+          },
+          {
+            "dynamic": null,
+            "text": "Now yield Him thy heart and make"
+          },
+          {
+            "dynamic": null,
+            "text": "Haste to adore Him,"
+          },
+          {
+            "dynamic": null,
+            "text": "“Thy harvest is passing thy summer will end.”"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 216,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "12.11.12.11. & Ref.",
+    "title": "E ba Olorun laja.",
+    "scripture": "II Kor. 5:20",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Gbo elese bi Olorun re ti npe o,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ti O si nkilo pelu ohun anu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Feti s’ohun Re ki ’dajo ma ba O,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "“Ikore nkoja lo, erun y’o pari”"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oluwa nke pe k’o kuro l’ona 'parun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ipe anu Re ni eyi je fun O;"
+          },
+          {
+            "dynamic": null,
+            "text": "Yara n’siyi, bo s’abe abo ife Re."
+          },
+          {
+            "dynamic": null,
+            "text": "“Ikore nkoja lo, erun y’o pari”"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "K’ibanuje at’ eru ma ba je ’pin re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mase ko ipe anu to nko si o,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Mura, elese gbon, k’o si gba ipe na,"
+          },
+          {
+            "dynamic": null,
+            "text": "“Ikore nkoja lo, erun y’o pari”"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Laipe, Jehofa y’o wa nin’ agbara re"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati fenikokan b’ise re ti ri:"
+          },
+          {
+            "dynamic": null,
+            "text": "Ara, mura f’ojo na, iku ko d’ojo"
+          },
+          {
+            "dynamic": null,
+            "text": "“Ikore nkoja lo, erun y’o pari”"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Oluwa y’o pe o siwaju ’te dajo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nitorina f’Olugbala s’ ore re,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Omo fi okan re fun, k’o si juba Re"
+          },
+          {
+            "dynamic": null,
+            "text": "“Kore Re nkoja lp, erun yo pari”"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "“Ikore nkoja lo, erun y’o pari,’"
+        },
+        {
+          "dynamic": null,
+          "text": "“Ikore nkoja lo, erun y’o pari,’"
+        },
+        {
+          "dynamic": null,
+          "text": "“Ikore nkoja lo, erun y’o pari.’"
+        }
+      ]
+    }
+  }
+}

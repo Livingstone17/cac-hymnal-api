@@ -1,0 +1,238 @@
+{
+  "id": 460,
+  "type": "regular",
+  "english": {
+    "id": 460,
+    "language": "english",
+    "type": "regular",
+    "category": "GOD'S CREATION",
+    "meter": null,
+    "title": "There is a book, who runs may read",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There is a book, who runs may read,"
+          },
+          {
+            "dynamic": null,
+            "text": "Which heav’nly truth imparts;"
+          },
+          {
+            "dynamic": null,
+            "text": "And all the lore its scholars need,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pure eyes and Christian hearts."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The works of God above, below,"
+          },
+          {
+            "dynamic": null,
+            "text": "Within us and around,"
+          },
+          {
+            "dynamic": null,
+            "text": "Are pages in that book to show"
+          },
+          {
+            "dynamic": null,
+            "text": "How God Himself is found."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The glorious sky embracing all,"
+          },
+          {
+            "dynamic": null,
+            "text": "Is like the Maker’s love,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wherewith encompass’d great and small,"
+          },
+          {
+            "dynamic": null,
+            "text": "In peace and order move."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "One Name, above all glorious names,"
+          },
+          {
+            "dynamic": null,
+            "text": "With its ten thousand tongues,"
+          },
+          {
+            "dynamic": null,
+            "text": "The everlasting sea proclaims,"
+          },
+          {
+            "dynamic": null,
+            "text": "Echoing angelic songs."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou who hast giv’n me eyes to see"
+          },
+          {
+            "dynamic": null,
+            "text": "And love this sight so fair,"
+          },
+          {
+            "dynamic": null,
+            "text": "Give me a heart to find out Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "And read Thee everywhere."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 460,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "C.M.",
+    "title": "Oluwa ise Re ti PO to!",
+    "scripture": "OD. 104:24",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Iwe kan wa ti kika re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko soro fun eeyan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogbon ti awon to ka nfe"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni Okan ti o mo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ise gbogbo t’Olorun se"
+          },
+          {
+            "dynamic": null,
+            "text": "L’oke nile, n’nu wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "A ko won sinu iwe na"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati f’Olorun han."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Awosanma t’o ga julo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Dabi ’fe Olorun"
+          },
+          {
+            "dynamic": null,
+            "text": "Labe eyi ti gbogb’eda"
+          },
+          {
+            "dynamic": null,
+            "text": "Mbe li alafia."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Okun, lati ayeraye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nfi egbarun ahon"
+          },
+          {
+            "dynamic": null,
+            "text": "Kede oko to ga julo"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu awon angeli."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Iwo ti O jeki nle ri"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun to dara yi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun mi l’okan lati wa O,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a ri O nibi gbogbo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

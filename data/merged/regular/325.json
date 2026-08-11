@@ -1,0 +1,336 @@
+{
+  "id": 325,
+  "type": "regular",
+  "english": {
+    "id": 325,
+    "language": "english",
+    "type": "regular",
+    "category": "THE RESURRECTION",
+    "meter": "6.6.6.6.8.8.",
+    "title": "On wings of living light",
+    "scripture": "Luke 24:6",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "On wings of living light,"
+          },
+          {
+            "dynamic": null,
+            "text": "At earliest dawn of day,"
+          },
+          {
+            "dynamic": null,
+            "text": "Came down the angel bright,"
+          },
+          {
+            "dynamic": null,
+            "text": "And rolled the stone away."
+          },
+          {
+            "dynamic": null,
+            "text": "Your voices raise with one accord"
+          },
+          {
+            "dynamic": null,
+            "text": "To bless and praise your risen Lord."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The keepers watching near,"
+          },
+          {
+            "dynamic": null,
+            "text": "At that dread sight and sound,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fell down with sudden fear,"
+          },
+          {
+            "dynamic": null,
+            "text": "Like dead men, to the ground."
+          },
+          {
+            "dynamic": null,
+            "text": "Your voices raise with one accord"
+          },
+          {
+            "dynamic": null,
+            "text": "To bless and praise your risen Lord."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Then rose from death’s dark gloom,"
+          },
+          {
+            "dynamic": null,
+            "text": "Unseen by mortal eye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Triumphant o’er the tomb,"
+          },
+          {
+            "dynamic": null,
+            "text": "The Lord of earth and sky."
+          },
+          {
+            "dynamic": null,
+            "text": "Your voices raise with one accord"
+          },
+          {
+            "dynamic": null,
+            "text": "To bless and praise your risen Lord."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ye children of the light"
+          },
+          {
+            "dynamic": null,
+            "text": "Arise with Him, arise;"
+          },
+          {
+            "dynamic": null,
+            "text": "See how the Day-star bright"
+          },
+          {
+            "dynamic": null,
+            "text": "Is burning in the skies!"
+          },
+          {
+            "dynamic": null,
+            "text": "Your voices raise with one accord"
+          },
+          {
+            "dynamic": null,
+            "text": "To bless and praise your risen Lord."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Leave in the grave beneath"
+          },
+          {
+            "dynamic": null,
+            "text": "The old things passed away;"
+          },
+          {
+            "dynamic": null,
+            "text": "Buried with Him in death,"
+          },
+          {
+            "dynamic": null,
+            "text": "O live with Him to-day."
+          },
+          {
+            "dynamic": null,
+            "text": "Your voices raise with one accord"
+          },
+          {
+            "dynamic": null,
+            "text": "To bless and praise your risen Lord."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We sing Thee, Lord divine,"
+          },
+          {
+            "dynamic": null,
+            "text": "With all our hearts and powers;"
+          },
+          {
+            "dynamic": null,
+            "text": "For we are ever Thine,"
+          },
+          {
+            "dynamic": null,
+            "text": "And Thou art ever ours."
+          },
+          {
+            "dynamic": null,
+            "text": "Your voices raise with one accord"
+          },
+          {
+            "dynamic": null,
+            "text": "To bless and praise your risen Lord."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 325,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "AJINDE",
+    "meter": "6.6.6.6.8.8.",
+    "title": "Ko si nihin yi, sugbon O jinde.",
+    "scripture": "Lk. 24:6.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Pelu iye didan"
+          },
+          {
+            "dynamic": null,
+            "text": "L’oro kutukutu,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’angeli sokale,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "O y’okuta kuro."
+          },
+          {
+            "dynamic": "f",
+            "text": "E jumogb’ohun yin"
+          },
+          {
+            "dynamic": null,
+            "text": "E yin Oluwa t’O Jinde"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’Gbat’ awon oluso"
+          },
+          {
+            "dynamic": null,
+            "text": "Ri iran eru na"
+          },
+          {
+            "dynamic": null,
+            "text": "Won subu lojiji,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won si dabi oku."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "O nde n’isu oku,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oju eda ko ri;"
+          },
+          {
+            "dynamic": null,
+            "text": "O segun Iboji,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa gbogb' aye"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Eyin omo ’mole,"
+          },
+          {
+            "dynamic": null,
+            "text": "E nde pel’ Oluwa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo bi irawo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ntan l’oju orun"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Fi ohun atijo"
+          },
+          {
+            "dynamic": null,
+            "text": "Sile ninu ’boji,"
+          },
+          {
+            "dynamic": null,
+            "text": "A sin yin n’nu Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eba jinde loni."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A yin O Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu agbara wa"
+          },
+          {
+            "dynamic": null,
+            "text": "N’tori a je Tire,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo si je tiwa lae."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

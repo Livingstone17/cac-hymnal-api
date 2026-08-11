@@ -1,0 +1,75 @@
+{
+  "id": 191,
+  "language": "english",
+  "type": "regular",
+  "category": "JUDGMENT DAY",
+  "meter": "L.M.",
+  "title": "That day of wrath, that dreadful day,",
+  "scripture": "Ps. 1:5",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "That day of wrath, that dreadful day,"
+        },
+        {
+          "dynamic": null,
+          "text": "When heav’n and earth shall pass away,"
+        },
+        {
+          "dynamic": null,
+          "text": "What pow’r shall be the sinner’s stay!"
+        },
+        {
+          "dynamic": null,
+          "text": "How shall he meet that dreadful day!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "When, shrivelling like a parched scroll,"
+        },
+        {
+          "dynamic": null,
+          "text": "The flaming heav'ns together roll,"
+        },
+        {
+          "dynamic": null,
+          "text": "When louder yet, and yet more dread,"
+        },
+        {
+          "dynamic": null,
+          "text": "Swells the high trump that wakes the dead."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oh, on that day, that wrathful day,"
+        },
+        {
+          "dynamic": null,
+          "text": "When man to judgement wakes from clay,"
+        },
+        {
+          "dynamic": null,
+          "text": "Be Thou, O Christ, the sinner’s stay,"
+        },
+        {
+          "dynamic": null,
+          "text": "Though heav’n and earth shall pass away."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

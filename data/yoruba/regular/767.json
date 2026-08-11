@@ -1,0 +1,110 @@
+{
+  "id": 767,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "9.8.9.7. & Ref.",
+  "title": "A WON ogun ti mbe li orun si nto lehin",
+  "scripture": "Ifi. 19:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gbo iro li opopo aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi ti igbi omi okun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nfi agbara re ru s’oke"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o si nkolu ebute."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Won ntesiwaju pelu ’gbagbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ekokeko ko le mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Won gbagbo pe oro Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Le pese faini gbogbo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Dapo mo won, aye wa sibe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Duro de ’bukun Olorun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oun ni ’reti gbogbo agbaye"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati sise ododo."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Gbo iro ese omo ogun"
+      },
+      {
+        "dynamic": null,
+        "text": "Bi won ti nrin lo li ona na,"
+      },
+      {
+        "dynamic": null,
+        "text": "Are mu won fun ’se at’irin ajo"
+      },
+      {
+        "dynamic": null,
+        "text": "Ati ija kikoro;"
+      },
+      {
+        "dynamic": null,
+        "text": "Sugbon won gbagbo, won tejumo"
+      },
+      {
+        "dynamic": null,
+        "text": "Ona na t’awon mimo ti nrin,"
+      },
+      {
+        "dynamic": null,
+        "text": "Bi won ti nlo ni ’gbagbo"
+      },
+      {
+        "dynamic": null,
+        "text": "Won ndagba n’nu Olorun Alaye"
+      }
+    ]
+  }
+}

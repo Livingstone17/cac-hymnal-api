@@ -1,0 +1,280 @@
+{
+  "id": 936,
+  "type": "regular",
+  "english": {
+    "id": 936,
+    "language": "english",
+    "type": "regular",
+    "category": "DEATH & BURIAL",
+    "meter": "7.7.7.7.",
+    "title": "When our heads are bowed with woe",
+    "scripture": "Luke 7:13",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When our heads are bowed with woe,"
+          },
+          {
+            "dynamic": null,
+            "text": "When our bitter tears o’erflow,"
+          },
+          {
+            "dynamic": null,
+            "text": "When we mom tho lost, the dear,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus, Man of Sorrows, hear!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou our throbbing flesh hast worn,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou our mortal griefs hast borne,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou hast shed the human tear,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus, Man of Sorrow hear!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When the heart is sad within"
+          },
+          {
+            "dynamic": null,
+            "text": "With the thought of all its sin,"
+          },
+          {
+            "dynamic": null,
+            "text": "When the spirit shrinks with fear"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus, Man of Sorrow, hear!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou the shame, the grief, hast known,"
+          },
+          {
+            "dynamic": null,
+            "text": "Though the sins were not Thine own,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou hast deign’d our load to bear,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus, Man of Sorrow, hear!"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When the solemn death-bell tolls"
+          },
+          {
+            "dynamic": null,
+            "text": "For our own departing souls,"
+          },
+          {
+            "dynamic": null,
+            "text": "When our final doom is near,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus, Man of Sorrow, hear!"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou hast bow’d the dying Head,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou the Blood of life hast shed,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou hast fill’d a Mortal bier,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus, Man of Sorrow, hear!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 936,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IKÚ, ISINKU ATI IRETI AJINDE",
+    "meter": "7.7.7.7.",
+    "title": "O si wi fun u pe ma sokun mo.",
+    "scripture": "Lk. 7:13.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Gba t’ a kun fun ’banuje,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gb’omije nsan l’oju wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbat’ a nsokun t’a nsofo,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Olugbala, gbo ti wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "’Wo ti gbe ara wa wo,"
+          },
+          {
+            "dynamic": null,
+            "text": "O si mo ’banuje wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "O ti sokun bi awa,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Olugbala; gbo ti wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "pp",
+            "text": "’Wo ti teriba fun’ku,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo ti t’eje Re sile"
+          },
+          {
+            "dynamic": null,
+            "text": "A te O si posi ri"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Olugbala, gbo ti wa"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "’Gbati okan wa ba baje"
+          },
+          {
+            "dynamic": null,
+            "text": "Nitori ese t’a da"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Gbati eru ba b’okan wa,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Olugbala, gbo ti wa"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "‘Wo ti mo eru ese,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ese ti ki se Tire"
+          },
+          {
+            "dynamic": null,
+            "text": "Eru ese na l’O gbe,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Olugbala, gbo ti wa"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "O ti silekun iku"
+          },
+          {
+            "dynamic": null,
+            "text": "O ti setutu f’ese"
+          },
+          {
+            "dynamic": "ff",
+            "text": "O wa lowo otun Baba,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Olugbala, gbo ti wa"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

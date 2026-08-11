@@ -1,0 +1,289 @@
+{
+  "id": 131,
+  "type": "regular",
+  "english": {
+    "id": 131,
+    "language": "english",
+    "type": "regular",
+    "category": "SECOND COMING",
+    "meter": "8.7.8.7.4.7",
+    "title": "Lo, he comes with clouds descending,",
+    "scripture": "Rev. 1:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lo, he comes with clouds descending,"
+          },
+          {
+            "dynamic": null,
+            "text": "Once for favour’d sinners slain;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thousand, thousand saints attending"
+          },
+          {
+            "dynamic": null,
+            "text": "Swell the triumph of his train."
+          },
+          {
+            "dynamic": null,
+            "text": "Hallelujah!"
+          },
+          {
+            "dynamic": null,
+            "text": "God appears on earth to reign."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Every eye shall now behold him,"
+          },
+          {
+            "dynamic": null,
+            "text": "Rob’d in dreadful majesty;"
+          },
+          {
+            "dynamic": null,
+            "text": "Those who set at naught and sold him,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pierced and nailed him to the tree,"
+          },
+          {
+            "dynamic": null,
+            "text": "Deeply wailing,"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall the true Messiah see."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Now redemption, long expected,"
+          },
+          {
+            "dynamic": null,
+            "text": "See in solemn pomp appear;"
+          },
+          {
+            "dynamic": null,
+            "text": "All His saints, by men rejected,"
+          },
+          {
+            "dynamic": null,
+            "text": "Now shall meet Him in the air:"
+          },
+          {
+            "dynamic": null,
+            "text": "Hallelujah!"
+          },
+          {
+            "dynamic": null,
+            "text": "See the day of God appear."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Yea, Amen! Let all adore thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "High on thy eternal throne;"
+          },
+          {
+            "dynamic": null,
+            "text": "Saviour, take the power and glory,"
+          },
+          {
+            "dynamic": null,
+            "text": "Claim the kingdom for thine own;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh come quickly,"
+          },
+          {
+            "dynamic": null,
+            "text": "Everlasting God, come down!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 131,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADETI OLUWA",
+    "meter": "8.7.8.7.4.7.",
+    "title": "Kiyesi i, O mbo li awosama.",
+    "scripture": "Ifi. 1:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oluwa l’awosanma,"
+          },
+          {
+            "dynamic": null,
+            "text": "O mbo l’ogo l’ola Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Enit’a pa fun elese."
+          },
+          {
+            "dynamic": null,
+            "text": "Mbo pelu Angeli Re;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Aleluya!"
+          },
+          {
+            "dynamic": null,
+            "text": "O was’aye wajoba."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Gbogbo eda, wa wo Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Aso ogo l’a WO fun;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Awon t’o gan, awon t’o pa"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o kan mo agbelebu."
+          },
+          {
+            "dynamic": "pp",
+            "text": "Won o sokun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi won ba ri Messiah."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Awon apa iya t’O je"
+          },
+          {
+            "dynamic": null,
+            "text": "Han li ara didan Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon eni irapada,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wole, fun t’ayo t’ayo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Pel’ ayo nla"
+          },
+          {
+            "dynamic": null,
+            "text": "L’a nwo awon apa na."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Irapada t’a ti nreti,"
+          },
+          {
+            "dynamic": null,
+            "text": "O de pelu ogo nla;"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon ti a gan pelu Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o pade Re loj’ orun!"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Aleluya,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ojo Olugbala de."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Beni, Amin! k’a juba Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lor’ ite Re ailopin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olugbala gba agbara;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo at’ ijoba Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jah, Jehofa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun aiku, ma bo!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

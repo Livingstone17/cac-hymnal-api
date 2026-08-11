@@ -1,0 +1,197 @@
+{
+  "id": 736,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "7.6.7.3.7.7.7.3",
+  "title": "Emi ngbagbe awon nkan ti o wa lehin, mo si n noga wo awon nkan ti o wa niwaju.",
+  "scripture": "Fili. 3:13",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gbekele Olorun re"
+        },
+        {
+          "dynamic": "p",
+          "text": "K’o ma nso! K’o ma nso!"
+        },
+        {
+          "dynamic": null,
+          "text": "D’ileri Re mu sinsin,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’oma nso!"
+        },
+        {
+          "dynamic": null,
+          "text": "Mase se oruko Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’o tile mu egan wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma tan ihin Re kale,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ma nso."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "O ti pe o s’ise Re?"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Sa ma nso! Sa ma nso!"
+        },
+        {
+          "dynamic": "p",
+          "text": "Oru mbo wa,'mura sin!"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa ma nso!"
+        },
+        {
+          "dynamic": null,
+          "text": "Sin n’ife at’igbagbo;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Gbekele agbara Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ori ti de opin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa ma nso."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "O ti fun o ni ’rugbin?"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa ma nso! Sa ma nso!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma gbin ’wo o tun kore,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa ma nso;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma sora, si ma reti"
+        },
+        {
+          "dynamic": null,
+          "text": "L’enu ona Oluwa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o dahun adura re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa ma n so!"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "O ti wipe opin mbo?"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Sa ma nso! Sa ma nso!"
+        },
+        {
+          "dynamic": null,
+          "text": "Nje fi eru mimo sin!"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa ma n so!"
+        },
+        {
+          "dynamic": null,
+          "text": "Kristi l’atilehin re,"
+        },
+        {
+          "dynamic": null,
+          "text": "On na si ni ounje re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o sin o de 'nu ogo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa ma nso."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ni akoko die yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa ma nso! Sa ma nso!"
+        },
+        {
+          "dynamic": null,
+          "text": "Jewo Re ni ona re"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa ma nso!"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ri okan Re n’nu re,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ife Re je ayo re,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ojo aye re gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ma n so!"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

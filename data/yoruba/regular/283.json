@@ -1,0 +1,150 @@
+{
+  "id": 283,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORE-OFE ATI IGBALA",
+  "meter": "8.8.7. & Ref.",
+  "title": "Enyin to tijina rere nigba atijo ri li a mu yin sunmo tosi nipa eje Kristi.",
+  "scripture": "Efe. 2:13",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Lekan mo jina s’Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo nfi ’wa mi bi ninu"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon Jesu ti gba mi"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ibinu ati irunu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ewon t’esu fi de mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu ti ja ide na."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ifekufe kun' okan mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati igberaga gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ina Emi ti jo won"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Mo bo lwowo irewesi"
+        },
+        {
+          "dynamic": null,
+          "text": "LOWO ’ko gbona ko tutu"
+        },
+        {
+          "dynamic": "ff",
+          "text": "E ba mi yin Oluwa."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Mo nkorin sa lojojumo"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo njo mo si tun nfo soke"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa agbara Emi"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Eje ’yebiye we mi mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Omi iye nsan ninu mi,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Igbala mi di kikun."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Eyin ara at’ore mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Tani ko fe igbala yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ofe ni lodo Jesu;"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "A! bi yo ti dun to"
+      },
+      {
+        "dynamic": null,
+        "text": "Dun to dun to dun to"
+      },
+      {
+        "dynamic": null,
+        "text": "A! bi yo ti dun to"
+      },
+      {
+        "dynamic": null,
+        "text": "Ki Jesu ma gbe inu mi."
+      }
+    ]
+  }
+}

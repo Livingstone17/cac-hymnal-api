@@ -1,0 +1,110 @@
+{
+  "id": 805,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "8.8.8.5. & Ref.",
+  "title": "Emi ni Alfa ati Omega, li Oluwa wi.",
+  "scripture": "Ifi. 1:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo fi gbogbo okan mi tan"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’O le gb’emi mi la,"
+        },
+        {
+          "dynamic": null,
+          "text": "Abo nla, ti ki ye lae"
+        },
+        {
+          "dynamic": "f",
+          "text": "Oro Re daju."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Okan mi nso pelu ayo."
+        },
+        {
+          "dynamic": null,
+          "text": "Ti Eni ti ngbe inu mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "If’ eni ti nteloro Re."
+        },
+        {
+          "dynamic": null,
+          "text": "Lati mu duro."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Jehofa, Olorun, gba mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Lowo ’yemeji at’eru;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ’gbagbo gbigbona fun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "M’okan mi duro."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Emi l’Alfa, at’Omega,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ipilese ati opin,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ti O wa, t’O ti wa,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ti O si mbo wa,"
+      },
+      {
+        "dynamic": null,
+        "text": "Emi l’Alfa, at’Omega,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ipilese ati opin"
+      },
+      {
+        "dynamic": null,
+        "text": "Olodumare, Olodumare”"
+      },
+      {
+        "dynamic": null,
+        "text": "L’Oluwa wi."
+      }
+    ]
+  }
+}

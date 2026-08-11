@@ -1,0 +1,280 @@
+{
+  "id": 978,
+  "type": "regular",
+  "english": {
+    "id": 978,
+    "language": "english",
+    "type": "regular",
+    "category": "THE SAINTS TRIUMPHANT",
+    "meter": "C.M.",
+    "title": "Come, let us join our friends above",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, let us join our friends above"
+          },
+          {
+            "dynamic": null,
+            "text": "who have obtained the prize,"
+          },
+          {
+            "dynamic": null,
+            "text": "and on the eagle wings of love"
+          },
+          {
+            "dynamic": null,
+            "text": "to joys celestial rise."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let all the saints terrestrial sing"
+          },
+          {
+            "dynamic": null,
+            "text": "with those to glory gone;"
+          },
+          {
+            "dynamic": null,
+            "text": "for all the servants of our King"
+          },
+          {
+            "dynamic": null,
+            "text": "in earth and heaven are one."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "One family we dwell in him,"
+          },
+          {
+            "dynamic": null,
+            "text": "one church above, beneath,"
+          },
+          {
+            "dynamic": null,
+            "text": "though now divided by the stream,"
+          },
+          {
+            "dynamic": null,
+            "text": "the narrow stream of death;"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "One army of the living God,"
+          },
+          {
+            "dynamic": null,
+            "text": "to his command we bow;"
+          },
+          {
+            "dynamic": null,
+            "text": "part of his host have crossed the flood,"
+          },
+          {
+            "dynamic": null,
+            "text": "and part are crossing now."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Our spirits too shall quickly join,"
+          },
+          {
+            "dynamic": null,
+            "text": "like theirs with glory crowned,"
+          },
+          {
+            "dynamic": null,
+            "text": "and shout to see our Captain's sign,"
+          },
+          {
+            "dynamic": null,
+            "text": "to hear this trumpet sound."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Jesus be our guard and guide,"
+          },
+          {
+            "dynamic": null,
+            "text": "O that the word were given!"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, Lord of Hosts, the waves divide,"
+          },
+          {
+            "dynamic": null,
+            "text": "and land us all in heaven."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 978,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IDAPO AWON ENIA OLORUN",
+    "meter": "C.M.",
+    "title": "Idile kan li orun ati li aiye.",
+    "scripture": "Efe. 3:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Wa, k’a da m’awon ore wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti won ti jere na;"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ife k’a f’okan ba won lo"
+          },
+          {
+            "dynamic": null,
+            "text": "S’ode orun l’ohun."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "K’awon t’aye, d’orin won mo"
+          },
+          {
+            "dynamic": null,
+            "text": "T’awon t’o lo s’ogo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa l’aye, awon l’orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan ni gbogbo wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Idile kan n’nu Krist’, ni wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ijo kan l’a si je;"
+          },
+          {
+            "dynamic": "di",
+            "text": "Isan omi kan l’o ya wa!"
+          },
+          {
+            "dynamic": "p",
+            "text": "Isan omi iku"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Egbe ogun kan t’Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ase Re l’a si nse;"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Apakan ti wo ‘do na ja,"
+          },
+          {
+            "dynamic": null,
+            "text": "Apakan nwo lowo!"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Emi wa fere dapo na,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o gb’ade bi ti won;"
+          },
+          {
+            "dynamic": "f",
+            "text": "A o yo s’ami Balogun wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati gbo ipe Re"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Jesu, so wa, s’amona wa"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Gbat’ oniko ba de"
+          },
+          {
+            "dynamic": "f",
+            "text": "Oluwa pin omi meji,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu wa gunle l’ayo"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

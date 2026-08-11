@@ -1,0 +1,154 @@
+{
+  "id": 509,
+  "type": "regular",
+  "english": {
+    "id": 509,
+    "language": "english",
+    "type": "regular",
+    "category": "MARRIAGE",
+    "meter": "11.10.11.10.",
+    "title": "O perfect Love, all human thought transcending",
+    "scripture": "Ephesians 5:33",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O perfect Love, all human thought transcending,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lowly we kneel in prayer before Thy throne,"
+          },
+          {
+            "dynamic": null,
+            "text": "That theirs may be the love which knows no ending"
+          },
+          {
+            "dynamic": null,
+            "text": "Whom Thou for evermore dost join in one."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O perfect Life, be Thou their full assurance,"
+          },
+          {
+            "dynamic": null,
+            "text": "Of tender charity and steadfast faith"
+          },
+          {
+            "dynamic": null,
+            "text": "Of patient hope, and quiet brave endurance,"
+          },
+          {
+            "dynamic": null,
+            "text": "With childlike trust that fears nor pain nor death."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Grant them the joy which brightens earthly sorrow,"
+          },
+          {
+            "dynamic": null,
+            "text": "Grant them the peace which calms all earthly strife,"
+          },
+          {
+            "dynamic": null,
+            "text": "And to life’s day the glorious unknown morrow"
+          },
+          {
+            "dynamic": null,
+            "text": "That dawns upon eternal love and life."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 509,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBEYAWO",
+    "meter": "11.10.11.10.",
+    "title": "Sugbon ki olukuluku nyin ki o fe ran aya re be gege bi on tikara re.",
+    "scripture": "Efe. 5:33",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ife pipe, t’o tayo ero eda,"
+          },
+          {
+            "dynamic": null,
+            "text": "Niwaju Re l’a wole l’adura"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe, ki ife ailopin le je t’awon"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti IWO so d’okan titi aye."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Iye pipe, ma je igbekele won"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ife on igbagbo ododo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ireti on emi ifarada,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu ’fokantan lai beru iku."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Fun won l’ayo ti nbori ibanuje"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun won l’alafia ti n m’aye dun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi owuro ologo y’o fi mo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ojo ife on iye ailopin."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

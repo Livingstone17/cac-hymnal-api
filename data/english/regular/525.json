@@ -1,0 +1,115 @@
+{
+  "id": 525,
+  "language": "english",
+  "type": "regular",
+  "category": "CHILDREN & YOUTH",
+  "meter": "7.7.7.7. & Ref.",
+  "title": "Jesus loves me, this I know",
+  "scripture": "Mark 10:16",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesus loves me, this I know,"
+        },
+        {
+          "dynamic": null,
+          "text": "For the Bible tells me so;"
+        },
+        {
+          "dynamic": null,
+          "text": "Little ones to Him belong,"
+        },
+        {
+          "dynamic": null,
+          "text": "They are weak, but He is strong."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesus loves me, He Who died"
+        },
+        {
+          "dynamic": null,
+          "text": "Heaven’s gate to open wide;"
+        },
+        {
+          "dynamic": null,
+          "text": "He will wash away my sin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Let His little child come in."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesus loves me, loves me still,"
+        },
+        {
+          "dynamic": null,
+          "text": "Though I'm very weak and ill;"
+        },
+        {
+          "dynamic": null,
+          "text": "From His shining throne on high"
+        },
+        {
+          "dynamic": null,
+          "text": "He will watch me where I lie."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesus loves me, He will stay"
+        },
+        {
+          "dynamic": null,
+          "text": "Close beside me all the way,"
+        },
+        {
+          "dynamic": null,
+          "text": "Then His little child will take"
+        },
+        {
+          "dynamic": null,
+          "text": "Up to Heav’n, for His dear sake."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Yes, Jesus loves me!"
+      },
+      {
+        "dynamic": null,
+        "text": "Yes, Jesus loves me!"
+      },
+      {
+        "dynamic": null,
+        "text": "Yes, Jesus loves me!"
+      },
+      {
+        "dynamic": null,
+        "text": "The Bible tells me so!"
+      }
+    ]
+  }
+}

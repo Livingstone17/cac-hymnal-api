@@ -1,0 +1,115 @@
+{
+  "id": 599,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "8.7.8.7.D.",
+  "title": "Ki Olorun ki o sanu fun wa ki O si busi fun wa.",
+  "scripture": "OD. 67:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Baba wa, Eleda orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbo ti wa l’akoko yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ore ofe Re kun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a le j’omo eyin Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Awon t’o wa O n’gb’aye Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Enikan, ko lo lofo;"
+        },
+        {
+          "dynamic": null,
+          "text": "B’aini gbogbo won ti po to,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’O si bukun fun won to."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ikunle wa j’okan soso"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon ebe wa yato;"
+        },
+        {
+          "dynamic": null,
+          "text": "Alailera nfe iwosan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Alaini ntoro ’bukun."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Fi ’dahun ’bere wa fun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "B’ a ti nw’oju Re loni;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki gbogbo wa f’ayo wipe,"
+        },
+        {
+          "dynamic": null,
+          "text": "“ A ti ri idahun gba. ”"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "Bukun wa, Baba, a mbe O"
+      },
+      {
+        "dynamic": null,
+        "text": "Dahun ebe wa loni,"
+      },
+      {
+        "dynamic": null,
+        "text": "Mase je k’awa lo lofo,"
+      },
+      {
+        "dynamic": null,
+        "text": "F’ ire kari wa, Baba."
+      }
+    ]
+  }
+}

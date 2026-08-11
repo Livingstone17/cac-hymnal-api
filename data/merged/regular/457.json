@@ -1,0 +1,196 @@
+{
+  "id": 457,
+  "type": "regular",
+  "english": {
+    "id": 457,
+    "language": "english",
+    "type": "regular",
+    "category": "THE WORD OF GOD",
+    "meter": null,
+    "title": "Holy Bible, book divine",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Holy Bible, book divine,"
+          },
+          {
+            "dynamic": null,
+            "text": "Precious treasure, thou art mine;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mine, to tell me whence I came;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mine, to teach me what I am."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mine, to chide me when I rove;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mine, to show a Saviour’s love;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mine art thou to guide my feet;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mine, to judge, condemn, acquit."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mine, to comfort in distress,"
+          },
+          {
+            "dynamic": null,
+            "text": "If the Holy Spirit bless;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mine, to show by living faith"
+          },
+          {
+            "dynamic": null,
+            "text": "Man can triumph over death."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mine, to tell of joys to come,"
+          },
+          {
+            "dynamic": null,
+            "text": "Light and life beyond the tomb;"
+          },
+          {
+            "dynamic": null,
+            "text": "Holy Bible, book divine,"
+          },
+          {
+            "dynamic": null,
+            "text": "Precious treasure, thou art mine."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 457,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "7.7.7.7",
+    "title": "Emi ti fe ofin Re to!",
+    "scripture": "OD. 119:97",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Bibeli mimo t’orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Owon itura temi!"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo ti nwi bi mo ti ri"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo li imo bi mo ti wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "’Wo nko mi bi mo sina,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "’Wo nfi ’fe Oluwa han;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo l’O si nto ese mi,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "’Wo l’O ndare, at’ebi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "’Wo ni nma tu wa ninu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu wahala aye;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "’Wo nko ni nipa ’gbagbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe, a le segun iku."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "’Wo l’O nso t’ayo ti mbo"
+          },
+          {
+            "dynamic": null,
+            "text": "At’iparun elese;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bibeli mimo t’orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Owon isura temi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

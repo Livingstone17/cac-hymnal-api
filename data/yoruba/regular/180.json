@@ -1,0 +1,123 @@
+{
+  "id": 180,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ODUN TITUN",
+  "meter": "7.7.7.7.D.",
+  "title": "Kili emi nyin?",
+  "scripture": "Jak.4:15",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Odun miran ti koja"
+        },
+        {
+          "dynamic": null,
+          "text": "Wawa l’akoko na lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu eyi t’a wa yi"
+        },
+        {
+          "dynamic": "p",
+          "text": "Yio s’arimo opo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Anu l’o fi da wa si,"
+        },
+        {
+          "dynamic": null,
+          "text": "A ha lo anu na bi?"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a bi ’ra wa ba se tan?"
+        },
+        {
+          "dynamic": null,
+          "text": "B’a o pe wa l’odun-ni."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Aye bi ibi ija,"
+        },
+        {
+          "dynamic": null,
+          "text": "Egbegberun l’o n subu;"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Ofa iku l’o si nfo,"
+        },
+        {
+          "dynamic": null,
+          "text": "A le ran s’emi b’iwo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigb'a nwasu t’a si n gbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa je k’a saro"
+        },
+        {
+          "dynamic": null,
+          "text": "P’ayeraye sunmole"
+        },
+        {
+          "dynamic": null,
+          "text": "A nduro l’eti, bebe"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "B’a gba wa lowo ese"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa ore-ofe Re."
+        },
+        {
+          "dynamic": null,
+          "text": "Nje ‘ma bo’ n’ipe o je,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ale LO, k’ ar’oju Re:"
+        },
+        {
+          "dynamic": null,
+          "text": "F’eniyan Re l’aye yi"
+        },
+        {
+          "dynamic": null,
+          "text": "K’anu wa l’odun titun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Odun t’o l’ayo ju yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’eyi t’o mu won de ’le."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

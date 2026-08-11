@@ -1,0 +1,138 @@
+{
+  "id": 166,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IBI ATI ISE JESU",
+  "meter": "L.M.",
+  "title": "Mo mu ihin ayo nla fun nyin wa.",
+  "scripture": "Lk. 2:10",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ojo ayo nlanla na de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyi t’ araye ti nreti;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Nigbat’ Olugbala w’aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbat’ a bi ninu ara."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olus’agutan ni papa"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi won ti nso agutan won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ihin ayo na ko ba."
+        },
+        {
+          "dynamic": null,
+          "text": "Ihin bibi Olugbala."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Angel’ iranse Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "L’a ran si Won, alabukun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu ogo t’o tan julo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati SO ihin ayo yi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Gidigidi l’eru ba won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ajeji iran nla yi;"
+        },
+        {
+          "dynamic": "f",
+          "text": "“Ma beru” l’oro iyanju"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o t’enu Angeli na wa."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "A bi Olugbala l’oni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Kristi Oluwa aye ni;"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ilu nla Dafidi l’o wa,"
+        },
+        {
+          "dynamic": "p",
+          "text": "N’ibuje eran l’atesi."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "“Ogo fun Olorun” l’orin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti eniyan y’o ko s’orun:"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ife Re laini opin,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o mu alafia w’aye."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

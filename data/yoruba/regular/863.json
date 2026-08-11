@@ -1,0 +1,212 @@
+{
+  "id": 863,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA FUN IJO ATI Orile-EDE",
+  "meter": "6.6.6.6. & Ref.",
+  "title": "Iranlowo wa mbe li oruko Oluwa ti O da Orun on aye.",
+  "scripture": "OD. 124:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Baba,’Wol’ato wa"
+        },
+        {
+          "dynamic": null,
+          "text": "F’anu at’or’-ofe;"
+        },
+        {
+          "dynamic": null,
+          "text": "JOWO gbo igbe wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mam’oju Re kuro!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Dide, Oluwa wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "JOWO foruko Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Le gbogbo ese lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Kuro ni ile wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "RO ojo ’bukun Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Siwa lopolopo;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a le ma gbe O ga,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ma yin O titi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Fi ogbon Re orun"
+        },
+        {
+          "dynamic": null,
+          "text": "F’awon olori wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Se won ni iran se Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won fe ododo."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ru ijo Re soke"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu ina ife;"
+        },
+        {
+          "dynamic": null,
+          "text": "Tun dapo si okan,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’oto at’iye fun."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Fi ore-ofe Re"
+        },
+        {
+          "dynamic": null,
+          "text": "F’awon alufa Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Se won l’ojise Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu iwa-mimo."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Je k’a fe ile Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ya ’jo Re soto,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a mu eje wa wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati josin fun O."
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "F’alafia fun wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Le ota wa jinna,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ma f’afojudi"
+        },
+        {
+          "dynamic": null,
+          "text": "Dese s’ola-nla Re."
+        }
+      ]
+    },
+    {
+      "no": 9,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "B’a ti l’agidi to,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sibe Tire ni wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’Olorun miran"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ao sin lehin re."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "cr",
+        "text": "Baba, na ’wo agbara Re,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ki o si bukun ile wa."
+      }
+    ]
+  }
+}

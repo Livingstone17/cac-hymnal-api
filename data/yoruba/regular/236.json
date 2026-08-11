@@ -1,0 +1,138 @@
+{
+  "id": 236,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE ATI IGBALA",
+  "meter": "C.M.",
+  "title": "Olorun sanu fun mi, emi elese.",
+  "scripture": "Lk. 18:13",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Oluwa, ma m’oju kuro"
+        },
+        {
+          "dynamic": null,
+          "text": "L’odo mi t’o nyi ‘le,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nsokun ese aye mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Niwaju ite Re"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ilekun kan si f’elese."
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nsokun ese won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mase se Mekun na mo mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba mi s’ile, Baba."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Iwo mo, ki nto jewo re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ise mi l’aye mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ iwa mi nisisiyi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo re ni ’WO mo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluwa, mo de ’bi ’te Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibiti anu po!"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo fe ’dariji ese mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o mu okan mi da."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "pp",
+          "text": "Oluwa, ko ye k’emi so"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun ti mba bere,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ti mo k’emi t’ o bere"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun ti emi fe."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oluwa mo toro anu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyiyi l’ opin na;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa, anu l’o ye mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki nr’ anu Re gba."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

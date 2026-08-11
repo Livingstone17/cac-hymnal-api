@@ -1,0 +1,250 @@
+{
+  "id": 442,
+  "type": "regular",
+  "english": {
+    "id": 442,
+    "language": "english",
+    "type": "regular",
+    "category": "SECOND COMING",
+    "meter": null,
+    "title": "Lord how long will thou tarry",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord how long will thou tarry,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till thou will come again;"
+          },
+          {
+            "dynamic": null,
+            "text": "We all are almost fainting,"
+          },
+          {
+            "dynamic": null,
+            "text": "As we watch thy coming;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lord how long will thou tarry,"
+          },
+          {
+            "dynamic": null,
+            "text": "To keep us waiting Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Many do not have belief,"
+          },
+          {
+            "dynamic": null,
+            "text": "That thou will come again."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord, how long will thou tarry,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till thou shall hail on us?"
+          },
+          {
+            "dynamic": null,
+            "text": "Until we who expect Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall see Thee rejoicing;"
+          },
+          {
+            "dynamic": null,
+            "text": "Awake thou sleeping virgin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Go proclaim His coming,"
+          },
+          {
+            "dynamic": null,
+            "text": "That they who’ve slept already"
+          },
+          {
+            "dynamic": null,
+            "text": "May wake to welcome Him."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Arise, take Thy lamp, light it,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wear thy holy garment;"
+          },
+          {
+            "dynamic": null,
+            "text": "Prepare thyself to meet Him,"
+          },
+          {
+            "dynamic": null,
+            "text": "For He shall soon arrive."
+          },
+          {
+            "dynamic": null,
+            "text": "Lord, how long will thou tarry,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till thou cometh again?"
+          },
+          {
+            "dynamic": null,
+            "text": "That we may not get tired;"
+          },
+          {
+            "dynamic": null,
+            "text": "Till we shall meet with Thee."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 442,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "7s. 6s. D",
+    "title": "Nigbati oko iyawo pe, gbogbo nwon to gbe, nwon si sun.",
+    "scripture": "Mat .25:5",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oluwa y’oti peto,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ’WO o tun pada;"
+          },
+          {
+            "dynamic": null,
+            "text": "Are fere mu wa tan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi a ti nw’ona Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa y’oti peto"
+          },
+          {
+            "dynamic": null,
+            "text": "Ta o ma reti Re?"
+          },
+          {
+            "dynamic": null,
+            "text": "Opo ni ko gbagbo mo"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe ‘Wo o tun pada."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oluwa y’o ti pe to"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti 'Wo o kesi wa!"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti awa ti nreti Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Yio ri O l’ayo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ji, wundia ti o sun"
+          },
+          {
+            "dynamic": null,
+            "text": "Lo kede bibo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki gbogbo awon t’o sun"
+          },
+          {
+            "dynamic": null,
+            "text": "Le mo pe O mbo wa"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Dide, tan fitila re"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbe ewu mimo wo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mura lati pade Re"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Tori On fere de"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa y’o ti pe to"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ’Wo o tun pada?"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma je ki are mu wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Tit’ ao fi ri O."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

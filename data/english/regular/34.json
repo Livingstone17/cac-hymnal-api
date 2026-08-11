@@ -1,0 +1,131 @@
+{
+  "id": 34,
+  "language": "english",
+  "type": "regular",
+  "category": "EVENING HYMNS",
+  "meter": null,
+  "title": "Day is dying in the west",
+  "scripture": "Ps 91:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Day is dying in the west"
+        },
+        {
+          "dynamic": null,
+          "text": "Heav'n is touching earth with rest;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wait and worship while the night"
+        },
+        {
+          "dynamic": null,
+          "text": "Sets her evening lamps alight,"
+        },
+        {
+          "dynamic": null,
+          "text": "Thro' all the sky."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Lord of life, beneath the dome,"
+        },
+        {
+          "dynamic": null,
+          "text": "Of the universe Thy home;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gather us, who seek Thy face,"
+        },
+        {
+          "dynamic": null,
+          "text": "To the fold of Thy embrace"
+        },
+        {
+          "dynamic": null,
+          "text": "For Thou art nigh."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "While the deepening shadows fall"
+        },
+        {
+          "dynamic": null,
+          "text": "Heart of love enfolding all,"
+        },
+        {
+          "dynamic": null,
+          "text": "Thro' the glory and the grace"
+        },
+        {
+          "dynamic": null,
+          "text": "Of the stars that veil Thy face;"
+        },
+        {
+          "dynamic": null,
+          "text": "Our hearts ascend."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "When forever from our sight,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pass the stars the day;"
+        },
+        {
+          "dynamic": null,
+          "text": "The night Lord of angels,"
+        },
+        {
+          "dynamic": null,
+          "text": "On our eyes let eternal morning rise,"
+        },
+        {
+          "dynamic": null,
+          "text": "And shadows end."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Holy, holy, holy Lord, God of hosts"
+      },
+      {
+        "dynamic": null,
+        "text": "Heav'n and earth are full of Thee;"
+      },
+      {
+        "dynamic": null,
+        "text": "Heav'n and earth are praising Thee,"
+      },
+      {
+        "dynamic": null,
+        "text": "O Lord, Most High."
+      }
+    ]
+  }
+}

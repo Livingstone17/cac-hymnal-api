@@ -1,0 +1,180 @@
+{
+  "id": 463,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "6.5.6.5.",
+  "title": "Ma wi, Oluwa, nitori iranse Re ngbo,",
+  "scripture": "I Sam. 3:9",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Bami soro, Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo nduro de O;"
+        },
+        {
+          "dynamic": null,
+          "text": "KO mi ba ti nduro"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati gbohun Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ba mi so, Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni wakati yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jeki nri oju Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’agbara Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oro enu Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro iye ni;"
+        },
+        {
+          "dynamic": null,
+          "text": "Onje atorunwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma fi b’okan mi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Fi kun mi, Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ekun Emi Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi iri lat’oke,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jek’o ba le mi"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Mo f'ara mi fun O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nle je Tire;"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi, okan, ara,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi mi se Tire."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ma wi Oluwa, wi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iranse Re ngbo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi nteti lele"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati gbo 'ro Re"
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Fun mi ni imo si,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nmo ife Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki gbogbo ife Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Le se ninu mu."
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Bi igi ti a gbin"
+        },
+        {
+          "dynamic": null,
+          "text": "Si eba odo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Be ni ki aye mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma mu eso wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

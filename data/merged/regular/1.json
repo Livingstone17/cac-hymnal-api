@@ -1,0 +1,238 @@
+{
+  "id": 1,
+  "type": "regular",
+  "english": {
+    "id": 1,
+    "language": "english",
+    "type": "regular",
+    "category": "MORNING HYMNS",
+    "meter": "C.M.",
+    "title": "Great Shepherd of thy people, hear",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "fp",
+            "text": "Great Shepherd of thy people, hear;"
+          },
+          {
+            "dynamic": null,
+            "text": "thy presence now display;"
+          },
+          {
+            "dynamic": null,
+            "text": "as thou hast given a place for prayer,"
+          },
+          {
+            "dynamic": null,
+            "text": "so give us hearts to pray."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Show us some token of thy love"
+          },
+          {
+            "dynamic": null,
+            "text": "Our fainting hope to raise,"
+          },
+          {
+            "dynamic": null,
+            "text": "And pour thy blessing from above"
+          },
+          {
+            "dynamic": null,
+            "text": "That we may render praise."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Within these walls let holy peace"
+          },
+          {
+            "dynamic": null,
+            "text": "and love and concord dwell;"
+          },
+          {
+            "dynamic": null,
+            "text": "here give the troubled conscience ease;"
+          },
+          {
+            "dynamic": null,
+            "text": "the wounded spirit heal."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "The hearing ear, the seeing eye,"
+          },
+          {
+            "dynamic": null,
+            "text": "the contrite heart bestow;"
+          },
+          {
+            "dynamic": null,
+            "text": "and shine upon us from on high,"
+          },
+          {
+            "dynamic": null,
+            "text": "that we in grace may grow."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "May we in faith receive thy Word,"
+          },
+          {
+            "dynamic": null,
+            "text": "in faith address our prayers;"
+          },
+          {
+            "dynamic": null,
+            "text": "and in the presence of the Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "unburden all our cares."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 1,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN OWURO",
+    "meter": "C.M",
+    "title": "Ago Re wonni ti li ewa to, Oluwa awon omo Ogun",
+    "scripture": "OD. 84:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "fp",
+            "text": "Olus’agutan eni Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi ara Re han wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Wo fun wa n’ile adura"
+          },
+          {
+            "dynamic": null,
+            "text": "M’okan wa gbadura"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Fi ami ife Re han wa"
+          },
+          {
+            "dynamic": null,
+            "text": "So ireti wa ji"
+          },
+          {
+            "dynamic": null,
+            "text": "Se’ri’bukun Re s’ori wa"
+          },
+          {
+            "dynamic": null,
+            "text": "K’awa le ma yin O"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "K’ife ati alafia"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o ma gbe ile yi!"
+          },
+          {
+            "dynamic": null,
+            "text": "F’irora f’okan iponju"
+          },
+          {
+            "dynamic": null,
+            "text": "M’okan ailera le"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "F’eti igbo, aya ‘gbase,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oju ‘riran fun wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Tan imole Re lat’oke"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a dagba l’or’ofe"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "K’a fi gbagbo gbo oro Re"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a f’igbagbo bebe"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati niwaju Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a se aroye wa."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

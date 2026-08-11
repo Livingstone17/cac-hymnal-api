@@ -1,0 +1,180 @@
+{
+  "id": 609,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ISORA ATI ADURA",
+  "meter": "S.M.",
+  "title": "O ti to wakati nisisiyi fun nyin latiji loju orun.",
+  "scripture": "Rom. 13:11",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olurapada mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gb’emi mi n’n’ orun yi"
+        },
+        {
+          "dynamic": null,
+          "text": "SO fun mi nisiyi Ji! Ji!"
+        },
+        {
+          "dynamic": null,
+          "text": "Kristi yo wo O san."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gbe OWO Re le mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ji mi nisisiyi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki oye ye mi daju"
+        },
+        {
+          "dynamic": null,
+          "text": "B’agbara Re ti to."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Je ki nle ke pe O."
+        },
+        {
+          "dynamic": null,
+          "text": "K’emi si ma sora,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki n ma ba bo sinu ’danwo,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’asa mi ma sonu."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Je ki nmura sile"
+        },
+        {
+          "dynamic": null,
+          "text": "De ikolu ota,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nwa n’iduro gangan lae,"
+        },
+        {
+          "dynamic": null,
+          "text": "K'emi si ma wo O."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "'Wo ri ailera mi;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Krist ’ je agbara mi,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "'Ranlowo mi ninu 'ponju,"
+        },
+        {
+          "dynamic": null,
+          "text": "Abo ni'odi mi."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Je ki ngb'okan le O,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Je ibugbe fun mi,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Iwo apata, asa mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’Olugbala mi."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Nko le gba ’ra mi la,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nko le pa ra mi mo;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Agbara mi t’owo Re wa,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "‘Wo eni ti ki sun."
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Iwo ni kan soso"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni mo t’emi mi fun;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Jesu, fe mi b’awon Tire;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Si fe mi de opin."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

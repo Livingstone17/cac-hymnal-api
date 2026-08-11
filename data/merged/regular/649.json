@@ -1,0 +1,197 @@
+{
+  "id": 649,
+  "type": "regular",
+  "english": {
+    "id": 649,
+    "language": "english",
+    "type": "regular",
+    "category": "TESTIMONY & PRAISE",
+    "meter": null,
+    "title": "Christ is my portion for ever",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Christ is my portion for ever,"
+          },
+          {
+            "dynamic": null,
+            "text": "He is my saviour from sin;"
+          },
+          {
+            "dynamic": null,
+            "text": "He is my blessed salvation,"
+          },
+          {
+            "dynamic": null,
+            "text": "I have the witness within."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He is my fortress and tower,"
+          },
+          {
+            "dynamic": null,
+            "text": "He is my guide and my King;"
+          },
+          {
+            "dynamic": null,
+            "text": "He is my shepherd, my keeper,"
+          },
+          {
+            "dynamic": null,
+            "text": "Joyfully now I can sing."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Praise to the one who redeems me,"
+          },
+          {
+            "dynamic": null,
+            "text": "Praise to my Crucified Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "Now I am saved, Hallelujah,"
+          },
+          {
+            "dynamic": null,
+            "text": "Praise for the wonderful word."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesus now saves me from sin,"
+        },
+        {
+          "dynamic": null,
+          "text": "In His heart I’ve a place,"
+        },
+        {
+          "dynamic": null,
+          "text": "I am saved by His grace"
+        },
+        {
+          "dynamic": null,
+          "text": "And I have the witness within."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 649,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "AYO IGBALA",
+    "meter": "8.7.8.7.",
+    "title": "Oluwa, Iwo ni ipin mi.",
+    "scripture": "OD. 119:57",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Kristi ni ipin mi titi,"
+          },
+          {
+            "dynamic": null,
+            "text": "On l’o ngba mi nin’ese."
+          },
+          {
+            "dynamic": null,
+            "text": "O je ona igbala mi,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Eri yi wa l’okan mi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "On ni odi agbara mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Amona at’Oba mi"
+          },
+          {
+            "dynamic": null,
+            "text": "On si ni Olupamo mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nje mo ’le fayo korin."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Iyin fun Eni t’O ra mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iyin f’Eni ti a pa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nje emi bo, Aleluya!"
+          },
+          {
+            "dynamic": null,
+            "text": "Iyin fun oro’yanu."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Eri yi wa l’okan mi, (L’okan mi)"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu gba mi low’ese (Low’ ese)"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Mo l’ayo laya Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Or’-ofe Re gba mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eri yi si wa lokan mi (L'okan mi)."
+        }
+      ]
+    }
+  }
+}

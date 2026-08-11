@@ -1,0 +1,75 @@
+{
+  "id": 485,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "L.M.",
+  "title": "Nje a si n baptismu sin wa PO pelu re sinu iku.",
+  "scripture": "Rom. 6:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ako ha gb’oro wuwo ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "P’a sin wa pelu Oluwa?"
+        },
+        {
+          "dynamic": null,
+          "text": "P’a te wa ri sinu ’ku Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "A si bo ara osi ‘le."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Okan wa gba emi t’orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "A gbe kuro ninu iku;"
+        },
+        {
+          "dynamic": null,
+          "text": "Beni Krist’ Jinde n’iboji,"
+        },
+        {
+          "dynamic": null,
+          "text": "O si mb'Oloorun gbe l’oke."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "K’a ma jek'esu tun joba"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ara iku wa mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo ese ti a ti nda,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki yio j’oba l’ori wa mo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

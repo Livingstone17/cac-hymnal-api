@@ -1,0 +1,238 @@
+{
+  "id": 119,
+  "type": "regular",
+  "english": {
+    "id": 119,
+    "language": "english",
+    "type": "regular",
+    "category": "ADVENT",
+    "meter": "C.M.",
+    "title": "Hark! the glad sound! the Savior comes,",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hark! the glad sound! the Savior comes,"
+          },
+          {
+            "dynamic": null,
+            "text": "the Savior promised long:"
+          },
+          {
+            "dynamic": null,
+            "text": "let every heart prepare a throne,"
+          },
+          {
+            "dynamic": null,
+            "text": "and every voice a song."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He comes the prisoners to release"
+          },
+          {
+            "dynamic": null,
+            "text": "in Satan's bondage held;"
+          },
+          {
+            "dynamic": null,
+            "text": "the gates of brass before him burst,"
+          },
+          {
+            "dynamic": null,
+            "text": "the iron fetters yield."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He comes from thickest films of vice"
+          },
+          {
+            "dynamic": null,
+            "text": "To clear the mental ray,"
+          },
+          {
+            "dynamic": null,
+            "text": "And on the eye-balls of the blind"
+          },
+          {
+            "dynamic": null,
+            "text": "To pour celestial day."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He comes, the broken heart to bind,"
+          },
+          {
+            "dynamic": null,
+            "text": "the bleeding soul to cure;"
+          },
+          {
+            "dynamic": null,
+            "text": "and with the treasures of his grace"
+          },
+          {
+            "dynamic": null,
+            "text": "to enrich the humble poor."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Our glad hosannas, Prince of Peace,"
+          },
+          {
+            "dynamic": null,
+            "text": "thy welcome shall proclaim;"
+          },
+          {
+            "dynamic": null,
+            "text": "and heaven's eternal arches ring"
+          },
+          {
+            "dynamic": null,
+            "text": "with thy beloved Name."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 119,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "C.M",
+    "title": "Nitori ti o ti be awOn eniyan Rewo; 0 si da won ni ide",
+    "scripture": "Lk. 1:68.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Gbo ’gbe ayo! Oluwa de,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu t’a se ’leri;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki gbogbo okan mura de,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ohun mura korin."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O de lati t’onde sile"
+          },
+          {
+            "dynamic": null,
+            "text": "L’oko eru esu,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "’Lekun ide fo n’waju Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Sekeseke ’rin da."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "O de larin ’baje aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati tan ’mole Re."
+          },
+          {
+            "dynamic": null,
+            "text": "Lati mu k’awon afoju"
+          },
+          {
+            "dynamic": null,
+            "text": "Le foju won riran."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Ode,’Tunu fokan’rora,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwosan f’agbogbe!"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Pelu ’sura or’ofe Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun awon talaka."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Hosana, Oba alafia,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ao kede bibo Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo orun y’o ma korin"
+          },
+          {
+            "dynamic": null,
+            "text": "Oruko t’a feran."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "id": 986,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORUN - ILE IBUKUN",
+  "meter": "8.7.8.7.8.7.8.7. & Ref.",
+  "title": "Nigbati O ba farahan, a o dabi Re.",
+  "scripture": "I Jn. 3:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Gbat’ ikuku ba rekoja"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ojo titun ba si de;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ti ’tansan orun farahan"
+        },
+        {
+          "dynamic": null,
+          "text": "L’or’awon isan omi;"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a nranti ’leri Baba wa"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu didan osumare;"
+        },
+        {
+          "dynamic": null,
+          "text": "A'o mo ’ra wa ju t’isiyi"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ kuku ba koja"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Nisiyi, a nrin ajo wa"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu aro on isoro;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Nisiyi, a nse wa nise"
+        },
+        {
+          "dynamic": null,
+          "text": "Nihin at’ibi gbogbo;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Sugbon ao gb’ohun Baba wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe, “E wa, eyin omo”"
+        },
+        {
+          "dynamic": null,
+          "text": "L’owuro ojo didan ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbat’ ikuku ba koja."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "’Gbana okan wa y’o f’ayo"
+        },
+        {
+          "dynamic": null,
+          "text": "Yi ite ogo Re ka;"
+        },
+        {
+          "dynamic": null,
+          "text": "A o ri awon t’o fe wa"
+        },
+        {
+          "dynamic": null,
+          "text": "A o mo b’a ti mo wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Orin ’rapada wa l ao ko"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi lae ati laelae,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ isudede ba kuro"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ikuku si rekoja."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "L’owuro ’jo didan ni"
+      },
+      {
+        "dynamic": null,
+        "text": "Ojo t’o logo julo"
+      },
+      {
+        "dynamic": null,
+        "text": "A o mo ’ra wa ju t’isiyi"
+      },
+      {
+        "dynamic": null,
+        "text": "’Gbat’ ikuku ba koja,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ao mo bi a ti mo wa"
+      },
+      {
+        "dynamic": null,
+        "text": "Lae ka ma da nikan rin."
+      }
+    ]
+  }
+}

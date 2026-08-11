@@ -1,0 +1,136 @@
+{
+  "id": 1000,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ADURA ATI IGBEKELE",
+  "meter": null,
+  "title": "Fa mi lo si Apata ti o ga ju mi lo",
+  "scripture": "OD. 61:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Mo ntesiwaju l'ona na"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ngoke si lojojumo"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Mo gbadura bi mo ti nlo"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa jo gbe mi soke,"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ife okan mi ko kuro"
+        },
+        {
+          "dynamic": null,
+          "text": "Larin 'yemeji at'eru"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon miran le ma gbe be"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibi giga l'okan mi nfe"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Mo fe ki nga ju aye lo"
+        },
+        {
+          "dynamic": null,
+          "text": "B'esu tile ngbogun ti mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo nfi gbagbo gbo orin na"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti awon mimo nko loke."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Mo fe de 'bi giga julo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ogo didan julo"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ngbadura ki nle de be"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa mu mi de 'le na."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Fa mi lo si ibi giga"
+        },
+        {
+          "dynamic": null,
+          "text": "Laisi Re nko ni le de ’be"
+        },
+        {
+          "dynamic": null,
+          "text": "Fa mi titi d' oke orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nkorin lati ’ibi giga."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "OluWa, jo gbe mi soke"
+      },
+      {
+        "dynamic": null,
+        "text": "Fa mi lo si ibi giga"
+      },
+      {
+        "dynamic": null,
+        "text": "Apata t’o ga ju mi lo"
+      },
+      {
+        "dynamic": null,
+        "text": "Oluwa jo gbe mi soke."
+      }
+    ]
+  }
+}

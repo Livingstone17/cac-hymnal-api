@@ -1,0 +1,196 @@
+{
+  "id": 486,
+  "type": "regular",
+  "english": {
+    "id": 486,
+    "language": "english",
+    "type": "regular",
+    "category": "BAPTISM",
+    "meter": "C.M.",
+    "title": "Almighty God of heaven and Earth",
+    "scripture": "John 3:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Almighty God of heaven and Earth,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus the son that became flesh,"
+          },
+          {
+            "dynamic": null,
+            "text": "Holy Spirit for all our care,"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear us and receive all our vows."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We accept thee thou who art slain,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou who ascended up to heaven;"
+          },
+          {
+            "dynamic": null,
+            "text": "With thee we are dead unto sin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our hearts would be raised up with thee."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We want to believe thy gospel,"
+          },
+          {
+            "dynamic": null,
+            "text": "We go and thy hand leads us on;"
+          },
+          {
+            "dynamic": null,
+            "text": "At Jordan we seek the way"
+          },
+          {
+            "dynamic": null,
+            "text": "That thy own disciples have trod."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "By baptism a great token,"
+          },
+          {
+            "dynamic": null,
+            "text": "We surrender ourselves to thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "Put thy seal on the covenant,"
+          },
+          {
+            "dynamic": null,
+            "text": "And make us forever Thine own."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 486,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "L.M.",
+    "title": "Enikeni ti o ba gbaagbo ki yio segbe, fugbon yio ni iye ti ko nipekun.",
+    "scripture": "Jn. 3:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oluwa orun at’aye!"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu, Omo ninu ara!"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi Mimo fun ’toju wa!"
+          },
+          {
+            "dynamic": null,
+            "text": "Egbo, ki E si gb’eje wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "A gba O, Jesu ti a pa,"
+          },
+          {
+            "dynamic": null,
+            "text": "A gba ’WO t’O r’oke orun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu Re a ti ku s’ese,"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan wa si nfe ba O ji."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A gba ihinrere Re gbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "A nlo, owo Re yio to wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "L’odo Jordani a nw’ona"
+          },
+          {
+            "dynamic": null,
+            "text": "T’awon Tire gba d’odo Re"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Nipa ’tebomi ami nla"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa fi ara wa fun O"
+          },
+          {
+            "dynamic": null,
+            "text": "F’edidi te majemu na,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’O gba wa la fun Tire."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

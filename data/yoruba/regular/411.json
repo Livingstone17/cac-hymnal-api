@@ -1,0 +1,99 @@
+{
+  "id": 411,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "7.7.7.7.7.7.",
+  "title": "A ko fi ohun ti idibaje ra nyin pada bikose eje Jesu....",
+  "scripture": "I Pet. 1:18-19",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu f’eje Re ra wa."
+        },
+        {
+          "dynamic": null,
+          "text": "Eje k’a sunm'Olorun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Opo nsina yi wa ka;"
+        },
+        {
+          "dynamic": "di",
+          "text": "K’anu mu wa gbadura,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe ki awon t'o fo ’ju,"
+        },
+        {
+          "dynamic": null,
+          "text": "Laipe le r’ona oto."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluwa, Ji won yika,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won mo ’pe ayo na;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eru esu leekan ri,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Ma jeki won s’eru mo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa, awa nwo O;"
+        },
+        {
+          "dynamic": null,
+          "text": "D'elese ’gbekun sile."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A gbo ’royin ogo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun t’apa Re ti se;"
+        },
+        {
+          "dynamic": null,
+          "text": "Opo so t’ipa Re,"
+        },
+        {
+          "dynamic": "f",
+          "text": "A ba tun le ri sa ni!"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu won soji, Oluwa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ipa lyin na Tire."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

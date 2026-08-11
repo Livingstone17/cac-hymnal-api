@@ -1,0 +1,96 @@
+{
+  "id": 143,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADETI OLUWA",
+  "meter": "C.M.",
+  "title": "Kiyesi i, emi mbo kankan",
+  "scripture": "Ifi. 22:7",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jesu kigbe pe, “Emi de,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’emi ti ife nla”"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan mi dahun pe, “Ma’bo”,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o mu igbala wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Wa, gba oran Baba Re ro;"
+        },
+        {
+          "dynamic": null,
+          "text": "Si mu ogo Re ran;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Wa, ji oku iranse Re"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o si so won d’otun."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ma bo wa ’larin ogun Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati gb’oruko won;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o si m’ajo kikun pada"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati y’ite Re ka."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Olurapada, wa kankan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu ojo nla ni wa."
+        },
+        {
+          "dynamic": "mf",
+          "text": "Wa, k’okan wa ma ba daku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nitori pipe Re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

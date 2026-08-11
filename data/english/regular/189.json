@@ -1,0 +1,118 @@
+{
+  "id": 189,
+  "language": "english",
+  "type": "regular",
+  "category": "JUDGMENT DAY / INVITATION",
+  "meter": "P.M. & Ref.",
+  "title": "There's a great day coming,",
+  "scripture": "Ps. 96:13",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "There's a great day coming,"
+        },
+        {
+          "dynamic": null,
+          "text": "A great day coming,"
+        },
+        {
+          "dynamic": null,
+          "text": "There’s a great day coming by and by;"
+        },
+        {
+          "dynamic": null,
+          "text": "When the saints and the sinners"
+        },
+        {
+          "dynamic": null,
+          "text": "Shall be parted right and left,"
+        },
+        {
+          "dynamic": null,
+          "text": "Are you ready for that day to come?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "There’s a bright day coming,"
+        },
+        {
+          "dynamic": null,
+          "text": "A bright day coming,"
+        },
+        {
+          "dynamic": null,
+          "text": "There's a bright day coming by and by;"
+        },
+        {
+          "dynamic": null,
+          "text": "But its brightness shall only"
+        },
+        {
+          "dynamic": null,
+          "text": "come to them that love the Lord,"
+        },
+        {
+          "dynamic": null,
+          "text": "Are you ready for that day to come?"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "There’s a sad day coming,"
+        },
+        {
+          "dynamic": null,
+          "text": "A sad day coming,"
+        },
+        {
+          "dynamic": null,
+          "text": "There’s a sad day coming by and by;"
+        },
+        {
+          "dynamic": null,
+          "text": "When the sinner shall hear his doom,"
+        },
+        {
+          "dynamic": null,
+          "text": "\"Depart, I know ye not,\""
+        },
+        {
+          "dynamic": null,
+          "text": "Are you ready for that day to come?"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Are you ready? Are you ready?"
+      },
+      {
+        "dynamic": null,
+        "text": "Are you ready for the judgement day?"
+      },
+      {
+        "dynamic": null,
+        "text": "Are you ready? Are you ready?"
+      },
+      {
+        "dynamic": null,
+        "text": "For the judgement day?"
+      }
+    ]
+  }
+}

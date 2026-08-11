@@ -1,0 +1,280 @@
+{
+  "id": 561,
+  "type": "regular",
+  "english": {
+    "id": 561,
+    "language": "english",
+    "type": "regular",
+    "category": "CHRISTIAN PILGRIMAGE",
+    "meter": "7.7.7.7.",
+    "title": "Children of the heav’nly King",
+    "scripture": "Galatians 4:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Children of the heav’nly King,"
+          },
+          {
+            "dynamic": null,
+            "text": "As ye journey, sweetly sing;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sing your Saviour’s worthy praise"
+          },
+          {
+            "dynamic": null,
+            "text": "Glorious in His works and ways."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We are travelling home to God"
+          },
+          {
+            "dynamic": null,
+            "text": "In the way the fathers trod;"
+          },
+          {
+            "dynamic": null,
+            "text": "They are happy now, and we"
+          },
+          {
+            "dynamic": null,
+            "text": "Soon their happiness shall see."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Shout, ye little flock and blest;"
+          },
+          {
+            "dynamic": null,
+            "text": "You on Jesus’ throne shall rest;"
+          },
+          {
+            "dynamic": null,
+            "text": "There your seat is now prepared,"
+          },
+          {
+            "dynamic": null,
+            "text": "There your kingdom and reward."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lift your eyes, ye sons of light;"
+          },
+          {
+            "dynamic": null,
+            "text": "Zion’s city is in sight;"
+          },
+          {
+            "dynamic": null,
+            "text": "There our endless home shall be,"
+          },
+          {
+            "dynamic": null,
+            "text": "There our Lord we soon shall see."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fear not, brethren; joyful stand"
+          },
+          {
+            "dynamic": null,
+            "text": "On the borders of your land;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus Christ, your Father’s Son,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bids you undismayed go on."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord, obediently we go,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gladly leaving all below;"
+          },
+          {
+            "dynamic": null,
+            "text": "Only Thou our leader be,"
+          },
+          {
+            "dynamic": null,
+            "text": "And we still will follow Thee."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 561,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN FUN AWON OMODE",
+    "meter": "7.7.7.7.",
+    "title": "IWO ki ise eru mo bikose omo.",
+    "scripture": "Gal. 4:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ewe ti Oba orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Korin didun b’e ti nlo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Korin ’yin Olugbala,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ologo n’nu ise Re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A nlo sodo Olorun"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ona t’awon Baba rin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Won si nyo nisisiyi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayo won l’awa o ri."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Korin agbo kekere,"
+          },
+          {
+            "dynamic": null,
+            "text": "E o simi n’ite Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ib’apese ’joko yin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ibe si n’Ijoba yin."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Woke, Omo imole"
+          },
+          {
+            "dynamic": null,
+            "text": "Ilu Sion wa lokan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ibe n’ile wa titi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ibe l'a o r’Oluwa."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ma sa, e duro l’ayo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni eti ile ti yin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Kristi Omo Baba nwi"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe, Laifoya k’a ma lo."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu, a nlo l’ase Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "A ko ’hun gbogbo sile"
+          },
+          {
+            "dynamic": null,
+            "text": "IWO ma j’ Amona wa"
+          },
+          {
+            "dynamic": null,
+            "text": "A o si ma ba O lo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

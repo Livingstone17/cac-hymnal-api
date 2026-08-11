@@ -1,0 +1,238 @@
+{
+  "id": 25,
+  "type": "various",
+  "english": {
+    "id": 25,
+    "language": "english",
+    "type": "various",
+    "category": "VARIOUS",
+    "meter": null,
+    "title": "Must I go and empty handed?",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Must I go and empty handed?"
+          },
+          {
+            "dynamic": null,
+            "text": "Thus my dear Redeemer meet?"
+          },
+          {
+            "dynamic": null,
+            "text": "Not one day of service give him?"
+          },
+          {
+            "dynamic": null,
+            "text": "Lay no Trophy at His feet?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Not at death I shrink or falter"
+          },
+          {
+            "dynamic": null,
+            "text": "For my Saviour saves me now"
+          },
+          {
+            "dynamic": null,
+            "text": "But to meet him empty handed"
+          },
+          {
+            "dynamic": null,
+            "text": "Thought of that now clouds my brow"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh, the years of sinning wasted!"
+          },
+          {
+            "dynamic": null,
+            "text": "Could I but recall them now"
+          },
+          {
+            "dynamic": null,
+            "text": "I would give them to my Saviour"
+          },
+          {
+            "dynamic": null,
+            "text": "To His will I'd gladly bow."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Up, ye saints, arouse, be earnest!"
+          },
+          {
+            "dynamic": null,
+            "text": "Up and work while yet 'tis day"
+          },
+          {
+            "dynamic": null,
+            "text": "Ere the night of death o'er take you,"
+          },
+          {
+            "dynamic": null,
+            "text": "Strive for souls while yet you may."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Must I go and empty handed?"
+        },
+        {
+          "dynamic": null,
+          "text": "Must I meet my Saviour so?"
+        },
+        {
+          "dynamic": null,
+          "text": "Not one soul with which to greet him?"
+        },
+        {
+          "dynamic": null,
+          "text": "Must I empty handed go?"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 25,
+    "language": "yoruba",
+    "type": "various",
+    "category": "ORIN ÌYÌN",
+    "meter": null,
+    "title": "N ó ha lọ ní ọwọ́ òfo?",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "N ó ha lọ ní ọwọ́ òfo?"
+          },
+          {
+            "dynamic": null,
+            "text": "Kí nlọ pàdé Jésù bẹ́ẹ̀?"
+          },
+          {
+            "dynamic": null,
+            "text": "Nkò ìtì ṣ'iṣẹ́ ọjọ́ kan fún"
+          },
+          {
+            "dynamic": null,
+            "text": "Nkò ìtì mú ẹnikẹ́ni wá."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ikú kọ́ ló ndẹ́rùbà mí"
+          },
+          {
+            "dynamic": null,
+            "text": "Tórí Jésù ti gbà mí"
+          },
+          {
+            "dynamic": null,
+            "text": "Pé mo nlọ ní ọwọ́ òfo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ìrò yìí mb'ọkàn mi jẹ́."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A! àkókò tí mo sọnù"
+          },
+          {
+            "dynamic": null,
+            "text": "Mbá lè pè wọ́n padà bọ̀"
+          },
+          {
+            "dynamic": null,
+            "text": "Mbá fi wọ́n fún Olúwa mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ìfẹ́ Rẹ ni mo fẹ́ ṣe."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ẹ̀yin mímọ́, tara síṣẹ́"
+          },
+          {
+            "dynamic": null,
+            "text": "Ṣiṣẹ́, 'gbàtí ṣe ọ̀sán"
+          },
+          {
+            "dynamic": null,
+            "text": "Kí ìgbé ayé yín tó pin"
+          },
+          {
+            "dynamic": null,
+            "text": "Sọ èso fún Olúwa."
+          },
+          {
+            "dynamic": null,
+            "text": "Àmín."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "N ó ha lọ ní ọwọ́ òfo?"
+        },
+        {
+          "dynamic": null,
+          "text": "N ó ha pàdé Jésù bẹ́ẹ̀?"
+        },
+        {
+          "dynamic": null,
+          "text": "Kò sí èso kan lọ́wọ́ mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Tí mo lè mú pàdé Rẹ?"
+        }
+      ]
+    }
+  }
+}

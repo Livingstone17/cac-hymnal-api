@@ -1,0 +1,364 @@
+{
+  "id": 88,
+  "type": "regular",
+  "english": {
+    "id": 88,
+    "language": "english",
+    "type": "regular",
+    "category": "HARVEST AND THANKSGIVING",
+    "meter": "7.7.7.7.",
+    "title": "Praise O praise our God and King",
+    "scripture": "Ps 136:25",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Praise O praise our God and King"
+          },
+          {
+            "dynamic": null,
+            "text": "Hymns of adoration sing"
+          },
+          {
+            "dynamic": null,
+            "text": "For his mercies still endure"
+          },
+          {
+            "dynamic": null,
+            "text": "Ever faithful, ever sure"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Praise Him that He made the sun"
+          },
+          {
+            "dynamic": null,
+            "text": "Day by day His course to run"
+          },
+          {
+            "dynamic": null,
+            "text": "For his mercies still endure"
+          },
+          {
+            "dynamic": null,
+            "text": "Ever faithful, ever sure"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And the silver moon by night"
+          },
+          {
+            "dynamic": null,
+            "text": "Shining with her gentle light"
+          },
+          {
+            "dynamic": null,
+            "text": "For his mercies still endure"
+          },
+          {
+            "dynamic": null,
+            "text": "Ever faithful,ever sure"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Praise Him that He gave the rain"
+          },
+          {
+            "dynamic": null,
+            "text": "To mature the swelling grain"
+          },
+          {
+            "dynamic": null,
+            "text": "For his mercies still endure"
+          },
+          {
+            "dynamic": null,
+            "text": "Ever faithful, ever sure"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And hath bid the fruitful field"
+          },
+          {
+            "dynamic": null,
+            "text": "Crops of precious increase yield"
+          },
+          {
+            "dynamic": null,
+            "text": "For his mercies still endure"
+          },
+          {
+            "dynamic": null,
+            "text": "Ever faithful, ever sure"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Praise Him for our harvest store"
+          },
+          {
+            "dynamic": null,
+            "text": "He hath filled the garner floor"
+          },
+          {
+            "dynamic": null,
+            "text": "For his mercies still endure"
+          },
+          {
+            "dynamic": null,
+            "text": "Ever faithful, ever sure"
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And for richer food than this"
+          },
+          {
+            "dynamic": null,
+            "text": "Pledge of everlasting bliss"
+          },
+          {
+            "dynamic": null,
+            "text": "For his mercies still endure"
+          },
+          {
+            "dynamic": null,
+            "text": "Ever faithful, ever sure"
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Glory to our bounteous King"
+          },
+          {
+            "dynamic": null,
+            "text": "Glory let creation sing"
+          },
+          {
+            "dynamic": null,
+            "text": "Glory to the Father, Son"
+          },
+          {
+            "dynamic": null,
+            "text": "And blest spirit three in one"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 88,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "7.7.7.7.",
+    "title": "Eniti o nfi onje fun eda gbogbo: nitori anu Re duro laelae.",
+    "scripture": "OD. 136:25.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Yin Olorun Oba wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "E gbe ohun iyin ga,"
+          },
+          {
+            "dynamic": null,
+            "text": "Anu Re, o wa titi;"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ododo dajudaju."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Yin Enit’o da orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti o nran lojojumo,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Anu Re, o wa titi;"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ododo dajudaju."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ati osupa l’oru,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tio tan ’mole jeje,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Anu Re,owa titi"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ododo dajudaju."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Yin Enit’om’ojo ro,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o mu irugbin dagba,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Anu Re, o wa titi:"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ododo dajudaju."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Enit’ o pase fun ‘le"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati mu eso po si;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Anu Re, o wa titi;"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ododo dajudaju."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Yin fun ikore oko,"
+          },
+          {
+            "dynamic": null,
+            "text": "O mu ki aka wa kun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Anu Re, o watiti,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ododo dajudaju."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Yin f onje t’o ju yi lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eri ’bukun ailopin"
+          },
+          {
+            "dynamic": "f",
+            "text": "Anu Re, o wa titi;"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ododo dajudaju."
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": "un",
+            "text": "Ogo f Qba olore"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki gbogbo eda gberin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo fun Baba, Omo"
+          },
+          {
+            "dynamic": null,
+            "text": "At’Emi: Metalokan."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

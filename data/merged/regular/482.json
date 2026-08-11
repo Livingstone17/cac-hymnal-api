@@ -1,0 +1,196 @@
+{
+  "id": 482,
+  "type": "regular",
+  "english": {
+    "id": 482,
+    "language": "english",
+    "type": "regular",
+    "category": "BAPTISM",
+    "meter": null,
+    "title": "A lowly heart that seeks pardon",
+    "scripture": "Matt 28:19",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A lowly heart that seeks pardon,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thro’ the precious blood of Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "Come and know the revelation"
+          },
+          {
+            "dynamic": null,
+            "text": "Of the smile that Jesus gave."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hear the blessed savior calling,"
+          },
+          {
+            "dynamic": null,
+            "text": "Listen to His divine voice;"
+          },
+          {
+            "dynamic": null,
+            "text": "Do not fear what ill may betide"
+          },
+          {
+            "dynamic": null,
+            "text": "When His way you have chosen."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus Christ said: “Go and baptize"
+          },
+          {
+            "dynamic": null,
+            "text": "Those who believe in my name”"
+          },
+          {
+            "dynamic": null,
+            "text": "The Lord who was once baptized"
+          },
+          {
+            "dynamic": null,
+            "text": "In muddy river Jordan."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let us follow His footsteps here,"
+          },
+          {
+            "dynamic": null,
+            "text": "Follow Him, do not tarry;"
+          },
+          {
+            "dynamic": null,
+            "text": "Receive His commandments with Joy,"
+          },
+          {
+            "dynamic": null,
+            "text": "Behold, he has led the way."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 482,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "8.7.8.7.",
+    "title": "Nitorina e LO, e ma ko orile-ede gbogbo, ki e si ma baptisi won ni oruko Baba, ati ni ti Omo ati ni ti Emi Mimo",
+    "scripture": "Mat. 28:19",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "E ni ’rele t’o nwa ’gbulu"
+          },
+          {
+            "dynamic": null,
+            "text": "Nip’eje Od’-agutan."
+          },
+          {
+            "dynamic": null,
+            "text": "E gbo ohun isipaya,"
+          },
+          {
+            "dynamic": null,
+            "text": "Erin ’na ti Jesu rin."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Gbo Olugbala t’O npe yin,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’eti s’ohun Re orun,"
+          },
+          {
+            "dynamic": "di",
+            "text": "Ma beru ibi t’o le de,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigbat’ eyan onu Re"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu wipe, “Se ’tebomi"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun awon t’o gba Mi gbo;’’"
+          },
+          {
+            "dynamic": null,
+            "text": "A te On papa bo ’mi ri,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu odo Jordani."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Eto ipase Re nihin,"
+          },
+          {
+            "dynamic": null,
+            "text": "To lehin laiduro pe;"
+          },
+          {
+            "dynamic": null,
+            "text": "E fi ayo gba ase Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo! Olori yin saju."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

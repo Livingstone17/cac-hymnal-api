@@ -1,0 +1,117 @@
+{
+  "id": 5,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN OWURO",
+  "meter": "L.M",
+  "title": "Nigbawo ni ikwo o to mi wa?",
+  "scripture": "OD. 101:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wa s’odo mi, Oluwa mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni kutukutu owuro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu k’ero rere so jade,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’inu mi s’oke orun"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Wa s’odo mi, Oluwa mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni wakati osan gangan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ‘yonu ma ba se mi mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o si so osan mi d’oru."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Wa s’odo mi, Oluwa mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbati ale ba nle lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi okan mi ba nsako lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu pada, f’oju ‘re wo mi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Wa s’odo mi, Oluwa mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’oru, nigbat’oru ko si,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Je ki okan aisimi mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Simi le okan aya Re."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Wa s’oso mi, Oluwa mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni gbogbo ojo aye mi,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Nigbati emi mi ba pin"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ki nle n’ibugbe l’odo Re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

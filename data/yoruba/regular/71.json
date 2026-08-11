@@ -1,0 +1,117 @@
+{
+  "id": 71,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "7.7.7.7",
+  "title": "Nitori ti anu Re duro laelae.",
+  "scripture": "OD 136:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "E je k’a f’inu didun"
+        },
+        {
+          "dynamic": null,
+          "text": "Yin Oluwa Olore"
+        },
+        {
+          "dynamic": null,
+          "text": "Anu Re, O wa titi"
+        },
+        {
+          "dynamic": null,
+          "text": "Lododo dajudaju"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "On nipa agbara Re"
+        },
+        {
+          "dynamic": null,
+          "text": "F’imole s’aye titun"
+        },
+        {
+          "dynamic": null,
+          "text": "Anu Re, O wa titi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lododo dajudaju,"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O mbo gbogb’eda ‘laye,"
+        },
+        {
+          "dynamic": null,
+          "text": "O npese fun aini won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Anu Re, O wa titi"
+        },
+        {
+          "dynamic": null,
+          "text": "Lododo dajudaju"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "O bukun ayanfe Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Li agiju iparun"
+        },
+        {
+          "dynamic": null,
+          "text": "Anu Re, O wa titi"
+        },
+        {
+          "dynamic": null,
+          "text": "Lododo dajadaju"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "E je k’a f’inu didun"
+        },
+        {
+          "dynamic": null,
+          "text": "Yin Oluwa Olore,"
+        },
+        {
+          "dynamic": null,
+          "text": "Anu Re, O wa titi"
+        },
+        {
+          "dynamic": null,
+          "text": "Lododo dajudaju"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

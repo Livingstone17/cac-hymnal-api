@@ -1,0 +1,255 @@
+{
+  "id": 999,
+  "type": "regular",
+  "english": {
+    "id": 999,
+    "language": "english",
+    "type": "regular",
+    "category": "ASSURANCE & SALVATION",
+    "meter": "10.9.10.9. & Ref",
+    "title": "Will your anchor hold in the storms of life",
+    "scripture": "Heb 6:19",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Will your anchor hold in the storms of life,"
+          },
+          {
+            "dynamic": null,
+            "text": "When the clouds unfold their wings of strife?"
+          },
+          {
+            "dynamic": null,
+            "text": "When the strong tides lift, and the cables strain,"
+          },
+          {
+            "dynamic": null,
+            "text": "Will your anchor drift or firm remain?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "It is safely moored, ’twill the storm withstand,"
+          },
+          {
+            "dynamic": null,
+            "text": "For ’tis well secured by the Savior’s hand;"
+          },
+          {
+            "dynamic": null,
+            "text": "And the cables passed from His heart to mine,"
+          },
+          {
+            "dynamic": null,
+            "text": "Can defy the blast, through strength divine."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "It will firmly hold in the straits of fear,"
+          },
+          {
+            "dynamic": null,
+            "text": "When the breakers have told the reef is near;"
+          },
+          {
+            "dynamic": null,
+            "text": "Though the tempest rave and the wild winds blow,"
+          },
+          {
+            "dynamic": null,
+            "text": "Not an angry wave shall our bark o’erflow."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "It will surely hold in the floods of death,"
+          },
+          {
+            "dynamic": null,
+            "text": "When the waters cold chill our latest breath;"
+          },
+          {
+            "dynamic": null,
+            "text": "On the rising tide it can never fail,"
+          },
+          {
+            "dynamic": null,
+            "text": "While our hopes abide within the veil."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When our eyes behold, through the gathering night;"
+          },
+          {
+            "dynamic": null,
+            "text": "The city of gold, our habour bright,"
+          },
+          {
+            "dynamic": null,
+            "text": "We shall anchor fast by the heavenly shore,"
+          },
+          {
+            "dynamic": null,
+            "text": "With the storms all past for ever more."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "We have an anchor that keeps the soul"
+        },
+        {
+          "dynamic": null,
+          "text": "Stedfast and sure while the billows roll,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fastened to the Rock which cannot move,"
+        },
+        {
+          "dynamic": null,
+          "text": "Grounded firm and deep in the Savior’s love."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 999,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ISE ONIGBAGBO",
+    "meter": null,
+    "title": "E ma sowo titi emi ofide",
+    "scripture": "Luk 19:13",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Un o ha lo ni owo ofo?"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nlo pade Jesu be?"
+          },
+          {
+            "dynamic": null,
+            "text": "Nko iti eise ojo kan fun"
+          },
+          {
+            "dynamic": null,
+            "text": "Nko iti mu enikan wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Iku ko lo nderuba mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Tori Jesu ti gba mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe mo nlo ni owo ofo"
+          },
+          {
+            "dynamic": null,
+            "text": "Iro yi mb'okan mi je."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "A! akoko ti mo sonu"
+          },
+          {
+            "dynamic": null,
+            "text": "Mba le pe won pada bo"
+          },
+          {
+            "dynamic": null,
+            "text": "Mba fi won fun Oluwa mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife Re ni mo fe se"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Enyin mimo, tara sise"
+          },
+          {
+            "dynamic": null,
+            "text": "Sise,'gbati se osan"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki igbe aye yin to pin"
+          },
+          {
+            "dynamic": null,
+            "text": "So eso fun Oluwa."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Un o ha lo ni owo ofo?"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o ha pade Jesu be?"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko si eso kan lowo mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mo le mu pade Re?"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "id": 120,
+  "type": "regular",
+  "english": {
+    "id": 120,
+    "language": "english",
+    "type": "regular",
+    "category": "SECOND COMING",
+    "meter": "8.7.8.8.7.7.7.7",
+    "title": "Thou art coming, 0 my Saviour,",
+    "scripture": "Rev. 22:17",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou art coming, 0 my Saviour,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou art coming, 0 my King,"
+          },
+          {
+            "dynamic": null,
+            "text": "In Thy beauty all-resplendent,"
+          },
+          {
+            "dynamic": null,
+            "text": "In Thy glory all-transcendent,"
+          },
+          {
+            "dynamic": null,
+            "text": "Well may we rejoice and sing;"
+          },
+          {
+            "dynamic": null,
+            "text": "Coming:- in the opening east"
+          },
+          {
+            "dynamic": null,
+            "text": "Herald brightness slowly swells;"
+          },
+          {
+            "dynamic": null,
+            "text": "Coming:-O my glorious Priest,"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear we not Thy golden bells?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou art coming, Thou art coming;"
+          },
+          {
+            "dynamic": null,
+            "text": "We shall meet Thee on Thy way,"
+          },
+          {
+            "dynamic": null,
+            "text": "We shall see Thee, we shall know Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "We shall bless Thee, we shall show Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "All our hearts could never say:"
+          },
+          {
+            "dynamic": null,
+            "text": "What an anthem that will be,"
+          },
+          {
+            "dynamic": null,
+            "text": "Music rapturously sweet,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pouring out our love to Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "At Thine own all-glorious feet."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou art coming; at Thy table"
+          },
+          {
+            "dynamic": null,
+            "text": "We are witnesses for this;"
+          },
+          {
+            "dynamic": null,
+            "text": "While remembering hearts Thou meetest"
+          },
+          {
+            "dynamic": null,
+            "text": "In communion, clearest, sweetest,"
+          },
+          {
+            "dynamic": null,
+            "text": "Earnest of our coming bliss,"
+          },
+          {
+            "dynamic": null,
+            "text": "Showing not Thy death alone,"
+          },
+          {
+            "dynamic": null,
+            "text": "And Thy love exceeding great,"
+          },
+          {
+            "dynamic": null,
+            "text": "But Thy coming, and Thy throne,"
+          },
+          {
+            "dynamic": null,
+            "text": "All for which we long and wait."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh the joy to see Thee reigning"
+          },
+          {
+            "dynamic": null,
+            "text": "Thee my own beloved Lord;"
+          },
+          {
+            "dynamic": null,
+            "text": "Every tongue Thy name confessing"
+          },
+          {
+            "dynamic": null,
+            "text": "Worship, honour, glory, blessing"
+          },
+          {
+            "dynamic": null,
+            "text": "Brought to Thee with one accord,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thee, my Master and my Friend,"
+          },
+          {
+            "dynamic": null,
+            "text": "Vindicated and enthroned,"
+          },
+          {
+            "dynamic": null,
+            "text": "Unto earth’s remotest end"
+          },
+          {
+            "dynamic": null,
+            "text": "Glorified, adored, and own’d."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 120,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "8.7.8.8.7.7.7.7.7.",
+    "title": "Ati emi, ati iyawo wipe, Ma bo",
+    "scripture": "Ifi. 22:17.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "ff",
+            "text": "Iwo mbo wa, Oluwa mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "IWO mbo wa, Qba mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu itansan ewa Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu titayo ogo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ye k’a yo, k’a korin;"
+          },
+          {
+            "dynamic": "pcr",
+            "text": "O mbo ni ila orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon akede npo si,"
+          },
+          {
+            "dynamic": "pcr",
+            "text": "O mbo: Alufa ogo;"
+          },
+          {
+            "dynamic": null,
+            "text": "A ko ha ngbo ago Re?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "IWO mbo wa, IWO mbo wa"
+          },
+          {
+            "dynamic": null,
+            "text": "A o pade Re l’ona"
+          },
+          {
+            "dynamic": "cr",
+            "text": "A o ri O, a o mo O,"
+          },
+          {
+            "dynamic": null,
+            "text": "A o yin O: gbogbo okan"
+          },
+          {
+            "dynamic": null,
+            "text": "L’a o sipaya fun O;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Orin ki leyi o je"
+          },
+          {
+            "dynamic": null,
+            "text": "Orin t’o dun rekoja;"
+          },
+          {
+            "dynamic": null,
+            "text": "A o tu ’fe wa jade"
+          },
+          {
+            "dynamic": null,
+            "text": "Si ese Re. Ologo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "IWO mbo wa, ni tabil’ Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’awa njeri si eyi;"
+          },
+          {
+            "dynamic": "p",
+            "text": "T’a mo p’O npade okan wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni idapo mimo julo"
+          },
+          {
+            "dynamic": null,
+            "text": "Eri ibukun ti mbo"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ko f’iku Re nikan han,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ife titobi Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon bibo Re pelu"
+          },
+          {
+            "dynamic": null,
+            "text": "T’a nfe, t’a si nduro de."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Y’o dun lati ri O njoba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa mi, Olufe;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ki gbogbo ahon jewo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iyin, Ola, ati ogo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki won jumo fi fun O;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "’WO Oga mi, Ore mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o segun k’o si gunwa"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi de opin aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu ogo at’ola."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

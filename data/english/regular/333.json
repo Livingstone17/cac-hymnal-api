@@ -1,0 +1,117 @@
+{
+  "id": 333,
+  "language": "english",
+  "type": "regular",
+  "category": "THE RESURRECTION",
+  "meter": "8.8.8.4.",
+  "title": "The strife is o’er, the battle done",
+  "scripture": "Ps. 98:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "The strife is o’er, the battle done:"
+        },
+        {
+          "dynamic": null,
+          "text": "The victory of life is won:"
+        },
+        {
+          "dynamic": null,
+          "text": "The song of triumph has begun,-"
+        },
+        {
+          "dynamic": null,
+          "text": "Alleluia!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "The pow’rs of death have done their worst,"
+        },
+        {
+          "dynamic": null,
+          "text": "But Christ their legions hath dispersed;"
+        },
+        {
+          "dynamic": null,
+          "text": "Let shouts of holy joy outburst,-"
+        },
+        {
+          "dynamic": null,
+          "text": "Alleluia!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "The three sad days have quickly sped;"
+        },
+        {
+          "dynamic": null,
+          "text": "He rises glorious from the dead;"
+        },
+        {
+          "dynamic": null,
+          "text": "All glory to our risen Head!"
+        },
+        {
+          "dynamic": null,
+          "text": "Alleluia!"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "He brake the age-bound chains of hell;"
+        },
+        {
+          "dynamic": null,
+          "text": "The bars from heavn's high portals fell;"
+        },
+        {
+          "dynamic": null,
+          "text": "Let hymns of praise. His triumph tell:"
+        },
+        {
+          "dynamic": null,
+          "text": "Alleluia!"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Lord, by the stripes which wounded Thee,"
+        },
+        {
+          "dynamic": null,
+          "text": "From death’s dread sting Thy servants free,"
+        },
+        {
+          "dynamic": null,
+          "text": "That we may live, and sing to Thee,"
+        },
+        {
+          "dynamic": null,
+          "text": "Alleluia!"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

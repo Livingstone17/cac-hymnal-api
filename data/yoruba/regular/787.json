@@ -1,0 +1,117 @@
+{
+  "id": 787,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "L.M.",
+  "title": "Sa wo, awa to O wa. nitori iwo li Oluwa Olorun wa!",
+  "scripture": "Jer. 3:22",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Obangiji, gbo ebe mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ’feti, ayo, ’simi mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa ogo oruko Re"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ao fi so mi d'alabukun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "Rere ni O, at’Ologbon,"
+        },
+        {
+          "dynamic": null,
+          "text": "’WO Baba at’Olorun mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Tire l’emi, n’ife mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iranse Re ta f’eje ra."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "L’are okan, mo tewo mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "’WO ni mo nwa, ’WO ni mo nwo"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi ero n’iyangbe ile"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nwa odo-omi tutu."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Bi mba fi O sile, Baba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko le sanfani f okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife ’dariji l’ayo mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oju Oluwa n’iso mi."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Un o gb’owo at’ohun soke,"
+        },
+        {
+          "dynamic": null,
+          "text": "Niwon ti mo ba wa laye;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ise yi yo fun mi l’ayo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o gba gbogb’ojo aye mi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

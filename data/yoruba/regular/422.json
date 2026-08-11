@@ -1,0 +1,96 @@
+{
+  "id": 422,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "L.M.",
+  "title": "Ji, ji, gbe agbara WO, Iwo apa Olorun.",
+  "scripture": "Isa. 51:9",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ji, apa Olorun, ko ji,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbe ’pa Re wo, mi orile"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni sisin Re, je k’aye ri"
+        },
+        {
+          "dynamic": null,
+          "text": "Isegun ise anu Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "T’ite Re wi fun keferi,"
+        },
+        {
+          "dynamic": null,
+          "text": "“Emi Jehofa Olorun”"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun Re yo d’ede won ru,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yio wo pepe won lule."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ki ’gb’ojurere Sion’ de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka m’eya Israel’ wa ’le;"
+        },
+        {
+          "dynamic": null,
+          "text": "N’iyanu ka foju wa ri"
+        },
+        {
+          "dynamic": null,
+          "text": "Keferi, Ju, l’agbo Jesu."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olugbala kede’fe Re"
+        },
+        {
+          "dynamic": null,
+          "text": "L’orile at’ede gbogbo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki gbogb’ ota wole fun O"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won gba Jesu l’Oluwa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

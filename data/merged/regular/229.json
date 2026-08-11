@@ -1,0 +1,193 @@
+{
+  "id": 229,
+  "type": "regular",
+  "english": {
+    "id": 229,
+    "language": "english",
+    "type": "regular",
+    "category": "SALVATION AND ASSURANCE",
+    "meter": "12.12.12.13. & Ref.",
+    "title": "Once my eyes were blind to the beauty of the Lord",
+    "scripture": "1 John 1:9",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Once my eyes were blind to the beauty of the Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "Once my ears were closed to the pleading of His word;"
+          },
+          {
+            "dynamic": null,
+            "text": "Once these hands of mine pressed the thorn-crown on His brow,"
+          },
+          {
+            "dynamic": null,
+            "text": "But all this He has forgiven, and it's all right now."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Once I loved the world with its glitter and its show;"
+          },
+          {
+            "dynamic": null,
+            "text": "I was captive held with the pleasure here below,"
+          },
+          {
+            "dynamic": null,
+            "text": "But one day He came, though I cannot tell you how,"
+          },
+          {
+            "dynamic": null,
+            "text": "With His blood my sins He covered, and it’s all right now."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O it is so precious to be atone with Him,"
+          },
+          {
+            "dynamic": null,
+            "text": "When the shadows fall and my eye with tears are dim,"
+          },
+          {
+            "dynamic": null,
+            "text": "Just to feel His hand rest in love upon my brow"
+          },
+          {
+            "dynamic": null,
+            "text": "And to hear Him gently whisper, “It is all right now”."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Yes, it’s all right now, Yes, it’s all right now,"
+        },
+        {
+          "dynamic": null,
+          "text": "He has heard my pray’r and it’s all right now;"
+        },
+        {
+          "dynamic": null,
+          "text": "Yes, it's all right now, yes, it’s all right now,"
+        },
+        {
+          "dynamic": null,
+          "text": "All my sins are covered and it’s all right now."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 229,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "12.12.12.13. & Ref.",
+    "title": "Nigbati awa je elese. Kristi ku fun wa.",
+    "scripture": "Rom. 5:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lekan, oju mi ti fo s’ogo Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ekan, eti mi ti di s’ohun oro Re"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ekan, mo te ade egun mo li ori,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon O ti dariji mi, ko tun si nkan mo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lekan ri, mo fe aye ati ogo re"
+          },
+          {
+            "dynamic": null,
+            "text": "Adun aye yi ti de mi ni igbekun"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon On de n’jo kan l’ona ti nko le SO"
+          },
+          {
+            "dynamic": null,
+            "text": "O fi eje Re bo ese mi, ko si nkan mo"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ohun rere ni lati wa l’odo Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbati ’danwo de, ti oju mi si sokun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nsa ri owo ife Re li ori mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nsi gbo ohun jeje Re wipe: ko si nkan."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ko si nkan mo, beni, ko si nkan mo"
+        },
+        {
+          "dynamic": null,
+          "text": "O ti gbo adura mi, ko si nkan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko si nkan mo, beni ko si nkan mo"
+        },
+        {
+          "dynamic": null,
+          "text": "O ti bo gbogb’ ese mi, ko tun si nkan."
+        }
+      ]
+    }
+  }
+}

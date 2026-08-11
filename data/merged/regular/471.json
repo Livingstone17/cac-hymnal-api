@@ -1,0 +1,202 @@
+{
+  "id": 471,
+  "type": "regular",
+  "english": {
+    "id": 471,
+    "language": "english",
+    "type": "regular",
+    "category": "THE WORD OF GOD",
+    "meter": "8.8.8.D.",
+    "title": "I love the Holy Bible, Lord",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I love the Holy Bible, Lord."
+          },
+          {
+            "dynamic": null,
+            "text": "It gives joy, and light to the path"
+          },
+          {
+            "dynamic": null,
+            "text": "Of sore distressed and gloomy hearts;"
+          },
+          {
+            "dynamic": null,
+            "text": "It makes my crooked pathway straight,"
+          },
+          {
+            "dynamic": null,
+            "text": "From straying Thy fear has kept me,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy promises give my heart rest."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thy fear roused me from deep slumber,"
+          },
+          {
+            "dynamic": null,
+            "text": "And portray’d where my danger lurk’d;"
+          },
+          {
+            "dynamic": null,
+            "text": "After humbling my stiff-neck'd heart,"
+          },
+          {
+            "dynamic": null,
+            "text": "It is Thy word, Thy word alone"
+          },
+          {
+            "dynamic": null,
+            "text": "That cleans’d and sanctified my soul,"
+          },
+          {
+            "dynamic": null,
+            "text": "And brought down thy free grace to me."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Who can understand his errors?"
+          },
+          {
+            "dynamic": null,
+            "text": "My secret faults may Thou forgive;"
+          },
+          {
+            "dynamic": null,
+            "text": "Keep me back from presumptuous sin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Accept the humble praise I bring"
+          },
+          {
+            "dynamic": null,
+            "text": "For all these blessings and Thy grace;"
+          },
+          {
+            "dynamic": null,
+            "text": "Give me a grateful heart, O Lord."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 471,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "8.8.8.D.",
+    "title": "Iwe mimo ti o le mu O di Ologbon si igbala.",
+    "scripture": "II Tim. 3:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo feran iwe oro Re."
+          },
+          {
+            "dynamic": null,
+            "text": "O f’imole at’ayo fun"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan okun on ’binuje!"
+          },
+          {
+            "dynamic": null,
+            "text": "Oro Re t’ona mi wiwo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Eru Re ko jeki nsirin."
+          },
+          {
+            "dynamic": null,
+            "text": "’Leri Re m’okan mi simi"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Eru Re ji mi n’ntfgbe mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "O so bit’ewu mi gbe wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbpn Oluwa, oro Re"
+          },
+          {
+            "dynamic": "di",
+            "text": "L’o so okan mi di mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’o te ori ese mi ba"
+          },
+          {
+            "dynamic": null,
+            "text": "L’o si m’ere nla wa l’ofe."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Tani mo ebi okan re?"
+          },
+          {
+            "dynamic": null,
+            "text": "Dari sise koko ji mi,"
+          },
+          {
+            "dynamic": "di",
+            "text": "Gba mi low’ese agidi,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’O si gba iyin ’rele mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun aika ’we ore-ofe"
+          },
+          {
+            "dynamic": null,
+            "text": "At’eri ise Re lasan."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

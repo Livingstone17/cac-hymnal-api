@@ -1,0 +1,117 @@
+{
+  "id": 572,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "L.M.",
+  "title": "Nibe lemi O pade re, emi o si ba O SORO lati oke ite anu wa.",
+  "scripture": "Eks. 25:22",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ninu gbogbo iji ti nja,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu gbogbo igbi ponju,"
+        },
+        {
+          "dynamic": null,
+          "text": "Abo kan mbe, ti o daju"
+        },
+        {
+          "dynamic": "p",
+          "text": "O wa l’abe ite anu."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ibi kan wa ti Jesu nda"
+        },
+        {
+          "dynamic": null,
+          "text": "Ororo ayo s’ori wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "O dun ju ibi gbogbo lo,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ite-anu t’a f’eje won."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ibi kan wa fun idapo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibi ore npade ore;"
+        },
+        {
+          "dynamic": null,
+          "text": "L’airi ’ra nipa igbagbo,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Nwon y’ ite-anu kanna ka."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A! nibo ni a ba sa si"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigba ’danwo at’ iponju?"
+        },
+        {
+          "dynamic": null,
+          "text": "A ba se le bori esu"
+        },
+        {
+          "dynamic": "p",
+          "text": "Bo sepe ko si ’te anu."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A! bi idi l’a fo sibe"
+        },
+        {
+          "dynamic": null,
+          "text": "B’enipe aye ko si mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Orun wa pade okan wa,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ogo si bo ite-anu."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

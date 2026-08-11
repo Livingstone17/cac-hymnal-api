@@ -1,0 +1,96 @@
+{
+  "id": 753,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "C.M.",
+  "title": "Tani yoo ha ya wa kuro n 'nu ife Kristi?",
+  "scripture": "Rom. 8:35",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jeki Eni ti o ni wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Joba li okan wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’O si gba orin opo wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati gbogbo ’fe wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Awa je Tire nitoto,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni ra wa pada;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Toku-taye onigbagbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti Kristi nikan ni."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Jesu, jowo gb’awon Tire,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu ’fe okan wa se."
+        },
+        {
+          "dynamic": null,
+          "text": "Jeki a wa fun ogo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ku s’enu ’se Re"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Tokan-tara wa l’a fun O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogb’ ohun ti a ni"
+        },
+        {
+          "dynamic": "f",
+          "text": "L’a fi fun O, tayo-tayo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi ayeraye."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

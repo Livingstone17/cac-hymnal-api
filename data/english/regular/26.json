@@ -1,0 +1,99 @@
+{
+  "id": 26,
+  "language": "english",
+  "type": "regular",
+  "category": "EVENING HYMNS",
+  "meter": null,
+  "title": "Lead, kindly Light, amid the encircling gloom",
+  "scripture": "Ps.78:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Lead, kindly Light, amid the encircling gloom,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lead Thou me on;"
+        },
+        {
+          "dynamic": null,
+          "text": "The night is dark, and I am far from home;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lead Thou me on."
+        },
+        {
+          "dynamic": null,
+          "text": "Keep Thou my feet; I do not ask to see"
+        },
+        {
+          "dynamic": null,
+          "text": "The distance scene-one step enough for me."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I was not ever thus, nor pray’d that Thou"
+        },
+        {
+          "dynamic": null,
+          "text": "Shouldst lead me on;"
+        },
+        {
+          "dynamic": null,
+          "text": "I lov’d to choose and see my path, but now"
+        },
+        {
+          "dynamic": null,
+          "text": "Lead Thou me on;"
+        },
+        {
+          "dynamic": null,
+          "text": "I loved me garish day, and, spite of fears,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pride ruled my will; remember not past years."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "So long Thy pow’r hath bless’d me, sure it still"
+        },
+        {
+          "dynamic": null,
+          "text": "Will lead me on"
+        },
+        {
+          "dynamic": null,
+          "text": "O’er moor and fen, o’er crag and torrent, till"
+        },
+        {
+          "dynamic": null,
+          "text": "The night is gone,"
+        },
+        {
+          "dynamic": null,
+          "text": "And with the morn those angel faces smile"
+        },
+        {
+          "dynamic": null,
+          "text": "Which I have lov’d long since, and lost awhile."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

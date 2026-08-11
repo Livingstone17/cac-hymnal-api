@@ -1,0 +1,364 @@
+{
+  "id": 826,
+  "type": "regular",
+  "english": {
+    "id": 826,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": "8.8.8.6.",
+    "title": "O Holy Saviour, Friend unseen",
+    "scripture": "Ps. 7:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Holy Saviour, Friend unseen,"
+          },
+          {
+            "dynamic": null,
+            "text": "The faint, the weak on Thee may learn;"
+          },
+          {
+            "dynamic": null,
+            "text": "Help me, throughout life’s varying scene,"
+          },
+          {
+            "dynamic": null,
+            "text": "By faith to cling to Thee."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Blest with communion so divine,"
+          },
+          {
+            "dynamic": null,
+            "text": "Take what Thou wilt, shall I repine,"
+          },
+          {
+            "dynamic": null,
+            "text": "When, as the branches to, the vine,"
+          },
+          {
+            "dynamic": null,
+            "text": "My soul may cling to Thee?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Far from her home, fatigued, opprest,"
+          },
+          {
+            "dynamic": null,
+            "text": "Here she has found a place of rest;"
+          },
+          {
+            "dynamic": null,
+            "text": "An exile still, yet not unblest,"
+          },
+          {
+            "dynamic": null,
+            "text": "While she can cling to Thee."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "What though the world deceitful prove,"
+          },
+          {
+            "dynamic": null,
+            "text": "And earthly friends and joys remove,"
+          },
+          {
+            "dynamic": null,
+            "text": "With patient uncomplaining love,"
+          },
+          {
+            "dynamic": null,
+            "text": "Still would I cling to Thee."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oft when I seem to tread alone"
+          },
+          {
+            "dynamic": null,
+            "text": "Some barren waste with thorns o'er grown,"
+          },
+          {
+            "dynamic": null,
+            "text": "A Voice of love in gentlest tone"
+          },
+          {
+            "dynamic": null,
+            "text": "Whispers 'Still cling to Me.'"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Though faith and hope awhile be tried,"
+          },
+          {
+            "dynamic": null,
+            "text": "I ask not, need not, aught besides,"
+          },
+          {
+            "dynamic": null,
+            "text": "How safe, how calm, how satisfied"
+          },
+          {
+            "dynamic": null,
+            "text": "The souls that cling to Thee!'"
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "They fear not life's rough storms to brave,"
+          },
+          {
+            "dynamic": null,
+            "text": "Since Thou art near and strong to save,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nor shudder e'en at death’s dark wave,"
+          },
+          {
+            "dynamic": null,
+            "text": "Because they cling to Thee."
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Blest is my lot, whate'er befall"
+          },
+          {
+            "dynamic": null,
+            "text": "What can disturb me, who appal,"
+          },
+          {
+            "dynamic": null,
+            "text": "While, as my strength, my rock, my all,"
+          },
+          {
+            "dynamic": null,
+            "text": "Saviour, I cling to Thee?"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 826,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "8.8.8.6.",
+    "title": "Abo mi mbe l’odo Olorun ti O nse igbala olotito li aya.",
+    "scripture": "OD. 7:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Jesu mimo, Ore airi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluranlowo alaini,"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu ayida aye ko mi"
+          },
+          {
+            "dynamic": null,
+            "text": "K’emi le ro mo O."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ki nsa n’idapo mimo yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba ohun t’O fe uno kun bi?"
+          },
+          {
+            "dynamic": null,
+            "text": "B’okan mi b’eka ajara"
+          },
+          {
+            "dynamic": null,
+            "text": "Ba sa le ro mo O."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Okan mi t’are mu pupo"
+          },
+          {
+            "dynamic": null,
+            "text": "R’ibi isimi l’odo Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ibukun ti de s’okan mi"
+          },
+          {
+            "dynamic": null,
+            "text": "N’tori t’o ro mo O."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "B’aye d’ofo mo mi l’oju,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ba gba ore at’ara lo,"
+          },
+          {
+            "dynamic": "di",
+            "text": "Ni suru ati laibo ’hun"
+          },
+          {
+            "dynamic": null,
+            "text": "L’emi o ro mo O."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "’Gba t’o k’emi nikan soso,"
+          },
+          {
+            "dynamic": null,
+            "text": "Larin idamu aye yi,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Mo gb’ohun ife jeje na"
+          },
+          {
+            "dynamic": null,
+            "text": "Wipe, “Sa ro mo Mi”."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "B’are ba fe mu igbagbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ireti ba si fe saki,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ko si ewu fun okan na"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti o ba ro mo O."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Won ko beru ’rumi aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Nitori ’Wo wa nitosi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Won ko si gbon b’iku ba de"
+          },
+          {
+            "dynamic": null,
+            "text": "’Tori won ro mo O."
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ire sa ni l’ohun gbogbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko s’eni le daya fo mi"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gba mo fi O s’Olugbala,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti mo si ro mo O."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

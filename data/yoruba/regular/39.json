@@ -1,0 +1,147 @@
+{
+  "id": 39,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "S.M & Refrain",
+  "title": "Eniti enyin fe lairi.",
+  "scripture": "1 Peter 1:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Eyin te fe Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "E fi ayo yin han,"
+        },
+        {
+          "dynamic": null,
+          "text": "E jumo ko orin didun,"
+        },
+        {
+          "dynamic": null,
+          "text": "E jumo ko orin didun"
+        },
+        {
+          "dynamic": null,
+          "text": "K’e si y’ite na ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’e si y’ite na ka"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Je k’awon ni ma korin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ko m’Olorun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon awon omo Oba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon awon omo Oba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o royin ayo won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o royin ayo won."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oke Sion’l’o nmu"
+        },
+        {
+          "dynamic": null,
+          "text": "Egberun adun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki a to de gbangba orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki a to de gbangb’orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu ‘ta wura re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu ‘ta wura re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Nje ka ma korin lo,"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "K’omije gbogbo gbe"
+        },
+        {
+          "dynamic": "F",
+          "text": "A nyan n’ile Immanuel’"
+        },
+        {
+          "dynamic": null,
+          "text": "A nyan n’ile Immanuel’,"
+        },
+        {
+          "dynamic": "Ff",
+          "text": "S’aye didan loke,"
+        },
+        {
+          "dynamic": null,
+          "text": "S’aye didan loke"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "Ff",
+        "text": "A nyan lo si Sion’"
+      },
+      {
+        "dynamic": null,
+        "text": "Sion’ to l’ewa jule"
+      },
+      {
+        "dynamic": null,
+        "text": "A nyan goke lo si Sion’,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ilu Olorun t’o l’ewa"
+      }
+    ]
+  }
+}

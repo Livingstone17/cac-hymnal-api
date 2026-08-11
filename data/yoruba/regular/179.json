@@ -1,0 +1,128 @@
+{
+  "id": 179,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ODUN TITUN",
+  "meter": "8.7.8.7.4.7.",
+  "title": "Olorun si wipe,..... Ki nwon ma wafun ami, akoko ojo ati fun Odun.",
+  "scripture": "Gen. 1:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Oluwa alafia wa"
+        },
+        {
+          "dynamic": null,
+          "text": "L’O pase t’odun yipo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa omo Re wa dupe"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ odun tuntun t’ a bere"
+        },
+        {
+          "dynamic": null,
+          "text": "Yin Oluwa!"
+        },
+        {
+          "dynamic": null,
+          "text": "Oba nla t’O da wa si."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A dupe fun ipamo wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni odun ti o koja;"
+        },
+        {
+          "dynamic": null,
+          "text": "A mbebe iranlowo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun gbogbo wa l’odun yi."
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’ Ijo wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma dagba ninu Kristi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "K’agba k’o mura lati sin"
+        },
+        {
+          "dynamic": null,
+          "text": "L’okan kan ni odun yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’awon omode k’o mura"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati s’aferi Jesu."
+        },
+        {
+          "dynamic": null,
+          "text": "K’alafia"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o se ade odun yi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "K’Emi Mimo lat’oke wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Be le wa ni odun yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki Alufa at’Oluko,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu gbogbo Ijo wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Mura giri"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati josin f’Oluwa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

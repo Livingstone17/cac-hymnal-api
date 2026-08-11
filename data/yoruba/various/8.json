@@ -1,0 +1,114 @@
+{
+  "id": 8,
+  "language": "yoruba",
+  "type": "various",
+  "category": "ORIN ÌYÌN",
+  "meter": null,
+  "title": "Ẹ bá wá yin Olúwa, Alelúyà!",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ẹni t'Ó f'ọ̀run sílẹ̀ t'Ó wá s'áyé,"
+        },
+        {
+          "dynamic": null,
+          "text": "Láti kú fún ẹ̀ṣẹ̀ aráyé gbogbo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ẹ kọrin Alelúyà s'Ọba mímọ́"
+        },
+        {
+          "dynamic": null,
+          "text": "Ẹni bá mọ̀'re Jésù k'ó bá wá gbégbè."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ẹni t'Ó npà wá mọ́ o, lójojúmọ́,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ẹni t'Ó nyọ wá nínú ewu gbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ẹni t'Ó npà Ísírẹ́lì mọ́ k'ítòògbé;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ẹni bá mọ̀'re Jésù k'ó bá wá gbégbè."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ẹni t'Ó npèsè fún àìní wá l'áyé,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ẹni t'Ó nṣoore fún wá l'ọjọ́ gbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oore t'Ó nṣe fún wá kò l'óǹkà rárá;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ẹni bá mọ̀'re Jésù k'ó bá wá gbégbè."
+        },
+        {
+          "dynamic": null,
+          "text": "Àmín."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Ẹ bá wá yin Olúwa, Alelúyà!"
+      },
+      {
+        "dynamic": null,
+        "text": "Ẹni bá mọ̀'re Jésù k'ó bá wá gbégbè,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ẹ bá wá yin Olúwa, Alelúyà!"
+      },
+      {
+        "dynamic": null,
+        "text": "Ẹni bá mọ̀'re Jésù k'ó bá wá gbégbè"
+      },
+      {
+        "dynamic": null,
+        "text": "Ẹni bá mọ̀'re Rẹ̀ k'ó bá wá gbégbè"
+      },
+      {
+        "dynamic": null,
+        "text": "Ẹni bá mọ̀'re Rẹ̀ k'ó bá wá gbégbè"
+      },
+      {
+        "dynamic": null,
+        "text": "Ẹ bá wá yin Olúwa, Alelúyà!"
+      },
+      {
+        "dynamic": null,
+        "text": "Ẹni bá mọ̀'re Jésù k'ó bá wá gbégbè."
+      }
+    ]
+  }
+}

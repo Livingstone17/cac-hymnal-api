@@ -1,0 +1,115 @@
+{
+  "id": 67,
+  "language": "english",
+  "type": "regular",
+  "category": "PRAISE AND ADORATION",
+  "meter": null,
+  "title": "I will praise the Lord for His love to me",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I will praise the Lord for His love to me"
+        },
+        {
+          "dynamic": null,
+          "text": "I am washed in the blood of my Redeemer,"
+        },
+        {
+          "dynamic": null,
+          "text": "In the fount that flows at the Cross so free"
+        },
+        {
+          "dynamic": null,
+          "text": "I am washed in the blood of my Redeemer"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I am saved by grace and to Him bro't near"
+        },
+        {
+          "dynamic": null,
+          "text": "I am washed in the blood of my Redeemer"
+        },
+        {
+          "dynamic": null,
+          "text": "I would sing so loud that the world might hear"
+        },
+        {
+          "dynamic": null,
+          "text": "I am washed in the blood of my Redeemer."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "What a constant peace in my heart I feel"
+        },
+        {
+          "dynamic": null,
+          "text": "I am washed in the blood of my Redeemer"
+        },
+        {
+          "dynamic": null,
+          "text": "There's a holy joy I can ne’er reveal"
+        },
+        {
+          "dynamic": null,
+          "text": "I am washed in the blood of my Redeemer"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I will lift my voice while on earth I stay,"
+        },
+        {
+          "dynamic": null,
+          "text": "I am washed in the blood of my Redeemer"
+        },
+        {
+          "dynamic": null,
+          "text": "Then my soul shall sing in the realms of day"
+        },
+        {
+          "dynamic": null,
+          "text": "I am washed in the blood of my Redeemer"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Glory, glory, glory to the Lamb"
+      },
+      {
+        "dynamic": null,
+        "text": "I am sav'd from sin and He makes me what I am"
+      },
+      {
+        "dynamic": null,
+        "text": "Oh, glory, glory, glory to the Lamb"
+      },
+      {
+        "dynamic": null,
+        "text": "I am washed in the blood of my Redeemer."
+      }
+    ]
+  }
+}

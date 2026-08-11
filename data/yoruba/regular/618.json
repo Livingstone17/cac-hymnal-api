@@ -1,0 +1,117 @@
+{
+  "id": 618,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "WAHALA ATI ITUNU",
+  "meter": "L.M.",
+  "title": "Emi fi ohun mi kigbe si Olorun ............ o si fi eti si mi.",
+  "scripture": "OD. 77:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olorun mi, ‘Wo l’em’ o pe;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ara nni mi, gbo igbe mi:"
+        },
+        {
+          "dynamic": "cr",
+          "text": "‘Gba ‘san omi ba bori mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "ma je k’okan mi fasehin."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Iwo Ore alailera,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tani mba saroye mi fun?"
+        },
+        {
+          "dynamic": null,
+          "text": "Bikose ‘Wo nikansoso,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O npe otosi w’odo Re?"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Tal’ o sokun to lasan ri?"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Wo ko igbe enikan ra?"
+        },
+        {
+          "dynamic": null,
+          "text": "Se Iwo ni O ti so pe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Enikan k’yo wa O lasan?"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Eyi ‘ba je ‘binuje mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe, O ko ndahun adura;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon ‘Wo ti ngbo adura,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo l’O nse iranwo mi."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo mo pe alaini l’emi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun ko ni gbagbe mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni ti Jesu mbebe fun,"
+        },
+        {
+          "dynamic": null,
+          "text": "O bo lowo gbogbo ‘yonu."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

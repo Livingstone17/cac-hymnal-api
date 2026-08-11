@@ -1,0 +1,250 @@
+{
+  "id": 100,
+  "type": "regular",
+  "english": {
+    "id": 100,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE AND ADORATION",
+    "meter": "7.7.7.7.",
+    "title": "King of glory, King of peace",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "King of glory, King of peace,"
+          },
+          {
+            "dynamic": null,
+            "text": "I will love thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "And, that love may never cease,"
+          },
+          {
+            "dynamic": null,
+            "text": "I will move thee."
+          },
+          {
+            "dynamic": null,
+            "text": "Thou hast granted my request,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou hast heard me;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou didst note my working breast,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou hast spared me."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Wherefore with my utmost art,"
+          },
+          {
+            "dynamic": null,
+            "text": "I will sing thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "And the cream of all my heart"
+          },
+          {
+            "dynamic": null,
+            "text": "I will bring thee."
+          },
+          {
+            "dynamic": null,
+            "text": "Though my sins against me cried,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou didst clear me,"
+          },
+          {
+            "dynamic": null,
+            "text": "And alone, when they replied,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou didst hear me."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Seven whole days, not one in seven,"
+          },
+          {
+            "dynamic": null,
+            "text": "I will praise thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "In my heart, though not in heav'n,"
+          },
+          {
+            "dynamic": null,
+            "text": "I can raise thee."
+          },
+          {
+            "dynamic": null,
+            "text": "Small it is, in this poor sort"
+          },
+          {
+            "dynamic": null,
+            "text": "To enrol thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "E'en eternity's too short"
+          },
+          {
+            "dynamic": null,
+            "text": "To extol thee."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 100,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "7.4.7.4.5.7.4.",
+    "title": "Ki iru awon ti of fe igbala re ki o ma wi nigbagbogbo pe: \"Ki a gbe Olorun ga. ”",
+    "scripture": "OD. 70:4.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Oba ogo, alafia,"
+          },
+          {
+            "dynamic": null,
+            "text": "U no feran Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife na ki y’o dekun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o sunmo 0;"
+          },
+          {
+            "dynamic": null,
+            "text": "N’tori O ti gbebe mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ti gb’ohun mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "O ka iwe aya mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "O da mi n'de."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fun idasile yi ni"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o korin Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogb’ay o okan mi ni"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o mu fun O;"
+          },
+          {
+            "dynamic": "mp",
+            "text": "’Gbat’ese min ke kikan,"
+          },
+          {
+            "dynamic": null,
+            "text": "O da mi lare:"
+          },
+          {
+            "dynamic": "mf",
+            "text": "’Gba mo pe O nikoko,"
+          },
+          {
+            "dynamic": null,
+            "text": "O gbebe mi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Gbgogb’ojo aye mi ni"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o fi yin O;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo le gbe O ga ninu"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan mi yi:"
+          },
+          {
+            "dynamic": null,
+            "text": "Aye wa n’nu okan mi"
+          },
+          {
+            "dynamic": null,
+            "text": "T'IWO y’o ma gbe!"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayeraye kuru ju"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati yin Q."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

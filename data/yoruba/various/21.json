@@ -1,0 +1,119 @@
+{
+  "id": 21,
+  "language": "yoruba",
+  "type": "various",
+  "category": "ORIN ÌYÌN",
+  "meter": null,
+  "title": "Ṣá di orúkọ Jésù mú",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ṣá di orúkọ Jésù mú"
+        },
+        {
+          "dynamic": null,
+          "text": "N'ìgbà ìbànújẹ́ rẹ"
+        },
+        {
+          "dynamic": null,
+          "text": "Y'Ó sì fi ìtùnú fún ọ"
+        },
+        {
+          "dynamic": null,
+          "text": "Rọ̀ mọ́ ni ibi gbogbo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Máa fi orúkọ Jésù ṣe"
+        },
+        {
+          "dynamic": null,
+          "text": "Asà nígbà ìdánwò"
+        },
+        {
+          "dynamic": null,
+          "text": "B'ìdàmú kan bá dé bá ọ"
+        },
+        {
+          "dynamic": null,
+          "text": "F'orúkọ náà gbàdúrà."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ìyebíye l'ọ́kọ Jésù"
+        },
+        {
+          "dynamic": null,
+          "text": "Ó nmú kí ọkàn wa yọ̀,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbàt' apá 'fẹ́ Rẹ bá gbà wá."
+        },
+        {
+          "dynamic": null,
+          "text": "A ó kọrin ìyìn Rẹ."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "A ó júbà orúkọ Jésù"
+        },
+        {
+          "dynamic": null,
+          "text": "A ó wólẹ̀ li ẹsẹ̀ Rẹ"
+        },
+        {
+          "dynamic": null,
+          "text": "A ó dé Ọba wa l'ádé"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbàt' àjò wá bá parí."
+        },
+        {
+          "dynamic": null,
+          "text": "Àmín."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Orúkọ... Ìyebíye"
+      },
+      {
+        "dynamic": null,
+        "text": "Ìrètí wá l'áyé yìí"
+      },
+      {
+        "dynamic": null,
+        "text": "Orúkọ ... ìyebíye"
+      },
+      {
+        "dynamic": null,
+        "text": "Ayọ̀ fún àwọn t'ọ̀run."
+      }
+    ]
+  }
+}

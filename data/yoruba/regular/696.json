@@ -1,0 +1,96 @@
+{
+  "id": 696,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IYASIMIMO",
+  "meter": "7.7.7.7.",
+  "title": "Emi ko ri ese lowo okunrin yi.",
+  "scripture": "Lk. 23:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu alail’ abawon,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ti feje Re ra mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Nko nani ohunkohun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lehin agbelebu Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Tire nikan ni mo je"
+        },
+        {
+          "dynamic": null,
+          "text": "O fun mi l’ekun ayo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati isisyi lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Iyin Re ni un o ma wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Je ki ngbe itiju Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nje wo oruko Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nwa lati tele O"
+        },
+        {
+          "dynamic": "p",
+          "text": "Bi mo tile nri egan."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "’Gbat’ O bayo n’nu ogo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mo de ile l’oke,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ahon mi yo kigbe pe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tire nikan ni mo je."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

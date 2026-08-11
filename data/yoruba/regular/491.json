@@ -1,0 +1,117 @@
+{
+  "id": 491,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "L.M.",
+  "title": "Emi li onje iye na.",
+  "scripture": "Jn. 6:48",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jesu, ayo okan gbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Orisun ’ye, imole wa,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Nin’ opo bukun aye yi,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Laini ‘telorun, at’O wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Otito Re duro laelae"
+        },
+        {
+          "dynamic": "p",
+          "text": "Won gb’awon to kepe O la;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Awon ti o wa O ri O,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Bi gbogbo nin’ohun gbogbo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A to O wo Onje Iye,"
+        },
+        {
+          "dynamic": null,
+          "text": "A fe jel’ara Re titi;"
+        },
+        {
+          "dynamic": null,
+          "text": "A mu ninu Re, Orisun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati pa ongbe okan wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ongbe Re sa ngbe okan wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibikibi t’owu k’awa;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "’Gbat’a ba ri O awa yo,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ayo nigbat’ a gba O gbo."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Jesu wa ba wa gbe titi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Se akoko wa ni rere;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Le okunkun ese kuro,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Tan ’mole Re mimo s’aye."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

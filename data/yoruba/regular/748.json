@@ -1,0 +1,96 @@
+{
+  "id": 748,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "L.M.",
+  "title": "Nje nisisiyi, Oluwa, kini moduro de? Ireti mi mbe li Odo Re",
+  "scripture": "OD. 39:7",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Kili ohun ti mo nlepa?"
+        },
+        {
+          "dynamic": null,
+          "text": "Kini ’reti at’ife mi?"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ntele odagutan na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nma lepa aworan Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Gbogbo ’reti mi mbe n’nu Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe ki ntun je eni t’O fe;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ki nri igbala Re laye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nsi je adun Re l’oke."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "Mo npongbe f’Oluwa iye"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Ti o ku l’oke Kalfari;"
+        },
+        {
+          "dynamic": null,
+          "text": "F’orisun omi, on eje"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nti ’ha Imanuel jade."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Mo npongbe f’omi ife Re:"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi ayo ti a ko mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki emi si tun mu l’oke"
+        },
+        {
+          "dynamic": "p",
+          "text": "B’o ti nsun l’at’ ori ite."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

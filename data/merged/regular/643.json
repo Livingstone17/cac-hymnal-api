@@ -1,0 +1,238 @@
+{
+  "id": 643,
+  "type": "regular",
+  "english": {
+    "id": 643,
+    "language": "english",
+    "type": "regular",
+    "category": "LOVE",
+    "meter": "C.M.",
+    "title": "Happy the heart where graces reign",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Happy the heart where graces reign,"
+          },
+          {
+            "dynamic": null,
+            "text": "Where love inspires the breast;"
+          },
+          {
+            "dynamic": null,
+            "text": "Love is the brightest of the train,"
+          },
+          {
+            "dynamic": null,
+            "text": "And strengthens all the rest."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Knowledge, alas! 'tis all in vain,"
+          },
+          {
+            "dynamic": null,
+            "text": "And all in vain our fear;"
+          },
+          {
+            "dynamic": null,
+            "text": "Our stubborn sins will fight and reign,"
+          },
+          {
+            "dynamic": null,
+            "text": "If love be absent there."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "'Tis love that makes our cheerful feet"
+          },
+          {
+            "dynamic": null,
+            "text": "In swift obedience move;"
+          },
+          {
+            "dynamic": null,
+            "text": "The devils know and tremble too,"
+          },
+          {
+            "dynamic": null,
+            "text": "But Satan cannot love."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "This is the grace that lives and sings"
+          },
+          {
+            "dynamic": null,
+            "text": "When faith and hope shall cease;"
+          },
+          {
+            "dynamic": null,
+            "text": "'Tis this shall strike our joyful strings"
+          },
+          {
+            "dynamic": null,
+            "text": "In the sweet, realms of bliss."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Before we quite forsake our clay,"
+          },
+          {
+            "dynamic": null,
+            "text": "Or leave this dark abode,"
+          },
+          {
+            "dynamic": null,
+            "text": "The wings of love bear us away"
+          },
+          {
+            "dynamic": null,
+            "text": "To see our gracious God."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 643,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IFE",
+    "meter": "C.M.",
+    "title": "Sugbon eyiti o tobi ju ninu won ni ife.",
+    "scripture": "I. Kor. 13:13",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Alafia ni f’okan na"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibit’ ife gbe wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife ni o tobi julo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu gbogbo ebun."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Asan ni gbogbo imo je,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Asan ni ’beru wa:"
+          },
+          {
+            "dynamic": null,
+            "text": "Ese y’o bori okan wa"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ife ko si nibe."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ife l’ondari ese wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Si ona igboran;"
+          },
+          {
+            "dynamic": null,
+            "text": "Esu mo yi o nwa riri;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Tori ko le n’ife."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ife nikan ni y’o r’opin"
+          },
+          {
+            "dynamic": null,
+            "text": "Igbagbo on ’reti;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa re l’a o ma korin"
+          },
+          {
+            "dynamic": null,
+            "text": "Loke orun lohun."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "K’a to pa ago ara ti"
+          },
+          {
+            "dynamic": null,
+            "text": "Ile okunkun yi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Iye ife y’o gbe wa fo"
+          },
+          {
+            "dynamic": null,
+            "text": "LO ri Olorun wa."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

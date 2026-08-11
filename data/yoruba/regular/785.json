@@ -1,0 +1,138 @@
+{
+  "id": 785,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "C.M.",
+  "title": "Ki emi ki o le ma wo ewa Oluwa ki emi ki o sifi inu didun wo tempili Re.",
+  "scripture": "OD. 27:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ohun kan ni un o ma lepa"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu gbogb’emi mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa, se fun ’ranse Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun t'Emi Re fe"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "Fun mi n’ipo ni ile Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Larin awon mimo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nle ma wo oju Re lae,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nwole lese Re"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "E wa oju Mi! B’o ti wi,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’aise ijafara"
+        },
+        {
+          "dynamic": null,
+          "text": "L’okan mi f’ayo dahun pe:"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Un o ma wa oju Re!"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "Ma ko mi b’ibanuje de,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’adun aye fo lo;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ obi on ara ko mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun, ranti mi."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Nigbakugba ni mo ndaku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nko si ni ’reti;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon 'ponju mu mi ranti"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore Re atijo."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "F’igboya duro d’Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi mi, ye beru;"
+        },
+        {
+          "dynamic": null,
+          "text": "Onidajo ododo mbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Irapada re de."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

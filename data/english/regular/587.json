@@ -1,0 +1,111 @@
+{
+  "id": 587,
+  "language": "english",
+  "type": "regular",
+  "category": "PRAYER & SUPPLICATION",
+  "meter": "8.7.8.7. & Ref.",
+  "title": "Pass me not, O gentle Savior",
+  "scripture": "Joel 2:32",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Pass me not, O gentle Savior;"
+        },
+        {
+          "dynamic": null,
+          "text": "Hear my humble cry."
+        },
+        {
+          "dynamic": null,
+          "text": "While on others Thou art calling,"
+        },
+        {
+          "dynamic": null,
+          "text": "Do not pass me by."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Let me at Thy throne of mercy"
+        },
+        {
+          "dynamic": null,
+          "text": "Find a sweet relief;"
+        },
+        {
+          "dynamic": null,
+          "text": "Kneeling there in deep contrition,"
+        },
+        {
+          "dynamic": null,
+          "text": "Help my unbelief."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Trusting only in Thy merit,"
+        },
+        {
+          "dynamic": null,
+          "text": "Would I seek Thy face?"
+        },
+        {
+          "dynamic": null,
+          "text": "Heal my wounded, broken spirit."
+        },
+        {
+          "dynamic": null,
+          "text": "Save me by Thy grace."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Thou, the spring of all my comfort,"
+        },
+        {
+          "dynamic": null,
+          "text": "More than life to me,"
+        },
+        {
+          "dynamic": null,
+          "text": "Whom have I on earth beside Thee?"
+        },
+        {
+          "dynamic": null,
+          "text": "Whom in heaven but Thee?"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Saviour, Savior, hear my humble cry."
+      },
+      {
+        "dynamic": null,
+        "text": "While on others Thou art calling,"
+      },
+      {
+        "dynamic": null,
+        "text": "Do not pass me by."
+      }
+    ]
+  }
+}

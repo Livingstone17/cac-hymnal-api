@@ -1,0 +1,249 @@
+{
+  "id": 272,
+  "type": "regular",
+  "english": {
+    "id": 272,
+    "language": "english",
+    "type": "regular",
+    "category": "JOY AND PRAISE",
+    "meter": "8.8.8.8. & Ref.",
+    "title": "His love and grace i found",
+    "scripture": "Psalm 16:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "His love and grace I found"
+          },
+          {
+            "dynamic": null,
+            "text": "Since Jesus made me whole,"
+          },
+          {
+            "dynamic": null,
+            "text": "And all my sins the saviour put away;"
+          },
+          {
+            "dynamic": null,
+            "text": "And glory now abounds"
+          },
+          {
+            "dynamic": null,
+            "text": "In billows o’er my soul,"
+          },
+          {
+            "dynamic": null,
+            "text": "I never lov’d Him better than today."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I’ve left the paths of sin,"
+          },
+          {
+            "dynamic": null,
+            "text": "The world and all its charm,"
+          },
+          {
+            "dynamic": null,
+            "text": "And now I’m on the good old fashioned way;"
+          },
+          {
+            "dynamic": null,
+            "text": "I’ve peace and joy within,"
+          },
+          {
+            "dynamic": null,
+            "text": "I’m safe from all alarm,"
+          },
+          {
+            "dynamic": null,
+            "text": "I never lov’d Him better than today."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I’ll serve him here below"
+          },
+          {
+            "dynamic": null,
+            "text": "Thro’ all life’s fleeting years,"
+          },
+          {
+            "dynamic": null,
+            "text": "For soon the lord will come in bright array;"
+          },
+          {
+            "dynamic": null,
+            "text": "But this one thing I know"
+          },
+          {
+            "dynamic": null,
+            "text": "That fills my heart with cheer,"
+          },
+          {
+            "dynamic": null,
+            "text": "I never lov’d him better than today."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I never lov’d Him better than today,"
+        },
+        {
+          "dynamic": null,
+          "text": "I love the good old straight and narrow way;"
+        },
+        {
+          "dynamic": null,
+          "text": "And glory fills my soul"
+        },
+        {
+          "dynamic": null,
+          "text": "Since Jesus made me whole,"
+        },
+        {
+          "dynamic": null,
+          "text": "I never lov’d Him better than today."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 272,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IWA MIMO",
+    "meter": "6.6.10.D. & Ref.",
+    "title": "Ki a si gbe Olorun Igbala mi soke.",
+    "scripture": "OD. 18:46",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Gba Jesu wo mi san"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ife Re han si mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogb’ ese mi l’Olugbala ko lo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayo yi po pupo"
+          },
+          {
+            "dynamic": null,
+            "text": "B’igbi n’ nu okan mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Beni ’fe na nposi lojojumo,"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Mo fi ese sile,"
+          },
+          {
+            "dynamic": null,
+            "text": "Aye at’ ogo re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nisiyi, mo wa l’ona didara,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo si ni alafia,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Mo bo lowo ’foya,"
+          },
+          {
+            "dynamic": null,
+            "text": "Be n’ife na npo si lojojumo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Un o sin l’aye yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’aye tile nfo lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Laipe Oluwa yo de n’nu ogo;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Eyi mo mo daju,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nmu inu mi dun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife Re npo si ninu okan mi."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Be n’ife na npo si lojojumo"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo fe Ona toro t’atijo ni;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo kun okan mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba Jesu wo mi san,"
+        },
+        {
+          "dynamic": null,
+          "text": "Be n’ife na npo si lojojumo"
+        }
+      ]
+    }
+  }
+}

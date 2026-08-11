@@ -1,0 +1,280 @@
+{
+  "id": 511,
+  "type": "regular",
+  "english": {
+    "id": 511,
+    "language": "english",
+    "type": "regular",
+    "category": "MARRIAGE",
+    "meter": "8.6.8.4.",
+    "title": "Rest in the Lord-from harps above",
+    "scripture": "Psalm 37:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Rest in the Lord-from harps above"
+          },
+          {
+            "dynamic": null,
+            "text": "The music seems to thrill,"
+          },
+          {
+            "dynamic": null,
+            "text": "Rest in His everlasting love"
+          },
+          {
+            "dynamic": null,
+            "text": "Rest and be still."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Rest thou, who claimest for thine own"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy chosen bride today,"
+          },
+          {
+            "dynamic": null,
+            "text": "Affianced in His faith alone"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy bride for aye."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And thou, whose trustful hand is given"
+          },
+          {
+            "dynamic": null,
+            "text": "Avouching here thy spouse,"
+          },
+          {
+            "dynamic": null,
+            "text": "Rest, for a Father seals in heaven"
+          },
+          {
+            "dynamic": null,
+            "text": "His children’s vows."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Rest ye, who cluster round them both"
+          },
+          {
+            "dynamic": null,
+            "text": "To mingle praise and prayer,"
+          },
+          {
+            "dynamic": null,
+            "text": "Your God affirms the plighted troth,"
+          },
+          {
+            "dynamic": null,
+            "text": "Your God and theirs."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Rest for the Heav’nly Bridegroom here"
+          },
+          {
+            "dynamic": null,
+            "text": "Is standing by your side,"
+          },
+          {
+            "dynamic": null,
+            "text": "And in this union draws more near"
+          },
+          {
+            "dynamic": null,
+            "text": "His mystic bride."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Rest in the Lord-thrice Holy Dove,"
+          },
+          {
+            "dynamic": null,
+            "text": "In us Thy word fulfill"
+          },
+          {
+            "dynamic": null,
+            "text": "Rest in His everlasting love,"
+          },
+          {
+            "dynamic": null,
+            "text": "Rest and be still."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 511,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBEYAWO",
+    "meter": "8.6.8.4.",
+    "title": "Simi ninu Oluwa, ki o si fi suru duro de E.",
+    "scripture": "OD. 37:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Simi le Oluwa - E gbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Orin duru orun;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Simi le’fe Re ailopin;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Si duro je."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Simi, Iwo oko t’o gbe"
+          },
+          {
+            "dynamic": null,
+            "text": "Iyawo re loni;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu Jesu, ’yawo re ni"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi aye."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "At’iwo ti a fa owo re"
+          },
+          {
+            "dynamic": null,
+            "text": "F’oko n’nu ile yi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Simi, Baba f’edidi Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Si eje yin."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "E simi eyin ore won,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’e wa ba won pejo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun won ati ti yin"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba ohun won."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Simi; Jesu oko Ijo"
+          },
+          {
+            "dynamic": null,
+            "text": "Duroti yin nihin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu idapo yin, O nfa"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ijo mora."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "E simi Adaba mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "M’oro Re se n'nu wa,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Simi le’Ife Re ailopin;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Si duro Je."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "id": 240,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE ATI IGBALA",
+  "meter": "7.7.7.7.",
+  "title": "E mase je ki okan nyin daru.",
+  "scripture": "Jn. 14:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "I bu ife, o le je"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe a p’anu mo fun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun mi ha le da"
+        },
+        {
+          "dynamic": null,
+          "text": "Binu ro fun elese?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "Mo ti mba ri’nu je ti pe!"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ti nbi ninu ti pe!"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo di ’ti si ife Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo f op’ ese bi ninu."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ase’femi po toyi?"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi Alagbawi mi wo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wadi re lodo Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Niwaju ’te or’-ofe"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Nibe l’O f’ogbe OWO"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ati t’ese Re han mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife l’Olorun, mo mo,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Jesu ye, O si fe mi."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesu f’ife Re dahun"
+        },
+        {
+          "dynamic": null,
+          "text": "N’tori ife n’iwa Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo wole li ese Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "’WO k’ yo ha dariji mi?"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Fi oju anu wo mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si pe Okan mi wa ’le,"
+        },
+        {
+          "dynamic": null,
+          "text": "S’okan lile di riro,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’oju Re tu mi ninu."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

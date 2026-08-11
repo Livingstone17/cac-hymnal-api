@@ -1,0 +1,238 @@
+{
+  "id": 597,
+  "type": "regular",
+  "english": {
+    "id": 597,
+    "language": "english",
+    "type": "regular",
+    "category": "CONSECRATION",
+    "meter": "10.10.10.10.",
+    "title": "Be Thou my Vision, O Lord of my heart",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Be Thou my Vision, O Lord of my heart;"
+          },
+          {
+            "dynamic": null,
+            "text": "Naught be all else to me, save that Thou art."
+          },
+          {
+            "dynamic": null,
+            "text": "Thou my best Thought, by day or by night,"
+          },
+          {
+            "dynamic": null,
+            "text": "Waking or sleeping, Thy presence my light."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Be Thou my Wisdom, and Thou my true Word;"
+          },
+          {
+            "dynamic": null,
+            "text": "I ever with Thee and Thou with me, Lord;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou my great Father, I Thy true son;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou in me dwelling, and I with Thee one."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Be Thou my battle Shield, Sword for the fight;"
+          },
+          {
+            "dynamic": null,
+            "text": "Be Thou my Dignity, Thou my Delight;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou my soul’s Shelter, Thou my high Tower:"
+          },
+          {
+            "dynamic": null,
+            "text": "Raise Thou me heavenward, O Power of my power."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Riches I heed not, nor man’s empty praise,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou mine Inheritance, now and always:"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou and Thou only, first in my heart,"
+          },
+          {
+            "dynamic": null,
+            "text": "High King of Heaven, my Treasure Thou art."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "High King of Heaven, my victory won,"
+          },
+          {
+            "dynamic": null,
+            "text": "May I reach Heaven’s joys, O bright Heaven’s Sun!"
+          },
+          {
+            "dynamic": null,
+            "text": "Heart of my own heart, whatever befall,"
+          },
+          {
+            "dynamic": null,
+            "text": "Still be my Vision, O Ruler of all."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 597,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA & IPARI ISIN",
+    "meter": "10.11.11.11.",
+    "title": "Ninu ohun gbogbo ki O le ni ipo ti o ga julo.",
+    "scripture": "kol. 1:18",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Je iriran okan mi, Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "Si je ohun rere gbogbo fun mi, Krist’"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Losan, loru je ero mi to dara,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki O si je ’mole mi nigbagbogbo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Je oye mi, Oro otito mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa pelu mi, lai at’emi pelu Re;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Je Baba fun mi, k’emi je omo Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma gbe ’nu mi, k’a si je okansoso."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Je abo mi, ida fun ija na;"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ihamora ati agbara mi"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Je ile agbara, abo okan mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "To mi s’on’ orun, Alagbara julo,"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Nko lepa oro tabi ’yin eda,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ipin mi nisiyi ati laelae;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Wa, ko si je ekini n’nu okan mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa orun, IWO n’isura mi."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Oba giga orun, ’mole orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "JO fun mi layo Re lehin isegun,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Okan Mimo julo, joba ninu mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ’riran okan mi, Alase eda."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

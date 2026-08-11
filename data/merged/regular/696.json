@@ -1,0 +1,196 @@
+{
+  "id": 696,
+  "type": "regular",
+  "english": {
+    "id": 696,
+    "language": "english",
+    "type": "regular",
+    "category": "CONSECRATION & DEVOTION",
+    "meter": "7.7.7.7",
+    "title": "Spotless Jesus, Son of God",
+    "scripture": "Luke 23:4",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Spotless Jesus, Son of God"
+          },
+          {
+            "dynamic": null,
+            "text": "By Thy blood, Thou has bought me"
+          },
+          {
+            "dynamic": null,
+            "text": "I care not for anything"
+          },
+          {
+            "dynamic": null,
+            "text": "Save Thy cross, O Saviour, Lord."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I am Thine and Thine alone"
+          },
+          {
+            "dynamic": null,
+            "text": "Fullness of joy Thou givest"
+          },
+          {
+            "dynamic": null,
+            "text": "From now on and from henceforth"
+          },
+          {
+            "dynamic": null,
+            "text": "I will always seek Thy praise."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Help me Lord to bear Thy shame"
+          },
+          {
+            "dynamic": null,
+            "text": "Let me Thy great name confess,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let me seek to follow Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Though, the world, me would deride."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When Thou appears in glory"
+          },
+          {
+            "dynamic": null,
+            "text": "And I rise to land above"
+          },
+          {
+            "dynamic": null,
+            "text": "Then my tongue shall shout and say"
+          },
+          {
+            "dynamic": null,
+            "text": "I am Thine and Thine alone."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 696,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IYASIMIMO",
+    "meter": "7.7.7.7.",
+    "title": "Emi ko ri ese lowo okunrin yi.",
+    "scripture": "Lk. 23:4",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu alail’ abawon,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ti feje Re ra mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Nko nani ohunkohun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lehin agbelebu Re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Tire nikan ni mo je"
+          },
+          {
+            "dynamic": null,
+            "text": "O fun mi l’ekun ayo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati isisyi lo"
+          },
+          {
+            "dynamic": null,
+            "text": "Iyin Re ni un o ma wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Je ki ngbe itiju Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nje wo oruko Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nwa lati tele O"
+          },
+          {
+            "dynamic": "p",
+            "text": "Bi mo tile nri egan."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "’Gbat’ O bayo n’nu ogo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti mo de ile l’oke,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ahon mi yo kigbe pe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tire nikan ni mo je."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

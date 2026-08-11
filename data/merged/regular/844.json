@@ -1,0 +1,364 @@
+{
+  "id": 844,
+  "type": "regular",
+  "english": {
+    "id": 844,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": "8.7.8.7.D.",
+    "title": "Through the night of doubt and sorrow",
+    "scripture": "Isa. 51:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Through the night of doubt and sorrow"
+          },
+          {
+            "dynamic": null,
+            "text": "Onward’ goes the pilgrim band,"
+          },
+          {
+            "dynamic": null,
+            "text": "Singing songs of expectation,"
+          },
+          {
+            "dynamic": null,
+            "text": "Marching to the promised land."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Clear before us through the darkness"
+          },
+          {
+            "dynamic": null,
+            "text": "Gleams and bums the guiding light,"
+          },
+          {
+            "dynamic": null,
+            "text": "Brother clasps the hand of brother,"
+          },
+          {
+            "dynamic": null,
+            "text": "Stepping fearless through the night."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "One the light of God’s own presence,"
+          },
+          {
+            "dynamic": null,
+            "text": "O'er His ransomed people shed,"
+          },
+          {
+            "dynamic": null,
+            "text": "Chasing far the gloom and terror,"
+          },
+          {
+            "dynamic": null,
+            "text": "Brightening all the path we tread."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "One the object of our journey,"
+          },
+          {
+            "dynamic": null,
+            "text": "One the faith which never tires,"
+          },
+          {
+            "dynamic": null,
+            "text": "One the earnest looking forward,"
+          },
+          {
+            "dynamic": null,
+            "text": "One the hope our God inspires."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "One the strain that lips of thousands"
+          },
+          {
+            "dynamic": null,
+            "text": "Lift as from the heart of one;"
+          },
+          {
+            "dynamic": null,
+            "text": "One the conflict, one the peril,"
+          },
+          {
+            "dynamic": null,
+            "text": "One the march in God begun."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "One the gladness of rejoicing"
+          },
+          {
+            "dynamic": null,
+            "text": "On the far eternal shore,"
+          },
+          {
+            "dynamic": null,
+            "text": "Where the one almighty father"
+          },
+          {
+            "dynamic": null,
+            "text": "Reigns in love for evermore."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Onward therefore, pilgrim brothers,"
+          },
+          {
+            "dynamic": null,
+            "text": "Onward with the Cross our aid!"
+          },
+          {
+            "dynamic": null,
+            "text": "Bear its shame, and fight its battle,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till we rest beneath its shade."
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Soon shall come the great awaking,"
+          },
+          {
+            "dynamic": null,
+            "text": "Soon the rending of the tomb;"
+          },
+          {
+            "dynamic": null,
+            "text": "Then the scatt'ring of all shadows,"
+          },
+          {
+            "dynamic": null,
+            "text": "And the end of toil and gloom."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 844,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "8.7.8.7",
+    "title": "Awon eni irapada Oluwa yi o pada, Won o si wa Sioni ti awon ti orin.",
+    "scripture": "Isa 51:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ninu oru Ibanuje"
+          },
+          {
+            "dynamic": null,
+            "text": "L’awon egbe ero nrin;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Won nkorin ’reti at’ayo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won nlo sile Ileri."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Niwajuwa n’nu okunkun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni imole didan ntan;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Ara ngba ara won lowo"
+          },
+          {
+            "dynamic": null,
+            "text": "Won nrin lo li aifoya"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Okan ni imole orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ntan s’ara eniyan Re."
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nle gbogbo eru jina,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ntan yi ona wa ka"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Okan ni iro ajo wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan ni igbagbo wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan l’Eni ta gbekele,"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan ni ireti wa"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Okan l’orin t’egberun nko"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi lati Okan kan wa."
+          },
+          {
+            "dynamic": null,
+            "text": "Okan n’ija, okan l'ewu"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan ni irin Orun"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Okan ni inu didun wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ebute aini pe kun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibiti Baba wa orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’Oma joba titi lae"
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Nje ka ma nso, eyin ara"
+          },
+          {
+            "dynamic": null,
+            "text": "T’awa ti agbelebu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ejeka ru, ka si jiya"
+          },
+          {
+            "dynamic": null,
+            "text": "Tit’ao fl ri ’simi"
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ajinde nla fere de na,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Boji fere si sile;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo okun yo tuka"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo okun yo si tan."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

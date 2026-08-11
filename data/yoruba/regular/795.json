@@ -1,0 +1,96 @@
+{
+  "id": 795,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "C.M.",
+  "title": "Sugbon emi nlepa nso.",
+  "scripture": "Fili. 3:12",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "T’Olorun ni emi yo se"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni gbogbo ona mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "B’aye tile dide si mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Krist’ yo j’aworan mi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "T’Olorun ni emi yo se,"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Bi ogun tile nja;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ara, ore ba KO mi,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Baba yo di mi mu."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "T’Olorun ni emi yo se"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ero at’iwa mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu oro tabi ’ponju,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu yo s’asa mi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ninu idamu aye yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’emi yo ro mo O;"
+        },
+        {
+          "dynamic": null,
+          "text": "F’owo Otun ododo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Gb’ emi omo Re ro."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,196 @@
+{
+  "id": 373,
+  "type": "regular",
+  "english": {
+    "id": 373,
+    "language": "english",
+    "type": "regular",
+    "category": "THE HOLY SPIRIT",
+    "meter": "C.M.",
+    "title": "Come, Holy Spirit, heavenly Dove",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, Holy Spirit, heavenly Dove,"
+          },
+          {
+            "dynamic": null,
+            "text": "With all thy quickening powers;"
+          },
+          {
+            "dynamic": null,
+            "text": "Kindle a flame of sacred love"
+          },
+          {
+            "dynamic": null,
+            "text": "In these cold hearts of ours."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In vain we tune our formal songs,"
+          },
+          {
+            "dynamic": null,
+            "text": "In vain we strive to rise;"
+          },
+          {
+            "dynamic": null,
+            "text": "Hosannas languish on our tongues,"
+          },
+          {
+            "dynamic": null,
+            "text": "And our devotion dies."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And shall we then for ever live"
+          },
+          {
+            "dynamic": null,
+            "text": "At this poor dying rate?"
+          },
+          {
+            "dynamic": null,
+            "text": "Our love so faint, so cold to thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "And thine to us so great!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, Holy Spirit, heavenly Dove,"
+          },
+          {
+            "dynamic": null,
+            "text": "With all thy quickening powers;"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, shed abroad the Saviour's love,"
+          },
+          {
+            "dynamic": null,
+            "text": "And that shall kindle ours."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 373,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "EMI MIMO",
+    "meter": "C.M.",
+    "title": "IWO SO mi di aye gege bi oro Re",
+    "scripture": "OD 119:25.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Emi mimo ’Daba orun,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Wa li agbara Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko da inn ife mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "So okan tutu wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Wo ba ti nra pala nihin"
+          },
+          {
+            "dynamic": null,
+            "text": "Tafe ohun asan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan wa ko le fo ko LO"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko de b’ayo titi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oluwa ao ha wa titi"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ni kiku osi yi?"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife wa tutu be si O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tire tobi si wa."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Emi mimo ’Daba orun"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Wa ni agbara Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa da ’na ’fe, Olugbala"
+          },
+          {
+            "dynamic": null,
+            "text": "Tiwa o si gbina."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

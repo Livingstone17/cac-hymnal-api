@@ -1,0 +1,138 @@
+{
+  "id": 933,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA FUN ARINRIN-AJO ATI IPINYA",
+  "meter": "c.m.",
+  "title": "O mu won wa si ebute ife won.",
+  "scripture": "OD. 107:30.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olorun wa n’nu oko"
+        },
+        {
+          "dynamic": null,
+          "text": "Larin omi jinjin,"
+        },
+        {
+          "dynamic": null,
+          "text": "S’OLUSO wa ba ti nwa lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ajin oru."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Eru ko ye ki o ba wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Larin iji ti nja,"
+        },
+        {
+          "dynamic": null,
+          "text": "Niwon gba t’ O wa nitosi"
+        },
+        {
+          "dynamic": null,
+          "text": "Larin omi ti nru."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Iparoro ati Iji,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o nkoja lori ’le"
+        },
+        {
+          "dynamic": null,
+          "text": "IWO ni o da gbogbo won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won wa nikuwo Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Nigbat' awon Apositeli,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa lori ’gbi okun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ase kan lat’odo Re wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu dake roro wa."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Gbati iji to buruju,"
+        },
+        {
+          "dynamic": null,
+          "text": "Banru l’atokan wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa ma sai ba wa gbo"
+        },
+        {
+          "dynamic": null,
+          "text": "F’alafia ba wa gbe."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ninu wahala aye yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma se amona wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi a o fide’le rere,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibi t’ese ko si."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

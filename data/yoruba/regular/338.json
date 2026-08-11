@@ -1,0 +1,86 @@
+{
+  "id": 338,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AJINDE",
+  "meter": "10.11.11.11. & Ref.",
+  "title": "Ko ha ye ki Kristi ki o jiya nkan Wonyi ki o si WO inu ogo Re lo?",
+  "scripture": "Lk. 24:26.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Tire ni ogo, Omo nla Baba"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi ni ’segun na t’O ni lori ’ku"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon angeli to y’okuta na kuro"
+        },
+        {
+          "dynamic": null,
+          "text": "F’aso ogbo na lele niboji Re"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wo! Jesu ji dide ninu oku"
+        },
+        {
+          "dynamic": null,
+          "text": "O si fi ’fe tu eru okan wa ka"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ijo Olorun f’ayo korin ’segun"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa mbe, iku so oro re nu."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Aigba O gbo bila, Kristi Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "Laisi Re ko s’iye, ran aini wa lowo"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu wa j’asegun lo nipa ife Re."
+        },
+        {
+          "dynamic": null,
+          "text": "Tit’ ao koja Jordan sile wa orun."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Tire ni ogo Omo nla Baba"
+      },
+      {
+        "dynamic": null,
+        "text": "Titi ni’segun na t’O ni lori'ku"
+      }
+    ]
+  }
+}

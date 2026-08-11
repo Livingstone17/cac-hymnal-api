@@ -1,0 +1,196 @@
+{
+  "id": 199,
+  "type": "regular",
+  "english": {
+    "id": 199,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "6.4.6.4.",
+    "title": "Today the Saviour calls:",
+    "scripture": "Ps. 95:7-8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Today the Saviour calls:"
+          },
+          {
+            "dynamic": null,
+            "text": "Ye wand’rers, come;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, ye benighted souls,"
+          },
+          {
+            "dynamic": null,
+            "text": "Why longer roam?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Today the Saviour calls:"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, listen now!"
+          },
+          {
+            "dynamic": null,
+            "text": "Within these sacred walls"
+          },
+          {
+            "dynamic": null,
+            "text": "To Jesus bow."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Today thee Saviour calls:"
+          },
+          {
+            "dynamic": null,
+            "text": "For refuge fly:"
+          },
+          {
+            "dynamic": null,
+            "text": "The storm of justice falls,"
+          },
+          {
+            "dynamic": null,
+            "text": "And death is nigh."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Spirit calls today:"
+          },
+          {
+            "dynamic": null,
+            "text": "Yield to His power;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, grieve Him not away!"
+          },
+          {
+            "dynamic": null,
+            "text": "’Tis mercy’s hour."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 199,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE SI IRONUPIWADA",
+    "meter": "6.4.6.4.",
+    "title": "Loni bi enyin ba gbo ohun Re, e mape se aya nyin le.",
+    "scripture": "OD. 95:7-8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Lonini Jesupe!"
+          },
+          {
+            "dynamic": null,
+            "text": "Asako wa,"
+          },
+          {
+            "dynamic": "p",
+            "text": "A! okan okunkun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma kiri mo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Lonini Jesu pe!"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbo ohun Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ’gba Re to koja"
+          },
+          {
+            "dynamic": null,
+            "text": "Teriba fun."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Loni ni Jesu pe!"
+          },
+          {
+            "dynamic": null,
+            "text": "Sa asala,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Iji igbesan mbo,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Iparun mbo."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Loni ni Jesu pe!"
+          },
+          {
+            "dynamic": null,
+            "text": "JOWO ’ra re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni ’gba anu ma je"
+          },
+          {
+            "dynamic": null,
+            "text": "K’O binu lo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

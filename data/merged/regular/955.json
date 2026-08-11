@@ -1,0 +1,234 @@
+{
+  "id": 955,
+  "type": "regular",
+  "english": {
+    "id": 955,
+    "language": "english",
+    "type": "regular",
+    "category": "HEAVEN",
+    "meter": "15.15.15.15.&.Ref",
+    "title": "There is singing up in heav’n",
+    "scripture": "Ps. 40:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There is singing up in heav’n such as we have newer known,"
+          },
+          {
+            "dynamic": null,
+            "text": "Where the angels sing the praises of the Lamb upon the throne,"
+          },
+          {
+            "dynamic": null,
+            "text": "Their sweet harps are ever tuneful and their voices always dear,"
+          },
+          {
+            "dynamic": null,
+            "text": "O that we might be more like them while we serve the Master here!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "But I hear another anthem blending voices clear and strong,"
+          },
+          {
+            "dynamic": null,
+            "text": "Unto Him that hath redeem’d us and hath bought us, is the song;"
+          },
+          {
+            "dynamic": null,
+            "text": "We have come thro tribulations to this land so fair and bright,"
+          },
+          {
+            "dynamic": null,
+            "text": "In the fountain, freely flowing He hath made our garments white."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Then the angels stand and listen, for they cannot join that song"
+          },
+          {
+            "dynamic": null,
+            "text": "Like the sound of many waters by that happy, blood-wash’d throng;"
+          },
+          {
+            "dynamic": null,
+            "text": "For they sing about great trials, battles fought and vict’ries won,"
+          },
+          {
+            "dynamic": null,
+            "text": "And they praise their great Redeemer who hath said to them, Well done!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "So, although I'm not an angel, yet I know that over there"
+          },
+          {
+            "dynamic": null,
+            "text": "I will join a blessed chorus that the angel cannot share;"
+          },
+          {
+            "dynamic": null,
+            "text": "I will sing about my Saviour who upon dark Calvary"
+          },
+          {
+            "dynamic": null,
+            "text": "Freely pardon’d my transgressions, died to set a sinner free."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Holy, holy, is what the angels sing,"
+        },
+        {
+          "dynamic": null,
+          "text": "And I expect to help them make the courts of heav’n ring;"
+        },
+        {
+          "dynamic": null,
+          "text": "But when I sing redemption’s story they will fold their wings"
+        },
+        {
+          "dynamic": null,
+          "text": "For angels never felt the joys that Our salvation rings."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 955,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN NIPA AWON ENIA OLORUN",
+    "meter": "15.15.15.15. & Ref.",
+    "title": "O sifi orin titun si mi li enu, ani orin iyin si Olorun wa.",
+    "scripture": "OD. 40:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Orin mbe li orun, iru eyiti awa ko mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibiti awon angeli nkorin ’yin s’Odagutan"
+          },
+          {
+            "dynamic": null,
+            "text": "Harpu won ni ohun didun, ohun won si dun pelu,"
+          },
+          {
+            "dynamic": null,
+            "text": "A! ki awa le se ’bi ti won lati sin Oluwa,"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Sugbon mo gbo orin miran ti a ko l’ohun oke"
+          },
+          {
+            "dynamic": null,
+            "text": "Si eni t’O ra wa pada t’O si gba wa, l’orin na;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Awa ti la iponju wa ja si ile didan yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibi orisun ’ye ti nsan l’O ti fo aso wa mo"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "di",
+            "text": "Awon angeli dake, n’tori won ko le korin na,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Bi iro omi pupo l’enu awon t’a f’eje ra!"
+          },
+          {
+            "dynamic": null,
+            "text": "N’tori won nso ti isegun lori ’danwo at’ija”."
+          },
+          {
+            "dynamic": "ff",
+            "text": "Won si nyin Olurapada ti O ti wipe, “O seun”."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Bi emi ko tile nse angeli, mo mo pe l’ohun"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o b’awon mimo korin t’awon angeli ko ni ko:"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Un o korin ti Olugbala ti O ku ni Kalfari"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati dari ese mi ji mi, lati da mi sile."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Mimo, Mimo l’awon angeli nko,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo si ni ’reti lati ba won korin li orun,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Sugbon won ko leba mi korin ti irapada"
+        },
+        {
+          "dynamic": null,
+          "text": "N’tori angeli ko mo ayo ti ’gbala mu wa."
+        }
+      ]
+    }
+  }
+}

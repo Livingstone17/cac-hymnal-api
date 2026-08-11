@@ -1,0 +1,33 @@
+{
+  "id": 534,
+  "language": "english",
+  "type": "regular",
+  "category": "MEALTIME PRAYER",
+  "meter": "L.M.",
+  "title": "We thank Thee, Lord, for this our food",
+  "scripture": "1 Timothy 4:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "We thank Thee, Lord, for this our food,"
+        },
+        {
+          "dynamic": null,
+          "text": "For life, and health, and every good,"
+        },
+        {
+          "dynamic": null,
+          "text": "May manna to our souls be given,"
+        },
+        {
+          "dynamic": null,
+          "text": "The bread of life sent down from heaven."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

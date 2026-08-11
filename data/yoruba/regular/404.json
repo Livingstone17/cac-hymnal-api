@@ -1,0 +1,142 @@
+{
+  "id": 404,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "7.6.7.6.D. & Ref.",
+  "title": "Oro re ti dun mo mi li enu to!",
+  "scripture": "OD. 119:103",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Wo Oro dun julo,"
+        },
+        {
+          "dynamic": null,
+          "text": "To kun fun ileri"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati imuse pelu"
+        },
+        {
+          "dynamic": null,
+          "text": "Opin ohun ’jinle."
+        },
+        {
+          "dynamic": "p",
+          "text": "Nigba ekun at’ayo,"
+        },
+        {
+          "dynamic": "di",
+          "text": "’Yemeji at'eru,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Mo gbo Jesu wipe, \"Wa\""
+        },
+        {
+          "dynamic": null,
+          "text": "Mo si lo s’odo Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Okan mi; ’Wo yo se lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Kuro lod’ore yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa sunmo timotimo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Bagbe titi d’opin;"
+        },
+        {
+          "dynamic": "p",
+          "text": "O se; ailera mi po,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo kun f’ese pupo"
+        },
+        {
+          "dynamic": null,
+          "text": "N’tor’emi ko le sako;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lehin mo ba pada."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ma mu mi sunmo ’do Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki “Wa” na ba ’le je"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun ti a fo jeje"
+        },
+        {
+          "dynamic": null,
+          "text": "F’enit’o sunmo O;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo mbe l’oke tab’odo,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’okere nitosi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi o ma tele O,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba mo ba gbo pe,“Wa”"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Wa, wa s’odo mi;"
+      },
+      {
+        "dynamic": null,
+        "text": "Wa, wa s’odo mi;"
+      },
+      {
+        "dynamic": null,
+        "text": "Alare t’orun nwo;"
+      },
+      {
+        "dynamic": null,
+        "text": "Wa, wa s’odo mi."
+      }
+    ]
+  }
+}

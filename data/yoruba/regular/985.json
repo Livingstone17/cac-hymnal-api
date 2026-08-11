@@ -1,0 +1,111 @@
+{
+  "id": 985,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORUN - ILE IBUKUN",
+  "meter": "8.8.8.6. & Ref.",
+  "title": "Won nfe ilu kan ti o dara jube lo.",
+  "scripture": "Heb. 11:16",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "L’ojo kan sa, ti nko le so,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o dagbere fun ’banuje"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o ba awon angeli gbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo, ojo ayo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "L’ojo kan ’nu ’bode didan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi y’o gbe harpu wura;"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o wo aso funfun laulau,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo, ojo ayo"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "L’ojo kan un o r’Olugbala,"
+        },
+        {
+          "dynamic": null,
+          "text": "On yio si gba mi mora"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o si ka mi kun ayanfe"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo, ojo ayo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "L’ojo kan sa emi mo pe"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o ri awon t’o ti koja;"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o mo bi ’gbesemi ti to"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo, ojo ayo"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "Ojo ayo, Ojo ayo"
+      },
+      {
+        "dynamic": null,
+        "text": "T’emi y’o ma ba Jesu gbe"
+      },
+      {
+        "dynamic": null,
+        "text": "Ojo, ojo ayo."
+      }
+    ]
+  }
+}

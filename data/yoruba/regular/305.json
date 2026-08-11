@@ -1,0 +1,75 @@
+{
+  "id": 305,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IJIYA ATI AGBELEBU KRISTI",
+  "meter": "C.M.",
+  "title": "Alabapin ninu iya Re.",
+  "scripture": "Fili. 3:10",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ki Jesu ha nikan jiya,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’araye lo l’ofo?"
+        },
+        {
+          "dynamic": "p",
+          "text": "Iya mbe folukuluku"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Iya si mbe fun mi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ayo awon mimo tito"
+        },
+        {
+          "dynamic": null,
+          "text": "T’won banuje l’aye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nisiyi won ngbe ’nu ife"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ati ayo pipe."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Em’o ru agbelebu mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Tit’iku y’o gba mi,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "’Gbana un o lo ’le lo d’ade"
+        },
+        {
+          "dynamic": null,
+          "text": "Tor’ ade mbe fun mi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

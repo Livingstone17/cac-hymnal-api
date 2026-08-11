@@ -1,0 +1,324 @@
+{
+  "id": 200,
+  "type": "regular",
+  "english": {
+    "id": 200,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION / COMFORT",
+    "meter": "8.7.8.7.D.",
+    "title": "Come unto Me, ye weary,",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "“Come unto Me, ye weary,"
+          },
+          {
+            "dynamic": null,
+            "text": "and I will give you rest.”"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh blessed voice of Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "which comes to hearts oppressed!"
+          },
+          {
+            "dynamic": null,
+            "text": "It tells of benediction,"
+          },
+          {
+            "dynamic": null,
+            "text": "Of pardon, grace and peace,"
+          },
+          {
+            "dynamic": null,
+            "text": "Of joy that hath no ending,"
+          },
+          {
+            "dynamic": null,
+            "text": "Of love which cannot cease."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "“Come unto Me, dear children,"
+          },
+          {
+            "dynamic": null,
+            "text": "And I will give you light.”"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, loving voice of Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "Which comes to cheer the night!"
+          },
+          {
+            "dynamic": null,
+            "text": "Our hearts are filled with sadness,"
+          },
+          {
+            "dynamic": null,
+            "text": "And we had lost our way;"
+          },
+          {
+            "dynamic": null,
+            "text": "But He hath brought us gladness"
+          },
+          {
+            "dynamic": null,
+            "text": "And songs at break of day."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "“Come unto Me, ye fainting,"
+          },
+          {
+            "dynamic": null,
+            "text": "And I will give you life.”"
+          },
+          {
+            "dynamic": null,
+            "text": "O cheering voice of Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "Which comes to aid our strife!"
+          },
+          {
+            "dynamic": null,
+            "text": "The foe is stern and eager,"
+          },
+          {
+            "dynamic": null,
+            "text": "The fight is fierce and long;"
+          },
+          {
+            "dynamic": null,
+            "text": "But Thou hast made us mighty"
+          },
+          {
+            "dynamic": null,
+            "text": "And stronger than the strong."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "“And whosoever cometh"
+          },
+          {
+            "dynamic": null,
+            "text": "I will not cast him out.”"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh patient voice of Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "Which drives away our doubt;"
+          },
+          {
+            "dynamic": null,
+            "text": "Which calls us, very sinners,"
+          },
+          {
+            "dynamic": null,
+            "text": "Unworthy though we be"
+          },
+          {
+            "dynamic": null,
+            "text": "Of love so free and boundless,"
+          },
+          {
+            "dynamic": null,
+            "text": "To come, dear Lord, to Thee."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 200,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE SI IRONUPIWADA",
+    "meter": "7.6.7.6.",
+    "title": "Eniti o ba si to Mi wa, Emi ki yio taa nu, bi o ti wu ki o ri.",
+    "scripture": "Jn. 6:37",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "“Wa sodo Mi, alaare,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o fun yin n’isimi,”"
+          },
+          {
+            "dynamic": "p",
+            "text": "A! ohun didun Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti o p’elese wa"
+          },
+          {
+            "dynamic": "cr",
+            "text": "O nso, ti Ore-ofe"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati t’alafia,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ayo ti ko l’opin,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ ife ti ko le tan."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "“E wa.eyin omo Mi”"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o fun yin n’imole,"
+          },
+          {
+            "dynamic": "p",
+            "text": "A! ohun ife JESU,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Tinle okunkun lo."
+          },
+          {
+            "dynamic": "p",
+            "text": "Awa kun fun ’banuje,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati s’ona wa nu;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Imole y’om’ayo wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oro y’o m’orin wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "“E wa, eyin ti ndaku"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o fun yin ni iye"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ohun alafia Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o f’opin s’ija wa,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Oju ota wa koro,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ija si le pupo"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Sugbpn ’Wo fun wa n’ipa"
+          },
+          {
+            "dynamic": "f",
+            "text": "A bori ota wa."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Enikeni t’o ba wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi ki o ta nu"
+          },
+          {
+            "dynamic": "p",
+            "text": "A! ohun suru Jesu"
+          },
+          {
+            "dynamic": "cr",
+            "text": "T’o le ’yemeji lo,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Ninu ife iyanu,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o pe awa elese,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’a ti le je alaye"
+          },
+          {
+            "dynamic": null,
+            "text": "S’odo Re, Oluwa."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

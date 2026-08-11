@@ -1,0 +1,364 @@
+{
+  "id": 747,
+  "type": "regular",
+  "english": {
+    "id": 747,
+    "language": "english",
+    "type": "regular",
+    "category": "CONSECRATION AND HOLINESS",
+    "meter": "L.M.",
+    "title": "O Saviour Christ, come down to me",
+    "scripture": "Col. 3:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Saviour Christ, come down to me"
+          },
+          {
+            "dynamic": null,
+            "text": "Help me, O Lord, with grace divine"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh expel the love of the world"
+          },
+          {
+            "dynamic": null,
+            "text": "In me, prepare a place for Thee!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fill Thou my spirit with Thyself"
+          },
+          {
+            "dynamic": null,
+            "text": "And make me free, yes, free indeed"
+          },
+          {
+            "dynamic": null,
+            "text": "I long not after other things"
+          },
+          {
+            "dynamic": null,
+            "text": "Except Thee, Lord both day and night"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "As long as I am here on earth"
+          },
+          {
+            "dynamic": null,
+            "text": "I desire no other good thing"
+          },
+          {
+            "dynamic": null,
+            "text": "I will bid farewell to the world"
+          },
+          {
+            "dynamic": null,
+            "text": "It’s deceits, fantasies and dreams"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The way that my blest Saviour trod"
+          },
+          {
+            "dynamic": null,
+            "text": "With all haste, I will seek and find"
+          },
+          {
+            "dynamic": null,
+            "text": "Neither will my heart crave to know"
+          },
+          {
+            "dynamic": null,
+            "text": "Any love, but my Saviour’s love"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "From henceforth, let not the pleasure"
+          },
+          {
+            "dynamic": null,
+            "text": "Of life have a place in my heart"
+          },
+          {
+            "dynamic": null,
+            "text": "Make it all Thine for it’s Thine"
+          },
+          {
+            "dynamic": null,
+            "text": "It is not Thy plan, my heart to ruin"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Worldly pleasure, riches, honour"
+          },
+          {
+            "dynamic": null,
+            "text": "Other things this world can afford"
+          },
+          {
+            "dynamic": null,
+            "text": "I loathe its ensnaring deceit'."
+          },
+          {
+            "dynamic": null,
+            "text": "Christ only will my heart worship"
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou, only Thou I choose to love"
+          },
+          {
+            "dynamic": null,
+            "text": "From the very depths of my heart"
+          },
+          {
+            "dynamic": null,
+            "text": "What other joy surpasses this"
+          },
+          {
+            "dynamic": null,
+            "text": "That Thou accepts me as Thine own"
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There's naught I desire or long for"
+          },
+          {
+            "dynamic": null,
+            "text": "But that Thy love take possession"
+          },
+          {
+            "dynamic": null,
+            "text": "This, only this, my earnest plea"
+          },
+          {
+            "dynamic": null,
+            "text": "All other things I count as dung."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 747,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "L.M.",
+    "title": "E ma ronu awon nkan ti mbe loke, ki i se awon nkan ti mbe li aiye:",
+    "scripture": "Kol. 3:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olugbala, jo sokale!"
+          },
+          {
+            "dynamic": null,
+            "text": "F’or’-ofe Re ran mi l’owo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Yo ife aye l’okan mi."
+          },
+          {
+            "dynamic": null,
+            "text": "Pese aye fun ara Re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fi ara Re kun emi mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki O si so mi d’ominira!"
+          },
+          {
+            "dynamic": null,
+            "text": "’Ko fe le ’pa ohun miran"
+          },
+          {
+            "dynamic": null,
+            "text": "Bikose ’WO losan l’oru."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Niwon ’gbati mo wa l’aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Nki 'o'lepa ire miran;"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi y’o dagbere f’aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu gbogbo itanje re."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ona t’Olugbala mi rin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni uno f’iyara wa kiri;"
+          },
+          {
+            "dynamic": null,
+            "text": "Beeli emi ki o si mo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife miran leyin Tire."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Lat’oni lo, k’adun aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma ri ibi gba l’okan mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Se ni Tire, eto Re ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "IWO n’ise Oluwa re."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oro, ola afe asan"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti aye yi le fifun ni;"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan mi ko gbogb’ etan yin"
+          },
+          {
+            "dynamic": null,
+            "text": "Kristi nikan ni y’o ma sin."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "IWO nikan ni mo le fe;"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu ife atinuwa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayo wol’otobi toyi"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe, IWO gba mi ni Tire!"
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ko s’ohun ti mo fe l’aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Ju k’ife Re wa l’aya mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyiyi sa ni mo ntoro,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo ko ohun gbogbo ’yoku."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

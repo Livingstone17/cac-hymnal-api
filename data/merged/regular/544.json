@@ -1,0 +1,260 @@
+{
+  "id": 544,
+  "type": "regular",
+  "english": {
+    "id": 544,
+    "language": "english",
+    "type": "regular",
+    "category": "GUIDANCE",
+    "meter": "10.4.10.4.10.10.",
+    "title": "Jesus, who called little ones to Thee",
+    "scripture": "Psalm 27:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, who called little ones to Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "To Thee I come;"
+          },
+          {
+            "dynamic": null,
+            "text": "O take my hand in Thine, and speak to me,"
+          },
+          {
+            "dynamic": null,
+            "text": "And lead me home,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lest from the path of life my feet should stray,"
+          },
+          {
+            "dynamic": null,
+            "text": "And Satan prowling make Thy lamb his prey."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I love to think that Thou with holy feet"
+          },
+          {
+            "dynamic": null,
+            "text": "My path hast trod,"
+          },
+          {
+            "dynamic": null,
+            "text": "Along life’s common lanes and dusty street"
+          },
+          {
+            "dynamic": null,
+            "text": "Hast walk'd with God,"
+          },
+          {
+            "dynamic": null,
+            "text": "On Mary’s bosom drawn a baby’s breath,"
+          },
+          {
+            "dynamic": null,
+            "text": "And serv’d Thy parents dear at Nazareth."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O gentle Jesus, make this heart of mine,"
+          },
+          {
+            "dynamic": null,
+            "text": "So full of sin,"
+          },
+          {
+            "dynamic": null,
+            "text": "As holy, harmless, undefiled, as Thine"
+          },
+          {
+            "dynamic": null,
+            "text": "And dwell therein;"
+          },
+          {
+            "dynamic": null,
+            "text": "Then God my Father, I like Thee, shall know,"
+          },
+          {
+            "dynamic": null,
+            "text": "And grow in wisdom as in strength I grow."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "To Thee, my Saviour, then, with morning light"
+          },
+          {
+            "dynamic": null,
+            "text": "Glad songs I’ll raise,"
+          },
+          {
+            "dynamic": null,
+            "text": "My saddest hours and darkest shall be bright"
+          },
+          {
+            "dynamic": null,
+            "text": "With silent praise;"
+          },
+          {
+            "dynamic": null,
+            "text": "And should my work or play my thoughts employ,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy will shall be my law, Thy love my joy."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 544,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN FUN AWON OMODE",
+    "meter": "10.4.10.4.10.10.",
+    "title": "Ko mi li ona Re Oluwa, ki O si to mi li ona otito.",
+    "scripture": "OD. 27:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Jesu, ’Wo t’o npe omode mora,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo wa sodo Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "JO di mi mu, K’O si ba mi soro"
+          },
+          {
+            "dynamic": null,
+            "text": "Sin mi rele;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nma ba ya kuro lona iye,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’agutan Re ma di ije f’esu."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mo feran ranti p’ese mimo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti rin-na mi."
+          },
+          {
+            "dynamic": null,
+            "text": "L’opopo aye at’ona hiha"
+          },
+          {
+            "dynamic": null,
+            "text": "Pel’Olorun"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe O muyon ri l’aya Maria,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe O si jise f’awon obi Re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Jesu Onirele, jek’ Okan mi"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o kun f’ese"
+          },
+          {
+            "dynamic": null,
+            "text": "Di mimo, lailabawon, bi Tire,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si ma gbe ‘be"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbana un o mo Olorun Baba mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o ma gberu l’ogbon at’agbara."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Olugbala, ’WO ni un o korin si"
+          },
+          {
+            "dynamic": null,
+            "text": "Li owuro,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iyin y’o so igba ’banuje mi"
+          },
+          {
+            "dynamic": null,
+            "text": "D’igba ayo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu ’se ati ninu ere mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Fe re y’o je ofin at’ayo mi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

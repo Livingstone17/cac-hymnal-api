@@ -1,0 +1,234 @@
+{
+  "id": 321,
+  "type": "regular",
+  "english": {
+    "id": 321,
+    "language": "english",
+    "type": "regular",
+    "category": "THE PASSION",
+    "meter": "11.11.11.7. & Ref.",
+    "title": "I am singing of the One who sav’d my soul",
+    "scripture": "Ps. 138:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I am singing of the One who sav’d my soul"
+          },
+          {
+            "dynamic": null,
+            "text": "I am clinging to the Friend who keeps me whole"
+          },
+          {
+            "dynamic": null,
+            "text": "With assurance that when I have reached the goal"
+          },
+          {
+            "dynamic": null,
+            "text": "I shall meet Him face to face."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I am dwelling with the One that I adore"
+          },
+          {
+            "dynamic": null,
+            "text": "I am telling of His goodness evermore"
+          },
+          {
+            "dynamic": null,
+            "text": "With assurance that when trials here are o’er,"
+          },
+          {
+            "dynamic": null,
+            "text": "I shall meet Him face to face."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I am dwelling in the Sunshine of His love"
+          },
+          {
+            "dynamic": null,
+            "text": "I am reaping for the harvest deep above"
+          },
+          {
+            "dynamic": null,
+            "text": "With assurance that if here I faithful prove,"
+          },
+          {
+            "dynamic": null,
+            "text": "I shall meet Him face to face."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In His presence I am finding peace sublime"
+          },
+          {
+            "dynamic": null,
+            "text": "With His story cheering others all the time"
+          },
+          {
+            "dynamic": null,
+            "text": "With assurance that in yonder happy clime,"
+          },
+          {
+            "dynamic": null,
+            "text": "I shall meet Him face to face."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I shall meet Him face to face"
+        },
+        {
+          "dynamic": null,
+          "text": "I am trusting in His grace"
+        },
+        {
+          "dynamic": null,
+          "text": "At the end of life’s short race"
+        },
+        {
+          "dynamic": null,
+          "text": "I shall meet Him face to face."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 321,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IGBAGBO ATI IRETI",
+    "meter": "11.11.11.77. & Ref.",
+    "title": "Li ojo ti mo kepe, iwo da mi lohun, Iwo sifi ipa mu mi lara le li okan.",
+    "scripture": "OD. 138:3.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo nko ’rin ti Eni t’o gb’emi mi la,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo ro m’Ore na to so mi di pipe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni ’daniloju pe nigba mba dele"
+          },
+          {
+            "dynamic": null,
+            "text": "Lojukoju ni uno ri."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Mo ngbe ’nu eni Kanna ti mo njuba"
+          },
+          {
+            "dynamic": null,
+            "text": "Lojojo ni mo si nrohin ore Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe lehin gbogbo idanwo aye yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lojukoju ni un o ri."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo ngbe ninu ’mole orun ife Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo si nka fun ojo ’kore ti oke,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti mo ba si je ojo tito nihin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lojukoju ni un o ri."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Niwaju Re, mo nri alafia pipe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Itan Re mu ’nu gbogbo eniyan dun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni ’daniloju pe nile wa loke"
+          },
+          {
+            "dynamic": null,
+            "text": "Lojukoju ni un o ri."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Lojukoju ni uno ri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo gbekel’ or’ofe Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipari ’rin ajo mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lojukoju ni un o ri."
+        }
+      ]
+    }
+  }
+}

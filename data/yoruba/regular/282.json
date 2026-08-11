@@ -1,0 +1,117 @@
+{
+  "id": 282,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IRONUPIWADA ATI IDARIJI",
+  "meter": "S.M.",
+  "title": "Emi korira ara mi, mo si ronupiwada se toto ninu ekuru ati eru.",
+  "scripture": "Job 42:6",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Alaimo ni emi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun Oluwa!"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi ha gbodo sunmo O,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’emi t’eru ese?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Eru ese yi npa"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan buburu mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Yio ha si ti buru to,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’oju Re mimo ni!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Emi o ha si ku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni alainireti?"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo r’ayo ninu iku Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun otosi b’emi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Eje ni ti o ta"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ ise or’ofe Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Le w’elese t’o buruju."
+        },
+        {
+          "dynamic": null,
+          "text": "Le m’okan lile ro."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "pp",
+          "text": "Mo wole l’ese Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "JO k’o dariji mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Nihin l’emi owa titi,"
+        },
+        {
+          "dynamic": null,
+          "text": "’WO O wipe, “Dide”"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

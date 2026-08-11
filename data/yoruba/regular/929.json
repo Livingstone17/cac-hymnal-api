@@ -1,0 +1,138 @@
+{
+  "id": 929,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA FUN ARINRIN-AJO ATI IPINYA",
+  "meter": "S.M.",
+  "title": "Ohun rere ni lati ma fi ope fun Oluwa.",
+  "scripture": "OD. 92:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "A mbe l’aye sibe,"
+        },
+        {
+          "dynamic": null,
+          "text": "A si tun 'ra wa ri?"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo at’iyin fun Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ore ofe Re!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluwa pa wa mo"
+        },
+        {
+          "dynamic": null,
+          "text": "S'ekun ‘gbala nihin"
+        },
+        {
+          "dynamic": "f",
+          "text": "A tun dapo k’a yin Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "A mbe niwaju Re"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Iponju t’a ti ri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iya ti a ti je"
+        },
+        {
+          "dynamic": null,
+          "text": "Ija l’ode, eru n’inu"
+        },
+        {
+          "dynamic": null,
+          "text": "Leyin t’ape kehin!"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Sugbon Jesu fi ‘fe"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o wa n’nu gbogbo re;"
+        },
+        {
+          "dynamic": null,
+          "text": "O si nran wa lowo sibe"
+        },
+        {
+          "dynamic": null,
+          "text": "O nap emi wa mo"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "E je ki a maa fi"
+        },
+        {
+          "dynamic": null,
+          "text": "’Rapada Re s’ogo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti y’o gba wa la de opin,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’a ki o se mo"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "K’a gbe agbelebu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi a o gb’ade;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ka ohun gbogbo s’ofo"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ale jere Jesu."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

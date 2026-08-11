@@ -1,0 +1,280 @@
+{
+  "id": 57,
+  "type": "regular",
+  "english": {
+    "id": 57,
+    "language": "english",
+    "type": "regular",
+    "category": "THE LORD'S DAY & WORSHIP",
+    "meter": null,
+    "title": "How sweet the word of God to hear.",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "How sweet the word of God to hear."
+          },
+          {
+            "dynamic": null,
+            "text": "From the mouth of our friends,"
+          },
+          {
+            "dynamic": null,
+            "text": "That we should gather in Zion"
+          },
+          {
+            "dynamic": null,
+            "text": "To keep the holy day"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Its env’rons and the gates i keep"
+          },
+          {
+            "dynamic": null,
+            "text": "The decorated house"
+          },
+          {
+            "dynamic": null,
+            "text": "The house that we built for our God"
+          },
+          {
+            "dynamic": null,
+            "text": "Where His mercy, to show"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The countryard of the house of joy"
+          },
+          {
+            "dynamic": null,
+            "text": "Where holy tribes went forth"
+          },
+          {
+            "dynamic": null,
+            "text": "On the throne, the son of David"
+          },
+          {
+            "dynamic": null,
+            "text": "Is judging matter there"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He hears our praises and our cries"
+          },
+          {
+            "dynamic": null,
+            "text": "Like His tremendous voice"
+          },
+          {
+            "dynamic": null,
+            "text": "That separate sinners to his doom"
+          },
+          {
+            "dynamic": null,
+            "text": "In tremble we rejoice"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let thy blessing be in the place"
+          },
+          {
+            "dynamic": null,
+            "text": "And joy of often time."
+          },
+          {
+            "dynamic": null,
+            "text": "Let us give friends, and His goodness"
+          },
+          {
+            "dynamic": null,
+            "text": "To all that serves Him there."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My soul’s now pleading for Zion"
+          },
+          {
+            "dynamic": null,
+            "text": "While I am still alive"
+          },
+          {
+            "dynamic": null,
+            "text": "There all the relatives and friends"
+          },
+          {
+            "dynamic": null,
+            "text": "Our Saviour too is there."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 57,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "C.M",
+    "title": "Inu mi dun nigbati won wi fun mi pe, E je ka lo sile Oluwa.",
+    "scripture": "OD 122:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Bi mo ti yo lati gb’oro"
+          },
+          {
+            "dynamic": null,
+            "text": "L’enu awon ore;"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe, “Ni Sion’ni k’a pe si"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a p’ojo mimo mo”"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Mo f’onata at’ekun re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ile t’a se loso,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ile t’a ko fun Olorun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati fi anu han"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "S’agbala ile ayo na,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’eya mimo si lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Omo Dafid’wa lor’ite,"
+          },
+          {
+            "dynamic": null,
+            "text": "O nda ejo nibe."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O gbo iyin at’igbe wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi ohun eru re"
+          },
+          {
+            "dynamic": "Mp",
+            "text": "Ti nya elese sib’egbe,"
+          },
+          {
+            "dynamic": null,
+            "text": "A nyo ni wariri"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "K’ibukun pelu ibe na"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayo nigbakugba;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a fi ore ati ore,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’awon ti nsin nibe"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Okan mi bebe fun Sion’"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigbati emi wa;"
+          },
+          {
+            "dynamic": "F",
+            "text": "Nibe ni ‘batan at’ore"
+          },
+          {
+            "dynamic": null,
+            "text": "At’Olugbala wa."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

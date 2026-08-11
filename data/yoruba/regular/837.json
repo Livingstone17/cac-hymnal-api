@@ -1,0 +1,138 @@
+{
+  "id": 837,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "7.7.7.5.",
+  "title": "Lati inu ibu wa li emi kepe O, Oluwa.",
+  "scripture": "OD. 130:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "‘Wo t’O ku ni Kalfari,"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Wo t’O mbebe f’elese"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ran mi lowow nigb’aini;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu, gbo ‘gbe mi"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ninu ibanuje mi"
+        },
+        {
+          "dynamic": null,
+          "text": "At’okan aigbagbo mi"
+        },
+        {
+          "dynamic": "p",
+          "text": "Em’olori elese"
+        },
+        {
+          "dynamic": null,
+          "text": "Gb’oju mi si O"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ota l’ode, eru n’nu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’ire kan lowo mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo l’O ngb’elese la,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Mo sa to O wa"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Awon iran d’ese pe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won si ir igbala gba;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Won gbo ohun anu Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu mi gbo pelu"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Mo k’aniyan mi le O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo si ngbadura si O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu yo mi n’nu egbe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba mi ki nma ku."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "‘Gbati wahala ba de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigb’ agbara idanwo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati lojo ikeyin"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu, sunmo mi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

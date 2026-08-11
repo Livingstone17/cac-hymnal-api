@@ -1,0 +1,138 @@
+{
+  "id": 861,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA FUN IJO ATI Orile-EDE",
+  "meter": "1.1.1.5.",
+  "title": "Gbo, Oluwa, nigbati mo bafi ohun mi pe: sanu fun mi.",
+  "scripture": "OD. 27:7",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Olorun, Olor’-ofe,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’a nfi ’rele wa o,"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Bojuwo ’le lat’orun;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbo, si gbawala."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "’Gba ba pejo n’ile Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a nso ohun t’o ndun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a nbebe n’ite anu,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Wo wa, gba wa la"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "’Gba’fe Re kun okan wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti a nfe Se ’feTire,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a nwo oke mimo Re,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Baba, gba wa la."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "B’a ba sako jinna lo,"
+        },
+        {
+          "dynamic": "p",
+          "text": "T’ife wa tutu si O,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "F’oju anu Re wo wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "JO dariji wa."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "’Gbati ’banuje ba de"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu idamu aye,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "F’alafia f’okan wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu, gba wa la."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ohun wu k’edun wa je,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ a ngbadura si O,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’opin si ipaya wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbo, si gba wa la."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

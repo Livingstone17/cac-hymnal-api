@@ -1,0 +1,94 @@
+{
+  "id": 765,
+  "language": "english",
+  "type": "regular",
+  "category": "PILGRIM'S JOURNEY",
+  "meter": "11.7.10.8.&Ref",
+  "title": "I must needs go home by the way of the cross",
+  "scripture": "Mk. 10:21",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I must needs go home by the way of the cross,"
+        },
+        {
+          "dynamic": null,
+          "text": "There's no other way but this;"
+        },
+        {
+          "dynamic": null,
+          "text": "I shall ne’er get sight of the Gates of Light,"
+        },
+        {
+          "dynamic": null,
+          "text": "If the way of the cross I miss."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I must needs go on in the blood-sprinkled way,"
+        },
+        {
+          "dynamic": null,
+          "text": "The path that the Saviour trod,"
+        },
+        {
+          "dynamic": null,
+          "text": "If I ever climb to the heights sublime,"
+        },
+        {
+          "dynamic": null,
+          "text": "Where the soul is at home with God,"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Then I bid farewell to the way of the world,"
+        },
+        {
+          "dynamic": null,
+          "text": "To walk in it never more;"
+        },
+        {
+          "dynamic": null,
+          "text": "For my Lord says \"Come,” and I seek my home,"
+        },
+        {
+          "dynamic": null,
+          "text": "Where He waits at the open door"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "The way of the cross leads home,"
+      },
+      {
+        "dynamic": null,
+        "text": "The way of the cross leads home;"
+      },
+      {
+        "dynamic": null,
+        "text": "It is sweet to know, as I onward go,"
+      },
+      {
+        "dynamic": null,
+        "text": "The way of the cross leads home."
+      }
+    ]
+  }
+}

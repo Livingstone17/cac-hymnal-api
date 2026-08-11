@@ -1,0 +1,238 @@
+{
+  "id": 474,
+  "type": "regular",
+  "english": {
+    "id": 474,
+    "language": "english",
+    "type": "regular",
+    "category": "THE WORD OF GOD",
+    "meter": "C.M.",
+    "title": "The Bible everlasting book",
+    "scripture": "Jer 15:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Bible everlasting book,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who knows thy deep secrets?"
+          },
+          {
+            "dynamic": null,
+            "text": "Your beginning on earth who knows?"
+          },
+          {
+            "dynamic": null,
+            "text": "And who can know Thy end?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The secrets of the God of heaven,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ambassador from heaven,"
+          },
+          {
+            "dynamic": null,
+            "text": "The sword that kill’d the sting of death,"
+          },
+          {
+            "dynamic": null,
+            "text": "God’s own image divine."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A book indeed among thousands,"
+          },
+          {
+            "dynamic": null,
+            "text": "A book of ancient days;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou made salvation way so plain"
+          },
+          {
+            "dynamic": null,
+            "text": "To all mankind on earth."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The treasure of the Three-in-One,"
+          },
+          {
+            "dynamic": null,
+            "text": "The blessed Trinity,"
+          },
+          {
+            "dynamic": null,
+            "text": "Do, interpret Thy self to me"
+          },
+          {
+            "dynamic": null,
+            "text": "And all my doubts dispel."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thy pages I’ll open with pray’r,"
+          },
+          {
+            "dynamic": null,
+            "text": "To learn Thy doctrines Lord;"
+          },
+          {
+            "dynamic": null,
+            "text": "The everlasting Book divine,"
+          },
+          {
+            "dynamic": null,
+            "text": "Show me the Saviour’s love."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 474,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "C.M.",
+    "title": "Mo ri Oro Re mo si je won.",
+    "scripture": "Jer. 15:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Bibel’ iwe ayeraye!"
+          },
+          {
+            "dynamic": null,
+            "text": "Tani ler’idi re?"
+          },
+          {
+            "dynamic": null,
+            "text": "Tani le so idide re?"
+          },
+          {
+            "dynamic": null,
+            "text": "Tani le m’opin re?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Asiri Olodumare;"
+          },
+          {
+            "dynamic": null,
+            "text": "Iko Oba orun;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Ida t’o pa oro iku,"
+          },
+          {
+            "dynamic": null,
+            "text": "Aworan Olorun."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Okan ni O larin opo"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwe aye ’gbani,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo l’o s’ona igbala"
+          },
+          {
+            "dynamic": null,
+            "text": "Di mimo f’araye."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Isura ti Metalokan,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Oba nla t ’ O gun wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jo, tumo ara re fun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ’m’ye siyemeji."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ki’m’ si O pelu adura,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki’m’ k’eko ninu re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo iwe ayeraye"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ife Jesu han mi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

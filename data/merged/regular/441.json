@@ -1,0 +1,260 @@
+{
+  "id": 441,
+  "type": "regular",
+  "english": {
+    "id": 441,
+    "language": "english",
+    "type": "regular",
+    "category": "THE KINGDOM OF GOD",
+    "meter": null,
+    "title": "Rejoice, for Jesus reigns",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Rejoice, for Jesus reigns,"
+          },
+          {
+            "dynamic": null,
+            "text": "Enthroned in human hearts;"
+          },
+          {
+            "dynamic": null,
+            "text": "He breaks the prison chains"
+          },
+          {
+            "dynamic": null,
+            "text": "And makes them free indeed;"
+          },
+          {
+            "dynamic": null,
+            "text": "The devil might God’s child oppose,"
+          },
+          {
+            "dynamic": null,
+            "text": "No fear of foe, God’s word goes on."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The work of righteousness,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tidings of truth and peace;"
+          },
+          {
+            "dynamic": null,
+            "text": "For comfort in our life"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall spread all round about;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gentiles and Jews shall all bow down"
+          },
+          {
+            "dynamic": null,
+            "text": "And will worship acceptably."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There’s pow’r with Thee for the"
+          },
+          {
+            "dynamic": null,
+            "text": "Protection of Thine own;"
+          },
+          {
+            "dynamic": null,
+            "text": "And to Thy high decree"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall millions take heed to;"
+          },
+          {
+            "dynamic": null,
+            "text": "The heaven rejoice to see Thy work,"
+          },
+          {
+            "dynamic": null,
+            "text": "The Islands far hear Thy command."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "This perfect heav’nly seed"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall grow to a big tree;"
+          },
+          {
+            "dynamic": null,
+            "text": "Like the blessed leaven"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall spread all o’er the earth;"
+          },
+          {
+            "dynamic": null,
+            "text": "Till God the Son comes back again,"
+          },
+          {
+            "dynamic": null,
+            "text": "It will go on, Amen, Amen."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 441,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "6.6.6.6.8.8.",
+    "title": "Yio si joba ni ile Jakobu titi aiye.",
+    "scripture": "Lk. 1:33",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Eyo Jesu joba"
+          },
+          {
+            "dynamic": null,
+            "text": "’Nu omo eniyan"
+          },
+          {
+            "dynamic": null,
+            "text": "O da ara tubu"
+          },
+          {
+            "dynamic": null,
+            "text": "O so won d’omnira:"
+          },
+          {
+            "dynamic": null,
+            "text": "K’esu koju s’Om’Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lai fota pe, ise Re nlo"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ise ti ododo"
+          },
+          {
+            "dynamic": null,
+            "text": "Oto, alafia"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun rorun aye wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yio tan ka kiri"
+          },
+          {
+            "dynamic": null,
+            "text": "Keferi, ju won o wole"
+          },
+          {
+            "dynamic": null,
+            "text": "Won o jeje gb’ofin Re"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Agbara l’owo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun abo eni Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si ase giga Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "L’opo o kiyesi"
+          },
+          {
+            "dynamic": null,
+            "text": "Orun ayo ri ise Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ekusu rere gb’ofin Re"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Irugbin t’orun yi"
+          },
+          {
+            "dynamic": null,
+            "text": "O fere d’igi nla;"
+          },
+          {
+            "dynamic": null,
+            "text": "Abukun wukara"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko le saitan kiri;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Tit’ Olorun Omo tun wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko le sailo, Amin! Amin!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "id": 968,
+  "type": "regular",
+  "english": {
+    "id": 968,
+    "language": "english",
+    "type": "regular",
+    "category": "HEAVEN",
+    "meter": "7.6.7.6.",
+    "title": "Brief life is here our portion",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Brief life is here our portion;"
+          },
+          {
+            "dynamic": null,
+            "text": "Brief sorrow, short lived care;"
+          },
+          {
+            "dynamic": null,
+            "text": "The life that knows no ending,"
+          },
+          {
+            "dynamic": null,
+            "text": "The tearless life, is there."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O happy retribution!"
+          },
+          {
+            "dynamic": null,
+            "text": "Short toil, eternal rest;"
+          },
+          {
+            "dynamic": null,
+            "text": "For mortals and for sinners"
+          },
+          {
+            "dynamic": null,
+            "text": "A mansion with the bless’d."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And now we fight the battle,"
+          },
+          {
+            "dynamic": null,
+            "text": "But then shall wear the crown"
+          },
+          {
+            "dynamic": null,
+            "text": "Of full and everlasting"
+          },
+          {
+            "dynamic": null,
+            "text": "And passionless renown."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And He, whom now we trust in,"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall then be seen and known;"
+          },
+          {
+            "dynamic": null,
+            "text": "And they that know and see Him"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall have Him for their own."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The morning shall awaken,"
+          },
+          {
+            "dynamic": null,
+            "text": "The shadows flee away,"
+          },
+          {
+            "dynamic": null,
+            "text": "And each true hearted servant"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall shine as doth the day."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There God, our King and Portion,"
+          },
+          {
+            "dynamic": null,
+            "text": "In fullness of His grace,"
+          },
+          {
+            "dynamic": null,
+            "text": "We then shall see forever,"
+          },
+          {
+            "dynamic": null,
+            "text": "And worship face to face."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 968,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN NIPA AWON ENIA OLORUN",
+    "meter": "7.6.7.6.",
+    "title": "Awa ko ni ilu ti o duro pe nihin awa nwa okan ti mbe.",
+    "scripture": "Heb. 13:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Kukuru l’ojaye wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Die l’ojo aro;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Aye ti ko lopin mbe"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibit’ ekun ko si."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "A! ere wo lo to yi"
+          },
+          {
+            "dynamic": null,
+            "text": "Isimi ailopin,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ile nla t’o dara"
+          },
+          {
+            "dynamic": null,
+            "text": "F’elese bi awa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "L’aye yi awa njagun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lorun, ao d’ade,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ade ti ki dibaje,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti yo ma dan titi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Nibe l’awa o gbe ri"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni t’a gbekele,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iye awon t’o ba mo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni yio je tire"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Owuro ojo na mbe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Okunkun y’o ka lo,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Awon olokan pipe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o ma ran bi orun."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "ff",
+            "text": "Olorun at’ipin wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu ekun ore re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibe ni ao ma wo O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ao yin lojukoju."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

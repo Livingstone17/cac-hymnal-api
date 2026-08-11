@@ -1,0 +1,138 @@
+{
+  "id": 379,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "EMI MIMO",
+  "meter": "S.M.",
+  "title": "Sugbon enyin o gba agbara nigbati Emi Mimo ba ba le yin.",
+  "scripture": "Ise A. 1:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Emi alagbara,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa joko ninu mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki O si fun wa n’idande"
+        },
+        {
+          "dynamic": null,
+          "text": "Low’eru on ese"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Emi im’arale,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbe arun ese lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi iwa mimo pipe"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi ife pipe"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "M’ojo na yara de"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ao run ese mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ohun atijo yo koja,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ohun gbogbo d’otun"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "Ese abinibi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pare li okan mi;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Wole, ki O si le jade,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba gbogb’okan mi kan."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluwa, mo fe ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eri pe, mo nse ’re"
+        },
+        {
+          "dynamic": null,
+          "text": "Gegebi ’fe at’oro Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Bo ti to l’oju Re."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "’Ko fe ipo giga;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa fi eyi ke mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ’gbakugba to ba si ya,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Gbami s’orun rere."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

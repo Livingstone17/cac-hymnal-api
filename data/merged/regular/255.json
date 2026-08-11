@@ -1,0 +1,289 @@
+{
+  "id": 255,
+  "type": "regular",
+  "english": {
+    "id": 255,
+    "language": "english",
+    "type": "regular",
+    "category": "SALVATION AND ASSURANCE",
+    "meter": "7.6.7.6.D. & Ref.",
+    "title": "I am not bought with riches",
+    "scripture": "2 Kings 5:26",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I am not bought with riches,"
+          },
+          {
+            "dynamic": null,
+            "text": "Neither silver nor gold;"
+          },
+          {
+            "dynamic": null,
+            "text": "But Christ hath redeemed me,"
+          },
+          {
+            "dynamic": null,
+            "text": "I am safe in His fold."
+          },
+          {
+            "dynamic": null,
+            "text": "In the book of His kingdom,"
+          },
+          {
+            "dynamic": null,
+            "text": "With its pages so fair,"
+          },
+          {
+            "dynamic": null,
+            "text": "Through Jesus my Saviour"
+          },
+          {
+            "dynamic": null,
+            "text": "My name's written there."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My sins, they were many,"
+          },
+          {
+            "dynamic": null,
+            "text": "Like the sands of the sea;"
+          },
+          {
+            "dynamic": null,
+            "text": "But the blood of my Saviour"
+          },
+          {
+            "dynamic": null,
+            "text": "Is sufficient for me."
+          },
+          {
+            "dynamic": null,
+            "text": "For His Promise is written"
+          },
+          {
+            "dynamic": null,
+            "text": "In bright letters that glow,"
+          },
+          {
+            "dynamic": null,
+            "text": "\"Tho’ your sins be as scarlet,"
+          },
+          {
+            "dynamic": null,
+            "text": "I will make them like snow.\""
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh that beautiful city"
+          },
+          {
+            "dynamic": null,
+            "text": "With its mansions of light,"
+          },
+          {
+            "dynamic": null,
+            "text": "With its glorified beings"
+          },
+          {
+            "dynamic": null,
+            "text": "In pure garments of white;"
+          },
+          {
+            "dynamic": null,
+            "text": "Where no evil thing cometh"
+          },
+          {
+            "dynamic": null,
+            "text": "To despoil what is fair,"
+          },
+          {
+            "dynamic": null,
+            "text": "Where the angels are watching,"
+          },
+          {
+            "dynamic": null,
+            "text": "My name’s written there."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "My name’s written there,"
+        },
+        {
+          "dynamic": null,
+          "text": "On the page white and fair;"
+        },
+        {
+          "dynamic": null,
+          "text": "In the book of God’s kingdom,"
+        },
+        {
+          "dynamic": null,
+          "text": "My name’s written there."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 255,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "7.6.7.6.D. & Ref.",
+    "title": "Eyi ha ise akoko ati gba fadaka ati lati gba ASO;",
+    "scripture": "II A. Oba 5:26",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ako fi oro ra mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fadaka on wura,"
+          },
+          {
+            "dynamic": null,
+            "text": "Uno jijakadi f’orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Uno si wo ’nu agbo;"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu iwe Ijoba Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti o Fewa pupo,"
+          },
+          {
+            "dynamic": null,
+            "text": "So fun mi Oluwa mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oko mi ha wa nbe?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Oluwa, ese mi po,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi iyanrin okun."
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon eje Re, Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti to fun gbogbo re."
+          },
+          {
+            "dynamic": null,
+            "text": "’Tori ’WO ti se’leri"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu oro Re pe;"
+          },
+          {
+            "dynamic": null,
+            "text": "”B’ese re pon b’ododo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o fo won fun bi owu.”"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "N’ilu daradara ni"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ opo ’bugbe Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibit’ awon mimo wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Nin’aso funfun won,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ohun eri ko le de"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati b’ewa re je,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Bi t’awon angeli nso,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oko mi ha wa nbe?"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Oko mi ha wa nbe?"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu iwe nla ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwe ti Ijoba Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Oko mi ha wa nbe?"
+        }
+      ]
+    }
+  }
+}

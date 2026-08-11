@@ -1,0 +1,123 @@
+{
+  "id": 18,
+  "language": "yoruba",
+  "type": "various",
+  "category": "ORIN ÌYÌN",
+  "meter": null,
+  "title": "Mo dúró lórí ìlérí Krist' Ọba",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo dúró lórí ìlérí Krist' Ọba"
+        },
+        {
+          "dynamic": null,
+          "text": "Ẹni tí a ó máa yìn títí láéláé"
+        },
+        {
+          "dynamic": null,
+          "text": "Ògo f'Ọlọ́run, èmi yóò máa kọrin"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo dúró lórí ìlérí Rẹ."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo dúró lé ìlérí tí kò lè yẹ̀"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbàtí ìjì 'yèméjì àt'ẹ̀rù bá dé"
+        },
+        {
+          "dynamic": null,
+          "text": "Nípa Ọ̀rọ̀ Rẹ li èmi yóò ṣẹ́gun"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo dúró lórí ìlérí Rẹ."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ìlérí Rẹ là mí lójú láti rí"
+        },
+        {
+          "dynamic": null,
+          "text": "Ìwẹ̀nùmọ́ pípé nínú ẹ̀jẹ̀ Rẹ"
+        },
+        {
+          "dynamic": null,
+          "text": "Ìlérí Rẹ sọ ọkàn mi d'ómìnira"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo dúró lórí ìlérí Rẹ."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo dúró lé ìlérí Krist' Olúwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ìfẹ́ ló fi so mí pọ̀ mọ́ ara Rẹ"
+        },
+        {
+          "dynamic": null,
+          "text": "Nípa ọ̀rọ̀ Rẹ mo nṣẹ́gun lójojúmọ́"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo dúró lórí ìlérí Rẹ."
+        },
+        {
+          "dynamic": null,
+          "text": "Àmín."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Èmi ndúró..."
+      },
+      {
+        "dynamic": null,
+        "text": "(Mo ndúró de 'lérí, Mo ndúró de 'lérí)"
+      },
+      {
+        "dynamic": null,
+        "text": "Èmi ndúró lórí ìlérí Olúwa"
+      },
+      {
+        "dynamic": null,
+        "text": "Èmi ndúró... Èmi ndúró..."
+      },
+      {
+        "dynamic": null,
+        "text": "Èmi ndúró lórí ìlérí Rẹ."
+      }
+    ]
+  }
+}

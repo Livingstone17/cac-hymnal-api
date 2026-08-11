@@ -1,0 +1,236 @@
+{
+  "id": 672,
+  "type": "regular",
+  "english": {
+    "id": 672,
+    "language": "english",
+    "type": "regular",
+    "category": "LOVE FOR CHRIST",
+    "meter": "8.8.8.8.D.",
+    "title": "Jesus, my Lord, my God, my All",
+    "scripture": "John. 15:9",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, my Lord, my God, my All,"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear me, blest Saviour, when I call;"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear me, and from Thy dwelling place"
+          },
+          {
+            "dynamic": null,
+            "text": "Pour down the riches of Thy grace;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus, my Lord, I Thee adore"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh make me love Thee more and more."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, too late I Thee have sought,"
+          },
+          {
+            "dynamic": null,
+            "text": "How can I love Thee as I ought?"
+          },
+          {
+            "dynamic": null,
+            "text": "And how extol Thy matchless fame,"
+          },
+          {
+            "dynamic": null,
+            "text": "The glorious beauty of Thy name?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, what didst Thou find in me,"
+          },
+          {
+            "dynamic": null,
+            "text": "That Thou hast dealt so lovingly?"
+          },
+          {
+            "dynamic": null,
+            "text": "How great the joy that Thou hast brought"
+          },
+          {
+            "dynamic": null,
+            "text": "So far exceeding hope or thought!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, of Thee shall be my song,"
+          },
+          {
+            "dynamic": null,
+            "text": "To Thee my heart and soul belong;"
+          },
+          {
+            "dynamic": null,
+            "text": "All that I have or am is Thine,"
+          },
+          {
+            "dynamic": null,
+            "text": "And Thou, blest Saviour, Thou art mine."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 672,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IFE FUN OLORUN",
+    "meter": "8.8.8.D.",
+    "title": "E duro ninu ife mi.",
+    "scripture": "Jn. 15:9",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu Oluwa, Oba mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Gb’ohun mi nigbati mo npe"
+          },
+          {
+            "dynamic": null,
+            "text": "Gb’ohun mi lati ’bugbe Re"
+          },
+          {
+            "dynamic": null,
+            "text": "RO ’jo ore-ofe sile"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Oluwa mi, mo feran Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ki nle ma feran Re si."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Jesu mo ti jafara ju"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Un o se le fe O, b’o ti ye"
+          },
+          {
+            "dynamic": null,
+            "text": "Em’ o se le gb’ ogo Re ga;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati ewa oruko Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa mi, mo feran Re"
+          },
+          {
+            "dynamic": "f",
+            "text": "Je ki nle ma feran Re si."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu ki l’o ri ninu mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ’fe na fi po to bayi?"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ore Re si mi ti po to!"
+          },
+          {
+            "dynamic": null,
+            "text": "O ta gbogbo ero mi yo"
+          },
+          {
+            "dynamic": "f",
+            "text": "Oluwa mi, mo feran Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ki nle ma feran Re si."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Jesu ’Wo o je orin mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tire laya at'okan mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Tire ni gbogbo ini mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Olugbala, ’Wo ni temi,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Oluwa mi, mo feran Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ki nle ma feran Re si."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

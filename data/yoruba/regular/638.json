@@ -1,0 +1,157 @@
+{
+  "id": 638,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ITARA FUN OLORUN",
+  "meter": "8.8.8.D.",
+  "title": "Nitori ti itara ile re ti je mi tan.",
+  "scripture": "OD. 69:9",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Fun mi n’igbagbp to le so"
+        },
+        {
+          "dynamic": null,
+          "text": "Oke giga di petele;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun mi ni ife adura,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nfe lati tun ’le Re ko;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "K’ife Re bori okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko si gba gbogb’ emi mi kan."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo nfe ife to lagbara,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo nfe itara to gbona,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ki nyo elese n’nu ina,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nja won lowo iparun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ndari won sod’Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nf’eje Jesu pa ’na won."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo fe ra ’gba to lo pada,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ki npe laye nitorina,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nlo ara mi fun awon"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ko ti mo Olugbala;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nfipe mi han lara won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nsi ma mi kik’ife Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gba ebun ati ise mi"
+        },
+        {
+          "dynamic": null,
+          "text": "S’owo rere Re, Oluwa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jeki nma wasu Oro Re,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ki nwa laye fun ogo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nlo gbogbo akoko mi"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ikede Ore elese."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Bu s’okan mi, mu ko gbona,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’O si f’ife mimo kun un!"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Beni un o lo gbogbo ’pa mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o f’itara Tire fe won;"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o si to won si iha Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon agutan t’O ku fun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

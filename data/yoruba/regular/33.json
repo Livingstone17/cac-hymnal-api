@@ -1,0 +1,157 @@
+{
+  "id": 33,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ALE",
+  "meter": "7.7.7.7.7.7",
+  "title": "Iwo o pa mo li alafia pipe, okan eniti o simi le O.",
+  "scripture": "Isa. 26:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "L’alafia l’olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Sin wa ja ose miran;"
+        },
+        {
+          "dynamic": null,
+          "text": "E je k’a bere ‘bukun"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ojo ‘simi ti mbo yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo t’o tobi jule,"
+        },
+        {
+          "dynamic": null,
+          "text": "Apere ayeraye."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "K’a sope opo aanu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti a ri gba l’ose yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Olodumare so wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "O bo wa, O si to wa,"
+        },
+        {
+          "dynamic": "Di",
+          "text": "B’a ti s’alaimore to,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ta nfi ese s’esan fun."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "B’a ti ntoro ifiji"
+        },
+        {
+          "dynamic": null,
+          "text": "L’oruko Olugbala,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi oju anu Re han,"
+        },
+        {
+          "dynamic": null,
+          "text": "Le Ese on ‘tiju lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba wa lowo aniyan"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a le sun l’alafia."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "‘Gbati ile ba si mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’a mo p’o wa n’tosi"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’a le ri ogo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Gbat’a be de ile Re,"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "Nibe, Oluwa fun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "N’itowo ase orun"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jek’iro ‘hinrere Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Gb’elese at’oloto;"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "K’eso or’ofe ma po,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o tan gbogbo arun wa,"
+        },
+        {
+          "dynamic": "F",
+          "text": "K’ojo ‘simi ma ri be"
+        },
+        {
+          "dynamic": null,
+          "text": "Tit’ao de ijo t’orun"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

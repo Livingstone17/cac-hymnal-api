@@ -1,0 +1,115 @@
+{
+  "id": 259,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AYO ATI ISIN",
+  "meter": "9.8.9.8. & Ref.",
+  "title": "E mayo ninu Oluwa nigba gbogbo, mo si tun wi, “E mayo.”",
+  "scripture": "Fili. 4:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O mi nyo ninu Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "’Tori O je iye fun mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun Re dun pupo lati gbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Adun ni lati r’oju Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O ti pe t’O ti nwa mi kiri,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbati mo rin jina s’agbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "O gbe mi wa sile l’apa Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibiti papa tutu wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ire at’anu Re yi mi ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "Or’-ofe Re nsan bi odo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi Re nto, o si nse ’tunu,"
+        },
+        {
+          "dynamic": null,
+          "text": "O mba mi LO si ’bikibi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Emi y’o dabi Re ni ’jo kan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Uno s’eru wu womi kale,"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi di ’gbana uno s’oloto,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni sise oso f’ade Re."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Emi nyo-ninu Re"
+      },
+      {
+        "dynamic": null,
+        "text": "Emi nyo ninu Re"
+      },
+      {
+        "dynamic": null,
+        "text": "Gba gbogbo lo fayo kun okan mi"
+      },
+      {
+        "dynamic": null,
+        "text": "’Tori emi nyo n’nu Re."
+      }
+    ]
+  }
+}

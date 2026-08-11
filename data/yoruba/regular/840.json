@@ -1,0 +1,159 @@
+{
+  "id": 840,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "C.M.",
+  "title": "Ife Tire ni ki a se,",
+  "scripture": "Mat. 26:42",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Baba mi ’gba mba nsako lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Kuro l’ona Re laye yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko mi ki nle wi bayi pe:"
+        },
+        {
+          "dynamic": "p",
+          "text": "“Se ’fe Tire.”"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "B’ipin mi l’aye ba buru,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko mi ki ngba, ki nmase kun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ngbadura to ko mi, wipe:"
+        },
+        {
+          "dynamic": "p",
+          "text": "“Se ’feTire”."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "B’o ku emi nikansoso,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ara on ore ko si;"
+        },
+        {
+          "dynamic": null,
+          "text": "N’iteriba un o ma wipe:"
+        },
+        {
+          "dynamic": null,
+          "text": "“Se ’feTire.”"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "B’O fe gba ohun owo mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun to se owon fun mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Uno fi fun O, se Tire ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "“Se,’fe Tire.”"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Sa fi Emi Re tu mi n’nu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki On ko si ma ba mi gbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyit’o ku, o d’owo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "“Se ’feTire.”"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Tun ’fe mi se lojojumo"
+        },
+        {
+          "dynamic": null,
+          "text": "K’O si mu ohun na kuro"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ko je kemi le wipe:"
+        },
+        {
+          "dynamic": null,
+          "text": "“Se ’fe Tire.”"
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "’Gba t’emi mi ba pin l’aye,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "N’ilu to daraju aye"
+        },
+        {
+          "dynamic": "f",
+          "text": "L’emi o ma korin na titi"
+        },
+        {
+          "dynamic": null,
+          "text": "“Se ’fe Tire.”"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

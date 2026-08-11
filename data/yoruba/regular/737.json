@@ -1,0 +1,75 @@
+{
+  "id": 737,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "7.6.7.5.D. or 13.12.13.12.",
+  "title": "Oru mbo wa nigbati enikan ki yo le sise.",
+  "scripture": "Jn. 9:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Sise ’tori oru mbo! sise li owuro;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sise nigbat’ iri nse; sise n’nu tanna;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sise ki osan t’o pon, sise nigb’orun n ran;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sise ’tori oru mbo! gba ’se o pari."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Sise ’tori oru mbo! sise l’osan gangan;"
+        },
+        {
+          "dynamic": null,
+          "text": "F’akoko rere fun ’se, isimi daju;"
+        },
+        {
+          "dynamic": null,
+          "text": "F’olukuluku igba ni nkan lati pamo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sise ’tori oru mbo! ’gba se o pari"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Sise’tori oru mbo! Sise l’oju ale,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sise ’gbat’ imole wa, ojo bu lo tan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sise titi de opin, sise titi d’ale,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Sise ’gbat’ ile ba nsu, ’gba’se o pari."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

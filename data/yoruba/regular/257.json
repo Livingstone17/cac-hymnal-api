@@ -1,0 +1,96 @@
+{
+  "id": 257,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE ATI IGBALA",
+  "meter": "C.M.",
+  "title": "A won ti o ti gba opolopo ore Ore Ofe ati ebun ododo yio joba ninu iye.",
+  "scripture": "Rom. 5:17",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ore-ofe! b’o ti dun to!"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o gba em’ abosi;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Mo ti sonu, O wa mi ri,"
+        },
+        {
+          "dynamic": null,
+          "text": "O si si mi loju."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Or’ofe ko mi ki m’beru,"
+        },
+        {
+          "dynamic": null,
+          "text": "O si l’eru mi LO"
+        },
+        {
+          "dynamic": null,
+          "text": "B’ore-ofe na ti han to"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigba mo ko gbagbo!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Opo ewu at’ idekun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni mo ti la koja;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Or’-ofe npa mi mo doni"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o si sin mi dele."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Leyin aimoye odun n’be"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a si nran bi orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogb’ ojo tao fi ’yin Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o ju ’gba ’saju lo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

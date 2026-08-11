@@ -1,0 +1,238 @@
+{
+  "id": 572,
+  "type": "regular",
+  "english": {
+    "id": 572,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER & SUPPLICATION",
+    "meter": "L.M.",
+    "title": "From every stormy wind that blows",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "From every stormy wind that blows,"
+          },
+          {
+            "dynamic": null,
+            "text": "From every swelling tide of woes,"
+          },
+          {
+            "dynamic": null,
+            "text": "There is a calm, a sure retreat;"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Tis found beneath the mercy-seat."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There is a place where Jesus sheds"
+          },
+          {
+            "dynamic": null,
+            "text": "The oil of gladness on our heads"
+          },
+          {
+            "dynamic": null,
+            "text": "A place than all beside more sweet"
+          },
+          {
+            "dynamic": null,
+            "text": "It is the blood-stain’d mercy-seat."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There is a spot where spirits blend,"
+          },
+          {
+            "dynamic": null,
+            "text": "And friend holds fellowship with friend;"
+          },
+          {
+            "dynamic": null,
+            "text": "Though sunder’d far, by faith they meet"
+          },
+          {
+            "dynamic": null,
+            "text": "Around one common mercy-seat."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ah, whither could we flee for aid,"
+          },
+          {
+            "dynamic": null,
+            "text": "When tempted, desolate, dismay’d?"
+          },
+          {
+            "dynamic": null,
+            "text": "Or how the hosts of hell defeat,"
+          },
+          {
+            "dynamic": null,
+            "text": "Had suffering saints no mercy-seat!"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There, there on eagle wing we soar,"
+          },
+          {
+            "dynamic": null,
+            "text": "And time and sense seem all no more,"
+          },
+          {
+            "dynamic": null,
+            "text": "And heaven comes down our souls to greet,"
+          },
+          {
+            "dynamic": null,
+            "text": "And glory crowns the mercy-seat."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 572,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA & IPARI ISIN",
+    "meter": "L.M.",
+    "title": "Nibe lemi O pade re, emi o si ba O SORO lati oke ite anu wa.",
+    "scripture": "Eks. 25:22",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ninu gbogbo iji ti nja,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu gbogbo igbi ponju,"
+          },
+          {
+            "dynamic": null,
+            "text": "Abo kan mbe, ti o daju"
+          },
+          {
+            "dynamic": "p",
+            "text": "O wa l’abe ite anu."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ibi kan wa ti Jesu nda"
+          },
+          {
+            "dynamic": null,
+            "text": "Ororo ayo s’ori wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "O dun ju ibi gbogbo lo,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ite-anu t’a f’eje won."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ibi kan wa fun idapo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibi ore npade ore;"
+          },
+          {
+            "dynamic": null,
+            "text": "L’airi ’ra nipa igbagbo,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Nwon y’ ite-anu kanna ka."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "A! nibo ni a ba sa si"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigba ’danwo at’ iponju?"
+          },
+          {
+            "dynamic": null,
+            "text": "A ba se le bori esu"
+          },
+          {
+            "dynamic": "p",
+            "text": "Bo sepe ko si ’te anu."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "A! bi idi l’a fo sibe"
+          },
+          {
+            "dynamic": null,
+            "text": "B’enipe aye ko si mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Orun wa pade okan wa,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ogo si bo ite-anu."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

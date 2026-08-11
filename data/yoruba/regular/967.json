@@ -1,0 +1,138 @@
+{
+  "id": 967,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN NIPA AWON ENIA OLORUN",
+  "meter": "8.9.8.H.",
+  "title": "Nitori ti o pese ilu kan sile fun won",
+  "scripture": "Heb. 11:16",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A nsoro ile ’bukun ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile didan at’ile ewa;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbagbogbo l’a nso t’ogo re"
+        },
+        {
+          "dynamic": "p",
+          "text": "Y’o ti dun to lati de be!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A nsoro ita wura Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oso odi re ti ko l’egbe"
+        },
+        {
+          "dynamic": null,
+          "text": "’Faji re ko se f’enu so;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Y’o ti dun to lati de'be!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A nso p’ese ko si nibe!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’aniyan at’ibanuje,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu 'danwo l'ode, ninu;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Y’o ti dun to lati de ‘be!"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A nsoro orin Iyin re."
+        },
+        {
+          "dynamic": null,
+          "text": "Ti a kole l’orin aye we,"
+        },
+        {
+          "dynamic": "di",
+          "text": "B’o ti wu k'orin wa dun to"
+        },
+        {
+          "dynamic": "p",
+          "text": "Y’o ti dun to lati de’be!"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A nsoro isin ife re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti agbada t’awon mimo nwo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ijo akobi ti oke;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Y’o ti dun to lati de’be"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Oluwa l’onakona,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa se emi wa ye fun orun:"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Laipe awa na yio mo"
+        },
+        {
+          "dynamic": null,
+          "text": "B’o ti dun to lati de ’be."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

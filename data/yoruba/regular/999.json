@@ -1,0 +1,115 @@
+{
+  "id": 999,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ISE ONIGBAGBO",
+  "meter": null,
+  "title": "E ma sowo titi emi ofide",
+  "scripture": "Luk 19:13",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Un o ha lo ni owo ofo?"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nlo pade Jesu be?"
+        },
+        {
+          "dynamic": null,
+          "text": "Nko iti eise ojo kan fun"
+        },
+        {
+          "dynamic": null,
+          "text": "Nko iti mu enikan wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Iku ko lo nderuba mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Tori Jesu ti gba mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe mo nlo ni owo ofo"
+        },
+        {
+          "dynamic": null,
+          "text": "Iro yi mb'okan mi je."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "A! akoko ti mo sonu"
+        },
+        {
+          "dynamic": null,
+          "text": "Mba le pe won pada bo"
+        },
+        {
+          "dynamic": null,
+          "text": "Mba fi won fun Oluwa mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife Re ni mo fe se"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Enyin mimo, tara sise"
+        },
+        {
+          "dynamic": null,
+          "text": "Sise,'gbati se osan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki igbe aye yin to pin"
+        },
+        {
+          "dynamic": null,
+          "text": "So eso fun Oluwa."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "p",
+        "text": "Un o ha lo ni owo ofo?"
+      },
+      {
+        "dynamic": null,
+        "text": "Un o ha pade Jesu be?"
+      },
+      {
+        "dynamic": null,
+        "text": "Ko si eso kan lowo mi"
+      },
+      {
+        "dynamic": null,
+        "text": "Ti mo le mu pade Re?"
+      }
+    ]
+  }
+}

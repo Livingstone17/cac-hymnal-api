@@ -1,0 +1,234 @@
+{
+  "id": 134,
+  "type": "regular",
+  "english": {
+    "id": 134,
+    "language": "english",
+    "type": "regular",
+    "category": "SECOND COMING",
+    "meter": "5.7.6.4.& Ref.",
+    "title": "The Bridegroom comes",
+    "scripture": "Matt. 25:6",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Bridegroom comes"
+          },
+          {
+            "dynamic": null,
+            "text": "O Bride of the Lamb awake"
+          },
+          {
+            "dynamic": null,
+            "text": "The midnight cry is heard"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy sleep forsake"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The marriage day"
+          },
+          {
+            "dynamic": null,
+            "text": "Has come lift up thy head"
+          },
+          {
+            "dynamic": null,
+            "text": "Prepare to enter in"
+          },
+          {
+            "dynamic": null,
+            "text": "The feast is spread."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Shake off earth’s dust"
+          },
+          {
+            "dynamic": null,
+            "text": "And wash thy weary feet"
+          },
+          {
+            "dynamic": null,
+            "text": "Arise, make haste, go forth"
+          },
+          {
+            "dynamic": null,
+            "text": "The Bridegroom greet."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The new song sing"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy triumph has begun"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy tears are wiped away"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy night is done."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Behold the Bridegroom cometh"
+        },
+        {
+          "dynamic": null,
+          "text": "Behold the Bridegroom cometh"
+        },
+        {
+          "dynamic": null,
+          "text": "Behold the Bridegroom cometh"
+        },
+        {
+          "dynamic": null,
+          "text": "Go ye out to meet Him."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 134,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADETI OLUWA",
+    "meter": "5.7.6.4. Ref.",
+    "title": "Wo o, oko iyawo mbo.",
+    "scripture": "Mat 25:6",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oko’yawode!"
+          },
+          {
+            "dynamic": null,
+            "text": "’Yawo Od’agutan dide!"
+          },
+          {
+            "dynamic": null,
+            "text": "A gbo igbe l’oru,"
+          },
+          {
+            "dynamic": null,
+            "text": "Dide, ye sun!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ase ’yawo"
+          },
+          {
+            "dynamic": null,
+            "text": "Se tan, mura sile;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki o ba le wonu"
+          },
+          {
+            "dynamic": null,
+            "text": "Paradise."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "D’iju s’aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati ona re gbogbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Dide yara jade"
+          },
+          {
+            "dynamic": null,
+            "text": "LO pade Re"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Dide korin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Isegun re bere."
+          },
+          {
+            "dynamic": null,
+            "text": "A n’omije re mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Banuje tan."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wo! oko iyawo de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo! oko iyawo de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo! oko iyawo de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jade lo pade Re!"
+        }
+      ]
+    }
+  }
+}

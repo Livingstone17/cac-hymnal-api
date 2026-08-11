@@ -1,0 +1,284 @@
+{
+  "id": 622,
+  "type": "regular",
+  "english": {
+    "id": 622,
+    "language": "english",
+    "type": "regular",
+    "category": "HEALING",
+    "meter": "S.M.",
+    "title": "Thy work, Almighty God",
+    "scripture": "Isa. 38:19",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thy work, Almighty God"
+          },
+          {
+            "dynamic": null,
+            "text": "Is till unsearchable"
+          },
+          {
+            "dynamic": null,
+            "text": "All things work together for good"
+          },
+          {
+            "dynamic": null,
+            "text": "Of them that do Thy will."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "You see my illness, Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "My sickness and sufferings"
+          },
+          {
+            "dynamic": null,
+            "text": "The pains I bear both day and night"
+          },
+          {
+            "dynamic": null,
+            "text": "No sleep would come to me."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Consider my trouble"
+          },
+          {
+            "dynamic": null,
+            "text": "O, Thou great physician"
+          },
+          {
+            "dynamic": null,
+            "text": "Tell me, like king Hezekiah"
+          },
+          {
+            "dynamic": null,
+            "text": "I God, have heard Thy pray’rs."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Behold all my helpers"
+          },
+          {
+            "dynamic": null,
+            "text": "And my physician too"
+          },
+          {
+            "dynamic": null,
+            "text": "Tell me like King Hezekiah"
+          },
+          {
+            "dynamic": null,
+            "text": "That I have seen thy tears."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "See not my shortcomings"
+          },
+          {
+            "dynamic": null,
+            "text": "Forgive me all my sins"
+          },
+          {
+            "dynamic": null,
+            "text": "Heal me like King Hezekiah"
+          },
+          {
+            "dynamic": null,
+            "text": "Add more days to my life."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Make me useful for Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "After this my illness"
+          },
+          {
+            "dynamic": null,
+            "text": "And if my work on earth is done"
+          },
+          {
+            "dynamic": null,
+            "text": "Take me to glory land."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 622,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA FUN IWOSAN",
+    "meter": "S.M.",
+    "title": "Alaye, alaye, on ni yio yin O.",
+    "scripture": "Isa. 38:19",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Ise Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awamaridi ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun gbogbo ni mu ’re wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’eni to se ’fe Re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "O ri ailera mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Aisan at’aigbadun"
+          },
+          {
+            "dynamic": null,
+            "text": "Irora mi losan loru,"
+          },
+          {
+            "dynamic": null,
+            "text": "Orun ko si l’oju."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Wo wahala mi yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo Onisegun nla,"
+          },
+          {
+            "dynamic": null,
+            "text": "So fun mi bi t’ Hesikaya"
+          },
+          {
+            "dynamic": null,
+            "text": "“Mo gbo adura re”."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "W’awon to nsike mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati onisegun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wi fun mi bi t’ Hesikaya,"
+          },
+          {
+            "dynamic": "pp",
+            "text": "“Mo ti r’omije re ”"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Ma wo ailera mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Dari ese ji mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo mi san bit’ Hesikaya"
+          },
+          {
+            "dynamic": null,
+            "text": "Si bukun ojo mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si bukun ojo mi."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Mu mi wulo fun O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lehin ilera mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ise mi l’aye si d’opin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu mi wo ’nu ogo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

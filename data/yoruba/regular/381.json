@@ -1,0 +1,157 @@
+{
+  "id": 381,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "EMI MIMO",
+  "meter": "8.8.8.8.8.8.",
+  "title": "Ki ise ami ati ise iyanu ki o ma se li Oruko Jesu",
+  "scripture": "Ise A. 4:30.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Awa pejo s’iwaju Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati kede ’gbala kikun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati jewo ore ta gba"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa Oruko nla Jesu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Tewo gb’ope wa, Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Te ongbe okan wa lorun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Awa mbe O, lakoko yi"
+        },
+        {
+          "dynamic": null,
+          "text": "F’agbara Pentikpsti han;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbati awon ti ongbe ngbe"
+        },
+        {
+          "dynamic": null,
+          "text": "Ri ’dariji on ’wenumo,"
+        },
+        {
+          "dynamic": null,
+          "text": "La oju awon afoju,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si eti awon to di ’ti."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Awon ti eru ese npa"
+        },
+        {
+          "dynamic": null,
+          "text": "Mbe nihin lati gba ’wosan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo awon ta npon loju"
+        },
+        {
+          "dynamic": null,
+          "text": "Lo wa fun idasile won"
+        },
+        {
+          "dynamic": null,
+          "text": "Soro ’wosan ki gbogbo won"
+        },
+        {
+          "dynamic": null,
+          "text": "Le gba iwenumo okan."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "F’igboya fawon ’ranse Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won wasu tokan tokan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Na owo Re lati wosan"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ise ‘yanu se l’oko Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka ri agbara Re loni"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka le gbe oruko Re ga."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Awa nduro bi O ti wi"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ko ri fun wa b’oro Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’aigbagbo tab’ igberaga"
+        },
+        {
+          "dynamic": null,
+          "text": "Mase dena agbara Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Joba ninu okan gbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa mbe O. Emi Mimo"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

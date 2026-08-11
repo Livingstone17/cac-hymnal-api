@@ -1,0 +1,117 @@
+{
+  "id": 698,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IDARIJI",
+  "meter": "S.M.",
+  "title": "Nigbati nwon ko si ni ti nwon o san, Tinu-tinu li o dariji awon mejeji.",
+  "scripture": "Lk. 7:42",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O fun mi l’edidi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbese nla ti mo je"
+        },
+        {
+          "dynamic": null,
+          "text": "B’o ti fun mi, O si rerin"
+        },
+        {
+          "dynamic": "p",
+          "text": "Pe; Mase gbagbe Mi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O fun mi l’edidi"
+        },
+        {
+          "dynamic": null,
+          "text": "O san igbese na"
+        },
+        {
+          "dynamic": null,
+          "text": "B’o ti fun mi O si rerin"
+        },
+        {
+          "dynamic": null,
+          "text": "Wipe; ma ranti Mi!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Un o p’edidi na mo"
+        },
+        {
+          "dynamic": null,
+          "text": "B’igbese tile tan;"
+        },
+        {
+          "dynamic": null,
+          "text": "O nso ife Eni t’o san"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbese na fun mi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Mo wo mo si rerin"
+        },
+        {
+          "dynamic": "p",
+          "text": "Mo tun wo mo sokun"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Eri ife Re si mi ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o toju re titi."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ki tun s’edidi mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon iranti ni!"
+        },
+        {
+          "dynamic": "f",
+          "text": "Pe gbogbo igbese mi ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Imanueli san."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

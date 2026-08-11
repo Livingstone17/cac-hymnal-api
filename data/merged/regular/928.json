@@ -1,0 +1,154 @@
+{
+  "id": 928,
+  "type": "regular",
+  "english": {
+    "id": 928,
+    "language": "english",
+    "type": "regular",
+    "category": "TRAVEL & GUIDANCE",
+    "meter": "8.8.8.8.",
+    "title": "Be thou with me where I go",
+    "scripture": "Ps. 7:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Be thou with me where I go,"
+          },
+          {
+            "dynamic": null,
+            "text": "Teach Thou me what I ought to do"
+          },
+          {
+            "dynamic": null,
+            "text": "Listen to my words of complaint"
+          },
+          {
+            "dynamic": null,
+            "text": "And guide my feet into Thy paths."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Grant me abundance of Thy love"
+          },
+          {
+            "dynamic": null,
+            "text": "Be my protection ever ore"
+          },
+          {
+            "dynamic": null,
+            "text": "Put Thou my seal within my heart"
+          },
+          {
+            "dynamic": null,
+            "text": "And let Thy spirit be with me."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Do, teach me, dear Lord, how to pray,"
+          },
+          {
+            "dynamic": null,
+            "text": "Help me to believe Thee wholly"
+          },
+          {
+            "dynamic": null,
+            "text": "That I might hate things Thou hatest"
+          },
+          {
+            "dynamic": null,
+            "text": "And love those things which Thou lovest."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 928,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA FUN ARINRIN-AJO ATI IPINYA",
+    "meter": "L.M",
+    "title": "Abo mi mbe lodo Olprun",
+    "scripture": "O.D 7.10.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Pelu mi nibiti mo nlo;"
+          },
+          {
+            "dynamic": null,
+            "text": "KO mi l’ohun t’emi o pe"
+          },
+          {
+            "dynamic": null,
+            "text": "Pase ero at’oro mi"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o f ese mi le ona Re"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fi opo ife Re fun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Maa se alabo mi laelae"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi edidi Re s’aya mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jeki Emi Re pelu mi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "KO mi bi a ti gbadura,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si jeki emi gba O gbo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nkorira nkan t’O ko fe"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki n si fe ohun ti O fe"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

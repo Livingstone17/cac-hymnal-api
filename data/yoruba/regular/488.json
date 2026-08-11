@@ -1,0 +1,128 @@
+{
+  "id": 488,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "8.7.8.7.4.7.",
+  "title": "Eni ti o ba gbagbo, ti a ba si baptisi re yio la; sugbon eniti ko ba gbagbo yio jebi.",
+  "scripture": "Mk. 16:16",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wo, awon t’o wo 'so ala"
+        },
+        {
+          "dynamic": null,
+          "text": "Won duro leti odo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won k’eyin s'aye at’esu"
+        },
+        {
+          "dynamic": null,
+          "text": "Won ntele Atebomi;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Won si nreti."
+        },
+        {
+          "dynamic": null,
+          "text": "Lati se ase Jesu."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wo bi won ti duro l’eru,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon pelu ireti,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won mo pe Olugbala won"
+        },
+        {
+          "dynamic": null,
+          "text": "L’Opase odo lilo."
+        },
+        {
+          "dynamic": "f",
+          "text": "Jordan’tutu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon igbagbo gbona."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Si wo awon arakunrin"
+        },
+        {
+          "dynamic": null,
+          "text": "Egbon won ninu Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo bi won ti na 'wo ife"
+        },
+        {
+          "dynamic": null,
+          "text": "Won sa ti dabi won ri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nisisiyi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won ny’ayo idariji."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Lo tele Olugbala yin;"
+        },
+        {
+          "dynamic": null,
+          "text": "E f’oju igbagbo ri;"
+        },
+        {
+          "dynamic": null,
+          "text": "A! orun si, Emi Baba"
+        },
+        {
+          "dynamic": null,
+          "text": "Sinke lat’ oke wipe,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "“Awon wonyi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ayanle omo Mi.”"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

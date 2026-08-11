@@ -1,0 +1,160 @@
+{
+  "id": 451,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "6.6.6.6.D.",
+  "title": "Emi o si pelu enu re, Emi o si ko o li eyiti iwo o wi.",
+  "scripture": "Eks. 4:12",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Tan ’mole Re si wa"
+        },
+        {
+          "dynamic": null,
+          "text": "L’oni yi, Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ara Re han wa"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu oro mimo Re:"
+        },
+        {
+          "dynamic": null,
+          "text": "Jo m’okan wa gbona,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka ma wo oju Re"
+        },
+        {
+          "dynamic": null,
+          "text": "K’awon ’mode le ko"
+        },
+        {
+          "dynamic": null,
+          "text": "Iyanu ore Re"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Mi si wa, Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ina emi mimo;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ka le fi okan kan"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbe oruko Re ga;"
+        },
+        {
+          "dynamic": null,
+          "text": "JO fi eti igbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’okan ironu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun awon ti a nko"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ohun nla t’O ti se."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ba ni so Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro Re ti a nso;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jeki eko wa je"
+        },
+        {
+          "dynamic": null,
+          "text": "Gegebi oro Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’awon agutan Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Le ma mo ohun Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibit’Onto won si"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ki won si le ma yo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gbe ’nu wa Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ife Re je tiwa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo nikan la o fi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ipa wa gbogbo sin;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’iwa wa je eko,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun awon omo Re,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Ko si ma kede Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu gbogbo okan."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

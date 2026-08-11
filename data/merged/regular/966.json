@@ -1,0 +1,276 @@
+{
+  "id": 966,
+  "type": "regular",
+  "english": {
+    "id": 966,
+    "language": "english",
+    "type": "regular",
+    "category": "HEAVEN",
+    "meter": "C.M & Ref",
+    "title": "O Paradise! O Paradise!",
+    "scripture": "Phi 1:23",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Paradise! O Paradise!"
+          },
+          {
+            "dynamic": null,
+            "text": "Who doth not crave for rest?"
+          },
+          {
+            "dynamic": null,
+            "text": "Who would not seek the happy land"
+          },
+          {
+            "dynamic": null,
+            "text": "Where they that loved are blest?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Paradise! O Paradise!"
+          },
+          {
+            "dynamic": null,
+            "text": "The world is growing old;"
+          },
+          {
+            "dynamic": null,
+            "text": "Who would not be at rest and free"
+          },
+          {
+            "dynamic": null,
+            "text": "Where love is never cold."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Paradise! O Paradise!"
+          },
+          {
+            "dynamic": null,
+            "text": "I want to sin no more,"
+          },
+          {
+            "dynamic": null,
+            "text": "I want to be as pure on earth"
+          },
+          {
+            "dynamic": null,
+            "text": "As on thy spotless shore."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Paradise. O Paradise,"
+          },
+          {
+            "dynamic": null,
+            "text": "I shall not wait for long;"
+          },
+          {
+            "dynamic": null,
+            "text": "E’en now the loving may catch"
+          },
+          {
+            "dynamic": null,
+            "text": "Faint fragments of Thy song,"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord Jesus, King of Paradise,"
+          },
+          {
+            "dynamic": null,
+            "text": "O Keep me in Thy love,"
+          },
+          {
+            "dynamic": null,
+            "text": "And guide me to that happy land"
+          },
+          {
+            "dynamic": null,
+            "text": "Of perfect rest above."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Where loyal hearts and true"
+        },
+        {
+          "dynamic": null,
+          "text": "Stand ever in the light,"
+        },
+        {
+          "dynamic": null,
+          "text": "All rapture through and through,"
+        },
+        {
+          "dynamic": null,
+          "text": "In God’s most holy sight?"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 966,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN NIPA AWON ENIA OLORUN",
+    "meter": "C.M. & Ref.",
+    "title": "Mo ni ife lati lo ki emi wa lodo Kristi.",
+    "scripture": "Fili. 1:23",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Paradise; paradise,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tani ko fe ’simi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tani ko fe ’le ayo na"
+          },
+          {
+            "dynamic": null,
+            "text": "Ile alabukun."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Paradise! Paradise!"
+          },
+          {
+            "dynamic": "p",
+            "text": "Aye ndarugbo lo."
+          },
+          {
+            "dynamic": null,
+            "text": "Tani ko si fe lo simi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nib’ife ki tutu."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Paradise! Paradise"
+          },
+          {
+            "dynamic": "p",
+            "text": "Mo fe ki nye d’ese"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo fe ki nwa lodo Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "Li ebute mimo."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Paradise! Paradise!"
+          },
+          {
+            "dynamic": null,
+            "text": "Un ko ni duro pe mo"
+          },
+          {
+            "dynamic": null,
+            "text": "Nisiyi b’enipe mo ngbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun orin orun."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Jesu Oba Paradise"
+          },
+          {
+            "dynamic": null,
+            "text": "Pa mi mo n’nu ‘fe Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu mi de ile ayo na,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nib’isimi l’oke."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ni b’awon oloto"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa lae ninu ’mole"
+        },
+        {
+          "dynamic": null,
+          "text": "Won nyo nigbagbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Niwaju Olorun."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": 565,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "11.11.11.11.",
+  "title": "IWO SO mi di aye gege bi Oro Re",
+  "scripture": "OD. 119:25",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Fun mi n’iwa mimo; igbona okan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Suru ninu iya; aro fun ese;"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbagbo n’nu Jesu! ki nmo ’toju Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo n’nu isin Re, emi adura."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Fun mi l’okan OPE, igbekele Krist’"
+        },
+        {
+          "dynamic": null,
+          "text": "Itara f’ogo Re; ’reti n’n’ Oro Re,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ekun fun iya Re; ’rora f’ogbe Re;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Irele n’nu ’danwo; Iyin fun ’ranwo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Fun mi n’iwa funfun, fun mi n’isegun,"
+        },
+        {
+          "dynamic": null,
+          "text": "We abawon mi nu, fa ’fe mi s’orun."
+        },
+        {
+          "dynamic": null,
+          "text": "Mu mi ye ’joba Re, ki nwulo fun O."
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nj’ alabukunfun; ki ndabi Jesu."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,115 @@
+{
+  "id": 828,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "11.11.11.11 & Ref",
+  "title": "lya igba isisiyi ko ye latifi se aka we ogo ti a ofi han wa.",
+  "scripture": "Rom. 8:18",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Nigbati ‘gbi aye yi ba nyi lu o,"
+        },
+        {
+          "dynamic": null,
+          "text": "To si dabi enipe gbogbo re pin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka ibukun re, siro won l’okokan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ise Oluwa yo je ’yanu fun o"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Eru aniyan ha nwo ’kan re l’orun!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ise t’a pe o si ha soro fun O;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka ’bukun re, ’yemeji yo si fo lo,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Orin iyin ni yo si gb’enu re kan."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "’Gbat’ o ba nwo awon oloro aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ronu oro ti Jesu ti se leri;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka ibukun re, owo ko le ra won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ere re l’orun ati ’le re l’oke."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ninu gbogbo ayidayida aye,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Mase foya, Olorun tobi julo;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ka ’bukun re, awon angel’ yo to o"
+        },
+        {
+          "dynamic": null,
+          "text": "Won yo si ran o lowo titi d’opin."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "Ka ’bukun re, ka won l’okokan,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ka ’bukun re, wo ’se Olorun;"
+      },
+      {
+        "dynamic": null,
+        "text": "Ka ’bukun re, ka won l’okokan,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ka ’bukun re, wa ri ’se t’Olorun se."
+      }
+    ]
+  }
+}

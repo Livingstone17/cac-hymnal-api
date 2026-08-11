@@ -1,0 +1,276 @@
+{
+  "id": 580,
+  "type": "regular",
+  "english": {
+    "id": 580,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER & SUPPLICATION",
+    "meter": "7.7.7.7.",
+    "title": "Be ready to plead Thy cause",
+    "scripture": "Luke 18:41",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Be ready to plead Thy cause,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus wants to hear Thy prayer,"
+          },
+          {
+            "dynamic": null,
+            "text": "He has said that you should pray,"
+          },
+          {
+            "dynamic": null,
+            "text": "For that reason, He will hear."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "You are coming to the King,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bring all your supplications,"
+          },
+          {
+            "dynamic": null,
+            "text": "His grace is most abundant"
+          },
+          {
+            "dynamic": null,
+            "text": "No one ever asks too much."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I start with my load of sin"
+          },
+          {
+            "dynamic": null,
+            "text": "Let the blood that Thou has shed"
+          },
+          {
+            "dynamic": null,
+            "text": "Wash away my guilt of sin."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I am seeking peace from Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus, Saviour, take my heart,"
+          },
+          {
+            "dynamic": null,
+            "text": "Establish Thy throne within."
+          },
+          {
+            "dynamic": null,
+            "text": "Reign Thou as King in my heart."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In my pilgrimage on earth."
+          },
+          {
+            "dynamic": null,
+            "text": "May Thy love my comfort be,"
+          },
+          {
+            "dynamic": null,
+            "text": "My loving Shepherd and Friend,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lead me to my journey's end."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Show what you want me to do,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bestow on me renewed health"
+          },
+          {
+            "dynamic": null,
+            "text": "Establish me in the faith,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let me die a righteous death."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 580,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA & IPARI ISIN",
+    "meter": "7.7.7.7.",
+    "title": "Kini iwo nfe ti emi iba se fun o.",
+    "scripture": "Lk. 18:41",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mura ebe, okan mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu nfe gb’adura re;"
+          },
+          {
+            "dynamic": null,
+            "text": "O ti pe k’o gbadura,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nitorina yio gbo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "L’odo Oba n’iwo mbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa lopolopo ebe;"
+          },
+          {
+            "dynamic": null,
+            "text": "Be l’ore-ofe Re po,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko s’eni ti bere ju."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Mo t’ibi eru bere;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba mi ni eru ese;"
+          },
+          {
+            "dynamic": "di",
+            "text": "Ki eje t’O’ta sile"
+          },
+          {
+            "dynamic": null,
+            "text": "We ebi okan mi nu."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "S’odo Re, mo wa ’simi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa, gba aya mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibe, ni ki O joko"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma nikan joba nibe."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "B’eniyan ti nri ‘ra re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni inu awojiji,"
+          },
+          {
+            "dynamic": null,
+            "text": "Be ni k’O yo ‘s’okan mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ya aworan Re sibe."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "N’irin ajo mi l’aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ ife Re ma tu mi n’nu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi Ore at’ Oluso"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu mi d’opin irin mi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "id": 893,
+  "type": "regular",
+  "english": {
+    "id": 893,
+    "language": "english",
+    "type": "regular",
+    "category": "DEDICATION OF A CHURCH",
+    "meter": "S.M.D.",
+    "title": "Christ is our Cornerstone",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Christ is our Cornerstone,"
+          },
+          {
+            "dynamic": null,
+            "text": "On Him alone we build;"
+          },
+          {
+            "dynamic": null,
+            "text": "With His true saints alone"
+          },
+          {
+            "dynamic": null,
+            "text": "The courts of heaven are filled;"
+          },
+          {
+            "dynamic": null,
+            "text": "On His great love our hopes we place"
+          },
+          {
+            "dynamic": null,
+            "text": "Of present grace and joys above."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh then with hymns of praise"
+          },
+          {
+            "dynamic": null,
+            "text": "These hallowed courts shall ring;"
+          },
+          {
+            "dynamic": null,
+            "text": "Our voices we will raise"
+          },
+          {
+            "dynamic": null,
+            "text": "The Three in One to sing;"
+          },
+          {
+            "dynamic": null,
+            "text": "And thus proclaim in joyful song"
+          },
+          {
+            "dynamic": null,
+            "text": "Both loud and long, that glorious Name."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Here, gracious God, do Thou"
+          },
+          {
+            "dynamic": null,
+            "text": "Forevermore draw nigh;"
+          },
+          {
+            "dynamic": null,
+            "text": "Accept each faithful vow,"
+          },
+          {
+            "dynamic": null,
+            "text": "And mark each suppliant sigh;"
+          },
+          {
+            "dynamic": null,
+            "text": "In copious shower on all who pray,"
+          },
+          {
+            "dynamic": null,
+            "text": "Each holy day, Thy blessings pour."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Here may we gain from Heav’n,"
+          },
+          {
+            "dynamic": null,
+            "text": "The grace which we implore;"
+          },
+          {
+            "dynamic": null,
+            "text": "And may that grace, once given,"
+          },
+          {
+            "dynamic": null,
+            "text": "Be with us evermore;"
+          },
+          {
+            "dynamic": null,
+            "text": "Until that day when all the blest"
+          },
+          {
+            "dynamic": null,
+            "text": "To endless rest are called away."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 893,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IYASIMIMO ILE OLORUN",
+    "meter": "6.6.6.6.8.8.",
+    "title": "Ibukun ni fun awon ti ngbe inu ile R.",
+    "scripture": "OD. 84:4",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Kristi n’ipile wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lori Re lao kole,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon mimo nikan"
+          },
+          {
+            "dynamic": null,
+            "text": "L’o ngb’ agbala orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ireti wa"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ore aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ayo ti mbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa n’nu ’fe Re"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Agbala mimo yi"
+          },
+          {
+            "dynamic": null,
+            "text": "Yo ho f’orin iyin;"
+          },
+          {
+            "dynamic": null,
+            "text": "A o korin iyin s’l"
+          },
+          {
+            "dynamic": null,
+            "text": "Metalokan mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Be lao f’orin"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayo kede"
+          },
+          {
+            "dynamic": null,
+            "text": "Oruko Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi aye."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olorun Olore,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’iyesimi nihin:"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba eje t’a mu wa"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ebe wa gbogbo;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’O si f’opo"
+          },
+          {
+            "dynamic": null,
+            "text": "’Bukun dahun"
+          },
+          {
+            "dynamic": null,
+            "text": "Adura wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigba gbogbo."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Nihin je k’ore Re"
+          },
+          {
+            "dynamic": null,
+            "text": "T’a ntoro lat’ orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Bo s’ori wa lekan"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko ma si tun lo mo"
+          },
+          {
+            "dynamic": "di",
+            "text": "Tit’ojona"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ao s’akojo"
+          },
+          {
+            "dynamic": "p",
+            "text": "Awon mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "Sib’isimi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

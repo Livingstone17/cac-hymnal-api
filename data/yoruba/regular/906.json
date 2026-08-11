@@ -1,0 +1,107 @@
+{
+  "id": 906,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE SI ISE IRANSE",
+  "meter": "11.10.11.10.11.10.",
+  "title": "E LO wasu ihinrere fun gbogbo eda.",
+  "scripture": "Mk. 16:15",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Yo awon ti nsegbe, sajo eni nku,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "F’anu ja won kuro ninu ese;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ke f’awon ti nsina gb’eni subu ro,"
+        },
+        {
+          "dynamic": null,
+          "text": "So fun won pe, Jesu le gba won la"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Bi won tile gan, sibe O nduro"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati gb’omo t’o ronupiwada"
+        },
+        {
+          "dynamic": "p",
+          "text": "Sa fitara ro won, si ro won jeje,"
+        },
+        {
+          "dynamic": null,
+          "text": "On o dariji bi won je gbagbo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ero okan eda ti esu te pa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ore-ofe le tun mu pada;"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan ti o gb’ogbe, t’a fowo ife"
+        },
+        {
+          "dynamic": null,
+          "text": "At’inu rere soji, y’o korin."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Yo awon ti nsegbe - ise tire ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa yio f’agbara fun o;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi suru ro won pada s’ona toro,"
+        },
+        {
+          "dynamic": null,
+          "text": "So f’asako p’Olugbala ti ku."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "p",
+        "text": "Yo awon ti nsegbe, sajo eni nku,"
+      },
+      {
+        "dynamic": "cr",
+        "text": "Alanu ni Jesu, yio gbala."
+      }
+    ]
+  }
+}

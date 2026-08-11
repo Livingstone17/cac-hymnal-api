@@ -1,0 +1,96 @@
+{
+  "id": 376,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "EMI MIMO",
+  "meter": "L.M.",
+  "title": "lye awon ti a fi Emi Mimo Olorun to, awon ni ise omo Olorun.",
+  "scripture": "Rom. 8:14.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Emi Mimo’Daba orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa mu itunu sokale;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Se oga at’Oluto wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma pelu gbogbo ero wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jo fi otito Re han wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka le fe, ka si m’ona Re,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Gbin ife toto s’okan wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka ma le pada lehin Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Mu wa ka to ona mimo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ta le gba d’odo Olorun:"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu wa to Krist’ ona iye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Maje ki awa sina lo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Mu wa t’Olorun ’simi wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka le ma ba gbe titi lae;"
+        },
+        {
+          "dynamic": null,
+          "text": "To wa s’orun, ka le n’ipin"
+        },
+        {
+          "dynamic": null,
+          "text": "L’OWO Otun Olorun wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

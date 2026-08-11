@@ -1,0 +1,136 @@
+{
+  "id": 192,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE SI IRONUPIWADA",
+  "meter": "11.11.11.9 & Ref.",
+  "title": "Nitori ailabawon li ebun ati ipe Olorun.",
+  "scripture": "Rom 11:29",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ipe t’o ni 'bukunl’aoke orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ipe t’o ni ‘bukun li emi npe wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "O fi agbara fun eni ti n sare"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’o ba gbagbo, fun 0 ni."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "O ti f’eje Re ‘yebiye se ‘laja"
+        },
+        {
+          "dynamic": null,
+          "text": "Omo Olorun ti sise igbala"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo ise naa ti pari, o pari"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Lati gba 'bukun na, fun o ni."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Y’o gba enl t’o ba gbagbo la d’opin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Otito Olorun ti sise igbala"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo ise na ti pari, o pari"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Eni t’o ba gbagbo, fun o ni"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ma siyemeji mo, wa’ do Re loni,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Kuro ninu ese re patapata"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Tori anu Re nla, y’o dariji o,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o si s’amona re de orun"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Lohun ni ‘le ogo ao korin ‘yin Re,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Li ohun isegun; lae ati lae,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’ipe na tile pe, sibe titun ni,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Ogo, Aleluya, fun o ni"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "Fun o ni ara fun O ni."
+      },
+      {
+        "dynamic": null,
+        "text": "Gbekele 'leri Re to daju (ara mi)"
+      },
+      {
+        "dynamic": null,
+        "text": "FUN o ni, ma, fun o ni"
+      },
+      {
+        "dynamic": null,
+        "text": "Eni t’o ba gbogbo, fun o ni."
+      }
+    ]
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "id": 109,
+  "type": "regular",
+  "english": {
+    "id": 109,
+    "language": "english",
+    "type": "regular",
+    "category": "THE TRINITY",
+    "meter": null,
+    "title": "Give glory to the Father",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Give glory to the Father"
+          },
+          {
+            "dynamic": null,
+            "text": "By whom we are made to live,"
+          },
+          {
+            "dynamic": null,
+            "text": "He hears the prayers of youths"
+          },
+          {
+            "dynamic": null,
+            "text": "He listens to their sweet songs"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Give glory unto the son"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus Christ Thou art our King"
+          },
+          {
+            "dynamic": null,
+            "text": "Come ye sing aloud the song"
+          },
+          {
+            "dynamic": null,
+            "text": "Unto the Lamb of sinners"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Glory be to Holy Ghost"
+          },
+          {
+            "dynamic": null,
+            "text": "Like the day of Pentecost"
+          },
+          {
+            "dynamic": null,
+            "text": "Stir up the souls of the youths"
+          },
+          {
+            "dynamic": null,
+            "text": "Fill their lips with holy songs"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Glory be to God on high"
+          },
+          {
+            "dynamic": null,
+            "text": "Three in one and one in three"
+          },
+          {
+            "dynamic": null,
+            "text": "For the gospel of our Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "And our God’s eternal love."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 109,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "7.7.7.7.",
+    "title": "Ogo ni fun Olorun loke orun.",
+    "scripture": "Lk. 2:14.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "E fi ogo fun Baba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa Eni ti a wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "O ngbo adura ewe,"
+          },
+          {
+            "dynamic": null,
+            "text": "O nf’eti si orin won."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "E fi ogo fun Omo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Kristi, ’Wo ni Oba wa;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "E wa, e korin s’oke,"
+          },
+          {
+            "dynamic": null,
+            "text": "S’Od’agutan elese"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ogo fun Emi Mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi ojo Pentikosti;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ru aya awon ewe,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’orin mimo s’ete won."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "ff",
+            "text": "Ogo ni l’oke orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun Eni Metalokan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nitori ihin rere,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati ife, Olorun."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

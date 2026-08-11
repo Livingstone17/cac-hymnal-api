@@ -1,0 +1,238 @@
+{
+  "id": 461,
+  "type": "regular",
+  "english": {
+    "id": 461,
+    "language": "english",
+    "type": "regular",
+    "category": "THE WORD OF GOD",
+    "meter": null,
+    "title": "Father of mercies in Thy word",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Father of mercies in Thy word"
+          },
+          {
+            "dynamic": null,
+            "text": "What endless glory shines!"
+          },
+          {
+            "dynamic": null,
+            "text": "For ever be Thy name adored"
+          },
+          {
+            "dynamic": null,
+            "text": "For these celestial lines."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Here the springs of consolation rise"
+          },
+          {
+            "dynamic": null,
+            "text": "To cheer the fainting mind;"
+          },
+          {
+            "dynamic": null,
+            "text": "And thirsty souls receive supplies"
+          },
+          {
+            "dynamic": null,
+            "text": "And sweet refreshment find."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Here the Redeemer's welcome voice"
+          },
+          {
+            "dynamic": null,
+            "text": "Spreads heavenly peace around;"
+          },
+          {
+            "dynamic": null,
+            "text": "And life and everlasting joys"
+          },
+          {
+            "dynamic": null,
+            "text": "Attend the blissful sound."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh may these heav’nly pages be"
+          },
+          {
+            "dynamic": null,
+            "text": "My ever dear delight;"
+          },
+          {
+            "dynamic": null,
+            "text": "And still new beauties may I see,"
+          },
+          {
+            "dynamic": null,
+            "text": "And still increasing light."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Divine Instructor, gracious God,"
+          },
+          {
+            "dynamic": null,
+            "text": "Be Thou for ever near;"
+          },
+          {
+            "dynamic": null,
+            "text": "Teach me to love Thy sacred word,"
+          },
+          {
+            "dynamic": null,
+            "text": "And view my Saviour there."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 461,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "CM",
+    "title": "Ilana re li o ti nse orin mi ni ile atipo mi.",
+    "scripture": "OD. 119:54",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Baba orun nin’ oro Re"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ogo ailopin ntan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi lae la ma yin O"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun Bibeli Mimo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Opo ’tunu wa ninu re"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun okan alare;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo okan ti ongbe ngbe"
+          },
+          {
+            "dynamic": null,
+            "text": "Nri omi iye mu."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "To wa s’orun ka le n’ipin"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibi t’ayo gbe wa:"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu wa de odo Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ka simi n’nu Re lae."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Iba le ma je ayo mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati ma ka titi;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ki nma ri ogbon titun ko"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu re lojojumo."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oluwa Oluko orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mase jina si mi:"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko mi lati fe oro Re ."
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nri Jesu nibe."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

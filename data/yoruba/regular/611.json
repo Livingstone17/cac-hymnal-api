@@ -1,0 +1,117 @@
+{
+  "id": 611,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IWOSAN",
+  "meter": "L.M.",
+  "title": "Won si to wa lati iha gbogbo wa.",
+  "scripture": "Mk. 1:45",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Jesu, ‘Wo Onisegun nla"
+        },
+        {
+          "dynamic": null,
+          "text": "T'olokunrun nf’ailera mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigba aisan at’irora"
+        },
+        {
+          "dynamic": null,
+          "text": "O se dida ara fun won."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Afoju, aro, alaisan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won ko sai ri ’toju Re gba,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Torina, awa s’odo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "A ntoro anu Re nikan."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Irora ti ’WO la koja,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu, ’WO le se ’wosan re"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon to nw’onisegun nla"
+        },
+        {
+          "dynamic": null,
+          "text": "Jo masai se iwosan won."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Oluwa, je ki irora"
+        },
+        {
+          "dynamic": null,
+          "text": "M’alaisan tubo sun mo O;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki owo egba Re kokan"
+        },
+        {
+          "dynamic": null,
+          "text": "Fa asako sunm’odo Re."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Se ’wosan okan to gb’ogbe"
+        },
+        {
+          "dynamic": null,
+          "text": "Si gba okan ese wa la;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "F’OPO ilera Re fun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki le ma yin O titi lae."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

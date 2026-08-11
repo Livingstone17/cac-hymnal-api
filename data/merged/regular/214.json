@@ -1,0 +1,193 @@
+{
+  "id": 214,
+  "type": "regular",
+  "english": {
+    "id": 214,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "11.11.11.5. & Ref.",
+    "title": "Come to the Savior, make no delay",
+    "scripture": "Mark 10:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come to the Savior, make no delay;"
+          },
+          {
+            "dynamic": null,
+            "text": "Here in His Word He has shown us the way;"
+          },
+          {
+            "dynamic": null,
+            "text": "Here in our midst He’s standing today,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tenderly saying, “Come!”"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "“Suffer the children!” oh, hear His voice!"
+          },
+          {
+            "dynamic": null,
+            "text": "Let ev’ry heart leap forth and rejoice;"
+          },
+          {
+            "dynamic": null,
+            "text": "And let us freely make Him our choice;"
+          },
+          {
+            "dynamic": null,
+            "text": "Do not delay, but come."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Think once again, He’s with us today;"
+          },
+          {
+            "dynamic": null,
+            "text": "Heed now His blest command, and obey;"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear now His accents tenderly say,"
+          },
+          {
+            "dynamic": null,
+            "text": "“Will you, My children, come?”"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Joyful, joyful will the meeting be,"
+        },
+        {
+          "dynamic": null,
+          "text": "When from sin our hearts are pure and free;"
+        },
+        {
+          "dynamic": null,
+          "text": "And we shall gather, Savior, with Thee,"
+        },
+        {
+          "dynamic": null,
+          "text": "In our eternal home."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 214,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "9.9.9.6.D.",
+    "title": "E wa sodo mi gbogbo enyin ti nsise, ti a si di eru wuwo le lori Emi o si fi isimi fun nyin.",
+    "scripture": "Mat. 11:28",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "W a s’odo Jesu, mase duro;"
+          },
+          {
+            "dynamic": null,
+            "text": "L’oro Re l’o ti fona han wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oduro li arin wa loni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Onwi pele pe, wa!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Jek’omode wa! E gb’ohun Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jek’okan gbogbo kun fun ayo,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a si yan Jesu l’ayanfe wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ema duro, e wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ranti p’O wa pelu wa loni,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ eti s’ofin Re, k’o si pamo;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Gbo b’ohun Re ti nwi pele pe"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyin omo Mi wa. ."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ipade wa yio je ayo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gb’okan wa ba bo L’OWO ese."
+        },
+        {
+          "dynamic": null,
+          "text": "T’a o si wa pelu Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu, N’ile ayeraye!"
+        }
+      ]
+    }
+  }
+}

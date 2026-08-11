@@ -1,0 +1,196 @@
+{
+  "id": 548,
+  "type": "regular",
+  "english": {
+    "id": 548,
+    "language": "english",
+    "type": "regular",
+    "category": "JESUS OUR SHEPHERD",
+    "meter": "8.7.8.7.",
+    "title": "Jesus, Thou that feedeth Thy flock",
+    "scripture": "John 10:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, Thou that feedeth Thy flock"
+          },
+          {
+            "dynamic": null,
+            "text": "Like the kind and good shepherd"
+          },
+          {
+            "dynamic": null,
+            "text": "Who gives to them Thy tender care"
+          },
+          {
+            "dynamic": null,
+            "text": "And embraces the young ones."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Receive these children, we pray Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Draw them to Thy dear embrace,"
+          },
+          {
+            "dynamic": null,
+            "text": "We have the blest assurance that"
+          },
+          {
+            "dynamic": null,
+            "text": "No evil can harm them there."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There, they will never go astray,"
+          },
+          {
+            "dynamic": null,
+            "text": "The lion will not hunt them,"
+          },
+          {
+            "dynamic": null,
+            "text": "And let Thy compassionate love"
+          },
+          {
+            "dynamic": null,
+            "text": "Be their portion all their life."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In Thy green pastures up on high"
+          },
+          {
+            "dynamic": null,
+            "text": "Let them find a place of rest;"
+          },
+          {
+            "dynamic": null,
+            "text": "Let them eat the green, tender grass"
+          },
+          {
+            "dynamic": null,
+            "text": "And drink waters of Thy love."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 548,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN FUN AWON OMODE",
+    "meter": "8.7.8.7.",
+    "title": "Emi ni Oluso-agutan rere",
+    "scripture": "Jn. 10:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu, ’Wo ti mbo agbo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ olus’agutan rere,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ’sike awon t’o dera,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ’gb’awon odo mora."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "JOWO! gba omode wonyi,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’aanu gba won mo aya;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbangba l’o daniloju pe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ewu ki y’o wu won n’be."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Nibe, won ko ni sako mo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ekun ki y’o le pa won;"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ki ’ronu ife nla Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Dabo won lona aye."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "N’nu papa Re oke orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ki wo ri ‘bi ‘simi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki won j’oko tutu yoyo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki won m’omi ife Re."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

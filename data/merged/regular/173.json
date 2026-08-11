@@ -1,0 +1,238 @@
+{
+  "id": 173,
+  "type": "regular",
+  "english": {
+    "id": 173,
+    "language": "english",
+    "type": "regular",
+    "category": "NEW YEAR / TRUST",
+    "meter": "S.M.",
+    "title": "My times are in Thy hand;",
+    "scripture": "Ps 31:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My times are in Thy hand;"
+          },
+          {
+            "dynamic": null,
+            "text": "My God, I wish them there;"
+          },
+          {
+            "dynamic": null,
+            "text": "My life, my friends, my soul I leave"
+          },
+          {
+            "dynamic": null,
+            "text": "Entirely to Thy care."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My times are in Thy hand;"
+          },
+          {
+            "dynamic": null,
+            "text": "Whatever they may be;"
+          },
+          {
+            "dynamic": null,
+            "text": "Pleasing or painful, dark or bright,"
+          },
+          {
+            "dynamic": null,
+            "text": "As best may seem to Thee."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My times are in Thy hand;"
+          },
+          {
+            "dynamic": null,
+            "text": "Why should I doubt or fear?"
+          },
+          {
+            "dynamic": null,
+            "text": "My Father’s hand will never cause"
+          },
+          {
+            "dynamic": null,
+            "text": "His child a needless tear."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My times are in Thy hand,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus, the crucified!"
+          },
+          {
+            "dynamic": null,
+            "text": "Those hands my cruel sins had pierced"
+          },
+          {
+            "dynamic": null,
+            "text": "Are now my guard and guide."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My times are in Thy hand,"
+          },
+          {
+            "dynamic": null,
+            "text": "I’ll always trust in Thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "And, after death, at Thy right hand"
+          },
+          {
+            "dynamic": null,
+            "text": "I shall forever be."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 173,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN ODUN TITUN",
+    "meter": "S.M.",
+    "title": "Igba mi mbe li OWO Re.",
+    "scripture": "OD. 31:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Igba mi d’owo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo fe k’O wa nibe;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo f’ara, ore, emi mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Si abe iso Re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Igba mi d’owo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyi t’o wu k'o je,"
+          },
+          {
+            "dynamic": null,
+            "text": "Didun ni tabi kikoro."
+          },
+          {
+            "dynamic": null,
+            "text": "B’O ba ti ri p’o to"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Igbami d’owo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi y’o se beru?"
+          },
+          {
+            "dynamic": "p",
+            "text": "Baba ki o jek'omo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Sokun li anidi"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Igba mi d’owo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu t’a kan mo gi;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Owo na t’ese mi dalu"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa di alabo mi."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Igba mi d’owo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo ni ngo gbekele,"
+          },
+          {
+            "dynamic": null,
+            "text": "Leyin iku, low’ otun Re"
+          },
+          {
+            "dynamic": null,
+            "text": "L’em’ o wa titi lae."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

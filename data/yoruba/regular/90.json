@@ -1,0 +1,159 @@
+{
+  "id": 90,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "C.M",
+  "title": "Emi o si fi Ota sarin iwo ati obirin na, ati sarin iru-Omo re ati iru-Omo re. On o foo li ori, iwo yio si pa a ni gigise",
+  "scripture": "Gen. 3:15.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Iyin f Eni mimo julo"
+        },
+        {
+          "dynamic": null,
+          "text": "L’oke ati ni ‘le;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro Re gbogbo je ’yanu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogb’ ona Re daju."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ogbon Olorun ti po to"
+        },
+        {
+          "dynamic": "p",
+          "text": "’Gbat’ eniyan subu;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Adam’ keji wa s’oju ’ja ."
+        },
+        {
+          "dynamic": "f",
+          "text": "Ati lati gbala."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ogbon ife! p’eran ara"
+        },
+        {
+          "dynamic": "p",
+          "text": "T’o gbe Adam’ subu"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Tun b’ota ja ija otun"
+        },
+        {
+          "dynamic": "f",
+          "text": "K’o ja, k’o si s’egun."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ati p’ebun t’o j’or-ofe"
+        },
+        {
+          "dynamic": null,
+          "text": "So ara di otun"
+        },
+        {
+          "dynamic": "p",
+          "text": "Olorun papa tikare"
+        },
+        {
+          "dynamic": null,
+          "text": "J’Olorun ninu wa."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ife ’yanu! ti Eni ti"
+        },
+        {
+          "dynamic": null,
+          "text": "O pa ota eniyan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu awo awa eniyan"
+        },
+        {
+          "dynamic": null,
+          "text": "Je irora f’eniyan."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Nikoko, ninu ogba ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati l’ori igi"
+        },
+        {
+          "dynamic": "cr",
+          "text": "T’o si ko wa lati jiya"
+        },
+        {
+          "dynamic": "p",
+          "text": "T’o ko wa lati ku."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Iyin f’Eni mimo julo"
+        },
+        {
+          "dynamic": null,
+          "text": "L’oke ati nile"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro Re gbogbo je ’yanu"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogb’ ona Re daju."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

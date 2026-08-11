@@ -1,0 +1,75 @@
+{
+  "id": 181,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ODUN TITUN",
+  "meter": "C.M.",
+  "title": "Je ki ise Re ki o han si awon Omo-odo Re.",
+  "scripture": "OD. 90:16",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olorun at’ ireti mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro Re l’onje mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Owo Re gbe mi ro l’ewe"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati l’odomode."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Sibe mo nrohun iyanu"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O nseni ododun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo fi ojo mi ti o ku"
+        },
+        {
+          "dynamic": null,
+          "text": "S’iso Tire nikan."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ma ko mi, nigba ’gbara ye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ewu baba mi,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Ki ogo Re ran yi mi ka"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbati mo ba ku."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

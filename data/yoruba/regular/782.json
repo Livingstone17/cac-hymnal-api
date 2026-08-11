@@ -1,0 +1,106 @@
+{
+  "id": 782,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "15.9.15.9. & Ref.",
+  "title": "Awon eni irapada Oluwa yio pada, nwon o wa si Sioni ti awon ti orin.",
+  "scripture": "Isa. 35:10",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O ti dun to lati mo Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’O gba mi la,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Jojumo Okan mi kun f ayo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo ni lati ri pe O mba ihi lo sibikibi,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Jojumo ogo ni f’Oluwa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O ti dun to ki O wa nitosi nigba idanwo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka sa gbagbo ka si gbadura;"
+        },
+        {
+          "dynamic": null,
+          "text": "O ti dun to ki a ma gbe n’nU"
+        },
+        {
+          "dynamic": null,
+          "text": "Kristi nigbakugba"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’O ma fi ogo orun kun wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Y’o ti dun to lati pade Re l’ebute ogo na"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa yo pade l’aipinya mo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Orin ogo, ogo, ogo la o ma ko titi lae"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ilu ologo ti Baba."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "O ti dun to lati ma ba rin,"
+      },
+      {
+        "dynamic": null,
+        "text": "O ti dun to lati ma ba rin,"
+      },
+      {
+        "dynamic": null,
+        "text": "Y’O ma se amona mi"
+      },
+      {
+        "dynamic": null,
+        "text": "N’nu ’mole at’okunkun;"
+      },
+      {
+        "dynamic": null,
+        "text": "O ti dun to lati ma ba rin."
+      }
+    ]
+  }
+}

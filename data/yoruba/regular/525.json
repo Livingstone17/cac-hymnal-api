@@ -1,0 +1,96 @@
+{
+  "id": 525,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "7.7.7.7.",
+  "title": "O gbe owo Re le won O si sure fun won",
+  "scripture": "Mk. 10:16",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu fe mi, mo mo be,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bibeli l’o so fun mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Tire l’awon omode,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Won ko l’agbara On ni."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Jesu femi En’t’O ku"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati si orun sile;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Yio we ese mi nu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki omo Re wole."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Jesu fe mi sibe si,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi emi tile s’aisan;"
+        },
+        {
+          "dynamic": null,
+          "text": "L’or’akete aisan mi"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Y’o t’ite Re wa so mi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu fe mi, y’o duro"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mi ni gbogb’ ona mi:"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba mba f’aye yi sile,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’O mu mi rele orun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

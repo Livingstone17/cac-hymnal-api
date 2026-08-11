@@ -1,0 +1,238 @@
+{
+  "id": 280,
+  "type": "regular",
+  "english": {
+    "id": 280,
+    "language": "english",
+    "type": "regular",
+    "category": "REPENTANCE",
+    "meter": "C.M.",
+    "title": "O Saviour, like the publican",
+    "scripture": "Luke 18:13",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Saviour, like the publican,"
+          },
+          {
+            "dynamic": null,
+            "text": "I lift my heart to Thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "In Thy mercy and in Thy grace,"
+          },
+          {
+            "dynamic": null,
+            "text": "Be merciful to me."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I smite, O Lord, my eager heart,"
+          },
+          {
+            "dynamic": null,
+            "text": "It’s broken and in tears;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lord deliver my aching heart,"
+          },
+          {
+            "dynamic": null,
+            "text": "And have mercy on me."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In shame, I confess all my sins,"
+          },
+          {
+            "dynamic": null,
+            "text": "Grant me Thy hope, O Lord;"
+          },
+          {
+            "dynamic": null,
+            "text": "I plead because of Jesus’ blood,"
+          },
+          {
+            "dynamic": null,
+            "text": "Be merciful to me."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I am the chiefest of sinners,"
+          },
+          {
+            "dynamic": null,
+            "text": "Plentiful are my sins;"
+          },
+          {
+            "dynamic": null,
+            "text": "Because of the death of Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, have mercy on me."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Beneath the cross of Christ I stand,"
+          },
+          {
+            "dynamic": null,
+            "text": "Its shadow, my delight;"
+          },
+          {
+            "dynamic": null,
+            "text": "And God whose mercy is boundless"
+          },
+          {
+            "dynamic": null,
+            "text": "Has had mercy on me."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 280,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IRONUPIWADA ATI IDARIJI",
+    "meter": "C.M.",
+    "title": "Olorun sanu fun elese",
+    "scripture": "Lk. 18:13",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oluwa, b’agbowode ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo gb’okan mi le O:"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa, f ore-ofe wi,"
+          },
+          {
+            "dynamic": "p",
+            "text": "K’ o se anu fun ml."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo lu aiduro aya mi,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ekun at’ irora;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o gb’okan mi ’nu irora,"
+          },
+          {
+            "dynamic": "p",
+            "text": "K’o se anu fun mi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "N’itiju mo jew’ ese mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "JO fun mi n’ ireti;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo be, ’tori eje Jesu,"
+          },
+          {
+            "dynamic": "p",
+            "text": "K’o se anu fun mi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Olori elese ni mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ese mi papoju;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nitori iku Jesu wa,"
+          },
+          {
+            "dynamic": "p",
+            "text": "K’o se anu fun mi."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mo duro ti agbelebu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nko sa fojiji re:"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti Olorun t’o po l’anu,"
+          },
+          {
+            "dynamic": "p",
+            "text": "O ti sanu fun mi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

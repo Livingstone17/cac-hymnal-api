@@ -1,0 +1,95 @@
+{
+  "id": 289,
+  "language": "english",
+  "type": "regular",
+  "category": "CHILDREN'S HYMN",
+  "meter": "7.7.7.7. & Ref.",
+  "title": "Children of Jerusalem",
+  "scripture": "Matthew 21:15",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Children of Jerusalem"
+        },
+        {
+          "dynamic": null,
+          "text": "Sang the praise of Jesus’ Name:"
+        },
+        {
+          "dynamic": null,
+          "text": "Children, too, of modern days"
+        },
+        {
+          "dynamic": null,
+          "text": "Join to sing the Saviour’s praise."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "We are taught to love the Lord,"
+        },
+        {
+          "dynamic": null,
+          "text": "We are taught to read His Word;"
+        },
+        {
+          "dynamic": null,
+          "text": "We are taught the way to Heav’n:"
+        },
+        {
+          "dynamic": null,
+          "text": "Praise for all to God be giv’n."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Parents, teachers, old and young,"
+        },
+        {
+          "dynamic": null,
+          "text": "All unite to swell the song;"
+        },
+        {
+          "dynamic": null,
+          "text": "Higher and yet higher rise,"
+        },
+        {
+          "dynamic": null,
+          "text": "Till hosannas fill the skies."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "no": null,
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Hark, hark, hark, while infant voices sing,"
+      },
+      {
+        "dynamic": null,
+        "text": "Hark, hark, hark, while infant voices sing"
+      },
+      {
+        "dynamic": null,
+        "text": "Loud hosannas, loud hosannas,"
+      },
+      {
+        "dynamic": null,
+        "text": "Loud hosannas to our King."
+      }
+    ]
+  }
+}

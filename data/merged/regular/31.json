@@ -1,0 +1,233 @@
+{
+  "id": 31,
+  "type": "regular",
+  "english": {
+    "id": 31,
+    "language": "english",
+    "type": "regular",
+    "category": "EVENING HYMNS",
+    "meter": null,
+    "title": "The radiant morn hath pass’d Away",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The radiant morn hath pass’d Away"
+          },
+          {
+            "dynamic": null,
+            "text": "And spend too soon her golden store;"
+          },
+          {
+            "dynamic": null,
+            "text": "The shadows of departing day:"
+          },
+          {
+            "dynamic": null,
+            "text": "Creep on once more"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Our life is but an autumn day:"
+          },
+          {
+            "dynamic": null,
+            "text": "Its glorious moon how quicly past"
+          },
+          {
+            "dynamic": null,
+            "text": "Lead us, O Christ, Thou living Way,"
+          },
+          {
+            "dynamic": null,
+            "text": "Safe home at lat"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O by Thy soul-inspiring grace"
+          },
+          {
+            "dynamic": null,
+            "text": "Uplight our hearts to realms on high"
+          },
+          {
+            "dynamic": null,
+            "text": "Help us to look to that bring plase"
+          },
+          {
+            "dynamic": null,
+            "text": "Beyond the sky"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Where light, and life and joy and Peace"
+          },
+          {
+            "dynamic": null,
+            "text": "In undivided empire reign,"
+          },
+          {
+            "dynamic": null,
+            "text": "And throning angles never cease"
+          },
+          {
+            "dynamic": null,
+            "text": "Their deathless strain;"
+          },
+          {
+            "dynamic": null,
+            "text": "Where saints are cloth’d in spotless White"
+          },
+          {
+            "dynamic": null,
+            "text": "And ev’ning shadows never fall;"
+          },
+          {
+            "dynamic": null,
+            "text": "Where Thou, eternal Light of Lights"
+          },
+          {
+            "dynamic": null,
+            "text": "Art Lord of all"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 31,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN ALE",
+    "meter": "8.8.8.4",
+    "title": "Oorun ki yio pa o nigba Osan, tabi osupa nigba oru.",
+    "scripture": "OD 121:6",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oro didan ti rekoja;"
+          },
+          {
+            "dynamic": null,
+            "text": "Wawa l’akoko na fo lo,"
+          },
+          {
+            "dynamic": "Di",
+            "text": "Bi osan si ti nkoja lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nile nsu bo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Kukuru, l’ojo aye wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Were l’osan re nde opin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Krist’ Wo ti se Ona iye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sin wa de ‘le."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Jo fi ore-ofe Re nla"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbe okan wa b’ilu t’erun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Je k’a ma wo ‘le didan ni"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti mbe l’oke."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Nibi ‘mole, iye ayo"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ alafia gbe njoba,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’awon  angel’ ko dekun ‘ko"
+          },
+          {
+            "dynamic": null,
+            "text": "Orin iyin."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "T’awon mimo wa ‘so ala,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti okunkun ale ki su,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ‘Wo ‘Mole ayeraye"
+          },
+          {
+            "dynamic": null,
+            "text": "Je Oluwa."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

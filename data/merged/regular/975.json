@@ -1,0 +1,276 @@
+{
+  "id": 975,
+  "type": "regular",
+  "english": {
+    "id": 975,
+    "language": "english",
+    "type": "regular",
+    "category": "HEAVEN",
+    "meter": "8.7.8.7. & Ref.",
+    "title": "Shall we gather at the river",
+    "scripture": "Rev. 22:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Shall we gather at the river"
+          },
+          {
+            "dynamic": null,
+            "text": "Where bright angel feet have trod;"
+          },
+          {
+            "dynamic": null,
+            "text": "With its crystal tide for ever"
+          },
+          {
+            "dynamic": null,
+            "text": "Flowing by the throne of God!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "On the margin of the river,"
+          },
+          {
+            "dynamic": null,
+            "text": "Guided by our Shepherd King,"
+          },
+          {
+            "dynamic": null,
+            "text": "We will walk and worship ever,"
+          },
+          {
+            "dynamic": null,
+            "text": "His dear footsteps following."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There beside the tranquil river,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mirror of the Saviour’s face,"
+          },
+          {
+            "dynamic": null,
+            "text": "Happy hearts, no more to sever,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sing of glory and of grace."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "But before we gain the river,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lay we every burden down;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus, here from sin deliver"
+          },
+          {
+            "dynamic": null,
+            "text": "Those whom there Thy grace will crown."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Soon we'll reach the crystal river,"
+          },
+          {
+            "dynamic": null,
+            "text": "Soon our pilgrimage will cease;"
+          },
+          {
+            "dynamic": null,
+            "text": "Soon our golden harpstrings quiver"
+          },
+          {
+            "dynamic": null,
+            "text": "With the melody of peace."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Yes, we’ll gather at the river,"
+        },
+        {
+          "dynamic": null,
+          "text": "The beautiful, the beautiful river;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gather with the saints at the river"
+        },
+        {
+          "dynamic": null,
+          "text": "That flows by the throne of God."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 975,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN NIPA AWON ENIA OLORUN",
+    "meter": "8.7.8.7 & Ref.",
+    "title": "Odo omi iye mimo, o mo gara bi Krista",
+    "scripture": "Ifi. 22:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "A o pade l’eti odo"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ese angeli ti te;"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o mo gara bi Kristali"
+          },
+          {
+            "dynamic": null,
+            "text": "L’eba ite Olorun."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "L’eti bebe odo na yi"
+          },
+          {
+            "dynamic": null,
+            "text": "Pel’Olus’agutan wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "A o ma rin a o ma sin"
+          },
+          {
+            "dynamic": null,
+            "text": "B’a ti ntele ’pase Re"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Nje l’eba odo tutu na,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ao r’oju Olugbala;"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi wa ki o pinya mo"
+          },
+          {
+            "dynamic": null,
+            "text": "Yio korin ogo Re"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "K’a to de odo didan na,"
+          },
+          {
+            "dynamic": null,
+            "text": "A o s’eru wa kale;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Jesu y’o gba eru ese"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon ti O de l’ade."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A fe de odo didan na,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Rin-ajo wa fere pin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan wa fere kun f’orin"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayo at’Alafia."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A o pade l’eti odo"
+        },
+        {
+          "dynamic": null,
+          "text": "Odo didan; odo didan na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pel’awon mimo l’eba odo"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o nsan l’eba ite ni."
+        }
+      ]
+    }
+  }
+}

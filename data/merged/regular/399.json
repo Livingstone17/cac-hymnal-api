@@ -1,0 +1,238 @@
+{
+  "id": 399,
+  "type": "regular",
+  "english": {
+    "id": 399,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "11.8.11.8. & Ref.",
+    "title": "Are you weary, are you heavy hearted?",
+    "scripture": "John 14:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Are you weary, are you heavy hearted?"
+          },
+          {
+            "dynamic": null,
+            "text": "Tell it to Jesus, tell it to Jesus."
+          },
+          {
+            "dynamic": null,
+            "text": "Are you grieving over joys departed?"
+          },
+          {
+            "dynamic": null,
+            "text": "Tell it to Jesus alone."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Do the tears flow down your cheeks unbidden?"
+          },
+          {
+            "dynamic": null,
+            "text": "Tell it to Jesus, tell it to Jesus."
+          },
+          {
+            "dynamic": null,
+            "text": "Have you sins that to men’s eyes are hidden?"
+          },
+          {
+            "dynamic": null,
+            "text": "Tell it to Jesus alone."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Do you fear the gathering clouds of sorrow?"
+          },
+          {
+            "dynamic": null,
+            "text": "Tell it to Jesus, tell it to Jesus."
+          },
+          {
+            "dynamic": null,
+            "text": "Are you anxious what shall be tomorrow?"
+          },
+          {
+            "dynamic": null,
+            "text": "Tell it to Jesus alone."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Are you troubled at the thought of dying?"
+          },
+          {
+            "dynamic": null,
+            "text": "Tell it to Jesus, tell it to Jesus."
+          },
+          {
+            "dynamic": null,
+            "text": "For Christ’s coming kingdom are you sighing?"
+          },
+          {
+            "dynamic": null,
+            "text": "Tell it to Jesus alone."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Tell it to Jesus, tell it to Jesus,"
+        },
+        {
+          "dynamic": null,
+          "text": "He is a Friend that’s well known."
+        },
+        {
+          "dynamic": null,
+          "text": "You’ve no other such a friend or brother,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tell it to Jesus alone."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 399,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IHINRERE",
+    "meter": "10.10.10.7 & Ref.",
+    "title": "E mase je ki Okan yin daru.",
+    "scripture": "Jn. 14:1.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Aw re mu O, okan re poruru"
+          },
+          {
+            "dynamic": null,
+            "text": "So fun Jesu, SO fun Jesu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ibanuje dipo ayo fun O?"
+          },
+          {
+            "dynamic": null,
+            "text": "SO fun Jesu nikan."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Asun-dekun omije lo nsun bi?"
+          },
+          {
+            "dynamic": null,
+            "text": "SO fun Jesu, SO fun Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo l’ese ti enikan ko mo?"
+          },
+          {
+            "dynamic": null,
+            "text": "SO fun Jesu nikan."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "IWO nfoya ’banuje ti mbe bi?"
+          },
+          {
+            "dynamic": null,
+            "text": "SO fun Jesu, SO fun Jesu:"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo ns’aniyan ojo ola bi?"
+          },
+          {
+            "dynamic": null,
+            "text": "SO fun Jesu nikan."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Ironu iku nda o lamu bi?"
+          },
+          {
+            "dynamic": null,
+            "text": "So fun Jesu, SO fun Jesu:"
+          },
+          {
+            "dynamic": null,
+            "text": "O nsaferi ijoba Jesu bi?"
+          },
+          {
+            "dynamic": null,
+            "text": "So fun Jesu nikan."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "SO fun Jesu, SO fun Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "On l’Oro ti o mo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko si Ore"
+        },
+        {
+          "dynamic": null,
+          "text": "Tabi ’yekan bi Re"
+        },
+        {
+          "dynamic": null,
+          "text": "SO fun Jesu nikan."
+        }
+      ]
+    }
+  }
+}

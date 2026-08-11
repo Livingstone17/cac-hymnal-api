@@ -1,0 +1,157 @@
+{
+  "id": 464,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "8.8.8.D.",
+  "title": "Gbogbo iwe mimo ti o ni imisi Olorun li o si ni ere fun eko.",
+  "scripture": "II Tim. 3:16",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Nipa imisi Re, l’awon"
+        },
+        {
+          "dynamic": null,
+          "text": "Mimo igbani k’oro Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’o ti wa latetekose"
+        },
+        {
+          "dynamic": null,
+          "text": "Be lo wa titi d’isiyi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Iye ti mbe n’nu oro na"
+        },
+        {
+          "dynamic": null,
+          "text": "JO, mi si inu Okan wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "B’a ti nka Oro mimo na"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu adura at’ife,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ran Emi Re lat’oke wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki o le so okan wa ji;"
+        },
+        {
+          "dynamic": null,
+          "text": "Le gbogbo okunkun wa lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’imole Or’-ofe to wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Nigbati a ba si sako,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti a ko Olorun sile,"
+        },
+        {
+          "dynamic": null,
+          "text": "JO, fi oye ese ye wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ba wa wi, si mu wa pada;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu wa banuje f’ese wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si foro Re tu wa ninu."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Mu wa k’eko ore ofe"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati inu Oro iye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko wa ni gbogbo ona Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu wa mo pipe ife Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu gbogbo Ipinnu Re se,"
+        },
+        {
+          "dynamic": null,
+          "text": "So wa di okunrin pipe"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Pese wa fun ise rere,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun-elo ta ya soto,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a je iranwo f’elomi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ipokipo ti nwon wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati to won, lati ko won,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ ona iye ainipekun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

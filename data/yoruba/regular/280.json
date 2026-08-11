@@ -1,0 +1,117 @@
+{
+  "id": 280,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IRONUPIWADA ATI IDARIJI",
+  "meter": "C.M.",
+  "title": "Olorun sanu fun elese",
+  "scripture": "Lk. 18:13",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluwa, b’agbowode ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo gb’okan mi le O:"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa, f ore-ofe wi,"
+        },
+        {
+          "dynamic": "p",
+          "text": "K’ o se anu fun ml."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo lu aiduro aya mi,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ekun at’ irora;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o gb’okan mi ’nu irora,"
+        },
+        {
+          "dynamic": "p",
+          "text": "K’o se anu fun mi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "N’itiju mo jew’ ese mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "JO fun mi n’ ireti;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo be, ’tori eje Jesu,"
+        },
+        {
+          "dynamic": "p",
+          "text": "K’o se anu fun mi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Olori elese ni mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ese mi papoju;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nitori iku Jesu wa,"
+        },
+        {
+          "dynamic": "p",
+          "text": "K’o se anu fun mi."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo duro ti agbelebu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nko sa fojiji re:"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti Olorun t’o po l’anu,"
+        },
+        {
+          "dynamic": "p",
+          "text": "O ti sanu fun mi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

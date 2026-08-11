@@ -1,0 +1,182 @@
+{
+  "id": 374,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "EMI MIMO",
+  "meter": "7.7.7.",
+  "title": "Emi o si fi Emi titun sinu yin.",
+  "scripture": "Esek. 11:19.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Wa, Parakliti mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’ ibugbe Re orun;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ran itansan ’mole wa"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Baba talaka, wa ’hin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olufunni l’ebun, wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Imole okan, jo wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Baba Olutunu, wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Alejo toto f’okan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu itura Re, wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Wo n’isimi n’nu lala"
+        },
+        {
+          "dynamic": null,
+          "text": "Iboji ninu oru,"
+        },
+        {
+          "dynamic": null,
+          "text": "Itunu ninu’ponju."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "’Wo’ mole to gara"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Tan sinu aye awon"
+        },
+        {
+          "dynamic": null,
+          "text": "Eniyan Re Oloto."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Laisi Re, kil’eda je?"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife at’ero mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’ odo Re wa ni won"
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Eleri, so di mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "Agbogbe, masai wo san,"
+        },
+        {
+          "dynamic": null,
+          "text": "Alaiseso mu s’eso"
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mu okan tutu igboan,"
+        },
+        {
+          "dynamic": null,
+          "text": "M’agagidi, teriba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe asako wa jeje"
+        }
+      ]
+    },
+    {
+      "no": 9,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "F’emi ‘jinle Re meje"
+        },
+        {
+          "dynamic": null,
+          "text": "Kun awon oloto Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’agbara Re s’abo won."
+        }
+      ]
+    },
+    {
+      "no": 10,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ran or’ofe Re, sihin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ekun igbala l’aye"
+        },
+        {
+          "dynamic": null,
+          "text": "At’alafia l’orun"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

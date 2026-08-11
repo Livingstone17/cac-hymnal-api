@@ -1,0 +1,117 @@
+{
+  "id": 514,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBEYAWO",
+  "meter": "7.6.7.6.",
+  "title": "Olorun, Olorun wa tikarare yio bu si fun wa.",
+  "scripture": "OD. 67:6",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Agb’okan at’ohun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Si Baba Eleda"
+        },
+        {
+          "dynamic": null,
+          "text": "Nip’awon ’ranse Re yi"
+        },
+        {
+          "dynamic": null,
+          "text": "N’iyin at’adura."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ayo fun ’fe t’a f’eeyan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati ayo t’oke;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Yin fun ’bukun ainiye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife t’ota’feyo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Adura ki ’dapo yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Leje eyi t’ope;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ife won le je okan,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’won si j’okan ’nu Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Adura k’O s’asepe"
+        },
+        {
+          "dynamic": null,
+          "text": "Ileri won oni;"
+        },
+        {
+          "dynamic": null,
+          "text": "Si bukun oj’aye won"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ao ma ri titi."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Iyin fun ’reti ogo"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o ga ju orun lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Biti ’gbagbo y’o fo lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti’fey’owa titi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

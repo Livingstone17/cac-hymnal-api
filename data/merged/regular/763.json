@@ -1,0 +1,324 @@
+{
+  "id": 763,
+  "type": "regular",
+  "english": {
+    "id": 763,
+    "language": "english",
+    "type": "regular",
+    "category": "ATONEMENT AND FAITH",
+    "meter": "7.6.7.6.D.",
+    "title": "I lay my sins on Jesus",
+    "scripture": "Ps. 51:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I lay my sins on Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "The spotless Lamb of God;"
+          },
+          {
+            "dynamic": null,
+            "text": "He bears them all, and frees us"
+          },
+          {
+            "dynamic": null,
+            "text": "From the accursed load."
+          },
+          {
+            "dynamic": null,
+            "text": "I bring my guilt to Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "To wash my crimson stains"
+          },
+          {
+            "dynamic": null,
+            "text": "White in His blood most precious,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till not a spot remains."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I lay my wants on Jesus;"
+          },
+          {
+            "dynamic": null,
+            "text": "All fullness dwells in Him;"
+          },
+          {
+            "dynamic": null,
+            "text": "He heals all my diseases,"
+          },
+          {
+            "dynamic": null,
+            "text": "He doth my soul redeem."
+          },
+          {
+            "dynamic": null,
+            "text": "I lay my griefs on Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "My burdens and my cares;"
+          },
+          {
+            "dynamic": "mp",
+            "text": "He from them all releases,"
+          },
+          {
+            "dynamic": null,
+            "text": "He all my sorrows shares."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I rest my soul on Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "This weary soul of mine;"
+          },
+          {
+            "dynamic": null,
+            "text": "His right hand me embraces,"
+          },
+          {
+            "dynamic": null,
+            "text": "I on His breast recline."
+          },
+          {
+            "dynamic": null,
+            "text": "I love the name of Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "Immanuel, Christ the Lord;"
+          },
+          {
+            "dynamic": null,
+            "text": "Like fragrance on the breezes,"
+          },
+          {
+            "dynamic": null,
+            "text": "His name abroad is poured."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I long to be like Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "Meek, loving, lowly, mild;"
+          },
+          {
+            "dynamic": null,
+            "text": "I long to be like Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "The Father's holy child."
+          },
+          {
+            "dynamic": null,
+            "text": "I long to be with Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "Amid the heav'nly throng,"
+          },
+          {
+            "dynamic": null,
+            "text": "To sing with, saints His praises,"
+          },
+          {
+            "dynamic": null,
+            "text": "To learn the angels’ song."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 763,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "7.6.7.6.D.",
+    "title": "We mi nu kuro ninu ese mi.",
+    "scripture": "OD. 51:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo kese mi le Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Odagutan mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ru gbogbo eru mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "O so mi d’omnira"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo ru ebi mi to wa"
+          },
+          {
+            "dynamic": null,
+            "text": "K‘O we eri mi nu,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "K’eje Re iyebiye"
+          },
+          {
+            "dynamic": null,
+            "text": "Le so mi di mimo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo k’aini mi le Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tire l’ohun gbogbo;"
+          },
+          {
+            "dynamic": null,
+            "text": "O w’arun mi gbogbo san,"
+          },
+          {
+            "dynamic": null,
+            "text": "O r’emi mi pada,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo ko ibanuje mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eru at’aniyan"
+          },
+          {
+            "dynamic": "f",
+            "text": "Le Jesu, O si gba mi,"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Ogba irora mi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo gbokan mi le Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan are mi yi;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ow’otun Re gba mi mu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo simi l’aya Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo fe oruko Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "Imanueli, Krist’"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi orun didun yika"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni oruko Re je"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo fe ki nri bi Jesu,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ni rele at'ife;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Mo fe ki nri bi Jesu,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Omo mimo Baba;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Mo fe ki mba Jesu gbe"
+          },
+          {
+            "dynamic": null,
+            "text": "Larin egbe mimo,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ki nkorin iyin titi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Orin t'angeli nko"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

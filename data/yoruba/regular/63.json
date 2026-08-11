@@ -1,0 +1,96 @@
+{
+  "id": 63,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "S.M",
+  "title": "Won nkigbe li ohun rara, wipe, Yio ti pe to Oluwa?",
+  "scripture": "Ifi 6:10",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Abe a fe ri O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo ‘simi rere"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo ose a ma wipe"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo o ti pe to?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O ko wa pe Kristi"
+        },
+        {
+          "dynamic": "F",
+          "text": "Jinde ninu oku;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo ose a ma wipe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo o ti po to?"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O so t’ajinde wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Gege bi ti Jesu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo ose a a wipe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo o ti o pe to?"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Iwo so t’isimi,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ilu alafia;"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ibukun eniyan mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo o ti pe to!"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

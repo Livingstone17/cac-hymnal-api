@@ -1,0 +1,288 @@
+{
+  "id": 760,
+  "type": "regular",
+  "english": {
+    "id": 760,
+    "language": "english",
+    "type": "regular",
+    "category": "HEAVENLY HOPE AND REJOICING",
+    "meter": "8.7.8.7.D. & Ref.",
+    "title": "I have giv’n up all for Jesus",
+    "scripture": "Rev 21:21",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I have giv’n up all for Jesus"
+          },
+          {
+            "dynamic": null,
+            "text": "The vain world is naught to me"
+          },
+          {
+            "dynamic": null,
+            "text": "All its pleasures are forgotten"
+          },
+          {
+            "dynamic": null,
+            "text": "In remembering Calvary"
+          },
+          {
+            "dynamic": null,
+            "text": "Though my friends despise, forsake me,"
+          },
+          {
+            "dynamic": null,
+            "text": "And on me the world looks cold"
+          },
+          {
+            "dynamic": null,
+            "text": "I’ve a Friend that will stand by me"
+          },
+          {
+            "dynamic": null,
+            "text": "When the pearly gates unfold."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When the voice of Jesus calls me"
+          },
+          {
+            "dynamic": null,
+            "text": "And the angels whisper low"
+          },
+          {
+            "dynamic": null,
+            "text": "I will lean upon my Saviour"
+          },
+          {
+            "dynamic": null,
+            "text": "Through the valley as I go"
+          },
+          {
+            "dynamic": null,
+            "text": "I will claim His precious promise"
+          },
+          {
+            "dynamic": null,
+            "text": "Worth to me the world of gold"
+          },
+          {
+            "dynamic": null,
+            "text": "Fear no evil, I’ll be with thee"
+          },
+          {
+            "dynamic": null,
+            "text": "When the pearly gates unfold."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Just beyond the waves of Jordan"
+          },
+          {
+            "dynamic": null,
+            "text": "Just beyond its chilling tide"
+          },
+          {
+            "dynamic": null,
+            "text": "Blooms the Tree of Life immortal"
+          },
+          {
+            "dynamic": null,
+            "text": "And the living waters glide"
+          },
+          {
+            "dynamic": null,
+            "text": "In that happy land of spirits"
+          },
+          {
+            "dynamic": null,
+            "text": "Are there stores of bliss untold"
+          },
+          {
+            "dynamic": null,
+            "text": "And the angels are awaiting"
+          },
+          {
+            "dynamic": null,
+            "text": "Where the pearly gates unfold."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Life’s morn will soon be waning"
+        },
+        {
+          "dynamic": null,
+          "text": "And, its evening bells be tolled"
+        },
+        {
+          "dynamic": null,
+          "text": "But my heart will know no sadness"
+        },
+        {
+          "dynamic": null,
+          "text": "When the pearly gates unfold."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 760,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "8.7.8.7.D. & Ref.",
+    "title": "Enu bode mejeji lajo pearli mejila",
+    "scripture": "Ifi. 21:21",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "M o fi won sile fun Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "Aye asan ko je nkan:"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Gbogbo adun re bi egbin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba mba ranti Kalfari;"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ore tile ko mi sile,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti o ku emi nikan;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Mo l’ore kan to wa n’tosi"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigba ’lekun pearl ba si"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’Gba mo gbohun Jesu to npe,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ipejeje angel,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o ro mo Olugbala mi"
+          },
+          {
+            "dynamic": null,
+            "text": "La afonifoji ja;"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o d’ileri Re owon mu"
+          },
+          {
+            "dynamic": null,
+            "text": "To ju oro ayejo,"
+          },
+          {
+            "dynamic": "f",
+            "text": "“Maberu, un o wa pelu re"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigba ’lekun pearl ba si”."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ni ikoja odo Jordan,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’afefe tutu Re:"
+          },
+          {
+            "dynamic": null,
+            "text": "N’igi iye, aiku ngbile"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti omi iye si nsan;"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ile ayo awon mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "N’isura ainiye wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon angeli si nduro"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibi ’lekun pearl si’le."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Aye yi yo rekoja,"
+        },
+        {
+          "dynamic": null,
+          "text": "Orun re yoo si wo;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Nko ni mo ’banuje mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigba ’lekun pearl ba si."
+        }
+      ]
+    }
+  }
+}

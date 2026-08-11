@@ -1,0 +1,260 @@
+{
+  "id": 30,
+  "type": "regular",
+  "english": {
+    "id": 30,
+    "language": "english",
+    "type": "regular",
+    "category": "EVENING HYMNS",
+    "meter": null,
+    "title": "The day is past and over",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The day is past and over;"
+          },
+          {
+            "dynamic": null,
+            "text": "All thanks, O Lord, to Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "We pray Thee now that sinless"
+          },
+          {
+            "dynamic": null,
+            "text": "The hours of dark may be;"
+          },
+          {
+            "dynamic": null,
+            "text": "O Jesus, keep us in Thy sight,"
+          },
+          {
+            "dynamic": null,
+            "text": "And guard us through the coming Night"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The joys of day are over;"
+          },
+          {
+            "dynamic": null,
+            "text": "We lift our hearts to Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "And ak Thee that offencelss"
+          },
+          {
+            "dynamic": null,
+            "text": "The hours of dark may be:"
+          },
+          {
+            "dynamic": null,
+            "text": "O Jesus, make their darkness light,"
+          },
+          {
+            "dynamic": null,
+            "text": "And guard us throgu the coming Night."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The toils of day are over"
+          },
+          {
+            "dynamic": null,
+            "text": "We raise our hymn to Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "And ask that free from peril"
+          },
+          {
+            "dynamic": null,
+            "text": "The hours of dark may be:"
+          },
+          {
+            "dynamic": null,
+            "text": "O Jesus, keep us in Thy sight,"
+          },
+          {
+            "dynamic": null,
+            "text": "And guard us through the coming Night"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Be Thou our soul’s Preserver,"
+          },
+          {
+            "dynamic": null,
+            "text": "For Thou, O God, dost know"
+          },
+          {
+            "dynamic": null,
+            "text": "How many are the perils,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awaiting us below,"
+          },
+          {
+            "dynamic": null,
+            "text": "O loving Jesus, hear our call"
+          },
+          {
+            "dynamic": null,
+            "text": "And guard and save us from them."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 30,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN ALE",
+    "meter": "7.6.7.6.8.8",
+    "title": "Nitori ojo nlo.",
+    "scripture": "Jer. 6:4",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ojo oni koja lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "A dupe, Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jo, gba wa lowo ese"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni wakati oru,"
+          },
+          {
+            "dynamic": "Di",
+            "text": "Jesu, jo, f’iso Re so wa,"
+          },
+          {
+            "dynamic": "Cr",
+            "text": "Si mu wa la oru yi ja."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ayo oni koja lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "A gb’okan wa s’oke"
+          },
+          {
+            "dynamic": null,
+            "text": "Jo, ma je k’a n’ikose"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni wakati oru;"
+          },
+          {
+            "dynamic": "Di",
+            "text": "Jesu, jo fun wa n’imole,"
+          },
+          {
+            "dynamic": "Cr",
+            "text": "Si mu wa la oru yi ja"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Lala oni koja lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "A fi orin yin O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jo, ma je k’a ri ewu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni wakati oru;"
+          },
+          {
+            "dynamic": "Di",
+            "text": "Jesu, jo f’is Re so wa,"
+          },
+          {
+            "dynamic": "Cr",
+            "text": "Si mu wa la oru yi ja."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "S’Olupamo wa, Baba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nitori; Wo l’O mo"
+          },
+          {
+            "dynamic": null,
+            "text": "Gege b’ewu ti po to,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti a o ba pade;"
+          },
+          {
+            "dynamic": "Di",
+            "text": "Jesu, Olufe, gbo ti wa,"
+          },
+          {
+            "dynamic": "Cr",
+            "text": "Si mu wa la gbogbo won ja."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

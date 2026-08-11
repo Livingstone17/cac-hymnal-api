@@ -1,0 +1,196 @@
+{
+  "id": 694,
+  "type": "regular",
+  "english": {
+    "id": 694,
+    "language": "english",
+    "type": "regular",
+    "category": "FELLOWSHIP & LOVE",
+    "meter": "S.M",
+    "title": "Blest be the tie that binds",
+    "scripture": "Gal. 6:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Blest be the tie that binds"
+          },
+          {
+            "dynamic": null,
+            "text": "Our heart in Christian love;"
+          },
+          {
+            "dynamic": null,
+            "text": "The fellowship of kindred minds"
+          },
+          {
+            "dynamic": null,
+            "text": "Is like to that above."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Before our Father’s throne"
+          },
+          {
+            "dynamic": null,
+            "text": "We pour our ardent prayers;"
+          },
+          {
+            "dynamic": null,
+            "text": "Our fears, our hopes, our aims are one,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our comforts and our cares."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We share our mutual woes,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our mutual burdens bear,"
+          },
+          {
+            "dynamic": null,
+            "text": "And often for each other flows"
+          },
+          {
+            "dynamic": null,
+            "text": "The sympathising tear."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When we asunder part,"
+          },
+          {
+            "dynamic": null,
+            "text": "It gives us inward pain;"
+          },
+          {
+            "dynamic": null,
+            "text": "But we shall still be joined in heart,"
+          },
+          {
+            "dynamic": null,
+            "text": "And hope to meet again."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 694,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IDAPO AWON MIMO",
+    "meter": "S.M.",
+    "title": "Ema ru eru omonikeji nyin.",
+    "scripture": "Gal. 6:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Bukun ni fun ohun,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o de wa po n’nu ’fe;"
+          },
+          {
+            "dynamic": null,
+            "text": "Idapo awon olufe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Dabi ijo t’orun."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Niwaju ’te Baba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Li awa ngbadura;"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan n’ireti at’eru,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati ni itunu."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Awa mb’ara wa pin"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu wahala wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa si mb’ara wa sokun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu ’banuje wa."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Nigbat’ a ba pinya,"
+          },
+          {
+            "dynamic": null,
+            "text": "Inu wa a baje;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sibe okan wa y’o j’okan"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ireti ipade."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

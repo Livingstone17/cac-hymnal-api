@@ -1,0 +1,196 @@
+{
+  "id": 99,
+  "type": "regular",
+  "english": {
+    "id": 99,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE AND ADORATION",
+    "meter": "11.11.11.11.",
+    "title": "Immortal, invisible, God only wise",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Immortal, invisible, God only wise,"
+          },
+          {
+            "dynamic": null,
+            "text": "In light inaccessible hid from our eyes,"
+          },
+          {
+            "dynamic": null,
+            "text": "Most blessed, most glorious, the Ancient of Days,"
+          },
+          {
+            "dynamic": null,
+            "text": "Almighty, victorious, Thy great Name we praise"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Unresting, unhasting, and silent as light"
+          },
+          {
+            "dynamic": null,
+            "text": "Nor wanting, nor wasting, thou Rulest in might!"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy justice like mountains high soaring above,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy clouds which are fountains of goodness and love"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "To all life thou givest-to both great and small;"
+          },
+          {
+            "dynamic": null,
+            "text": "in all life Thou livest, the true life of all;"
+          },
+          {
+            "dynamic": null,
+            "text": "we blossom and flourish as leaves on the tree;"
+          },
+          {
+            "dynamic": null,
+            "text": "and wither and perish-but nought changeth Thee"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Great Father of Glory, pure Father Of Lights,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thine angels adore Thee, all veiling Their sight:"
+          },
+          {
+            "dynamic": null,
+            "text": "All laud we would render; O help us to see;"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Tis only the splendour of light hideth Thee"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 99,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "11.11.11.11.",
+    "title": "Fun Oba ayeraye, aidibaje, airi, Olorun kansoso ni Ola ati ogo wa fun lae ati laelae.",
+    "scripture": "I Tim. 1:17.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oba aiku, airi, orisun ogbon"
+          },
+          {
+            "dynamic": null,
+            "text": "To wa n’nu imole t’oju kole wo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olubukun julo, Ologo julo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Alagbara, 0lusegun, ’WO la yin."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Laisimi, laiduro, ni idakeje,"
+          },
+          {
+            "dynamic": null,
+            "text": "O njoba LO, O ko si se alaini;"
+          },
+          {
+            "dynamic": null,
+            "text": "Giga ni idajo Re bi oke nla,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ikuku Re b’isun ire at’ife."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "O nte gbogbo eda alaye lori"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa imisi Re won ngbe igbe won"
+          },
+          {
+            "dynamic": null,
+            "text": "A ndagba, a ngbile bi ewe igi"
+          },
+          {
+            "dynamic": null,
+            "text": "Asi nro; sugbon bakanna l’Olorun"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Baba nla Ologo Imole pipe"
+          },
+          {
+            "dynamic": null,
+            "text": "AWON angeli Re wole l’ese Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Iyin wa la mu wa, JO ran wa l’owo"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a ler’ogo imole to yi O ka"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

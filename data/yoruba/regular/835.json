@@ -1,0 +1,117 @@
+{
+  "id": 835,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "C.M",
+  "title": "Oluwa ranti mi.",
+  "scripture": "Lk 23:42",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Iwo low’ Eni t’ire nsan"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo gb’okan mi si O"
+        },
+        {
+          "dynamic": "di",
+          "text": "N’ibanuje at’ise mi,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Oluwa, ranti mi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "‘Gba mo nke ‘rora l’okan mi"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ese wo mi lorun"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Dari gbogbo ese ji mi,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ni Ife, ranti mi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Gba ’danwo kikan yi mi ka"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ibi le mi ba,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Oluwa fun mi l’agbara,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Fun rere, ranti mi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Bi’tiju at’egan ba de"
+        },
+        {
+          "dynamic": null,
+          "text": "N’tori oruko Re"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Un o yo s’egan, un o gba ’tiju"
+        },
+        {
+          "dynamic": null,
+          "text": "B’IWO ba ranti mi."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "Oluwa ’gba iku ba de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Em’o sa ku dandan,"
+        },
+        {
+          "dynamic": "p",
+          "text": "K’eyi j’adura ’gbehin mi:"
+        },
+        {
+          "dynamic": null,
+          "text": "“Oluwa, ranti mi”."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

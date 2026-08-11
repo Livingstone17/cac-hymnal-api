@@ -1,0 +1,196 @@
+{
+  "id": 798,
+  "type": "regular",
+  "english": {
+    "id": 798,
+    "language": "english",
+    "type": "regular",
+    "category": "PILGRIM'S JOURNEY",
+    "meter": "L.M.",
+    "title": "By faith, I crave to walk with God",
+    "scripture": "Gen. 17:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "By faith, I crave to walk with God"
+          },
+          {
+            "dynamic": null,
+            "text": "The end of my journey is heaven"
+          },
+          {
+            "dynamic": null,
+            "text": "“Thy rod and staff, they comfort me”"
+          },
+          {
+            "dynamic": null,
+            "text": "The way Thou has pav'd is the best."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I walk amidst great wilderness"
+          },
+          {
+            "dynamic": null,
+            "text": "Where many souls have lost their way"
+          },
+          {
+            "dynamic": null,
+            "text": "But He that leads me on the way Will"
+          },
+          {
+            "dynamic": null,
+            "text": "not allow my foot to stray"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I walk amidst dangers and snare"
+          },
+          {
+            "dynamic": null,
+            "text": "Earth and hell against, me arrayed"
+          },
+          {
+            "dynamic": null,
+            "text": "Through Thy great pow’r I have gone through"
+          },
+          {
+            "dynamic": null,
+            "text": "By faith alone, I have vict’ry"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I pity those who are boasting"
+          },
+          {
+            "dynamic": null,
+            "text": "Of fleeting pleasures of this life"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, Jesus, let me walk with Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "My Lord, my Saviour and my friend"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 798,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "L.M.",
+    "title": "Ma rin niwaju mi ki iwo ki o si pe.",
+    "scripture": "Gen. 17:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Mo f’igbagbo b’Olorun rin"
+          },
+          {
+            "dynamic": null,
+            "text": "Orun ni opin ajo mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "‘‘Op’at’ ogo Re tu mi n’nu,”"
+          },
+          {
+            "dynamic": null,
+            "text": "Ona didun l’ona t’o la."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Mo nrin l’arin aginju nla,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Nibi opolopo ti nu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbpn on t’o samona wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko je ki nsina, ti mba nu."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mo nla ’kekun t’on ewu ja,"
+          },
+          {
+            "dynamic": null,
+            "text": "Aye at’Esu kolu mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Agbara Re ni mo fi la,"
+          },
+          {
+            "dynamic": null,
+            "text": "Igbagbo si ni ’segun mi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Mo nkanu awon ti nhale,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’afe aye ti nkoja yi"
+          },
+          {
+            "dynamic": "f",
+            "text": "Oluwa je ki mba O rin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olugbala at’Ore mi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "id": 693,
+  "type": "regular",
+  "english": {
+    "id": 693,
+    "language": "english",
+    "type": "regular",
+    "category": "LOVE & COMMANDMENT",
+    "meter": null,
+    "title": "Love him who’s thy neighbour",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "“Love him who’s thy neighbour”"
+          },
+          {
+            "dynamic": null,
+            "text": "it is the Lord’s command"
+          },
+          {
+            "dynamic": null,
+            "text": "He made Himself an example"
+          },
+          {
+            "dynamic": null,
+            "text": "By the way He loved us."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "“Love him who’s thy neighbour”"
+          },
+          {
+            "dynamic": null,
+            "text": "Whether in peace or war"
+          },
+          {
+            "dynamic": null,
+            "text": "He taught us to love our foes,"
+          },
+          {
+            "dynamic": null,
+            "text": "Repay evil with good."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "“Love him who’s thy neighbour”"
+          },
+          {
+            "dynamic": null,
+            "text": "the Lord’s voice trumpets still"
+          },
+          {
+            "dynamic": null,
+            "text": "so, all of us ought to prepare"
+          },
+          {
+            "dynamic": null,
+            "text": "to love all our neighbours."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "“Love him who’s thy neighbour”"
+          },
+          {
+            "dynamic": null,
+            "text": "and those living next door"
+          },
+          {
+            "dynamic": null,
+            "text": "those that are in your neighbourhood"
+          },
+          {
+            "dynamic": null,
+            "text": "and all your enemies."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "To love your neighbours as"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus Himself loved us"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus loved all His enemies"
+          },
+          {
+            "dynamic": null,
+            "text": "And blessed and prayed for them."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 693,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IFE OMONIKEJI",
+    "meter": "S.M.",
+    "title": "Nkan wonyi ni mo palase fun nyin pe ki enyin ki o fe omonikeji nyin.",
+    "scripture": "Jn. 15:17",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "‘Fe enikejire,”"
+          },
+          {
+            "dynamic": null,
+            "text": "Ase Oluwa ni;"
+          },
+          {
+            "dynamic": null,
+            "text": "O sa fara Re sapere,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni fife t’O fe wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "“Fe enikeji re”"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ire tabi n’ija;"
+          },
+          {
+            "dynamic": null,
+            "text": "O ko wa pe k’a f’ota wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a fore san ibi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "“Fe enikejire,”"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Oluwa nke tantan;"
+          },
+          {
+            "dynamic": "f",
+            "text": "O ye ki gbogbo wa mura,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a f enikeji wa."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "“Fe enikejire,”"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ aladugbo re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu gbogb’ eni yi o ka,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ota re pelu."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "K’a f enikeji wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi Jesu ti fe wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu sa fe awon ota Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "O si sure fun won."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": 47,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "L.M",
+  "title": "Oluwa busi Ojo meje, o si ya si mimo.",
+  "scripture": "Eks. 20:11",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ojo mefa t’ise koja"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan t’isimi si bere,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa okan mi si ‘simi re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yo s’ojo t’Olorun busi"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olorun, a yo si ‘se Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’oniruru t’ogbo t’o otun;"
+        },
+        {
+          "dynamic": null,
+          "text": "A fi ‘yin ro anu t’o lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "A ni ‘reti s’eyi ti mbo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ki ‘ronu at’ope wa nde,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi ebo turari s’orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o le fa inu didun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o je teni t’o mo nikan"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ibale aya orun yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’eri isimi t’o logo;"
+        },
+        {
+          "dynamic": null,
+          "text": "To wa fun eniyan mimo,"
+        },
+        {
+          "dynamic": "P",
+          "text": "Opin aniyan at’aisan."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,238 @@
+{
+  "id": 588,
+  "type": "regular",
+  "english": {
+    "id": 588,
+    "language": "english",
+    "type": "regular",
+    "category": "CONSECRATION",
+    "meter": "L.M.",
+    "title": "I need not lack for inward love",
+    "scripture": "II Corinthians 5:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I need not lack for inward love"
+          },
+          {
+            "dynamic": null,
+            "text": "Unto my Saviour who loves me"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou hast laid down Thy life for me"
+          },
+          {
+            "dynamic": null,
+            "text": "That a sinner like me may live."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "If I refuse, to love my Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "Then I shall now ungrateful be"
+          },
+          {
+            "dynamic": null,
+            "text": "Will His death be in vain on me"
+          },
+          {
+            "dynamic": null,
+            "text": "Upon all my weaknesses, Lord."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord give Thy Inward love to me"
+          },
+          {
+            "dynamic": null,
+            "text": "That I may for ever love Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "And when my days new end on earth"
+          },
+          {
+            "dynamic": null,
+            "text": "And enter into Thy glory."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus Thou art a truly Friend"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy mercies endure for ever"
+          },
+          {
+            "dynamic": null,
+            "text": "Unto those that perform Thy will"
+          },
+          {
+            "dynamic": null,
+            "text": "And in Thy perfect holiness."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou who destroyed the sting of death"
+          },
+          {
+            "dynamic": null,
+            "text": "And the work of Satan destroy'd"
+          },
+          {
+            "dynamic": null,
+            "text": "Let sin no more reign over me"
+          },
+          {
+            "dynamic": null,
+            "text": "For ever let me do Thy will."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 588,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA & IPARI ISIN",
+    "meter": "L.M.",
+    "title": "O ti ku fun gbogbo won, pe ki awon ti o wa laye ki o ma si pe wa laye fun ara won mo.",
+    "scripture": "IIKor. 5:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Emi ko le saini ife"
+          },
+          {
+            "dynamic": null,
+            "text": "Si Eleda mi t’O fe mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni fifi emi Re lele"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki emi elese le ye."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Bi nko ba fe Oluwa mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi y’o je alaimore;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Iku Re y’O ha jasan bi"
+          },
+          {
+            "dynamic": null,
+            "text": "Lori gbogbo ailera mi?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Oluwa jo fun mi n’ife"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nle ma feran Re titi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ojo aye mi y’o d’ opin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti uno fi wo ’nu ogo Re."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu, Ore loto l’O je,"
+          },
+          {
+            "dynamic": null,
+            "text": "Anu Re si duro laelae"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun awon t’on se ife Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni pipe n’nu iwa mimo."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Jesu t’O pa oro iku,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’O si pa ise esu run;"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ ese ko nipa l’ ori mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ki nle ma se ’fe Re!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

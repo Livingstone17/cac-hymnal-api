@@ -1,0 +1,238 @@
+{
+  "id": 481,
+  "type": "regular",
+  "english": {
+    "id": 481,
+    "language": "english",
+    "type": "regular",
+    "category": "BAPTISM",
+    "meter": "S.M.",
+    "title": "Stand, soldier of the cross",
+    "scripture": "Acts 22:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Stand, soldier of the cross,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy high allegiance claim,"
+          },
+          {
+            "dynamic": null,
+            "text": "And vow to hold the world but loss"
+          },
+          {
+            "dynamic": null,
+            "text": "For Thy Redeemer’s name."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Arise, and be baptized,"
+          },
+          {
+            "dynamic": null,
+            "text": "And wash thy sins away;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy league with God be solemnized,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy faith avouch’d today."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "No more thine own, but Christ’s,"
+          },
+          {
+            "dynamic": null,
+            "text": "With all the saints of old;"
+          },
+          {
+            "dynamic": null,
+            "text": "Apostles, seers, evangelists,"
+          },
+          {
+            "dynamic": null,
+            "text": "And martyr throngs enrolled."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In God’s whole armour strong,"
+          },
+          {
+            "dynamic": null,
+            "text": "Front hell’s embattled pow’rs;"
+          },
+          {
+            "dynamic": null,
+            "text": "The warfare may be sharp and long,"
+          },
+          {
+            "dynamic": null,
+            "text": "The vict’ry must be ours."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh, bright the conqu'ror’s crown,"
+          },
+          {
+            "dynamic": null,
+            "text": "The song of triumph sweet,"
+          },
+          {
+            "dynamic": null,
+            "text": "When faith casts every trophy down"
+          },
+          {
+            "dynamic": null,
+            "text": "At our great Captain's feet."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 481,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "S.M.",
+    "title": "Dide, ki a si baptisi re.",
+    "scripture": "Ise A. 22:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Duro, om’ogun Krist’,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’enu re SO f’aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si jeje pe, “ofol’aye”"
+          },
+          {
+            "dynamic": null,
+            "text": "Nitori Jesu re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Dide, ka baptis’ re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko we esere nu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa b’Olorun da majemu"
+          },
+          {
+            "dynamic": null,
+            "text": "Jewo igbagbo re"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "’Wo ki se t’ara re"
+          },
+          {
+            "dynamic": null,
+            "text": "Bikose ti Kristi;"
+          },
+          {
+            "dynamic": null,
+            "text": "A ko oruko re po mo"
+          },
+          {
+            "dynamic": null,
+            "text": "T’awon mimo ’gbani."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ni’hamora Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "Kojuja si esu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bo ti wu k’ogun na le to"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa ni yo segun."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ade didara ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Orin na, didun ni;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gba ta ba ko ikogun JO"
+          },
+          {
+            "dynamic": null,
+            "text": "S’ese Olugbala."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

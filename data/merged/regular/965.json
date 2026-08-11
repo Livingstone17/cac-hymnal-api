@@ -1,0 +1,324 @@
+{
+  "id": 965,
+  "type": "regular",
+  "english": {
+    "id": 965,
+    "language": "english",
+    "type": "regular",
+    "category": "HEAVEN",
+    "meter": "S.M.D.",
+    "title": "For ever with the Lord!",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "For ever with the Lord!"
+          },
+          {
+            "dynamic": null,
+            "text": "Amen; so let it be:"
+          },
+          {
+            "dynamic": null,
+            "text": "Life from the dead is in that word,"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Tis immortality."
+          },
+          {
+            "dynamic": null,
+            "text": "Here in the body pent,"
+          },
+          {
+            "dynamic": null,
+            "text": "Absent from Him I roam,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yet nightly pitch my moving tent"
+          },
+          {
+            "dynamic": null,
+            "text": "A day’s march nearer to home."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My Father’s house on high,"
+          },
+          {
+            "dynamic": null,
+            "text": "Home of my soul, how near,"
+          },
+          {
+            "dynamic": null,
+            "text": "At times, to faith’s foreseeing eye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy golden gates appear!"
+          },
+          {
+            "dynamic": null,
+            "text": "Ah! Then my spirit faints."
+          },
+          {
+            "dynamic": null,
+            "text": "To reach the land I love,"
+          },
+          {
+            "dynamic": null,
+            "text": "The bright inheritance of saints,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jerusalem above."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Yet clouds will intervene"
+          },
+          {
+            "dynamic": null,
+            "text": "And al my prospect flies;"
+          },
+          {
+            "dynamic": null,
+            "text": "Like Noah’s dove I flit between"
+          },
+          {
+            "dynamic": null,
+            "text": "Rough seas and stormy skies."
+          },
+          {
+            "dynamic": null,
+            "text": "Anon the clouds depart,"
+          },
+          {
+            "dynamic": null,
+            "text": "The winds and waters cease;"
+          },
+          {
+            "dynamic": null,
+            "text": "While sweetly o’er my gladden’d heart"
+          },
+          {
+            "dynamic": null,
+            "text": "Expands the bow of peace."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I hear at morn and even,"
+          },
+          {
+            "dynamic": null,
+            "text": "At noon and midnight hour,"
+          },
+          {
+            "dynamic": null,
+            "text": "The choral harmonies of heav’n"
+          },
+          {
+            "dynamic": null,
+            "text": "Earth’s babel – tongues o’erpow’r;"
+          },
+          {
+            "dynamic": null,
+            "text": "That resurrection Word,"
+          },
+          {
+            "dynamic": null,
+            "text": "That shout of victory;"
+          },
+          {
+            "dynamic": null,
+            "text": "Once more, For ever with the Lord!"
+          },
+          {
+            "dynamic": null,
+            "text": "Amen; so let it be."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 965,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN NIPA AWON ENIA OLORUN",
+    "meter": "D.S.M.",
+    "title": "Beli awa o si wa lae lodo Oluwa",
+    "scripture": "I Tes. 4:17",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "“Lae lodo Oluwa,”"
+          },
+          {
+            "dynamic": null,
+            "text": "Amin, beni kori,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Iye wa ninu oro na,"
+          },
+          {
+            "dynamic": null,
+            "text": "Aiku ni titi lae"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Nihin ninu ara"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo s’ako jina s’l"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Sibe alale ni mo nfi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ojo kan sunmo ’le."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ile Baba l’oke"
+          },
+          {
+            "dynamic": null,
+            "text": "Ile okan mi ni:"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi nfi oju igbagbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo ’bode wura re!"
+          },
+          {
+            "dynamic": "p",
+            "text": "Okan mi nfa pupo"
+          },
+          {
+            "dynamic": null,
+            "text": "S’ile na ti mo fe"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ile didan, t’awon mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jerusalemu t’orun."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "di",
+            "text": "Awosanma dide,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo ero mi pin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi adaba Noa, mo nfo"
+          },
+          {
+            "dynamic": null,
+            "text": "Larin iji lile"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Sugbon sanma kuro,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iji si rekoja"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayo ati alafia"
+          },
+          {
+            "dynamic": null,
+            "text": "Si gba okan mi kan."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "L'oro ati l’ale,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’osan ati l’oru"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo ngbo orin orun bori"
+          },
+          {
+            "dynamic": null,
+            "text": "Rudurudu aye;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Oro ajinde ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Hiho isegun ni;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lekan si, lae l’od’Oluwa,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Amin, beni k’o ri."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

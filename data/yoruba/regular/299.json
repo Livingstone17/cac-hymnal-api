@@ -1,0 +1,96 @@
+{
+  "id": 299,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IJIYA ATI AGBELEBU KRISTI",
+  "meter": "C.M.",
+  "title": "Sa ro ti Eniti O farada iru isoro-odi yi lati odo awon elese si ara won.",
+  "scripture": "Heb. 12:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Wo Olugbala araye"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ A kan m’agbelebu!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ifena ti po to, t’O fe"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati wa ku fun O!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Gbo’kerora Re! bo ti ke,"
+        },
+        {
+          "dynamic": null,
+          "text": "Isele nla-nla se;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ikele tempil pin me j i,"
+        },
+        {
+          "dynamic": "pp",
+          "text": "Okuta re sisan."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Opari! Ati san’gbese,"
+        },
+        {
+          "dynamic": "di",
+          "text": "O ke, ‘ ‘gba emi Mi”;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo b’O ti te ori Re ba,"
+        },
+        {
+          "dynamic": "pp",
+          "text": "O te ba O si ku."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Laipe, y’O ja ide iku"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo Re y’o si tan;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Olugbala, ko Ji ’rora;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Tabi ’fe bi Tire."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

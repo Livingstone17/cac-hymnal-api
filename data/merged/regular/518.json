@@ -1,0 +1,238 @@
+{
+  "id": 518,
+  "type": "regular",
+  "english": {
+    "id": 518,
+    "language": "english",
+    "type": "regular",
+    "category": "MARRIAGE",
+    "meter": null,
+    "title": "Jesus, do manifest thyself",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, do manifest thyself"
+          },
+          {
+            "dynamic": null,
+            "text": "At this matrimony"
+          },
+          {
+            "dynamic": null,
+            "text": "We beseech Thee to come, O Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "Reveal Thyself to us."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Pour Thy blessings upon these ones"
+          },
+          {
+            "dynamic": null,
+            "text": "Whose hands are joined in one"
+          },
+          {
+            "dynamic": null,
+            "text": "Look down in favour of their match"
+          },
+          {
+            "dynamic": null,
+            "text": "And bless this their union."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fill both their bosoms with Thy love"
+          },
+          {
+            "dynamic": null,
+            "text": "Give to them contentment"
+          },
+          {
+            "dynamic": null,
+            "text": "Give them Thy peace O Lord, we pray"
+          },
+          {
+            "dynamic": null,
+            "text": "And supply all their needs."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Through Thy perfect love, make them one"
+          },
+          {
+            "dynamic": null,
+            "text": "That they, may be Christ’s love"
+          },
+          {
+            "dynamic": null,
+            "text": "Make domestic cares become light"
+          },
+          {
+            "dynamic": null,
+            "text": "By helping each other."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let them be help to each other"
+          },
+          {
+            "dynamic": null,
+            "text": "In matters of their faith"
+          },
+          {
+            "dynamic": null,
+            "text": "And bless thou them with good children"
+          },
+          {
+            "dynamic": null,
+            "text": "Who will stablish their home."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 518,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBEYAWO",
+    "meter": "C.M.",
+    "title": "A si pe Jesu ati awon omo ehin re pelu si ibi igbeyawo",
+    "scripture": "Jn. 2:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu f’ara han nitoto"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibi ase ’yawo"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa, awa be O, wa"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ara Re han nihin."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fi ibukun Re fun awon"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti o da ’wopo yi;"
+          },
+          {
+            "dynamic": null,
+            "text": "F’oju rere wo ’dapo won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si bukun egbe won."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "F’ebun Ife kun aya won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun won nl 'telorun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi alafia Re fun won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si busi ini won."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "F’lfe mimo so won d’okan"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki won f’ife Kristi"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu aniyan ile fere;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa ajumose."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Je ki won ran ’ra won lowo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu igbagbo won;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki won si ni omo rere,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti y’o gbe ‘le won ro."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

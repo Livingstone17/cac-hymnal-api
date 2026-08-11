@@ -1,0 +1,274 @@
+{
+  "id": 101,
+  "type": "regular",
+  "english": {
+    "id": 101,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE AND ADORATION",
+    "meter": "P.M.",
+    "title": "Rejoice to-day with one accord",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Rejoice to-day with one accord,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sing out with exultation;"
+          },
+          {
+            "dynamic": null,
+            "text": "Rejoice and praise our mighty Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "Whose arm hath brough salvation;"
+          },
+          {
+            "dynamic": null,
+            "text": "His works of love proclaim"
+          },
+          {
+            "dynamic": null,
+            "text": "The greatness of His Name;"
+          },
+          {
+            "dynamic": null,
+            "text": "For He is God alone,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who hath His mercy shown;"
+          },
+          {
+            "dynamic": null,
+            "text": "Let all His saints adore Him."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When in distress to Him we cried;"
+          },
+          {
+            "dynamic": null,
+            "text": "He head our sad complaining;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh trust in Him, whate’er betide"
+          },
+          {
+            "dynamic": null,
+            "text": "His love is all sustaining;"
+          },
+          {
+            "dynamic": null,
+            "text": "Triumphant songs of praise"
+          },
+          {
+            "dynamic": null,
+            "text": "To Him ourhearts shall riase;"
+          },
+          {
+            "dynamic": null,
+            "text": "Now ever voice shall say,"
+          },
+          {
+            "dynamic": null,
+            "text": "O praise our God always"
+          },
+          {
+            "dynamic": null,
+            "text": "Let all His saints adore Him."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Rejoice To-day with one accord,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sing out with exultation;"
+          },
+          {
+            "dynamic": null,
+            "text": "Rejoice and praise our mighty Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whose arm hath brought salvation:"
+          },
+          {
+            "dynamic": null,
+            "text": "His works of love proclaim"
+          },
+          {
+            "dynamic": null,
+            "text": "The greatness of His Name;"
+          },
+          {
+            "dynamic": null,
+            "text": "For He is God alone,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who hath His mercy shown;"
+          },
+          {
+            "dynamic": null,
+            "text": "Let all His saints adore Him."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 101,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "8.8.6.6.6.6.8.",
+    "title": "E yin Olu wa.",
+    "scripture": "OD. 11.1:1.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "E yo loni pel’ohun kan,"
+          },
+          {
+            "dynamic": null,
+            "text": "E korin igbega soke"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyo, e yin Oluwa wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ apa Re mu igbala wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ise ife npokiki"
+          },
+          {
+            "dynamic": null,
+            "text": "Titobi oruko Re."
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun kan laelae"
+          },
+          {
+            "dynamic": null,
+            "text": "To ti fanu Re han:"
+          },
+          {
+            "dynamic": null,
+            "text": "K’eniyan mimo Re juba Re,"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "’Gba ’banuje de, a kepe"
+          },
+          {
+            "dynamic": null,
+            "text": "O si gbo gbogb’ aroye wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbekele boti wu kori,"
+          },
+          {
+            "dynamic": null,
+            "text": "Agbeniro ni ife Re;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Orin iyin ’segun"
+          },
+          {
+            "dynamic": null,
+            "text": "Lokan wa y’o ko si;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogb’ ohun y’o ko pe;"
+          },
+          {
+            "dynamic": null,
+            "text": "“E yin Olorun wa”;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’eniyan mimo Re juba Re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "E yo, loni pel’ohun kan,"
+          },
+          {
+            "dynamic": null,
+            "text": "E korin igbega soke;"
+          },
+          {
+            "dynamic": null,
+            "text": "E yo, e yin Oluwa wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "T’apa Re mu igbala wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ise ife npokiki"
+          },
+          {
+            "dynamic": null,
+            "text": "Titobi oruko Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun kan laelae"
+          },
+          {
+            "dynamic": null,
+            "text": "To ti fanu Re han;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’eniyan mimo Re juba Re."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

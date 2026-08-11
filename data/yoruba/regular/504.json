@@ -1,0 +1,131 @@
+{
+  "id": 504,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ONJE ALE OLUWA",
+  "meter": "H.C. 437. t. H.C. 141.3.7s.",
+  "title": "Lati mo ife Kristi to poju imo gbogbo lo.",
+  "scripture": "Efe. 3:19",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Jesu, ’WO oninure"
+        },
+        {
+          "dynamic": null,
+          "text": "Sin wa lo tabili Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Si f’onje orun bo wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "B’a ti kunle yi O ka:"
+        },
+        {
+          "dynamic": null,
+          "text": "Je, ka mo p’O sunmo wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Si fife nla Re han ni."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Gb’aba nfigbagbo wo O"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a si nsokun ese"
+        },
+        {
+          "dynamic": null,
+          "text": "So aro wa di ayo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Gbat ta ba fenu kan wain’,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ni nsapere Eje Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "M’okan wa kun fun ife."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Fa wa sibi iha Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibiti isun ni nsan"
+        },
+        {
+          "dynamic": null,
+          "text": "Si we gbogbo ese nu."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jo tu ide ese wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Si busi igbagbo wa"
+        },
+        {
+          "dynamic": null,
+          "text": "F’alafia Re fun wa."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ma f’owo Re to wa nso,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tit’ao fi de ’bugbe Re"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ile to dara julo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

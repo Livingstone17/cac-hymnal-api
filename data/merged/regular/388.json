@@ -1,0 +1,250 @@
+{
+  "id": 388,
+  "type": "regular",
+  "english": {
+    "id": 388,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "7.6.7.6.D.",
+    "title": "Thou Holy Spirit, come down",
+    "scripture": "Ps. 143:6",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou Holy Spirit, come down,"
+          },
+          {
+            "dynamic": null,
+            "text": "Reveal the things of heav’n;"
+          },
+          {
+            "dynamic": null,
+            "text": "May He bring light to the earth"
+          },
+          {
+            "dynamic": null,
+            "text": "Upon men everywhere,"
+          },
+          {
+            "dynamic": null,
+            "text": "That we who are in darkness"
+          },
+          {
+            "dynamic": null,
+            "text": "May have the light and see,"
+          },
+          {
+            "dynamic": null,
+            "text": "Because Jesus Christ has died,"
+          },
+          {
+            "dynamic": null,
+            "text": "He died for all mankind."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Make me to know that I am"
+          },
+          {
+            "dynamic": null,
+            "text": "A sinner, lost, indeed,"
+          },
+          {
+            "dynamic": null,
+            "text": "That I may put all my trust"
+          },
+          {
+            "dynamic": null,
+            "text": "In Him my Saviour, Lord."
+          },
+          {
+            "dynamic": null,
+            "text": "When I was washed by His blood"
+          },
+          {
+            "dynamic": null,
+            "text": "Away from all my sins,"
+          },
+          {
+            "dynamic": null,
+            "text": "That I may give the glory"
+          },
+          {
+            "dynamic": null,
+            "text": "To Thee, most Holy One."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Grant that I have the longing"
+          },
+          {
+            "dynamic": null,
+            "text": "To go unto Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "That He may reign in my heart"
+          },
+          {
+            "dynamic": null,
+            "text": "And sanctify my soul."
+          },
+          {
+            "dynamic": null,
+            "text": "May heart and soul and body"
+          },
+          {
+            "dynamic": null,
+            "text": "Join together to serve"
+          },
+          {
+            "dynamic": null,
+            "text": "Our great God the Holy One,"
+          },
+          {
+            "dynamic": null,
+            "text": "The blessed Three in One."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 388,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "EMI MIMO",
+    "meter": "7.6.7.6.D.",
+    "title": "Ongbe re ngbe okan mi, Bi ile gbigbe.",
+    "scripture": "OD. 143:6.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Emi Mimo sokale,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi ohun orun han;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o mu imole w’aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si ara eniyan"
+          },
+          {
+            "dynamic": null,
+            "text": "K’awa t’a wa l’okunkun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki o le ma riran,"
+          },
+          {
+            "dynamic": "p",
+            "text": "’Tori Jesu Kristi ku"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun gbogbo eniyan"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "K’o fi han pe elese"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni emi nse papa;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’emi k’o le gbeke mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Le Olugbala mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigbati a we mi nu"
+          },
+          {
+            "dynamic": null,
+            "text": "Kuro ninu ese"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi o le fi ogo"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun Eni-mimo na."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "K’o mu mi se aferi"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati to Jesu lo;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o joba ni okan mi."
+          },
+          {
+            "dynamic": null,
+            "text": "K’o so mi di mimo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ara ati okan,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o dapo lati sin"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun Eni-mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "Meta-lo-kan-soso."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

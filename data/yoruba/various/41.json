@@ -1,0 +1,110 @@
+{
+  "id": 41,
+  "language": "yoruba",
+  "type": "various",
+  "category": "ORIN ÌYÌN",
+  "meter": null,
+  "title": "Mo gbẹ́kẹ̀l' oníṣègùn, n'tór' ẹ̀ṣẹ̀ ni",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo gbẹ́kẹ̀l' oníṣègùn, n'tór' ẹ̀ṣẹ̀ ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iṣẹ́gun kan y'ó tún fún ọ l'agbára"
+        },
+        {
+          "dynamic": null,
+          "text": "Wòkè pẹ̀lú gbàgbọ́ 'wọ y'ó sì bórí"
+        },
+        {
+          "dynamic": null,
+          "text": "Ṣá súnmọ́ Jésù sí"
+        },
+        {
+          "dynamic": null,
+          "text": "O n y'ó mú ọ làjà."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Kọ ọ̀nà ogun sílẹ̀ pátápátá"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbẹ́kẹ̀lé agbára Ọlọ́run mikan"
+        },
+        {
+          "dynamic": null,
+          "text": "J'olótìítọ́, sì dúró pẹ̀l'ọkàn funfun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ṣá súnmọ́ Jésù sí"
+        },
+        {
+          "dynamic": null,
+          "text": "O n y'ó mú ọ làjà."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ọlọ́run y'ó f'ọkàn f'ẹnití ó gbàgbọ́"
+        },
+        {
+          "dynamic": null,
+          "text": "A ó ṣẹ́gun a ó bórí nípa ìgbàgbọ́"
+        },
+        {
+          "dynamic": null,
+          "text": "Ọlọ́run y'ó sọ agbára wá d'ọ̀tún"
+        },
+        {
+          "dynamic": null,
+          "text": "Ṣá súnmọ́ Jésù sí"
+        },
+        {
+          "dynamic": null,
+          "text": "O n y'ó mú ọ làjà."
+        },
+        {
+          "dynamic": null,
+          "text": "Àmín."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Bèèrè pé k'Olùgbàlà"
+      },
+      {
+        "dynamic": null,
+        "text": "K'ó dì ọ́ mú k'ó gbà ọ́"
+      },
+      {
+        "dynamic": null,
+        "text": "O nfẹ́ mú ọ lára dá"
+      },
+      {
+        "dynamic": null,
+        "text": "O n y'ó mú ọ làjà."
+      }
+    ]
+  }
+}

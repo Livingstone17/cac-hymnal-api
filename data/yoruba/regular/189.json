@@ -1,0 +1,106 @@
+{
+  "id": 189,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE SI IRONUPIWADA",
+  "meter": "6.5.9.14.9. & Ref.",
+  "title": "Nitori ti Oluwa mbo wa se idajo aye",
+  "scripture": "OD. 96:13",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ojo nla kan mbo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "OJO nla kan mbo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo nla kan mbo wa, nigbose,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’awon eniyan mimo at’elese y’o pinya,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo ha setan fun ojo na?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "OJO didan kan mbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo na mbo wa,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Ojo didan ’kan mbo, nigbose,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon didan re je ti awon t’o fe Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "IWO ha se tan fun ojo na?"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "OJO ’banuje mbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "OJO na mbo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "OJO ’banuje mbo nigbose"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti elese y’o gbo pe: LO, Emi ko mo yin ri’"
+        },
+        {
+          "dynamic": null,
+          "text": "IWO ha setan fun ojo na?"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "cr",
+        "text": "O ha setan? O ha se tan?"
+      },
+      {
+        "dynamic": null,
+        "text": "O setan fun ojo idajo?"
+      },
+      {
+        "dynamic": null,
+        "text": "O ha setan? O ha setan?"
+      },
+      {
+        "dynamic": null,
+        "text": "Fun OJO ’dajo."
+      }
+    ]
+  }
+}

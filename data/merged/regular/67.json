@@ -1,0 +1,234 @@
+{
+  "id": 67,
+  "type": "regular",
+  "english": {
+    "id": 67,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE AND ADORATION",
+    "meter": null,
+    "title": "I will praise the Lord for His love to me",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I will praise the Lord for His love to me"
+          },
+          {
+            "dynamic": null,
+            "text": "I am washed in the blood of my Redeemer,"
+          },
+          {
+            "dynamic": null,
+            "text": "In the fount that flows at the Cross so free"
+          },
+          {
+            "dynamic": null,
+            "text": "I am washed in the blood of my Redeemer"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I am saved by grace and to Him bro't near"
+          },
+          {
+            "dynamic": null,
+            "text": "I am washed in the blood of my Redeemer"
+          },
+          {
+            "dynamic": null,
+            "text": "I would sing so loud that the world might hear"
+          },
+          {
+            "dynamic": null,
+            "text": "I am washed in the blood of my Redeemer."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "What a constant peace in my heart I feel"
+          },
+          {
+            "dynamic": null,
+            "text": "I am washed in the blood of my Redeemer"
+          },
+          {
+            "dynamic": null,
+            "text": "There's a holy joy I can ne’er reveal"
+          },
+          {
+            "dynamic": null,
+            "text": "I am washed in the blood of my Redeemer"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I will lift my voice while on earth I stay,"
+          },
+          {
+            "dynamic": null,
+            "text": "I am washed in the blood of my Redeemer"
+          },
+          {
+            "dynamic": null,
+            "text": "Then my soul shall sing in the realms of day"
+          },
+          {
+            "dynamic": null,
+            "text": "I am washed in the blood of my Redeemer"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Glory, glory, glory to the Lamb"
+        },
+        {
+          "dynamic": null,
+          "text": "I am sav'd from sin and He makes me what I am"
+        },
+        {
+          "dynamic": null,
+          "text": "Oh, glory, glory, glory to the Lamb"
+        },
+        {
+          "dynamic": null,
+          "text": "I am washed in the blood of my Redeemer."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 67,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "10.11.10.11 & Ref",
+    "title": "Emi o ma korin anu Oluwa laelae.",
+    "scripture": "OD 89:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Em’o yin Oluwa fun ife Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "A we mi nin ‘eje Olurapada,"
+          },
+          {
+            "dynamic": "Mf",
+            "text": "Eje na t’o nsan nib’agbelebu,"
+          },
+          {
+            "dynamic": null,
+            "text": "A we mi nin’eje Olurapada,"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ore-Ofe mu mi sunm’odo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "A we mi nin’eje Olurapada,"
+          },
+          {
+            "dynamic": null,
+            "text": "Em’o korin soke, aye y’o gbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "A we mi nin’eje Olurapada"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Alafia wo l’o to yi l’okan mi?"
+          },
+          {
+            "dynamic": null,
+            "text": "A we mi nin’eje Olurapada;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayo mimo na ko se f’enu so,"
+          },
+          {
+            "dynamic": null,
+            "text": "A we mi nin’e Lurapada,"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "ff",
+            "text": "Emi o ma gb’ohun iyin s’oke,"
+          },
+          {
+            "dynamic": null,
+            "text": "A we mi nin’eje Olurapada,"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan mi y’o ma korin lojojo"
+          },
+          {
+            "dynamic": null,
+            "text": "A we mi nin’eje Olurapada."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "F",
+          "text": "’ Ogo, Ogo fun Od’agutan"
+        },
+        {
+          "dynamic": null,
+          "text": "O gba mi l’owo ese mo si di mimo,"
+        },
+        {
+          "dynamic": "Ff",
+          "text": "Ogo, Ogo, Ogo, f’Od’agutan,"
+        },
+        {
+          "dynamic": null,
+          "text": "A we mi nin’eje Olurapada"
+        }
+      ]
+    }
+  }
+}

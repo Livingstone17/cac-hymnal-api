@@ -1,0 +1,128 @@
+{
+  "id": 722,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "11.11.11.11. & Ref.",
+  "title": "Iwo ti fi opagun fun awon ti o beru Re.",
+  "scripture": "OD. 60:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Didan l’opagun wa, o ntoka s’orun!"
+        },
+        {
+          "dynamic": null,
+          "text": "On f’ona han ogun si ile t’orun!"
+        },
+        {
+          "dynamic": null,
+          "text": "B’a ti nlo l’aginju, l’a nf’ayo gbadua"
+        },
+        {
+          "dynamic": null,
+          "text": "Pel’okan isokan l’a m’on’ orun pon."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu Oluwa wa, l’ese mimo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu okan ayo l’Omo Re pade,"
+        },
+        {
+          "dynamic": "p",
+          "text": "A ti fi O sile, a si ti sako,"
+        },
+        {
+          "dynamic": null,
+          "text": "To wa Olugbala, si ona toro."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu apere wa, ’WO S’Omode ri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Se wa l’omo rere, k’a n’iwa pele,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Li akoko ewu, nibo l’a ba re?"
+        },
+        {
+          "dynamic": null,
+          "text": "B’o ye li odo Re, Olugbala wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "TO wa l’ojo gbogbo l’ona t’awan to,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu wa nso s’isegun l’ori ota wa;"
+        },
+        {
+          "dynamic": "di",
+          "text": "K’angeli Re s’asa wa ’gb’oj’orun su"
+        },
+        {
+          "dynamic": "p",
+          "text": "Dariji, si gba wa l’akoko iku."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A ba le pe l’awon angeli l’oke"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati jumo ma yin n’ite ife Re:"
+        },
+        {
+          "dynamic": "cr",
+          "text": "’Gbat’ ajo wa ba pin, isimi y’o de;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "At’alafia, at’orin ailopin."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Didan l’opagun wa, O ntoka s’orun,"
+      },
+      {
+        "dynamic": null,
+        "text": "O nf’ona han ogun si ile t’orun."
+      }
+    ]
+  }
+}

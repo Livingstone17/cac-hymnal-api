@@ -1,0 +1,270 @@
+{
+  "id": 720,
+  "type": "regular",
+  "english": {
+    "id": 720,
+    "language": "english",
+    "type": "regular",
+    "category": "CHRISTIAN WARFARE",
+    "meter": "8.7.8.7.&Ref.",
+    "title": "Rise, ye children of salvation",
+    "scripture": "II Tim. 2:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Rise, ye children of salvation,"
+          },
+          {
+            "dynamic": null,
+            "text": "All who cleave to Christ the Head,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wake, arise! O mighty nation,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ere the foe on Zion tread."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Saints and heroes long before us,"
+          },
+          {
+            "dynamic": null,
+            "text": "Firmly on this ground have stood;"
+          },
+          {
+            "dynamic": null,
+            "text": "See their banners waving o'er us,"
+          },
+          {
+            "dynamic": null,
+            "text": "Conquerors through Jesus' blood."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Deathless, we are all unfearing,"
+          },
+          {
+            "dynamic": null,
+            "text": "Life laid up with Christ in God;"
+          },
+          {
+            "dynamic": null,
+            "text": "In the morn of His appearing"
+          },
+          {
+            "dynamic": null,
+            "text": "Floweth forth a glory flood."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Soon we all shall stand before Him,"
+          },
+          {
+            "dynamic": null,
+            "text": "See and know our glorious Lord;"
+          },
+          {
+            "dynamic": null,
+            "text": "Soon in joy and light adore Him,"
+          },
+          {
+            "dynamic": null,
+            "text": "Each receiving his reward."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Pour it forth a mighty anthem,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pour it forth a mighty anthem,"
+        },
+        {
+          "dynamic": null,
+          "text": "Like the thunders of the sea"
+        },
+        {
+          "dynamic": null,
+          "text": "Through the blood of Christ our ransom,"
+        },
+        {
+          "dynamic": null,
+          "text": "More than conquerors are we"
+        },
+        {
+          "dynamic": null,
+          "text": "More than conquerors are we"
+        },
+        {
+          "dynamic": null,
+          "text": "More than conquerors are we"
+        },
+        {
+          "dynamic": null,
+          "text": "Through the blood of Christ our ransom,"
+        },
+        {
+          "dynamic": null,
+          "text": "More than conquerors are we."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 720,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "8.7.8.7. & Ref.",
+    "title": "Se alabapin pelu mi ninu iponju bi omo-ogun rere Jesu Kristi.",
+    "scripture": "II Tim. 2:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "E dide, omo igbala,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyin t’e fe Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Dide, ilu alagbara"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ota to de Sion."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Egbe mimo ti igbani"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti won ti nrin ona yi;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "W’asia won t’o nfe lele,"
+          },
+          {
+            "dynamic": null,
+            "text": "Asegun nipa Kristi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "A ti gbe ’ku mi ni ’segun,"
+          },
+          {
+            "dynamic": null,
+            "text": "lye wa mbe n’nu Kristi;"
+          },
+          {
+            "dynamic": null,
+            "text": "L’OJO ’farahan Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "A o ho iho ayo."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Laipe a o de’biite Re."
+          },
+          {
+            "dynamic": null,
+            "text": "Ao si mo Oba Ogo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibe a oke, “Kabiyesi”."
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo wa y’o gba ere."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "F’agbara re korin kikan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi iro omi okun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa eje Kristi Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa ju asegun lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa ju asegun lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa ju asegun lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa eje Kristi Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa ju asegun lo"
+        }
+      ]
+    }
+  }
+}

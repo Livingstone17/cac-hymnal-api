@@ -1,0 +1,210 @@
+{
+  "id": 650,
+  "type": "regular",
+  "english": {
+    "id": 650,
+    "language": "english",
+    "type": "regular",
+    "category": "LIFE & ETERNITY",
+    "meter": null,
+    "title": "The days that glide so swiftly down",
+    "scripture": "Ps. 90:9",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The days that glide so swiftly down"
+          },
+          {
+            "dynamic": null,
+            "text": "the highway of the past"
+          },
+          {
+            "dynamic": null,
+            "text": "Are filled with many weary hours of pain;"
+          },
+          {
+            "dynamic": null,
+            "text": "But the love of God grows stronger,"
+          },
+          {
+            "dynamic": null,
+            "text": "As the waiting hour seems longer,"
+          },
+          {
+            "dynamic": null,
+            "text": "And though silent be my voice, my longing heart repeat the strain"
+          },
+          {
+            "dynamic": null,
+            "text": "Nearer, my God to Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Nearer to Thee."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Each moment brings me nearer to"
+          },
+          {
+            "dynamic": null,
+            "text": "the time when I must leave"
+          },
+          {
+            "dynamic": null,
+            "text": "The scenes of earth that seem so dear to me."
+          },
+          {
+            "dynamic": null,
+            "text": "But the sight of home is clearer,"
+          },
+          {
+            "dynamic": null,
+            "text": "And my hope of heaven dearer"
+          },
+          {
+            "dynamic": null,
+            "text": "Than the world and all its glory, and its wealth could ever be."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "So let the ransomed of the Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "repeat the song of trust"
+          },
+          {
+            "dynamic": null,
+            "text": "And ban the harder on the word of God"
+          },
+          {
+            "dynamic": null,
+            "text": "On its promises abiding"
+          },
+          {
+            "dynamic": null,
+            "text": "As a refuge, ‘neath it hiding"
+          },
+          {
+            "dynamic": null,
+            "text": "Travel bravely on the highway that the saints and martyrs trod."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 650,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IRETI ORUN",
+    "meter": "14.10.8.8.15.10.",
+    "title": "Nitori ojo wa gbogbo nyi po lo ninu Ibinu Re. awa nlo ojo wa bi ala ti a nro.",
+    "scripture": "OD. 90:9",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Akoko wa gbogbo l’o nyara sure koja lo"
+          },
+          {
+            "dynamic": null,
+            "text": "Won kun fun igba aro on ’rora,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Sugbon 'fe Olorun npo si,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ojo atipo wa ti ngun"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi nko tile fo ohun, okan mi nso inira na;"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o sunmo Olorun, un o sunmo O."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Iseju kokan nsun mi mo igbati un o pinya"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu aye t’o se owon fun mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Iri ile si nhan si mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Ranti orun s’owon fun mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ju ti aye pelu gbogbo ogo ati oro re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o sunmo Olorun, un o sunmo O."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Eni ’rapada Oluwa, e korin igbagbo"
+          },
+          {
+            "dynamic": null,
+            "text": "E fi ara ti oro Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "E duro n’nu ileri Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi abo, e sa s’abe Re"
+          },
+          {
+            "dynamic": "f",
+            "text": "Fi igboya rin ona t’awon ajeriku ti rin"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o sun mo Olorun, un o sun mo O."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

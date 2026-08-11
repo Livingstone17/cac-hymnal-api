@@ -1,0 +1,656 @@
+{
+  "type": "various",
+  "count": 50,
+  "hymns": [
+    {
+      "id": 1,
+      "english": {
+        "title": "O Bless our homes and family",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Bùkún 'lé wa àt'ẹbí wa, àt'ara wa",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 2,
+      "english": {
+        "title": "I will pray unto my heavenly Almighty King",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Èmi y'ó gbàdúrà s'Ọba mi, Èdùmàrè",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 3,
+      "english": {
+        "title": "O praise my soul the Lord of glory",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Ọkàn mi yin Olúwa lógo",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 4,
+      "english": {
+        "title": "Father, we give Thee praises",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Baba, a wa yìn Ó o",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 5,
+      "english": {
+        "title": "O give blessing unto the Lord",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Ẹ fi 'bùkún fún Ọlọ́run",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 6,
+      "english": {
+        "title": "O thou who love us we shall serve for ever",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Ìwọ tó lè wá la ó máa sìn títí",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 7,
+      "english": {
+        "title": "I will pay for the goodness of my God",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Èmi y'ó san ore o f'Ọlọ́run mi",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 8,
+      "english": {
+        "title": "Come and let us praise the Lord, Hallelujah",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Ẹ bá wá yin Olúwa, Alelúyà!",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 9,
+      "english": {
+        "title": "Praise to the Holy One",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Ìyìn f'Ẹni Mímọ́",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 10,
+      "english": {
+        "title": "The little children pluck the little branches",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Àwọn ọmọdé ṣ'ẹkà wẹ́wẹ́ àt' imọ́pẹ s'ọ́nà",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 11,
+      "english": {
+        "title": "Spirit of the living God",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Ẹ̀mí Baba Alààyè",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 12,
+      "english": {
+        "title": "I have been in the wilderness of the world",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "A ti mú mi l'aginjù ayé yìí ja",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 13,
+      "english": {
+        "title": "God give us Christian homes",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Fún wa ní 'lé Kristíánì",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 14,
+      "english": {
+        "title": "As I journey thro' the land singing as I go",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Nínú ìrìn àjò mi bẹ́ẹ̀ni mo ńkọrin",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 15,
+      "english": {
+        "title": "O Lord my God, when I in awesome wander",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Ọlọ́run mi 'gbàtí mo f'ìyanu wò",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 16,
+      "english": {
+        "title": "Our hearts are full of joy today",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Ọkàn wá kún f'ayọ̀ lónìí",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 17,
+      "english": {
+        "title": "Blessed assurance Jesus is mine!",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Ó dámi lójú, mo ní Jésù",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 18,
+      "english": {
+        "title": "Standing on the promises of Christ thy King",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Mo dúró lórí ìlérí Krist' Ọba",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 19,
+      "english": {
+        "title": "I have walked with sin for long",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Mo ti mb'ẹsẹ̀ rìn tipẹ́",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 20,
+      "english": {
+        "title": "Seeking the lost, yes, kindly entreating",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Tọ́ asáko lọ, lọ f'ìfẹ́ rọ̀ wọ́n",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 21,
+      "english": {
+        "title": "Take the name of Jesus with you",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Ṣá di orúkọ Jésù mú",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 22,
+      "english": {
+        "title": "Let us sing a song that will cheer us by the way",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Ẹ jẹ́ k'á kọrin tí y'ó dá wá láràyá",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 23,
+      "english": {
+        "title": "'Tis the promise of God full salvation to give",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Ìgbàlà kíkún ní Ọlọ́run ṣe 'lérí",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 24,
+      "english": {
+        "title": "There's a call comes ringing o'er the restless wave",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Ipè náà ńdùn l'ọ́tùnún àti l'ósì pé",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 25,
+      "english": {
+        "title": "Must I go and empty handed?",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "N ó ha lọ ní ọwọ́ òfo?",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 26,
+      "english": {
+        "title": "I'm pressing on the upward way",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Mo ntẹ̀síwájú l'ọ́nà náà",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 27,
+      "english": {
+        "title": "There is a land which God has shown His love",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Ilé kan wà t'Ọlọ́run f'ìfẹ́ Rẹ̀ hàn",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 28,
+      "english": {
+        "title": "We shall live our lives very comfortably",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Ìgbà ayé wá á rọ gbẹdẹgbẹ́dẹ́",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 29,
+      "english": {
+        "title": "At the feast of Belshazzar",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Ní àṣẹ t'ọba Bẹliṣásà pé f'àwọn 'jòyè rẹ̀",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 30,
+      "english": {
+        "title": "I must have the Saviour with me",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Mo ní láti ní O, Jésù",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 31,
+      "english": {
+        "title": "Softly and tenderly Jesus is calling",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Gbọ́ bí Olúwa ti ńpè l'óhùn jẹ́jẹ́",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 32,
+      "english": {
+        "title": "Forward! be our watchword",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Tẹ̀síwájú l'ọ́rọ̀ àkọ́mọ̀nà wá",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 33,
+      "english": {
+        "title": "Sweet is the promise \"I will not forget thee\"",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Gbọ́ b'Ó ti wí 'Èmi kì y'ó gbàgbé rẹ'",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 34,
+      "english": {
+        "title": "When peace, like a river attendeth my way",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "'Gbàt' àláfíà b'ódò ńṣàn s'ọ́kàn mi",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 35,
+      "english": {
+        "title": "The master hath come, and He calls us to follow",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Olúwa ló pè wá, àwa náà sì ntẹ̀lé",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 36,
+      "english": {
+        "title": "O Love that wilt not let me go",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Ìfẹ́ tí kò jẹ́ kí nsàkò",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 37,
+      "english": {
+        "title": "I Serve a risen Saviour",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Mo ńsin Jésù t'ó jíǹde, ọ̀kanna ni lónìí",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 38,
+      "english": {
+        "title": "There's a land that is fairer than day",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Ilé kan mbẹ t'ó dára jùlọ",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 39,
+      "english": {
+        "title": "We have heard a joyful sound, Jesus saves",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Gbọ́ ìró ayọ̀ dídùn",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 40,
+      "english": {
+        "title": "Tell me the stories of Jesus I love to hear",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Sọ ìtàn ti Jésù fún mi",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 41,
+      "english": {
+        "title": "Trust not in physicians, for is sin",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Mo gbẹ́kẹ̀l' oníṣègùn, n'tór' ẹ̀ṣẹ̀ ni",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 42,
+      "english": {
+        "title": "There's not a friend like the lowly Jesus",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Kò s'ọ́rẹ́ bíi Jésù onírẹ̀lẹ́",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 43,
+      "english": {
+        "title": "My heart and voice I raise",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Ọkàn àt'ohùn mi",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 44,
+      "english": {
+        "title": "O Saviour, precious Saviour",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Olùgbàlà wá ọ̀wọ́n",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 45,
+      "english": {
+        "title": "O do not let the word depart",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Má jẹ́ k'ọ̀rọ̀ náà kọjá lọ",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 46,
+      "english": {
+        "title": "Days are filled with sorrow and care",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Wá ìwọ t'ẹrù ẹ̀ṣẹ̀ ńpa",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 47,
+      "english": {
+        "title": "The Holy Spirit came at Pentecost",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Ẹ̀mí Mímọ́ dé l'ọjọ́ Pẹ́ńtíkọ́stì",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 48,
+      "english": {
+        "title": "Christ the Saviour came from Heaven's glory",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Kristi Olùgbàlà wá n'nú ògo",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 49,
+      "english": {
+        "title": "Mine eyes have seen the glory of the coming of the Lord",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Ojú mi ti rí ògo ìpadàbọ̀ Olúwa",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    },
+    {
+      "id": 50,
+      "english": {
+        "title": "Angel, voices, ever singing",
+        "category": "VARIOUS",
+        "meter": null
+      },
+      "yoruba": {
+        "title": "Gbọ́ orin àwọn Ańgẹ́lì",
+        "category": "ORIN ÌYÌN",
+        "meter": null
+      }
+    }
+  ]
+}

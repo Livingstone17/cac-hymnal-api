@@ -1,0 +1,196 @@
+{
+  "id": 226,
+  "type": "regular",
+  "english": {
+    "id": 226,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "S.M.",
+    "title": "The Spirit, in our hearts",
+    "scripture": "Revelation 22:17",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Spirit, in our hearts,"
+          },
+          {
+            "dynamic": null,
+            "text": "Is whisp’ring, “Sinner, come;\""
+          },
+          {
+            "dynamic": null,
+            "text": "The bride, the Church of Christ, proclaims"
+          },
+          {
+            "dynamic": null,
+            "text": "To all his children, \"Come!”"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let him that heareth say"
+          },
+          {
+            "dynamic": null,
+            "text": "To all about him, “Come!\""
+          },
+          {
+            "dynamic": null,
+            "text": "Let him that thirsts for righteousness,"
+          },
+          {
+            "dynamic": null,
+            "text": "To Christ, the fountain, come!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Yea, whosoever will,"
+          },
+          {
+            "dynamic": null,
+            "text": "O let him freely come,"
+          },
+          {
+            "dynamic": null,
+            "text": "And freely drink the stream of life;"
+          },
+          {
+            "dynamic": null,
+            "text": "'Tis Jesus bids him come."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lo! Jesus, who invites,"
+          },
+          {
+            "dynamic": null,
+            "text": "Declares, “I quickly come;\""
+          },
+          {
+            "dynamic": null,
+            "text": "Lord, even so! we wait thine hour;"
+          },
+          {
+            "dynamic": null,
+            "text": "O blest Redeemer, come!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 226,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "S.M.",
+    "title": "Emi ati lyawo wipe, Ma bo wa.",
+    "scripture": "Ifi. 22:17",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "E mi okan wa npe,"
+          },
+          {
+            "dynamic": null,
+            "text": "O np’elese k’o wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Yawo, Ijo Krisiti si npe"
+          },
+          {
+            "dynamic": null,
+            "text": "K’awon omo re wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Je k’eni t’o gbo, wi"
+          },
+          {
+            "dynamic": null,
+            "text": "F’awon t’o yika wa:"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni t’ongbe ododo ngbe"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o wa sodo Kristi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Loto; eni t’o fe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ki o wa l’ofe,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o mu omi iye l’ofe"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu l’o pe k’o wa."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Gbo, bi Jesu ti npe,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Wipe, mo mbo kankan"
+          },
+          {
+            "dynamic": null,
+            "text": "Beni Jesu mo nreti Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma bo Olugbala."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": 390,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IHINRERE",
+  "meter": "8.7.8.7. & Ref.",
+  "title": "Igbagbo re gba o la.",
+  "scripture": "Lk. 7:50.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Nipa igbagbo ninu Krist’"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa bo lowo ese."
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa gbigbeke l’oro Re"
+        },
+        {
+          "dynamic": null,
+          "text": "A bo low’ ero kero"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ona iye ti rorun to,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka gbekele Krist’ nikan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Aro on Ija re yo pin"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi iwo ba je gba A."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Iku Jesu lo san ’gbese"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ’se ara on ’ronu,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ti ru ebi ese wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "A! fi okan re fun Un."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A nfi’gbagbo rin l’okunkun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Imo yi ti tobi to;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ona Olorun pa l’eyi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma gbekele ero re."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "A nfi ’gbagbo rin l’okunkun,"
+      },
+      {
+        "dynamic": null,
+        "text": "A nfi gbagbo tele Krist’, Imole"
+      }
+    ]
+  }
+}

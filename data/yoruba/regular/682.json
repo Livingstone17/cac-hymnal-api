@@ -1,0 +1,99 @@
+{
+  "id": 682,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ITONI OLORUN",
+  "meter": "8.7.8.7.8.7.",
+  "title": "Oju mi yio ma ba o lo, emi o si fun o ni isimi.",
+  "scripture": "Eks. 33:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "M a to wa Baba wa orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Larin ’danwo aye yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fa wa mo k’o si ma bo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "A ko n’iranwo miran,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Sugbon gbogbo ’bukun l’ani"
+        },
+        {
+          "dynamic": null,
+          "text": "B'Olorun je Baba wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Olugbala, dariji wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "IWO sa m’ailera wa,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "’WO ti rin aye saju wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "’WO mo egbe inu re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi alare, Eni- ’kanu"
+        },
+        {
+          "dynamic": null,
+          "text": "N’IWO l’aginju yi ja."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Emi Olorun, sokale,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ayo orun k’okan wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ife dapo mo iya wa"
+        },
+        {
+          "dynamic": null,
+          "text": "At’adun ti ki su ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’a ba pese fun wa bayi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki lo le da wa lamu?"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

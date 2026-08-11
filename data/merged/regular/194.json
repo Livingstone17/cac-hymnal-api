@@ -1,0 +1,234 @@
+{
+  "id": 194,
+  "type": "regular",
+  "english": {
+    "id": 194,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "P.M.",
+    "title": "Do you hear the voice of Jesus",
+    "scripture": "John 8:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Do you hear the voice of Jesus"
+          },
+          {
+            "dynamic": null,
+            "text": "Bid you leave your life of sin"
+          },
+          {
+            "dynamic": null,
+            "text": "He has offered free salvation"
+          },
+          {
+            "dynamic": null,
+            "text": "If you’ll turn and follow Him"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Why not give your heart to Jesus"
+          },
+          {
+            "dynamic": null,
+            "text": "He who suffered on the tree"
+          },
+          {
+            "dynamic": null,
+            "text": "He has said I freely pardon"
+          },
+          {
+            "dynamic": null,
+            "text": "Take your cross and follow me"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I will come to Thee dear Jesus"
+          },
+          {
+            "dynamic": null,
+            "text": "And my life I’ll give to Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "I will always love and serve Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "O dear Lord just now take me"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus saves me yes he saves me"
+          },
+          {
+            "dynamic": null,
+            "text": "As He promised He would do"
+          },
+          {
+            "dynamic": null,
+            "text": "All the load of sin is lifted"
+          },
+          {
+            "dynamic": null,
+            "text": "Come and He will save you too"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O come and follow your Saviour"
+        },
+        {
+          "dynamic": null,
+          "text": "Comforter gladly receive"
+        },
+        {
+          "dynamic": null,
+          "text": "His voice is calling you wanderer"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Tis only ask and believe"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 194,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE SI IRONUPIWADA",
+    "meter": "8.7.8.7. & Ref.",
+    "title": "Ma LO, ma si tun d'ese mo",
+    "scripture": "Jn. 8:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "O gbo ohun Jesu t’O nwi"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Pe k’o fi ese sile,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ti mu ’gbala ofe wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi iwo ba je tele,"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Ese t’o ko f okan re fun"
+          },
+          {
+            "dynamic": "p",
+            "text": "Jesu t’O ku l’ori ’gi?"
+          },
+          {
+            "dynamic": "cr",
+            "text": "O wipe, mo dariji"
+          },
+          {
+            "dynamic": "p",
+            "text": "Gb’agbelebu, tele mi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Uno was’odo Re, Jesu mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Uno fi aye mi fun 0."
+          },
+          {
+            "dynamic": "mf",
+            "text": "Uno feran Re, Uno sin O,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Gba mi loni, Oluwa."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu gba mi la, O gba mi."
+          },
+          {
+            "dynamic": "mp",
+            "text": "B’O ti leri lati se,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogb’ eni ese li o ru,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Wa, y’O si gba o pelu."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wa, tele Oolugbala re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ayo gba Olutunu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun Re npe o, asako,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa bere. ki o si gbagbo."
+        }
+      ]
+    }
+  }
+}

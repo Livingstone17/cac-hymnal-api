@@ -1,0 +1,49 @@
+{
+  "id": 584,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "8.7.8.7.D.",
+  "title": "Ore ofe Jesu Kristi Oluwa.",
+  "scripture": "IIKor. 13:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "K ’ore ofe Krist’ Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife Baba ail’opin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oju rere Emi mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o t’oke ba s’ori wa;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Bayi l’a le wa n’irepo"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa ati Oluwa;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a si le ni ’dapo didun,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ayo t’aye ko ni."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

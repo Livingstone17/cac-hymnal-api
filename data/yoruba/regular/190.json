@@ -1,0 +1,97 @@
+{
+  "id": 190,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE SI IRONUPIWADA",
+  "meter": "8.8.8.",
+  "title": "Nitoriti O mbo wa se idajo aye.",
+  "scripture": "I Kro. 16:33",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ojo ’binu, ojo aro;"
+        },
+        {
+          "dynamic": null,
+          "text": "T asotele Woli ni se,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti orun at’ aye njona."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Iro iyanu, fere dun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ja gbogbo iboji aye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo eda wa ’waju Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Oro ti mbe ninu ’wena,"
+        },
+        {
+          "dynamic": "p",
+          "text": "A ko Won sile lesese;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati fi ’dajo f’eniyan."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ikede, ’rokeke b’aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won ji kuro n’nu orun won"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati je ’pe Onidajo."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Onidajo ododo nla!"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Fun mi l’ebun ’dariji Re,"
+        },
+        {
+          "dynamic": "p",
+          "text": "K’ojo esan to de ba mi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

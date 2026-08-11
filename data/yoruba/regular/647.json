@@ -1,0 +1,186 @@
+{
+  "id": 647,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IDAPO AWON MIMO",
+  "meter": "6.6.6.6.8.8.",
+  "title": "Kiyesii, o ti dara, o si ti dun to fun awon ara lati ma jumo gbe ni irepo.",
+  "scripture": "OD. 133:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "W o b’o ti dara to"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati wa l’alafia;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eso ododo yi"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ti ndun m’Oba wa to,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbat’ara wa n’irepo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo isokan ti dun to."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Nibiti sokan kan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibe l’ore-ofe"
+        },
+        {
+          "dynamic": null,
+          "text": "Ntan si ohun gbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "O si nya si mimo;"
+        },
+        {
+          "dynamic": null,
+          "text": "O nwa s’okan ti nreti re,"
+        },
+        {
+          "dynamic": null,
+          "text": "O si nfun-ni lohun t’orun."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Lojojumo l’a nri"
+        },
+        {
+          "dynamic": null,
+          "text": "Or’ofe titun gba;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Iri ‘bukun ti nse"
+        },
+        {
+          "dynamic": null,
+          "text": "sor’ oke Hermoni!"
+        },
+        {
+          "dynamic": null,
+          "text": "O nse sori Sion pelu;"
+        },
+        {
+          "dynamic": null,
+          "text": "A npin n’nu ebun ara wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Nisiyi, Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Nro ojo ibukun"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu itura Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ninu okan soji;"
+        },
+        {
+          "dynamic": null,
+          "text": "Akoro at’arokuro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife Olorun at’eniyan."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ipejopo ara"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nwa alafia,"
+        },
+        {
+          "dynamic": null,
+          "text": "Li On se ileri"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati fi ire fun;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Y’o fi opo ’re-ofe Re."
+        },
+        {
+          "dynamic": null,
+          "text": "F’awon t’o pejo l’oko Re."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "O nf’ ekun ore Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun awon t’o pejo"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon ara Sion,"
+        },
+        {
+          "dynamic": null,
+          "text": "Omo-’bile orun"
+        },
+        {
+          "dynamic": null,
+          "text": "O nfi isura Re fun won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati iye ainipekun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

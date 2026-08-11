@@ -1,0 +1,135 @@
+{
+  "id": 810,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "9.9.7.7.9. &Ref.",
+  "title": "Ko si enikan ti o ni ife ti o tobiju Eyi lo pe enikan fi emi re lele nitori awon ore Re",
+  "scripture": "Jn. 15:13",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Jesu l’ore to dara julo"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbati ’gbi aye ba yi lu o;"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’O wo okan to gbogbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’O si fi agbara fun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu l’ore to dara julo"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ore pataki ni Jesu je,"
+        },
+        {
+          "dynamic": null,
+          "text": "O f’alafia kun okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ’gbekele apa Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Nko je beru ibikan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu l’ore to dara julo"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Bi ’banuje tile de ba mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti igbi Jordan si nyi lu mi,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Emi ko gbodo beru,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa mbe nitosi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu l’ore to dara julo.,"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "’Gbati a ba dele wa orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu awon to ti lo saju,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ao korin l’ebute Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ao si ma yin I titi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu l’ore to dara julo"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "Jesu l’ore to dara ju, (Jesu l’ojojo)"
+      },
+      {
+        "dynamic": null,
+        "text": "(Jesu l’ore to dara ju) (Jesu n’bi gbogbo)"
+      },
+      {
+        "dynamic": null,
+        "text": "On ki yo je ko subu"
+      },
+      {
+        "dynamic": null,
+        "text": "Y’O gbo ’gbati o ba pe;"
+      },
+      {
+        "dynamic": null,
+        "text": "Jesu l’ore to dara julo."
+      }
+    ]
+  }
+}

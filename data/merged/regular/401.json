@@ -1,0 +1,234 @@
+{
+  "id": 401,
+  "type": "regular",
+  "english": {
+    "id": 401,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": null,
+    "title": "Come, every soul by sin oppressed",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, every soul by sin oppressed;"
+          },
+          {
+            "dynamic": null,
+            "text": "There’s mercy with the Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "And He will surely give you rest"
+          },
+          {
+            "dynamic": null,
+            "text": "By trusting in His Word."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "For Jesus shed His precious blood"
+          },
+          {
+            "dynamic": null,
+            "text": "Rich blessings to bestow;"
+          },
+          {
+            "dynamic": null,
+            "text": "Plunge now into the crimson flood"
+          },
+          {
+            "dynamic": null,
+            "text": "That washes white as snow."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Yes, Jesus is the truth, the way,"
+          },
+          {
+            "dynamic": null,
+            "text": "That leads you into rest;"
+          },
+          {
+            "dynamic": null,
+            "text": "Believe in Him without delay"
+          },
+          {
+            "dynamic": null,
+            "text": "And you are fully blessed."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, then, and join this holy band,"
+          },
+          {
+            "dynamic": null,
+            "text": "And on to glory go"
+          },
+          {
+            "dynamic": null,
+            "text": "To dwell in that celestial land"
+          },
+          {
+            "dynamic": null,
+            "text": "Where joys immortal flow."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Only trust Him, only trust Him,"
+        },
+        {
+          "dynamic": null,
+          "text": "Only trust Him now;"
+        },
+        {
+          "dynamic": null,
+          "text": "He will save you, He will save you,"
+        },
+        {
+          "dynamic": null,
+          "text": "He will save you now."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 401,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "C.M. & Ref.",
+    "title": "E gba ajaga mi si orun nyin, enyin o ri isimi fun okan nyin.",
+    "scripture": "Mat. 11:29",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Wa, okan t’eru ese npa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Alanu l’Oluwa;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Oun yo si fun O n’isimi"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi o ba gbeke le."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "di",
+            "text": "N’tori Jesu ta eje Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati fun O l’ayo:"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Wa m’okun ninu eje na"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nso ni di mimo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Beni, Jesu l’oto, l’ona"
+          },
+          {
+            "dynamic": null,
+            "text": "Yo f’isimi fun 0;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gb’eke re le, ma jafara;"
+          },
+          {
+            "dynamic": null,
+            "text": "’WOO ri ’bukun gba."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Wa, WO ’nu egbe mimo yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ka lo sinu ogo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati gbe ilu mimo na"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibit’ayo ki tan."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Sa gbeke le — (2)"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbeke le loni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yo gba o la — (2)"
+        },
+        {
+          "dynamic": null,
+          "text": "Yo gba o loni."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "id": 301,
+  "type": "regular",
+  "english": {
+    "id": 301,
+    "language": "english",
+    "type": "regular",
+    "category": "THE PASSION",
+    "meter": "L.M.",
+    "title": "O come and mourn with me awhile",
+    "scripture": "Lam. 1:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O come and mourn with me awhile"
+          },
+          {
+            "dynamic": null,
+            "text": "O come ye to the Saviour’s side;"
+          },
+          {
+            "dynamic": null,
+            "text": "O come, together let us mourn:"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus, our Lord, is crucified."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Have we no tears to shed for Him,"
+          },
+          {
+            "dynamic": null,
+            "text": "While soldiers scoff and Jews deride?"
+          },
+          {
+            "dynamic": null,
+            "text": "Ah! look how patiently He hangs:"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus, our Lord is crucified."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Seven times He spoke, seven words of love;"
+          },
+          {
+            "dynamic": null,
+            "text": "And all three hours His silence cried"
+          },
+          {
+            "dynamic": null,
+            "text": "For mercy on the souls of men:"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus, our Lord, is crucified."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh break, oh break, hard heart of mine!"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy weak self-love and guilty pride"
+          },
+          {
+            "dynamic": null,
+            "text": "Betray’d, condemned, and scourg'd thy Lord;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Jesus, our Lord, is crucified."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A broken heart, a fount of tears,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ask, and they will not be denied;"
+          },
+          {
+            "dynamic": null,
+            "text": "A broken heart love’s cradle is:"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus, our Lord, is crucified."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O love of God! O sin of man!"
+          },
+          {
+            "dynamic": null,
+            "text": "In this dread act your strength is tried;"
+          },
+          {
+            "dynamic": null,
+            "text": "And victory remains with love:"
+          },
+          {
+            "dynamic": "p",
+            "text": "For He, our Lord is crucified."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 301,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IJIYA ATI AGBELEBU KRISTI",
+    "meter": "L.M.",
+    "title": "Emi nsokun nitori nkan wonyi; oju mi san omi sile.",
+    "scripture": "E. Jer. 1:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ara, e wa ba mi s’ofo;"
+          },
+          {
+            "dynamic": null,
+            "text": "E wa s’odo Olugbala;"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa, e je ka jumo s’ofo;"
+          },
+          {
+            "dynamic": "p",
+            "text": "A kan Jesu m’agbelebu."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ko ha s’omije l’oju wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi awon Ju ti nfi s’efe?"
+          },
+          {
+            "dynamic": null,
+            "text": "A! e wo, b’O ti teriba;"
+          },
+          {
+            "dynamic": "p",
+            "text": "A kan Jesu m’agbelebu."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Emeje l’O s’ore ife,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Idake wakati meta"
+          },
+          {
+            "dynamic": null,
+            "text": "L’O fi ntoro anu f’eyan"
+          },
+          {
+            "dynamic": null,
+            "text": "A kan Jesu m’agbelebu."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Bu sekun, okan lile mi,"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Ese at’igberaga re"
+          },
+          {
+            "dynamic": null,
+            "text": "L’o da Oluwa re l’ebi;"
+          },
+          {
+            "dynamic": "p",
+            "text": "A kan Jesu m’agbelebu."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ibanuje at’omije"
+          },
+          {
+            "dynamic": null,
+            "text": "Bere a ki o fi du o;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Banuje t’O nf’ ife Re han;"
+          },
+          {
+            "dynamic": "p",
+            "text": "A kan Jesu m’agbelebu."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Ife Baba ese eda"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ihin Pa ri agbara Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife l’O si di asegun,"
+          },
+          {
+            "dynamic": "p",
+            "text": "A kan Olufe wa mo ’gi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "id": 48,
+  "type": "various",
+  "english": {
+    "id": 48,
+    "language": "english",
+    "type": "various",
+    "category": "VARIOUS",
+    "meter": null,
+    "title": "Christ the Saviour came from Heaven's glory",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Christ the Saviour came from Heaven's glory"
+          },
+          {
+            "dynamic": null,
+            "text": "To redeem the lost from sin and stain"
+          },
+          {
+            "dynamic": null,
+            "text": "On His brow He wore the thorn of gory"
+          },
+          {
+            "dynamic": null,
+            "text": "And upon Calvary He took my blames."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He rose from death and all its sorrow"
+          },
+          {
+            "dynamic": null,
+            "text": "To dwell in the land of joy and love"
+          },
+          {
+            "dynamic": null,
+            "text": "He is coming back some glad Tomorrow"
+          },
+          {
+            "dynamic": null,
+            "text": "And He'll take all His children Home above"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Weary soul to Jesus come Confessing"
+          },
+          {
+            "dynamic": null,
+            "text": "The redemption He offer thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Look to Jesus and receive the blessing"
+          },
+          {
+            "dynamic": null,
+            "text": "There is life, there is joy and victory."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "He lives on high, He lives on high"
+        },
+        {
+          "dynamic": null,
+          "text": "Triumphant over sin and stain"
+        },
+        {
+          "dynamic": null,
+          "text": "He lives on high, He lives on high"
+        },
+        {
+          "dynamic": null,
+          "text": "Someday He's coming again"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 48,
+    "language": "yoruba",
+    "type": "various",
+    "category": "ORIN ÌYÌN",
+    "meter": null,
+    "title": "Kristi Olùgbàlà wá n'nú ògo",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Kristi Olùgbàlà wá n'nú ògo"
+          },
+          {
+            "dynamic": null,
+            "text": "Láti gb'ẹlẹ́ṣẹ̀ nínú ẹgbẹ́"
+          },
+          {
+            "dynamic": null,
+            "text": "L'orí Rẹ ni a fi adé ẹ̀gún;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ní Kálfárì lótì ru ẹ̀bi mi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ó jíǹde nínú ikú 'bànújẹ́"
+          },
+          {
+            "dynamic": null,
+            "text": "Láti gbé n'nú ayọ̀ àti ìfẹ́"
+          },
+          {
+            "dynamic": null,
+            "text": "Ón padà bọ̀ li ọjọ́ ayọ̀ kan"
+          },
+          {
+            "dynamic": null,
+            "text": "Láti k'àwọn ọmọ Rẹ re 'lé l'ókè."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ọkàn arẹ́ sá tọ́ Jésù lónìí"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbà ìràpadà tó fi fún ọ,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sáà wò Jésù kí o gbà ìbùkún"
+          },
+          {
+            "dynamic": null,
+            "text": "Ìyè mbẹ ayọ̀ mbẹ àti 'ṣẹ́gun."
+          },
+          {
+            "dynamic": null,
+            "text": "Àmín."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ón gbé l'ókè, Ón gbé l'ókè"
+        },
+        {
+          "dynamic": null,
+          "text": "Bórí ẹ̀ṣẹ̀ àti ọmọ ogun rẹ̀"
+        },
+        {
+          "dynamic": null,
+          "text": "Ón gbé l'ókè, Ón gbé l'ókè"
+        },
+        {
+          "dynamic": null,
+          "text": "L'ọjọ́ kan ó n padà bọ̀ wá."
+        }
+      ]
+    }
+  }
+}

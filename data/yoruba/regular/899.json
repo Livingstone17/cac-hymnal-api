@@ -1,0 +1,75 @@
+{
+  "id": 899,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IYASIMIMO ILE OLORUN",
+  "meter": "L.M.",
+  "title": "Nigbati afi ipile ile yi lele, awon pupo si ho iho nla fun ayo.",
+  "scripture": "Esra 3:12",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olorun, a yin ’toju Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Lori agbala mimo yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ota ko gbodo gbogun ti,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o daya fo olusin Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A o mo ’giri yi f’ola Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o ma ho fun ’yin Re titi;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ o ba si sokale wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ore-ofe Re kunnu re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Gbat’ojo nla ni ba side,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’Olorun y’o d’aye lejo,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "K’o han fun gbogbo aye pe"
+        },
+        {
+          "dynamic": "f",
+          "text": "Opo l’a bi s’ogo nihin."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

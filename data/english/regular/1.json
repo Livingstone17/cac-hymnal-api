@@ -1,0 +1,117 @@
+{
+  "id": 1,
+  "language": "english",
+  "type": "regular",
+  "category": "MORNING HYMNS",
+  "meter": "C.M.",
+  "title": "Great Shepherd of thy people, hear",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "fp",
+          "text": "Great Shepherd of thy people, hear;"
+        },
+        {
+          "dynamic": null,
+          "text": "thy presence now display;"
+        },
+        {
+          "dynamic": null,
+          "text": "as thou hast given a place for prayer,"
+        },
+        {
+          "dynamic": null,
+          "text": "so give us hearts to pray."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Show us some token of thy love"
+        },
+        {
+          "dynamic": null,
+          "text": "Our fainting hope to raise,"
+        },
+        {
+          "dynamic": null,
+          "text": "And pour thy blessing from above"
+        },
+        {
+          "dynamic": null,
+          "text": "That we may render praise."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Within these walls let holy peace"
+        },
+        {
+          "dynamic": null,
+          "text": "and love and concord dwell;"
+        },
+        {
+          "dynamic": null,
+          "text": "here give the troubled conscience ease;"
+        },
+        {
+          "dynamic": null,
+          "text": "the wounded spirit heal."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "The hearing ear, the seeing eye,"
+        },
+        {
+          "dynamic": null,
+          "text": "the contrite heart bestow;"
+        },
+        {
+          "dynamic": null,
+          "text": "and shine upon us from on high,"
+        },
+        {
+          "dynamic": null,
+          "text": "that we in grace may grow."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "May we in faith receive thy Word,"
+        },
+        {
+          "dynamic": null,
+          "text": "in faith address our prayers;"
+        },
+        {
+          "dynamic": null,
+          "text": "and in the presence of the Lord"
+        },
+        {
+          "dynamic": null,
+          "text": "unburden all our cares."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

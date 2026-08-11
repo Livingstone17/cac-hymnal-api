@@ -1,0 +1,117 @@
+{
+  "id": 73,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "C.M",
+  "title": "Emi o ma fi ibukun fun Oluwa nigbagbogbo",
+  "scripture": "OD 34:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "N’nu gbogbo ayida aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo on wahala;"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "Iyin Olorun ni y’o ma"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa l’enu mi titi"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gbe Oluwa ga pelu mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ba mi gb’oko Re ga:"
+        },
+        {
+          "dynamic": "Mp",
+          "text": "N’nu wahala, ‘gba mo ke pe"
+        },
+        {
+          "dynamic": "F",
+          "text": "O si yo mi kuro"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ogun Olorun wa yika"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibugbe Oloto;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eniti o ba gbekele,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yio ri igbala"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Sa dan ife Re wo lekan"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Gba na ‘wo o mo pe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon t’o di oro Re mu"
+        },
+        {
+          "dynamic": null,
+          "text": "Nikan l’eni ‘bukun"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "E beru Re, eyin mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eru miran ko si;"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "Sa je ki ‘sin Re j’ayo yin"
+        },
+        {
+          "dynamic": "F",
+          "text": "On y’o ma tojun yin"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

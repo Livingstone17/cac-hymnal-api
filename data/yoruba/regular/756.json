@@ -1,0 +1,115 @@
+{
+  "id": 756,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "8.7.8.7. & Ref.",
+  "title": "Awon eni irapada Oluwa yio wa si Sioni ti awon ti orin; ikanu ati ofo yio fo lo",
+  "scripture": "Isa. 51:11",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "K orin t’ife ’yanu Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Anu at’ or’-ofe Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Yio pese ayo fun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ile Baba Re loke."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "B’a ti nrin lo l’on’ajo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Okun yo su l’ona wa,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Laipe oru ekun yo di"
+        },
+        {
+          "dynamic": null,
+          "text": "Owuro orin ayo"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "E je ka ma foriti lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka ma sin tokantokan;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Taba ri ninu ogo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ao gbagbe iponju wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Tesiwaju, ere daju;"
+        },
+        {
+          "dynamic": null,
+          "text": "Laipe ao ri ewa Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ao silekun ita wura"
+        },
+        {
+          "dynamic": null,
+          "text": "N’biti ao'ma gbe titi."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "’Gba ta ba d’orun rere,"
+      },
+      {
+        "dynamic": null,
+        "text": "Bawo li ayo wa yo ti po to!"
+      },
+      {
+        "dynamic": null,
+        "text": "Gba ta ba ri Jesu,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ao yo, ao korin isegun."
+      }
+    ]
+  }
+}

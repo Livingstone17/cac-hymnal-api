@@ -1,0 +1,226 @@
+{
+  "id": 587,
+  "type": "regular",
+  "english": {
+    "id": 587,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER & SUPPLICATION",
+    "meter": "8.7.8.7. & Ref.",
+    "title": "Pass me not, O gentle Savior",
+    "scripture": "Joel 2:32",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Pass me not, O gentle Savior;"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear my humble cry."
+          },
+          {
+            "dynamic": null,
+            "text": "While on others Thou art calling,"
+          },
+          {
+            "dynamic": null,
+            "text": "Do not pass me by."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let me at Thy throne of mercy"
+          },
+          {
+            "dynamic": null,
+            "text": "Find a sweet relief;"
+          },
+          {
+            "dynamic": null,
+            "text": "Kneeling there in deep contrition,"
+          },
+          {
+            "dynamic": null,
+            "text": "Help my unbelief."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Trusting only in Thy merit,"
+          },
+          {
+            "dynamic": null,
+            "text": "Would I seek Thy face?"
+          },
+          {
+            "dynamic": null,
+            "text": "Heal my wounded, broken spirit."
+          },
+          {
+            "dynamic": null,
+            "text": "Save me by Thy grace."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou, the spring of all my comfort,"
+          },
+          {
+            "dynamic": null,
+            "text": "More than life to me,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whom have I on earth beside Thee?"
+          },
+          {
+            "dynamic": null,
+            "text": "Whom in heaven but Thee?"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Saviour, Savior, hear my humble cry."
+        },
+        {
+          "dynamic": null,
+          "text": "While on others Thou art calling,"
+        },
+        {
+          "dynamic": null,
+          "text": "Do not pass me by."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 587,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA & IPARI ISIN",
+    "meter": "8.5.8.5. & Ref.",
+    "title": "Enikeni ti o ba pe oruko Oluwa li a o gbala.",
+    "scripture": "Joe. 2:32",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ma koja mi, Olugbala"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbo adura mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbat’ IWO ba np’ elomlran,"
+          },
+          {
+            "dynamic": "di",
+            "text": "Mase koja mi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "N’ite anu, Je k’emi ri"
+          },
+          {
+            "dynamic": null,
+            "text": "Itunu didun,"
+          },
+          {
+            "dynamic": "p",
+            "text": "T’edun t’edun ni mo wole"
+          },
+          {
+            "dynamic": null,
+            "text": "Jo, ran mi lowo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "N’igbekele itoye Re"
+          },
+          {
+            "dynamic": null,
+            "text": "L’em’ o w’oju Re;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Wo ’banuje okan mi san,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ife Re gba mi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’Wo orisun itunu mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ju ’ye fun mi lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tani mo ni l’aye lorun"
+          },
+          {
+            "dynamic": null,
+            "text": "Bikose iwo?"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesu, Jesu, gbo adura mi"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ IWO BA np'elomiran,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mase koju mi."
+        }
+      ]
+    }
+  }
+}

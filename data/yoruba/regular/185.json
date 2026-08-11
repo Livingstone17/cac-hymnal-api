@@ -1,0 +1,96 @@
+{
+  "id": 185,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ODUN TITUN",
+  "meter": "L.M",
+  "title": "E fi iyin fun Oluwa.",
+  "scripture": "OD. 106:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A yin O. Oluranwo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ife Re wa bakanna lae,"
+        },
+        {
+          "dynamic": null,
+          "text": "OWO ike en’ t’o bere,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti o si pari odun wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Larin egbegberun ’danwo,"
+        },
+        {
+          "dynamic": null,
+          "text": "A duro nipa ’toju Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbat’ a si bojuw’ eyin"
+        },
+        {
+          "dynamic": null,
+          "text": "A r OPO ohun fun iyin."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "De’hin li apa Re sin wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "De ’hin Fa rohin ahu Re;"
+        },
+        {
+          "dynamic": "di",
+          "text": "‘Gbati a nrinl’asale yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Anu bere orin titun."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gb’okan wagunle Jordani,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won o tun gbe opo kan ro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba won ba si d’agbala Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won o gb’ am’ ife ti ki ku."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

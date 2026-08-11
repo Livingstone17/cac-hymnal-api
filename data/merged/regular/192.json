@@ -1,0 +1,276 @@
+{
+  "id": 192,
+  "type": "regular",
+  "english": {
+    "id": 192,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "11.11.11.9.& Ref.",
+    "title": "Blessed invitation from the King of Heav’n",
+    "scripture": "Rom. 11:29",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Blessed invitation from the King of Heav’n,"
+          },
+          {
+            "dynamic": null,
+            "text": "Blessed invitation by the Spirit giv’n,"
+          },
+          {
+            "dynamic": null,
+            "text": "Falling on the weary like refreshing dew,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whosoe’er believeth, that means you."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Reconciliation thro’ His precious blood"
+          },
+          {
+            "dynamic": null,
+            "text": "He hath wrought salvation blessed Son of God!"
+          },
+          {
+            "dynamic": null,
+            "text": "All the work is finished, there is naught to do,"
+          },
+          {
+            "dynamic": null,
+            "text": "But to claim the blessing, that means you."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Saving all who trust Him to the uttermost,"
+          },
+          {
+            "dynamic": null,
+            "text": "Boasting is excluded, yet in Him we boast,"
+          },
+          {
+            "dynamic": null,
+            "text": "Soul, receive the message, wonderful and true,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whoso’er believeth that means you"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Doubt His Word no longer, come to Him today,"
+          },
+          {
+            "dynamic": null,
+            "text": "Turning from your sins for ever more away;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thro’His boundless mercy, All shall be forgiv’n"
+          },
+          {
+            "dynamic": null,
+            "text": "He will safely guide you home to Heav’n."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "There in realms of glory we will sing His praise,"
+          },
+          {
+            "dynamic": null,
+            "text": "With the shout of triumph thro' eternal days,"
+          },
+          {
+            "dynamic": null,
+            "text": "For the invitation, old yet ever new;"
+          },
+          {
+            "dynamic": null,
+            "text": "Glory, Hallelujah! that means you,"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "That means you, brother, that means you;"
+        },
+        {
+          "dynamic": null,
+          "text": "Trust the Saviour’s promise tried and true"
+        },
+        {
+          "dynamic": null,
+          "text": "That means you, brother, that means you;"
+        },
+        {
+          "dynamic": null,
+          "text": "Whosoe’er believeth that means you."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 192,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE SI IRONUPIWADA",
+    "meter": "11.11.11.9 & Ref.",
+    "title": "Nitori ailabawon li ebun ati ipe Olorun.",
+    "scripture": "Rom 11:29",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ipe t’o ni 'bukunl’aoke orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ipe t’o ni ‘bukun li emi npe wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "O fi agbara fun eni ti n sare"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni t’o ba gbagbo, fun 0 ni."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "O ti f’eje Re ‘yebiye se ‘laja"
+          },
+          {
+            "dynamic": null,
+            "text": "Omo Olorun ti sise igbala"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo ise naa ti pari, o pari"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Lati gba 'bukun na, fun o ni."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Y’o gba enl t’o ba gbagbo la d’opin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Otito Olorun ti sise igbala"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo ise na ti pari, o pari"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Eni t’o ba gbagbo, fun o ni"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ma siyemeji mo, wa’ do Re loni,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Kuro ninu ese re patapata"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Tori anu Re nla, y’o dariji o,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o si s’amona re de orun"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Lohun ni ‘le ogo ao korin ‘yin Re,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Li ohun isegun; lae ati lae,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ipe na tile pe, sibe titun ni,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Ogo, Aleluya, fun o ni"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Fun o ni ara fun O ni."
+        },
+        {
+          "dynamic": null,
+          "text": "Gbekele 'leri Re to daju (ara mi)"
+        },
+        {
+          "dynamic": null,
+          "text": "FUN o ni, ma, fun o ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’o ba gbogbo, fun o ni."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "id": 160,
+  "type": "regular",
+  "english": {
+    "id": 160,
+    "language": "english",
+    "type": "regular",
+    "category": "CHRISTMAS",
+    "meter": null,
+    "title": "Peace on earth goodwill to men",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Peace on earth goodwill to men"
+          },
+          {
+            "dynamic": null,
+            "text": "Was the song of the angels"
+          },
+          {
+            "dynamic": null,
+            "text": "Shepherd abiding in the filed"
+          },
+          {
+            "dynamic": null,
+            "text": "Heard, and herald Jesus birth"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "‘T was upon the mount of Judea"
+          },
+          {
+            "dynamic": null,
+            "text": "There was great light of stars seen"
+          },
+          {
+            "dynamic": null,
+            "text": "To guide the wise men on their way"
+          },
+          {
+            "dynamic": null,
+            "text": "To look for this precious gift"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And the three wise men saw the light"
+          },
+          {
+            "dynamic": null,
+            "text": "As it was shown unto them"
+          },
+          {
+            "dynamic": null,
+            "text": "To the child they brought precious Gifts"
+          },
+          {
+            "dynamic": null,
+            "text": "Gold, Silver and Frankincense"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "By the manger where Jesus laid"
+          },
+          {
+            "dynamic": null,
+            "text": "They fell and worshipp’d their King"
+          },
+          {
+            "dynamic": null,
+            "text": "In humble they offer’d their gifts"
+          },
+          {
+            "dynamic": null,
+            "text": "To Him that brought salvation"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Our Lord Jesus is born newly"
+          },
+          {
+            "dynamic": null,
+            "text": "As the year is passing by"
+          },
+          {
+            "dynamic": null,
+            "text": "in the heart of all His children"
+          },
+          {
+            "dynamic": null,
+            "text": "As foretold by the angels"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Behold we see the star newly"
+          },
+          {
+            "dynamic": null,
+            "text": "like the time of Jesus birth"
+          },
+          {
+            "dynamic": null,
+            "text": "May his blessing be upon us"
+          },
+          {
+            "dynamic": null,
+            "text": "As the year is passing by"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 160,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IBI KRISTI",
+    "meter": "8.7.8.7.",
+    "title": "A ti li aye alafia; ife inu rere si eniyan.",
+    "scripture": "Lk. 2:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Alafia f’aye at’eeyan"
+          },
+          {
+            "dynamic": null,
+            "text": "L’orin t'awon angel’ ko;"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon Olus’agutan gbo"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ikede ibi Kristi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ni on oke Judea"
+          },
+          {
+            "dynamic": null,
+            "text": "N’imole ’rawo nla tan"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati s’amona fun awon"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nwa ebun ’yanu yi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Awon amoye meta ni"
+          },
+          {
+            "dynamic": null,
+            "text": "Ri imple nlanla na;"
+          },
+          {
+            "dynamic": null,
+            "text": "Won mu ebun wa f’Omo na,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wura, turari, ojia."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Leba ibuje eran na"
+          },
+          {
+            "dynamic": null,
+            "text": "Won juba fun Oba won,"
+          },
+          {
+            "dynamic": null,
+            "text": "N’irele won f’ebun lele"
+          },
+          {
+            "dynamic": null,
+            "text": "F’eni to mu ’gbala wa."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Bi odun ti nyi lu odun"
+          },
+          {
+            "dynamic": null,
+            "text": "L’a tun nbi Krist’ ni titun"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu okan awon omo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’angeli ti so tele"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A nri ’rawo na nisiyi"
+          },
+          {
+            "dynamic": null,
+            "text": "B’akoko ta bi Kristi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ’bukun Kristi je tire"
+          },
+          {
+            "dynamic": null,
+            "text": "B’odun ti nyi lu odun."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

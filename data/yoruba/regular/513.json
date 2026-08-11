@@ -1,0 +1,117 @@
+{
+  "id": 513,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBEYAWO",
+  "meter": "8.8.8.6.",
+  "title": "Beni Olorun da enia t’ako, t’abo O si sure fun nwon.",
+  "scripture": "Gen. 1:27 & 28",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Olorun ife, a juba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba 'dura awon meji yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti a so po l’Okan, l’ara"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu won je ’kan n’nu Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Gbati gbogb’ ojo kun fayo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati’imole t’ona si gun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa igbagbo ni airi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu won je ’kan n’nu Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "’Gbat’igbi ’danwo n bilu won,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o dabi pe gbogbo re pin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni gbigbeke le O nikan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu won je ’kan n’nu Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Eyi t’oje’pin won l’aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo ni tabi ikoro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa ipa, or’-ofe Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu won je ’kan n’nu Re."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ife ailopin, ba won gbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je alabo won titi lae,"
+        },
+        {
+          "dynamic": null,
+          "text": "N’tori ’ku kole pin niya"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon t’Iwo so po."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

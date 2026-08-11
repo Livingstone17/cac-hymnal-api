@@ -1,0 +1,224 @@
+{
+  "id": 805,
+  "type": "regular",
+  "english": {
+    "id": 805,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": null,
+    "title": "My trust I place now and ever",
+    "scripture": "Rev 1:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My trust I place now and ever"
+          },
+          {
+            "dynamic": null,
+            "text": "In One my soul can deliver"
+          },
+          {
+            "dynamic": null,
+            "text": "A Refuge strong failing never"
+          },
+          {
+            "dynamic": null,
+            "text": "For His word is sure."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My heart with joy now is telling"
+          },
+          {
+            "dynamic": null,
+            "text": "Of Him who finds there a dwelling"
+          },
+          {
+            "dynamic": null,
+            "text": "Whose love is gently compelling"
+          },
+          {
+            "dynamic": null,
+            "text": "On His Word to rest."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jehovah God! Still attend me"
+          },
+          {
+            "dynamic": null,
+            "text": "From doubt and fear still defend me"
+          },
+          {
+            "dynamic": null,
+            "text": "Faith to sustain ever send me"
+          },
+          {
+            "dynamic": null,
+            "text": "That my soul fails not."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I am Alpha and Omega"
+        },
+        {
+          "dynamic": null,
+          "text": "The beginning and the ending"
+        },
+        {
+          "dynamic": null,
+          "text": "Which is, which was"
+        },
+        {
+          "dynamic": null,
+          "text": "And which is to come"
+        },
+        {
+          "dynamic": null,
+          "text": "I am Alpha and Omega"
+        },
+        {
+          "dynamic": null,
+          "text": "The beginning and the ending"
+        },
+        {
+          "dynamic": null,
+          "text": "The Almighty, the Almighty"
+        },
+        {
+          "dynamic": null,
+          "text": "Saith the Lord."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 805,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "8.8.8.5. & Ref.",
+    "title": "Emi ni Alfa ati Omega, li Oluwa wi.",
+    "scripture": "Ifi. 1:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo fi gbogbo okan mi tan"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni t’O le gb’emi mi la,"
+          },
+          {
+            "dynamic": null,
+            "text": "Abo nla, ti ki ye lae"
+          },
+          {
+            "dynamic": "f",
+            "text": "Oro Re daju."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Okan mi nso pelu ayo."
+          },
+          {
+            "dynamic": null,
+            "text": "Ti Eni ti ngbe inu mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "If’ eni ti nteloro Re."
+          },
+          {
+            "dynamic": null,
+            "text": "Lati mu duro."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Jehofa, Olorun, gba mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Lowo ’yemeji at’eru;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi ’gbagbo gbigbona fun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "M’okan mi duro."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Emi l’Alfa, at’Omega,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ipilese ati opin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti O wa, t’O ti wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti O si mbo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi l’Alfa, at’Omega,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ipilese ati opin"
+        },
+        {
+          "dynamic": null,
+          "text": "Olodumare, Olodumare”"
+        },
+        {
+          "dynamic": null,
+          "text": "L’Oluwa wi."
+        }
+      ]
+    }
+  }
+}

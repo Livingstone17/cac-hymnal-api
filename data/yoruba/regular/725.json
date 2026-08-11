@@ -1,0 +1,117 @@
+{
+  "id": 725,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "S.M.",
+  "title": "E je alagbara ninu Oluwa, ati ninu agbara ipa Re.",
+  "scripture": "Efe. 6:10",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Omogun Krist’ dide,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu ’hamora yin wo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lo ipa t’Olorun fun yin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipase Omo Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Gbe ’pa Olorun wo,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’Oluwa om’ ogun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’o gbekele Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ju asegun LO"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ninu ipa Re nla,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ni ki E duro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tori k’e ba le jija na,"
+        },
+        {
+          "dynamic": null,
+          "text": "E di ’hamora yin."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "LO lat’ ipa de ’pa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma ja, ma gbadura;"
+        },
+        {
+          "dynamic": null,
+          "text": "Te agbara okunkun ba,"
+        },
+        {
+          "dynamic": null,
+          "text": "E ja, k’e si segun."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Leyin ohun gbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Leyin gbogbo ija,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’e le segun n’ipa Kristi"
+        },
+        {
+          "dynamic": null,
+          "text": "K’e si duro sinsin."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

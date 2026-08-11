@@ -1,0 +1,280 @@
+{
+  "id": 425,
+  "type": "regular",
+  "english": {
+    "id": 425,
+    "language": "english",
+    "type": "regular",
+    "category": "MISSIONS",
+    "meter": null,
+    "title": "Go, labour on; spend, and be spent",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Go, labour on; spend, and be spent;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy joy to do the Father's will;"
+          },
+          {
+            "dynamic": null,
+            "text": "It is the way the Master went;"
+          },
+          {
+            "dynamic": null,
+            "text": "Should not the servant tread it still?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Go, labour on: 'tis not for nought;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy earthly loss is heav'nly gain;"
+          },
+          {
+            "dynamic": null,
+            "text": "Men heed thee, love thee, praise thee not;"
+          },
+          {
+            "dynamic": null,
+            "text": "The Master praises, what are men?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Go, labour on while it is day,"
+          },
+          {
+            "dynamic": null,
+            "text": "The world's dark night is hastening on;"
+          },
+          {
+            "dynamic": null,
+            "text": "Speed, speed thy work, cast sloth away,"
+          },
+          {
+            "dynamic": null,
+            "text": "It is not thus that souls are won."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Men die in darkness at your side,"
+          },
+          {
+            "dynamic": null,
+            "text": "Without a hope to cheer the tomb;"
+          },
+          {
+            "dynamic": null,
+            "text": "Take up the torch and wave it wide,"
+          },
+          {
+            "dynamic": null,
+            "text": "The torch that lights time's thickest gloom."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Toil on, faint not, keep watch and pray;"
+          },
+          {
+            "dynamic": null,
+            "text": "Be wise the erring soul to win;"
+          },
+          {
+            "dynamic": null,
+            "text": "Go forth into the world's highway,"
+          },
+          {
+            "dynamic": null,
+            "text": "Compel the wanderer to come in."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Toil on, and in thy work rejoice;"
+          },
+          {
+            "dynamic": null,
+            "text": "For work comes rest, the prize thus won;"
+          },
+          {
+            "dynamic": null,
+            "text": "Soon shalt thou hear the Master's voice,"
+          },
+          {
+            "dynamic": null,
+            "text": "The midnight cry, Behold, I come!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 425,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "L.M.",
+    "title": "E ma po si i ni ife Oluwa nigba gbogbo.",
+    "scripture": "IKor. 15:58",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ma sise lo, mase sare,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi ayo sise Baba re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bayi ni Jesu se l’aye:"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko ha ye k’awa ko se be."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ma sise lo ki se lasan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ofo aye l’ere orun:"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi araye ko fe yin o."
+          },
+          {
+            "dynamic": null,
+            "text": "Iyin Jesu ju t’eda lo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ma sise, l’ojojumo,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Okunkun aye fere de;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Mura si ’se, mase s’ole,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko ba le gba okan re la."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Pupo, pupo l’awon to ku,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti won ko n’ireti orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbe ina ’gbagbo re, ma fi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma fi si okunkun aye."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ma sise lo, ma gbadura:"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ogbon wa awon to sina;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jade lo s’opopo ona,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ro asako lati wole."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ma sise lo, ma yo pelu"
+          },
+          {
+            "dynamic": null,
+            "text": "Lehin ise ’wo o simi;"
+          },
+          {
+            "dynamic": null,
+            "text": "O fere gb’ohun Jesu na;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Y’O ke tantan pe, “Emi de”."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

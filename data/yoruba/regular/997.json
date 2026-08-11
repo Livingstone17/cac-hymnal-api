@@ -1,0 +1,115 @@
+{
+  "id": 997,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IHINRERE - AJHINRARADA",
+  "meter": null,
+  "title": "Ko si igbala lodo elomiran nitori ko Si oruko miran labe orun ti a fi fun ni ninu eniyan nipa eyiti a le fi gba wa La.",
+  "scripture": "Ise A. 4:12",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Sa di oruko Jesu mu"
+        },
+        {
+          "dynamic": null,
+          "text": "N’igba ibanuje re"
+        },
+        {
+          "dynamic": null,
+          "text": "Y'O si fi itunu fun o"
+        },
+        {
+          "dynamic": null,
+          "text": "Ro mo ni ibi gbogbo"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ma fi oruko Jesu se"
+        },
+        {
+          "dynamic": null,
+          "text": "Asa nigba idanwo"
+        },
+        {
+          "dynamic": null,
+          "text": "B'idamu kan ba de ba o"
+        },
+        {
+          "dynamic": null,
+          "text": "F'oruko na gbadura."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ma iyebiye l'ooko Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "O nimu ki okan wa yo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbat' apa 'fe Re ba gba wa."
+        },
+        {
+          "dynamic": null,
+          "text": "A o korin iyin Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ao juba oruko Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ao wole li ese Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ao de Oba wa l'ade"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbat' tajo wa ba pari."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Oruko...... Iyebiye"
+      },
+      {
+        "dynamic": null,
+        "text": "Ireti wa l’aye yi"
+      },
+      {
+        "dynamic": null,
+        "text": "Oruko ....... iyebiye"
+      },
+      {
+        "dynamic": null,
+        "text": "Ayo fun awon t’orun."
+      }
+    ]
+  }
+}

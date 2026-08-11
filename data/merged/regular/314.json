@@ -1,0 +1,595 @@
+{
+  "id": 314,
+  "type": "regular",
+  "english": {
+    "id": 314,
+    "language": "english",
+    "type": "regular",
+    "category": "THE PASSION",
+    "meter": "7.7.7.6.",
+    "title": "Jesus, in Thy dying woes",
+    "scripture": "Luke 23:24",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, in Thy dying woes,"
+          },
+          {
+            "dynamic": null,
+            "text": "Even while Thy life-blood flows,"
+          },
+          {
+            "dynamic": null,
+            "text": "Craving pardon for Thy foes:"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear us, Holy Jesus."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Saviour, for our pardon sue,"
+          },
+          {
+            "dynamic": null,
+            "text": "When our sins Thy pangs renew,"
+          },
+          {
+            "dynamic": null,
+            "text": "For we know not what we do:"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear us, Holy Jesus."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh may we, who mercy need,"
+          },
+          {
+            "dynamic": null,
+            "text": "Be like Thee in heart and deed"
+          },
+          {
+            "dynamic": null,
+            "text": "When with wrong our spirits bleed:"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear us, Holy Jesus."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, pitying the sighs"
+          },
+          {
+            "dynamic": null,
+            "text": "Of the thief who near Thee dies,"
+          },
+          {
+            "dynamic": null,
+            "text": "Promising him Paradise:"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear us, Holy Jesus."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "May we in our guilt and shame"
+          },
+          {
+            "dynamic": null,
+            "text": "Still Thy love and mercy claim,"
+          },
+          {
+            "dynamic": null,
+            "text": "Calling humbly on Thy name:"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear us, Holy Jesus."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh remember us who pine,"
+          },
+          {
+            "dynamic": null,
+            "text": "Looking from our cross to Thine;"
+          },
+          {
+            "dynamic": null,
+            "text": "Cheer our souls with hope divine:"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear us, Holy Jesus."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 314,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IYA JESU",
+    "meter": "7.7.7.6.",
+    "title": "Baba Dariji won nitori ti n won Ko mo ohun ti nwon nse",
+    "scripture": "Lk. 23:34.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "‘Wo t’O mbebe f’ota Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ori ’gi agbelebu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Wipe, “Fiji won, Baba”,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Jesu, sanu fun wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu jo bebe fun wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ese wa ’gba gbogbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ako mo ohun t’a se;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Jesu, sanu fun wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Je k’awa ti nwa anu"
+          },
+          {
+            "dynamic": null,
+            "text": "Dabi Re l’okan n’iwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbat’ a ba se wa n’ibi;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Jesu, sanu fun wa."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu,’Wot’O gbo aro"
+          },
+          {
+            "dynamic": null,
+            "text": "Ole t’o ku l’egbe Re."
+          },
+          {
+            "dynamic": null,
+            "text": "T’O si mu d’orun rere"
+          },
+          {
+            "dynamic": "p",
+            "text": "Jesu, sanu fun wa."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ninu ebi ese wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je k’atoro anu Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a ma pe oruko Re,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Jesu, sanu fun wa."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ranti awa t’o nrahun,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’a nwo agbelebu Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ireti mimo fun wa,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Jesu, sanu fun wa."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’Wo t’O fel’afedopin"
+          },
+          {
+            "dynamic": null,
+            "text": "Iya Re t’o nkanu Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati ore Re owon;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Jesu, sanu fun wa."
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jeka pin n’nu iya Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ka ma ko iku fun O,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Jek’ari’toju Re gba;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Jesu, sanu fun wa."
+          }
+        ]
+      },
+      {
+        "no": 9,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ki gbogbo awa Tire,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je omo ile kanna;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Tori Re ka fe ’ra wa;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Jesu, sanu fun wa."
+          }
+        ]
+      },
+      {
+        "no": 10,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu ’Wo ti eru mba,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbat’ O si ku ’WO nikan"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ti okunkun su bo O,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Jesu, sanu fun wa"
+          }
+        ]
+      },
+      {
+        "no": 11,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’Gbati a ba npe lasan,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ireti wa si jina,"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu ok un na di wa mu."
+          },
+          {
+            "dynamic": "p",
+            "text": "Jesu, sanu fun wa"
+          }
+        ]
+      },
+      {
+        "no": 12,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "B’o dabi Baba ko gbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’o dabi ’mole ko si,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jeka f’igbagbo ri O."
+          },
+          {
+            "dynamic": "p",
+            "text": "Jesu, sanu fun WA"
+          }
+        ]
+      },
+      {
+        "no": 13,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu, ninu ongbe Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni ori agbelebu,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "’WO ti O fe wa sibe,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Jesu, sanu fun wa."
+          }
+        ]
+      },
+      {
+        "no": 14,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ma k’ongbe fun wa sibe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sise mimo l’ara wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Te ife Re na l’orun;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Jesu, sanu fun wa."
+          }
+        ]
+      },
+      {
+        "no": 15,
+        "lines": [
+          {
+            "dynamic": "mj",
+            "text": "Jeka kongbe ife Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma s’amona wa titi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sibi omi iye ni,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Jesu, sanu fun wa."
+          }
+        ]
+      },
+      {
+        "no": 16,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu Olurapada,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo t’Ose’fe Baba Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’O si jiya tori wa"
+          },
+          {
+            "dynamic": "p",
+            "text": "Jesu, sanu fun wa."
+          }
+        ]
+      },
+      {
+        "no": 17,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Gba wa l’OJO idamu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Se Oluranlowo wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati ma t’ona mimo,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Jesu, sanu fun wa."
+          }
+        ]
+      },
+      {
+        "no": 18,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "F’imole Re s’ona wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti yo ma tan titi lae,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tit’ ao fi de odo Re;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Jesu, sanu fun wa"
+          }
+        ]
+      },
+      {
+        "no": 19,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu, gbogbo ise Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo idamu Re pin,"
+          },
+          {
+            "dynamic": "f",
+            "text": "O jow’ emi Re lowo"
+          },
+          {
+            "dynamic": "p",
+            "text": "Jesu sanu fun wa"
+          }
+        ]
+      },
+      {
+        "no": 20,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "’Gba ti ’ku bu de ba wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba wa lowo ota wa,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Yo wa ni wakati na,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Jesu, sanu fun wa."
+          }
+        ]
+      },
+      {
+        "no": 21,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ki iju at’iye Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu ore ofe ba wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "TI yio mu wa doke,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Jesu, sanu fun Wa"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

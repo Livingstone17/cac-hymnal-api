@@ -1,0 +1,96 @@
+{
+  "id": 184,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ODUN TITUN",
+  "meter": "CM",
+  "title": "Mu mi mo ona ti emi iba ma to.",
+  "scripture": "OD. 143:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluwa fi apa Re han,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si jek’ ar’ogo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki gbogbo wa ri ami Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o m’ okan lile TO."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "K’aanu yo wa ninu ebi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogb’ ese t’a ti da,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki odun ti a bere yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Le pari pelu Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ran Emi Re lat’ oke wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’alefe O julo,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’elese ti o n’ife ri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Le ko lati feni."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Nigbat’ a ba de ’waju Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ ile ayeraye,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ki opo d’ipo wa nihin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati f iyin fun O."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,98 @@
+{
+  "id": 207,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE SI IRONUPIWADA",
+  "meter": "11.11.11.7. & Ref.",
+  "title": "Filipi SO fun pe, “Wa wo O”.",
+  "scripture": "Jn. 1:46",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ipe ihinrere na ni yi, Wa wo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun gbogbo orile ede ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa wo, Jesu mu igbala ofe wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa wo, Ohun ti O se fun mi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oun ki yoo tan o je laelae, wa wo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o gba o ninu wahala re gbogbo,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "O nduro lati tewo gba o wa wo"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogb’ ohun to se fun mi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wa f’Olugbala se igbekele re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tete sa si abe abo Re, wa wo"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Ninu anu Re ni k’o ma gbe,wa wo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun ti O se fun mi."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Wa wo, wa wo,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ohun ti O se fun mi"
+      },
+      {
+        "dynamic": "cr",
+        "text": "O r’okan mi n’nu ese"
+      },
+      {
+        "dynamic": null,
+        "text": "O si we mi mo toto,"
+      },
+      {
+        "dynamic": "mf",
+        "text": "Eyi ni O se fun mi."
+      }
+    ]
+  }
+}

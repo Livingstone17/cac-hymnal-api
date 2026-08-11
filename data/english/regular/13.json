@@ -1,0 +1,154 @@
+{
+  "id": 13,
+  "language": "english",
+  "type": "regular",
+  "category": "MORNING & DAILY HYMNS",
+  "meter": null,
+  "title": "There is sunshine in the valley",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "There is sunshine in the valley,"
+        },
+        {
+          "dynamic": null,
+          "text": "There is sunshine on the hill"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus brought it to this darken’d"
+        },
+        {
+          "dynamic": null,
+          "text": "World below,"
+        },
+        {
+          "dynamic": null,
+          "text": "There is sunshine in the flowers,"
+        },
+        {
+          "dynamic": null,
+          "text": "Blooming by the rippling rill,"
+        },
+        {
+          "dynamic": null,
+          "text": "There is blessed sunshine"
+        },
+        {
+          "dynamic": null,
+          "text": "Everywhere I go,"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Here is sunshine on the meadow,"
+        },
+        {
+          "dynamic": null,
+          "text": "And upon the mossy lane,"
+        },
+        {
+          "dynamic": null,
+          "text": "Where the birds are warbling notes"
+        },
+        {
+          "dynamic": null,
+          "text": "Of joy and praise"
+        },
+        {
+          "dynamic": null,
+          "text": "There is sunshine on the mountain,"
+        },
+        {
+          "dynamic": null,
+          "text": "There is sunsine on the plain,"
+        },
+        {
+          "dynamic": null,
+          "text": "Let all nature now the happy chorus praise"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Tho’ the world is full of sunshine"
+        },
+        {
+          "dynamic": null,
+          "text": "Brightly beaming ev’ryday."
+        },
+        {
+          "dynamic": null,
+          "text": "There are souls who live in darkness"
+        },
+        {
+          "dynamic": null,
+          "text": "All the while,"
+        },
+        {
+          "dynamic": null,
+          "text": "They have never heard of Jesus,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nor His tender, loving care,"
+        },
+        {
+          "dynamic": null,
+          "text": "Let us help and cheer them with a"
+        },
+        {
+          "dynamic": null,
+          "text": "Sunny smile"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Sunshine, sunshine of His love"
+      },
+      {
+        "dynamic": null,
+        "text": "Divine,"
+      },
+      {
+        "dynamic": null,
+        "text": "Sunshine, sunshine beams so"
+      },
+      {
+        "dynamic": null,
+        "text": "Brightly sine,"
+      },
+      {
+        "dynamic": null,
+        "text": "Sunshine, sunshine, in this world"
+      },
+      {
+        "dynamic": null,
+        "text": "Below,"
+      },
+      {
+        "dynamic": null,
+        "text": "Sunshine, sunshine ev’rywhere"
+      },
+      {
+        "dynamic": null,
+        "text": "I go"
+      }
+    ]
+  }
+}

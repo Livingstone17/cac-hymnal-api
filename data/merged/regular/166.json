@@ -1,0 +1,280 @@
+{
+  "id": 166,
+  "type": "regular",
+  "english": {
+    "id": 166,
+    "language": "english",
+    "type": "regular",
+    "category": "CHRISTMAS",
+    "meter": null,
+    "title": "The happy day at last has dawned",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The happy day at last has dawned"
+          },
+          {
+            "dynamic": null,
+            "text": "Long awaited by all kindred"
+          },
+          {
+            "dynamic": null,
+            "text": "When the promised Saviour appears"
+          },
+          {
+            "dynamic": null,
+            "text": "Here on the earth in human form"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Shepherds in the fields abiding"
+          },
+          {
+            "dynamic": null,
+            "text": "Watching over their flocks by night"
+          },
+          {
+            "dynamic": null,
+            "text": "First e’er, the glad tidings were told"
+          },
+          {
+            "dynamic": null,
+            "text": "Glad tidings of the Saviour’s birth"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Angles, God’s ministering spirits,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who came in shining white app’rel"
+          },
+          {
+            "dynamic": null,
+            "text": "Brought to them the blessed message,"
+          },
+          {
+            "dynamic": null,
+            "text": "The true, glad tidings of great joy"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A mighty dread had seized their mind"
+          },
+          {
+            "dynamic": null,
+            "text": "Because of this strange sight they saw;"
+          },
+          {
+            "dynamic": null,
+            "text": "“Fear not” was the comforting words"
+          },
+          {
+            "dynamic": null,
+            "text": "That came from the angelic lips"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Christ the saviour is born today"
+          },
+          {
+            "dynamic": null,
+            "text": "Yet Christ the Lord on earth is He"
+          },
+          {
+            "dynamic": null,
+            "text": "In David’s city is He born"
+          },
+          {
+            "dynamic": null,
+            "text": "In a humble manger forlorn"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "“All glory be to God on high”"
+          },
+          {
+            "dynamic": null,
+            "text": "Will be the chorus by all clime"
+          },
+          {
+            "dynamic": null,
+            "text": "For His tender and endless love"
+          },
+          {
+            "dynamic": null,
+            "text": "That to a world in need brought peace"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 166,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IBI ATI ISE JESU",
+    "meter": "L.M.",
+    "title": "Mo mu ihin ayo nla fun nyin wa.",
+    "scripture": "Lk. 2:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ojo ayo nlanla na de,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyi t’ araye ti nreti;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Nigbat’ Olugbala w’aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigbat’ a bi ninu ara."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Olus’agutan ni papa"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi won ti nso agutan won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni ihin ayo na ko ba."
+          },
+          {
+            "dynamic": null,
+            "text": "Ihin bibi Olugbala."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Angel’ iranse Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "L’a ran si Won, alabukun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu ogo t’o tan julo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati SO ihin ayo yi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Gidigidi l’eru ba won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ajeji iran nla yi;"
+          },
+          {
+            "dynamic": "f",
+            "text": "“Ma beru” l’oro iyanju"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o t’enu Angeli na wa."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A bi Olugbala l’oni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Kristi Oluwa aye ni;"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ilu nla Dafidi l’o wa,"
+          },
+          {
+            "dynamic": "p",
+            "text": "N’ibuje eran l’atesi."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "“Ogo fun Olorun” l’orin"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti eniyan y’o ko s’orun:"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ife Re laini opin,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o mu alafia w’aye."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

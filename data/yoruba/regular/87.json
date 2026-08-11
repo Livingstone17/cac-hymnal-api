@@ -1,0 +1,128 @@
+{
+  "id": 87,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "6.6.6.6.8.8.",
+  "title": "E fi iyin fun Oluwa.",
+  "scripture": "OD. 146:1.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A Fiyin ailopin"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun Olorun Baba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ore aye wa"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ireti t’orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ran Qmo Re ayanfe"
+        },
+        {
+          "dynamic": "p",
+          "text": "Lati ku fun ese aye."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A fiyin ailopin"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun Olorun Omo"
+        },
+        {
+          "dynamic": "p",
+          "text": "T’o feje Re ra wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Kuro ninu egbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nisiyi, O wa, O njoba"
+        },
+        {
+          "dynamic": null,
+          "text": "O nri eso irora Re"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A f’iyin ailopin"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun Qlorun Emi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni f agbara Re"
+        },
+        {
+          "dynamic": null,
+          "text": "SO elese d’aye;"
+        },
+        {
+          "dynamic": null,
+          "text": "O pari ise igbala"
+        },
+        {
+          "dynamic": null,
+          "text": "O si fayo Orun k’okan."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A f’ola ailopin"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun Olodumare,"
+        },
+        {
+          "dynamic": null,
+          "text": "’WO Ologo meta"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon Qkan soso,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’O ti ju imo wa lo ni,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "A o ma figbagbo yin O,"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

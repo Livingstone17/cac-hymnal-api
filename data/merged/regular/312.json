@@ -1,0 +1,426 @@
+{
+  "id": 312,
+  "type": "regular",
+  "english": {
+    "id": 312,
+    "language": "english",
+    "type": "regular",
+    "category": "THE PASSION",
+    "meter": null,
+    "title": "All ye that pass by",
+    "scripture": "Lam. 1:12",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All ye that pass by"
+          },
+          {
+            "dynamic": null,
+            "text": "To Jesus draw nigh"
+          },
+          {
+            "dynamic": null,
+            "text": "To you is it nothing that Jesus should die?"
+          },
+          {
+            "dynamic": null,
+            "text": "Your ransom and peace"
+          },
+          {
+            "dynamic": null,
+            "text": "Your surety He is"
+          },
+          {
+            "dynamic": null,
+            "text": "Come see if there ever was sorrow like His."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "For what He has done"
+          },
+          {
+            "dynamic": null,
+            "text": "His blood must atone"
+          },
+          {
+            "dynamic": null,
+            "text": "The father has stricken you for His dear son"
+          },
+          {
+            "dynamic": null,
+            "text": "The Lord in the day"
+          },
+          {
+            "dynamic": null,
+            "text": "Of His anger did lay"
+          },
+          {
+            "dynamic": null,
+            "text": "Your sins on the Lamb and He bore them away."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He answered for all"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh come at His call"
+          },
+          {
+            "dynamic": null,
+            "text": "And low at His cross with astonishment fall"
+          },
+          {
+            "dynamic": null,
+            "text": "But lift up your eyes"
+          },
+          {
+            "dynamic": null,
+            "text": "At Jesus’ cries"
+          },
+          {
+            "dynamic": null,
+            "text": "Impassive He suffers, immortal He dies."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He dies to atone"
+          },
+          {
+            "dynamic": null,
+            "text": "For sins not His own"
+          },
+          {
+            "dynamic": null,
+            "text": "Your debt He has paid and your work He has done"
+          },
+          {
+            "dynamic": null,
+            "text": "Ye all may receive"
+          },
+          {
+            "dynamic": null,
+            "text": "The peace He did leave"
+          },
+          {
+            "dynamic": null,
+            "text": "Who made the intersession - my father, forgive."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "For you and for me"
+          },
+          {
+            "dynamic": null,
+            "text": "He prayed on the tree"
+          },
+          {
+            "dynamic": null,
+            "text": "The prayer is accepted the sinner is free"
+          },
+          {
+            "dynamic": null,
+            "text": "That sinner am I"
+          },
+          {
+            "dynamic": null,
+            "text": "Who on Jesus rely"
+          },
+          {
+            "dynamic": null,
+            "text": "And come for the pardon God will not deny."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My pardon I claim"
+          },
+          {
+            "dynamic": null,
+            "text": "For a sinner I am"
+          },
+          {
+            "dynamic": null,
+            "text": "A sinner believing in Jesus’ name"
+          },
+          {
+            "dynamic": null,
+            "text": "He purchased the grace"
+          },
+          {
+            "dynamic": null,
+            "text": "Which now I embrace"
+          },
+          {
+            "dynamic": null,
+            "text": "O Father thou knowest He hath died in my place."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "His death is my plea"
+          },
+          {
+            "dynamic": null,
+            "text": "My advocate see"
+          },
+          {
+            "dynamic": null,
+            "text": "And hear the blood speak that hath answered for me"
+          },
+          {
+            "dynamic": null,
+            "text": "My ransom He was"
+          },
+          {
+            "dynamic": null,
+            "text": "When He bled on the cross"
+          },
+          {
+            "dynamic": null,
+            "text": "And by losing His life He hath carried my cause."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 312,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IYA JESU",
+    "meter": "5.5.11.D.",
+    "title": "Ko ha kan nyin bi, gbogbo enyin ti nkoja?",
+    "scripture": "E. Jer. 1:12.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "E yin ti nkoja,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ya s’odo Jesu;"
+          },
+          {
+            "dynamic": "mp",
+            "text": "O ha s’asan fun yin bi Jesu-ba ku;"
+          },
+          {
+            "dynamic": null,
+            "text": "Olurapada,"
+          },
+          {
+            "dynamic": null,
+            "text": "Onigbowo yin,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Wa, wo bi ’banuje kan ri bi Tire."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Eje Re s’etu"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ese t’eda,"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Baba se Omo Re n’ise nitori yin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa, ni’jo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ‘binu Re ru,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ese yin l’Od’agunta t’O ko won lo"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "O duro fun wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "E wa je ’pe Re"
+          },
+          {
+            "dynamic": null,
+            "text": "E fi ’yanu wole lab’agbelebu!"
+          },
+          {
+            "dynamic": null,
+            "text": "E gb’oju woke,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi Jesu ti nke,"
+          },
+          {
+            "dynamic": "p",
+            "text": "O jiya laibohun; Eni aiku ku."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "O s’etu f’ese"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ki se Tire"
+          },
+          {
+            "dynamic": null,
+            "text": "O san igbese yin, O sise fun yin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo yin le pin N’nu alafia Re,"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Eni bebe pe; “Baba mi dariji'’"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "O bebe fun wa Lor’agbelebu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Adura Re gba, elese domnira;"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi elese"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o gba Jesu gbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo wa gba ‘fiji t’O Ki o fi du mi."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ma toro ’fiji;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nitori mo je"
+          },
+          {
+            "dynamic": null,
+            "text": "Elese t’o gba oruko Jesu gbo"
+          },
+          {
+            "dynamic": null,
+            "text": "O ra or’ofe"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti mo gba mora;"
+          },
+          {
+            "dynamic": null,
+            "text": "Baba, Iwo mo pe O ku dipo mi."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Iku Re setu;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo Alagbawi mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbo b’eje t’a ta ’le ti mbebe fun mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "O ra mi pada,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gba t’O ku lor’igi;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Emi Re t’O fi lele da mi lare."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": 341,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AJINDE",
+  "meter": "7.7.7.7.",
+  "title": "O si wi fun awon omo ehin pe, On ti ri Oluwa.",
+  "scripture": "Jn 20:18",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Orun, korin! Aye, yo"
+        },
+        {
+          "dynamic": null,
+          "text": "Anglei at’eniyan"
+        },
+        {
+          "dynamic": null,
+          "text": "E yi ka b’O ti ndide,"
+        },
+        {
+          "dynamic": null,
+          "text": "E gbe ‘yin Jesu yin ga."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A ti fo ejo l’ori"
+        },
+        {
+          "dynamic": null,
+          "text": "A segun ‘ku at’Esu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Labe Jesu t’O goke,"
+        },
+        {
+          "dynamic": null,
+          "text": "A ti mu ‘gbekun l’eru"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ise at’ija Re tan,"
+        },
+        {
+          "dynamic": null,
+          "text": "O lo sinu ayo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "O si mbe f’awon Tire,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibi ite Baba Re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

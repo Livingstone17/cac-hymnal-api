@@ -1,0 +1,138 @@
+{
+  "id": 377,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "EMI MIMO",
+  "meter": "C.M.",
+  "title": "Nitori eso Emi wa ni ti ohun rere gbogbo, ati ododo ati otito.",
+  "scripture": "Efe. 5:9.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Emi orun, gb’adura wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa gbe ’nu ile yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sokale pel’agbara Re,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Wa, Emi Mimo, wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wa bi ’mole si fihan wa"
+        },
+        {
+          "dynamic": null,
+          "text": "B’aini wa ti po to;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa to wa si ona iye"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti olododo nrin."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Wa, bi ina ebo mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "S’okan wa di mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki okan wa je ore"
+        },
+        {
+          "dynamic": null,
+          "text": "F’oruko Oluwa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Wa, bi iri, si wa bukun"
+        },
+        {
+          "dynamic": null,
+          "text": "Akoko mimo yi,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ki okan alaileso wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Le yo l’agbara Re."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wa, bi adaba, n’apa Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Apa ife mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, je ki Ijo Re l’aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Dabi Ijo t’orun."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Emi orun, gb’adura wa."
+        },
+        {
+          "dynamic": null,
+          "text": "S’aye yi d’ile Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sokale pel’agbara Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, Emi Mimo wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

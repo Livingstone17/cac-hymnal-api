@@ -1,0 +1,119 @@
+{
+  "id": 24,
+  "language": "yoruba",
+  "type": "various",
+  "category": "ORIN ÌYÌN",
+  "meter": null,
+  "title": "Ipè náà ńdùn l'ọ́tùnún àti l'ósì pé",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ipè náà ńdùn l'ọ́tùnún àti l'ósì pé"
+        },
+        {
+          "dynamic": null,
+          "text": "Tan 'mọ́lẹ̀, tan 'mọ́lẹ̀"
+        },
+        {
+          "dynamic": null,
+          "text": "Ọpọ̀ l'ó nkú láìní ìrètí ọ̀run"
+        },
+        {
+          "dynamic": null,
+          "text": "Tan 'mọ́lẹ̀ tan 'mọ́lẹ̀."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Àwọn t'ó wà l' òkùnkùn nké tantan pé"
+        },
+        {
+          "dynamic": null,
+          "text": "Tan 'mọ́lẹ̀, tan 'mọ́lẹ̀"
+        },
+        {
+          "dynamic": null,
+          "text": "Mú wọ́n wá jẹ́jẹ́ s' ibi agbélèbú"
+        },
+        {
+          "dynamic": null,
+          "text": "Tan 'mọ́lẹ̀, tan 'mọ́lẹ̀."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jẹ́ k'a gbàdúrà k' oor' ọ̀fẹ́ lè jọba"
+        },
+        {
+          "dynamic": null,
+          "text": "Tan 'mọ́lẹ̀, tan 'mọ́lẹ̀"
+        },
+        {
+          "dynamic": null,
+          "text": "Kí Ẹ̀mí Krist' jọba ní ibi gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Tan 'mọ́lẹ̀, tan 'mọ́lẹ̀."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jẹ́ k' a tẹ̀ramọ́ iṣẹ́ t'ó l'érè yìí"
+        },
+        {
+          "dynamic": null,
+          "text": "Tan 'mọ́lẹ̀, tan mọ́lẹ̀"
+        },
+        {
+          "dynamic": null,
+          "text": "A ó gbádé níkẹhìn bí a f'orítì"
+        },
+        {
+          "dynamic": null,
+          "text": "Tan 'mọ́lẹ̀, tan mọ́lẹ̀."
+        },
+        {
+          "dynamic": null,
+          "text": "Àmín."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Tan 'mọ́lẹ̀ ìhìnrere náà"
+      },
+      {
+        "dynamic": null,
+        "text": "Jẹ́ k' ó tan yí ayé ká"
+      },
+      {
+        "dynamic": null,
+        "text": "Tan 'mọ́lẹ̀ ìhìnrere náà"
+      },
+      {
+        "dynamic": null,
+        "text": "Jẹ́ k' ó tan yí ayé ká."
+      }
+    ]
+  }
+}

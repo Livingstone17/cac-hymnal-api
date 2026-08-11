@@ -1,0 +1,94 @@
+{
+  "id": 46,
+  "language": "english",
+  "type": "various",
+  "category": "VARIOUS",
+  "meter": null,
+  "title": "Days are filled with sorrow and care",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Days are filled with sorrow and care"
+        },
+        {
+          "dynamic": null,
+          "text": "Hearts are lonely and drew."
+        },
+        {
+          "dynamic": null,
+          "text": "Burdens are lifted at Calvary"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus is very near"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Cast your care on Jesus today"
+        },
+        {
+          "dynamic": null,
+          "text": "Leave your worry and fear"
+        },
+        {
+          "dynamic": null,
+          "text": "Burdens are lifted at Calvary"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus is very near"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Troubled soul, the Saviour can see"
+        },
+        {
+          "dynamic": null,
+          "text": "Ev'ry heart ache and tear"
+        },
+        {
+          "dynamic": null,
+          "text": "Burdens are lifted at Calvary"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus is very near"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Burdens are lifted at Calvary"
+      },
+      {
+        "dynamic": null,
+        "text": "Calvary, Calvary"
+      },
+      {
+        "dynamic": null,
+        "text": "Burdens are lifted at Calvary"
+      },
+      {
+        "dynamic": null,
+        "text": "Jesus is very near"
+      }
+    ]
+  }
+}

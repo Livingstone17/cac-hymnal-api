@@ -1,0 +1,140 @@
+{
+  "id": 400,
+  "language": "english",
+  "type": "regular",
+  "category": "INVITATION",
+  "meter": "10.6.10.6. & Ref.",
+  "title": "Once more, my soul, thy Saviour, thro’ the Word",
+  "scripture": "Ps. 57:7",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Once more, my soul, thy Saviour, thro’ the Word,"
+        },
+        {
+          "dynamic": null,
+          "text": "Is offer’d full and free;"
+        },
+        {
+          "dynamic": null,
+          "text": "And now, O Lord, I must, I must decide:"
+        },
+        {
+          "dynamic": null,
+          "text": "Shall I accept of Thee?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "By grace I will Thy mercy now receive,"
+        },
+        {
+          "dynamic": null,
+          "text": "Thy love my heart hath won;"
+        },
+        {
+          "dynamic": null,
+          "text": "On Thee, O Christ, I will, I will believe,"
+        },
+        {
+          "dynamic": null,
+          "text": "And trust in Thee alone!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Thou knowest, Lord, how very weak I am,"
+        },
+        {
+          "dynamic": null,
+          "text": "And how I fear to stray;"
+        },
+        {
+          "dynamic": null,
+          "text": "For strength to serve I look to Thee alone-"
+        },
+        {
+          "dynamic": null,
+          "text": "The strength Thou must supply!"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "And now, O Lord, give all with us today"
+        },
+        {
+          "dynamic": null,
+          "text": "The grace to join our song;"
+        },
+        {
+          "dynamic": null,
+          "text": "And from the heart to gladly with us say:"
+        },
+        {
+          "dynamic": null,
+          "text": "“I will to Christ belong!\""
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "To all who came, when Thou wast here below"
+        },
+        {
+          "dynamic": null,
+          "text": "And said, “O Lord, wilt Thou?”"
+        },
+        {
+          "dynamic": null,
+          "text": "To them, “I will!\" was ever Thy reply:"
+        },
+        {
+          "dynamic": null,
+          "text": "We rest upon it now."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "I will! I will!"
+      },
+      {
+        "dynamic": null,
+        "text": "I will, God helping me,"
+      },
+      {
+        "dynamic": null,
+        "text": "I will, O Lord, be Thine!"
+      },
+      {
+        "dynamic": null,
+        "text": "Thy precious blood was shed to purchase me-"
+      },
+      {
+        "dynamic": null,
+        "text": "I will be wholly Thine!"
+      }
+    ]
+  }
+}

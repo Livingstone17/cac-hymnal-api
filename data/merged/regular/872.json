@@ -1,0 +1,196 @@
+{
+  "id": 872,
+  "type": "regular",
+  "english": {
+    "id": 872,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": "S.M.",
+    "title": "My spirit on Thy care",
+    "scripture": "Ps 31:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My spirit on Thy care,"
+          },
+          {
+            "dynamic": null,
+            "text": "Blest Savior, I recline;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou wilt not leave me to despair,"
+          },
+          {
+            "dynamic": null,
+            "text": "For Thou art Love divine."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In Thee I place my trust,"
+          },
+          {
+            "dynamic": null,
+            "text": "On Thee I calmly rest;"
+          },
+          {
+            "dynamic": null,
+            "text": "I know Thee good, I know Thee just,"
+          },
+          {
+            "dynamic": null,
+            "text": "And count Thy choice the best."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Whate'er events betide,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy will they all perform;"
+          },
+          {
+            "dynamic": null,
+            "text": "Safe in Thy breast my head I hide"
+          },
+          {
+            "dynamic": null,
+            "text": "Nor fear the coming storm."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let good or ill befall,"
+          },
+          {
+            "dynamic": null,
+            "text": "It must be good for me;"
+          },
+          {
+            "dynamic": null,
+            "text": "Secure of having Thee in all,"
+          },
+          {
+            "dynamic": null,
+            "text": "Of having all in Thee."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 872,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "S.M",
+    "title": "Oluwa, IWO ni mo gbeke mi le.",
+    "scripture": "OD. 31:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo f’emi mi s’abe"
+          },
+          {
+            "dynamic": null,
+            "text": "Itoju Re, Jesu;"
+          },
+          {
+            "dynamic": null,
+            "text": "IWO ki y’o ko mi sile,"
+          },
+          {
+            "dynamic": null,
+            "text": "’WO l’Olorun ife."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "’WO ni mo gbekele,"
+          },
+          {
+            "dynamic": null,
+            "text": "’WO ni mo f’ara ti;"
+          },
+          {
+            "dynamic": null,
+            "text": "Rere at’otito ni O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyi t’O se lo to."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ohun t’o wu ko de,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife Re ni nwon n se;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Mo f’ori pamo s’aya Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nko foya iji yi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "B’ibi tab’irede,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o sadara fun mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nsa ni Ol’ohun gbogbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun gbogbo n’nu Re."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "id": 559,
+  "type": "regular",
+  "english": {
+    "id": 559,
+    "language": "english",
+    "type": "regular",
+    "category": "INFANT BAPTISM",
+    "meter": "S.M.",
+    "title": "Jesus called little ones",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus called little ones"
+          },
+          {
+            "dynamic": null,
+            "text": "Laid them on His bosom"
+          },
+          {
+            "dynamic": null,
+            "text": "And He embraced them in His arms"
+          },
+          {
+            "dynamic": null,
+            "text": "And gave them His blessings."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus receive this child"
+          },
+          {
+            "dynamic": null,
+            "text": "That we bring in Thy house"
+          },
+          {
+            "dynamic": null,
+            "text": "Make him Thine own, and let him grow"
+          },
+          {
+            "dynamic": null,
+            "text": "For Thy glory O Lord."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Lord, when our children"
+          },
+          {
+            "dynamic": null,
+            "text": "And before Thee appear"
+          },
+          {
+            "dynamic": null,
+            "text": "Give children, to all the barrens"
+          },
+          {
+            "dynamic": null,
+            "text": "And bless us ere we go."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 559,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN FUN AWON OMODE",
+    "meter": "S.M.",
+    "title": "A gbe awon Omo-Owo wa s’Odo re.",
+    "scripture": "Mat. 19:13",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesu pe omode,"
+          },
+          {
+            "dynamic": null,
+            "text": "O gbe won s’aya Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "O f’owo Re gba won mora,"
+          },
+          {
+            "dynamic": null,
+            "text": "O si sure fun won."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Jesu gb’omode yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’a gbe wa s’ile Re,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Tikala Re se ni Tire,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o dagba f’ogo Re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Gb’ awon omode wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti won nwa waju Re,"
+          },
+          {
+            "dynamic": "pp",
+            "text": "Si pese f’awon ti ko ni,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Sure fun gbogbo wa."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

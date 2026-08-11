@@ -1,0 +1,117 @@
+{
+  "id": 446,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "L.M.",
+  "title": "E lo, e ma ko orile-ede gbogbo.",
+  "scripture": "Mat. 28:19",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Lo wasu ihinrere Mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu gbogbo aye gb’ore Mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’o gb’oro Mi y’o la,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’o koo yio segbe."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Emi o f’oye nla han yin,"
+        },
+        {
+          "dynamic": null,
+          "text": "E o f’oro oto Mi han;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni gbogbo ise ti Mo se,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni gbogbo ise t’e o se."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "LO WO arun, lo j’oku nde,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’oruko Mi l’esu jade;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki woli Mi mase beru,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi Griki ati Ju kegan."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ko gbogbo aye l’ase Mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo wa lehin yin de opin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lowo Mi ni gbogbo ipa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo le pa, mo si le gbala."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Imole si ran yi i ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo nla l’o fi lo s’orun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Won si mu de ile jijin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ihin igoke Olorun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

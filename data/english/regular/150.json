@@ -1,0 +1,128 @@
+{
+  "id": 150,
+  "language": "english",
+  "type": "regular",
+  "category": "CHRISTMAS",
+  "meter": "8.7.8.7.",
+  "title": "Angels from the realms of glory,",
+  "scripture": "Matt 2:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Angels from the realms of glory,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wing your flight o’er all the earth;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ye who sang creation’s story"
+        },
+        {
+          "dynamic": null,
+          "text": "Now proclaim Messiah’s birth."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Shepherds, in the field abiding,"
+        },
+        {
+          "dynamic": null,
+          "text": "Watching o’er your flocks by night,"
+        },
+        {
+          "dynamic": null,
+          "text": "God with us is now residing;"
+        },
+        {
+          "dynamic": null,
+          "text": "Yonder shines the infant light."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Sages, leave your contemplations,"
+        },
+        {
+          "dynamic": null,
+          "text": "Brighter visions beam afar;"
+        },
+        {
+          "dynamic": null,
+          "text": "Seek the great Desire of nations;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ye have seen His natal star."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Saints, before the altar bending,"
+        },
+        {
+          "dynamic": null,
+          "text": "Watching long in hope and fear;"
+        },
+        {
+          "dynamic": null,
+          "text": "Suddenly the Lord, descending,"
+        },
+        {
+          "dynamic": null,
+          "text": "In His temple shall appear."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "All creation, join in praising"
+        },
+        {
+          "dynamic": null,
+          "text": "God, the Father, Spirit, Son,"
+        },
+        {
+          "dynamic": null,
+          "text": "Evermore your voices raising"
+        },
+        {
+          "dynamic": null,
+          "text": "To th’eternal Three in One"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Come and worship, come and worship,"
+      },
+      {
+        "dynamic": null,
+        "text": "Worship Christ, the newborn King."
+      }
+    ]
+  }
+}

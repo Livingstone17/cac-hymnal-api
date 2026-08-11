@@ -1,0 +1,260 @@
+{
+  "id": 822,
+  "type": "regular",
+  "english": {
+    "id": 822,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": "S.M.D.",
+    "title": "Change is our portion here",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Change is our portion here;"
+          },
+          {
+            "dynamic": null,
+            "text": "Soon fades the summer sky,"
+          },
+          {
+            "dynamic": null,
+            "text": "The landscape droops in autumn sear,"
+          },
+          {
+            "dynamic": null,
+            "text": "And spring flowers bloom die:"
+          },
+          {
+            "dynamic": null,
+            "text": "But faithful is Jehovah’s word,"
+          },
+          {
+            "dynamic": null,
+            "text": "I will be with thee, saith the Lord."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Change is our portion here,"
+          },
+          {
+            "dynamic": null,
+            "text": "Along the heavenly road:"
+          },
+          {
+            "dynamic": null,
+            "text": "In faith and hope and holy fear,"
+          },
+          {
+            "dynamic": null,
+            "text": "In love towards our God:"
+          },
+          {
+            "dynamic": null,
+            "text": "How often we distrust the word."
+          },
+          {
+            "dynamic": null,
+            "text": "I will be with thee, saith the Lord."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Change is our portion here:"
+          },
+          {
+            "dynamic": null,
+            "text": "yet midst our changing lot,"
+          },
+          {
+            "dynamic": null,
+            "text": "Midst withering flowers and tempest drear,"
+          },
+          {
+            "dynamic": null,
+            "text": "There is that changes not,"
+          },
+          {
+            "dynamic": null,
+            "text": "Unchangeable Jehovah’s word,"
+          },
+          {
+            "dynamic": null,
+            "text": "I will be with thee, saith the Lord."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Changeless, the way of peace:"
+          },
+          {
+            "dynamic": null,
+            "text": "Changeless Emmanuel’s name:"
+          },
+          {
+            "dynamic": null,
+            "text": "Changeless, the covenant of grace;"
+          },
+          {
+            "dynamic": null,
+            "text": "Eternally the same."
+          },
+          {
+            "dynamic": null,
+            "text": "I change not, is a father’s word."
+          },
+          {
+            "dynamic": null,
+            "text": "And I am with thee, saith the Lord."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 822,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "6.6.8.6.8.8.",
+    "title": "Nitori Emi li Oluwa, Emi koyipada.",
+    "scripture": "Mal. 3:6",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Nihin l’ayida wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ojo, erun, nkoja,"
+          },
+          {
+            "dynamic": "di",
+            "text": "Ile ni nyan ti o si nsa,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Tanna dada si nre;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Sugbon oro Kristi duro:"
+          },
+          {
+            "dynamic": null,
+            "text": "“Un o wa pelu re” ni On wi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Nihin l’ayida wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ona ajo orun;"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu ’gbagbo ’reti at’eru,"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu ’fe s’Olorun wa:"
+          },
+          {
+            "dynamic": "di",
+            "text": "A nsalka oro yi si ’po!"
+          },
+          {
+            "dynamic": null,
+            "text": "“Un o wa pelu re”, ni Kristi wi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Nihin l’ayida wa;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Sugbon l’arin eyi:"
+          },
+          {
+            "dynamic": null,
+            "text": "L’arin ayidayid’aye,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Okan wa ti ki yi;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Oro Jehofa kii pada:"
+          },
+          {
+            "dynamic": null,
+            "text": "“Un o wa pelu re”, ni On wi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ona alafia;"
+          },
+          {
+            "dynamic": null,
+            "text": "Imanueli wa,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Majemu ti ore-ofe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lae, won ki yi pada"
+          },
+          {
+            "dynamic": "cr",
+            "text": "“Nki yi pada,” l’oro Baba,"
+          },
+          {
+            "dynamic": null,
+            "text": "“Mo wa pelu re”, ni On wi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

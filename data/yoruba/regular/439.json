@@ -1,0 +1,122 @@
+{
+  "id": 439,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "7.7.11 .D. & Ref.",
+  "title": "Ma ja ija rere ti igbagbo.",
+  "scripture": "1 Tim. 6:12",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gbe asia na soke!"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ma gbe lojojumo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi gbogb’ agbara ibi yo wole!"
+        },
+        {
+          "dynamic": "f",
+          "text": "Jeki o ma fe lele"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu ’hin Krist’ le gbala;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbe soke titi yo fi yi aye ka."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gbe asia, na soke,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni gbogb’ orile ede,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki a ma se ka asia na kuro;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Titi aye yo korin"
+        },
+        {
+          "dynamic": null,
+          "text": "T’Imanueli, Oba won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbe soke titi yo fi yi aye ka."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gbe asia na soke,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko ma dan ni gbogbo ’le"
+        },
+        {
+          "dynamic": null,
+          "text": "M’ojo na yara de t’yo ma fe lele:"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Mu fo lat’okun d’okun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tit’ aye yo gba Kristi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbe soke titi yo fi yi aye ka."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Gbe soke titi yo fi yi aye ka,"
+      },
+      {
+        "dynamic": null,
+        "text": "Titi agbara nla ibi yio fi wo;"
+      },
+      {
+        "dynamic": null,
+        "text": "Jeki o ma fe lele."
+      },
+      {
+        "dynamic": null,
+        "text": "Pelu ’hin: Krist’ le gbala,"
+      },
+      {
+        "dynamic": null,
+        "text": "Gbe soke titi yo fi yi aye ka."
+      }
+    ]
+  }
+}

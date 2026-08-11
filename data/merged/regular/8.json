@@ -1,0 +1,154 @@
+{
+  "id": 8,
+  "type": "regular",
+  "english": {
+    "id": 8,
+    "language": "english",
+    "type": "regular",
+    "category": "MORNING HYMNS",
+    "meter": "8.7.8.7.",
+    "title": "The morning bright with rosy light",
+    "scripture": "Ps 91:4",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The morning bright with rosy light"
+          },
+          {
+            "dynamic": null,
+            "text": "Has waked me from my sleep;"
+          },
+          {
+            "dynamic": null,
+            "text": "Father, I own Thy love alone"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy little one doth keep."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All through the day, I humbly pray,"
+          },
+          {
+            "dynamic": null,
+            "text": "Be Thou my guard and guide;"
+          },
+          {
+            "dynamic": null,
+            "text": "My sins forgive, and let me live,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lord Jesus, near Thy side."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh make Thy rest within my breast,"
+          },
+          {
+            "dynamic": null,
+            "text": "Great Spirit of all grace;"
+          },
+          {
+            "dynamic": null,
+            "text": "Make me like Thee, then shall I be"
+          },
+          {
+            "dynamic": null,
+            "text": "Prepared to see Thy face."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 8,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN OWURO",
+    "meter": "C.M",
+    "title": "Yi o fi iye Re bo o",
+    "scripture": "OD 91:4",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Imole oro didun yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ji mi nin’orun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Baba, ife Tire nikan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lo pa omo Re mo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Nigbogbo oni, mo be O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Maa se oluso mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Dariji mi, Jesu mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki emi je Tire loni."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Wa se bugbe Re ninu mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi ore ofe,"
+          },
+          {
+            "dynamic": null,
+            "text": "So mi do mimo l’aye yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’emi le roju Re."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

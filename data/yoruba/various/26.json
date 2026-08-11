@@ -1,0 +1,140 @@
+{
+  "id": 26,
+  "language": "yoruba",
+  "type": "various",
+  "category": "ORIN ÌYÌN",
+  "meter": null,
+  "title": "Mo ntẹ̀síwájú l'ọ́nà náà",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo ntẹ̀síwájú l'ọ́nà náà"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ngòkè sí i lójojúmọ́"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo gbàdúrà bí mo ti nlọ"
+        },
+        {
+          "dynamic": null,
+          "text": "Olúwa jọ̀ọ́ gbé mi sókè."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ìfẹ́ ọkàn mi kò kúrò"
+        },
+        {
+          "dynamic": null,
+          "text": "Lárin 'yèméjì àt'ẹ̀rù"
+        },
+        {
+          "dynamic": null,
+          "text": "Àwọn míràn lè máa gbé bẹ́ẹ̀"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibi gíga l'ọkàn mi nfẹ́."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo fẹ́ kí ngà ju ayé lọ"
+        },
+        {
+          "dynamic": null,
+          "text": "B'Éṣù tilẹ̀ ngbógun tì mí"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo nfi gbàgbọ́ gbọ́ orin náà"
+        },
+        {
+          "dynamic": null,
+          "text": "Tí àwọn mímọ́ nkọ lókè."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo fẹ́ dé 'bi gíga jùlọ"
+        },
+        {
+          "dynamic": null,
+          "text": "Nínú ògo dídán jùlọ"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ngbàdúrà kí nlè dé bẹ́ẹ̀"
+        },
+        {
+          "dynamic": null,
+          "text": "Olúwa mú mi dé 'lé náà."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Fà mí lọ sí ibi gíga"
+        },
+        {
+          "dynamic": null,
+          "text": "Láìsí Rẹ nkò ní lè dé 'bẹ̀"
+        },
+        {
+          "dynamic": null,
+          "text": "Fà mí títí d' òkè ọ̀run"
+        },
+        {
+          "dynamic": null,
+          "text": "Kí nkọrin lát' ibi gíga."
+        },
+        {
+          "dynamic": null,
+          "text": "Àmín."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Olúwa, jọ̀ọ́ gbé mi sókè"
+      },
+      {
+        "dynamic": null,
+        "text": "Fà mí lọ sí ibi gíga"
+      },
+      {
+        "dynamic": null,
+        "text": "Apata t'ó ga jù mí lọ"
+      },
+      {
+        "dynamic": null,
+        "text": "Olúwa jọ̀ọ́ gbé mi sókè."
+      }
+    ]
+  }
+}

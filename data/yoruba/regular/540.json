@@ -1,0 +1,75 @@
+{
+  "id": 540,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "C.M.",
+  "title": "O si gbe won lapa Re....... O si sure fun won.",
+  "scripture": "Mk. 10:16",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wo b’Olus’agutan Israel’"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti fi ayo duro;"
+        },
+        {
+          "dynamic": null,
+          "text": "O npe awon Od’agutan,"
+        },
+        {
+          "dynamic": null,
+          "text": "O si kowon mora."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "On si wipe, “ Je ki nwon wa”"
+        },
+        {
+          "dynamic": null,
+          "text": "“E mase k’egan won”"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati sure fun iru won,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’Oba angel’ se wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Pelu ope l’a gbe won wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "A jewo won fun O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo: pe awa je Tire"
+        },
+        {
+          "dynamic": null,
+          "text": "K’omo wa je Tire."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

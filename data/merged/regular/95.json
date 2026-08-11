@@ -1,0 +1,240 @@
+{
+  "id": 95,
+  "type": "regular",
+  "english": {
+    "id": 95,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE AND ADORATION",
+    "meter": "14.14.4.7.8.",
+    "title": "Praise to the Lord, the Almighty",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Praise to the Lord, the Almighty, the King of creation!"
+          },
+          {
+            "dynamic": null,
+            "text": "O my soul, praise Him, for He is thy health and salvation!"
+          },
+          {
+            "dynamic": null,
+            "text": "All ye who hear, now to His temple draw near;"
+          },
+          {
+            "dynamic": null,
+            "text": "Join me in glad adoration!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Praise to the Lord, who o'er all things so wondrously reigneth,"
+          },
+          {
+            "dynamic": null,
+            "text": "Shelters thee under His wings, yea, so gently sustaineth!"
+          },
+          {
+            "dynamic": null,
+            "text": "Hast Thou not seen how all thy longings have been"
+          },
+          {
+            "dynamic": null,
+            "text": "Granted in what He ordaineth?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Praise to the Lord, who doth prosper thy work and defend thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "Surely His goodness and mercy here daily attend thee."
+          },
+          {
+            "dynamic": null,
+            "text": "Ponder anew what the Almighty can do,"
+          },
+          {
+            "dynamic": null,
+            "text": "If with His love He befriend thee."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Praise to the Lord! O let all that is in me adores Him!"
+          },
+          {
+            "dynamic": null,
+            "text": "All that hath life and breath, come now with praises before Him."
+          },
+          {
+            "dynamic": null,
+            "text": "Let the amen sound from His people again:"
+          },
+          {
+            "dynamic": null,
+            "text": "Gladly for aye we adore Him"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 95,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "14.14.4.7.8.",
+    "title": "Nitori ninu Re li a ti da ohun gbogbo, ohun ti mbe li orun ati ohun ti mbe li aye",
+    "scripture": "Kol. 1:16.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Yin Oluwa Olodumare,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oba Eleda"
+          },
+          {
+            "dynamic": null,
+            "text": "Yin Okan mi to r’On ni ’lera"
+          },
+          {
+            "dynamic": null,
+            "text": "ati ’gbala re"
+          },
+          {
+            "dynamic": null,
+            "text": "Arakunrin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Arabinrin sunmo ’hin"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ayo at’orin juba Re"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Yin Oluwa, Eni t’Ojoba"
+          },
+          {
+            "dynamic": null,
+            "text": "lor’ ohun gbogbo"
+          },
+          {
+            "dynamic": null,
+            "text": "To dabobo, to si gbe o ro"
+          },
+          {
+            "dynamic": null,
+            "text": "labe iye Re"
+          },
+          {
+            "dynamic": null,
+            "text": "O ha ri pe?"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogb’ ohun toto lo se"
+          },
+          {
+            "dynamic": null,
+            "text": "B’O ti lana n’ipase."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Yin Oluwa to mbukun ’se re"
+          },
+          {
+            "dynamic": null,
+            "text": "to si ngbeja re;"
+          },
+          {
+            "dynamic": null,
+            "text": "L’otito ire ati anu Re nto o leyin"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbana ronu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun t’Oluwa le se"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni to fe o, t’O yan o."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Yin Oluwa! Ki gbogb’ eya"
+          },
+          {
+            "dynamic": null,
+            "text": "ara mi juba Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki gbogbo ohun t’o l’emi"
+          },
+          {
+            "dynamic": null,
+            "text": "wa pelu iyin Re."
+          },
+          {
+            "dynamic": null,
+            "text": "Je ki iro"
+          },
+          {
+            "dynamic": null,
+            "text": "Amin dun jake jado,"
+          },
+          {
+            "dynamic": null,
+            "text": "Layo lao juba Re titi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

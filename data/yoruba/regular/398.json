@@ -1,0 +1,115 @@
+{
+  "id": 398,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IHINRERE",
+  "meter": "7.7.7.7. & Ref.",
+  "title": "Nitori ajaga mi rorun, Eru mi si fuye.",
+  "scripture": "Mat. 11:30.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jesu y’o gba elese"
+        },
+        {
+          "dynamic": null,
+          "text": "Kede re fun gbogb’eda;"
+        },
+        {
+          "dynamic": "di",
+          "text": "Awon ti won sako lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon ti won ti subu."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wa, y’o fun o ni’simi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbagbo, Oro Re daju,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o gba eni buru ju;"
+        },
+        {
+          "dynamic": null,
+          "text": "Kristi ngb’awon elese"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Okan mi da mi lare,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo mo niwaju ofin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’O ti we mi mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti san gbogbo gbesemi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Kristi ngb’awon elese"
+        },
+        {
+          "dynamic": null,
+          "text": "An’emi to kun fese"
+        },
+        {
+          "dynamic": null,
+          "text": "O ti so mi di mimo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ba wo ’joba Orun;"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "Ko l’orin, ko si tun ko"
+      },
+      {
+        "dynamic": null,
+        "text": "Kristi ngb’awon elese"
+      },
+      {
+        "dynamic": null,
+        "text": "Fi oto na ye won pe:"
+      },
+      {
+        "dynamic": null,
+        "text": "Kristi ngb’awon elese"
+      }
+    ]
+  }
+}

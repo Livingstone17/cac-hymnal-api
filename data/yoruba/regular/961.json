@@ -1,0 +1,138 @@
+{
+  "id": 961,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN NIPA AWON ENIA OLORUN",
+  "meter": "L.M.",
+  "title": "A wa ti ni Olori Alufa nla kan ti o ti Koja lo sinu awon orun.",
+  "scripture": "Heb. 4:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olor’ Alufa giga kan,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o gb’eda wa WO f’ara han"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibi ti tempil orun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile ti a ko f’owo ko."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "On bi Onigbowo eniyan"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o t’eje ’yebiye s’ile"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o npari 'se nla Re l'orun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Olugbala, Ore eniyan"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "B’o tile g’oke lo s'orun"
+        },
+        {
+          "dynamic": null,
+          "text": "O nf’oju ife wo aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’Oje oko eniyan"
+        },
+        {
+          "dynamic": null,
+          "text": "O mo ailera eda wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Alabajiya wa si mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi ’rora wa si ti po to,"
+        },
+        {
+          "dynamic": "di",
+          "text": "L’orun, O si ranti sibe"
+        },
+        {
+          "dynamic": "pp",
+          "text": "Omije on ’waya ‘ja Re"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ninu ibanuje okan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni ’banuje pin n’nu Re"
+        },
+        {
+          "dynamic": "cr",
+          "text": "O mba wa daro edun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "O si nran ojiya lowo"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "K’a k’edun wa lo s’odo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu ’gboya, nibi ite"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a toro agbara orun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati yo wa nigba ibi"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

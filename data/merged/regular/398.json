@@ -1,0 +1,234 @@
+{
+  "id": 398,
+  "type": "regular",
+  "english": {
+    "id": 398,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "7.7.7.7. & Ref.",
+    "title": "Sinners Jesus will receive",
+    "scripture": "Matt 11:30",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Sinners Jesus will receive;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sound this word of grace to all"
+          },
+          {
+            "dynamic": null,
+            "text": "Who the heavenly pathway leave,"
+          },
+          {
+            "dynamic": null,
+            "text": "All who linger, all who fall!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come and He will give you rest;"
+          },
+          {
+            "dynamic": null,
+            "text": "Trust him for His word is plain;"
+          },
+          {
+            "dynamic": null,
+            "text": "He will take the sinfulest:"
+          },
+          {
+            "dynamic": null,
+            "text": "Christ receiveth sinful men."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Now my heart condemns me not,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pure before the law I stand;"
+          },
+          {
+            "dynamic": null,
+            "text": "He who cleansed me from all spot,"
+          },
+          {
+            "dynamic": null,
+            "text": "Satisfied its last demand."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Christ receiveth sinful men,"
+          },
+          {
+            "dynamic": null,
+            "text": "Even me with all my sin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Purged from every spot and stain,"
+          },
+          {
+            "dynamic": null,
+            "text": "Heaven with Him I enter in."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Sing it o’er and o’er again:"
+        },
+        {
+          "dynamic": null,
+          "text": "Christ receiveth sinful men;"
+        },
+        {
+          "dynamic": null,
+          "text": "Make the message clear and plain;"
+        },
+        {
+          "dynamic": null,
+          "text": "Christ receiveth sinful men."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 398,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IHINRERE",
+    "meter": "7.7.7.7. & Ref.",
+    "title": "Nitori ajaga mi rorun, Eru mi si fuye.",
+    "scripture": "Mat. 11:30.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Jesu y’o gba elese"
+          },
+          {
+            "dynamic": null,
+            "text": "Kede re fun gbogb’eda;"
+          },
+          {
+            "dynamic": "di",
+            "text": "Awon ti won sako lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon ti won ti subu."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Wa, y’o fun o ni’simi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbagbo, Oro Re daju,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o gba eni buru ju;"
+          },
+          {
+            "dynamic": null,
+            "text": "Kristi ngb’awon elese"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Okan mi da mi lare,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo mo niwaju ofin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni t’O ti we mi mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti san gbogbo gbesemi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Kristi ngb’awon elese"
+          },
+          {
+            "dynamic": null,
+            "text": "An’emi to kun fese"
+          },
+          {
+            "dynamic": null,
+            "text": "O ti so mi di mimo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo ba wo ’joba Orun;"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Ko l’orin, ko si tun ko"
+        },
+        {
+          "dynamic": null,
+          "text": "Kristi ngb’awon elese"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi oto na ye won pe:"
+        },
+        {
+          "dynamic": null,
+          "text": "Kristi ngb’awon elese"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": 650,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IRETI ORUN",
+  "meter": "14.10.8.8.15.10.",
+  "title": "Nitori ojo wa gbogbo nyi po lo ninu Ibinu Re. awa nlo ojo wa bi ala ti a nro.",
+  "scripture": "OD. 90:9",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Akoko wa gbogbo l’o nyara sure koja lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Won kun fun igba aro on ’rora,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Sugbon 'fe Olorun npo si,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’ojo atipo wa ti ngun"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi nko tile fo ohun, okan mi nso inira na;"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o sunmo Olorun, un o sunmo O."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Iseju kokan nsun mi mo igbati un o pinya"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu aye t’o se owon fun mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Iri ile si nhan si mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Ranti orun s’owon fun mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ju ti aye pelu gbogbo ogo ati oro re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o sunmo Olorun, un o sunmo O."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Eni ’rapada Oluwa, e korin igbagbo"
+        },
+        {
+          "dynamic": null,
+          "text": "E fi ara ti oro Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "E duro n’nu ileri Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi abo, e sa s’abe Re"
+        },
+        {
+          "dynamic": "f",
+          "text": "Fi igboya rin ona t’awon ajeriku ti rin"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o sun mo Olorun, un o sun mo O."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

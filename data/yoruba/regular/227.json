@@ -1,0 +1,94 @@
+{
+  "id": 227,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE ATI IGBALA",
+  "meter": "L.M.&Ref.",
+  "title": "E o si mo otito, otito yio si SO nyin di ominira.",
+  "scripture": "Jn. 8:32",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Bi Krist’ ti da okan mi nde,"
+        },
+        {
+          "dynamic": null,
+          "text": "Aye mi ti dabi orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Larin ’banuje at’aro"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo ni lati mo Jesu,"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo ti ro pe orun jina"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbpn nigbati Jesu de"
+        },
+        {
+          "dynamic": null,
+          "text": "L’orun ti de ’nu okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibe ni y’o si wa titi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Nibo l’a ko le gbe l’aye"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o r’oke tabi petele,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ahere tabi agbala,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’ewu, Jesu wa nibe"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Aleluya! ayo l’o je"
+      },
+      {
+        "dynamic": null,
+        "text": "Pe, mo ti ri ’dariji gba,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ibikibi ti mo ba wa"
+      },
+      {
+        "dynamic": null,
+        "text": "Ko s’ewu, Jesu wa nibe"
+      }
+    ]
+  }
+}

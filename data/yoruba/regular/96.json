@@ -1,0 +1,186 @@
+{
+  "id": 96,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "8.7.8.7.4.7.",
+  "title": "Oluwa jOba: O joko larin a won Kerubu.",
+  "scripture": "OD. 99:1.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Olorun Oluwa l’Oba"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Aye mbe niwaju Re:"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibi t’awon angel’ nsin I,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’O gunwa ni ite Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni mimo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Obangiji, On l’Oba."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Oba ogo li Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sion, royin Re k’aye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Isra-eli ti igbani,"
+        },
+        {
+          "dynamic": null,
+          "text": "Kede itan oto Re:"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mimo li oruko Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Li atijo, ni ’gba ewu"
+        },
+        {
+          "dynamic": null,
+          "text": "T’awon ojise Re be,"
+        },
+        {
+          "dynamic": null,
+          "text": "O gbo ’gbe awon eniyan Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu eru Won, O dahun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni mimo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Won ri n’tosi’gba won p’E."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Awon l’afun 1’ofin mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’ inu awosanma;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ilana mimo ti won ru,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Mu ki O binu si won:"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni mimo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Won kanu fun ese won."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Sugbon Baba won fiji won,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba won tun saferi Re"
+        },
+        {
+          "dynamic": "mf",
+          "text": "O mura tan lati gba won"
+        },
+        {
+          "dynamic": "f",
+          "text": "O f’ife gba won pada:"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni mimo;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Awa na nw’ or’-ofe Re."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Baba wa n’iyonu n’nu Krist’,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o mu ileri e? se:"
+        },
+        {
+          "dynamic": "f",
+          "text": "Wa, k’a gbe ga, gbogb’alaye;"
+        },
+        {
+          "dynamic": null,
+          "text": "E wa soke mimo Re!"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni mimo;"
+        },
+        {
+          "dynamic": null,
+          "text": "E sin loke mimo Re"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

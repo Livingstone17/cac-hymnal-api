@@ -1,0 +1,324 @@
+{
+  "id": 539,
+  "type": "regular",
+  "english": {
+    "id": 539,
+    "language": "english",
+    "type": "regular",
+    "category": "LOVE OF GOD",
+    "meter": "8.4.8.4.8.8.8.4.",
+    "title": "One there is above all others",
+    "scripture": "Proverbs 18:24",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "One there is above all others,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, how He loves!"
+          },
+          {
+            "dynamic": null,
+            "text": "His is love beyond a brother’s,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, how He loves!"
+          },
+          {
+            "dynamic": null,
+            "text": "Earthly friends may fail or leave us,"
+          },
+          {
+            "dynamic": null,
+            "text": "One day soothe, the next day grieve us"
+          },
+          {
+            "dynamic": null,
+            "text": "But this Friend will ne’er deceive us,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, how He loves!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Tis eternal life to know Him,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, how He loves!"
+          },
+          {
+            "dynamic": null,
+            "text": "Think O think how much we owe Him."
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, how He loves!"
+          },
+          {
+            "dynamic": null,
+            "text": "With His precious Blood He bought us"
+          },
+          {
+            "dynamic": null,
+            "text": "In the wilderness He sought us,"
+          },
+          {
+            "dynamic": null,
+            "text": "To His fold He safely brought us"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, how He loves!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We have found a friend in Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, how He loves!"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Tis His great delight to bless us,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, how He loves!"
+          },
+          {
+            "dynamic": null,
+            "text": "How our hearts delight to hear Him"
+          },
+          {
+            "dynamic": null,
+            "text": "Bid us dwell in safety near Him;"
+          },
+          {
+            "dynamic": null,
+            "text": "Why should we distrust or fear Him"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, how He loves!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Through His Name we are forgiven"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, how He loves!"
+          },
+          {
+            "dynamic": null,
+            "text": "Backward shall our foes be driven,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, how He loves!"
+          },
+          {
+            "dynamic": null,
+            "text": "Best of blessings He'll provide us,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nought but good shall e’er betide us,"
+          },
+          {
+            "dynamic": null,
+            "text": "Safe to glory He will guide us,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, how He loves!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 539,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN FUN AWON OMODE",
+    "meter": "8.4.8.4.8.8.8.4",
+    "title": "Ore kan si mbe ti o fi ara moni ju arakunrin lo.",
+    "scripture": "Owe. 18:24",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "E nikan mbe t’O feran wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "A! O fe wa!"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife Re ju ti’yekanlo,"
+          },
+          {
+            "dynamic": null,
+            "text": "A! O fe wa;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ore aye nko wa sile,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’oni dun, ola le koro;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Sugbon Oro yi ko ntan ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "A! O fe wa!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Iye ni fun wa, b’a ba mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "A! O fe wa!"
+          },
+          {
+            "dynamic": "di",
+            "text": "Ro b’a ti je ni’gbese to,"
+          },
+          {
+            "dynamic": null,
+            "text": "A! O fe wa!"
+          },
+          {
+            "dynamic": "p",
+            "text": "Eje Re l’O si fi ra wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Nin’ aginju l’O wa wa ri;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "O si mu wa wa s’agbo Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "A! O fe wa!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Oro ododo ni Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "A! O fe wa!"
+          },
+          {
+            "dynamic": null,
+            "text": "O fe lati ma bukun wa"
+          },
+          {
+            "dynamic": null,
+            "text": "A! O fe wa!"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan wa fe gbo ohun Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan wa fe lati sunmo;"
+          },
+          {
+            "dynamic": null,
+            "text": "On na ko si ni tan wa je,"
+          },
+          {
+            "dynamic": null,
+            "text": "A! O fe wa!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Loko Re l’a nri ’dariji"
+          },
+          {
+            "dynamic": null,
+            "text": "A! O fe wa!"
+          },
+          {
+            "dynamic": "cr",
+            "text": "On o le ota wa s’ehin,"
+          },
+          {
+            "dynamic": null,
+            "text": "A! O fe wa!"
+          },
+          {
+            "dynamic": "f",
+            "text": "On o pese ’bukun fun wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ire l’a o ma ri titi"
+          },
+          {
+            "dynamic": "ff",
+            "text": "On o fi mu wa lo s’ogo,"
+          },
+          {
+            "dynamic": null,
+            "text": "A! O fe wa!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

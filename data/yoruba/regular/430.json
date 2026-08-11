@@ -1,0 +1,160 @@
+{
+  "id": 430,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "8.7.8.7.D.",
+  "title": "Nitori mi ati nitori ihinrere.",
+  "scripture": "Mk. 8:35",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Tori Mi at’Ihinrere,"
+        },
+        {
+          "dynamic": null,
+          "text": "E lo so t’Irapada,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Awon onse Re nke, “Amin”"
+        },
+        {
+          "dynamic": "f",
+          "text": "Tire ni gbogbo ogo;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Nwon nso t’ibi, t’iya, t’iku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife etutu nla Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nwon ka ohun aye s’ofo"
+        },
+        {
+          "dynamic": "f",
+          "text": "T’ajinde on'joba Re"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gbo, gbo, ipe ti Jubeli,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ndun yi gbogb’aye ka,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "N’ile ati l’oju okun,"
+        },
+        {
+          "dynamic": null,
+          "text": "A ntan ihin igbala;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Bi ojo na ti n sun mole,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ogun si ngbona janjan,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Imole ila-orun na"
+        },
+        {
+          "dynamic": null,
+          "text": "Yo mo larin okunkun."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Siwaju ati siwaju"
+        },
+        {
+          "dynamic": null,
+          "text": "Lao ma gbo, “Aleluya”"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ijo Ajagun yo ma yo"
+        },
+        {
+          "dynamic": null,
+          "text": "Pel’awon oku mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "A fo aso won n’nu eje,"
+        },
+        {
+          "dynamic": null,
+          "text": "Duru wura won si ndun,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Aye at’orun d’ohun po,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won nko orin isegun."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "O de Eni t’a nwona Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni ikehin na de."
+        },
+        {
+          "dynamic": null,
+          "text": "Imanueli t’O d’ade,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa awon mimo,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "lye, Imole at’ife,"
+        },
+        {
+          "dynamic": null,
+          "text": "Metalokan titi lae;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Tire ni ite Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati t’odo Agutan."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,107 @@
+{
+  "id": 775,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "L.M. & Ref.",
+  "title": "Sugbon eniti o baforiti titi de opin oun na li ao gbala",
+  "scripture": "Mat. 24:13",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "O kan aare ile kan mbe"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ona jinjin s’aye ese;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile t’ayida ko le de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tani ko fe simi nibe."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Bi wahala bo o mole,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’ipin re l’aye ba buru,"
+        },
+        {
+          "dynamic": null,
+          "text": "W’oke s’ile ibukun na;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa roju duro mase kun:"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Bi egun ba wa l’ona re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ranti ori t’a f’egun de;"
+        },
+        {
+          "dynamic": null,
+          "text": "B’ibanuje bo okan re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oti ri be f’ Olugbala."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ma sise lo, mase ro pe,"
+        },
+        {
+          "dynamic": null,
+          "text": "A ko gb’adura edun re;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ojo isimi mbo kankan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa roju duro, mase kun!"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "Duro, roju duro, mase kun (2)"
+      },
+      {
+        "dynamic": null,
+        "text": "Duro, duro, sa roju mase kun."
+      }
+    ]
+  }
+}

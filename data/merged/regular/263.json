@@ -1,0 +1,235 @@
+{
+  "id": 263,
+  "type": "regular",
+  "english": {
+    "id": 263,
+    "language": "english",
+    "type": "regular",
+    "category": "JOY AND PRAISE",
+    "meter": "9.7.9.7. & Ref.",
+    "title": "I have found His grace is all complete",
+    "scripture": "1 Peter 1:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I have found His grace is all complete,"
+          },
+          {
+            "dynamic": null,
+            "text": "He supplieth every need;"
+          },
+          {
+            "dynamic": null,
+            "text": "While I sit and learn at Jesus' feet,"
+          },
+          {
+            "dynamic": null,
+            "text": "I am free, yes, free indeed."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I have found the pleasure I once craved,"
+          },
+          {
+            "dynamic": null,
+            "text": "It is joy and peace Within;"
+          },
+          {
+            "dynamic": null,
+            "text": "What a wondrous blessing I am saved"
+          },
+          {
+            "dynamic": null,
+            "text": "From the awful gulf of sin."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I have found that hope so bright and clear,"
+          },
+          {
+            "dynamic": null,
+            "text": "Living in the realm of grace;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh the Saviour’s presence is so near,"
+          },
+          {
+            "dynamic": null,
+            "text": "I can see His smiling face."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I have found the joy no tongue can tell,"
+          },
+          {
+            "dynamic": null,
+            "text": "How its waves of glory roll!"
+          },
+          {
+            "dynamic": null,
+            "text": "It is like a great o’erflowing well"
+          },
+          {
+            "dynamic": null,
+            "text": "Springing up within my soul."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "It is joy unspeakable and full of glory,"
+        },
+        {
+          "dynamic": null,
+          "text": "Full of glory, full of glory;"
+        },
+        {
+          "dynamic": null,
+          "text": "It is joy unspeakable and full of glory,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oh, the half has never yet been told."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 263,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "AYO ATI ISIN",
+    "meter": "9.1.9.1. & Ref.",
+    "title": "Enyin si nyo ayo ti a ko lefi enu SO ti o si kunfun ogo.",
+    "scripture": "I Pet. 1:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "M o ti de ile ore-ofe"
+          },
+          {
+            "dynamic": null,
+            "text": "O to fun gbogb’ aini mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigbati mo joko l’ese Re."
+          },
+          {
+            "dynamic": null,
+            "text": "O si so mi d’ominira."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "‘Mo ti de ile igbadun nla,"
+          },
+          {
+            "dynamic": null,
+            "text": "Alafia mbe ninu mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ibukun ti o kun wosile,"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Mo bo l’owo ese mi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Mo ti ni ireti t’o daju,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu ore-ofe Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Olugbala mi mbe pelu mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "O nrerin si omo Re"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Mo l’ayo ti enu ko le so,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo ayo na npo si"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi kanga om’iye ninu mi ’"
+          },
+          {
+            "dynamic": null,
+            "text": "Jojumo l’o nru soke."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ayo nla ni, ayo ti Jesu nfifun ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo ti enu ko le so,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo nla ni, ayo ti o kun fun ogo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo ti a ko le royin tan."
+        }
+      ]
+    }
+  }
+}

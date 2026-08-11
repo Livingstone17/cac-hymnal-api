@@ -1,0 +1,192 @@
+{
+  "id": 453,
+  "type": "regular",
+  "english": {
+    "id": 453,
+    "language": "english",
+    "type": "regular",
+    "category": "THE WORD OF GOD",
+    "meter": null,
+    "title": "Wonderful Bible! Book of God",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Wonderful Bible! Book of God;"
+          },
+          {
+            "dynamic": null,
+            "text": "Guide and counsel to mortals giv’n;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lamp to the path by the ransomed trod,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lighting the way from earth to heav’n."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Wonderful Bible! Law of the Lord;"
+          },
+          {
+            "dynamic": null,
+            "text": "All its precepts in grace abound;"
+          },
+          {
+            "dynamic": null,
+            "text": "And in their keeping is great reward,"
+          },
+          {
+            "dynamic": null,
+            "text": "Life everlasting there is found."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Wonderful Bible! Radiance bright;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ray serene from the world above,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fairest of stars in humanity’s night,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fill now our hearts with light and love."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Shine, O wonderful light divine,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lamp of Truth, in this dark world shine;"
+        },
+        {
+          "dynamic": null,
+          "text": "Shine thr’o the night of doubt and fears,"
+        },
+        {
+          "dynamic": null,
+          "text": "Shine till the morn of God appears."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 453,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "8.8.9.8. & Ref.",
+    "title": "Oro Re ni fitila fun ese mi ati imole si ipa ona mi.",
+    "scripture": "OD. 119:105",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Bibeli iwe iyanu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti o nf’ona han araye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fitila li ntan si ona wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lat’aye yi Il'oke orun."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Bibeli, ofin Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti okun fun ore-ofe;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni pipamo re, ere nla mbe,"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu re la ri 'ye ailopin."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Bibeli, iwe imole,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti o tan lati oke wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Iranwo ti o l’ogo julo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Da ‘na ife si okan wa."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Tan ’wo ’mole at’oke wa."
+        },
+        {
+          "dynamic": null,
+          "text": "Tan si okunkun ayeyi,."
+        },
+        {
+          "dynamic": null,
+          "text": "Tan ninu oru ’yemeji"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi oro titun yo fi de."
+        }
+      ]
+    }
+  }
+}

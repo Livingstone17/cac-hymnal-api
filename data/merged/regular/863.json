@@ -1,0 +1,428 @@
+{
+  "id": 863,
+  "type": "regular",
+  "english": {
+    "id": 863,
+    "language": "english",
+    "type": "regular",
+    "category": "NATIONAL HYMNS",
+    "meter": "6.6.6.6.&Ref.",
+    "title": "To Thee our God we fly",
+    "scripture": "Ps. 124:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "To Thee our God we fly,"
+          },
+          {
+            "dynamic": null,
+            "text": "For mercy and for grace;"
+          },
+          {
+            "dynamic": null,
+            "text": "O hear bur lowly cry,"
+          },
+          {
+            "dynamic": null,
+            "text": "And hide not Thou Thy face!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Arise, O Lord of hosts;"
+          },
+          {
+            "dynamic": null,
+            "text": "Be jealous for Thy name,"
+          },
+          {
+            "dynamic": null,
+            "text": "And drive from out our coasts"
+          },
+          {
+            "dynamic": null,
+            "text": "The sins that put to shame."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thy best gifts from on high"
+          },
+          {
+            "dynamic": null,
+            "text": "In rich abundance pour,"
+          },
+          {
+            "dynamic": null,
+            "text": "That we may magnify"
+          },
+          {
+            "dynamic": null,
+            "text": "And praise Thee more and more."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The pow’rs ordained by Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "With heav’nly wisdom bless;"
+          },
+          {
+            "dynamic": null,
+            "text": "May they Thy servants be,"
+          },
+          {
+            "dynamic": null,
+            "text": "And rule in righteousness."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The church of Thy dear Son"
+          },
+          {
+            "dynamic": null,
+            "text": "Inflame with love’s pure fire;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bind her once more in one,"
+          },
+          {
+            "dynamic": null,
+            "text": "And life and truth inspire."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The pastors of Thy fold"
+          },
+          {
+            "dynamic": null,
+            "text": "With grace and pow’r endue,"
+          },
+          {
+            "dynamic": null,
+            "text": "That, faithful, pure, and bold,"
+          },
+          {
+            "dynamic": null,
+            "text": "They may be pastors true."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O let us love Thy house"
+          },
+          {
+            "dynamic": null,
+            "text": "And sanctify Thy day,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bring unto Thee our vows"
+          },
+          {
+            "dynamic": null,
+            "text": "And loyal homage pay."
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Give peace, Lord, in our time;"
+          },
+          {
+            "dynamic": null,
+            "text": "O let no foe draw nigh,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nor lawless deed of crime"
+          },
+          {
+            "dynamic": null,
+            "text": "Insult Thy majesty."
+          }
+        ]
+      },
+      {
+        "no": 9,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Though weak and wayward, still"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy people, Lord, are we;"
+          },
+          {
+            "dynamic": null,
+            "text": "And for our God we will"
+          },
+          {
+            "dynamic": null,
+            "text": "None other have but Thee."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O Lord, stretch forth Thy mighty hand,"
+        },
+        {
+          "dynamic": null,
+          "text": "And guard and bless our fatherland."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 863,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA FUN IJO ATI Orile-EDE",
+    "meter": "6.6.6.6. & Ref.",
+    "title": "Iranlowo wa mbe li oruko Oluwa ti O da Orun on aye.",
+    "scripture": "OD. 124:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Baba,’Wol’ato wa"
+          },
+          {
+            "dynamic": null,
+            "text": "F’anu at’or’-ofe;"
+          },
+          {
+            "dynamic": null,
+            "text": "JOWO gbo igbe wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mam’oju Re kuro!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Dide, Oluwa wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "JOWO foruko Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Le gbogbo ese lo"
+          },
+          {
+            "dynamic": null,
+            "text": "Kuro ni ile wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "RO ojo ’bukun Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Siwa lopolopo;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a le ma gbe O ga,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a ma yin O titi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fi ogbon Re orun"
+          },
+          {
+            "dynamic": null,
+            "text": "F’awon olori wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Se won ni iran se Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki won fe ododo."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ru ijo Re soke"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu ina ife;"
+          },
+          {
+            "dynamic": null,
+            "text": "Tun dapo si okan,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’oto at’iye fun."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Fi ore-ofe Re"
+          },
+          {
+            "dynamic": null,
+            "text": "F’awon alufa Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Se won l’ojise Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu iwa-mimo."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Je k’a fe ile Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a ya ’jo Re soto,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a mu eje wa wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati josin fun O."
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "F’alafia fun wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Le ota wa jinna,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a ma f’afojudi"
+          },
+          {
+            "dynamic": null,
+            "text": "Dese s’ola-nla Re."
+          }
+        ]
+      },
+      {
+        "no": 9,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "B’a ti l’agidi to,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sibe Tire ni wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko s’Olorun miran"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ao sin lehin re."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Baba, na ’wo agbara Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki o si bukun ile wa."
+        }
+      ]
+    }
+  }
+}

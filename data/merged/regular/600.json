@@ -1,0 +1,196 @@
+{
+  "id": 600,
+  "type": "regular",
+  "english": {
+    "id": 600,
+    "language": "english",
+    "type": "regular",
+    "category": "BENEDICTION & DOXOLOGY",
+    "meter": "8.7.8.7.",
+    "title": "Come, Jesus reveal Thyself",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, Jesus reveal Thyself"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, our hearts teach to know thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, and set our hearts on fire"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, and bless us ere we part."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, put peace within our hearts,"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, that we all may be blessed"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, and speak the words of peace,"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, our faith increase, O Lord."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, make all our doubtings flee"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, and teach us how to pray,"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, and fill our hearts with love,"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, and lift our hearts to heaven."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, and make our hearts rejoice,"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, and say, “You are my choice,”"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, thy fold in safety keep"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, and bless thy sheep today."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 600,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA & IPARI ISIN",
+    "meter": "7.7.7.7.",
+    "title": "Emi kigbepe O, Oluwa.",
+    "scripture": "OD. 30:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Wa, Jesu fi ara han,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa, je k’okan wa mo O"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa, mu gbogb’ okan gbona,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa, bukun wa k’a to lo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Wa, f’aya wa n’isimi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa, k’a d’alabukunfun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa, soro alafia,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa, busi igbagbo wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Wa, le’siyemeji lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa, ko wa b’a'ti bebe;"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa, fun okan wa n’ife,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa, fa okan wa soke."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Wa, so f’okan wa k’o yo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa, wipe “’Wo ni mo yan;”"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa, p’awon agbo Re mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa, sure f’agutan Re."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "id": 139,
+  "type": "regular",
+  "english": {
+    "id": 139,
+    "language": "english",
+    "type": "regular",
+    "category": "SECOND COMING",
+    "meter": "7.7.7.7.D.",
+    "title": "Thou art coming 0 my Lord",
+    "scripture": "John 14:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou art coming 0 my Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou art coming 0 my King"
+          },
+          {
+            "dynamic": null,
+            "text": "In Thy beauty resplendent"
+          },
+          {
+            "dynamic": null,
+            "text": "In thy glorious transcendent."
+          },
+          {
+            "dynamic": null,
+            "text": "Be prepar’d, now be prepar’d"
+          },
+          {
+            "dynamic": null,
+            "text": "The Bridegroom will soon come back"
+          },
+          {
+            "dynamic": null,
+            "text": "There’ll be shout in the midnight"
+          },
+          {
+            "dynamic": null,
+            "text": "Prepare to meet Him my Soul."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Virgins that were sincere"
+          },
+          {
+            "dynamic": null,
+            "text": "That were prepar’d all the time"
+          },
+          {
+            "dynamic": null,
+            "text": "Their day of joy is at hand"
+          },
+          {
+            "dynamic": null,
+            "text": "The days of fasting will cease."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou art coming verily"
+          },
+          {
+            "dynamic": null,
+            "text": "We shall meet Thee in the sky"
+          },
+          {
+            "dynamic": null,
+            "text": "We shall see Thee and know Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "In the most holy union."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ten virgins were appointed"
+          },
+          {
+            "dynamic": null,
+            "text": "Five virgins were successful"
+          },
+          {
+            "dynamic": null,
+            "text": "Five had no oil in their lamps"
+          },
+          {
+            "dynamic": null,
+            "text": "Their spiritual light is dead."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The wrath of our Lord is great"
+          },
+          {
+            "dynamic": null,
+            "text": "Unto those who neglect Him"
+          },
+          {
+            "dynamic": null,
+            "text": "The goats will be on His left"
+          },
+          {
+            "dynamic": null,
+            "text": "Thus they shall be in the end."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Make us Thy belov’d 0 Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "That with Thee to reign above"
+          },
+          {
+            "dynamic": null,
+            "text": "And with angels associate"
+          },
+          {
+            "dynamic": null,
+            "text": "When we put immortal on."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 139,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADETI OLUWA",
+    "meter": "7.7.7.7.D.",
+    "title": "Emi o si tun pada.",
+    "scripture": "Jn. 14:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Iwo mbo wa, Oluwa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo mbo wa, Oba mi;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ninu ’tansan ewa Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni titayo ogo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Mura dee, e mura dee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oko ’yawo fere de,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’oru ni igbey’o ta,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mura lo ko O, okan mi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Wundia t’o s’oloto"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti mura nigba gbogbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Igba ayo sun mole,"
+          },
+          {
+            "dynamic": null,
+            "text": "Igba awe y’odopin."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Iwo mbo wa nitoto,"
+          },
+          {
+            "dynamic": null,
+            "text": "A o pade Re lona"
+          },
+          {
+            "dynamic": null,
+            "text": "A o ri O, a o mo O"
+          },
+          {
+            "dynamic": null,
+            "text": "N’idapo mimo julo."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Wundia mewa l’ayan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Marun pere l’o yege,"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Marun ko ni ororo,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ina emi n won ti ku."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "’Binu Re tobi pupo"
+          },
+          {
+            "dynamic": null,
+            "text": "Si awon t’o gbagbe Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ewure apa osi"
+          },
+          {
+            "dynamic": null,
+            "text": "L’a o se won nikeyin."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jowo se wa l’ayanfe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ale baO joba;"
+          },
+          {
+            "dynamic": null,
+            "text": "Angeli l’ao ba k’egbe"
+          },
+          {
+            "dynamic": null,
+            "text": "N’gba t’a ba gbe aiku wo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

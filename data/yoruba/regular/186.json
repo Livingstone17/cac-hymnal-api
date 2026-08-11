@@ -1,0 +1,117 @@
+{
+  "id": 186,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ODUN TITUN",
+  "meter": "C.M.",
+  "title": "Olorun si wipe, ki imole ki o wa L’ofurufu fun ami, fun akoko, fun ojo, ati fun odun.",
+  "scripture": "Gen. 1:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olorun wa, je k’iyin Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Gb’ohun gbogbo wa kan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Owo Re yi ojo wa po,"
+        },
+        {
+          "dynamic": null,
+          "text": "Odun miran si de."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ebo wa ngoke sodo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Baba, Olore wa:"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun anu ododun ti nsan"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati odo Re wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "N’nu gbogbo ayida aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’anu Re wa sibe:"
+        },
+        {
+          "dynamic": null,
+          "text": "B’ore Re si wa si ti po,"
+        },
+        {
+          "dynamic": null,
+          "text": "Beni k’iyin wa po."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "N’nu gbogbo ayida aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "A nri aniyan Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "JOWO, je k’anu Re ’kanna"
+        },
+        {
+          "dynamic": null,
+          "text": "Bukun odun titun."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "B’ayo ba si wa, k’ayo na'"
+        },
+        {
+          "dynamic": null,
+          "text": "Fa wa si odo Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "B’iya ni, awa o korin"
+        },
+        {
+          "dynamic": null,
+          "text": "B’ibukun Re pelu."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,212 @@
+{
+  "id": 68,
+  "type": "regular",
+  "english": {
+    "id": 68,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE AND ADORATION",
+    "meter": null,
+    "title": "Praise the King of glory, He is God alone",
+    "scripture": "Ps 98:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Praise the King of glory, He is God alone."
+          },
+          {
+            "dynamic": null,
+            "text": "Praise Him for the wonders, He to us hath shown"
+          },
+          {
+            "dynamic": null,
+            "text": "For His promised, all the pilgrim way,"
+          },
+          {
+            "dynamic": null,
+            "text": "For the flaming pillar, and the cloud by day."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Praise Him for redemption, free to every soul,"
+          },
+          {
+            "dynamic": null,
+            "text": "Praise Him for the fountain that can make us whole"
+          },
+          {
+            "dynamic": null,
+            "text": "For His gifts of kindness and His loving care"
+          },
+          {
+            "dynamic": null,
+            "text": "For the blest assurance that He answers prayer"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Praise Him for the trials sent as cords of love"
+          },
+          {
+            "dynamic": null,
+            "text": "Binding us more closely to the things above"
+          },
+          {
+            "dynamic": null,
+            "text": "For the faith that conquers, hope that naught can dim"
+          },
+          {
+            "dynamic": null,
+            "text": "For the land where loved ones gather unto Him."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Praise Him, Shining angels, Strike your harps of gold"
+        },
+        {
+          "dynamic": null,
+          "text": "All His hosts adore Him, Who His face behold"
+        },
+        {
+          "dynamic": null,
+          "text": "Through His great dominion, While the ages roll."
+        },
+        {
+          "dynamic": null,
+          "text": "All His works shall praise Him"
+        },
+        {
+          "dynamic": null,
+          "text": "All His works shall praise Him"
+        },
+        {
+          "dynamic": null,
+          "text": "All His works shall praise Him"
+        },
+        {
+          "dynamic": null,
+          "text": "Bless the Lord, my soul"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 68,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "11.11.11.11 & Ref",
+    "title": "E korin titun si Oluwa; nitori O ti se ohun iyanu.",
+    "scripture": "OD 98:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Eyin Oba Ogo, On ni Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yin I fun ‘se ‘yanu ti O ti fi han,"
+          },
+          {
+            "dynamic": null,
+            "text": "O wa pel’awon ero mimo l’ona"
+          },
+          {
+            "dynamic": null,
+            "text": "O si je imole won l’osan l’oru"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "E yin fun ‘rapada, ti gbogbo okan,"
+          },
+          {
+            "dynamic": null,
+            "text": "E yin fun orisun imularapa"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun inu rere ati itoju Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ‘daniloju pe O ngbo adura,"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "E yin fun idanwo, bi okun ife,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o nso wa po mo awon ohun orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ‘gbogbo ti nsegun ‘reti ti ki sa"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ile Ogo t’O ti pese fun wa."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Eyin angeli didan lu duru wura,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki gbogbo nyin juba t’e nwo oju Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni gbogbo ‘joba Re, b’aye ti nyi lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ise Re y’o ma yin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ise Re y’o ma yin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ibukun fun Oluwa okan mi"
+        }
+      ]
+    }
+  }
+}

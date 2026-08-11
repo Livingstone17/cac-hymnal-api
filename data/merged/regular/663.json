@@ -1,0 +1,324 @@
+{
+  "id": 663,
+  "type": "regular",
+  "english": {
+    "id": 663,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE & LOVE",
+    "meter": null,
+    "title": "Come, let us all unite and sing",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, let us all unite and sing -"
+          },
+          {
+            "dynamic": null,
+            "text": "God is love!"
+          },
+          {
+            "dynamic": null,
+            "text": "While heaven and earth their praises bring -"
+          },
+          {
+            "dynamic": null,
+            "text": "God is love!"
+          },
+          {
+            "dynamic": null,
+            "text": "Let every soul from sin awake,"
+          },
+          {
+            "dynamic": null,
+            "text": "Each in his heart sweet music make,"
+          },
+          {
+            "dynamic": null,
+            "text": "And sweetly sing for Jesus' sake -"
+          },
+          {
+            "dynamic": null,
+            "text": "God is love!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O tell to earth's remotest bound -"
+          },
+          {
+            "dynamic": null,
+            "text": "God is love!"
+          },
+          {
+            "dynamic": null,
+            "text": "In Christ is full redemption found -"
+          },
+          {
+            "dynamic": null,
+            "text": "God is love!"
+          },
+          {
+            "dynamic": null,
+            "text": "His blood can cleanse our sins away;"
+          },
+          {
+            "dynamic": null,
+            "text": "His Spirit turns our night to day,"
+          },
+          {
+            "dynamic": null,
+            "text": "And leads our souls with joy to say -"
+          },
+          {
+            "dynamic": null,
+            "text": "God is love!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "How happy is our portion here -"
+          },
+          {
+            "dynamic": null,
+            "text": "God is love!"
+          },
+          {
+            "dynamic": null,
+            "text": "His promises our spirits cheer -"
+          },
+          {
+            "dynamic": null,
+            "text": "God is love!"
+          },
+          {
+            "dynamic": null,
+            "text": "He is our sun and shield by day,"
+          },
+          {
+            "dynamic": null,
+            "text": "By night he near our tents will stay,"
+          },
+          {
+            "dynamic": null,
+            "text": "He will be with us all the way -"
+          },
+          {
+            "dynamic": null,
+            "text": "God is love!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In Zion we shall sing again -"
+          },
+          {
+            "dynamic": null,
+            "text": "God is love!"
+          },
+          {
+            "dynamic": null,
+            "text": "Yes, this shall be our highest strain -"
+          },
+          {
+            "dynamic": null,
+            "text": "God is love!"
+          },
+          {
+            "dynamic": null,
+            "text": "Whilst endless ages roll along,"
+          },
+          {
+            "dynamic": null,
+            "text": "In concert with the heavenly throng,"
+          },
+          {
+            "dynamic": null,
+            "text": "This shall be still our sweetest song -"
+          },
+          {
+            "dynamic": null,
+            "text": "God is love!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 663,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IFE OLORUN",
+    "meter": "8.6.8.6.8.8.8.6.",
+    "title": "Ife ni Olorun.",
+    "scripture": "I Jn. 4:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "E wa k’a jo jumo korin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife ni Olorun"
+          },
+          {
+            "dynamic": null,
+            "text": "Orun, aye mu yin won wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife ni Olorun!"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki gbogbo okan ji kuro"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu ese ki won f’ayo"
+          },
+          {
+            "dynamic": null,
+            "text": "Korin didun n’tori Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife ni Olorun!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "E so ni gbogbo agbaye"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife ni Olorun!"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu Krist’ l’ekun ’rapada wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife ni Olorun!"
+          },
+          {
+            "dynamic": null,
+            "text": "Eje Re le w’ese wa nu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi Re s’oru wa d’osan"
+          },
+          {
+            "dynamic": null,
+            "text": "O nto ’kan wa lati so pe"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife ni Olorun!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ayo ni ipin wa nihin"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife ni Olorun!"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan wa nyo si ’leri Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife ni Olorun!"
+          },
+          {
+            "dynamic": null,
+            "text": "Orun at’abo wa losan"
+          },
+          {
+            "dynamic": null,
+            "text": "O si mba wa gbe ni oru"
+          },
+          {
+            "dynamic": null,
+            "text": "On yo wa pelu wa titi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife ni Olorun!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ni Sion lao tun korin yi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife ni Olorun!"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Orin t’yo ga soke julo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife ni Olorun!"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi aye ainipekun"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu awon mimo loke"
+          },
+          {
+            "dynamic": null,
+            "text": "Orin wa to dun julp ni:"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife ni Olorun!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

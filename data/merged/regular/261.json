@@ -1,0 +1,277 @@
+{
+  "id": 261,
+  "type": "regular",
+  "english": {
+    "id": 261,
+    "language": "english",
+    "type": "regular",
+    "category": "GRACE AND PARDON",
+    "meter": "S.M. & Ref.",
+    "title": "Grace! 'Tis a charming sound",
+    "scripture": "Ephesians 2:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Grace! 'Tis a charming sound,"
+          },
+          {
+            "dynamic": null,
+            "text": "Harmonious to the ear;"
+          },
+          {
+            "dynamic": null,
+            "text": "Heaven with the echo shall resound,"
+          },
+          {
+            "dynamic": null,
+            "text": "And all the earth shall hear."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "'Twas grace that wrote my name"
+          },
+          {
+            "dynamic": null,
+            "text": "In thy eternal book;"
+          },
+          {
+            "dynamic": null,
+            "text": "'Twas grace that gave me to the Lamb,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who all my sorrows took."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Grace taught my wandering feet"
+          },
+          {
+            "dynamic": null,
+            "text": "To tread the heavenly road;"
+          },
+          {
+            "dynamic": null,
+            "text": "And new supplies each hour I meet"
+          },
+          {
+            "dynamic": null,
+            "text": "While pressing on to God."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Grace taught my soul to pray"
+          },
+          {
+            "dynamic": null,
+            "text": "And made mine eyes o'erflow;"
+          },
+          {
+            "dynamic": null,
+            "text": "'Twas grace that kept me to this day"
+          },
+          {
+            "dynamic": null,
+            "text": "And will not let me go."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh, let thy grace inspire"
+          },
+          {
+            "dynamic": null,
+            "text": "My soul with strength divine!"
+          },
+          {
+            "dynamic": null,
+            "text": "May all my pow’rs to thee aspire"
+          },
+          {
+            "dynamic": null,
+            "text": "And all my days be thine."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Saved by grace alone!"
+        },
+        {
+          "dynamic": null,
+          "text": "This is all my plea:"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus died for all mankind,"
+        },
+        {
+          "dynamic": null,
+          "text": "And Jesus died for me."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 261,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORE-OFE ATI IGBALA",
+    "meter": "S.M. & Ref.",
+    "title": "Ore ofe Jesu Kristi Oluwa ki o pelu nyin.",
+    "scripture": "IKor. 16:23",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ore-ofe, l’ oko"
+          },
+          {
+            "dynamic": null,
+            "text": "Adun ni l’eti wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbohun-gbohun re y’o gba orun kan"
+          },
+          {
+            "dynamic": null,
+            "text": "Aye y’o gbo pelu."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ore-ofe l’o ko"
+          },
+          {
+            "dynamic": null,
+            "text": "Oruko mi l’orun"
+          },
+          {
+            "dynamic": null,
+            "text": "L’o fi mi fun Od’agutan,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’O gba iya mi je-"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ore-Ofe to mi"
+          },
+          {
+            "dynamic": null,
+            "text": "S’ona alafia,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ntoju mi l’ojojumo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni irin ajo mi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ore-ofe ko mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi a ti ’gbadura;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "O pa mi mo titi d’oni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Kosi je ki nsako."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Je k’ ore-ofe yi"
+          },
+          {
+            "dynamic": null,
+            "text": "F’agbara fokan mi;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Ki nle fi gbogbo ipa mi"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ ojo mi fun O"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Ore-Ofe sa"
+        },
+        {
+          "dynamic": null,
+          "text": "N’igbekele mi,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Jesu ku fun araye,"
+        },
+        {
+          "dynamic": "pp",
+          "text": "O ku fun mi pelu."
+        }
+      ]
+    }
+  }
+}

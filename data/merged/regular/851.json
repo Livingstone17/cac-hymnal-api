@@ -1,0 +1,192 @@
+{
+  "id": 851,
+  "type": "regular",
+  "english": {
+    "id": 851,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": "8.8.8.6. & Ref",
+    "title": "Disturb'd by care, by burdens press’d",
+    "scripture": "Rom. 8:18",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Disturb'd by care, by burdens press’d"
+          },
+          {
+            "dynamic": null,
+            "text": "By thronging tasks thou art distressed"
+          },
+          {
+            "dynamic": null,
+            "text": "O saddned heart thou needst not sigh"
+          },
+          {
+            "dynamic": null,
+            "text": "Christ’s love can satisfy."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "No earthly pelf, but bitter loss"
+          },
+          {
+            "dynamic": null,
+            "text": "Count it but gain, see Calvary’s cross"
+          },
+          {
+            "dynamic": null,
+            "text": "In heaven fair thy treasurers lie"
+          },
+          {
+            "dynamic": null,
+            "text": "Christ’s love can satisfy."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "No fame is thine, no plaudits rare"
+          },
+          {
+            "dynamic": null,
+            "text": "But still for thee thy God doth care"
+          },
+          {
+            "dynamic": null,
+            "text": "It was for thee His Son did die"
+          },
+          {
+            "dynamic": null,
+            "text": "Christ’s love can satisfy."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O trust His love, tho’ dark thy ways"
+        },
+        {
+          "dynamic": null,
+          "text": "And He will fill thy heart with praise"
+        },
+        {
+          "dynamic": null,
+          "text": "O sing in faith as days go by"
+        },
+        {
+          "dynamic": null,
+          "text": "Christ’s love can satisfy."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 851,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "8.8.8.6. & Ref.",
+    "title": "iya igba isisiyi ko ye latifi se akawe ogo ti a ofi han ninu wa.",
+    "scripture": "Rom. 8:18",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Eru, aniyan ndamu re,"
+          },
+          {
+            "dynamic": null,
+            "text": "lsoro nk’are ba o bi?"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Onirobinuje, y’ayo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife Krist’ to fun o"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "’Wo kuna oro aye bi?"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ka si ere; wo Kalfari,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’orun ni isura re wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife Krist’ to fun o."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "’WO ko gba iyi l’aye bi?"
+          },
+          {
+            "dynamic": null,
+            "text": "Sibe, Baba nse ’toju re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun o li Omo Re se ku,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife Krist’ to fun o."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "B’ona su, gbekele ’fe Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’O fi iyin kun okan re,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Korin ni ’gbagbo lojojo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife Krist’ to fun o."
+        }
+      ]
+    }
+  }
+}

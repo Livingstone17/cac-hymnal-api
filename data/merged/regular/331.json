@@ -1,0 +1,218 @@
+{
+  "id": 331,
+  "type": "regular",
+  "english": {
+    "id": 331,
+    "language": "english",
+    "type": "regular",
+    "category": "THE RESURRECTION",
+    "meter": "11.11.11.11. & Ref.",
+    "title": "Welcome happy morning!",
+    "scripture": "Rev. 1:18",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "“Welcome happy morning!\" age to age shall say:"
+          },
+          {
+            "dynamic": null,
+            "text": "Hell today is vanquished heaven is won today!"
+          },
+          {
+            "dynamic": null,
+            "text": "Lo! the dead is living, God for evermore!"
+          },
+          {
+            "dynamic": null,
+            "text": "Him, there true Creator, all His works adore."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Maker and Redeemer, life and health of all,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou from heaven beholding human nature’s fall,"
+          },
+          {
+            "dynamic": null,
+            "text": "Of the Father’s Godhead true and only Son,"
+          },
+          {
+            "dynamic": null,
+            "text": "Manhood to deliver, manhood didst put on."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou, of life the Author, death didst undergo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tread the path of darkness, saving strength to show;"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, then, True and Faithful, now fulfill Thy word;"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Tis Thine own third morning Rise, O buried Lord!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Loose the souls, long prison’d, bound with satan's chain;"
+          },
+          {
+            "dynamic": null,
+            "text": "All that now is fallen raise to life again;"
+          },
+          {
+            "dynamic": null,
+            "text": "Show Thy face in brightness, bid the nations see;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bring again our daylight; day returns with Thee."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "“Welcome, Happy morning!\" age to age shall say,"
+        },
+        {
+          "dynamic": null,
+          "text": "Hell today is vanquished; heaven is won today."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 331,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "AJINDE",
+    "meter": "11.11.11.11. & Ref.",
+    "title": "Mo si ni kokoro iku ati ti ipo oku",
+    "scripture": "Ifi. 1:18.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "K abo ojo rere l’ao ma wi titi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Asete ku loni orun di tiwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "’WO oku d’alaye, Oba tit’aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogb’ eda Re, Jesu, ni nwon njuba Re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Eleda, Oluwa, Emi alaye!"
+          },
+          {
+            "dynamic": null,
+            "text": "Lat’orun l’O ti b’ojuwo ’sina wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Om’Olorun papa ni ’Wo tile se,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’O ba le gba wa la; O di eniyan."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’WO Oluwa iye, O wa to ’ku wo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati fipa Re han, O sun n’iboji;"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa, Eni Oloto, Si m’oro Re se,"
+          },
+          {
+            "dynamic": null,
+            "text": "OJO keta Re de, jinde Oluwa!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Tu igbekun sile, t’esu de l’ewon,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon to si subu, jo gbe won dide."
+          },
+          {
+            "dynamic": null,
+            "text": "F’oju rere Re han, je k’aye riran,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tun mu mole wa de, ’WO sa ni ’Mole."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "“Kabo ojo rere,” lao ma wi titi"
+        },
+        {
+          "dynamic": null,
+          "text": "A sete ku loni, orun di ti wa."
+        }
+      ]
+    }
+  }
+}

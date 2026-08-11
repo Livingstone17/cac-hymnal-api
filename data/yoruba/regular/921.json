@@ -1,0 +1,75 @@
+{
+  "id": 921,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE SI ISE IRANSE",
+  "meter": "L.M.",
+  "title": "Ki enyin ki o be Oluwa Ikore, ki o le ran alagbase sinu ikore Re.",
+  "scripture": "Lk. 10:2.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Olorun ’kore, te ’ti Re."
+        },
+        {
+          "dynamic": null,
+          "text": "F’ara Re han l’ogun Sion;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ran ojise t’o n’itara,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o yara lati gb’ase Re"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Wo wa l’oju Oluwa wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ikore pon, o nre dede;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile nla si siwaju wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ise po, osise kere."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Fi owo agbara Re to"
+        },
+        {
+          "dynamic": null,
+          "text": "Omo Sion nibi gbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi alore ’gbala ofe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won bukun iran kiku."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

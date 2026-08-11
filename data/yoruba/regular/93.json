@@ -1,0 +1,102 @@
+{
+  "id": 93,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "11.11.11.11. & Ref.",
+  "title": "E fi ogo fun Oluwa.",
+  "scripture": "OD. 29:2.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "'O go ni f’Oluwa to se ohun nla"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife lo mu k’O fun wa ni OmO Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Enit’O f’emi Re le ‘le f’ese wa"
+        },
+        {
+          "dynamic": null,
+          "text": "To si silekun iye sile fun wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Irapada kikun ti eje Re ra"
+        },
+        {
+          "dynamic": null,
+          "text": "F’enikeni t’o gba ileri Re gbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Enit’o buruju b’o ba le gbagbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lojukanna y’o ri idariji gba."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "O s’ohun nla fun wa, O da wa l’ola"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo wa di kikun ninu Omo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo ati ewa irapada yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o ya wa lenu ‘gbat’ a ba ri Jesu"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "Yin Oluwa, Yin Oluwa,"
+      },
+      {
+        "dynamic": null,
+        "text": "F’ iyin fun Oluwa,"
+      },
+      {
+        "dynamic": "ff",
+        "text": "Yin Oluwa, Yin Oluwa,"
+      },
+      {
+        "dynamic": null,
+        "text": "E YO niwaju Re,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ka to Baba wa LO l’Oruko Jesu,"
+      },
+      {
+        "dynamic": null,
+        "text": "Je k’ a JO f’ogo fun Onise-’yanu."
+      }
+    ]
+  }
+}

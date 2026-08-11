@@ -1,0 +1,96 @@
+{
+  "id": 923,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE SI ISE IRANSE",
+  "meter": "S.M.",
+  "title": "E ma ko won lati ma kiyesi ohun gbogbo.",
+  "scripture": "Mat. 28:20.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Eyin ’ranse Kristi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbo ohun ipe Re:"
+        },
+        {
+          "dynamic": null,
+          "text": "E tele Ona t’O fi han,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyi t’a pe yin si."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Baba ti eyin nsin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Alagbara ni se;"
+        },
+        {
+          "dynamic": null,
+          "text": "E gbekele ileri Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "E ja bi okunrin."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "LO f’Olugbala han,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati anu nla Re."
+        },
+        {
+          "dynamic": null,
+          "text": "F’awon otosi elese."
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu omo Adam’"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "L’oruko Jesu wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "A ki yin, Ona ‘re!"
+        },
+        {
+          "dynamic": null,
+          "text": "A mbe Eni t’Oran yin lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’O BUSI ISE yin."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

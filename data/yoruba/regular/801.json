@@ -1,0 +1,180 @@
+{
+  "id": 801,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "EBI ATI EKO OMODE",
+  "meter": "C.M.",
+  "title": "To Omode li ona ti yio to.",
+  "scripture": "Owe 22:6",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olorun ogbon at’ore,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tan ’mole oto Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati fona toro han wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati to sise wa"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Lati to wa koja larin"
+        },
+        {
+          "dynamic": null,
+          "text": "Apata l’agbami;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’oko wa le rin laisewu,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’agunle l’alafia."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ore-ofe Re l’o ko wa"
+        },
+        {
+          "dynamic": null,
+          "text": "B’a ti ko elomi,"
+        },
+        {
+          "dynamic": null,
+          "text": "A fe to awon omo wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni gbogbo ona Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ifekufe on ’gberaga,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a pa run ninu won;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a fi ona mimo han won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si Olugbala won."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "K'a ma wo O nigbakugba"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun apere lati"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko won n’iberu on ’reti;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun won l’ero pipe."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "K’a fitara pele ko won"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati ma se ’gboran;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ma fikanra se ohun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti a ba fife se."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Eyi l’a figbagbo bere,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogbon lat’ oke wa!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti y’o feru omo kun won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu ife mimo."
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "K’afa’fewon kuro l’afe;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ama fibi bo won;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a jeki okan odo won"
+        },
+        {
+          "dynamic": null,
+          "text": "Te sodo Olorun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

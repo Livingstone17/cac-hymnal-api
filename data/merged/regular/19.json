@@ -1,0 +1,255 @@
+{
+  "id": 19,
+  "type": "regular",
+  "english": {
+    "id": 19,
+    "language": "english",
+    "type": "regular",
+    "category": "EVENING HYMNS",
+    "meter": null,
+    "title": "Glory to thee, my God, this night",
+    "scripture": "Prov. 6:22",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Glory to thee, my God, this night,"
+          },
+          {
+            "dynamic": null,
+            "text": "For all the blessings of the light;"
+          },
+          {
+            "dynamic": null,
+            "text": "Keep me, O keep me, King of kings,"
+          },
+          {
+            "dynamic": null,
+            "text": "Beneath Thine own almighty wings."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Forgive me, Lord, for thy dear Son,"
+          },
+          {
+            "dynamic": null,
+            "text": "The ill that I this day have done;"
+          },
+          {
+            "dynamic": null,
+            "text": "That with the world, myself, and thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "I, ere I sleep, at peace may be."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Teach me to live that I may dread"
+          },
+          {
+            "dynamic": null,
+            "text": "The grave as little as my bed;"
+          },
+          {
+            "dynamic": null,
+            "text": "Teach me to die, that so I may"
+          },
+          {
+            "dynamic": null,
+            "text": "Triumphing rise at the last day."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O may my soul on thee repose,"
+          },
+          {
+            "dynamic": null,
+            "text": "And may with sweet sleep mine eyelids close;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sleep that may me more vigorous make,"
+          },
+          {
+            "dynamic": null,
+            "text": "To serve my God, when I awake."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "If in the night I sleepless lie,"
+          },
+          {
+            "dynamic": null,
+            "text": "My soul with heav'nly thoughts supply;"
+          },
+          {
+            "dynamic": null,
+            "text": "Let no ill dreams disturb my rest,"
+          },
+          {
+            "dynamic": null,
+            "text": "No powers of darkness me molest."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Praise God, from whom all blessings flow,"
+          },
+          {
+            "dynamic": null,
+            "text": "Truthful lips and meek obedience"
+          },
+          {
+            "dynamic": null,
+            "text": "Show Thy glory in Thine own."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 19,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN ALE",
+    "meter": "L.M",
+    "title": "Nigbati iwo ba sun, yio ma so O.",
+    "scripture": "Owe 6:22",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ogo f’Olorun l’ale yi"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun gbogbo ore Imole,"
+          },
+          {
+            "dynamic": null,
+            "text": "So mi, Oba awon Oba"
+          },
+          {
+            "dynamic": null,
+            "text": "L’abe ojiji iye Re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Oluwa f’ese mi ji mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nitori omo Re, loni"
+          },
+          {
+            "dynamic": null,
+            "text": "K’emi le wa l’alafia,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu iwo ati aye"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Je k’okan mi le sun le O,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’orun didun p’oju mi de,"
+          },
+          {
+            "dynamic": null,
+            "text": "Orun ti y’o m’ara mi le,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nle sin O li owuro"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Bi mo ba dubule laisun,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ero orun kun okan mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma je ki nl’ala bururu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma je k’ipa okun bo mi"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "ff",
+            "text": "Yin Olorun, Ibu ore;"
+          },
+          {
+            "dynamic": null,
+            "text": "E yin, eyin eda aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "E yin, eyin eda Orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yin Baba, Omo on Emi"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": 558,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "7.7.7.7.",
+  "title": "Kiyesii, awon omo ni ini Oluwa: omo inu si li ere re.",
+  "scripture": "OD. 127:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gb’ adura wa Oluwa,"
+        },
+        {
+          "dynamic": "f",
+          "text": "F’ awon omo t’ O fun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pin won ninu ’bukun Re."
+        },
+        {
+          "dynamic": null,
+          "text": "Si fun won l’ayo l’orun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jek’ okan won Sunmo O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigba won wa l’omode"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki won f’ogo Re han,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’akoko ’gba ewe won."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Fi eje Olugbala,"
+        },
+        {
+          "dynamic": null,
+          "text": "We okan won mo toto;"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’a tun gbogbo won bi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won si le je Tire."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Anu yi l’a mbebe fun,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ O si gbo adura wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "IWO l’agb’ okan wa le,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni anu gb’ adura wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

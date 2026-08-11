@@ -1,0 +1,204 @@
+{
+  "id": 37,
+  "type": "various",
+  "english": {
+    "id": 37,
+    "language": "english",
+    "type": "various",
+    "category": "VARIOUS",
+    "meter": null,
+    "title": "I Serve a risen Saviour",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I Serve a risen Saviour, He's in the world today."
+          },
+          {
+            "dynamic": null,
+            "text": "I know that He is living, whatever men may say:"
+          },
+          {
+            "dynamic": null,
+            "text": "I see His hand of mercy, I hear His voice of cheer."
+          },
+          {
+            "dynamic": null,
+            "text": "And just the time i need Him He's Always near."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In all the world around me I see His loving care."
+          },
+          {
+            "dynamic": null,
+            "text": "And though my heart grows weary I never will despair;"
+          },
+          {
+            "dynamic": null,
+            "text": "I know that He is leading, through all the stormy blast,"
+          },
+          {
+            "dynamic": null,
+            "text": "The day of His appearing will come at last"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Rejoice, rejoice, O Christian, lift up your voice and sing."
+          },
+          {
+            "dynamic": null,
+            "text": "Eternal hallelujahs to Jesus Christ the King"
+          },
+          {
+            "dynamic": null,
+            "text": "The hope of all who seek Him, the Help of all who find."
+          },
+          {
+            "dynamic": null,
+            "text": "None other is so loving, so good and kind."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "He lives, He lives, Christ Jesus lives today"
+        },
+        {
+          "dynamic": null,
+          "text": "He walks with me and talks with me along life narrow way."
+        },
+        {
+          "dynamic": null,
+          "text": "He lives, He lives, Salvation to impart!"
+        },
+        {
+          "dynamic": null,
+          "text": "You ask me how I know He lives?"
+        },
+        {
+          "dynamic": null,
+          "text": "He lives within my heart."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 37,
+    "language": "yoruba",
+    "type": "various",
+    "category": "ORIN ÌYÌN",
+    "meter": null,
+    "title": "Mo ńsin Jésù t'ó jíǹde, ọ̀kanna ni lónìí",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mo ńsin Jésù t'ó jíǹde, ọ̀kanna ni lónìí"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo mọ̀ pé Ó mbẹ l'áyè, bí nwọ́n tilẹ̀ nkẹ́gàn"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo rí ọwọ́ àánú Rẹ, mo ngbọ́hùn Rẹ dídùn"
+          },
+          {
+            "dynamic": null,
+            "text": "Nígbà mo fẹ́ 'rànwọ́ Rẹ, Ó mbẹ n'ítòsí."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ní àyíká mi gbogbo mo nrí ìtọ́jú Rẹ"
+          },
+          {
+            "dynamic": null,
+            "text": "Bí arẹ́ tilẹ̀ mú mi èmi kò jẹ́ dáàmú"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo mọ̀ yíó mú mi la gbogbo ìdánwò ja"
+          },
+          {
+            "dynamic": null,
+            "text": "Ọjọ́ ìfarahàn Rẹ y'ó dé láìpẹ́."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Onígbàgbọ́, bú s'ayọ̀, gbé orin 'yìn sókè"
+          },
+          {
+            "dynamic": null,
+            "text": "Kọrin Halélúyà sí Jésù Kristi Ọba"
+          },
+          {
+            "dynamic": null,
+            "text": "Ìrètí àti 'rànwọ́ àwọn tí npọ́gbẹ Rẹ"
+          },
+          {
+            "dynamic": null,
+            "text": "Kò s'onínúure bíi Rẹ l'áyè, l'ọ̀run."
+          },
+          {
+            "dynamic": null,
+            "text": "Àmín."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ó mbẹ l'áyè, Ó mbẹ l'áyè síbẹ̀"
+        },
+        {
+          "dynamic": null,
+          "text": "Ó mbà mí rìn lójojúmọ́ lí ọ̀nà tóró yìí"
+        },
+        {
+          "dynamic": null,
+          "text": "Ó mbẹ l'áyè, láti mú 'gbàlà Wá"
+        },
+        {
+          "dynamic": null,
+          "text": "B'ó bá fẹ́ mọ̀ p'Ó mbẹ l'áyè?"
+        },
+        {
+          "dynamic": null,
+          "text": "Ó ngbé 'nú ọkàn mi."
+        }
+      ]
+    }
+  }
+}

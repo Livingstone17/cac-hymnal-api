@@ -1,0 +1,110 @@
+{
+  "id": 8,
+  "language": "english",
+  "type": "various",
+  "category": "VARIOUS",
+  "meter": null,
+  "title": "Come and let us praise the Lord, Hallelujah",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "He who left heav'n and came into the world."
+        },
+        {
+          "dynamic": null,
+          "text": "And to die for the sins of all the people"
+        },
+        {
+          "dynamic": null,
+          "text": "Sing Hallelujah unto the Holy King"
+        },
+        {
+          "dynamic": null,
+          "text": "He who knows goodness of Jesus should praise Him."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "He who is caring for our us everyday"
+        },
+        {
+          "dynamic": null,
+          "text": "He who is saving us from every danger"
+        },
+        {
+          "dynamic": null,
+          "text": "He that keepeth Israel shall never slumber"
+        },
+        {
+          "dynamic": null,
+          "text": "He who knows goodness of Jesus should praise Him."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "He that provides for our daily needs on earth"
+        },
+        {
+          "dynamic": null,
+          "text": "He that shows goodness unto us everyday"
+        },
+        {
+          "dynamic": null,
+          "text": "His goodness unto us are unnumbered"
+        },
+        {
+          "dynamic": null,
+          "text": "He who knows goodness of Jesus should praise Him."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Come and let us praise the Lord, Hallelujah"
+      },
+      {
+        "dynamic": null,
+        "text": "He who knows goodness of Jesus should praise Him"
+      },
+      {
+        "dynamic": null,
+        "text": "Come and let us praise the Lord, Hallelujah"
+      },
+      {
+        "dynamic": null,
+        "text": "He who knows goodness of Jesus should praise Him"
+      },
+      {
+        "dynamic": null,
+        "text": "He who knows goodness of Jesus should praise Him"
+      },
+      {
+        "dynamic": null,
+        "text": "He who knows goodness of Jesus should praise Him"
+      },
+      {
+        "dynamic": null,
+        "text": "Come and let us praise the Lord, Hallelujah"
+      },
+      {
+        "dynamic": null,
+        "text": "He who knows goodness of Jesus should praise Him"
+      }
+    ]
+  }
+}

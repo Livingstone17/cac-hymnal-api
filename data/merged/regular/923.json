@@ -1,0 +1,196 @@
+{
+  "id": 923,
+  "type": "regular",
+  "english": {
+    "id": 923,
+    "language": "english",
+    "type": "regular",
+    "category": "EVANGELISM & MISSIONS",
+    "meter": "S.M.",
+    "title": "Ye servants of the Lord",
+    "scripture": "Matt. 28:20",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ye servants of the Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear ye the Master’s call;"
+          },
+          {
+            "dynamic": null,
+            "text": "Follow where ever He leads you"
+          },
+          {
+            "dynamic": null,
+            "text": "He calls you to His way."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Father you worship"
+          },
+          {
+            "dynamic": null,
+            "text": "Has the pow'r to bestow;"
+          },
+          {
+            "dynamic": null,
+            "text": "With complete trust in His promise"
+          },
+          {
+            "dynamic": null,
+            "text": "Fight manfully like men."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Go, manifest the Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "Also His great mercy"
+          },
+          {
+            "dynamic": null,
+            "text": "Among the mis’rable sinners"
+          },
+          {
+            "dynamic": null,
+            "text": "Of Adam’s fallen race."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In the name of our Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "We will wish you “God speed”"
+          },
+          {
+            "dynamic": null,
+            "text": "We pray Him who has sent you out"
+          },
+          {
+            "dynamic": null,
+            "text": "To prosper all your work."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 923,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE SI ISE IRANSE",
+    "meter": "S.M.",
+    "title": "E ma ko won lati ma kiyesi ohun gbogbo.",
+    "scripture": "Mat. 28:20.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Eyin ’ranse Kristi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbo ohun ipe Re:"
+          },
+          {
+            "dynamic": null,
+            "text": "E tele Ona t’O fi han,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyi t’a pe yin si."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Baba ti eyin nsin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Alagbara ni se;"
+          },
+          {
+            "dynamic": null,
+            "text": "E gbekele ileri Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "E ja bi okunrin."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "LO f’Olugbala han,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati anu nla Re."
+          },
+          {
+            "dynamic": null,
+            "text": "F’awon otosi elese."
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu omo Adam’"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "L’oruko Jesu wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "A ki yin, Ona ‘re!"
+          },
+          {
+            "dynamic": null,
+            "text": "A mbe Eni t’Oran yin lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’O BUSI ISE yin."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

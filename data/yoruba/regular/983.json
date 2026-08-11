@@ -1,0 +1,117 @@
+{
+  "id": 983,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ANGELI",
+  "meter": "C.M",
+  "title": "Mo si gbo ohun awon angeli pupo yi ite na ka.",
+  "scripture": "Ifi. 5:11",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ewa, k’a da orin wa po"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo t’awon angeli;"
+        },
+        {
+          "dynamic": null,
+          "text": "Egbegberun ni ohun won"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan ni ayo won."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Won nkorin, pe, Ola nla ye"
+        },
+        {
+          "dynamic": null,
+          "text": "Od’agutan t’a pa;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a gberin pe, Ola nla ye”"
+        },
+        {
+          "dynamic": "p",
+          "text": "N’tori O ku fun wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu li o ye lati gba"
+        },
+        {
+          "dynamic": null,
+          "text": "Ola at’agbara;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "K’iyin t’enu wa ko le gba"
+        },
+        {
+          "dynamic": null,
+          "text": "Je Tire, Oluwa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "K’awon t’o wal’oke orun"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ile at’okun"
+        },
+        {
+          "dynamic": null,
+          "text": "Dapo lati gb’ogo Re ga,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jumo yin Ola Re."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Ki gbogbo eda d’ohun po,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati yin oruko"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’O joko l’or’ite,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won si wole fun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

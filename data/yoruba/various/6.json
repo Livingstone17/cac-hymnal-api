@@ -1,0 +1,140 @@
+{
+  "id": 6,
+  "language": "yoruba",
+  "type": "various",
+  "category": "ORIN ÌYÌN",
+  "meter": null,
+  "title": "Ìwọ tó lè wá la ó máa sìn títí",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ìwọ tó lè wá la ó máa sìn títí"
+        },
+        {
+          "dynamic": null,
+          "text": "Olúwa Oloore wá;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ìwọ tó ńṣọ́ wá n'nú ìdánwò ayé,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mímọ́, l'ógo Ọlá Rẹ,"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ìwọ tó ńsúre s'ohun t'a gbìn s'áyé"
+        },
+        {
+          "dynamic": null,
+          "text": "T'ayé fi ńrohun jẹ o;"
+        },
+        {
+          "dynamic": null,
+          "text": "Àwọn tó múra láti máa ṣ'òótọ́,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wọ́n tún nyọ̀ n'nú iṣẹ́ Rẹ."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ìwọ tó nf'àgàn l'ọ́mọ tó ńpè ránṣẹ́"
+        },
+        {
+          "dynamic": null,
+          "text": "Nínú ọlá Rẹ tó ga;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ẹni t'ó ti ṣ'aláìléso sì dúpẹ́"
+        },
+        {
+          "dynamic": null,
+          "text": "Fún 'ṣẹ́ ògo ọlá Rẹ."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ẹni t'ebi ńpa lè rí ayọ̀ nínú"
+        },
+        {
+          "dynamic": null,
+          "text": "Agbára ńlá Rẹ tó ga,"
+        },
+        {
+          "dynamic": null,
+          "text": "Àwọn tó ti nwójú Rẹ fún àánú"
+        },
+        {
+          "dynamic": null,
+          "text": "Wọ́n tún nyọ̀ n'nú iṣẹ́ Rẹ."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "F'àlàáfíà Rẹ fún ìjọ Rẹ l'áyé"
+        },
+        {
+          "dynamic": null,
+          "text": "K'oore-ọ̀fẹ́ Rẹ máa ga."
+        },
+        {
+          "dynamic": null,
+          "text": "K'àwọn ẹni Tìrẹ kó máa yọ̀ títí"
+        },
+        {
+          "dynamic": null,
+          "text": "Nínú ògo iṣẹ́ Rẹ."
+        },
+        {
+          "dynamic": null,
+          "text": "Àmín."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Baba, Ìwọ l'a ó máa sìn,"
+      },
+      {
+        "dynamic": null,
+        "text": "Baba, Ìwọ l'a ó máa bọ̀,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ìwọ tó fẹ́ wa l'a ó máa sìn títí,"
+      },
+      {
+        "dynamic": null,
+        "text": "Mímọ́ l'ógo Ọlá Rẹ."
+      }
+    ]
+  }
+}

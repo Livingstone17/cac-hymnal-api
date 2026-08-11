@@ -1,0 +1,115 @@
+{
+  "id": 502,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ONJE ALE OLUWA",
+  "meter": "11.9.11.9. & Ref.",
+  "title": "O fi eje Re we wa nu kuro ninu ese wa gbogbo.",
+  "scripture": "Ifi. 1:5",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O ti to Jesu lo fun ’wenumo bi?"
+        },
+        {
+          "dynamic": null,
+          "text": "A we O n’n’ eje Od’agutan?"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo ha gbekele ore-ofe Re?"
+        },
+        {
+          "dynamic": null,
+          "text": "A we O n’n’eje Od’agutan?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O mba Olugbala rin l’ojojumo"
+        },
+        {
+          "dynamic": null,
+          "text": "A we'o n’n’eje Od’agutan?"
+        },
+        {
+          "dynamic": null,
+          "text": "O ha gbekele Eni t’a kan mo ’gi?"
+        },
+        {
+          "dynamic": null,
+          "text": "A we o n’n’eje Od’agutan?"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Aso re ha mo lati pade Jesu?"
+        },
+        {
+          "dynamic": null,
+          "text": "A fo mo n’n’ eje Od’agutan"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan re ha mura fun ’le didan ni?"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a we o n’n’eje Od’agutan?"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Bo ewu eri-ese si apakan,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a we o n’n’eje Od’agutan?"
+        },
+        {
+          "dynamic": null,
+          "text": "Isun kan san fun gbogbo okan aimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jo lo we n’n’eje Od’agutan."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "A we O n’nu eje"
+      },
+      {
+        "dynamic": null,
+        "text": "Ninu eje ti nwe okan mo?"
+      },
+      {
+        "dynamic": null,
+        "text": "Aso re ha funfun, o si mo laulau?"
+      },
+      {
+        "dynamic": null,
+        "text": "A we o n’n’eje Od’agutan?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": 707,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "C.M.",
+  "title": "Oluwa ni Oluso-agutan mi, emi ki yio se alaini.",
+  "scripture": "OD. 23: 1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jesu l’Oluso-aguntan mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi ki o salaini;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nib’ odo at’oko tutu"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o nfowo Re to mi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "O mu k’okan mi tun soji,"
+        },
+        {
+          "dynamic": null,
+          "text": "O nto isise mi:"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ipa ona ododo,"
+        },
+        {
+          "dynamic": null,
+          "text": "N’tori oruko Re"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Bi mo nrin nin’ojiji’ku"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Emi ki o beru;"
+        },
+        {
+          "dynamic": null,
+          "text": "WO mbe pelu mi, opa Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o ma tu mi n’ inu."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "IWO te tabili fun mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Loj’ awon ota mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "IWO d’ororo sori mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ago mi kun, o nse"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ire at’ anu Re nto mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni gbogbo aye mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o si fi ile Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Se’bugbe mi laelae."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

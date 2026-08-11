@@ -1,0 +1,138 @@
+{
+  "id": 168,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IBI ATI ISE JESU",
+  "meter": "7.7.7.7.",
+  "title": "Ogo ni fun Olorun loke Orun.",
+  "scripture": "Lk. 2:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "’Gba Jehofa da aye,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "’Gbat’ o Soro t’o.si se"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon Angeli nkorin"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Aleluya gb’orun kan."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Orin ’yin l’a ko l’oro"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbat’ a bi Olugbala;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Orin’yin ni asi ko"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbat’ o digbekun lo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "’Gbat’ aye y’o koja lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iyin o gb’ojo na kan;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ a o d’aye titun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Orin iyin l’a o ko."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Awa o ha dake bi"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi joba na o de?"
+        },
+        {
+          "dynamic": null,
+          "text": "Beko! Ijo o ma ko"
+        },
+        {
+          "dynamic": null,
+          "text": "Orin mimo at’iyin."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Eniyan mimo l’aye,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Nf’ ayo korin iyin na;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa ’gbagbo ni WON nko,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi won o ti ko l’oke."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Nigba emi o ba pin"
+        },
+        {
+          "dynamic": null,
+          "text": "Orin ni o segun ’ku;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ayo ailopin"
+        },
+        {
+          "dynamic": null,
+          "text": "Won o ma korin titi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

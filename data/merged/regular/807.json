@@ -1,0 +1,250 @@
+{
+  "id": 807,
+  "type": "regular",
+  "english": {
+    "id": 807,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": "7.6.7.6.D.",
+    "title": "I always go to Jesus",
+    "scripture": "Matt 11:29",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I always go to Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "When troubled or distressed,"
+          },
+          {
+            "dynamic": null,
+            "text": "I always find a refuge,"
+          },
+          {
+            "dynamic": null,
+            "text": "Upon His loving breast,"
+          },
+          {
+            "dynamic": null,
+            "text": "I tell Him all my trials,"
+          },
+          {
+            "dynamic": null,
+            "text": "I tell Him all my grief,"
+          },
+          {
+            "dynamic": null,
+            "text": "And while my lips are speaking,"
+          },
+          {
+            "dynamic": null,
+            "text": "He gives my heart relief."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When full of dread forebodings,"
+          },
+          {
+            "dynamic": null,
+            "text": "And flowing o’er my tears"
+          },
+          {
+            "dynamic": null,
+            "text": "He calms away my sorrow,"
+          },
+          {
+            "dynamic": null,
+            "text": "And hushes all my fears,"
+          },
+          {
+            "dynamic": null,
+            "text": "He comprehends my weakness,"
+          },
+          {
+            "dynamic": null,
+            "text": "The peril I am in,"
+          },
+          {
+            "dynamic": null,
+            "text": "And He supplies the armour,"
+          },
+          {
+            "dynamic": null,
+            "text": "I need to conquer sin."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I always go to Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "No matter when or where"
+          },
+          {
+            "dynamic": null,
+            "text": "I seek His gracious presence,"
+          },
+          {
+            "dynamic": null,
+            "text": "I’m sure to find Him there"
+          },
+          {
+            "dynamic": null,
+            "text": "In times of joy or sorrow"
+          },
+          {
+            "dynamic": null,
+            "text": "What’er my need may be,"
+          },
+          {
+            "dynamic": null,
+            "text": "I always go to Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "And Jesus comes to me."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 807,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "7.6.7.6.D.",
+    "title": "E gba ajaga mi si orun nyin: Ki e si ma ko eko lodo mi; enyin yo si ri isimi fun okan nyin.",
+    "scripture": "Mat. 11:29",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "’Gbati ’danwo yi mi ka,"
+          },
+          {
+            "dynamic": null,
+            "text": "Odo Krist’ ni mo nlo;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Ni okan aya Re ni"
+          },
+          {
+            "dynamic": null,
+            "text": "Ibi isadi mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo s’okan mi paya fun,"
+          },
+          {
+            "dynamic": null,
+            "text": "O mo gbogb’ edun mi;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Bi mo ti nso wonyi,"
+          },
+          {
+            "dynamic": null,
+            "text": "O m’edun mi kuro."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "’Gbati mo kun fun eru"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti mo nsunkun pere,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "O tan ibanuje mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "O le eru mi lo;"
+          },
+          {
+            "dynamic": null,
+            "text": "O r’ewu t’o yi mi ka,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati ailera mi;"
+          },
+          {
+            "dynamic": "f",
+            "text": "O fun mi l’ohun ija"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati segun ese."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "L’odo Kristi ni uno lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibit’o wu ko je;"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o sa ma wo oju Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "O daju pe un o ri"
+          },
+          {
+            "dynamic": "mp",
+            "text": "’Gb’ayo tabi ’banuje"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Ohun to wu ko je;"
+          },
+          {
+            "dynamic": null,
+            "text": "Odo Re sa ni uno lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oun y’o si to mi wa."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

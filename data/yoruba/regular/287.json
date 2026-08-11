@@ -1,0 +1,121 @@
+{
+  "id": 287,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "OSE MIMO",
+  "meter": "L.M.",
+  "title": "Ati ninu olanla Re ma gesin lo .",
+  "scripture": "OD. 45:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "M ag’esin lo l’olanla Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbo! gbogb’ aye nke,"
+        },
+        {
+          "dynamic": null,
+          "text": "“Hosana”"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Olugbala, Ma lo pele"
+        },
+        {
+          "dynamic": null,
+          "text": "Lori im’ope at’aso."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Mag’esin lo l’olanla Re,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ma f irele g’esin lo ku;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Kristi, ’segun Re bere na"
+        },
+        {
+          "dynamic": "f",
+          "text": "Lori ese ati iku."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Mag’esin lo l’olanla Re,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Ogun angeli lat’ orun"
+        },
+        {
+          "dynamic": "p",
+          "text": "Nfiyanu pelu ikanu"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo ebo to sun mole yi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ma g’esin lo l’olanla Re,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ija ikehin na de tan,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Baba lor’ite Re lorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Nreti ayanfe Omo Re."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Mag’esin LO l’olanla Re,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ma firele g’esin lo ku,"
+        },
+        {
+          "dynamic": "pp",
+          "text": "F’ara da irora feda,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Leyin na nde, k’O ma joba."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

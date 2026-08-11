@@ -1,0 +1,94 @@
+{
+  "id": 598,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "8.6.8.6 & Ref.",
+  "title": "Fa mi, awa o sare to O.",
+  "scripture": "O. Sol. 1:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu ’Wo ni t’emi laelae"
+        },
+        {
+          "dynamic": null,
+          "text": "Oju gbogbo Ore lo;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ni gbogbo irin-ajo mi"
+        },
+        {
+          "dynamic": null,
+          "text": "A! mba le fara mo O."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "K’ise fun oro aye yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni mo se ngbadura yi;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Tayo tayo ni un o jiya"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi mba sa le sunmo O."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Gbat’ ajo mi ba si dopin"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu mi gunle sodo Re."
+        },
+        {
+          "dynamic": "cr",
+          "text": "Si ilekun ayeraye"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nsunmo O titi lae."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mp",
+        "text": "Sunmo O, sunmo O,"
+      },
+      {
+        "dynamic": null,
+        "text": "Sunmo O. sunmo O,"
+      },
+      {
+        "dynamic": "cr",
+        "text": "Ni gbogbo irin-ajo mi"
+      },
+      {
+        "dynamic": null,
+        "text": "A! mba le faramo O."
+      }
+    ]
+  }
+}

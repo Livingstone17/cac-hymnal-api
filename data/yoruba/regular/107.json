@@ -1,0 +1,99 @@
+{
+  "id": 107,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "8.7.8.7.4.7.",
+  "title": "Nje fun Oba ayeraye, aidibaje, airi, Olprun kansoso, ni ola ati ogo Wa fun lae ati laelae.",
+  "scripture": "I Tim. 1:17.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ogo fun Olorun Baba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo f’Olorun Qmo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo fun Olorun Emi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jehofa, Metalokan;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ogo, Ogo."
+        },
+        {
+          "dynamic": null,
+          "text": "B’ayeraye ti nkoja."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ogo fun Eni t’o fe wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o we abawon wa nu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo fun Eni t’o ra wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o mu wa ba On j’Oba;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Ogo, Ogo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun Od’agutan t’a pa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "“Ogo,’bukun, iyin laelae!"
+        },
+        {
+          "dynamic": null,
+          "text": "L’awon ogun orun nko;"
+        },
+        {
+          "dynamic": null,
+          "text": "“Qla, oro, ipa, ’joba!”"
+        },
+        {
+          "dynamic": null,
+          "text": "L’awon eda fi nyin I,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Ogo, ogo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun Oba awon oba."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

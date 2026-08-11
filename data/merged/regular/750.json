@@ -1,0 +1,362 @@
+{
+  "id": 750,
+  "type": "regular",
+  "english": {
+    "id": 750,
+    "language": "english",
+    "type": "regular",
+    "category": "CONSECRATION AND VICTORY",
+    "meter": "6.5.6.5.D. & Ref.",
+    "title": "Jesus, let Thy splendour",
+    "scripture": "Isa. 6:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, let Thy splendour"
+          },
+          {
+            "dynamic": null,
+            "text": "Like a mantle fall"
+          },
+          {
+            "dynamic": null,
+            "text": "On this waiting spirit"
+          },
+          {
+            "dynamic": null,
+            "text": "Whilst I yield Thee all"
+          },
+          {
+            "dynamic": null,
+            "text": "Clothe me with Thy beauty"
+          },
+          {
+            "dynamic": null,
+            "text": "Bathe me in Thy will"
+          },
+          {
+            "dynamic": "mf",
+            "text": "And with life triumphant"
+          },
+          {
+            "dynamic": null,
+            "text": "All my nature fill"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Give to me a vision"
+          },
+          {
+            "dynamic": null,
+            "text": "Reaching to the throne"
+          },
+          {
+            "dynamic": null,
+            "text": "Let me see earth’s problems"
+          },
+          {
+            "dynamic": null,
+            "text": "In that light alone"
+          },
+          {
+            "dynamic": null,
+            "text": "Tis Thy Word assures me"
+          },
+          {
+            "dynamic": null,
+            "text": "All shall work for good"
+          },
+          {
+            "dynamic": null,
+            "text": "Things that long have baffled"
+          },
+          {
+            "dynamic": null,
+            "text": "Soon be understood."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Blessed cross of Jesus"
+          },
+          {
+            "dynamic": null,
+            "text": "I Thy pow’r would prove"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Neath Thy shadow loving"
+          },
+          {
+            "dynamic": null,
+            "text": "Naught this soul shall move"
+          },
+          {
+            "dynamic": null,
+            "text": "Sanctify me wholly"
+          },
+          {
+            "dynamic": null,
+            "text": "Purge from every stain"
+          },
+          {
+            "dynamic": null,
+            "text": "All that makes for bondage"
+          },
+          {
+            "dynamic": null,
+            "text": "Let it now be slain."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fir’d with holy passion"
+          },
+          {
+            "dynamic": null,
+            "text": "Mov'd by urge divine"
+          },
+          {
+            "dynamic": null,
+            "text": "What shall henceforth hinder"
+          },
+          {
+            "dynamic": null,
+            "text": "Vict’ry being mine?"
+          },
+          {
+            "dynamic": null,
+            "text": "Men may raise their war-cry"
+          },
+          {
+            "dynamic": null,
+            "text": "Lift their standards high"
+          },
+          {
+            "dynamic": null,
+            "text": "But before love's challenge"
+          },
+          {
+            "dynamic": null,
+            "text": "Each vain thought shall fly"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Fellowship with Jesus"
+        },
+        {
+          "dynamic": null,
+          "text": "This is victory"
+        },
+        {
+          "dynamic": null,
+          "text": "They who own His Lordship"
+        },
+        {
+          "dynamic": null,
+          "text": "Know true liberty."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 750,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "6.5.6.5.D. & Ref.",
+    "title": "Nigbana li emi wipe, Emi niyi: ran mi.",
+    "scripture": "Isa. 6:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Gbe ewa Re wo mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi mo ti njosin,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Mo jewo ara mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun O Oluwa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi ewu ogo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Se oso fun mi;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Ki nle di asegun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni gbogb’ aye mi,"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Fun mi ni iran na"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti o ngoke lo"
+          },
+          {
+            "dynamic": null,
+            "text": "Si ibi ite Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nye s’aniyan,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Ohun gbogbo y’o si"
+          },
+          {
+            "dynamic": null,
+            "text": "Sise fun ire;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogb’ ohun t’o diju"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o ye mi gbangba."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Nibi agbelebu"
+          },
+          {
+            "dynamic": null,
+            "text": "Jo, fa mi mora,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nmo agbara Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ese mi mule,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa, we mi mo laulau,"
+          },
+          {
+            "dynamic": null,
+            "text": "M’abawon kuro;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ese nso mi d’eru,"
+          },
+          {
+            "dynamic": null,
+            "text": "So mi d’omnira."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Fun mi l’okan mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "At’inu funfun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nsa le ma segun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni gbogb’aye mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ogun tile gbona"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ija na si le,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Pelu Re, Asegun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Isegun daju."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Emi pelu Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Idapo didun;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Okan ti Jesu njoba"
+        },
+        {
+          "dynamic": null,
+          "text": "L’od’ omnira."
+        }
+      ]
+    }
+  }
+}

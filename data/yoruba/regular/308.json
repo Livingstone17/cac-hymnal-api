@@ -1,0 +1,96 @@
+{
+  "id": 308,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IJIYA ATI AGBELEBU KRISTI",
+  "meter": "C.M.",
+  "title": "Wo Odo-agutan Olorun. .",
+  "scripture": "Jn. 1:36",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "W o Od’agutan ti o ru"
+        },
+        {
+          "dynamic": null,
+          "text": "Eru re lor’ igi;"
+        },
+        {
+          "dynamic": null,
+          "text": "O kulati da igbekun,"
+        },
+        {
+          "dynamic": "p",
+          "text": "O t’eje Re fun o"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "W’Olugbala tit’ iran na"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o fi fa okan re;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Fi omije rin ese Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma kuro lodo Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Wo, tit’ ife Re yio fi"
+        },
+        {
+          "dynamic": null,
+          "text": "Joba lor’okan re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tit’ agbara Re y’o fi han"
+        },
+        {
+          "dynamic": null,
+          "text": "Lor’ ara on emi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wo O bo ti nsare ije"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore re titi lae;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Y’o pari ise t’O bere,"
+        },
+        {
+          "dynamic": null,
+          "text": "Or’ofe y’o j’ogo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

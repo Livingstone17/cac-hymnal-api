@@ -1,0 +1,324 @@
+{
+  "id": 655,
+  "type": "regular",
+  "english": {
+    "id": 655,
+    "language": "english",
+    "type": "regular",
+    "category": "HARVEST & THANKSGIVING",
+    "meter": "7.7.7.7.D.",
+    "title": "Come, ye thankful people, come",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, ye thankful people, come,"
+          },
+          {
+            "dynamic": null,
+            "text": "Raise the song of harvest home;"
+          },
+          {
+            "dynamic": null,
+            "text": "All is safely gathered in,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ere the winter storms begin."
+          },
+          {
+            "dynamic": null,
+            "text": "God our Maker doth provide"
+          },
+          {
+            "dynamic": null,
+            "text": "For our wants to be supplied;"
+          },
+          {
+            "dynamic": null,
+            "text": "Come to God’s own temple, come,"
+          },
+          {
+            "dynamic": null,
+            "text": "Raise the song of harvest home."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All the world is God’s own field,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fruit unto His praise to yield;"
+          },
+          {
+            "dynamic": null,
+            "text": "Wheat and tares together sown,"
+          },
+          {
+            "dynamic": null,
+            "text": "Unto joy or sorrow grown."
+          },
+          {
+            "dynamic": null,
+            "text": "First the blade and then the ear,"
+          },
+          {
+            "dynamic": null,
+            "text": "Then the full corn shall appear;"
+          },
+          {
+            "dynamic": null,
+            "text": "Grant, O harvest Lord, that we"
+          },
+          {
+            "dynamic": null,
+            "text": "Wholesome grain and pure may be."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "For the Lord our God shall come,"
+          },
+          {
+            "dynamic": null,
+            "text": "And shall take His harvest home;"
+          },
+          {
+            "dynamic": null,
+            "text": "From His field shall in that day"
+          },
+          {
+            "dynamic": null,
+            "text": "All offenses purge away,"
+          },
+          {
+            "dynamic": null,
+            "text": "Giving angels charge at last"
+          },
+          {
+            "dynamic": null,
+            "text": "In the fire the tares to cast;"
+          },
+          {
+            "dynamic": null,
+            "text": "But the fruitful ears to store"
+          },
+          {
+            "dynamic": null,
+            "text": "in His garner evermore."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Then, thou church triumphant, come,"
+          },
+          {
+            "dynamic": null,
+            "text": "Raise the song of harvest home:"
+          },
+          {
+            "dynamic": null,
+            "text": "All are safely gathered in,"
+          },
+          {
+            "dynamic": null,
+            "text": "Free from sorrow, free from sin;"
+          },
+          {
+            "dynamic": null,
+            "text": "There, forever purified,"
+          },
+          {
+            "dynamic": null,
+            "text": "In God’s garner to abide;"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, ten thousand angels, come,"
+          },
+          {
+            "dynamic": null,
+            "text": "Raise the glorious harvest home!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 655,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IKORE ATI IDUPE",
+    "meter": "7.7.7.7.D.",
+    "title": "Eniti nji ekun rin lo, ti o si gbe Irugbin lowo, loto yio fi ayo pada wa, yio si ru iti re.",
+    "scripture": "OD. 126:6",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Wa, eyin Olope wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbe orin ikore ga,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ire gbogbo ti wole"
+          },
+          {
+            "dynamic": null,
+            "text": "K’otutu oye to de;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Olorun Eleda wa,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "L’o ti pese f’aini wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa k’arele Olorun"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbe orin ikore ga."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oko Olorun l’a je"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati s’eso iyin Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Alikama at'epo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ndagba f’aro tab’ayo"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ehu su, ipetele"
+          },
+          {
+            "dynamic": null,
+            "text": "Siri oka si kehin;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Oluwa ’kore mu wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Je eso rere fun O."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "N'tori Olorun wa mbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o si kore Re sile;"
+          },
+          {
+            "dynamic": null,
+            "text": "On o gbon gbogbo panti"
+          },
+          {
+            "dynamic": null,
+            "text": "Kuro l’oko Re njona;"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o f ase f’awon angel’"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati gba epo s’ina;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati ko Alikama"
+          },
+          {
+            "dynamic": null,
+            "text": "Si aba Re titi lae."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Beni, ma wa, Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "Si ikore, ikeyin"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko awon eeyan Re jo"
+          },
+          {
+            "dynamic": null,
+            "text": "Kuro l’ese at’aro;"
+          },
+          {
+            "dynamic": null,
+            "text": "So won di mimo laelae"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki won le maa ba O gbe"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa t’Iwo t’angeli Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbe orin ikore ga."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "id": 450,
+  "type": "regular",
+  "english": {
+    "id": 450,
+    "language": "english",
+    "type": "regular",
+    "category": "THE WORD OF GOD",
+    "meter": null,
+    "title": "Master, speak! Thy servant heareth",
+    "scripture": "1 Sam 3:9",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Master, speak! Thy servant heareth,"
+          },
+          {
+            "dynamic": null,
+            "text": "Waiting for Thy gracious word,"
+          },
+          {
+            "dynamic": null,
+            "text": "Longing for Thy voice that cheereth;"
+          },
+          {
+            "dynamic": null,
+            "text": "Master! let it now be heard."
+          },
+          {
+            "dynamic": null,
+            "text": "I am listening, Lord, for Thee:"
+          },
+          {
+            "dynamic": null,
+            "text": "What hast Thou to say to me?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Speak to me by name, O Master,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let me know it is to me;"
+          },
+          {
+            "dynamic": null,
+            "text": "Speak, that I may follow faster,"
+          },
+          {
+            "dynamic": null,
+            "text": "With a step more firm and free,"
+          },
+          {
+            "dynamic": null,
+            "text": "Where the Shepherd leads the flock,"
+          },
+          {
+            "dynamic": null,
+            "text": "In the shadow of the rock."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Master, speak! Though least and lowest,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let me not unheard depart;"
+          },
+          {
+            "dynamic": null,
+            "text": "Master, speak! For O, Thou knowest"
+          },
+          {
+            "dynamic": null,
+            "text": "All the yearning of my heart,"
+          },
+          {
+            "dynamic": null,
+            "text": "Knowest all its truest need:"
+          },
+          {
+            "dynamic": null,
+            "text": "Speak! and make me blest indeed."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Master, speak! and make me ready,"
+          },
+          {
+            "dynamic": null,
+            "text": "When Thy voice is truly heard,"
+          },
+          {
+            "dynamic": null,
+            "text": "With obedience glad and steady"
+          },
+          {
+            "dynamic": null,
+            "text": "Still to follow every word."
+          },
+          {
+            "dynamic": null,
+            "text": "I am listening, Lord, for Thee:"
+          },
+          {
+            "dynamic": null,
+            "text": "Master, speak! O, speak to me!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 450,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "8.7.8.7.7.7.",
+    "title": "Ma wi Oluwa, nitori iranse Re ngbo.",
+    "scripture": "I Sam. 3:9",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ma wi, ’tori ’ranse Re gbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo duro de oro Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo fe gb’ohun iwosan Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Je k’emi gbo, Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Kristi, mo t’eti sile"
+          },
+          {
+            "dynamic": null,
+            "text": "S’ohun t’O fe wi fun mi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ma wi, pe mi, Oluwa mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ki nle mo ohun Re:"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma wi, ki nyara te le O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Kin sun mo O girigiri"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibit’O nto agbo Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Labe ibi itura."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ma wi, yala l’ohun jeje"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma je k’emi lo laigbo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma wi, Oluwa, Iwo mo"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo ero okan mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "IWO m’ohun ti mo fe"
+          },
+          {
+            "dynamic": null,
+            "text": "So mi di eni ’bukun."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ma wi, je ki emi mura"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi mo ba ti gb’ohun Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu ’gboran ati ayo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni ki nfi tel’oro Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Kristi, mo teti sile"
+          },
+          {
+            "dynamic": null,
+            "text": "Mawi, Oluwa mawi"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

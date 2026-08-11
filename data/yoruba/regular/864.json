@@ -1,0 +1,95 @@
+{
+  "id": 864,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AYO IGBALA ATI ISEGUn",
+  "meter": "11.11.7.7.11.4.",
+  "title": "Oluwa Olorun wa Olodumare njoba.",
+  "scripture": "Ifi. 19:6",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Iwo okan t’eru npa, “Jesu njoba”;"
+        },
+        {
+          "dynamic": null,
+          "text": "Woke, n’omije re nu, “Jesu njoba”;"
+        },
+        {
+          "dynamic": null,
+          "text": "B’ogun ota tile po,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won ki yio le bori;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbekele Jesu ki y’o ko o sile,"
+        },
+        {
+          "dynamic": "f",
+          "text": "“Jesu njoba”."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "K’okiki otito na, “Jesu njoba”;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyin mimo, gberin na, “Jesu njoba” Sion, ji! ojumo mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo bo ti la lohun ni;"
+        },
+        {
+          "dynamic": null,
+          "text": "Goro l’oluso nke pe: “Jesu njoba”;"
+        },
+        {
+          "dynamic": null,
+          "text": "“Jesu njoba”"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ji, Ijo Kristi l’aye, “Jesu njoba”;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbe ’hamora gboya wo, “Jesu njoba"
+        },
+        {
+          "dynamic": null,
+          "text": "Laipe on y’osokale"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati gba o ni Tire;"
+        },
+        {
+          "dynamic": null,
+          "text": "A o si gbe ese mi, “Jesu njoba’"
+        },
+        {
+          "dynamic": null,
+          "text": "“Jesu njoba’."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

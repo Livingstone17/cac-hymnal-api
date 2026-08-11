@@ -1,0 +1,96 @@
+{
+  "id": 664,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AYO NINU OLUWA",
+  "meter": "11.8.11.8.",
+  "title": "Emi mi si yo si Olorun Olugbala mi.",
+  "scripture": "Lk. 1:47",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Iwo niwaju eni t’okan mi nyo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mo npe nigba iponju,"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Tunu mi l’osan at’ orin mi l’oru"
+        },
+        {
+          "dynamic": null,
+          "text": "’Reti mi at’ igbala mi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Nibo l’o nko awon agutan Re lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati f'onje ife bo won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ese ti Un o fi sokun li ainidi"
+        },
+        {
+          "dynamic": null,
+          "text": "Tabi nikan rin l’aginju?"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "O siju wo, opo angeli si yo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pupo si duro d’oro Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "O soro, ayeraye si gb’ohun Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "E korin iyin s'Oluwa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olugbala emi y’o je Ipe Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi mo adun ohun Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Pa mi mo ’tori Iwo ni gbogbo mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o ma yo ninu Re titi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

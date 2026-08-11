@@ -1,0 +1,75 @@
+{
+  "id": 797,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "C.M.",
+  "title": "Gbo adura mi, Oluwa.",
+  "scripture": "OD. 102:7",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Baba alanu t’o fe wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo gb’okan mi si O;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ipa Re t’o po l’o gba wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa nkorin si O."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Tire papa l’awa fe se,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gb’okan wa fun ebo;"
+        },
+        {
+          "dynamic": null,
+          "text": "O da wa, osi tun wa bi,"
+        },
+        {
+          "dynamic": null,
+          "text": "A fara wa fun O."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Emi Mimo, wa sodo mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fife Oluwa han;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun mi k’emi k’o le ma rin,"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ife Oluwa mi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

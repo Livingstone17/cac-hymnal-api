@@ -1,0 +1,117 @@
+{
+  "id": 38,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ALE",
+  "meter": "C.M",
+  "title": "E wa, e je ki a korin si Oluwa.",
+  "scripture": "OD95:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "E wa k’a korin s’Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olukuluku wa;"
+        },
+        {
+          "dynamic": "F",
+          "text": "Ki a ho iho ayo si"
+        },
+        {
+          "dynamic": null,
+          "text": "Apata ‘gbala wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "e je k’a wa siwaju Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu ‘yin at’ope;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka ko orin pel’ore ofe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka si yo ayo nla."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Olorun yi tobi l’Oba"
+        },
+        {
+          "dynamic": null,
+          "text": "J’awon orisa lo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo’aye wa nikawo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "At’awon oke nla"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Tire li awon okun nla,"
+        },
+        {
+          "dynamic": null,
+          "text": "On ni O si da won;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati ‘yangbe ile pelu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Owo Re lo si da."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "E wa, e je ki a wole"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki a teriba fun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki a si kunle niwaju"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa Eleda."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

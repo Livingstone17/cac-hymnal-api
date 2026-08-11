@@ -1,0 +1,94 @@
+{
+  "id": 854,
+  "language": "english",
+  "type": "regular",
+  "category": "FAITH AND GUIDANCE",
+  "meter": null,
+  "title": "Amid the trials that I met",
+  "scripture": "1 Pet 5:7",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Amid the trials that I met"
+        },
+        {
+          "dynamic": null,
+          "text": "Amid the thorns that pierce my feet"
+        },
+        {
+          "dynamic": null,
+          "text": "One thought remains supremely sweet"
+        },
+        {
+          "dynamic": null,
+          "text": "Thou thinkest Lord of me."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "The cares of life com thronging fast"
+        },
+        {
+          "dynamic": null,
+          "text": "Upon my soul their shadows cast"
+        },
+        {
+          "dynamic": null,
+          "text": "Their gloom reminds my heart at last"
+        },
+        {
+          "dynamic": null,
+          "text": "Thou thinkest Lord of me."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Let shadows come let shadows go"
+        },
+        {
+          "dynamic": null,
+          "text": "Let life be bright or dark with woe"
+        },
+        {
+          "dynamic": null,
+          "text": "I am content for this I know"
+        },
+        {
+          "dynamic": null,
+          "text": "Thou thinkest Lord of me."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Thou thinkest Lord of me"
+      },
+      {
+        "dynamic": null,
+        "text": "Thou thinkest Lord of me"
+      },
+      {
+        "dynamic": null,
+        "text": "What need I fear when thou art near"
+      },
+      {
+        "dynamic": null,
+        "text": "And thinkest Lord of me?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "id": 981,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IDAPO AWON ENIA OLORUN",
+  "meter": "7.7.7.D.",
+  "title": "E wo iru ife ti Baba fi fe wa, ti a fi npe wa ni omo Olorun.",
+  "scripture": "I Jn. 3:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Alabukun n’nu Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni awon om’Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti a fi eje Re ra"
+        },
+        {
+          "dynamic": "p",
+          "text": "Lat’inu iku s’iye;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ope, a ka wa mo won,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’aye yi, ati l’orun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "K’a to d’aye ni Baba"
+        },
+        {
+          "dynamic": null,
+          "text": "Fe won ninu Omo Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa ’gbagbo n’nu Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni won gba edidi yi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Awon ti a da l’are"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa ore ofe Re."
+        },
+        {
+          "dynamic": null,
+          "text": "A we gbogbo ese won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won o bo l’ojo ’dajo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Won ns’eso ore-ofe"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ise ododo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Irira l’ese si won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Or’Olorun ngbe ’nu won."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Nipa ej’Odagutan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won mba Olorun k’egbe"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu olanla Jesu."
+        },
+        {
+          "dynamic": null,
+          "text": "A wo won l’aso ogo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

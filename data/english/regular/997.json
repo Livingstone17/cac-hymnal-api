@@ -1,0 +1,94 @@
+{
+  "id": 997,
+  "language": "english",
+  "type": "regular",
+  "category": "CHRISTIAN WARFARE",
+  "meter": "10.8.10.9 & Ref",
+  "title": "Sound the battle cry!",
+  "scripture": "2 Tim. 2:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Sound the battle cry! See! the foe is nigh;"
+        },
+        {
+          "dynamic": null,
+          "text": "Raise the standard high, For the Lord;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gird your armour on, Stand firm ev’ry one;"
+        },
+        {
+          "dynamic": null,
+          "text": "Rest your cause upon, His holy word."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Strong to meet the foe, Marching on we go,"
+        },
+        {
+          "dynamic": null,
+          "text": "While our cause we know, Must prevail;"
+        },
+        {
+          "dynamic": null,
+          "text": "Shield and banner bright, Gleaming in the light;"
+        },
+        {
+          "dynamic": null,
+          "text": "Battling for the right, We ne’er can fail."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O! Thou God of all, Hear us when we call;"
+        },
+        {
+          "dynamic": null,
+          "text": "Help us one and all, By Thy grace;"
+        },
+        {
+          "dynamic": null,
+          "text": "When the battle’s done, And the vict’ry won,"
+        },
+        {
+          "dynamic": null,
+          "text": "May we wear the crown, Before Thy face."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Rouse, then soldiers’ rally round the banner!"
+      },
+      {
+        "dynamic": null,
+        "text": "Ready, steady, pass the word along;"
+      },
+      {
+        "dynamic": null,
+        "text": "Onward, forward, shout aloud Hosanna,"
+      },
+      {
+        "dynamic": null,
+        "text": "Christ is Captain of the mighty throng."
+      }
+    ]
+  }
+}

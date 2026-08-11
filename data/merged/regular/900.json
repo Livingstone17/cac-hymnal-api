@@ -1,0 +1,260 @@
+{
+  "id": 900,
+  "type": "regular",
+  "english": {
+    "id": 900,
+    "language": "english",
+    "type": "regular",
+    "category": "DEDICATION OF A CHURCH",
+    "meter": "8.7.8.7.D.",
+    "title": "Christ is the foundation of the house we raise",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Christ is the foundation of the house we raise;"
+          },
+          {
+            "dynamic": null,
+            "text": "Be its walls salvation, and its gateways praise:"
+          },
+          {
+            "dynamic": null,
+            "text": "May its threshold lowly to the lord be dear;"
+          },
+          {
+            "dynamic": null,
+            "text": "May the hearts be holy that shall worship here."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Here the vow be seal’d by thy spirit Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "Here the sick be healed and the lost restore"
+          },
+          {
+            "dynamic": null,
+            "text": "Here the broken hearted thy forgiveness prove"
+          },
+          {
+            "dynamic": null,
+            "text": "Here the friends long parted be restored to love."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Here may every token of thy presence be;"
+          },
+          {
+            "dynamic": null,
+            "text": "Here may chains be broken, prisoners here set free;"
+          },
+          {
+            "dynamic": null,
+            "text": "Here may light illumine every soul of thine,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lifting up the human into the divine."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Here may God the father, Christ the saviour-son,"
+          },
+          {
+            "dynamic": null,
+            "text": "With the holy spirit, be adored as one;"
+          },
+          {
+            "dynamic": null,
+            "text": "Till the whole creation at thy footstool fall,"
+          },
+          {
+            "dynamic": null,
+            "text": "And in adoration own thee Lord of all."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 900,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IYASIMIMO ILE OLORUN",
+    "meter": "6.5.6.5.D.",
+    "title": "Nitoriti afi ipile re sole lori apata.",
+    "scripture": "Mat. 7:25",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Kristi ni ipile"
+          },
+          {
+            "dynamic": null,
+            "text": "Ile t’a nko yi;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’odi re je ’gbala"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ona re je ’yin"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki iloro sowon"
+          },
+          {
+            "dynamic": null,
+            "text": "L’oju Oluwa;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’okan awon ti nsin"
+          },
+          {
+            "dynamic": null,
+            "text": "Nihin je mimo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Nihin ni k’Emi Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma gbp eje wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’alaisan r’iwosan,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a m’asako bo;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’onirobinuje"
+          },
+          {
+            "dynamic": null,
+            "text": "Ri ’dariji gba;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’awon t’o ti pinya"
+          },
+          {
+            "dynamic": null,
+            "text": "Tun ni irepo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jeki a ri eri"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe, Ombe nihin;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’awon t’a de l’ewon"
+          },
+          {
+            "dynamic": null,
+            "text": "D’ominira nihin;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "K’imole tan nihin"
+          },
+          {
+            "dynamic": null,
+            "text": "Si awon Tire."
+          },
+          {
+            "dynamic": null,
+            "text": "Lati gbe wa soke"
+          },
+          {
+            "dynamic": null,
+            "text": "Si ohun t’orun."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Nihin ni k’a juba"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun Baba"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati Kristi Omo"
+          },
+          {
+            "dynamic": null,
+            "text": "Pel’Emi mimo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi gbogbo eda"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o wole fun O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti won o ma yin O;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa aye."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

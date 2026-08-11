@@ -1,0 +1,264 @@
+{
+  "id": 40,
+  "type": "various",
+  "english": {
+    "id": 40,
+    "language": "english",
+    "type": "various",
+    "category": "VARIOUS",
+    "meter": null,
+    "title": "Tell me the stories of Jesus I love to hear",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Tell me the stories of Jesus I love to hear."
+          },
+          {
+            "dynamic": null,
+            "text": "Things I would ask Him to tell me If He were here,"
+          },
+          {
+            "dynamic": null,
+            "text": "Scenes by the way-side, Tales of the sea"
+          },
+          {
+            "dynamic": null,
+            "text": "Stories of Jesus, Tell them to me."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "First let me hear how the children Stood round His knee,"
+          },
+          {
+            "dynamic": null,
+            "text": "And I shall fancy his blessing, Resting on me,"
+          },
+          {
+            "dynamic": null,
+            "text": "Words full of kindness, Deeds full of grace,"
+          },
+          {
+            "dynamic": null,
+            "text": "All in the love light, Of Jesus' face."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Into the city I'd follow, The children's band,"
+          },
+          {
+            "dynamic": null,
+            "text": "Waving a branch of the palm tree High in my hand, one of His heralds"
+          },
+          {
+            "dynamic": null,
+            "text": "Yes, I would sing, Loudest Hosanna!"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus is King."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Tell me how the storm tossed sea Raged round about Him"
+          },
+          {
+            "dynamic": null,
+            "text": "As the wind disrurbed the ship At Galilee"
+          },
+          {
+            "dynamic": null,
+            "text": "And how Lord Jesus, In still small voice"
+          },
+          {
+            "dynamic": null,
+            "text": "Rebuked the storm And peace was still."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 40,
+    "language": "yoruba",
+    "type": "various",
+    "category": "ORIN ÌYÌN",
+    "meter": null,
+    "title": "Sọ ìtàn ti Jésù fún mi",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Sọ ìtàn ti Jésù fún mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Tí mo fẹ́ràn;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogb'ohun tí bá sọ fún mi"
+          },
+          {
+            "dynamic": null,
+            "text": "B'Ó mbẹ níhìn"
+          },
+          {
+            "dynamic": null,
+            "text": "Tí ẹbá ọ̀nà"
+          },
+          {
+            "dynamic": null,
+            "text": "Àti t'òkun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ìtàn ti Jésù"
+          },
+          {
+            "dynamic": null,
+            "text": "Sọ wọ́n fún mi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Kò sọ bí àwọn ọmọdé"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti yí I ká;"
+          },
+          {
+            "dynamic": null,
+            "text": "Kí èmi lè rò pé 'bùkún Rẹ̀"
+          },
+          {
+            "dynamic": null,
+            "text": "Bá lórí mi:"
+          },
+          {
+            "dynamic": null,
+            "text": "Ọ̀rọ̀ inúre"
+          },
+          {
+            "dynamic": null,
+            "text": "Iṣẹ́ oore"
+          },
+          {
+            "dynamic": null,
+            "text": "N'nú mọ́lẹ̀ ìfẹ́"
+          },
+          {
+            "dynamic": null,
+            "text": "Ojú Jésù."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mbá lè bá ẹgbẹ́ ọmọdé"
+          },
+          {
+            "dynamic": null,
+            "text": "Wọ inú ìlú"
+          },
+          {
+            "dynamic": null,
+            "text": "Pẹ̀lú ẹ̀ka igi ọ̀pẹ"
+          },
+          {
+            "dynamic": null,
+            "text": "Li ọwọ́ mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bí akéde Rẹ̀"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni mbá kọrin"
+          },
+          {
+            "dynamic": null,
+            "text": "Wípé, Hósánà!"
+          },
+          {
+            "dynamic": null,
+            "text": "Jésù jọba!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Sọ fún mi bí ìgbì òkun"
+          },
+          {
+            "dynamic": null,
+            "text": "Tí nyì rìdì"
+          },
+          {
+            "dynamic": null,
+            "text": "Bí ìjì ti ndáàmú ọkọ̀"
+          },
+          {
+            "dynamic": null,
+            "text": "Ní Gálílì"
+          },
+          {
+            "dynamic": null,
+            "text": "Àti bí Jésù"
+          },
+          {
+            "dynamic": null,
+            "text": "L'óhùn jẹ́jẹ́"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti bá ìgbì wí,"
+          },
+          {
+            "dynamic": null,
+            "text": "T'ìjì sì pa."
+          },
+          {
+            "dynamic": null,
+            "text": "Àmín."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

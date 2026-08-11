@@ -1,0 +1,234 @@
+{
+  "id": 793,
+  "type": "regular",
+  "english": {
+    "id": 793,
+    "language": "english",
+    "type": "regular",
+    "category": "WITNESSING AND CONFESSION",
+    "meter": "10.10.10.8. & Ref.",
+    "title": "Shining for Jesus everywhere I go",
+    "scripture": "Matt 5:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Shining for Jesus everywhere I go"
+          },
+          {
+            "dynamic": null,
+            "text": "Shining for Jesus in this world of woe"
+          },
+          {
+            "dynamic": null,
+            "text": "Shining for Jesus, more like Him I grow"
+          },
+          {
+            "dynamic": null,
+            "text": "Shining all the time for Jesus."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Shining for Jesus when the way is bright"
+          },
+          {
+            "dynamic": null,
+            "text": "Shining for Jesus in the darkest night"
+          },
+          {
+            "dynamic": null,
+            "text": "Shining for Jesus, making burdens light"
+          },
+          {
+            "dynamic": null,
+            "text": "Shining all the time for Jesus."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Shining for Jesus in a world of sin"
+          },
+          {
+            "dynamic": null,
+            "text": "Shining for Jesus bringing lost ones in"
+          },
+          {
+            "dynamic": null,
+            "text": "Shining for Jesus, glorifying Him"
+          },
+          {
+            "dynamic": null,
+            "text": "Shining all the time for Jesus."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Shining for Jesus when He gives me grace"
+          },
+          {
+            "dynamic": null,
+            "text": "Shining for Jesus while I run the race"
+          },
+          {
+            "dynamic": null,
+            "text": "Shining for Jesus, till I see His face"
+          },
+          {
+            "dynamic": null,
+            "text": "Shining all the time for Jesus."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Shining all the time, Shining all the time"
+        },
+        {
+          "dynamic": null,
+          "text": "Shining for Jesus, beams of love divine"
+        },
+        {
+          "dynamic": null,
+          "text": "Glorifying Him every day and hour"
+        },
+        {
+          "dynamic": null,
+          "text": "Shining all the time for Jesus."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 793,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "10.10.10.8. & Ref.",
+    "title": "Eyin ni imOle aye.",
+    "scripture": "Mat. 5:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo fe ki nje imole fun Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibikibi, ki nfi ewa Re han,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nma dagba n’nu ore-ofe Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Kinje imole Re l’aye."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Mo fe ki nje imole fun Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu ayo tabi ibanuje;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nje ’ranlowo f’awon t’eru npa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nje imole Re l’aye."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mo fe ki nje imole fun Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Imole ninu aye ese yi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nmu awon ti nsako pada bo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nma gbe oruko Re ga."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo fe ki nje imole fun Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nfi tayotayo sure ’je mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ngbekele or’ofe Re nikan"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi uno fi ri oju Re"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ki ntan imole, ki ntan imole,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ntan ’mole, ife atorunwa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nma f’ogo fun l’osan at’oru,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nma tan ’mole fun Jesu."
+        }
+      ]
+    }
+  }
+}

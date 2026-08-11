@@ -1,0 +1,238 @@
+{
+  "id": 771,
+  "type": "regular",
+  "english": {
+    "id": 771,
+    "language": "english",
+    "type": "regular",
+    "category": "DISCIPLESHIP",
+    "meter": "8.7.8.7.",
+    "title": "Jesus calls us! O'er the tumult",
+    "scripture": "Matt. 4:19",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus calls us! O'er the tumult"
+          },
+          {
+            "dynamic": null,
+            "text": "Of our life’s wild restless sea,"
+          },
+          {
+            "dynamic": null,
+            "text": "Day by day His sweet voice soundeth,"
+          },
+          {
+            "dynamic": null,
+            "text": "Saying: Christian, follow Me."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "As, of old, apostles heard it"
+          },
+          {
+            "dynamic": null,
+            "text": "By the Galilean lake,"
+          },
+          {
+            "dynamic": null,
+            "text": "Turned from home and toil and kindred,"
+          },
+          {
+            "dynamic": null,
+            "text": "Leaving all for His dear sake."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus calls us from the worship"
+          },
+          {
+            "dynamic": null,
+            "text": "Of the vain world’s golden store,"
+          },
+          {
+            "dynamic": null,
+            "text": "From each idol that would keep us,"
+          },
+          {
+            "dynamic": null,
+            "text": "Saying; Christian, love Me more!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In our joys and in our sorrows,"
+          },
+          {
+            "dynamic": null,
+            "text": "Days of toil and hours of ease,"
+          },
+          {
+            "dynamic": null,
+            "text": "Still He calls, in cares and pleasures,"
+          },
+          {
+            "dynamic": null,
+            "text": "That we love Him more than these."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus calls us! By Thy mercies,"
+          },
+          {
+            "dynamic": null,
+            "text": "Saviour, make us hear Thy call,"
+          },
+          {
+            "dynamic": null,
+            "text": "Give our hearts to Thine obedience,"
+          },
+          {
+            "dynamic": null,
+            "text": "Serve and love Thee best of all."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 771,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "8.7.8.7",
+    "title": "O si wi fun won pe: e ma to mi lehin, lojukanna nwon si nto O lehin.",
+    "scripture": "Mat. 4:19 & 20",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu npe wa l’osan, l’oru"
+          },
+          {
+            "dynamic": null,
+            "text": "Larin irumi aye;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Lojojumo la ngb’ohun Re"
+          },
+          {
+            "dynamic": "p",
+            "text": "Wipe, “Kristian, tele mi”."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Awon Apostel igbani"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni odo Galili ni;"
+          },
+          {
+            "dynamic": null,
+            "text": "Won ko ile, ona sile,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo won si nto leyin."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesu npe wa kuro ninu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun aye asan yi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Larin afe aye O nwi;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Pe: “Kristian, e feran Mi”."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "L’arin ayo at’ekun wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’arin lala on ’rorun:"
+          },
+          {
+            "dynamic": null,
+            "text": "Tantan l’O npe l’ohun rara"
+          },
+          {
+            "dynamic": "p",
+            "text": "Pe: “Kristian, e feran Mi”."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Olugbala, nip’anu Re,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Je ki a gbo ipe Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "F’eti ’gboran fun gbogbo wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a fe O ju aye lo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

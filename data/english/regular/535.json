@@ -1,0 +1,75 @@
+{
+  "id": 535,
+  "language": "english",
+  "type": "regular",
+  "category": "SUNDAY SCHOOL",
+  "meter": "S.M.",
+  "title": "Jesus we come to Thee",
+  "scripture": "James 4:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesus we come to Thee"
+        },
+        {
+          "dynamic": null,
+          "text": "On this Thy holy day,"
+        },
+        {
+          "dynamic": null,
+          "text": "Come Thou to us as here we meet"
+        },
+        {
+          "dynamic": null,
+          "text": "And teach us by Thyself."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Forgive us all our sins,"
+        },
+        {
+          "dynamic": null,
+          "text": "Send Thy Spirit to us"
+        },
+        {
+          "dynamic": null,
+          "text": "Teach us that here may be the star"
+        },
+        {
+          "dynamic": null,
+          "text": "Of the life without end."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Fill all our hearts with love,"
+        },
+        {
+          "dynamic": null,
+          "text": "Accept our teacher’s work,"
+        },
+        {
+          "dynamic": null,
+          "text": "That we and him may meet above"
+        },
+        {
+          "dynamic": null,
+          "text": "In Thy presence on high."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

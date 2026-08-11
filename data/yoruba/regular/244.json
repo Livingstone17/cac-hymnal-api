@@ -1,0 +1,117 @@
+{
+  "id": 244,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE ATI IGBALA",
+  "meter": "S.M.",
+  "title": "Lehin igbati o ti ru ebo kan fun ese titi lae, ojoko li OWO Otun Olorun.",
+  "scripture": "Heb. 10:12",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gbogbo eje eran"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ a pa ni pepe Ju"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ko le fokan l’ alafia,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko le we eri nu."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Krisiti Od’agutan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko gbogb’ ese wa LO:"
+        },
+        {
+          "dynamic": null,
+          "text": "Ebo t’o n’ iye lori"
+        },
+        {
+          "dynamic": null,
+          "text": "Ju eje eran LO"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Mo fe fi igbugbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Gb’owo le O lori,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nsi f’ ironupiwada"
+        },
+        {
+          "dynamic": null,
+          "text": "Se ’jewe ese mi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Mo fi oju okan"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo O lori igi"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbat’ O ru ese aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati temi pelu."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Awa yo ni ’gbagbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe, egun ti kuro"
+        },
+        {
+          "dynamic": null,
+          "text": "A sope fun Od’agutan,"
+        },
+        {
+          "dynamic": null,
+          "text": "A gbekele ’ fe Re"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,160 @@
+{
+  "id": 655,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IKORE ATI IDUPE",
+  "meter": "7.7.7.7.D.",
+  "title": "Eniti nji ekun rin lo, ti o si gbe Irugbin lowo, loto yio fi ayo pada wa, yio si ru iti re.",
+  "scripture": "OD. 126:6",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wa, eyin Olope wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbe orin ikore ga,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ire gbogbo ti wole"
+        },
+        {
+          "dynamic": null,
+          "text": "K’otutu oye to de;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Olorun Eleda wa,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "L’o ti pese f’aini wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa k’arele Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbe orin ikore ga."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oko Olorun l’a je"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati s’eso iyin Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Alikama at'epo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ndagba f’aro tab’ayo"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ehu su, ipetele"
+        },
+        {
+          "dynamic": null,
+          "text": "Siri oka si kehin;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Oluwa ’kore mu wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Je eso rere fun O."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "N'tori Olorun wa mbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o si kore Re sile;"
+        },
+        {
+          "dynamic": null,
+          "text": "On o gbon gbogbo panti"
+        },
+        {
+          "dynamic": null,
+          "text": "Kuro l’oko Re njona;"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o f ase f’awon angel’"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati gba epo s’ina;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati ko Alikama"
+        },
+        {
+          "dynamic": null,
+          "text": "Si aba Re titi lae."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Beni, ma wa, Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ikore, ikeyin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko awon eeyan Re jo"
+        },
+        {
+          "dynamic": null,
+          "text": "Kuro l’ese at’aro;"
+        },
+        {
+          "dynamic": null,
+          "text": "So won di mimo laelae"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won le maa ba O gbe"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa t’Iwo t’angeli Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbe orin ikore ga."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

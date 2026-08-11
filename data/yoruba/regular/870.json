@@ -1,0 +1,106 @@
+{
+  "id": 870,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AYO IGBALA ATI ISEGUn",
+  "meter": "8.7.8.7.7. & Rcl’.",
+  "title": "Nitoriti ko si aini fun awon ti o beru Re.",
+  "scripture": "OD. 34:9",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Oro aye le di ‘baje"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun ti mo fe le bo,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Itura mbe l’odo Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki l’ohun ti mo tun nfe?"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki l’ohun ti mo tun nfe?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Bi ayo aye ba kuna,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati mu inu mi dun,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Jesu ti ru ’banuje mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu Re mo r’ohun gbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu Re mo r’ohun gbogbo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Sinu ibu ibukun Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu si ’lekun sile,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ninu Re mo l’ohun gbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Aini ko si fun mi mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Aini ko si fun mi mo."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "Mo ni Krist’ ko s’aini"
+      },
+      {
+        "dynamic": null,
+        "text": "Owo Re ntu ebun ka"
+      },
+      {
+        "dynamic": null,
+        "text": "Un o ma korin yin titi"
+      },
+      {
+        "dynamic": null,
+        "text": "Mo ni Krist’ ko s’aini mo."
+      }
+    ]
+  }
+}

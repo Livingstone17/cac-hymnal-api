@@ -1,0 +1,159 @@
+{
+  "id": 395,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IHINRERE",
+  "meter": "8.5.8.3.",
+  "title": "On ni olusesan fun awon ti ofi arabale wa.",
+  "scripture": "Heb. 11:6.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Are mu o, aye su o,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lala po fun o?"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Jesu ni “Wa si odo Mi,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ko simi”"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ami wo l’emi o fi mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe On l’O npe mi?"
+        },
+        {
+          "dynamic": "p",
+          "text": "Am’iso wa lowo ati"
+        },
+        {
+          "dynamic": null,
+          "text": "Ese Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O Ha ni ade bi Oba"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mo le fi mo?"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Toto ade wa l’ori Re,"
+        },
+        {
+          "dynamic": "p",
+          "text": "T’egun ni."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Bi mo ba ri, bi mo tele,"
+        },
+        {
+          "dynamic": null,
+          "text": "Kini ere mi?"
+        },
+        {
+          "dynamic": "p",
+          "text": "Opolopo iya ati"
+        },
+        {
+          "dynamic": null,
+          "text": "’Banuje"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Bi mo tele tit’aye mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Kini un o ri gba?"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ekun a d’opin un o simi"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Tit’aye."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Bi mo bere pe k’Ogbami"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’O ko fun mi bi?"
+        },
+        {
+          "dynamic": "f",
+          "text": "B’orun at’aye nkoja lo"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ko je ko."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Bi mo ba ri bi mo tele,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’O ha bukun mi?"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Awon ogun orun wipe,"
+        },
+        {
+          "dynamic": null,
+          "text": "“Yio se”."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

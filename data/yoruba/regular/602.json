@@ -1,0 +1,75 @@
+{
+  "id": 602,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBEKELE",
+  "meter": "11.10.11.10.",
+  "title": "Nitori ti awa gbekele Olorun alaye.",
+  "scripture": "I Tim. 4:10",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "L’odo Re sibe nigbat’ ojumo mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti awon eye ji ti kuku lo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Re koja t’orun ni didan imole,"
+        },
+        {
+          "dynamic": null,
+          "text": "Idaloju pe, “O wa lodo mi.”"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Nigbati are mu okan mi togbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ko ’ju si O ninu adura;"
+        },
+        {
+          "dynamic": null,
+          "text": "Orun na, ti dun to labe iji Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon k’a ji k’a ri O dun julo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Beni, yoo ri l’owuro ikeyin ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti okan ji, ti kuku aye lo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbana ninu ewa t’o ta t’orun yo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ero, “mo wa pelu re yoo soji."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

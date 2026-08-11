@@ -1,0 +1,138 @@
+{
+  "id": 55,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "S.M",
+  "title": "Ranti ojo isimi, lati ya a simimo.",
+  "scripture": "Eks. 20:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olorun wa orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o fi ojo mefa"
+        },
+        {
+          "dynamic": null,
+          "text": "Da nkan gbogbo ti mbe laye"
+        },
+        {
+          "dynamic": null,
+          "text": "Simi n’ijo keje"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "O pase k’a bowo"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ojo isimi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibinu Re tobi pupo"
+        },
+        {
+          "dynamic": null,
+          "text": "S’awon t’o rufin yi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Awon baba nla wa,"
+        },
+        {
+          "dynamic": "P",
+          "text": "Ti ku nin ‘okunkun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Won je ogbo aborisa"
+        },
+        {
+          "dynamic": null,
+          "text": "Won ko mo ofin re"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Awa de Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gege bi ase Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Leyin ise ojo mefa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati se ife Re."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mimo l’ojo oni,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ye ki a simi,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a pejo ninu ile Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a gbo ‘ro mimo Re."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Isimi nla kan ku"
+        },
+        {
+          "dynamic": null,
+          "text": "F’awon eniyan Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Om’ Olorun, Alabukun"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu wa de simi Re!"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

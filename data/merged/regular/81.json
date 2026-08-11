@@ -1,0 +1,324 @@
+{
+  "id": 81,
+  "type": "regular",
+  "english": {
+    "id": 81,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE AND ADORATION",
+    "meter": "7.8.7.8.7.7.7.7.",
+    "title": "Head of the church triumphant",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Head of the church triumphant,"
+          },
+          {
+            "dynamic": null,
+            "text": "We joyfully adore Thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "Till Thou appear, Thy members here"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall sing like those in glory"
+          },
+          {
+            "dynamic": null,
+            "text": "We lift our hearts and voices,"
+          },
+          {
+            "dynamic": null,
+            "text": "With bless’d anticipation,"
+          },
+          {
+            "dynamic": null,
+            "text": "And cry aloud, and give to God"
+          },
+          {
+            "dynamic": null,
+            "text": "The praise of our salvation."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "While in affliction's furnace"
+          },
+          {
+            "dynamic": null,
+            "text": "And passing through the fire,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy love we praise in grateful lays,"
+          },
+          {
+            "dynamic": null,
+            "text": "which ever brings us nigher;"
+          },
+          {
+            "dynamic": null,
+            "text": "We clap our hands, exulting"
+          },
+          {
+            "dynamic": null,
+            "text": "In Thine almighty favour:"
+          },
+          {
+            "dynamic": null,
+            "text": "The love divine, that made us Thine"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall keep us Thine for ever."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou dost conduct Thy people"
+          },
+          {
+            "dynamic": null,
+            "text": "Through torrents of temptation:"
+          },
+          {
+            "dynamic": null,
+            "text": "Nor will we fear, while Thou art near,"
+          },
+          {
+            "dynamic": null,
+            "text": "The fire of tribulation;"
+          },
+          {
+            "dynamic": null,
+            "text": "The world with sin and Satan,"
+          },
+          {
+            "dynamic": null,
+            "text": "In vain our march opposes,"
+          },
+          {
+            "dynamic": null,
+            "text": "By Thee we shall break through them all,"
+          },
+          {
+            "dynamic": null,
+            "text": "And sing the song of Moses."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "By faith we see the glory"
+          },
+          {
+            "dynamic": null,
+            "text": "To which Thou shalt restore us;"
+          },
+          {
+            "dynamic": null,
+            "text": "The world despise, for that high prize"
+          },
+          {
+            "dynamic": null,
+            "text": "Which Thou hast set before us;"
+          },
+          {
+            "dynamic": null,
+            "text": "And if thou count us worthy,"
+          },
+          {
+            "dynamic": null,
+            "text": "We each, with dying Stephen."
+          },
+          {
+            "dynamic": null,
+            "text": "Shall see Thee stand at God’s right hand,"
+          },
+          {
+            "dynamic": null,
+            "text": "To call us up to heaven."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 81,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "7.7.8.7.D",
+    "title": "Ninu iponju li awa o de Ijoba orun.",
+    "scripture": "Ise A. 14:22",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Olorin ijo t’orun"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ayo l’a wole fun O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki O to de, Ijo t’aye;"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o ma korin bi t’orun’"
+          },
+          {
+            "dynamic": "ff",
+            "text": "A gbe okan wa s’oke"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni ‘reti t’o ni ‘bukun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa kigbe, awa f’iyin"
+          },
+          {
+            "dynamic": null,
+            "text": "F’Olorun igbala wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "ff",
+            "text": "‘Gbat’ awa ninu ‘ponju"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ a nkoja ninu ina"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Orin ife l’awa o ko"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti o nmu wa sun mo O;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Awa sa pe, a si yo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu ojurere Re;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Ife t’o so wa di Tire,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o se wa ni Tire lae."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Iwo mu awon eniyan Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Koja isan idanwo,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "A ki o beru wahala,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tori O wa nitosi"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Aye, ese, at’Esu."
+          },
+          {
+            "dynamic": null,
+            "text": "Kojuja si wa lasan"
+          },
+          {
+            "dynamic": "f",
+            "text": "L’agbara Re a o segun"
+          },
+          {
+            "dynamic": null,
+            "text": "A o si ko orin Mose."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Awa figbagbo r’ogo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti o tun nfe fi wa si;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "A kegan aye nitori"
+          },
+          {
+            "dynamic": null,
+            "text": "Ere nla iwaju wa"
+          },
+          {
+            "dynamic": "p",
+            "text": "Bi 0 ba si ka wa ye"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa pelu Stefen t’o sun"
+          },
+          {
+            "dynamic": "f",
+            "text": "Y’o ri O bi O ti duro"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati pe wa lo s’orun."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

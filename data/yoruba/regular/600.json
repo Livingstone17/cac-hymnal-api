@@ -1,0 +1,96 @@
+{
+  "id": 600,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "7.7.7.7.",
+  "title": "Emi kigbepe O, Oluwa.",
+  "scripture": "OD. 30:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wa, Jesu fi ara han,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, je k’okan wa mo O"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, mu gbogb’ okan gbona,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, bukun wa k’a to lo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Wa, f’aya wa n’isimi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, k’a d’alabukunfun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, soro alafia,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, busi igbagbo wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wa, le’siyemeji lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, ko wa b’a'ti bebe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, fun okan wa n’ife,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, fa okan wa soke."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wa, so f’okan wa k’o yo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, wipe “’Wo ni mo yan;”"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, p’awon agbo Re mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, sure f’agutan Re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

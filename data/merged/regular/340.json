@@ -1,0 +1,154 @@
+{
+  "id": 340,
+  "type": "regular",
+  "english": {
+    "id": 340,
+    "language": "english",
+    "type": "regular",
+    "category": "THE RESURRECTION",
+    "meter": "S.M.",
+    "title": "The promise is fulfill’d",
+    "scripture": "Rom. 4:25",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The promise is fulfill’d"
+          },
+          {
+            "dynamic": null,
+            "text": "Salvation work is done"
+          },
+          {
+            "dynamic": null,
+            "text": "Mercy and truth are united"
+          },
+          {
+            "dynamic": null,
+            "text": "The Son of God arose."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh my soul, praise the Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "Who all our sins doth bear"
+          },
+          {
+            "dynamic": null,
+            "text": "He died for the sins of the world"
+          },
+          {
+            "dynamic": null,
+            "text": "He came to die no more."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "His death purchased our rest"
+          },
+          {
+            "dynamic": null,
+            "text": "And for thee He arose"
+          },
+          {
+            "dynamic": null,
+            "text": "Believe and be fully pardon’d"
+          },
+          {
+            "dynamic": null,
+            "text": "Who was mark’d with the blood."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 340,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "AJINDE",
+    "meter": "S.M.",
+    "title": "O jinde nitori idalare wa.",
+    "scripture": "Rom. 4:25,",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "A mu ileri se"
+          },
+          {
+            "dynamic": null,
+            "text": "Ise 'gbala pari;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oto at’anu di ore"
+          },
+          {
+            "dynamic": null,
+            "text": "Om’Olorun jinde"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Okan mi, yin Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o ru gbogb’ese re,"
+          },
+          {
+            "dynamic": "p",
+            "text": "T’o ku f’ese gbogbo aye,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "O wa k’o ma ku mo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Iku Re ra ‘simi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun o l’O jinde"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Gbagbo, gba ekun ‘dariji"
+          },
+          {
+            "dynamic": null,
+            "text": "T’a sa l’ami eje"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

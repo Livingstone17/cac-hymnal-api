@@ -1,0 +1,238 @@
+{
+  "id": 52,
+  "type": "regular",
+  "english": {
+    "id": 52,
+    "language": "english",
+    "type": "regular",
+    "category": "THE LORD'S DAY & WORSHIP",
+    "meter": null,
+    "title": "Holy spirit come down",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Holy spirit come down"
+          },
+          {
+            "dynamic": null,
+            "text": "On this thy day of rest"
+          },
+          {
+            "dynamic": null,
+            "text": "Without Thee our worship is vain,"
+          },
+          {
+            "dynamic": null,
+            "text": "Vanity is our pray’r"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Vanity is our song"
+          },
+          {
+            "dynamic": null,
+            "text": "Our preaching will be vain"
+          },
+          {
+            "dynamic": null,
+            "text": "Unprofitable our gathering"
+          },
+          {
+            "dynamic": null,
+            "text": "Expect if Thou be there."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Great Messenger from Heav’n"
+          },
+          {
+            "dynamic": null,
+            "text": "Who know Thy beginning?"
+          },
+          {
+            "dynamic": null,
+            "text": "Talk Thou to us by Thy ownself"
+          },
+          {
+            "dynamic": null,
+            "text": "Through this Thy servant here"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Teach us how to seek Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "For all of our requests"
+          },
+          {
+            "dynamic": null,
+            "text": "With groaning that can’t be uttered"
+          },
+          {
+            "dynamic": null,
+            "text": "Take to Jesus our pray’rs."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Through Thy gracious leading"
+          },
+          {
+            "dynamic": null,
+            "text": "We hope for thy mercy"
+          },
+          {
+            "dynamic": null,
+            "text": "Our service will be bless’d indeed"
+          },
+          {
+            "dynamic": null,
+            "text": "If thou be with us here."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 52,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "S.M",
+    "title": "Emi o si bere lowo Baba, oun o si fun Yin li Olutunu miran, ki o le ma ba yin gbe titi laelae.",
+    "scripture": "Jn. 14:6",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Emi wa ba wa pe,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ojo isimi yi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Laisi Re awa ko le sin,"
+          },
+          {
+            "dynamic": null,
+            "text": "A ko le gb’adura"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Asan li orin wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwasu wa asan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ipejopo wa ko l’ere"
+          },
+          {
+            "dynamic": null,
+            "text": "Afi b’O pelu wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ojise Orun nla,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tani mo je bi Re?"
+          },
+          {
+            "dynamic": null,
+            "text": "Tikalare wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa iranse Re."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Wa ko wa lati be,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ohun t’a ba toro;"
+          },
+          {
+            "dynamic": null,
+            "text": "Si mu ‘bere wa to jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "T’a be l’oruko Re."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Nipa ‘ranlowo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "L’a n’ireti anu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Isin wa ko le sai l’ere"
+          },
+          {
+            "dynamic": null,
+            "text": "B’Iwo ba pelu wa."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

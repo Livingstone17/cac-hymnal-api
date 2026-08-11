@@ -1,0 +1,344 @@
+{
+  "id": 949,
+  "type": "regular",
+  "english": {
+    "id": 949,
+    "language": "english",
+    "type": "regular",
+    "category": "THE SAINTS TRIUMPHANT",
+    "meter": "10.10.10.4.",
+    "title": "For all the saints who from their labours rest",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "For all the saints who from their labours rest,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who to Thee by faith before the world confessed,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy name, O Jesus, be ever blessed."
+          },
+          {
+            "dynamic": null,
+            "text": "Alleluia!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou wast their Rock, their Fortress, and their Might;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou, Lord their Captain in the well fought fight;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou in the darkness drear their one true Light."
+          },
+          {
+            "dynamic": null,
+            "text": "Alleluia!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O may Thy soldiers, faithful, true, and bold,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fight as the saints who nobly fought of old,"
+          },
+          {
+            "dynamic": null,
+            "text": "And win, with them, the victor’s crown of gold!"
+          },
+          {
+            "dynamic": null,
+            "text": "Alleluia!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O blest communion, fellowship divine!"
+          },
+          {
+            "dynamic": null,
+            "text": "We feebly struggle; they in glory shine!"
+          },
+          {
+            "dynamic": null,
+            "text": "Yet all are one in Thee, for all are Thine."
+          },
+          {
+            "dynamic": null,
+            "text": "Alleluia!"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And when the strife is fierce, the warfare long,"
+          },
+          {
+            "dynamic": null,
+            "text": "Steals on the ear the distant triumph song."
+          },
+          {
+            "dynamic": null,
+            "text": "And hearts are brave again, and arms are strong."
+          },
+          {
+            "dynamic": null,
+            "text": "Alleluia!"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The golden evening brightens in the west;"
+          },
+          {
+            "dynamic": null,
+            "text": "Soon, soon to faithful warriors cometh rest;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sweet is the calm paradise of the best."
+          },
+          {
+            "dynamic": null,
+            "text": "Alleluia!"
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "But lo! There breaks a yet more glorious day;"
+          },
+          {
+            "dynamic": null,
+            "text": "He saints triumphant rise in bright array;"
+          },
+          {
+            "dynamic": null,
+            "text": "The King of Glory passes on His way,"
+          },
+          {
+            "dynamic": null,
+            "text": "Alleluia!"
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "From earth’s wide bounds, from ocean’s farthest coast,"
+          },
+          {
+            "dynamic": null,
+            "text": "Through gates of pearl streams in the countless host,"
+          },
+          {
+            "dynamic": null,
+            "text": "Singing to Father, Son, Holy Ghost."
+          },
+          {
+            "dynamic": null,
+            "text": "Alleluia!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 949,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN NIPA AWON ENIA OLORUN",
+    "meter": "10.10.10.4.",
+    "title": "A fi awosanma fi eri pupo yi wa ka",
+    "scripture": "Heb. 12:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "F’awon eniyan Re t’o lo simi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon ti o fi ’gbagbo jewo Re,"
+          },
+          {
+            "dynamic": "f",
+            "text": "K’a yin oruko Re; Olugbala"
+          },
+          {
+            "dynamic": null,
+            "text": "Aleluya!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Iwo l’apata won at’odi won,"
+          },
+          {
+            "dynamic": null,
+            "text": "IWO ni Balogun won l’oju ’ja,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "IWO ni imole okunkun won"
+          },
+          {
+            "dynamic": null,
+            "text": "Aleluya!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Je ki awon om’ogun Re l’aye"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Jagun nitoto b’awon ti ’gbani;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ki won le gba ade ogo bi won"
+          },
+          {
+            "dynamic": null,
+            "text": "Aleluya!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Idapo ibukun wo lo to yi,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Awa nja n’ihin, awon nyo"
+          },
+          {
+            "dynamic": "f",
+            "text": "Be tire kanna l’awa at’awon – Aleluya!"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’Gbat’ ija ba ngbona, ti ogun nle,"
+          },
+          {
+            "dynamic": "p",
+            "text": "A dabi eni ngb’orin ayo won;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Igboya a si de, at’agbara Aleluya!"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Ojo nlo, orun wa fere wo na,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon ajagun toto y’o simi."
+          },
+          {
+            "dynamic": null,
+            "text": "Didun ni isimi paradise-Aleluya!"
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Leyin eyi, ojo ayo kan mbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon mimo y’o dide n’nu ogo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oba ogo yio wa larin won-Aleluya!"
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": "ff",
+            "text": "Lat’opin ile lat’opin okun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogunlogo nro wo ’bode Pearli;"
+          },
+          {
+            "dynamic": null,
+            "text": "Won nyin Baba, Omo ati Emi-Aleluya!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": 21,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ALE",
+  "meter": "8.7.8.7.7.7",
+  "title": "Eni ti npa o mo ki yio togbe.",
+  "scripture": "Od. 121:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ife Re da wa si loni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lare, a si dubule,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma so wa ni ‘dake oru,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ota ma yo wa l’enu"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu, se Olutoju wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo l’o dun gbekele"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ero at’elajo l’aye"
+        },
+        {
+          "dynamic": null,
+          "text": "A ngb ‘arin awon ota;"
+        },
+        {
+          "dynamic": null,
+          "text": "Yo wa, at’ile wa l’weu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lapa Re ni ka sun si;"
+        },
+        {
+          "dynamic": "P",
+          "text": "N’ijo iyonu aye pin;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a le simi l’odo Re"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

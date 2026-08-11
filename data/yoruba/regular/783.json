@@ -1,0 +1,138 @@
+{
+  "id": 783,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "L.M.",
+  "title": "Iyin Oluwa yio ma wa li enu mi titi lae.",
+  "scripture": "OD. 34:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olorun, gbogbo ojo mi"
+        },
+        {
+          "dynamic": null,
+          "text": "L’emi o fi ope yin O;"
+        },
+        {
+          "dynamic": null,
+          "text": "Orin mi yo ba ’mole ji,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yo mu okun oru tuka."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "B’aniyan fe ba ’simi je"
+        },
+        {
+          "dynamic": null,
+          "text": "T’edun fe ba mi n’inu je,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Orin iyin Re t’emi nko"
+        },
+        {
+          "dynamic": null,
+          "text": "Yo ko ’kedun na n’ijanu."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "’Gba ’ku ba bori ara mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti gbogbo ipa ede pin;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Oju mi yo kun fun ayo"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ope t’emi ko le so."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Sugbon ’gbat’ija ’keyin tan"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ago ara ba bo sile;"
+        },
+        {
+          "dynamic": null,
+          "text": "Tayotayo ni un o goke"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati gbe orin ti orun."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Emi o ko orin giga"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ndun larin ode orun:"
+        },
+        {
+          "dynamic": null,
+          "text": "Em’o f’ayo to apere"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon angel to y’ite ka."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Uno ma sin O tayotayo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi emi mi yo ti wa lae;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ise didun, orin giga,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yo je ipin ayeraye."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

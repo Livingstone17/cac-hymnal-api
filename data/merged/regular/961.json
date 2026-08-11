@@ -1,0 +1,280 @@
+{
+  "id": 961,
+  "type": "regular",
+  "english": {
+    "id": 961,
+    "language": "english",
+    "type": "regular",
+    "category": "HEAVEN",
+    "meter": "L.M.",
+    "title": "Where high the heav’nly temple stands",
+    "scripture": "Heb. 4:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Where high the heav’nly temple stands,"
+          },
+          {
+            "dynamic": null,
+            "text": "The house of God not made with hands,"
+          },
+          {
+            "dynamic": null,
+            "text": "A great High Priest our nature wears,"
+          },
+          {
+            "dynamic": null,
+            "text": "The guardian of mankind appears,"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He, who for men their Surety stood,"
+          },
+          {
+            "dynamic": null,
+            "text": "And pour’d on earth His precious blood,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pursues in heav’n His might plan,"
+          },
+          {
+            "dynamic": null,
+            "text": "The Saviour and the Friend of man."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Though now ascended upon high,"
+          },
+          {
+            "dynamic": null,
+            "text": "He bends on earth a Brother’s eye;"
+          },
+          {
+            "dynamic": null,
+            "text": "Partaker of the human name,"
+          },
+          {
+            "dynamic": null,
+            "text": "He know’s the frailty of our frame."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Our Fellow-suff’er yet retains"
+          },
+          {
+            "dynamic": null,
+            "text": "A fellow-feeling of our pains;"
+          },
+          {
+            "dynamic": null,
+            "text": "And still remembers in the skies"
+          },
+          {
+            "dynamic": null,
+            "text": "His tears, His agonies, and cries."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In every pang, that rends the heart,"
+          },
+          {
+            "dynamic": null,
+            "text": "The Man of sorrows had a part;"
+          },
+          {
+            "dynamic": null,
+            "text": "He sympathizes with our grief"
+          },
+          {
+            "dynamic": null,
+            "text": "And to the suff’rer sends relief."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "With boldness, therefore at the throne"
+          },
+          {
+            "dynamic": null,
+            "text": "Let us make all our sorrows known;"
+          },
+          {
+            "dynamic": null,
+            "text": "And ask the aids of heav’nly pow’r"
+          },
+          {
+            "dynamic": null,
+            "text": "To help us in the evil hour."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 961,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN NIPA AWON ENIA OLORUN",
+    "meter": "L.M.",
+    "title": "A wa ti ni Olori Alufa nla kan ti o ti Koja lo sinu awon orun.",
+    "scripture": "Heb. 4:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Olor’ Alufa giga kan,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o gb’eda wa WO f’ara han"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibi ti tempil orun wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ile ti a ko f’owo ko."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "On bi Onigbowo eniyan"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o t’eje ’yebiye s’ile"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o npari 'se nla Re l'orun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Olugbala, Ore eniyan"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "B’o tile g’oke lo s'orun"
+          },
+          {
+            "dynamic": null,
+            "text": "O nf’oju ife wo aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni t’Oje oko eniyan"
+          },
+          {
+            "dynamic": null,
+            "text": "O mo ailera eda wa."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Alabajiya wa si mo"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi ’rora wa si ti po to,"
+          },
+          {
+            "dynamic": "di",
+            "text": "L’orun, O si ranti sibe"
+          },
+          {
+            "dynamic": "pp",
+            "text": "Omije on ’waya ‘ja Re"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ninu ibanuje okan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni ’banuje pin n’nu Re"
+          },
+          {
+            "dynamic": "cr",
+            "text": "O mba wa daro edun wa"
+          },
+          {
+            "dynamic": null,
+            "text": "O si nran ojiya lowo"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "K’a k’edun wa lo s’odo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu ’gboya, nibi ite"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a toro agbara orun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati yo wa nigba ibi"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

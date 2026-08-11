@@ -1,0 +1,234 @@
+{
+  "id": 756,
+  "type": "regular",
+  "english": {
+    "id": 756,
+    "language": "english",
+    "type": "regular",
+    "category": "HEAVENLY HOPE AND REJOICING",
+    "meter": "8.7.8.7. & Ref.",
+    "title": "Sing the wondrous love of Jesus",
+    "scripture": "Isa. 51:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Sing the wondrous love of Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sing His mercy and His grace,"
+          },
+          {
+            "dynamic": null,
+            "text": "In the mansions bright and blessed,"
+          },
+          {
+            "dynamic": null,
+            "text": "He’ll prepare for us a place."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "While we walk the pilgrim pathway,"
+          },
+          {
+            "dynamic": null,
+            "text": "Clouds will over spread the sky;"
+          },
+          {
+            "dynamic": null,
+            "text": "But when travelling days are over,"
+          },
+          {
+            "dynamic": null,
+            "text": "Not a shadow, not a sigh;"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let us then be true and faithful,"
+          },
+          {
+            "dynamic": null,
+            "text": "Trusting, serving, every day;"
+          },
+          {
+            "dynamic": null,
+            "text": "Just one glimpse of Him in glory"
+          },
+          {
+            "dynamic": null,
+            "text": "Will the toils of life repay."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Onward to the prize before us!"
+          },
+          {
+            "dynamic": null,
+            "text": "Soon His beauty we’ll behold;"
+          },
+          {
+            "dynamic": null,
+            "text": "Soon the pearly gates will open,"
+          },
+          {
+            "dynamic": null,
+            "text": "We shall tread the streets of gold."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "When we all get to heaven,"
+        },
+        {
+          "dynamic": null,
+          "text": "What a day of rejoicing that will be!"
+        },
+        {
+          "dynamic": null,
+          "text": "When we all see Jesus,"
+        },
+        {
+          "dynamic": null,
+          "text": "We’ll sing and shout the victory."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 756,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "8.7.8.7. & Ref.",
+    "title": "Awon eni irapada Oluwa yio wa si Sioni ti awon ti orin; ikanu ati ofo yio fo lo",
+    "scripture": "Isa. 51:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "K orin t’ife ’yanu Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Anu at’ or’-ofe Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Yio pese ayo fun wa"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ile Baba Re loke."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "B’a ti nrin lo l’on’ajo wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Okun yo su l’ona wa,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Laipe oru ekun yo di"
+          },
+          {
+            "dynamic": null,
+            "text": "Owuro orin ayo"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "E je ka ma foriti lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ka ma sin tokantokan;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Taba ri ninu ogo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ao gbagbe iponju wa."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Tesiwaju, ere daju;"
+          },
+          {
+            "dynamic": null,
+            "text": "Laipe ao ri ewa Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ao silekun ita wura"
+          },
+          {
+            "dynamic": null,
+            "text": "N’biti ao'ma gbe titi."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "’Gba ta ba d’orun rere,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bawo li ayo wa yo ti po to!"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba ta ba ri Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ao yo, ao korin isegun."
+        }
+      ]
+    }
+  }
+}

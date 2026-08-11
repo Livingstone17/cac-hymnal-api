@@ -1,0 +1,160 @@
+{
+  "id": 841,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "6.4.6.4.6.4",
+  "title": "Alejo ni ile ajeji",
+  "scripture": "Eks. 2:22",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Nihin mo j’alejo"
+        },
+        {
+          "dynamic": null,
+          "text": "Orin n’ile;"
+        },
+        {
+          "dynamic": null,
+          "text": "Atipo ni mo nse,"
+        },
+        {
+          "dynamic": null,
+          "text": "Orin n’ile;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ewu on ‘banuje"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa yi mi kakiri,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Orun ni ilu mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "orun n’ile"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "B’iji ba tile nja,"
+        },
+        {
+          "dynamic": null,
+          "text": "Orun n’ile;"
+        },
+        {
+          "dynamic": "di",
+          "text": "Kukuru l’ajo mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Orun n'ile;"
+        },
+        {
+          "dynamic": null,
+          "text": "Iji lile ti nja,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Fe rekoja lo na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o sa dele dandan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Orun n’ile."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "L’odo Olugbala"
+        },
+        {
+          "dynamic": null,
+          "text": "Orun n’ile;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "A o se mi l’ogo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Orun n’ile;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Nib’awon mimo wa"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ehin ’rin-ajo won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti won ni ’simi won,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Nibe n’ile."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Nje nki o kun n’tori"
+        },
+        {
+          "dynamic": null,
+          "text": "Orun n’ile;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun to wu ki nri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Orun n’ile"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Un o sa duro dandan"
+        },
+        {
+          "dynamic": null,
+          "text": "L’otun Oluwa mi:"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Orun ni ilu mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Orun n’ile."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

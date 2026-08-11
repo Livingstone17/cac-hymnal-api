@@ -1,0 +1,141 @@
+{
+  "id": 285,
+  "language": "english",
+  "type": "regular",
+  "category": "SALVATION AND ASSURANCE",
+  "meter": "C.M. & Ref.",
+  "title": "I have a song I love to sing",
+  "scripture": "Psalm 40:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I have a song I love to sing,"
+        },
+        {
+          "dynamic": null,
+          "text": "Since I have been redeemed,"
+        },
+        {
+          "dynamic": null,
+          "text": "Of my Redeemer, Saviour King,"
+        },
+        {
+          "dynamic": null,
+          "text": "Since I have been redeemed."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I have a Christ that satisfies,"
+        },
+        {
+          "dynamic": null,
+          "text": "Since I have been redeemed,"
+        },
+        {
+          "dynamic": null,
+          "text": "To do His will is my highest prize,"
+        },
+        {
+          "dynamic": null,
+          "text": "Since I have been redeemed."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I have a witness bright and clear,"
+        },
+        {
+          "dynamic": null,
+          "text": "Since I have been redeemed,"
+        },
+        {
+          "dynamic": null,
+          "text": "Dispelling ev’ry doubt and fear,"
+        },
+        {
+          "dynamic": null,
+          "text": "Since I have been redeemed."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I have a joy unspeakable,"
+        },
+        {
+          "dynamic": null,
+          "text": "Since I have been redeemed,"
+        },
+        {
+          "dynamic": null,
+          "text": "By the cleansing blood of my Lord,"
+        },
+        {
+          "dynamic": null,
+          "text": "Since I have been redeemed."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I have a home prepared for me,"
+        },
+        {
+          "dynamic": null,
+          "text": "Since I have been redeemed,"
+        },
+        {
+          "dynamic": null,
+          "text": "Where I shall dwell eternally,"
+        },
+        {
+          "dynamic": null,
+          "text": "Since I have been redeemed."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "no": null,
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "Since I have been redeemed,"
+      },
+      {
+        "dynamic": null,
+        "text": "Since I have been redeemed,"
+      },
+      {
+        "dynamic": null,
+        "text": "I will glory in His name;"
+      },
+      {
+        "dynamic": null,
+        "text": "Since I have been redeemed,"
+      },
+      {
+        "dynamic": null,
+        "text": "I will glory in my Saviour’s name."
+      }
+    ]
+  }
+}

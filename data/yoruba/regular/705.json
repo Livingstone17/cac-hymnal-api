@@ -1,0 +1,160 @@
+{
+  "id": 705,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "6.4.6.4.6.6.4",
+  "title": "Beni Oluwa: IWO mope, mofe O.",
+  "scripture": "Jn. 21:15",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ki nfe O si Kristi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nfe O si!"
+        },
+        {
+          "dynamic": null,
+          "text": "Gb’adura ti mo ngba"
+        },
+        {
+          "dynamic": null,
+          "text": "L’or’ ekun mi;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Eyi ni ebe mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nfe O si Kristi:"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nfe O si,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nfe O si."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "L’ekan ohun aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni mo ntoro;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nisiyi, ’WO nikan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni emi nwa;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Eyi l’adurami:"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nfe O si Kristi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nfe O si,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nfe O si."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Je ki ’banuje de"
+        },
+        {
+          "dynamic": null,
+          "text": "At’irora;"
+        },
+        {
+          "dynamic": null,
+          "text": "Didun l’o jise Re"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ise won;"
+        },
+        {
+          "dynamic": "f",
+          "text": "’Gba won mba mi korin:"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nfe O si Kristi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nfe O si,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nfe O si."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Nje, opin emi mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Y'o jiyin Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyi y’o je oro"
+        },
+        {
+          "dynamic": null,
+          "text": "Ikehin mi;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Adura mi y’o je:"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nfe O si Kristi,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Ki nfe O si,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nfe O si."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

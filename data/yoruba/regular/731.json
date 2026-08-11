@@ -1,0 +1,96 @@
+{
+  "id": 731,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "C.M.",
+  "title": "Emi nlepa lati de opin ire-ije ni fun ere ipe giga Olorun.",
+  "scripture": "Fili. 3:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ji, okan mi dide giri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma lepa nso kikan;"
+        },
+        {
+          "dynamic": null,
+          "text": "F’itara sure ije yi,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Fun ade ti ki sa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Awosanma t’o yi wa ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni eleri ’se re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbagbe irin at’eyin wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa ma tesiwaju."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olorun nfohun isoji"
+        },
+        {
+          "dynamic": null,
+          "text": "Ke si o lat’ oke;"
+        },
+        {
+          "dynamic": null,
+          "text": "Tika Re l’O npin ere na,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’oju t’o ns’aferi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olugbala, ’Wo l’o mu mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Bere ’re ’je mi yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbat’ a ba de mi l’ade,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o wole l’ese Re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

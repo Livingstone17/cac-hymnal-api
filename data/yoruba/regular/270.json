@@ -1,0 +1,102 @@
+{
+  "id": 270,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IWA MIMO",
+  "meter": "10.10.10.10 & Ref.",
+  "title": "Nigbati okan ninu WON ripe a mu on larada o pada, o si yin Olorun l’ogo.",
+  "scripture": "Lk. 17:15",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Etutu eje Krist’ t’a ta sile,"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Lori ’gi Kalfari l’o gba mi la,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon mo nfe isun to ju yi lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ekun ibukun Re l’okan mi nfe lati mo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "T’emi l’ayo lat’orisun ife"
+        },
+        {
+          "dynamic": null,
+          "text": "Ebun Orun yi lo wu mi julo."
+        },
+        {
+          "dynamic": null,
+          "text": "Mo si wa ni alafia pipe"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbati emi Re fun mi l’oro ominira."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Iwo fe mo ekun ore Baba?"
+        },
+        {
+          "dynamic": null,
+          "text": "IWO fe gbe n’nu ibu oro Re?"
+        },
+        {
+          "dynamic": "f",
+          "text": "Gbagbo; ileri Re otito ni;"
+        },
+        {
+          "dynamic": null,
+          "text": "Si gba ominira t’o ni ’bukun t’O fi fun O"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Mo ngbe l’aye bi l’orun,"
+      },
+      {
+        "dynamic": null,
+        "text": "Mo f’aye mi fun Jesu,"
+      },
+      {
+        "dynamic": null,
+        "text": "Mo l’ayo ninu ominira ti O fun mi;"
+      },
+      {
+        "dynamic": null,
+        "text": "Oro na ti On ti SO"
+      },
+      {
+        "dynamic": null,
+        "text": "Tija gbogbo ide mi;"
+      },
+      {
+        "dynamic": null,
+        "text": "’Seju kokan aye mi si je ’bukun orun."
+      }
+    ]
+  }
+}

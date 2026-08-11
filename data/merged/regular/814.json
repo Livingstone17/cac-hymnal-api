@@ -1,0 +1,204 @@
+{
+  "id": 814,
+  "type": "regular",
+  "english": {
+    "id": 814,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": "11.12.11.10. & Ref.",
+    "title": "Storms do not alarm me, they sometime must cease",
+    "scripture": "Ps. 91:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Storms do not alarm me, they sometime must cease,"
+          },
+          {
+            "dynamic": null,
+            "text": "Trials cannot harm me, for I have blessed peace;"
+          },
+          {
+            "dynamic": null,
+            "text": "All I’ve left behind me, I long for no more,"
+          },
+          {
+            "dynamic": null,
+            "text": "Better things shall find me on Canaan’s shore."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Troubles do not fret me, they cannot abide,"
+          },
+          {
+            "dynamic": null,
+            "text": "Though they may beset me, in Jesus, I will hide,"
+          },
+          {
+            "dynamic": null,
+            "text": "All the world’s commotion about me may roam,"
+          },
+          {
+            "dynamic": null,
+            "text": "There’s no stormy ocean on Canaan’s shore."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I in grace abiding am trying to stay."
+          },
+          {
+            "dynamic": null,
+            "text": "In the shadow hiding of Canaan's perfect day"
+          },
+          {
+            "dynamic": null,
+            "text": "All I trust may fail me, ‘twill matter no more."
+          },
+          {
+            "dynamic": null,
+            "text": "Nothing can assail me on Canaan's shore."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Let those who will stay in Egypt land,"
+        },
+        {
+          "dynamic": null,
+          "text": "I am bound for Canaan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Where milk and honey flowing, shall every need Supply;"
+        },
+        {
+          "dynamic": null,
+          "text": "All battles fought and the vict’ry won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Peace and joy my portion,"
+        },
+        {
+          "dynamic": null,
+          "text": "My soul shall rest on its shore by and by."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 814,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "11.12.11.10 & Ref.",
+    "title": "Nitoto Oun o gba O LOWO ikekun awon peyepeye.",
+    "scripture": "OD. 91:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Eru ’ji ko ba mi, won yoo dekun;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Danwo ko le pa mi, ’tori mo l’alafia;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogb’ohun ti mo ko sile, nko fe mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o r’ohun to ju won lo ni Kenan'"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Wahala ko ni pa, ko le duro pe;"
+          },
+          {
+            "dynamic": null,
+            "text": "Won le wa yi mi ka, un o sa s’odo Jesu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogb’aye le daru, ko si mi titi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko si iji ni ebute Kenan’"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "N’nu opo ore-ofe, emi fe wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Li abe ojiji ti Kenan’ ti o pe;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo ’gbekele mi le ye, ko je nkan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko s’ohun to le se mi ni Kenan’ ."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Awon to fe le duro n’Egypt,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi nlo si Kenan’"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibi wara at’oyin, yoo te wa l’orun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lehin ajasegun, ayo at’alafia je temi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan mi yo simi l’ebute Re."
+        }
+      ]
+    }
+  }
+}

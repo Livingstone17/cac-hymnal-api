@@ -1,0 +1,117 @@
+{
+  "id": 163,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IBI ATI ISE JESU",
+  "meter": "11.10.11.10",
+  "title": "Awa ti ri irawo Re ni ila orun, Awa si wa lati f’oribale fun u.",
+  "scripture": "Mat. 2:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Irawo owuro Ologo julo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tan si okunkun wa, ran wa lowo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Irawo ti ns’amona ero l’ona,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sin wa de ibi t’Olugbala wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "O dubule jeje ni ibusun Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "A te sile larin awpn eran;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon angeli njuba Re b’O ti nsun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eleda, Oba, Olugbala wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ko ha ye k’a mu ore didun wa fun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Orun didun t’o nta sansan t’Edomu’,"
+        },
+        {
+          "dynamic": null,
+          "text": "Isura lat’oke, pearli lat’ okun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojia lat’igbo, wura inu ’le"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Lasan n’isura je, lasan l’ebun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’a ko ba sin l’emi at’ otito."
+        },
+        {
+          "dynamic": "mf",
+          "text": "’Yebiye loju Re b’a f’okan wa fun;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Owon julo l’adura otosi."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "irawo Owuro Ologo julo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tan si okunkun wa, ran wa L’OWO;"
+        },
+        {
+          "dynamic": null,
+          "text": "Irawo ti nsamona ero l’ona,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sin wa de ibi t’Olugbala wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

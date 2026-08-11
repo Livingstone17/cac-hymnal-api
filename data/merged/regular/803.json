@@ -1,0 +1,196 @@
+{
+  "id": 803,
+  "type": "regular",
+  "english": {
+    "id": 803,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": "C.M.",
+    "title": "God doth see all the work we do",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "God doth see all the work we do"
+          },
+          {
+            "dynamic": null,
+            "text": "They are not hid from him"
+          },
+          {
+            "dynamic": null,
+            "text": "And all the thoughts down deep within"
+          },
+          {
+            "dynamic": null,
+            "text": "Are all well known to Him."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We cannot hide our sins from him"
+          },
+          {
+            "dynamic": null,
+            "text": "He knows them every one,"
+          },
+          {
+            "dynamic": null,
+            "text": "We lie and we deceive ourselves"
+          },
+          {
+            "dynamic": null,
+            "text": "If we think He knows not."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All things are manifest to Him"
+          },
+          {
+            "dynamic": null,
+            "text": "With whom we have to do,"
+          },
+          {
+            "dynamic": null,
+            "text": "Both night and day, darkness and light"
+          },
+          {
+            "dynamic": null,
+            "text": "Are the same in His sight."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O God, let us remember that"
+          },
+          {
+            "dynamic": null,
+            "text": "Your eyes are e’er on us"
+          },
+          {
+            "dynamic": null,
+            "text": "And help us, Lord, always to fear"
+          },
+          {
+            "dynamic": null,
+            "text": "Not to sin against Thee."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 803,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "C.M",
+    "title": "Oju Oluwa mbe nibi gbogbo.",
+    "scripture": "Owe. 15:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ise gbogbo ti awa nse,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni Olorun ti ri;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ero gbogbo t’o wa ninu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni Olorun si mo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "A ko le f’ese wa pamo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo won l’O ti mo:"
+          },
+          {
+            "dynamic": null,
+            "text": "A npuro, a ntan ’ra wa je,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’a ro pe ko mo won."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ohun gbogbo han ni gbangba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni oju Olorun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Okunkun ati imole,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si ri bakanna fun."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Olorun, je k’a ranti pe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oju re si ri wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Si je ki awa k’o beru'"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati dese si O."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

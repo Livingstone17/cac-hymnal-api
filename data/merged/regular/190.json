@@ -1,0 +1,198 @@
+{
+  "id": 190,
+  "type": "regular",
+  "english": {
+    "id": 190,
+    "language": "english",
+    "type": "regular",
+    "category": "JUDGMENT DAY",
+    "meter": "8.8.7.",
+    "title": "Day of wrath O day of mourning",
+    "scripture": "1 Chron 16:33",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Day of wrath O day of mourning"
+          },
+          {
+            "dynamic": null,
+            "text": "See the fulfilled prophet’s warning"
+          },
+          {
+            "dynamic": null,
+            "text": "Heaven and earth to ashes burning"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Wondrous sound the trumpet flingeth"
+          },
+          {
+            "dynamic": null,
+            "text": "Through the earths sepulchre it ringeth"
+          },
+          {
+            "dynamic": null,
+            "text": "All before the throne it bringeth"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lo! the book exactly worded"
+          },
+          {
+            "dynamic": null,
+            "text": "Wherein all had been recorded"
+          },
+          {
+            "dynamic": null,
+            "text": "Thence shall judgement be awarded?"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Death is struck the nature quaking"
+          },
+          {
+            "dynamic": null,
+            "text": "All creation is awaking"
+          },
+          {
+            "dynamic": null,
+            "text": "To its judge an answer making"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When the judge His seat attaineth"
+          },
+          {
+            "dynamic": null,
+            "text": "And each hidden deed arraigneth"
+          },
+          {
+            "dynamic": null,
+            "text": "Nothing unaveng’d remaineth"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 190,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE SI IRONUPIWADA",
+    "meter": "8.8.8.",
+    "title": "Nitoriti O mbo wa se idajo aye.",
+    "scripture": "I Kro. 16:33",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ojo ’binu, ojo aro;"
+          },
+          {
+            "dynamic": null,
+            "text": "T asotele Woli ni se,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti orun at’ aye njona."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Iro iyanu, fere dun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ja gbogbo iboji aye;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo eda wa ’waju Re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Oro ti mbe ninu ’wena,"
+          },
+          {
+            "dynamic": "p",
+            "text": "A ko Won sile lesese;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati fi ’dajo f’eniyan."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ikede, ’rokeke b’aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won ji kuro n’nu orun won"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati je ’pe Onidajo."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Onidajo ododo nla!"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Fun mi l’ebun ’dariji Re,"
+          },
+          {
+            "dynamic": "p",
+            "text": "K’ojo esan to de ba mi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

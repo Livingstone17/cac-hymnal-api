@@ -1,0 +1,117 @@
+{
+  "id": 678,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IYASIMIMO",
+  "meter": "7.7.7.7.",
+  "title": "Awon aguntan mi kin yio segbe.",
+  "scripture": "Jn. 10:28",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Tire laelae l'awa se"
+        },
+        {
+          "dynamic": null,
+          "text": "Baba, Olorun ife;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Je k’aje Tire titi"
+        },
+        {
+          "dynamic": null,
+          "text": "L'aye yi, ati laelae."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Tire laelae, l'awa se"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma toju wa la'ye yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo iye, Ona, Oto,"
+        },
+        {
+          "dynamic": null,
+          "text": "To wa si ilu orun."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Tire laelae: Abukun"
+        },
+        {
+          "dynamic": null,
+          "text": "L'awon t’ose simi won!"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Olugbala, Ore wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba 'ja wa ja de opin."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Tire laelae:- Jesu pa"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon agutan Re mo,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "L'abe iso rere Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni k'o pa gbogbo wa mo."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Tire laelae:- Aini wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni o je aniyan Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "O ti f’ese wa ji wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "To wa si ibugbe Re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

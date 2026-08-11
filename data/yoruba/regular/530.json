@@ -1,0 +1,159 @@
+{
+  "id": 530,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "C.M.",
+  "title": "Nitori ibi hiha li enu ona na ati toro loju ona na ti o lo si ibi iye",
+  "scripture": "Mat. 7:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ona kan lo ntoka s’orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Isina ni ’yoku"
+        },
+        {
+          "dynamic": null,
+          "text": "Hiha si l’oju ona na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon Kristian lo fe."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Lat’ aye o lo tarata"
+        },
+        {
+          "dynamic": null,
+          "text": "O si la ewu lo;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Awon ti nfi ’gboya rin in,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o d’orun nikehin."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Awon ewe yo ha ti se"
+        },
+        {
+          "dynamic": null,
+          "text": "Le la ewu yi ja;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Tori idekun po l'ona"
+        },
+        {
+          "dynamic": null,
+          "text": "F’awon odomode."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Gbigboro l’ona t’opo nrin"
+        },
+        {
+          "dynamic": null,
+          "text": "O si teju pelu"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo si mo pe lati d’ese"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni won se nrin nibe."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Sugbon kese mi ma ba ye"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nma si sako lo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa jo s’oluto mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi ki o sina."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Nje mo le lo laisi ’ foya"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ngbekel’ oro Re"
+        },
+        {
+          "dynamic": "p",
+          "text": "Apa Re y’o s’agutan Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’O si ko won dele."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Beni uno la ewu yi ja"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa itoju Re;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Un o tejumo ’bode orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi uno fi wole."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

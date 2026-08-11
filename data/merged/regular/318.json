@@ -1,0 +1,318 @@
+{
+  "id": 318,
+  "type": "regular",
+  "english": {
+    "id": 318,
+    "language": "english",
+    "type": "regular",
+    "category": "THE PASSION",
+    "meter": "8.8.8.8.8.8.",
+    "title": "And can it be that I should gain",
+    "scripture": "Rom. 5:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And can it be that I should gain"
+          },
+          {
+            "dynamic": null,
+            "text": "An interest in the Saviours blood?"
+          },
+          {
+            "dynamic": null,
+            "text": "Died for me who caused his pain,"
+          },
+          {
+            "dynamic": null,
+            "text": "For me who him to death pursued?"
+          },
+          {
+            "dynamic": null,
+            "text": "Amazing love, how can it be"
+          },
+          {
+            "dynamic": null,
+            "text": "That thou, my God, shouldst die for me?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "'Tis mystery all: the Immortal dies!"
+          },
+          {
+            "dynamic": null,
+            "text": "Who can explore his strange design?"
+          },
+          {
+            "dynamic": null,
+            "text": "In vain, the firstborn seraph tries"
+          },
+          {
+            "dynamic": null,
+            "text": "to sound the depths of love divine."
+          },
+          {
+            "dynamic": null,
+            "text": "'Tis mercy all! Let earth adore;"
+          },
+          {
+            "dynamic": null,
+            "text": "Let angel minds inquire no more."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He left His Father’s throne above"
+          },
+          {
+            "dynamic": null,
+            "text": "So free, so infinite His grace—"
+          },
+          {
+            "dynamic": null,
+            "text": "Emptied Himself of all but love,"
+          },
+          {
+            "dynamic": null,
+            "text": "And bled for Adam’s helpless race:"
+          },
+          {
+            "dynamic": null,
+            "text": "’Tis mercy all, immense and free,"
+          },
+          {
+            "dynamic": null,
+            "text": "For O my God, it found out me!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Long my imprisoned spirit lay,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fast bound in sin and nature’s night;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thine eye diffused a quickening ray—"
+          },
+          {
+            "dynamic": null,
+            "text": "I woke, the dungeon flamed with light;"
+          },
+          {
+            "dynamic": null,
+            "text": "My chains fell off, my heart was free,"
+          },
+          {
+            "dynamic": null,
+            "text": "I rose, went forth, and followed Thee."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "No condemnation now I dread;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus, and all in Him, is mine;"
+          },
+          {
+            "dynamic": null,
+            "text": "Alive in Him, my living Head,"
+          },
+          {
+            "dynamic": null,
+            "text": "And clothed in righteousness divine,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bold I approach th’eternal throne,"
+          },
+          {
+            "dynamic": null,
+            "text": "And claim the crown, through Christ my own."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 318,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IYA JESU",
+    "meter": "8.8.8.8.8.8.",
+    "title": "Nigbati awaje elese, Kristi ku fun wa.",
+    "scripture": "Rom. 5:8.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "O ha le je pe mo n’ipin"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu eje Olugbala?"
+          },
+          {
+            "dynamic": null,
+            "text": "P’O ku f’emi t’O da loro,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o lepa Re doju iku?"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ife’yanu! ehati se"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ’Wo Olorun ku fun mi?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Ohun ’jinle! Olorun ku!"
+          },
+          {
+            "dynamic": null,
+            "text": "Tani mo odi ete Re?"
+          },
+          {
+            "dynamic": null,
+            "text": "Lasan l’angeli ta ko da"
+          },
+          {
+            "dynamic": null,
+            "text": "Nfe mo, ’jinle ife mimo!"
+          },
+          {
+            "dynamic": null,
+            "text": "Anu sa ni! k’aye juba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki angeli ma wadi mo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "O f’ite Baba Re sile,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ore-ofe Re ko lopin!"
+          },
+          {
+            "dynamic": null,
+            "text": "O bo gbogb’ ogo Re sile,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ku fun ’ran omo Adam,"
+          },
+          {
+            "dynamic": null,
+            "text": "Anu sa ni, laini iwon;"
+          },
+          {
+            "dynamic": "f",
+            "text": "L’O wa mi ri, Olorun mi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "O pe ta ti de emi mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Sinsin l’o kun ewon see;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oju Re tan ’mole iye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo taji, tubu si mole;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ewon mi bo, mo d’ominira"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo dide, mo si nto leyin."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Emi ko jaya ebi mo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Temi ni Krist, patapata!"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Mo ye ninu Olori mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "A f’ododo orun WO mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "N’igboya, mo sunmo ite,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo gba ade, lagbara Kristi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

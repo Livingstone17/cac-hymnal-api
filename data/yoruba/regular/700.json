@@ -1,0 +1,123 @@
+{
+  "id": 700,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IFE OLORUN",
+  "meter": "7.6.7.6.D.",
+  "title": "Olorun fe araiye to be ge ti O fi Omo bibi re kan soso fun ni.",
+  "scripture": "Jn. 3:16",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olorun fe araye,"
+        },
+        {
+          "dynamic": null,
+          "text": "O fe tobee ge,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O ran Omo Re w’aye"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O ku fun elese;"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun ti mo tele"
+        },
+        {
+          "dynamic": "p",
+          "text": "Pe, emi o se si"
+        },
+        {
+          "dynamic": null,
+          "text": "Ofin ati ife Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "IWO ha fe Mi bi?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Loto, Olorun fe mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ani-ani ko si,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon t’o yipada si,"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbala ni won ri:"
+        },
+        {
+          "dynamic": "pp",
+          "text": "Wo! Jesu Kristi jiya,"
+        },
+        {
+          "dynamic": null,
+          "text": "Igi l’a kan a mo:"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo! eje Re ti o nsan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo! ro! Ma d’ese mo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Jesu s’agbelebu Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o kan ese mi mo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Labe agbelebu Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o we ese mi nu;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Nigbat’ emi o ri O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni orun rere Re,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Nki yio dekun yin O,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ogo at’ola Re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

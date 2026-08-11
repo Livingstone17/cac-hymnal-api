@@ -1,0 +1,83 @@
+{
+  "id": 203,
+  "language": "english",
+  "type": "regular",
+  "category": "INVITATION",
+  "meter": "8.6.8.6.4.",
+  "title": "Return, O wanderer, to thy home",
+  "scripture": "Hosea 14:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Return, O wanderer, to thy home,"
+        },
+        {
+          "dynamic": null,
+          "text": "Thy Father calls for thee"
+        },
+        {
+          "dynamic": null,
+          "text": "No longer now an exile roam"
+        },
+        {
+          "dynamic": null,
+          "text": "In guilt and misery."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Return O wanderer, to thy home,"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Tis Jesus calls for thee:"
+        },
+        {
+          "dynamic": null,
+          "text": "The Spirit and the bride say, Come,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oh, now for refuge flee:"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Return, O wanderer, to thy home,"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Tis madness to delay;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "There are no pardons in the tomb,"
+        },
+        {
+          "dynamic": null,
+          "text": "And brief is mercy’s day:"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "no": null,
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Return, return."
+      }
+    ]
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "id": 494,
+  "type": "regular",
+  "english": {
+    "id": 494,
+    "language": "english",
+    "type": "regular",
+    "category": "THE BLOOD OF CHRIST",
+    "meter": null,
+    "title": "What can wash away my sin?",
+    "scripture": "1 John 1:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "What can wash away my sin?"
+          },
+          {
+            "dynamic": null,
+            "text": "Nothing but the blood of Jesus!"
+          },
+          {
+            "dynamic": null,
+            "text": "What can make me whole again?"
+          },
+          {
+            "dynamic": null,
+            "text": "Nothing but the blood of Jesus!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "For my cleansing this I see,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nothing but the blood of Jesus!"
+          },
+          {
+            "dynamic": null,
+            "text": "For my pardon this my plea,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nothing but the blood of Jesus!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Nothing can for sin atone,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nothing but the blood of Jesus!"
+          },
+          {
+            "dynamic": null,
+            "text": "Nought of good that I have done,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nothing but the blood of Jesus!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "This is all my hope and peace,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nothing but the blood of Jesus!"
+          },
+          {
+            "dynamic": null,
+            "text": "This is all my righteousness,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nothing but the blood of Jesus!"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oh, precious is the flow"
+        },
+        {
+          "dynamic": null,
+          "text": "That makes me white as snow!"
+        },
+        {
+          "dynamic": null,
+          "text": "No other fount I know,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nothing but the blood of Jesus!"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 494,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "7.8.7.8.7. & Ref.",
+    "title": "Eje Jesu Kristi ni nwe wa nu kuro ninu ese wa gbogbo.",
+    "scripture": "IJn. 1:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Kil’o le w’ese minu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko si lehin eje Jesu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki l’o tun le wo mi san,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko si lehin eje Jesu."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Fun wenumo mi, nko ri"
+          },
+          {
+            "dynamic": null,
+            "text": "’Kan mi, lehin eje Jesu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun ti mo gbekele"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ’dariji, l'eje Jesu"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Etutu f’ese ko si,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko si lehin eje Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "lse rere kan ko si,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko si lehin eje Jesu."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Gbogbo igbekele mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ireti mi l’eje Jesu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo ododo mi ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eje, kiki eje Jesu."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "A! eje ’yebiye,"
+        },
+        {
+          "dynamic": null,
+          "text": "To mu mi fun bi sno"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’isun miran mo."
+        },
+        {
+          "dynamic": null,
+          "text": "Ko si lehin eje Jesu"
+        }
+      ]
+    }
+  }
+}

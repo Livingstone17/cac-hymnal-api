@@ -1,0 +1,96 @@
+{
+  "id": 862,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA FUN IJO ATI Orile-EDE",
+  "meter": "C.M.",
+  "title": "Dide, Oluwa, Olorun gbe owo Re soke: mase gbagbe oluponju:",
+  "scripture": "OD. 10:12",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Olorun, ’ranwo eni Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Reti wa n’igba ’bi,"
+        },
+        {
+          "dynamic": null,
+          "text": "A gba ’WO Eni Airi gbo,"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Awa nwa O sibe"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ese ti awon elese"
+        },
+        {
+          "dynamic": null,
+          "text": "Nfojudi ipa Re,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Ti won si nhale b’enipe"
+        },
+        {
+          "dynamic": null,
+          "text": "’WO ko ri ese won?"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oluwa, dide k’o gba wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "A m’oran wa t’o wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ododo at’ipa j’oba,"
+        },
+        {
+          "dynamic": null,
+          "text": "’WO nikan li Oba."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "IWO mo gbogbo ife wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Ranwo Re wa n’tosi"
+        },
+        {
+          "dynamic": null,
+          "text": "Pese okan wa fadura,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si gba adura wa;"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

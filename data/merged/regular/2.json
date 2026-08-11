@@ -1,0 +1,265 @@
+{
+  "id": 2,
+  "type": "regular",
+  "english": {
+    "id": 2,
+    "language": "english",
+    "type": "regular",
+    "category": "MORNING HYMNS",
+    "meter": "8.7.8.7.D.",
+    "title": "Love divine, all loves excelling",
+    "scripture": "Ps. 106:4",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Love divine, all loves excelling,"
+          },
+          {
+            "dynamic": null,
+            "text": "Joy of heaven to earth come down;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fix in us thy humble dwelling;"
+          },
+          {
+            "dynamic": null,
+            "text": "All thy faithful mercies crown!"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus, Thou art all compassion,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pure unbounded love Thou art;"
+          },
+          {
+            "dynamic": null,
+            "text": "Visit us with Thy salvation;"
+          },
+          {
+            "dynamic": null,
+            "text": "Enter every trembling heart."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, Almighty to deliver,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let us all Thy life receive;"
+          },
+          {
+            "dynamic": null,
+            "text": "Suddenly return and never,"
+          },
+          {
+            "dynamic": null,
+            "text": "Never more Thy temples leave."
+          },
+          {
+            "dynamic": null,
+            "text": "Thee we would be always blessing,"
+          },
+          {
+            "dynamic": null,
+            "text": "Serve Thee as Thy hosts above,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pray and praise Thee without ceasing,"
+          },
+          {
+            "dynamic": null,
+            "text": "Glory in Thy perfect love."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Finish, then, Thy new creation;"
+          },
+          {
+            "dynamic": null,
+            "text": "Pure and spotless let us be."
+          },
+          {
+            "dynamic": null,
+            "text": "Let us see Thy great salvation"
+          },
+          {
+            "dynamic": null,
+            "text": "Perfectly restored in Thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "Changed from glory into glory,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till in heaven we take our place,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till we cast our crowns before Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lost in wonder, love, and praise."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 2,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN OWURO",
+    "meter": "8.7.8.7",
+    "title": "Oluwa fi igbala Re be mi wo",
+    "scripture": "OD 106:4",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ife orun lail’egbe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayo orun sokale,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi okan wa se ‘bugbe Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Se asetan anu Re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesu Iwo ni alanu"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo l’onibu ife"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Fi igbala Re be wa wo"
+          },
+          {
+            "dynamic": null,
+            "text": "M’okan eru wa duro"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Wa, Olodumare, gba wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun wa l’ore-ofe Re."
+          },
+          {
+            "dynamic": null,
+            "text": "L’ojiji ni k’o pada wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma si fi wa sile mo;"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Iwo l’a o ma yin titi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi won ti’nse ni orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Iyin wa ki yoo lopin"
+          },
+          {
+            "dynamic": null,
+            "text": "A o s’ogo n’nu ‘fe Re."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "S’asepe awa eda Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Je k’awa lailabawon"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a ri titobi ‘gbala Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Li aritan ninu Re."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Mu wa lat’ogo de ogo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi di ibugbe wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Toa fi ade wa juba Re"
+          },
+          {
+            "dynamic": null,
+            "text": "N’iyanu, ife, iyin."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

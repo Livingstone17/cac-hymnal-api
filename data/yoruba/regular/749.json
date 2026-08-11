@@ -1,0 +1,123 @@
+{
+  "id": 749,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "7.6.7.6.D.",
+  "title": "Ki eyin ki o fi ara nyin fun Olorun li ebo aaye",
+  "scripture": "Rom. 12:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Emi, okan at’ara;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu mo fi fun O;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ebo mimo lati"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma je Tire titi,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Mo fi ara mi rubo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu Tire l’emi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ’gbagbo mi mase ye"
+        },
+        {
+          "dynamic": "di",
+          "text": "Se mi n’tire nikan."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu, Olugbala nla,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo gbeke mi le O;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo wa igbala nla Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo bere ’leri Re;"
+        },
+        {
+          "dynamic": "di",
+          "text": "Mo gba aya ara mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Kuro labe ese;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo fi fun b’ohun elo"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati lo si segun."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Mo f’ise t’ara sile"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nle wa l’odo RE,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu Olugbala mi,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "F’emi Re sinu mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Tire li emi, Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a f’eje Re we mo"
+        },
+        {
+          "dynamic": null,
+          "text": "T’Emi ti ya si mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ebo fun Olorun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

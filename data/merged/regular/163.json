@@ -1,0 +1,238 @@
+{
+  "id": 163,
+  "type": "regular",
+  "english": {
+    "id": 163,
+    "language": "english",
+    "type": "regular",
+    "category": "EPIPHANY",
+    "meter": "11.10.11.10.",
+    "title": "Brightest and best of the sons of the morning,",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Brightest and best of the sons of the morning,"
+          },
+          {
+            "dynamic": null,
+            "text": "Dawn on our darkness and lend us Thine aid;"
+          },
+          {
+            "dynamic": null,
+            "text": "Star of the East, the horizon adorning,"
+          },
+          {
+            "dynamic": null,
+            "text": "Guide where our infant Redeemer is laid."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Cold on His cradle the dewdrops are shining;"
+          },
+          {
+            "dynamic": null,
+            "text": "Low lies His head with the beasts of the stall;"
+          },
+          {
+            "dynamic": null,
+            "text": "Angels adore Him in slumber reclining,"
+          },
+          {
+            "dynamic": null,
+            "text": "Maker and Monarch and Savior of all!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Say, shall we yield Him, in costly devotion,"
+          },
+          {
+            "dynamic": null,
+            "text": "Odors of Edom and offerings divine?"
+          },
+          {
+            "dynamic": null,
+            "text": "Gems of the mountain and pearls of the ocean,"
+          },
+          {
+            "dynamic": null,
+            "text": "Myrrh from the forest, or gold from the mine?"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Vainly we offer each ample oblation,"
+          },
+          {
+            "dynamic": null,
+            "text": "Vainly with gifts would His favor secure;"
+          },
+          {
+            "dynamic": null,
+            "text": "Richer by far is the heart’s adoration,"
+          },
+          {
+            "dynamic": null,
+            "text": "Dearer to God are the prayers of the poor."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Brightest and best of the sons of the morning,"
+          },
+          {
+            "dynamic": null,
+            "text": "Dawn on our darkness and lend us Thine aid;"
+          },
+          {
+            "dynamic": null,
+            "text": "Star of the East, the horizon adorning,"
+          },
+          {
+            "dynamic": null,
+            "text": "Guide where our infant Redeemer is laid."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 163,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IBI ATI ISE JESU",
+    "meter": "11.10.11.10",
+    "title": "Awa ti ri irawo Re ni ila orun, Awa si wa lati f’oribale fun u.",
+    "scripture": "Mat. 2:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Irawo owuro Ologo julo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tan si okunkun wa, ran wa lowo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Irawo ti ns’amona ero l’ona,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sin wa de ibi t’Olugbala wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "O dubule jeje ni ibusun Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "A te sile larin awpn eran;"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon angeli njuba Re b’O ti nsun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eleda, Oba, Olugbala wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ko ha ye k’a mu ore didun wa fun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Orun didun t’o nta sansan t’Edomu’,"
+          },
+          {
+            "dynamic": null,
+            "text": "Isura lat’oke, pearli lat’ okun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ojia lat’igbo, wura inu ’le"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Lasan n’isura je, lasan l’ebun wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’a ko ba sin l’emi at’ otito."
+          },
+          {
+            "dynamic": "mf",
+            "text": "’Yebiye loju Re b’a f’okan wa fun;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Owon julo l’adura otosi."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "irawo Owuro Ologo julo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tan si okunkun wa, ran wa L’OWO;"
+          },
+          {
+            "dynamic": null,
+            "text": "Irawo ti nsamona ero l’ona,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sin wa de ibi t’Olugbala wa."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

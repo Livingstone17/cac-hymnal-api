@@ -1,0 +1,94 @@
+{
+  "id": 403,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "8.6.8.6.6.6. & Ref.",
+  "title": "Nitori Oro Olorun ye, o si li agbara.",
+  "scripture": "Heb. 4:12",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "E tun won ko fun mi, ki ngbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro ’yanu t’iye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki ntubo gbadun won si"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro ’yanu t’iye,"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Krist’ Olubukun ti fun wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro ’yanu t’iye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Elese gbo ‘pe ife na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro ’yanu t’iye;"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gbe ohun ihinrere na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro ’yanu t’iye"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ‘dariji lo gbogb’eda"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro ‘yanu t’iye"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "ORO iye didun,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ti nko ni ni’gbagbo,"
+      },
+      {
+        "dynamic": "cr",
+        "text": "Oro didun, Oro 'yanu,"
+      },
+      {
+        "dynamic": "f",
+        "text": "Oro ’yanu t’iye."
+      }
+    ]
+  }
+}

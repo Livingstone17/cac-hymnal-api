@@ -1,0 +1,138 @@
+{
+  "id": 978,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IDAPO AWON ENIA OLORUN",
+  "meter": "C.M.",
+  "title": "Idile kan li orun ati li aiye.",
+  "scripture": "Efe. 3:15",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wa, k’a da m’awon ore wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti won ti jere na;"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ife k’a f’okan ba won lo"
+        },
+        {
+          "dynamic": null,
+          "text": "S’ode orun l’ohun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "K’awon t’aye, d’orin won mo"
+        },
+        {
+          "dynamic": null,
+          "text": "T’awon t’o lo s’ogo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa l’aye, awon l’orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan ni gbogbo wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Idile kan n’nu Krist’, ni wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ijo kan l’a si je;"
+        },
+        {
+          "dynamic": "di",
+          "text": "Isan omi kan l’o ya wa!"
+        },
+        {
+          "dynamic": "p",
+          "text": "Isan omi iku"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Egbe ogun kan t’Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ase Re l’a si nse;"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Apakan ti wo ‘do na ja,"
+        },
+        {
+          "dynamic": null,
+          "text": "Apakan nwo lowo!"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Emi wa fere dapo na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o gb’ade bi ti won;"
+        },
+        {
+          "dynamic": "f",
+          "text": "A o yo s’ami Balogun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati gbo ipe Re"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Jesu, so wa, s’amona wa"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Gbat’ oniko ba de"
+        },
+        {
+          "dynamic": "f",
+          "text": "Oluwa pin omi meji,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu wa gunle l’ayo"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

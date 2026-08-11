@@ -1,0 +1,234 @@
+{
+  "id": 320,
+  "type": "regular",
+  "english": {
+    "id": 320,
+    "language": "english",
+    "type": "regular",
+    "category": "THE PASSION",
+    "meter": null,
+    "title": "Christ our Redeemer died on the cross",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Christ our Redeemer died on the cross,"
+          },
+          {
+            "dynamic": null,
+            "text": "Died for the sinner, paid all his due;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sprinkle your soul with the blood of the Lamb,"
+          },
+          {
+            "dynamic": null,
+            "text": "And I will pass, will pass over you."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Chiefest of sinners, Jesus will save;"
+          },
+          {
+            "dynamic": null,
+            "text": "All He has promised, that will He do;"
+          },
+          {
+            "dynamic": null,
+            "text": "Wash in the fountain opened for sin,"
+          },
+          {
+            "dynamic": null,
+            "text": "And I will pass, will pass over you."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Judgment is coming, all will be there,"
+          },
+          {
+            "dynamic": null,
+            "text": "Each one receiving justly his due;"
+          },
+          {
+            "dynamic": null,
+            "text": "Hide in the saving, sin-cleansing blood,"
+          },
+          {
+            "dynamic": null,
+            "text": "And I will pass, will pass over you."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh great compassion! O boundless love!"
+          },
+          {
+            "dynamic": null,
+            "text": "O loving kindness, faithful and true!"
+          },
+          {
+            "dynamic": null,
+            "text": "Find peace and shelter under the blood,"
+          },
+          {
+            "dynamic": null,
+            "text": "And I will pass, will pass over you."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "When I see the blood,"
+        },
+        {
+          "dynamic": null,
+          "text": "When I see the blood,"
+        },
+        {
+          "dynamic": null,
+          "text": "When I see the blood,"
+        },
+        {
+          "dynamic": null,
+          "text": "I will pass, I will pass over you."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 320,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IYA JESU",
+    "meter": "9.9.9.9. & Ref.",
+    "title": "Nigbati emi ba ri eje na, emi o re nyin koja.",
+    "scripture": "Eks. 12:13.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "K risti ku l’ori agbelebu,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ku fun igbese elese"
+          },
+          {
+            "dynamic": null,
+            "text": "F’e j’Odagutan we okan re,"
+          },
+          {
+            "dynamic": null,
+            "text": "On yoo si re yin koja lo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu y’O gbeni to buru ju,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yio mu gbogbo ileri se,"
+          },
+          {
+            "dynamic": null,
+            "text": "We n’nu orisun iwenumo,"
+          },
+          {
+            "dynamic": null,
+            "text": "On yio si re yin koja lo"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Idajo mbp fun gbogbo aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olukuluku y’o gba ere,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’eje ’wenumo se abo re,"
+          },
+          {
+            "dynamic": null,
+            "text": "On yio si re yin koja lo."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "A! anu at’ife ailopin,"
+          },
+          {
+            "dynamic": null,
+            "text": "A! inu rere at’otito,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa alafia n’nu eje na,"
+          },
+          {
+            "dynamic": null,
+            "text": "On yio si re yin koja lo."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "’Gba to ba ri eje,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba to ba ri eje,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba to ba ri eje,"
+        },
+        {
+          "dynamic": null,
+          "text": "0n yio re yin koja lo."
+        }
+      ]
+    }
+  }
+}

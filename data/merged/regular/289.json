@@ -1,0 +1,185 @@
+{
+  "id": 289,
+  "type": "regular",
+  "english": {
+    "id": 289,
+    "language": "english",
+    "type": "regular",
+    "category": "CHILDREN'S HYMN",
+    "meter": "7.7.7.7. & Ref.",
+    "title": "Children of Jerusalem",
+    "scripture": "Matthew 21:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Children of Jerusalem"
+          },
+          {
+            "dynamic": null,
+            "text": "Sang the praise of Jesus’ Name:"
+          },
+          {
+            "dynamic": null,
+            "text": "Children, too, of modern days"
+          },
+          {
+            "dynamic": null,
+            "text": "Join to sing the Saviour’s praise."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We are taught to love the Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "We are taught to read His Word;"
+          },
+          {
+            "dynamic": null,
+            "text": "We are taught the way to Heav’n:"
+          },
+          {
+            "dynamic": null,
+            "text": "Praise for all to God be giv’n."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Parents, teachers, old and young,"
+          },
+          {
+            "dynamic": null,
+            "text": "All unite to swell the song;"
+          },
+          {
+            "dynamic": null,
+            "text": "Higher and yet higher rise,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till hosannas fill the skies."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Hark, hark, hark, while infant voices sing,"
+        },
+        {
+          "dynamic": null,
+          "text": "Hark, hark, hark, while infant voices sing"
+        },
+        {
+          "dynamic": null,
+          "text": "Loud hosannas, loud hosannas,"
+        },
+        {
+          "dynamic": null,
+          "text": "Loud hosannas to our King."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 289,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "OSE MIMO",
+    "meter": "7.7.7.7. & Ref.",
+    "title": "Lati enu awon omo owo ati omo omu ni Iwo ti mu iyin pe",
+    "scripture": "Mat. 21:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Awon ewe Salemu,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Korin yin oko Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa ewe t’isiyi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jumo yin Olugbala"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "A ko wa k’a f’Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’asi ma ka oro Re,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "A f ona orun han wa!"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ogo ni fun Olorun!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "K’oluko, t’agba t’ewe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jumo gbe orin na ga,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Loke-loke, k’o ma ho"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki Hosana de orun."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gbo, b’awon ewe ti nko"
+        },
+        {
+          "dynamic": null,
+          "text": "Hosana si Oba wa."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "id": 794,
+  "type": "regular",
+  "english": {
+    "id": 794,
+    "language": "english",
+    "type": "regular",
+    "category": "DISCIPLESHIP",
+    "meter": "11.11.11.11. & Ref.",
+    "title": "Anywhere with Jesus I can safely go",
+    "scripture": "Matt 8:19",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Anywhere with Jesus I can safely go,"
+          },
+          {
+            "dynamic": null,
+            "text": "Anywhere He leads me in this world below."
+          },
+          {
+            "dynamic": null,
+            "text": "Anywhere without Him, dearest joys would fade;"
+          },
+          {
+            "dynamic": null,
+            "text": "Anywhere with Jesus I am not afraid."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Anywhere with Jesus I am not alone,"
+          },
+          {
+            "dynamic": null,
+            "text": "Other friends may fail me, He is still my own."
+          },
+          {
+            "dynamic": null,
+            "text": "Though His hand may lead me over dreary way,"
+          },
+          {
+            "dynamic": null,
+            "text": "Anywhere with Jesus is a house of praise."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Anywhere with Jesus I can go to sleep,"
+          },
+          {
+            "dynamic": null,
+            "text": "When the darkling shadows round about me creep"
+          },
+          {
+            "dynamic": null,
+            "text": "Knowing I shall waken never more to roam,"
+          },
+          {
+            "dynamic": null,
+            "text": "Anywhere with Jesus will be home, sweet home."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Anywhere! Anywhere! Fear I cannot know."
+        },
+        {
+          "dynamic": null,
+          "text": "Anywhere with Jesus I can safely go."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 794,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "11.11.11.11. & Ref.",
+    "title": "Emi o ma too lehin nibikibi ti iwo nlo.",
+    "scripture": "Mat. 8:19",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "‘Bikibi ti Jesu wa, ewu ko si,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Bikibi t’O to mi si n’nu aye yi;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Laisi Re, ayo turn ko le dun mo mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Bikibi ti Jesu wa, eru ko si."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’Bikibi pelu Jesu ayo lo je,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ore miran ko mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "On ko je ko mi;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Bo tile mu mi koju isan ’danwo,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Bikibi pelu Jesu ayo lo je"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’Bikibi pelu Jesu ni mo le sun,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’o tile jepe okunkun yi mi ka,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Mo mo pe un o ji si iye pelu Re."
+          },
+          {
+            "dynamic": null,
+            "text": "’Bikibi ti Jesu wa, ile lo je"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "’Bikibi.........pelu Re, kil’a o beru"
+        },
+        {
+          "dynamic": null,
+          "text": "'Bikibi ti Jesu wa, ewu ko si."
+        }
+      ]
+    }
+  }
+}

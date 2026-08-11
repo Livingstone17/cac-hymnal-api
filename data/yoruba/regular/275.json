@@ -1,0 +1,115 @@
+{
+  "id": 275,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORE-OFE ATI IGBALA",
+  "meter": "10.10.9.9.& Ref.",
+  "title": "Ore-ofe li a fi gba yin la",
+  "scripture": "Efe. 2:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ninu aini nimo to Jesu wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore-ofe Re lo da mi l’ola,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Nko je gberaga, nko je hale,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore-ofe Re lo gba mila"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Lekan ese ti njoba l’okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo sako jinna lodo Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu wa mi ri, mo ti l’ayo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore-Ofe Re lo gba mi la."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ekun ko le mu ’re kan wa fun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Anu Re nikan lo fi gba mi la,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ese ti mu ki nma beru ri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon or’-ofe ti gba mi la."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Je ki elese t’ago re ti kun,"
+        },
+        {
+          "dynamic": null,
+          "text": "So ife Olugbala re kiri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o ma tun itan naSO titi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore-ofe Re lo gba mi la."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mp",
+        "text": "Ore-ofe lo gba mi la,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ore-ofe lo gba mi la,"
+      },
+      {
+        "dynamic": "f",
+        "text": "Eyi l’oro na, Ogo ni f Olorun;"
+      },
+      {
+        "dynamic": null,
+        "text": "Ore-ofe Re lo gba mi la."
+      }
+    ]
+  }
+}

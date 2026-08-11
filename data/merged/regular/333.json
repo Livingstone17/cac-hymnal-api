@@ -1,0 +1,218 @@
+{
+  "id": 333,
+  "type": "regular",
+  "english": {
+    "id": 333,
+    "language": "english",
+    "type": "regular",
+    "category": "THE RESURRECTION",
+    "meter": "8.8.8.4.",
+    "title": "The strife is o’er, the battle done",
+    "scripture": "Ps. 98:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The strife is o’er, the battle done:"
+          },
+          {
+            "dynamic": null,
+            "text": "The victory of life is won:"
+          },
+          {
+            "dynamic": null,
+            "text": "The song of triumph has begun,-"
+          },
+          {
+            "dynamic": null,
+            "text": "Alleluia!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The pow’rs of death have done their worst,"
+          },
+          {
+            "dynamic": null,
+            "text": "But Christ their legions hath dispersed;"
+          },
+          {
+            "dynamic": null,
+            "text": "Let shouts of holy joy outburst,-"
+          },
+          {
+            "dynamic": null,
+            "text": "Alleluia!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The three sad days have quickly sped;"
+          },
+          {
+            "dynamic": null,
+            "text": "He rises glorious from the dead;"
+          },
+          {
+            "dynamic": null,
+            "text": "All glory to our risen Head!"
+          },
+          {
+            "dynamic": null,
+            "text": "Alleluia!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He brake the age-bound chains of hell;"
+          },
+          {
+            "dynamic": null,
+            "text": "The bars from heavn's high portals fell;"
+          },
+          {
+            "dynamic": null,
+            "text": "Let hymns of praise. His triumph tell:"
+          },
+          {
+            "dynamic": null,
+            "text": "Alleluia!"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord, by the stripes which wounded Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "From death’s dread sting Thy servants free,"
+          },
+          {
+            "dynamic": null,
+            "text": "That we may live, and sing to Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Alleluia!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 333,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "AJINDE",
+    "meter": "8.8.3.4.",
+    "title": "E korin titun si Oluwa; nitori O ti se ohun iyanu.",
+    "scripture": "OD. 98:1.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ija d’opin, ogun sitan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olugbala jagun molu,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Orin ayo lao ma ko; — Aleluya!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Gbogbo ipa n’iku ti lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon Kristi fogun re ka;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Aye! e ho iho ayo; — Aleiuya!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ojo meta na ti koja;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "O jinde kuro nin’oku;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "E fogo fun Oluwa wa —Aleluya!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "O d’ewon orun apadi,"
+          },
+          {
+            "dynamic": null,
+            "text": "O silekun orun sile,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "E korin iyin ’segun Re — Aleluya!"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Jesu, nipa iya t’O je"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Gba wa lowo oro iku,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "K’a le ye, ka si ma yin 0 - Aleluya"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": 10,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN OWURO",
+  "meter": "6.6.6.6",
+  "title": "Gbo ekun mi, Olorun; fiyesi adura mi.",
+  "scripture": "OD 61:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Baba mi, gbo t’emi,"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Wo ni alabo mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma sun mo mi titi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oninure Julo"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Kristi Oluwa mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iye at’ogo mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ‘gba naa yara de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti un o de odo Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Olutunnu julo,"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Wo ti ngbe inu mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Wo t’O mo aini mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fa mi, k’O si gba mi"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mimo, Mimo, Mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma fi mi sile lae,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Se mi ni bugbe Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tire nikan laelae."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,115 @@
+{
+  "id": 320,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IYA JESU",
+  "meter": "9.9.9.9. & Ref.",
+  "title": "Nigbati emi ba ri eje na, emi o re nyin koja.",
+  "scripture": "Eks. 12:13.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "K risti ku l’ori agbelebu,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ku fun igbese elese"
+        },
+        {
+          "dynamic": null,
+          "text": "F’e j’Odagutan we okan re,"
+        },
+        {
+          "dynamic": null,
+          "text": "On yoo si re yin koja lo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu y’O gbeni to buru ju,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yio mu gbogbo ileri se,"
+        },
+        {
+          "dynamic": null,
+          "text": "We n’nu orisun iwenumo,"
+        },
+        {
+          "dynamic": null,
+          "text": "On yio si re yin koja lo"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Idajo mbp fun gbogbo aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olukuluku y’o gba ere,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’eje ’wenumo se abo re,"
+        },
+        {
+          "dynamic": null,
+          "text": "On yio si re yin koja lo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A! anu at’ife ailopin,"
+        },
+        {
+          "dynamic": null,
+          "text": "A! inu rere at’otito,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa alafia n’nu eje na,"
+        },
+        {
+          "dynamic": null,
+          "text": "On yio si re yin koja lo."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mp",
+        "text": "’Gba to ba ri eje,"
+      },
+      {
+        "dynamic": null,
+        "text": "’Gba to ba ri eje,"
+      },
+      {
+        "dynamic": null,
+        "text": "’Gba to ba ri eje,"
+      },
+      {
+        "dynamic": null,
+        "text": "0n yio re yin koja lo."
+      }
+    ]
+  }
+}

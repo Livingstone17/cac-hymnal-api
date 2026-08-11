@@ -1,0 +1,128 @@
+{
+  "id": 744,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "8.6.8.6.8.6.",
+  "title": "Baba mi nsise titi di isisiyi, emi si nsise",
+  "scripture": "Jn. 5:17",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Jesu ma yo mi n’nu’se Re."
+        },
+        {
+          "dynamic": null,
+          "text": "TO mi fun ife Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "N’tor’ emi ko le sa iri se"
+        },
+        {
+          "dynamic": null,
+          "text": "L’oko tito bi yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi ko ni bere oya"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nsa ma sin O si."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Opo li awon ti nsin O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Aye wa f’opo si;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ise itoju ajara"
+        },
+        {
+          "dynamic": null,
+          "text": "L’O yan f’awon miran;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon akoni mbe l’ogun"
+        },
+        {
+          "dynamic": null,
+          "text": "Omode mbe n’ile."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Gbogbo ise li o dara,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’o ba sa ti wu O;"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi osise nfife josin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ise re y’o wu O;"
+        },
+        {
+          "dynamic": null,
+          "text": "’WO ki o sai bukun ise"
+        },
+        {
+          "dynamic": null,
+          "text": "At’osise pelu"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesu ti se iru ise;"
+        },
+        {
+          "dynamic": null,
+          "text": "T’On ni k’a se loni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni ba ni’pin n’nu'se Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o ba jogun pelu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o sise ki nle j’omo Re;"
+        },
+        {
+          "dynamic": "di",
+          "text": "Jowo mase yo mi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

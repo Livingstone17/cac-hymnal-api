@@ -1,0 +1,91 @@
+{
+  "id": 699,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ABO OLORUN",
+  "meter": "8.7.8.7.D.",
+  "title": "Eniti ojoko ni ibi ikoko Oga-ogo ni yio ma gbe a be ojiji Olodumare.",
+  "scripture": "OD. 91:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "N’nu ojiji Oga-ogo"
+        },
+        {
+          "dynamic": "cr",
+          "text": "L’abo mi y’o wa titi;"
+        },
+        {
+          "dynamic": null,
+          "text": "N’tori oju Re ti ki sun"
+        },
+        {
+          "dynamic": "f",
+          "text": "Nso mi n’gba gbogbo sibe"
+        },
+        {
+          "dynamic": "f",
+          "text": "Emi ngbe ninu ojiji"
+        },
+        {
+          "dynamic": null,
+          "text": "ti Oba awon oba;"
+        },
+        {
+          "dynamic": null,
+          "text": "O f’iye-apa Re bo mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibe ni mo si simi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "N’nu ojiji Oga-ogo"
+        },
+        {
+          "dynamic": "f",
+          "text": "Mo bo loW’ eru gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "N’tori apa Re gba mi mu,"
+        },
+        {
+          "dynamic": null,
+          "text": "O si yi mi kakiri."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "N ’nu ojiji Oga-ogo"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ibi kan kole de ‘be;"
+        },
+        {
+          "dynamic": null,
+          "text": "Krist’ n’ireti, asa, abo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olugbala, gbogbo mi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

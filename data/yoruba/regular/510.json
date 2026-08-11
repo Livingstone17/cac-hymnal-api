@@ -1,0 +1,180 @@
+{
+  "id": 510,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBEYAWO",
+  "meter": "7.6.7.6.",
+  "title": "Olorun si sure fun won.",
+  "scripture": "Gen. 1:28",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ire t’a su ni Eden"
+        },
+        {
+          "dynamic": null,
+          "text": "N’igbeyawo ’kini;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibukun t’a bukun won"
+        },
+        {
+          "dynamic": null,
+          "text": "O wa sibe-sibe."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Sibe titi di oni"
+        },
+        {
+          "dynamic": null,
+          "text": "N’igbeyawo Kristiani;"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun wa l’arin wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati sure fun wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ire ki won le ma bi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won ko si ma re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won ni ’dapo mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "T’enikan k’yo le tu."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ba wa pe, Baba orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’obirin yi f’oko;"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi O ti fi Efa fun"
+        },
+        {
+          "dynamic": null,
+          "text": "Adam l’ojo ’kini."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ba wa pe, Imanueli"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Si so owo won po;"
+        },
+        {
+          "dynamic": null,
+          "text": "B’eda meji ti papo"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ara ijinle Re."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ba wa pe, Emi mimo;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "F’ibukun Re fun won;"
+        },
+        {
+          "dynamic": null,
+          "text": "Si se won ni asepe"
+        },
+        {
+          "dynamic": null,
+          "text": "Gege b’O ti ma se."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Fi won s’abe abo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ibi kan ma ba won;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba won npara ile Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma toju okan won."
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Pelu won loj’aye won"
+        },
+        {
+          "dynamic": null,
+          "text": "At’oko at’aya;"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi won o d’odo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ile ayo l’orun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

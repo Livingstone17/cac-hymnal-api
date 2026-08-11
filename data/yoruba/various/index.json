@@ -1,0 +1,357 @@
+{
+  "language": "yoruba",
+  "type": "various",
+  "count": 50,
+  "hymns": [
+    {
+      "id": 1,
+      "title": "Bùkún 'lé wa àt'ẹbí wa, àt'ara wa",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 2,
+      "title": "Èmi y'ó gbàdúrà s'Ọba mi, Èdùmàrè",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 3,
+      "title": "Ọkàn mi yin Olúwa lógo",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 4,
+      "title": "Baba, a wa yìn Ó o",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 5,
+      "title": "Ẹ fi 'bùkún fún Ọlọ́run",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 6,
+      "title": "Ìwọ tó lè wá la ó máa sìn títí",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 7,
+      "title": "Èmi y'ó san ore o f'Ọlọ́run mi",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 8,
+      "title": "Ẹ bá wá yin Olúwa, Alelúyà!",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 9,
+      "title": "Ìyìn f'Ẹni Mímọ́",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 10,
+      "title": "Àwọn ọmọdé ṣ'ẹkà wẹ́wẹ́ àt' imọ́pẹ s'ọ́nà",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 11,
+      "title": "Ẹ̀mí Baba Alààyè",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 12,
+      "title": "A ti mú mi l'aginjù ayé yìí ja",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 13,
+      "title": "Fún wa ní 'lé Kristíánì",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 14,
+      "title": "Nínú ìrìn àjò mi bẹ́ẹ̀ni mo ńkọrin",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 15,
+      "title": "Ọlọ́run mi 'gbàtí mo f'ìyanu wò",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 16,
+      "title": "Ọkàn wá kún f'ayọ̀ lónìí",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 17,
+      "title": "Ó dámi lójú, mo ní Jésù",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 18,
+      "title": "Mo dúró lórí ìlérí Krist' Ọba",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 19,
+      "title": "Mo ti mb'ẹsẹ̀ rìn tipẹ́",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 20,
+      "title": "Tọ́ asáko lọ, lọ f'ìfẹ́ rọ̀ wọ́n",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 21,
+      "title": "Ṣá di orúkọ Jésù mú",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 22,
+      "title": "Ẹ jẹ́ k'á kọrin tí y'ó dá wá láràyá",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 23,
+      "title": "Ìgbàlà kíkún ní Ọlọ́run ṣe 'lérí",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 24,
+      "title": "Ipè náà ńdùn l'ọ́tùnún àti l'ósì pé",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 25,
+      "title": "N ó ha lọ ní ọwọ́ òfo?",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 26,
+      "title": "Mo ntẹ̀síwájú l'ọ́nà náà",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 27,
+      "title": "Ilé kan wà t'Ọlọ́run f'ìfẹ́ Rẹ̀ hàn",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 28,
+      "title": "Ìgbà ayé wá á rọ gbẹdẹgbẹ́dẹ́",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 29,
+      "title": "Ní àṣẹ t'ọba Bẹliṣásà pé f'àwọn 'jòyè rẹ̀",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 30,
+      "title": "Mo ní láti ní O, Jésù",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 31,
+      "title": "Gbọ́ bí Olúwa ti ńpè l'óhùn jẹ́jẹ́",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 32,
+      "title": "Tẹ̀síwájú l'ọ́rọ̀ àkọ́mọ̀nà wá",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 33,
+      "title": "Gbọ́ b'Ó ti wí 'Èmi kì y'ó gbàgbé rẹ'",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 34,
+      "title": "'Gbàt' àláfíà b'ódò ńṣàn s'ọ́kàn mi",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 35,
+      "title": "Olúwa ló pè wá, àwa náà sì ntẹ̀lé",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 36,
+      "title": "Ìfẹ́ tí kò jẹ́ kí nsàkò",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 37,
+      "title": "Mo ńsin Jésù t'ó jíǹde, ọ̀kanna ni lónìí",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 38,
+      "title": "Ilé kan mbẹ t'ó dára jùlọ",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 39,
+      "title": "Gbọ́ ìró ayọ̀ dídùn",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 40,
+      "title": "Sọ ìtàn ti Jésù fún mi",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 41,
+      "title": "Mo gbẹ́kẹ̀l' oníṣègùn, n'tór' ẹ̀ṣẹ̀ ni",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 42,
+      "title": "Kò s'ọ́rẹ́ bíi Jésù onírẹ̀lẹ́",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 43,
+      "title": "Ọkàn àt'ohùn mi",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 44,
+      "title": "Olùgbàlà wá ọ̀wọ́n",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 45,
+      "title": "Má jẹ́ k'ọ̀rọ̀ náà kọjá lọ",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 46,
+      "title": "Wá ìwọ t'ẹrù ẹ̀ṣẹ̀ ńpa",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 47,
+      "title": "Ẹ̀mí Mímọ́ dé l'ọjọ́ Pẹ́ńtíkọ́stì",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 48,
+      "title": "Kristi Olùgbàlà wá n'nú ògo",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 49,
+      "title": "Ojú mi ti rí ògo ìpadàbọ̀ Olúwa",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 50,
+      "title": "Gbọ́ orin àwọn Ańgẹ́lì",
+      "category": "ORIN ÌYÌN",
+      "meter": null,
+      "scripture": null
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "id": 969,
+  "type": "regular",
+  "english": {
+    "id": 969,
+    "language": "english",
+    "type": "regular",
+    "category": "HEAVEN",
+    "meter": "8.8.8.D.",
+    "title": "When ends earth’s long and evil day",
+    "scripture": "Rom. 5:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When ends earth’s long and evil day,"
+          },
+          {
+            "dynamic": null,
+            "text": "This world of mis’ry and of woes,"
+          },
+          {
+            "dynamic": null,
+            "text": "There is a place so bright"
+          },
+          {
+            "dynamic": null,
+            "text": "No change or decay there to find;"
+          },
+          {
+            "dynamic": null,
+            "text": "No night but all eternal day"
+          },
+          {
+            "dynamic": null,
+            "text": "Tell me, will you be there?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "It’s pearly gates are clos’d to sin,"
+          },
+          {
+            "dynamic": null,
+            "text": "No unclean thing shall, enter in"
+          },
+          {
+            "dynamic": null,
+            "text": "To spoil the place so bright;"
+          },
+          {
+            "dynamic": null,
+            "text": "That happy; shining golden shore,"
+          },
+          {
+            "dynamic": null,
+            "text": "No curse will ever there be found,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tell me, will you be there?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Who will be there the lowly heart?"
+          },
+          {
+            "dynamic": null,
+            "text": "Who served the Lord in godly fear;"
+          },
+          {
+            "dynamic": null,
+            "text": "Who count the world but loss,"
+          },
+          {
+            "dynamic": null,
+            "text": "Those led by the Holy Spirit;"
+          },
+          {
+            "dynamic": null,
+            "text": "Those who walk in the narrow way,"
+          },
+          {
+            "dynamic": null,
+            "text": "They are those to be there."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 969,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN NIPA AWON ENIA OLORUN",
+    "meter": "8.8.6.D.",
+    "title": "A wa nyo ni ireti ogo Olorun.",
+    "scripture": "Rom. 5:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Leyin aye buburu yi,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Aye ekun on osi yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ibi rere kan wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayipada ko si nibe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko s’oru, a f’osan titi,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Wi mi, ’wo o wa nibe?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’Lekun ogo re ti m’ese,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun eri ko le wo ’be,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati b’ewa re je;"
+          },
+          {
+            "dynamic": "f",
+            "text": "L’ebute daradara ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "A ko ni gburo egun mo."
+          },
+          {
+            "dynamic": null,
+            "text": "Wi mi, ’wo o wa nibe"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Tan’ y’o de ’be? Onirele,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o f’iberu sin Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’won ko naani aye:"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon t’a f’Emi mimo to"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon t’o nrin l’ona tooro,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Awon ni o wa nibe."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

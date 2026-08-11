@@ -1,0 +1,99 @@
+{
+  "id": 743,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "8.8.8.D.",
+  "title": "Ni ise sise e ma se ole.",
+  "scripture": "Rom. 12:11",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Awon ti nfise won f’ale,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won nfi t’Oluwa jafara;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon ti nfisin se ’boju"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko mo ise on igbagbo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Won ya’hun t’Olorun so PO"
+        },
+        {
+          "dynamic": null,
+          "text": "Aapon ati ifokansin."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A f’idi ise wa mule,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a nse pelu ’tara emi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun to da gbogb’ ojo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni k’a simi l’OJO keje;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ba ti nfise ra ’gba pada"
+        },
+        {
+          "dynamic": null,
+          "text": "Dun mo Oluwa ti a nsin."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "A o ma yo, bi Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun wa n’ise on itara;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "N’tor’ ise ti on f’ase si"
+        },
+        {
+          "dynamic": "f",
+          "text": "Y’o di ebo fun ogo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’awon eni mimo l’oke"
+        },
+        {
+          "dynamic": null,
+          "text": "B’a ti njosin n’ife npo si."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

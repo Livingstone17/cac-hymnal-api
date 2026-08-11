@@ -1,0 +1,96 @@
+{
+  "id": 201,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE SI IRONUPIWADA",
+  "meter": "7.7.7.7.",
+  "title": "E teti lele, ki e wa S’odo mi.",
+  "scripture": "Isa. 55:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Yara, elese, k’o gbon!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma duro d’ojo ola;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma kegan ogbon, n’tori"
+        },
+        {
+          "dynamic": "p",
+          "text": "Atunri re y’o soro."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Yara lati wa anu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma reti ojo pla,"
+        },
+        {
+          "dynamic": null,
+          "text": "Akoko re lekoja"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ise ale yi to tan."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Yara, elese pada,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma reti ojo ola;"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Ki fitila re to ku,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ise igbala to tan."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Yara lati gba’bukun!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma duro o d’ojo ola;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki egbe ma ba ba o"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ile ola to mo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

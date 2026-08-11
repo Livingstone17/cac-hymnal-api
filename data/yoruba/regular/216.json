@@ -1,0 +1,132 @@
+{
+  "id": 216,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE ATI IGBALA",
+  "meter": "12.11.12.11. & Ref.",
+  "title": "E ba Olorun laja.",
+  "scripture": "II Kor. 5:20",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Gbo elese bi Olorun re ti npe o,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ti O si nkilo pelu ohun anu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Feti s’ohun Re ki ’dajo ma ba O,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "“Ikore nkoja lo, erun y’o pari”"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluwa nke pe k’o kuro l’ona 'parun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ipe anu Re ni eyi je fun O;"
+        },
+        {
+          "dynamic": null,
+          "text": "Yara n’siyi, bo s’abe abo ife Re."
+        },
+        {
+          "dynamic": null,
+          "text": "“Ikore nkoja lo, erun y’o pari”"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "K’ibanuje at’ eru ma ba je ’pin re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mase ko ipe anu to nko si o,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Mura, elese gbon, k’o si gba ipe na,"
+        },
+        {
+          "dynamic": null,
+          "text": "“Ikore nkoja lo, erun y’o pari”"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Laipe, Jehofa y’o wa nin’ agbara re"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati fenikokan b’ise re ti ri:"
+        },
+        {
+          "dynamic": null,
+          "text": "Ara, mura f’ojo na, iku ko d’ojo"
+        },
+        {
+          "dynamic": null,
+          "text": "“Ikore nkoja lo, erun y’o pari”"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Oluwa y’o pe o siwaju ’te dajo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nitorina f’Olugbala s’ ore re,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Omo fi okan re fun, k’o si juba Re"
+        },
+        {
+          "dynamic": null,
+          "text": "“Kore Re nkoja lp, erun yo pari”"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "“Ikore nkoja lo, erun y’o pari,’"
+      },
+      {
+        "dynamic": null,
+        "text": "“Ikore nkoja lo, erun y’o pari,’"
+      },
+      {
+        "dynamic": null,
+        "text": "“Ikore nkoja lo, erun y’o pari.’"
+      }
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": 925,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA FUN ARINRIN-AJO ATI IPINYA",
+  "meter": "L.M.",
+  "title": "Olorun igbala wa, Eni ti ise igbekele eniyan gbogbo opin ile aye ati okun ti o jina rere.",
+  "scripture": "OD. 65:5.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Baba, jowo, gb’adura wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi a ti nlo l’oju omi;"
+        },
+        {
+          "dynamic": null,
+          "text": "IWO maa je ebute wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ile wa l’oju omi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Jesu Olugbala,’WO ti"
+        },
+        {
+          "dynamic": null,
+          "text": "O ti mu ’ji dake roro,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Maa je ayo fun asofo,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’isimi f’okan aibale."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’WO Emi Mimo, Eni ti,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ra baba l’oju omi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pase ’bukun l’akoko yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ipa Re mu wa soji."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "’WO Olorun Metalokan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti awa nsin, ti awa mbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Maa se abo wa laye yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati ayo wa li orun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

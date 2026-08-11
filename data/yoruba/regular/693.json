@@ -1,0 +1,117 @@
+{
+  "id": 693,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IFE OMONIKEJI",
+  "meter": "S.M.",
+  "title": "Nkan wonyi ni mo palase fun nyin pe ki enyin ki o fe omonikeji nyin.",
+  "scripture": "Jn. 15:17",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "‘Fe enikejire,”"
+        },
+        {
+          "dynamic": null,
+          "text": "Ase Oluwa ni;"
+        },
+        {
+          "dynamic": null,
+          "text": "O sa fara Re sapere,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni fife t’O fe wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "“Fe enikeji re”"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ire tabi n’ija;"
+        },
+        {
+          "dynamic": null,
+          "text": "O ko wa pe k’a f’ota wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a fore san ibi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "“Fe enikejire,”"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Oluwa nke tantan;"
+        },
+        {
+          "dynamic": "f",
+          "text": "O ye ki gbogbo wa mura,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a f enikeji wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "“Fe enikejire,”"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ aladugbo re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu gbogb’ eni yi o ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ota re pelu."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "K’a f enikeji wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi Jesu ti fe wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu sa fe awon ota Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "O si sure fun won."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

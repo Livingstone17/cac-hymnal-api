@@ -1,0 +1,115 @@
+{
+  "id": 366,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "EMI MIMO",
+  "meter": "8.7.8.7. & Ref.",
+  "title": "Sugbon enyin o gba agbara, nigbati Emi Mimo ba ba le nyin.",
+  "scripture": "Ise. A. 1:8.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Gbat’ agbara Olorun de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Li ojo Pentikosti,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa if oju s’ona pari,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Tori won ri Emi gba."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ela ’han ina ba le won"
+        },
+        {
+          "dynamic": null,
+          "text": "Won si wasu oro na,"
+        },
+        {
+          "dynamic": null,
+          "text": "OPOLOPO eeyan gbagbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Won yipada s’Olorun."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "A nw’ona fun Emi Mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo wa f ohun sokan"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu ’leri na se, Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ase nin’oro Re"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jo, fi agbara Re kun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun wa ni ’bukun ta nfe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ogo Re kun okan wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ba ti nfi ’gbagbo bebe"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "Ran agbara, Oluwa,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ran agbara, Oluwa,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ran agbara, Oluwa,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ki O si baptis’ wa."
+      }
+    ]
+  }
+}

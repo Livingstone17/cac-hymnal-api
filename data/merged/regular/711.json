@@ -1,0 +1,318 @@
+{
+  "id": 711,
+  "type": "regular",
+  "english": {
+    "id": 711,
+    "language": "english",
+    "type": "regular",
+    "category": "GUIDANCE AND TRUST",
+    "meter": "8.8.6.D",
+    "title": "Spirit of wisdom, turn our eyes",
+    "scripture": "Isa. 11:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Spirit of wisdom, turn our eyes"
+          },
+          {
+            "dynamic": null,
+            "text": "From earth and earthly vanities"
+          },
+          {
+            "dynamic": null,
+            "text": "To heav'nly truth and love;"
+          },
+          {
+            "dynamic": null,
+            "text": "Spirit of understanding true"
+          },
+          {
+            "dynamic": null,
+            "text": "Our souls with heav'nly light endue"
+          },
+          {
+            "dynamic": null,
+            "text": "To seek the things above."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Spirit of counsel, be our Guide;"
+          },
+          {
+            "dynamic": null,
+            "text": "Teach us, by earthly struggles tried"
+          },
+          {
+            "dynamic": null,
+            "text": "Our heav’nly crown to win:"
+          },
+          {
+            "dynamic": null,
+            "text": "Spirit of fortitude, Thy pow’r"
+          },
+          {
+            "dynamic": null,
+            "text": "Be with us in temptation’s hour,"
+          },
+          {
+            "dynamic": null,
+            "text": "To keep us pure from sin."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Spirit of knowledge, lead our feet"
+          },
+          {
+            "dynamic": null,
+            "text": "In Thine own paths, so safe and sweet"
+          },
+          {
+            "dynamic": null,
+            "text": "By angel footsteps trod;"
+          },
+          {
+            "dynamic": null,
+            "text": "Where Thou our Guardian true shalt be,"
+          },
+          {
+            "dynamic": null,
+            "text": "Spirit of gentle piety,"
+          },
+          {
+            "dynamic": null,
+            "text": "To keep us close to God."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Through all our life be ever near,"
+          },
+          {
+            "dynamic": null,
+            "text": "Spirit of God’s most holy fear,"
+          },
+          {
+            "dynamic": null,
+            "text": "In our heart’s inmost shrine;"
+          },
+          {
+            "dynamic": null,
+            "text": "Our souls with awful reverence fill"
+          },
+          {
+            "dynamic": null,
+            "text": "To worship His most holy will,"
+          },
+          {
+            "dynamic": null,
+            "text": "All-righteous and divine,"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "So lead us, Lord, through peace or strife,"
+          },
+          {
+            "dynamic": null,
+            "text": "Onward to everlasting life,"
+          },
+          {
+            "dynamic": null,
+            "text": "To win our high reward:"
+          },
+          {
+            "dynamic": null,
+            "text": "So may we fight our life long fight,"
+          },
+          {
+            "dynamic": null,
+            "text": "Strong in Thine own uneartly might,"
+          },
+          {
+            "dynamic": null,
+            "text": "And reign with Christ our Lord"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 711,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "8.8.6.D.",
+    "title": "Emi ogbon, ati oye",
+    "scripture": "Isa. 11:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Emi ogbon, to oju wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Kuro ninu asan aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "S’oto on ’fe orun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi oye ti o daju,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi imole orun fun wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati wa nkan toke."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Emi ’moran, s’Amona wa"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ijakadi aye ko wa."
+          },
+          {
+            "dynamic": null,
+            "text": "K’a gba adet’orun;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Emi’gboya, k’agbara Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ran wa lowo nigba ’danwo"
+          },
+          {
+            "dynamic": null,
+            "text": "Pa wa mo lailese"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Emi imo, to ese wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Li ona Re ti ko l’ewu"
+          },
+          {
+            "dynamic": null,
+            "text": "T’awon angel’ti rin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibi t’Iwo Oluto wa,"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Iwo Emi ifokansin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu wa sunm’ Olorun."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Sunmo wa l’ojo aye wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi iberu Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ikoko aya wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "F’owo t’o ye kun okan wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati sin ife mimo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o l’ododo julo"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ma to wa lo l’alafia,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sinu iye ainipekun,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "K’a jere giga na;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ajaogun aye wa yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa agbara Re mimo."
+          },
+          {
+            "dynamic": null,
+            "text": "K’a si ba Krist’joba."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

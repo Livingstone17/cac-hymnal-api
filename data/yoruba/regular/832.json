@@ -1,0 +1,115 @@
+{
+  "id": 832,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "C.M. & Ref.",
+  "title": "Oluwa yio ma to o nigbagbogbo.",
+  "scripture": "Isa. 58:11",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mase foya ohunkohun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun y’O to o:"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma gbe ibi ikoko Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun y’O to o ."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "’Gbati okan re ba damu,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Olorun y’O to o;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "’Gbat’ ewu ba wa l’ona re"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Olorun y’O to o ."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "On y’O pese fun aini re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun y’O to o;"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’O si mu ibere re se,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun y’O to o."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "B’o ti wu k’idanwo po to,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun y’O to o;"
+        },
+        {
+          "dynamic": null,
+          "text": "Simi, alare l’aya Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun y’Oto o."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Olorun y’O t o o;"
+      },
+      {
+        "dynamic": null,
+        "text": "Lojojumo, l’ona gbogbo;"
+      },
+      {
+        "dynamic": null,
+        "text": "On y’O ma toju re,"
+      },
+      {
+        "dynamic": null,
+        "text": "Olorun y’O to o ."
+      }
+    ]
+  }
+}

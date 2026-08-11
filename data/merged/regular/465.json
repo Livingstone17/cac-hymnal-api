@@ -1,0 +1,280 @@
+{
+  "id": 465,
+  "type": "regular",
+  "english": {
+    "id": 465,
+    "language": "english",
+    "type": "regular",
+    "category": "THE WORD OF GOD",
+    "meter": null,
+    "title": "Thy words unto my taste are sweet",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thy words unto my taste are sweet,"
+          },
+          {
+            "dynamic": null,
+            "text": "O Lord of hosts, Thy truth I love;"
+          },
+          {
+            "dynamic": null,
+            "text": "The light it sheds, before my feet"
+          },
+          {
+            "dynamic": null,
+            "text": "Streams from Thy dazzling place above."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O joy, within the page to find"
+          },
+          {
+            "dynamic": null,
+            "text": "Such wonderous treasures of Thy mind,"
+          },
+          {
+            "dynamic": null,
+            "text": "To trace the mysteries of Thy will,"
+          },
+          {
+            "dynamic": null,
+            "text": "And reach the splendours of Thy throne."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "No human wisdom touched that height,"
+          },
+          {
+            "dynamic": null,
+            "text": "No creature tongue sang that high string;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy breath breathed forth the holy light,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy finger scroll’d the message plain."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Yet, Mighty Word, Thou stoopedst low"
+          },
+          {
+            "dynamic": null,
+            "text": "To falt’ring lip and feeble hand;"
+          },
+          {
+            "dynamic": null,
+            "text": "For humble men spake long ago"
+          },
+          {
+            "dynamic": null,
+            "text": "Such wisdom as Thy Spirit planned."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "To profit him that hungereth"
+          },
+          {
+            "dynamic": null,
+            "text": "With rich delight and doctrine pure;"
+          },
+          {
+            "dynamic": null,
+            "text": "To quicken love and strengthen faith,"
+          },
+          {
+            "dynamic": null,
+            "text": "And make his heav’nly calling sure."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Truth, who grandly traced the Way,"
+          },
+          {
+            "dynamic": null,
+            "text": "O Love, who trod it with delight,"
+          },
+          {
+            "dynamic": null,
+            "text": "Grant all Thy children grace, we pray,"
+          },
+          {
+            "dynamic": null,
+            "text": "To walk well-pleasing in Thy sight."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 465,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "L.M.",
+    "title": "Oro re dunju oyinlo li enu mi.",
+    "scripture": "OD. 119:103",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Didun l’Oro Re je fun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa, mo ti fe won to;"
+          },
+          {
+            "dynamic": null,
+            "text": "Imole re ntan l’ona mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo re ntan lat’oke wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Mo ri ayo nin’Oro na,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ijura iyebiye ni;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati mo ijinle ’fe Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati ma w’ogo ite Re"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Ogbon eniyan ko le ko,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oye eniyan ko le mo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa imisi Re nikan"
+          },
+          {
+            "dynamic": null,
+            "text": "L’a fi ko iwe mimo na."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Iwe iyanu n’Iwo gbe"
+          },
+          {
+            "dynamic": null,
+            "text": "Le awa eda Re lowo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon eni-mimo ’gbani,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa Emi, won kowe na."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Omi iye ni f’okan wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eko re nmu inu wa dun;"
+          },
+          {
+            "dynamic": null,
+            "text": "O nso ’gbagbo at’ife ji,"
+          },
+          {
+            "dynamic": null,
+            "text": "O nmu ki ipe wa daju."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Iwo otito at’ife"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti O nfona iye han wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ore-ofe fun gbogbo wa"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a je pipe niwaju Re."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

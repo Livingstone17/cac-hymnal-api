@@ -1,0 +1,159 @@
+{
+  "id": 20,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ALE",
+  "meter": "6.4.6.6",
+  "title": "Je ki adura mi ki o wa si iwaju Re bi ebo asale.",
+  "scripture": "OD 141:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Orun fere wo na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo lo tan"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "K’ife k’o ji dide"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko rubo asale"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "pp",
+          "text": "Bi Jesu l’origi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti teriba,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O jowo emi Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Le Baba Re lowo"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Be ni mo f’emi mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun l’a fun tan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ‘pamo re mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "L’emi gbogbo sa wa"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Nje emi o simi"
+        },
+        {
+          "dynamic": null,
+          "text": "Lodo Re je,"
+        },
+        {
+          "dynamic": null,
+          "text": "Laije k’ero kan so"
+        },
+        {
+          "dynamic": null,
+          "text": "Yo okan mi lenu"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "‘Fe Tire ni sise"
+        },
+        {
+          "dynamic": null,
+          "text": "L’onakona;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo d’oku s’ara ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati s’ohun gbogbo"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Be l’emi ye; sugbon"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi ko, On"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni mbe laye n’nu mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’agbara ife Re."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Metalokan mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun kan"
+        },
+        {
+          "dynamic": null,
+          "text": "Lae ki nsa je Tire"
+        },
+        {
+          "dynamic": null,
+          "text": "K’On je t’emi titi"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

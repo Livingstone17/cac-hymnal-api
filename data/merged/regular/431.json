@@ -1,0 +1,217 @@
+{
+  "id": 431,
+  "type": "regular",
+  "english": {
+    "id": 431,
+    "language": "english",
+    "type": "regular",
+    "category": "THE KINGDOM OF GOD",
+    "meter": null,
+    "title": "Jesus shall reign where’er the sun",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus shall reign where’er the sun"
+          },
+          {
+            "dynamic": null,
+            "text": "Doth his successive journeys run,"
+          },
+          {
+            "dynamic": null,
+            "text": "His Kingdom stretch from shore to shore,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till suns shall rise and set no more."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "For Him shall endless prayer be made,"
+          },
+          {
+            "dynamic": null,
+            "text": "And praises throng to crown His head;"
+          },
+          {
+            "dynamic": null,
+            "text": "His name like sweet perfume shall rise"
+          },
+          {
+            "dynamic": null,
+            "text": "With every morning sacrifice."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "People and realms of every tongue"
+          },
+          {
+            "dynamic": null,
+            "text": "Dwell on His love with sweetest song,"
+          },
+          {
+            "dynamic": null,
+            "text": "And infant voices shall proclaim"
+          },
+          {
+            "dynamic": null,
+            "text": "Their young hosannas to His name."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let every creature rise, and bring"
+          },
+          {
+            "dynamic": null,
+            "text": "Its grateful honours to our King,"
+          },
+          {
+            "dynamic": null,
+            "text": "Angels descend with songs again,"
+          },
+          {
+            "dynamic": null,
+            "text": "And earth prolong the joyful strain."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 431,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "L.M.",
+    "title": "On o joba lot'okun de okun.",
+    "scripture": "OD. 72:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Jesu yo joba ni gbogbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ibit’aba le ri orun:"
+          },
+          {
+            "dynamic": null,
+            "text": "’Joba Re yo tan kakiri,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Joba Re ki o nipekun."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "On li ao ma gbadura si,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon oba yo pe l’Oba;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oruko Re b’orun didun"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o ba ebo oro g’oke."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Gbogbo oniruru ede,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yo fi ’fe Re korin didun;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Awon omode yo jewo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe ’bukun won t’odo Re wa."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "’Bukun po nibi t’On joba,"
+          },
+          {
+            "dynamic": null,
+            "text": "A tu awon onde sile,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon alare ri ’simi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Alaini si ri ’bukun gba."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "ff",
+            "text": "Ki gbogbo eda ko dide,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki won f’ola fun Oba wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’angel’ tun wa t’awon t’orin"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki gbogb’aye jumo gberin."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

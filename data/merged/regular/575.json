@@ -1,0 +1,238 @@
+{
+  "id": 575,
+  "type": "regular",
+  "english": {
+    "id": 575,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER & SUPPLICATION",
+    "meter": "L.M.",
+    "title": "What various hindrance we meet",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "What various hindrance we meet,"
+          },
+          {
+            "dynamic": null,
+            "text": "In coming to the mercy-seat!"
+          },
+          {
+            "dynamic": null,
+            "text": "Yet who that knows the worth of prayer"
+          },
+          {
+            "dynamic": null,
+            "text": "But wishes to be often there?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Pray’r makes the darken’d cloud withdraw;"
+          },
+          {
+            "dynamic": null,
+            "text": "Pray’r climbs the ladder Jacob saw,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gives exercise to faith and love,"
+          },
+          {
+            "dynamic": null,
+            "text": "Brings every blessing from above."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Restraining pray’r, we cease to fight;"
+          },
+          {
+            "dynamic": null,
+            "text": "Pray’r makes the Christian’s armour bright;"
+          },
+          {
+            "dynamic": null,
+            "text": "And Satan trembles when he sees"
+          },
+          {
+            "dynamic": null,
+            "text": "The weakest saint upon his knees."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Lord, increase our faith and love,"
+          },
+          {
+            "dynamic": null,
+            "text": "That we may all Thy goodness prove,"
+          },
+          {
+            "dynamic": null,
+            "text": "And gain from Thy exhaustless store"
+          },
+          {
+            "dynamic": null,
+            "text": "The fruits of prayer for evermore."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Were half the breath thus vainly spent"
+          },
+          {
+            "dynamic": null,
+            "text": "To heav'n in supplication sent,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our cheerful song would oftener be,"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear what the Lord hath done for me."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 575,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA & IPARI ISIN",
+    "meter": "L.M.",
+    "title": "E ma duro sinsin ninu Adura igba pelu idupe.",
+    "scripture": "Kol. 4:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ikose ti po to, t’a nri,"
+          },
+          {
+            "dynamic": null,
+            "text": "Li ona wa s’ite-anu?"
+          },
+          {
+            "dynamic": null,
+            "text": "Sibe, tani mo ’yi adua"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ki y’o fe ma wa nibe?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Adua ni ’tu ’ju ojo ka,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni gun ategun Jakobu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Adua l’agbara igbagbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni mu ibukun sokale."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Adura mu ki ija tan,"
+          },
+          {
+            "dynamic": null,
+            "text": "On ni ’se ’hamora Kristian"
+          },
+          {
+            "dynamic": null,
+            "text": "Satani gbon, nigbat’ori"
+          },
+          {
+            "dynamic": null,
+            "text": "Elese lori ekun re."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Busi ’gbagbo at’ife wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a le m’ore Re, Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a jere eso adura,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lat’ inu isura Re wa."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "B’oje’daji edun okan wa"
+          },
+          {
+            "dynamic": null,
+            "text": "L’o ngoke gege bi ebe"
+          },
+          {
+            "dynamic": null,
+            "text": "Orin ayo wa yoo ma je"
+          },
+          {
+            "dynamic": null,
+            "text": "“W’ohun t’Oluwa se fun mi\""
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

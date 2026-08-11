@@ -1,0 +1,131 @@
+{
+  "id": 542,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "6.7.8.6.8.1.1.",
+  "title": "E je ki awon omo kekere wa Sodo mi",
+  "scripture": "Lk. 18:16",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Gba ’won iya Salem"
+        },
+        {
+          "dynamic": null,
+          "text": "Gb’omo won to Jesu wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon om’ehin Re le won"
+        },
+        {
+          "dynamic": null,
+          "text": "Wipe ki won ma lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon ki won to ma salo"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Em’ o tewogba won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o gbe won mora pelu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi y’o je Oluso won,"
+        },
+        {
+          "dynamic": null,
+          "text": "E mase le won lo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi won ba f’okan won fun mi,"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olugbala wa seun;"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O tewogba ’won ’mo na;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon opo ewe mbe ti"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko gbo Oko Re ri;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti won ko ka Bibeli ri,"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Laipe, ki keferi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mbe ni gbogbo aye"
+        },
+        {
+          "dynamic": null,
+          "text": "M’oro Re se, ki won si ko"
+        },
+        {
+          "dynamic": null,
+          "text": "Orisa won danu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jo tan imole Re si won,"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Krist ri won, O f’ayo wipe; Je ki awon omo wewe to Mi wa."
+      },
+      {
+        "dynamic": "f",
+        "text": "Won y’o ba mi gbe ’nu ogo, Je ki awon omo-wewe to Mi wa."
+      },
+      {
+        "dynamic": "mp",
+        "text": "Nibit’ Olugbala so pe; Je ki awon omo-wewe to Mi wa,"
+      },
+      {
+        "dynamic": "f",
+        "text": "Farahan b’Olorun ife, Ko awon 'mo wewe lati to O wa."
+      }
+    ]
+  }
+}

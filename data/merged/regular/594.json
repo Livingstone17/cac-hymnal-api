@@ -1,0 +1,376 @@
+{
+  "id": 594,
+  "type": "regular",
+  "english": {
+    "id": 594,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER & SUPPLICATION",
+    "meter": "8.8.6.D.",
+    "title": "Thou great mysterious God unknown",
+    "scripture": "I Corinthians 15:34",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou great mysterious God unknown,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whose love hath gently led me on."
+          },
+          {
+            "dynamic": null,
+            "text": "E'en from my infant days,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mine inmost soul expose to view"
+          },
+          {
+            "dynamic": null,
+            "text": "And tell me, if I ever knew"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy justifying grace."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "If I have only known Thy fear,"
+          },
+          {
+            "dynamic": null,
+            "text": "And followed with a heart sincere"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy drawings from above,"
+          },
+          {
+            "dynamic": null,
+            "text": "Now, now the further grace bestow,"
+          },
+          {
+            "dynamic": null,
+            "text": "And let my sprinkled conscience know"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy sweet forgiving love."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Short of Thy love I would not stop,"
+          },
+          {
+            "dynamic": null,
+            "text": "A stranger to the gospel hope,"
+          },
+          {
+            "dynamic": null,
+            "text": "The sense of sin forgiven;"
+          },
+          {
+            "dynamic": null,
+            "text": "I would not, Lord, my soul deceive,"
+          },
+          {
+            "dynamic": null,
+            "text": "Without the inward witness live,"
+          },
+          {
+            "dynamic": null,
+            "text": "That antepast of heaven."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "If now the Witness were in me,"
+          },
+          {
+            "dynamic": null,
+            "text": "Would He not testify of Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "In Jesus reconciled?"
+          },
+          {
+            "dynamic": null,
+            "text": "And should I not with faith draw nigh,"
+          },
+          {
+            "dynamic": null,
+            "text": "And boldly Abba, Father! cry"
+          },
+          {
+            "dynamic": null,
+            "text": "And know myself Thy child?"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Whate’er obstructs Thy pard’ning love,"
+          },
+          {
+            "dynamic": null,
+            "text": "Or sin or righteousness, remove,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy glory to display;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mine heart of unbelief convince,"
+          },
+          {
+            "dynamic": null,
+            "text": "And now absolve me from my sins,"
+          },
+          {
+            "dynamic": null,
+            "text": "And take them all away."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Father, in me reveal Thy Son,"
+          },
+          {
+            "dynamic": null,
+            "text": "And to my inmost soul make known"
+          },
+          {
+            "dynamic": null,
+            "text": "How merciful Thou art"
+          },
+          {
+            "dynamic": null,
+            "text": "The secret of Thy love reveal,"
+          },
+          {
+            "dynamic": null,
+            "text": "And by Thine hall’wing Spirit dwell"
+          },
+          {
+            "dynamic": null,
+            "text": "For ever in my heart."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 594,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA & IPARI ISIN",
+    "meter": "8.8.6.D.",
+    "title": "E ji iji ododo, ki e ma si dese.",
+    "scripture": "IKor. 15:34",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Olorun awamaridi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ’fe Re nsi mi bo pele"
+          },
+          {
+            "dynamic": null,
+            "text": "Lat’ igba ewe mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "JO, jeki nri ’nu okan mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nmo bi m’ba ni ’dalare"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa or’-ofe Re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "di",
+            "text": "B’oba se pe mo m’eru Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti mo si f’okan oto je"
+          },
+          {
+            "dynamic": null,
+            "text": "Ipe atoke wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Busi or’-ofe t’O fun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si jek’ okan mi mo adun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ifiji ife Re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Nki o wa laini ife Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Laini ’reti n’nu Oro Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Laini imo ’fiji;"
+          },
+          {
+            "dynamic": null,
+            "text": "Baba, nki o tan ’ra mi je,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ns’ alaini Eleri na"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti s’apere Orun."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "B’Eleri na ba ngbe n’nu mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki o ha SO t’ilaja Re"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ase nipa Jesu?"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o fi igbagbo sunmo O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o f’igboya ke pe, Baba!"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o mo 'rami n’Tire."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ohunkohun t’o le dena,"
+          },
+          {
+            "dynamic": null,
+            "text": "Idariji ’fe Re si mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ogo Re letan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jeki okan mi gba O gbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi gbogbo ese mi ji mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si ko gbogbo won lo."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Baba, f’Omo Re han n’nu mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Si jeki okan mi le mo"
+          },
+          {
+            "dynamic": null,
+            "text": "B’anu Re ti PO to;"
+          },
+          {
+            "dynamic": null,
+            "text": "F’asiri ife Re han mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma gbe ’nu okan mi titi"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa Emi Mimo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

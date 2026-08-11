@@ -1,0 +1,138 @@
+{
+  "id": 425,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "L.M.",
+  "title": "E ma po si i ni ife Oluwa nigba gbogbo.",
+  "scripture": "IKor. 15:58",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ma sise lo, mase sare,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ayo sise Baba re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bayi ni Jesu se l’aye:"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko ha ye k’awa ko se be."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ma sise lo ki se lasan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ofo aye l’ere orun:"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi araye ko fe yin o."
+        },
+        {
+          "dynamic": null,
+          "text": "Iyin Jesu ju t’eda lo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ma sise, l’ojojumo,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Okunkun aye fere de;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Mura si ’se, mase s’ole,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko ba le gba okan re la."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Pupo, pupo l’awon to ku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti won ko n’ireti orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbe ina ’gbagbo re, ma fi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma fi si okunkun aye."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ma sise lo, ma gbadura:"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ogbon wa awon to sina;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jade lo s’opopo ona,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ro asako lati wole."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ma sise lo, ma yo pelu"
+        },
+        {
+          "dynamic": null,
+          "text": "Lehin ise ’wo o simi;"
+        },
+        {
+          "dynamic": null,
+          "text": "O fere gb’ohun Jesu na;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Y’O ke tantan pe, “Emi de”."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,160 @@
+{
+  "id": 971,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN NIPA AWON ENIA OLORUN",
+  "meter": "8.6.8.6.7.7.7.6.",
+  "title": "Nitori Odo-Agutan ti mbe larin ite na ni yio si ma se amona won si ibi orisun omi iye.",
+  "scripture": "lfi. 7:17",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A o pade ’oke odo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbose, nigbose,"
+        },
+        {
+          "dynamic": null,
+          "text": "Okunkun y’o si rekoja"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbose, nigbose,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "’Gbati ajo ba pari,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a si segun t’o logo."
+        },
+        {
+          "dynamic": null,
+          "text": "A o si ma ran bi orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbose, nigbose."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A o ma lu harpu ogo"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbose, nigbose."
+        },
+        {
+          "dynamic": null,
+          "text": "A o ma korin irapada,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbose, nigbose"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Titi lae li orin na"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o ma f’adun ro yi ka"
+        },
+        {
+          "dynamic": null,
+          "text": "Ebute ayeraye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbose, nigbose."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Awa y’o si dabi Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbose, nigbose"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti y’o fun wa l’ade iye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbose, nigbose"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Awon angeli pelu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nmu gbogbo ’fe Re se"
+        },
+        {
+          "dynamic": null,
+          "text": "Won y’o ma se ike wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbose, nigbose."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Omije oju wa y’o gbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbose, nigbose,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu ayo nla l’ao si mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbose nigbose,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Awon mimo,t’o saju"
+        },
+        {
+          "dynamic": null,
+          "text": "Lo si ile ayo na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe l’ayo lao tun dapo"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbose, nigbose."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

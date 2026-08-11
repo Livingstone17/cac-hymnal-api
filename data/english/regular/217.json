@@ -1,0 +1,95 @@
+{
+  "id": 217,
+  "language": "english",
+  "type": "regular",
+  "category": "INVITATION",
+  "meter": "7.10.7.7. & Ref.",
+  "title": "Who can find salvation free?",
+  "scripture": "Revelation 22:17",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Who can find salvation free?"
+        },
+        {
+          "dynamic": null,
+          "text": "Whosoever will, whosoever will;"
+        },
+        {
+          "dynamic": null,
+          "text": "Who can live eternally?"
+        },
+        {
+          "dynamic": null,
+          "text": "Whosoever will may come."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "So the Lord hath loved us all,"
+        },
+        {
+          "dynamic": null,
+          "text": "Whosoever will, whosoever will;"
+        },
+        {
+          "dynamic": null,
+          "text": "So that if we heed His call,"
+        },
+        {
+          "dynamic": null,
+          "text": "Whosoever will may come."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ever He is calling still,"
+        },
+        {
+          "dynamic": null,
+          "text": "Whosoever will, whosoever will;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ever this, His holy will,"
+        },
+        {
+          "dynamic": null,
+          "text": "Whosoever will may come."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "no": null,
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Whosoever will may come,"
+      },
+      {
+        "dynamic": null,
+        "text": "Whosoever will may come;"
+      },
+      {
+        "dynamic": null,
+        "text": "Ev’ry one may have salvation free,"
+      },
+      {
+        "dynamic": null,
+        "text": "Whosoever will may come."
+      }
+    ]
+  }
+}

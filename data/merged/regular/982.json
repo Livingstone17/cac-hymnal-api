@@ -1,0 +1,250 @@
+{
+  "id": 982,
+  "type": "regular",
+  "english": {
+    "id": 982,
+    "language": "english",
+    "type": "regular",
+    "category": "ANGELS",
+    "meter": "8.6.8.6.8.8.8.6.",
+    "title": "Father, before Thy throne of light",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Father, before Thy throne of light"
+          },
+          {
+            "dynamic": null,
+            "text": "The guardian angels bends,"
+          },
+          {
+            "dynamic": null,
+            "text": "And ever in Thy presence bright"
+          },
+          {
+            "dynamic": null,
+            "text": "Their psalm adoring blend,"
+          },
+          {
+            "dynamic": null,
+            "text": "And casting down each golden crown"
+          },
+          {
+            "dynamic": null,
+            "text": "Beside the crystal sea,"
+          },
+          {
+            "dynamic": null,
+            "text": "With voice and lyre, in happy choir,"
+          },
+          {
+            "dynamic": null,
+            "text": "Hymn glory, Lord, to Thee."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And as the rainbow lustre falls"
+          },
+          {
+            "dynamic": null,
+            "text": "Athwart their glowing wings,"
+          },
+          {
+            "dynamic": null,
+            "text": "While seraph unto seraph calls,"
+          },
+          {
+            "dynamic": null,
+            "text": "And each Thy goodness sings:"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh may we feel, as low we kneel"
+          },
+          {
+            "dynamic": null,
+            "text": "To pray Thee for Thy grace,"
+          },
+          {
+            "dynamic": null,
+            "text": "That Thou art here for all who fear"
+          },
+          {
+            "dynamic": null,
+            "text": "The brightness of Thy face."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Here where the angels see us come"
+          },
+          {
+            "dynamic": null,
+            "text": "To worship day by day,"
+          },
+          {
+            "dynamic": null,
+            "text": "Teach us to seek our heav’nly home,"
+          },
+          {
+            "dynamic": null,
+            "text": "And serve Thee e’en as they;"
+          },
+          {
+            "dynamic": null,
+            "text": "With hem to raise our notes of praise,"
+          },
+          {
+            "dynamic": null,
+            "text": "With them Thy love to own;"
+          },
+          {
+            "dynamic": null,
+            "text": "Till life’s first flow’r and fullest pow’r"
+          },
+          {
+            "dynamic": null,
+            "text": "Be Thine and Thine alone."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 982,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN ANGELI",
+    "meter": "D.C.M.",
+    "title": "Gbogbo awon angeli si duro yi ite na.",
+    "scripture": "Ifi. 7:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Baba, niwaju ite Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "L’angeli nteriba;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigbagbogbo niwaju Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni won korin iyin;"
+          },
+          {
+            "dynamic": "di",
+            "text": "Won si nfi ade wura won"
+          },
+          {
+            "dynamic": null,
+            "text": "Lele yi ’te na ka;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Won nfi ohun pelu duru"
+          },
+          {
+            "dynamic": null,
+            "text": "Korin si Oluwa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Didan osumare si ntan"
+          },
+          {
+            "dynamic": null,
+            "text": "Si ara lye won;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Serafu nke si Serafu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti won nkorin ’yin Ite;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Bi a ti kunle nihinyi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ran ore Re si wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a mo pe ’wo wa nitosi"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati da wa lohun"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Nihin, nibit’awon angel’"
+          },
+          {
+            "dynamic": null,
+            "text": "Nwo wa b’a ti nsin O"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ko wa, k’a wa ile orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a sin O bi ti won;"
+          },
+          {
+            "dynamic": "f",
+            "text": "K’a ba won ko orin iyin."
+          },
+          {
+            "dynamic": null,
+            "text": "K’a ba won mo ’ fe Re:"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi agbara y’o fi di"
+          },
+          {
+            "dynamic": null,
+            "text": "Tire, Tire nikan."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

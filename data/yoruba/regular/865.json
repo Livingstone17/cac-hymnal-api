@@ -1,0 +1,96 @@
+{
+  "id": 865,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA FUN IJO ATI Orile-EDE",
+  "meter": "C.M.",
+  "title": "Jakobu yio ha sele dide?",
+  "scripture": "Amo. 7:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "“Tani o gbe Jakob’ dide?”"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore Jakob’ ko po;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyi t’o je ‘yanu ni pe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Imo won ko sokan."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "“Tani o gbe Jakob’ dide?”"
+        },
+        {
+          "dynamic": null,
+          "text": "Ota Jakob’ n’ipa:"
+        },
+        {
+          "dynamic": "f",
+          "text": "Mo r’ayo ’segun l’oju won,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Won ni, “o pari fun”."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "“Tani o gbe Jakob’ dide?”"
+        },
+        {
+          "dynamic": null,
+          "text": "A ha r’eni le wi?"
+        },
+        {
+          "dynamic": "p",
+          "text": "Eka t’o ro nibule yi,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "O ha tun le ye mo?"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluwa mi, ise Re ni!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’eni t’o le se:"
+        },
+        {
+          "dynamic": "p",
+          "text": "Se b’iri s’ori Jakobu,"
+        },
+        {
+          "dynamic": "f",
+          "text": "On yio si tun ye."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

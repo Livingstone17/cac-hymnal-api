@@ -1,0 +1,154 @@
+{
+  "id": 941,
+  "type": "regular",
+  "english": {
+    "id": 941,
+    "language": "english",
+    "type": "regular",
+    "category": "DEATH & BURIAL",
+    "meter": "L.M.",
+    "title": "There's no further dwelling place here",
+    "scripture": "Eccl. 12:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There's no further dwelling place here,"
+          },
+          {
+            "dynamic": null,
+            "text": "Therefore, let us not be trifle;"
+          },
+          {
+            "dynamic": null,
+            "text": "E’en tho' thou built a sky scrapper,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou hast six feet as bed for rest."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There’s no further dwelling place here,"
+          },
+          {
+            "dynamic": null,
+            "text": "Torch and leaves is treasure of earth;"
+          },
+          {
+            "dynamic": null,
+            "text": "We came to the world nakedly"
+          },
+          {
+            "dynamic": null,
+            "text": "And nakedly we shall return."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There's no further dwelling place here,"
+          },
+          {
+            "dynamic": null,
+            "text": "We are only sojourners here;"
+          },
+          {
+            "dynamic": null,
+            "text": "Go to the grave and see the hades,"
+          },
+          {
+            "dynamic": null,
+            "text": "They had now reached their resting place."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 941,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IKU, ISINKU ATI IRETI AJINDE",
+    "meter": "L.M.",
+    "title": "Ranti Elede re nisisiyi li ojo ewe re.",
+    "scripture": "A. Oni 12:1.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A ko ni ’bugbe kan nihin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Onile e rora yanran;"
+          },
+          {
+            "dynamic": null,
+            "text": "B’o fi gbogb’ aye ko Garet,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ese mefa ni busun wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A ko ni ’bugbe kan nihin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Or’aye fowoba f’ile"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni hooho la sa w’aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni hooho lao pada lo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A ko ni ’bugbe kan nihin"
+          },
+          {
+            "dynamic": null,
+            "text": "O ko gbagbo p’ajo l’o wa!"
+          },
+          {
+            "dynamic": null,
+            "text": "Lo wo ’boji w’awon to sun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon ni won de ’bi simi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

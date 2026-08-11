@@ -1,0 +1,196 @@
+{
+  "id": 363,
+  "type": "regular",
+  "english": {
+    "id": 363,
+    "language": "english",
+    "type": "regular",
+    "category": "THE ASCENSION",
+    "meter": "C.M.",
+    "title": "We shout the shout of joy divine",
+    "scripture": "Luke 24:51",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We shout the shout of joy divine"
+          },
+          {
+            "dynamic": null,
+            "text": "To God, the great high king;"
+          },
+          {
+            "dynamic": null,
+            "text": "Let all nations their tongues employ"
+          },
+          {
+            "dynamic": null,
+            "text": "To sing the triumph song."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus our Lord ascended up"
+          },
+          {
+            "dynamic": null,
+            "text": "Thronged by the Heav’nly host"
+          },
+          {
+            "dynamic": null,
+            "text": "They ascended to heav’n with Him"
+          },
+          {
+            "dynamic": null,
+            "text": "With glorious trumpet blast."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "As angels praise their king on high"
+          },
+          {
+            "dynamic": null,
+            "text": "Let creatures join the song"
+          },
+          {
+            "dynamic": null,
+            "text": "Let all the earth echo His praise,"
+          },
+          {
+            "dynamic": null,
+            "text": "He reigns all o’er the earth."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In fear and trembling, sing His praises,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy whole senses employ;"
+          },
+          {
+            "dynamic": null,
+            "text": "Do not employ deceitful tongue,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nor on thy lips alone."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 363,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGOKE RE ORUN",
+    "meter": "C.M.",
+    "title": "Bi o ti nsure fun nwon, a ya a kuro LODO nwon a si gbe e LO si Qrun.",
+    "scripture": "Lk. 24:51.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A ha iho ayo mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "S’Olorun Oba nla"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ile gbogbo lo ahon won"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o si ko ’rin ’'segun."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesu Oluwa wa goke"
+          },
+          {
+            "dynamic": null,
+            "text": "Eso orun yika,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won ba goke bi O ti nlo"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu iro fere."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "B’Angeli ti nyin Oba won"
+          },
+          {
+            "dynamic": null,
+            "text": "K’eda ko orin na:"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki aye korin ola Re:"
+          },
+          {
+            "dynamic": null,
+            "text": "O joba gbogb’ aye"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "F’iberu nla wa iyin Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi oye korin na,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma fi ahon etan fun u"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa iyin eto."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

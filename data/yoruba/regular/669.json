@@ -1,0 +1,123 @@
+{
+  "id": 669,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IFE FUN OLORUN",
+  "meter": "D.C.M.",
+  "title": "Awa feran Re; nitori On li o ko feran.",
+  "scripture": "I Jn. 4:19",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu Oluwa a fe o,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Tori gbogbo ebun"
+        },
+        {
+          "dynamic": null,
+          "text": "Nt’owo Re da lait’ oke wa"
+        },
+        {
+          "dynamic": null,
+          "text": "B’iri si gbogb’ aye;"
+        },
+        {
+          "dynamic": null,
+          "text": "A yin O n’tori ’wonyi,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ise fun won nikan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni awon omo-odo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Se ngb’ adura si O."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Awa fe O, Olugbala,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Tori ’gbat’ a sako,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo pe okan wa pada"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati t’ona iye;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba t’a wa ninu okunkun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Taa ri ninu ese,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "’Wo ran imole Re si wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati f’ona han wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Baba orun awa fe O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nitori ’Wo fe wa"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo ran Omo Re lati ku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki awa le n’iye;"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Gbat’a wa l’abe ’binu Re"
+        },
+        {
+          "dynamic": null,
+          "text": "'Wo fun wa n’ireti;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Bi ese t’a da ti po to"
+        },
+        {
+          "dynamic": null,
+          "text": "Be l’o ndariji wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

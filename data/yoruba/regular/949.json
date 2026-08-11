@@ -1,0 +1,160 @@
+{
+  "id": 949,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN NIPA AWON ENIA OLORUN",
+  "meter": "10.10.10.4.",
+  "title": "A fi awosanma fi eri pupo yi wa ka",
+  "scripture": "Heb. 12:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "F’awon eniyan Re t’o lo simi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon ti o fi ’gbagbo jewo Re,"
+        },
+        {
+          "dynamic": "f",
+          "text": "K’a yin oruko Re; Olugbala"
+        },
+        {
+          "dynamic": null,
+          "text": "Aleluya!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Iwo l’apata won at’odi won,"
+        },
+        {
+          "dynamic": null,
+          "text": "IWO ni Balogun won l’oju ’ja,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "IWO ni imole okunkun won"
+        },
+        {
+          "dynamic": null,
+          "text": "Aleluya!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Je ki awon om’ogun Re l’aye"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Jagun nitoto b’awon ti ’gbani;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ki won le gba ade ogo bi won"
+        },
+        {
+          "dynamic": null,
+          "text": "Aleluya!"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Idapo ibukun wo lo to yi,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Awa nja n’ihin, awon nyo"
+        },
+        {
+          "dynamic": "f",
+          "text": "Be tire kanna l’awa at’awon – Aleluya!"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Gbat’ ija ba ngbona, ti ogun nle,"
+        },
+        {
+          "dynamic": "p",
+          "text": "A dabi eni ngb’orin ayo won;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Igboya a si de, at’agbara Aleluya!"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ojo nlo, orun wa fere wo na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon ajagun toto y’o simi."
+        },
+        {
+          "dynamic": null,
+          "text": "Didun ni isimi paradise-Aleluya!"
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Leyin eyi, ojo ayo kan mbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon mimo y’o dide n’nu ogo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oba ogo yio wa larin won-Aleluya!"
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Lat’opin ile lat’opin okun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogunlogo nro wo ’bode Pearli;"
+        },
+        {
+          "dynamic": null,
+          "text": "Won nyin Baba, Omo ati Emi-Aleluya!"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

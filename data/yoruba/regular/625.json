@@ -1,0 +1,91 @@
+{
+  "id": 625,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBEKELE",
+  "meter": "11.12.11.",
+  "title": "Awon ti n wa Oluwa ki yio se alaini ohun ti o dara.",
+  "scripture": "OD. 34:10",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Li onakona, “Oluwa y’o pese”"
+        },
+        {
+          "dynamic": null,
+          "text": "O le s’ais’ ona mi, o le sai se tire,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon l’ona ara Re li On o pese!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "L’akoko t’o ye, “Oluwa y’o pese”"
+        },
+        {
+          "dynamic": null,
+          "text": "O le ma se ’gba mi, o le ma se ’gba re,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’akoko Tire, “Oluwa y’o pese.”"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ma beru tori “Oluwa y’o pese”"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyi ni ’leri Re, ko s’oro ti O SO"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti si yipada: “Oluwa y’o pese”."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Yan lo l’aibikita okun y’o pinya"
+        },
+        {
+          "dynamic": null,
+          "text": "A o f’orin isegun se ona Re l’ogo"
+        },
+        {
+          "dynamic": null,
+          "text": "A o jumo gberin, “Oluwa y’o pese”."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "A o gbeke l’Oluwa On y’o si pese;"
+      },
+      {
+        "dynamic": null,
+        "text": "Loto, ao gbeke l’E On y’o si pese."
+      }
+    ]
+  }
+}

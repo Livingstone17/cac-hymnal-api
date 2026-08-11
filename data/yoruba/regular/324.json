@@ -1,0 +1,96 @@
+{
+  "id": 324,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IYA JESU",
+  "meter": "C.M.",
+  "title": "Awon wonyi ni not Odo-aguntan Lehin, nibikibi ti nre.",
+  "scripture": "Ifi 14:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "E je k’a to Jesu wa lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni agbala nla ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibiti o NLO gbadura,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Nibit’ o nlo kanu"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "K’a wo b’O ti dojubole,"
+        },
+        {
+          "dynamic": "p",
+          "text": "T’O nmi imi edun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eru ese wa l’O gberu."
+        },
+        {
+          "dynamic": null,
+          "text": "Ese gbogbo aye."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Elese, wo Oluwa re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni mimo julo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nitori re ni Baba ko O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Aye si d’ota Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "IWO o ha wo laironu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lai k’ese re sile?"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ojo idariji nkoja,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo igbala nlo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

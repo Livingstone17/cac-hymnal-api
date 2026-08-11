@@ -1,0 +1,274 @@
+{
+  "id": 133,
+  "type": "regular",
+  "english": {
+    "id": 133,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE AND ADORATION",
+    "meter": null,
+    "title": "Lift up your heads, eternal gates:",
+    "scripture": "Ps. 24:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lift up your heads, eternal gates:"
+          },
+          {
+            "dynamic": null,
+            "text": "Ye everlasting doors, give way:"
+          },
+          {
+            "dynamic": null,
+            "text": "The King, the King of glory comes"
+          },
+          {
+            "dynamic": null,
+            "text": "Ascending to His throne to-day!"
+          },
+          {
+            "dynamic": null,
+            "text": "Who is the King of glory!"
+          },
+          {
+            "dynamic": null,
+            "text": "Who is the King of glory!"
+          },
+          {
+            "dynamic": null,
+            "text": "It is the Lord of might,"
+          },
+          {
+            "dynamic": null,
+            "text": "The Victor in the fight,"
+          },
+          {
+            "dynamic": null,
+            "text": "Triumphant o’er the powers of night."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lift up your heads, eternal gates;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ye gates of pearl and streets of gold;"
+          },
+          {
+            "dynamic": null,
+            "text": "The King and King of glory comes;"
+          },
+          {
+            "dynamic": null,
+            "text": "Before His chariot-wheels unfold!"
+          },
+          {
+            "dynamic": null,
+            "text": "Who is the King of glory!"
+          },
+          {
+            "dynamic": null,
+            "text": "Who is the King of glory!"
+          },
+          {
+            "dynamic": null,
+            "text": "The Lord of hosts is He!"
+          },
+          {
+            "dynamic": null,
+            "text": "The God of Majesty,"
+          },
+          {
+            "dynamic": null,
+            "text": "He is the King eternally."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Now with the Father, God most high"
+          },
+          {
+            "dynamic": null,
+            "text": "And with the Spirit, ever one,"
+          },
+          {
+            "dynamic": null,
+            "text": "The angels own the Christ, the King"
+          },
+          {
+            "dynamic": null,
+            "text": "And bow before His shinning throne,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who is the King of glory!"
+          },
+          {
+            "dynamic": null,
+            "text": "Who is the King of glory!"
+          },
+          {
+            "dynamic": null,
+            "text": "Him let all earth adore;"
+          },
+          {
+            "dynamic": null,
+            "text": "To Him our praises pour,"
+          },
+          {
+            "dynamic": null,
+            "text": "For ever and for evermore."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 133,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADETI OLUWA",
+    "meter": "8.8.8.8.7.7.6.6.8.",
+    "title": "Oluwa awon omo ogun. On na li Oba Ogo.",
+    "scripture": "OD. 24:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "E gbe ori yin si oke,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyin ’lekun ayeraye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo! Oba nla, Ologo mbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati gunwa lori ’te Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Tani Qba ogo yi?"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Tani Qba ogo yi?"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Oluwa t’O ni’pa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Asegun l’oju ’ja,"
+          },
+          {
+            "dynamic": null,
+            "text": "Asegun ’joba okunkun."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "E gbe ori yin si oke,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Lekun Pearl at’ita wura,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo! Qba nla, Ologo mbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki keke ogun Re to de:"
+          },
+          {
+            "dynamic": null,
+            "text": "Tani Oba ogo na?"
+          },
+          {
+            "dynamic": null,
+            "text": "Tani Oba ogo na?"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa ’won’m ogun"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun Ologo,"
+          },
+          {
+            "dynamic": null,
+            "text": "On li Oba ayeraye."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "On pelu Baba at’ Emi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won je okan na titi lae,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon angeli se l’Oba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won nte riba n’waju’te Re"
+          },
+          {
+            "dynamic": null,
+            "text": "On ni Oba ogo na,"
+          },
+          {
+            "dynamic": null,
+            "text": "On ni Oba ogo na,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je k’aye juba Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a si fiyin wa fun"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi aye ainipekun."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

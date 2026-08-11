@@ -1,0 +1,277 @@
+{
+  "id": 6,
+  "type": "various",
+  "english": {
+    "id": 6,
+    "language": "english",
+    "type": "various",
+    "category": "VARIOUS",
+    "meter": null,
+    "title": "O thou who love us we shall serve for ever",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O thou who love us we shall serve for ever"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou Lord and our goodness King"
+          },
+          {
+            "dynamic": null,
+            "text": "O Thou who save us from trials of the world"
+          },
+          {
+            "dynamic": null,
+            "text": "Holy's Thy glorious honour."
+          },
+          {
+            "dynamic": null,
+            "text": "Father only Thee we shall serve"
+          },
+          {
+            "dynamic": null,
+            "text": "Father we shall adore Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "O Thou who love us we shall serve for ever"
+          },
+          {
+            "dynamic": null,
+            "text": "Holy's Thy glorious honour."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou who bless'd all our planted crops in the world"
+          },
+          {
+            "dynamic": null,
+            "text": "The world has sufficient food"
+          },
+          {
+            "dynamic": null,
+            "text": "And all those who are prepared to be truthful"
+          },
+          {
+            "dynamic": null,
+            "text": "They all rejoice in Thy works."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou who gave children to barrens for message"
+          },
+          {
+            "dynamic": null,
+            "text": "In Thy high glorious honour"
+          },
+          {
+            "dynamic": null,
+            "text": "And all the barrens turn back to give Thee Thanks"
+          },
+          {
+            "dynamic": null,
+            "text": "For Thy honour, glorious work."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All that were hungry now have joy within them"
+          },
+          {
+            "dynamic": null,
+            "text": "In Thy great and mighty pow'r"
+          },
+          {
+            "dynamic": null,
+            "text": "And all those who look upon Thee for mercy."
+          },
+          {
+            "dynamic": null,
+            "text": "And they rejoice in Thy work."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Lord give peace to Thy Churches in the world."
+          },
+          {
+            "dynamic": null,
+            "text": "And let Thy grace be abound"
+          },
+          {
+            "dynamic": null,
+            "text": "And let Thy people be joyful for ever"
+          },
+          {
+            "dynamic": null,
+            "text": "O Lord, In Thy glorious work."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 6,
+    "language": "yoruba",
+    "type": "various",
+    "category": "ORIN ÌYÌN",
+    "meter": null,
+    "title": "Ìwọ tó lè wá la ó máa sìn títí",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ìwọ tó lè wá la ó máa sìn títí"
+          },
+          {
+            "dynamic": null,
+            "text": "Olúwa Oloore wá;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ìwọ tó ńṣọ́ wá n'nú ìdánwò ayé,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mímọ́, l'ógo Ọlá Rẹ,"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ìwọ tó ńsúre s'ohun t'a gbìn s'áyé"
+          },
+          {
+            "dynamic": null,
+            "text": "T'ayé fi ńrohun jẹ o;"
+          },
+          {
+            "dynamic": null,
+            "text": "Àwọn tó múra láti máa ṣ'òótọ́,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wọ́n tún nyọ̀ n'nú iṣẹ́ Rẹ."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ìwọ tó nf'àgàn l'ọ́mọ tó ńpè ránṣẹ́"
+          },
+          {
+            "dynamic": null,
+            "text": "Nínú ọlá Rẹ tó ga;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ẹni t'ó ti ṣ'aláìléso sì dúpẹ́"
+          },
+          {
+            "dynamic": null,
+            "text": "Fún 'ṣẹ́ ògo ọlá Rẹ."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ẹni t'ebi ńpa lè rí ayọ̀ nínú"
+          },
+          {
+            "dynamic": null,
+            "text": "Agbára ńlá Rẹ tó ga,"
+          },
+          {
+            "dynamic": null,
+            "text": "Àwọn tó ti nwójú Rẹ fún àánú"
+          },
+          {
+            "dynamic": null,
+            "text": "Wọ́n tún nyọ̀ n'nú iṣẹ́ Rẹ."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "F'àlàáfíà Rẹ fún ìjọ Rẹ l'áyé"
+          },
+          {
+            "dynamic": null,
+            "text": "K'oore-ọ̀fẹ́ Rẹ máa ga."
+          },
+          {
+            "dynamic": null,
+            "text": "K'àwọn ẹni Tìrẹ kó máa yọ̀ títí"
+          },
+          {
+            "dynamic": null,
+            "text": "Nínú ògo iṣẹ́ Rẹ."
+          },
+          {
+            "dynamic": null,
+            "text": "Àmín."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Baba, Ìwọ l'a ó máa sìn,"
+        },
+        {
+          "dynamic": null,
+          "text": "Baba, Ìwọ l'a ó máa bọ̀,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ìwọ tó fẹ́ wa l'a ó máa sìn títí,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mímọ́ l'ógo Ọlá Rẹ."
+        }
+      ]
+    }
+  }
+}

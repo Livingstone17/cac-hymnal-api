@@ -1,0 +1,128 @@
+{
+  "id": 980,
+  "language": "english",
+  "type": "regular",
+  "category": "HEAVEN",
+  "meter": "11.11.11.10. & Ref",
+  "title": "Hark! hark, my soul! angelic songs are swelling",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Hark! hark, my soul! angelic songs are swelling,"
+        },
+        {
+          "dynamic": null,
+          "text": "o'er earth's green fields and ocean's wave-beat shore:"
+        },
+        {
+          "dynamic": null,
+          "text": "how sweet the truth those blessed strains are telling"
+        },
+        {
+          "dynamic": null,
+          "text": "of that new life when sin shall be no more!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Onward we go, for still we hear them singing,"
+        },
+        {
+          "dynamic": null,
+          "text": "\"Come, weary souls, for Jesus bids you come\";"
+        },
+        {
+          "dynamic": null,
+          "text": "And through the dark, its echoes sweetly ringing,"
+        },
+        {
+          "dynamic": null,
+          "text": "the music of the gospel leads us home."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Far, far away, like bells at evening pealing,"
+        },
+        {
+          "dynamic": null,
+          "text": "the voice of Jesus sounds o'er land and sea;"
+        },
+        {
+          "dynamic": null,
+          "text": "and laden souls, by thousands meekly stealing,"
+        },
+        {
+          "dynamic": null,
+          "text": "kind Shepherd, turn their weary steps to Thee."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Rest comes at length: though life be long and dreary,"
+        },
+        {
+          "dynamic": null,
+          "text": "the day must dawn, and darksome night be past;"
+        },
+        {
+          "dynamic": null,
+          "text": "faith's journeys end in welcome to the weary,"
+        },
+        {
+          "dynamic": null,
+          "text": "and heaven, the heart's true home, will come at last."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Angels, sing on, your faithful watches keeping;"
+        },
+        {
+          "dynamic": null,
+          "text": "sing us sweet fragments of the songs above,"
+        },
+        {
+          "dynamic": null,
+          "text": "till morning's joy shall end the night of weeping,"
+        },
+        {
+          "dynamic": null,
+          "text": "and life's long shadows break in cloudless love."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Angels of Jesus, angels of light,"
+      },
+      {
+        "dynamic": null,
+        "text": "singing to welcome the pilgrims of the night!"
+      }
+    ]
+  }
+}

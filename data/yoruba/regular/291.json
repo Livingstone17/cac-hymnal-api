@@ -1,0 +1,112 @@
+{
+  "id": 291,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "OSE MIMO",
+  "meter": "C.M.",
+  "title": "Hosanna fun Omo Dafidi",
+  "scripture": "Mat.21:9",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "“Hosana s’Omo Dafidi:”"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Hosana! e korin!"
+        },
+        {
+          "dynamic": null,
+          "text": "“Olubukun l’ eni ti mbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Loruko Oluwa.”"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "“Hosana s’Omo Dafidi”:"
+        },
+        {
+          "dynamic": null,
+          "text": "L’egbe Angeli nke;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Gbogb’eda, e jumo gberin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Hosana! s’Oba wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Hosana! awon Heberu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ja im’ope s’ona;"
+        },
+        {
+          "dynamic": null,
+          "text": "Hosana! a mu ebun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi tun ona Re se"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "T’agba t’ewe nke, Hosana!"
+        },
+        {
+          "dynamic": "p",
+          "text": "Kijiya Re to de;"
+        },
+        {
+          "dynamic": null,
+          "text": "L’oni, a si nko Hosana!"
+        },
+        {
+          "dynamic": null,
+          "text": "B’o ti njoba loke."
+        },
+        {
+          "dynamic": null,
+          "text": "B’o ti gba 'yin won nigbana,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Jo, gba ebe wa yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Lorun, k’a le b' Angel’ korin,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Hosana s’Oba wa"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

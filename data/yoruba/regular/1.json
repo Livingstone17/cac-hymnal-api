@@ -1,0 +1,117 @@
+{
+  "id": 1,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN OWURO",
+  "meter": "C.M",
+  "title": "Ago Re wonni ti li ewa to, Oluwa awon omo Ogun",
+  "scripture": "OD. 84:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "fp",
+          "text": "Olus’agutan eni Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ara Re han wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Wo fun wa n’ile adura"
+        },
+        {
+          "dynamic": null,
+          "text": "M’okan wa gbadura"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Fi ami ife Re han wa"
+        },
+        {
+          "dynamic": null,
+          "text": "So ireti wa ji"
+        },
+        {
+          "dynamic": null,
+          "text": "Se’ri’bukun Re s’ori wa"
+        },
+        {
+          "dynamic": null,
+          "text": "K’awa le ma yin O"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "K’ife ati alafia"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o ma gbe ile yi!"
+        },
+        {
+          "dynamic": null,
+          "text": "F’irora f’okan iponju"
+        },
+        {
+          "dynamic": null,
+          "text": "M’okan ailera le"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "F’eti igbo, aya ‘gbase,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oju ‘riran fun wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Tan imole Re lat’oke"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a dagba l’or’ofe"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "K’a fi gbagbo gbo oro Re"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a f’igbagbo bebe"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati niwaju Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a se aroye wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,288 @@
+{
+  "id": 871,
+  "type": "regular",
+  "english": {
+    "id": 871,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": "7.6.7.6.D. & Ref.",
+    "title": "Safe in the arms of Jesus",
+    "scripture": "Deut. 33:27",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Safe in the arms of Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "Safe on His gentle breast,"
+          },
+          {
+            "dynamic": null,
+            "text": "There by His love o’er shaded,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sweetly my soul shall rest."
+          },
+          {
+            "dynamic": null,
+            "text": "Hark ’tis the voice of angels"
+          },
+          {
+            "dynamic": null,
+            "text": "Borne in a song to me,"
+          },
+          {
+            "dynamic": null,
+            "text": "Over the fields of glory"
+          },
+          {
+            "dynamic": null,
+            "text": "Over the jasper sea."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Safe in the arms of Jesus"
+          },
+          {
+            "dynamic": null,
+            "text": "Safe from corroding care"
+          },
+          {
+            "dynamic": null,
+            "text": "Safe from the world’s temptations"
+          },
+          {
+            "dynamic": null,
+            "text": "Sin cannot harm me there"
+          },
+          {
+            "dynamic": null,
+            "text": "Free from the blight of sorrow"
+          },
+          {
+            "dynamic": null,
+            "text": "Free from my doubts and fear"
+          },
+          {
+            "dynamic": null,
+            "text": "Only a few more trials"
+          },
+          {
+            "dynamic": null,
+            "text": "Only a few more tears."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, my heart’s dear refuge,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus has died for me;"
+          },
+          {
+            "dynamic": null,
+            "text": "Firm on the Rock of Ages"
+          },
+          {
+            "dynamic": null,
+            "text": "Ever my trust shall be."
+          },
+          {
+            "dynamic": null,
+            "text": "Here let me wait with patience,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wait till the night is o’er;"
+          },
+          {
+            "dynamic": null,
+            "text": "Wait till I see the morning"
+          },
+          {
+            "dynamic": null,
+            "text": "Break on the golden shore."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Safe in the arms of Jesus,"
+        },
+        {
+          "dynamic": null,
+          "text": "Safe on His gentle breast,"
+        },
+        {
+          "dynamic": null,
+          "text": "There by His love o’er shaded,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sweetly my soul shall rest."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 871,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "7.6.7.6.7.6.D.",
+    "title": "Olorun ayeraye ni ibugbe Re",
+    "scripture": "Deut, 33:27",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Laifoya l’apa Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Laifoya l’aya Re;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Labe ojij’ife Re"
+          },
+          {
+            "dynamic": null,
+            "text": "L’okan mi o simi"
+          },
+          {
+            "dynamic": "p",
+            "text": "Gbo! ohun angeli ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Orin won d’eti mi"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Lati papa ogo wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati okun Jaspa;"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "L’aifoya l’apa Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo bo lOW’ aniyan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo bo lowo idanwo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ese ko nipa mo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo bo lowo ’banuje,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo bo lowo eru;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "O ku idanwo die,"
+          },
+          {
+            "dynamic": null,
+            "text": "O k’omije die,"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Jesu, abo okan mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu ti ku fun mi;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Apata ayeraye"
+          },
+          {
+            "dynamic": null,
+            "text": "L’emi o gbekele;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nihin l’emi o duro"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Tit’oruy’o koja;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Titi un o fi ri ’mole"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni ebute ogo."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "L’aifoya l’apa Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’aifoya l’aya Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’abe ojij’ ife Re"
+        },
+        {
+          "dynamic": null,
+          "text": "L’okan mi o simi."
+        }
+      ]
+    }
+  }
+}

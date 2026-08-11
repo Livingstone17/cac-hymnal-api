@@ -1,0 +1,138 @@
+{
+  "id": 538,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "C.M.",
+  "title": "Awon omode si nke ninu Tempili wipe, Hosanna si omo Dafidi.",
+  "scripture": "Mat. 21:15",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Hosana! e korin s’oke"
+        },
+        {
+          "dynamic": null,
+          "text": "S’omo nla Dafidi"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu Kerub’ ati Seraf,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a yin Om’Olorun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Hosana! eyi na nikan"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ahon wa le ma ko!"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Iwo ki o kegan ewe"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nkorin iyin Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Hosana! Alufa, Oba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ebun Re ti poto!"
+        },
+        {
+          "dynamic": null,
+          "text": "Eje Re l’o je iye wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro Re ni onje."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Hosana! Baba awa mu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore wa wa fun O;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ’se wura tab’ ojia"
+        },
+        {
+          "dynamic": null,
+          "text": "Bikose okan wa."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Hosana! Jesu lekan ri"
+        },
+        {
+          "dynamic": null,
+          "text": "O yin awon ewe;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Sanu fun wa, si f’eti si"
+        },
+        {
+          "dynamic": null,
+          "text": "Orin awa ewe."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesu b’O ba rawa pada,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a si wo ’joba Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "A o fi fere wura ko"
+        },
+        {
+          "dynamic": null,
+          "text": "Hosana titi lae."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

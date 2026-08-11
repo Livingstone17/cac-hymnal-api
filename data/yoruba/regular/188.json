@@ -1,0 +1,160 @@
+{
+  "id": 188,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE SI IRONUPIWADA",
+  "meter": "7.7.7.7.D.",
+  "title": "Eyipada kuro ninu ona buburu nyin; nitori kini eyin o seku.",
+  "scripture": "Esek. 33:11",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Elese, e yipada,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ese ti e o fi ku?"
+        },
+        {
+          "dynamic": null,
+          "text": "Eleda yin ni mbere"
+        },
+        {
+          "dynamic": null,
+          "text": "Tofeki e ba On gbe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oran nla ni O mbi yin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ise owo Re ni yin;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "A! eyin alailope"
+        },
+        {
+          "dynamic": null,
+          "text": "Ese t’ e o ko ’fe Re?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Elese e yi pada,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ese ti o o fi ku?"
+        },
+        {
+          "dynamic": null,
+          "text": "Olugbala ni mbere;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’O gb’emi yin la;"
+        },
+        {
+          "dynamic": null,
+          "text": "Iku Re y’o j’asan bi?"
+        },
+        {
+          "dynamic": null,
+          "text": "E o tun kan mo ’gi bi?"
+        },
+        {
+          "dynamic": "di",
+          "text": "Eni ’rapada ese"
+        },
+        {
+          "dynamic": null,
+          "text": "Te o gan or’ofe Re?"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Elese, e yi pada,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ese ti e o fi ku?"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi mimo ni mbere"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nfojo gbogbo ro yin;"
+        },
+        {
+          "dynamic": null,
+          "text": "E ki o ha gb’ore Re?"
+        },
+        {
+          "dynamic": null,
+          "text": "E o ko iye sibe?"
+        },
+        {
+          "dynamic": "di",
+          "text": "Ati nwa yin pe, ese"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ e mbi Olorun ninu?"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Iyemeji ha nse yin"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe ife ni Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "E ki o ha gboro Re?"
+        },
+        {
+          "dynamic": null,
+          "text": "K’e gba ileri Re gbo?"
+        },
+        {
+          "dynamic": "p",
+          "text": "W’Oluwa lodo yin,"
+        },
+        {
+          "dynamic": "pp",
+          "text": "Jesu sun, w’omije Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eje Re pelu nke pe:"
+        },
+        {
+          "dynamic": null,
+          "text": "Ese ti e o fi ku?"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

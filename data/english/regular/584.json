@@ -1,0 +1,49 @@
+{
+  "id": 584,
+  "language": "english",
+  "type": "regular",
+  "category": "BENEDICTION & DOXOLOGY",
+  "meter": "8.7.8.7.",
+  "title": "May the grace of Christ our Savior",
+  "scripture": "2 Corinthians 13:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "May the grace of Christ our Savior"
+        },
+        {
+          "dynamic": null,
+          "text": "and the Father's boundless love"
+        },
+        {
+          "dynamic": null,
+          "text": "with the Holy Spirit's favor,"
+        },
+        {
+          "dynamic": null,
+          "text": "rest upon us from above."
+        },
+        {
+          "dynamic": null,
+          "text": "Thus may we abide in union"
+        },
+        {
+          "dynamic": null,
+          "text": "with each other and the Lord,"
+        },
+        {
+          "dynamic": null,
+          "text": "and possess, in sweet communion,"
+        },
+        {
+          "dynamic": null,
+          "text": "joys which earth cannot afford."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,280 @@
+{
+  "id": 32,
+  "type": "regular",
+  "english": {
+    "id": 32,
+    "language": "english",
+    "type": "regular",
+    "category": "EVENING HYMNS",
+    "meter": null,
+    "title": "Ere I sleep for every favour",
+    "scripture": "Ps. 138:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ere I sleep for every favour"
+          },
+          {
+            "dynamic": null,
+            "text": "This day show’d"
+          },
+          {
+            "dynamic": null,
+            "text": "By my God,"
+          },
+          {
+            "dynamic": null,
+            "text": "I will bless my Saviour"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O my Lord, what shall I render"
+          },
+          {
+            "dynamic": null,
+            "text": "To Thy name,"
+          },
+          {
+            "dynamic": null,
+            "text": "Still the same,"
+          },
+          {
+            "dynamic": null,
+            "text": "Merciful and tender?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou hast order’d all my goings"
+          },
+          {
+            "dynamic": null,
+            "text": "In Thy way,"
+          },
+          {
+            "dynamic": null,
+            "text": "Heard me pray,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sanctified my doings."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Leave me not, but ever love me;"
+          },
+          {
+            "dynamic": null,
+            "text": "Let Thy peace"
+          },
+          {
+            "dynamic": null,
+            "text": "Be my bliss,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till Thou hence remove me."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou my rock, my guard, my tower,"
+          },
+          {
+            "dynamic": null,
+            "text": "Safely keep,"
+          },
+          {
+            "dynamic": null,
+            "text": "While I sleep,"
+          },
+          {
+            "dynamic": null,
+            "text": "Me, with all Thy power."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "So, whene’er in death I slumber,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let me rise"
+          },
+          {
+            "dynamic": null,
+            "text": "With the wise,"
+          },
+          {
+            "dynamic": null,
+            "text": "Counted in their number."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 32,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN ALE",
+    "meter": "8.3.3.8",
+    "title": "Emi o ma yin O tinu-tinu mi gbogbo.",
+    "scripture": "OD 138:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ki nto sun, fun ore t’oni"
+          },
+          {
+            "dynamic": null,
+            "text": "T’Olorun"
+          },
+          {
+            "dynamic": null,
+            "text": "Se fun mi,"
+          },
+          {
+            "dynamic": "Cr",
+            "text": "Un o yin Olugbala"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oluwa, kini un o fi yin"
+          },
+          {
+            "dynamic": null,
+            "text": "Oko Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o kun fun"
+          },
+          {
+            "dynamic": null,
+            "text": "Anu ati Ore."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Iwo ti s’eto irin mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ona Re"
+          },
+          {
+            "dynamic": "Di",
+            "text": "‘Wo gb’ebe;"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Wo si gba ise mi"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ma ko mi, ma fe mi titi;"
+          },
+          {
+            "dynamic": null,
+            "text": "F’alafia"
+          },
+          {
+            "dynamic": null,
+            "text": "Re fun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi ‘Wo y’o pe mi"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "‘Wo apata at’odi mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ipa Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Pa mi mo"
+          },
+          {
+            "dynamic": null,
+            "text": "‘gba m’ba dubule sun."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Nigbakugba ti mo ba ku,"
+          },
+          {
+            "dynamic": "Cr",
+            "text": "Je k’emi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ji dide"
+          },
+          {
+            "dynamic": "F",
+            "text": "Pelu awon mimo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

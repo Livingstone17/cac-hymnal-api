@@ -1,0 +1,123 @@
+{
+  "id": 100,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "7.4.7.4.5.7.4.",
+  "title": "Ki iru awon ti of fe igbala re ki o ma wi nigbagbogbo pe: \"Ki a gbe Olorun ga. ”",
+  "scripture": "OD. 70:4.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Oba ogo, alafia,"
+        },
+        {
+          "dynamic": null,
+          "text": "U no feran Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife na ki y’o dekun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o sunmo 0;"
+        },
+        {
+          "dynamic": null,
+          "text": "N’tori O ti gbebe mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ti gb’ohun mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "O ka iwe aya mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "O da mi n'de."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Fun idasile yi ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o korin Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogb’ay o okan mi ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o mu fun O;"
+        },
+        {
+          "dynamic": "mp",
+          "text": "’Gbat’ese min ke kikan,"
+        },
+        {
+          "dynamic": null,
+          "text": "O da mi lare:"
+        },
+        {
+          "dynamic": "mf",
+          "text": "’Gba mo pe O nikoko,"
+        },
+        {
+          "dynamic": null,
+          "text": "O gbebe mi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gbgogb’ojo aye mi ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o fi yin O;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo le gbe O ga ninu"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan mi yi:"
+        },
+        {
+          "dynamic": null,
+          "text": "Aye wa n’nu okan mi"
+        },
+        {
+          "dynamic": null,
+          "text": "T'IWO y’o ma gbe!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayeraye kuru ju"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati yin Q."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

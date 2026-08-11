@@ -1,0 +1,294 @@
+{
+  "id": 39,
+  "type": "regular",
+  "english": {
+    "id": 39,
+    "language": "english",
+    "type": "regular",
+    "category": "THE LORD'S DAY & WORSHIP",
+    "meter": null,
+    "title": "Come, ye that love the Lord",
+    "scripture": "I Pet. 1:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, ye that love the Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "And let your joys be known"
+          },
+          {
+            "dynamic": null,
+            "text": "Join in a song with sweet accord,"
+          },
+          {
+            "dynamic": null,
+            "text": "Join in a song with sweet accord,"
+          },
+          {
+            "dynamic": null,
+            "text": "And thus surround the throne"
+          },
+          {
+            "dynamic": null,
+            "text": "And thus surround the throne."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let those refuse to sing"
+          },
+          {
+            "dynamic": null,
+            "text": "Who never knew our God:"
+          },
+          {
+            "dynamic": null,
+            "text": "But children of the heavenly King,"
+          },
+          {
+            "dynamic": null,
+            "text": "But children of the heavenly King,"
+          },
+          {
+            "dynamic": null,
+            "text": "Must speak their joys abroad,"
+          },
+          {
+            "dynamic": null,
+            "text": "Must speak their joys abroad,"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The hill of Zion yields"
+          },
+          {
+            "dynamic": null,
+            "text": "A thousand sacred sweets"
+          },
+          {
+            "dynamic": null,
+            "text": "Before we reach the heav’nly fields,"
+          },
+          {
+            "dynamic": null,
+            "text": "Before we reach the heav’nly fields."
+          },
+          {
+            "dynamic": null,
+            "text": "Or walk the golden streets,"
+          },
+          {
+            "dynamic": null,
+            "text": "Or walk the golden streets."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Then let our songs abound,"
+          },
+          {
+            "dynamic": null,
+            "text": "And every tear be dry,"
+          },
+          {
+            "dynamic": null,
+            "text": "We’re marching through Immanuel’s ground"
+          },
+          {
+            "dynamic": null,
+            "text": "To fairer worlds on high"
+          },
+          {
+            "dynamic": null,
+            "text": "To fairer worlds on high."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "We’re marching to Zion,"
+        },
+        {
+          "dynamic": null,
+          "text": "Beautiful, beautiful Zion;"
+        },
+        {
+          "dynamic": null,
+          "text": "We’re marching upward to Zion"
+        },
+        {
+          "dynamic": null,
+          "text": "The beautiful city of God."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 39,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "S.M & Refrain",
+    "title": "Eniti enyin fe lairi.",
+    "scripture": "1 Peter 1:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Eyin te fe Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "E fi ayo yin han,"
+          },
+          {
+            "dynamic": null,
+            "text": "E jumo ko orin didun,"
+          },
+          {
+            "dynamic": null,
+            "text": "E jumo ko orin didun"
+          },
+          {
+            "dynamic": null,
+            "text": "K’e si y’ite na ka,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’e si y’ite na ka"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Je k’awon ni ma korin"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ko m’Olorun wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon awon omo Oba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon awon omo Oba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o royin ayo won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o royin ayo won."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oke Sion’l’o nmu"
+          },
+          {
+            "dynamic": null,
+            "text": "Egberun adun wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki a to de gbangba orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki a to de gbangb’orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu ‘ta wura re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu ‘ta wura re."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Nje ka ma korin lo,"
+          },
+          {
+            "dynamic": "Cr",
+            "text": "K’omije gbogbo gbe"
+          },
+          {
+            "dynamic": "F",
+            "text": "A nyan n’ile Immanuel’"
+          },
+          {
+            "dynamic": null,
+            "text": "A nyan n’ile Immanuel’,"
+          },
+          {
+            "dynamic": "Ff",
+            "text": "S’aye didan loke,"
+          },
+          {
+            "dynamic": null,
+            "text": "S’aye didan loke"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "Ff",
+          "text": "A nyan lo si Sion’"
+        },
+        {
+          "dynamic": null,
+          "text": "Sion’ to l’ewa jule"
+        },
+        {
+          "dynamic": null,
+          "text": "A nyan goke lo si Sion’,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ilu Olorun t’o l’ewa"
+        }
+      ]
+    }
+  }
+}

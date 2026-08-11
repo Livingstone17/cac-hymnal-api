@@ -1,0 +1,94 @@
+{
+  "id": 953,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN NIPA AWON ENIA OLORUN",
+  "meter": "15.11.15.11.& Ref.",
+  "title": "Nitori ipeyo dun, a o siji awon oku dide.",
+  "scripture": "I Kor. 15:52",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gbati ipe Oluwa ba dun, t’aye y’o si fo Lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti imole Ojo titun y’o si de;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbati awon omo igbala ba pejo l’oke,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a ba si p’oruko nibe, uno wa m’be,"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "L’oro ojo na t’awon oku n’nu Kristi y’o jinde,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti won y’o si pin n’nu ogo ajinde;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbati awon ayanfe y’o peji si ode orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a ba si p’oruko l’ohun, un o wa n’be."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Jeki a fi gbogbo akoko wa sise f’Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Jeki a royin ife iyanu Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbati a ba si pari ire ije wa l’aye,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "T’a'ba si p’oruko l’ohun, un o wa n’be."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "’Gbat’ a ba p’oruko l’ohun,"
+      },
+      {
+        "dynamic": null,
+        "text": "’Gbat’ a ba p’oruko l’ohun,"
+      },
+      {
+        "dynamic": null,
+        "text": "’Gbat’ a ba p’oruko l’ohun,"
+      },
+      {
+        "dynamic": "cr",
+        "text": "Nipa ore-ofe nikan, un o wa n’be."
+      }
+    ]
+  }
+}

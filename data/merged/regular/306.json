@@ -1,0 +1,272 @@
+{
+  "id": 306,
+  "type": "regular",
+  "english": {
+    "id": 306,
+    "language": "english",
+    "type": "regular",
+    "category": "THE PASSION",
+    "meter": "8.7.8.7.7.7.",
+    "title": "Hark! the voice of love and mercy",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hark! the voice of love and mercy"
+          },
+          {
+            "dynamic": null,
+            "text": "Sounds aloud from Calvary;"
+          },
+          {
+            "dynamic": null,
+            "text": "See, it rends the rocks asunder,"
+          },
+          {
+            "dynamic": null,
+            "text": "Shakes the earth, and veils the sky:"
+          },
+          {
+            "dynamic": null,
+            "text": "“It is finished!” “It is finished!”"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear the dying Savior cry;"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear the dying Savior cry."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "“It is finished!” O what pleasure"
+          },
+          {
+            "dynamic": null,
+            "text": "Do these precious words afford;"
+          },
+          {
+            "dynamic": null,
+            "text": "Heav’nly blessings, without measure,"
+          },
+          {
+            "dynamic": null,
+            "text": "Flow to us from Christ the Lord:"
+          },
+          {
+            "dynamic": null,
+            "text": "“It is finished!” “It is finished!”"
+          },
+          {
+            "dynamic": null,
+            "text": "Saints the dying words record."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Finished all the types and shadows"
+          },
+          {
+            "dynamic": null,
+            "text": "Of the ceremonial law;"
+          },
+          {
+            "dynamic": null,
+            "text": "Finished all that God had promised;"
+          },
+          {
+            "dynamic": null,
+            "text": "Death and hell no more shall awe:"
+          },
+          {
+            "dynamic": null,
+            "text": "“It is finished!” “It is finished!”"
+          },
+          {
+            "dynamic": null,
+            "text": "Saints, from hence your comfort draw;"
+          },
+          {
+            "dynamic": null,
+            "text": "Saints, from hence your comfort draw."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Tune your harps anew, ye seraphs,"
+          },
+          {
+            "dynamic": null,
+            "text": "Join to sing the glorious theme;"
+          },
+          {
+            "dynamic": null,
+            "text": "All in earth, and all in heaven,"
+          },
+          {
+            "dynamic": null,
+            "text": "Join to praise Emmanuel’s Name;"
+          },
+          {
+            "dynamic": null,
+            "text": "Alleluia! Alleluia!"
+          },
+          {
+            "dynamic": null,
+            "text": "Glory to the bleeding Lamb!"
+          },
+          {
+            "dynamic": null,
+            "text": "Glory to the bleeding Lamb!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 306,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IJIYA ATI AGBELEBU KRISTI",
+    "meter": "8.7.8.7.4.7.",
+    "title": "O pari.",
+    "scripture": "Jn. 19:30",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Egb’ohun ife at’anu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ndun l’oke Kalfuri!"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo! o san awon apata!"
+          },
+          {
+            "dynamic": null,
+            "text": "O mi ’le, o m’orun su!"
+          },
+          {
+            "dynamic": "p",
+            "text": "“Otipari”, “Otipari”"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbo b’Olugbala ti nke."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "“Oti pari”, b’otidun to."
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun t’oro wonyi wi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ibukun orun l’ainiye"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti odo Krist’ san si wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "“Otipari”, “Otipari”"
+          },
+          {
+            "dynamic": "p",
+            "text": "E ranti oro wonyi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ise igbala wa pari,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu ti mu ofin se!"
+          },
+          {
+            "dynamic": null,
+            "text": "O pari nkan t'Olorun wi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa ki o ka’kusi;"
+          },
+          {
+            "dynamic": "p",
+            "text": "“Otipari”, “Otipari”,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayanfe, ’tunu l’eyi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "E tun harpu yin se Seraf’"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati korin ogo Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Araye at’ara orun"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Yin oruko Imanuel’"
+          },
+          {
+            "dynamic": "p",
+            "text": "“O ti pari” “o ti pari”"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo fun Od'agutan."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

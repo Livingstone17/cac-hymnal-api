@@ -1,0 +1,202 @@
+{
+  "id": 468,
+  "type": "regular",
+  "english": {
+    "id": 468,
+    "language": "english",
+    "type": "regular",
+    "category": "THE WORD OF GOD",
+    "meter": null,
+    "title": "Come, O thou Prophet of the Lord",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, O thou Prophet of the Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou great Interpreter divine,"
+          },
+          {
+            "dynamic": null,
+            "text": "Explain thine own transmitted word;"
+          },
+          {
+            "dynamic": null,
+            "text": "To teach and to inspire is thine;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou only canst thyself reveal,"
+          },
+          {
+            "dynamic": null,
+            "text": "Open the book, and loose the seal."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Whate'er the ancient prophets spoke"
+          },
+          {
+            "dynamic": null,
+            "text": "Concerning thee, O Christ, make known;"
+          },
+          {
+            "dynamic": null,
+            "text": "Chief subject of the sacred book,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou fillest all, and thou alone;"
+          },
+          {
+            "dynamic": null,
+            "text": "Yet there our Lord we cannot see,"
+          },
+          {
+            "dynamic": null,
+            "text": "Unless thy Spirit lend the key."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Now, Jesus, now the veil remove,"
+          },
+          {
+            "dynamic": null,
+            "text": "The folly of our darkened heart;"
+          },
+          {
+            "dynamic": null,
+            "text": "Unfold the wonders of thy love,"
+          },
+          {
+            "dynamic": null,
+            "text": "The knowledge of thyself impart;"
+          },
+          {
+            "dynamic": null,
+            "text": "Our ear, our inmost soul, we bow,"
+          },
+          {
+            "dynamic": null,
+            "text": "Speak, Lord, thy servants hearken now."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 468,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "8.8.8.D",
+    "title": "Oro re ni fitila fun ese mi, Ati imole si ipa ona mi.",
+    "scripture": "OD 119:105",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Wa, Iwo Woli Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogbofo nla ti Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Se ‘tumo oro Re fun wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo nikan l’o le ko wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jowo, mas’aif’ara Re han,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si iwe Re lasipaya"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Kristi, f’oro Woli han wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti won ti so ni ipa Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Olu oro iwe mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa Re l’a ko gbogbo won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sibe ao le ri O nibe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi EmiRe ko si fun wa"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu, mu ‘boju wa kuro"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati airiran okan wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi iyanu ife Re han,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jeki a mo O b’o ti ye"
+          },
+          {
+            "dynamic": null,
+            "text": "A te ‘ti on okan wa ba"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma wa, n’tori ‘ranse Re ngbo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

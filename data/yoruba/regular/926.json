@@ -1,0 +1,128 @@
+{
+  "id": 926,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA FUN ARINRIN-AJO ATI IPINYA",
+  "meter": "8.8.8.D.",
+  "title": "Awon ti o nsise ninu omi nla won ri ife Oluwa, ati ise iyanu Re ninu ibu.",
+  "scripture": "OD. 107:23-24.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Baba wa Olodumare,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo t’O kawo igbi omi,"
+        },
+        {
+          "dynamic": null,
+          "text": "’WO t’O ti f’ipo okun fun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ko le re ibe koja;"
+        },
+        {
+          "dynamic": "p,cr",
+          "text": "Gbo tiwa, ’gbat’a nkepe O"
+        },
+        {
+          "dynamic": "di",
+          "text": "F’awon t’o wa l’oju omi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olugbala ’Wo t’oro Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu igbi omi pa roro,"
+        },
+        {
+          "dynamic": null,
+          "text": "IWO t’O rin l’ori omi,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O sun b’enipe ko si nkan"
+        },
+        {
+          "dynamic": "p,cr",
+          "text": "Gbo ti wa, ’gbat’ a nkepe O"
+        },
+        {
+          "dynamic": "di",
+          "text": "F’awon t’o wa l’oju omi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’WO Emi Mimo, t’o rado"
+        },
+        {
+          "dynamic": null,
+          "text": "B’omi aye ni ’jo kini;"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O mu ’binu re pa roro"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa ’mole at’iye"
+        },
+        {
+          "dynamic": "p,cr",
+          "text": "Gbo tiwa, ’gbat’a nkepe O"
+        },
+        {
+          "dynamic": "di",
+          "text": "F’awon t’o wa l’oju omi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Metalokan, alagbara;"
+        },
+        {
+          "dynamic": null,
+          "text": "Dabobo won ninu ewu,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’OWO apata at’iji,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’OWO ina ati ota;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Si je k’a maa korin ’ yin Re"
+        },
+        {
+          "dynamic": "di",
+          "text": "L’or’ ile ati lor’ omi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

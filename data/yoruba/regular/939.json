@@ -1,0 +1,123 @@
+{
+  "id": 939,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IKÚ, ISINKU ATI IRETI AJINDE",
+  "meter": "D.S.M.",
+  "title": "O seun, iwo omo odo rere ati Olotito..... bo sinu ayo Oluwa re",
+  "scripture": "Mat. 25:21.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "“Ranse Olorun, seun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Simi n’nu lala re;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Iwo ti ja, o si segun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Bo s’ayo Baba re.”"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun na de loru,"
+        },
+        {
+          "dynamic": null,
+          "text": "O dide lati gbo;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ofa iku si wo l’ara,"
+        },
+        {
+          "dynamic": "pp",
+          "text": "Osubu, ko beru."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Igbe ta loganjo,"
+        },
+        {
+          "dynamic": null,
+          "text": "“Pade Olorun re.”"
+        },
+        {
+          "dynamic": null,
+          "text": "O Ji, o ri Balogun re;"
+        },
+        {
+          "dynamic": null,
+          "text": "N’n’ adura on ’gbagbo,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Okan re nde wiri,"
+        },
+        {
+          "dynamic": null,
+          "text": "O bo amo sile,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbat’ ile mo, ago ara"
+        },
+        {
+          "dynamic": "p",
+          "text": "Si sun sile l’oku."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "‘Rora iku koja"
+        },
+        {
+          "dynamic": null,
+          "text": "Lara at’ise tan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo ogun jija pari,"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan re r’alafia"
+        },
+        {
+          "dynamic": "f",
+          "text": "Omo-gun Krist’, o seun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma korin ayo sa!"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Smi lodo Olugbala"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Simi titi aye"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

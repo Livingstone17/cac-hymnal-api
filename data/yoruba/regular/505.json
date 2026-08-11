@@ -1,0 +1,138 @@
+{
+  "id": 505,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ONJE ALE OLUWA",
+  "meter": "C.M.",
+  "title": "Emi ki yio mu ninu eso ajara yi mo, titi yio fi di ojo na, nigbati emi o si ba nyin mu u ti titun ni ijoba Baba mi.",
+  "scripture": "Mat. 26:29",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ojo ko’ ase na leyi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo f’ara mi fun yin"
+        },
+        {
+          "dynamic": "p",
+          "text": "E wo, mo feje mi fun yin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati ra yin pada."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O di ’nu ’joba Baba mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nto tun ba yin mu;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbana ekun ko ni si mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "A o ma yo titi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Titi l’ao maje onje yi."
+        },
+        {
+          "dynamic": null,
+          "text": "K’o to di igba na;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka gbogb’ aye l’opolopo"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o ma je, y’o ma mu'."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "’Bukun atorunwa y’o ma"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa lor’ awon t’o nje;"
+        },
+        {
+          "dynamic": null,
+          "text": "Uno gbe or’ite Baba mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma pes’ aye fun won."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Sugbon nisisiyi, ago"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Kikoro l’em’ o mu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi o mu nitori yin,"
+        },
+        {
+          "dynamic": "pp",
+          "text": "Ago rora iku."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "E ko le mo banuje mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "E ko ti r’ogo mi;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Sugbon e ma s’eyi titi,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’e ma fi ranti mi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

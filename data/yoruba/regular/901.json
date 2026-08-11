@@ -1,0 +1,157 @@
+{
+  "id": 901,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IYASIMIMO ILE OLORUN",
+  "meter": "12.9.12.9. & Ref.",
+  "title": "Solomoni si beresi iko ile Oluwa.",
+  "scripture": "IIKro. 3:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oyigiyigi, Oba Onise ’yanu"
+        },
+        {
+          "dynamic": null,
+          "text": "Atobiju Olodumare,"
+        },
+        {
+          "dynamic": null,
+          "text": "Abani-kedun, Oluranlowo alaini"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo l’ope ye, Olugbala"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Iwo Olorun to bukun fun Jakobu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ran wa lowo lori ise yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ’lekun orun si, k’ojo bukun si ro"
+        },
+        {
+          "dynamic": null,
+          "text": "S’ori t’agba t’ewe Ijo wa"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Eje ka fi iyin at ’ope f’Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ore-ofe nla to fun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati ko ile mimo nigba aye wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ogo oruko Oluwa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Eranti ileri t’Olugbala wa se"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’enu awon iranse Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe, a ti fi isura nla pamo fun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibi kokoro ko le ba je."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "IWO Olorun eleda ohun gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ka ni ipin n’nu ise yi,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Fun wa n’irepo ati isokan emi."
+        },
+        {
+          "dynamic": null,
+          "text": "Lati pari ‘le yi f’ogo Re"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Bi Baba ti f’owo ’tun Re gbe Jesu ga"
+        },
+        {
+          "dynamic": null,
+          "text": "Leyin t’ise igbala pari,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Fun wa ni ’segun, ko si gbe ijo yi ga,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’O si so di ile irorun."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Dide, Olorun Solomoni, dide,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ba wa ko ile yi pari,"
+      },
+      {
+        "dynamic": null,
+        "text": "Je k’a nipin lati josin nibe"
+      },
+      {
+        "dynamic": null,
+        "text": "Pelu orin ’yin on ope."
+      }
+    ]
+  }
+}

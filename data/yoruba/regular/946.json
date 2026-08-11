@@ -1,0 +1,159 @@
+{
+  "id": 946,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IKU, ISINKU ATI IRETI AJINDE",
+  "meter": "S.M.",
+  "title": "Sisun li osun.",
+  "scripture": "Lk. 8:52",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O sun, ni Jesu wi"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa ti Lasaru"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’O ku, ti a ti sin,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ati te s’iboji."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "Oku ojo merin"
+        },
+        {
+          "dynamic": null,
+          "text": "Sun ni, loju Jesu;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "On l’ Ajinde ati Iye"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun awon t’o gba gbo"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ore Jesu ki ku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won a ma parada,"
+        },
+        {
+          "dynamic": null,
+          "text": "Kuro ni kokoro ile"
+        },
+        {
+          "dynamic": null,
+          "text": "S’ohun ti nfo l’oke."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "Sun, ara, olufe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu duro ti o,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ma foya, O ti s’eleri"
+        },
+        {
+          "dynamic": null,
+          "text": "Ajinde f’eni Re."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O fere gb’ohun na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’ oju orun re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun didun Jesu ti y’"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe o si ajinde."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "A ko ni baraje"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi alainireti,"
+        },
+        {
+          "dynamic": null,
+          "text": "Od’owuro l’a o ki o."
+        },
+        {
+          "dynamic": null,
+          "text": "Sun re, ara, sun re."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Awa pelu y’o sun"
+        },
+        {
+          "dynamic": null,
+          "text": "Li akoko tiwa:"
+        },
+        {
+          "dynamic": "cr",
+          "text": "A! k’ile mo ba gbogbo wa"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ese Olugbala."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

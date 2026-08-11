@@ -1,0 +1,96 @@
+{
+  "id": 757,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "11.11.11.11.",
+  "title": "Eniti eyin fe lairi.",
+  "scripture": "I Pet. 1:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Jesu, mo fe O, mo mo p’O je temi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo f’aye ese sile nitori Re;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Iwo l’Olugbala, Olurapada;"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi nko fe O tele n’siyi mo fe O."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Mo fe O n’tori ’Wo lo koko fe mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ra ’dariji fun mi ni Kalfari"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Mo fe O ’Wo lo d’ade egun fun mi:"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi nko fe O tele, n’siyi mo fe O."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ni iye tabi ni kiku un o fe o,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o fi gbogbo ojo aye mi yin O;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Nigba iku un o si ko orin yi pe:"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi nko fe O tele, n’siyi mo fe O"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ninu ogo didan ti ainipekun,"
+        },
+        {
+          "dynamic": null,
+          "text": "IWO lemi o ma f’iyin fun titi;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Un o korin pel’ade ogo l’ori mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi nko fe O tele, n’siyi mo fe O."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

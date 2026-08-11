@@ -1,0 +1,159 @@
+{
+  "id": 576,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "8.8.8.4.",
+  "title": "Wakati adura.",
+  "scripture": "Ife. A. 3:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olorun lat’ ooro d’ale,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wakati wo l’o dun pupo,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’eyi t’o pe mi wa ’do Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun adura?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ibukun n’itura oro"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibukun si l’oju ale;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbati mo f’adura goke"
+        },
+        {
+          "dynamic": null,
+          "text": "Kuro l’aye!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "’Gba na ’mole kan mo si mi"
+        },
+        {
+          "dynamic": null,
+          "text": "O dan ju 'mole orun lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Iri ’bukun l’aye ko mo"
+        },
+        {
+          "dynamic": null,
+          "text": "T' odo Re wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "‘Gbana l’agbara mi d’otun,"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Gbana l’a f'ese mi ji mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbana l’o f’ireti orun"
+        },
+        {
+          "dynamic": null,
+          "text": "M'ara mi ya."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Enu ko le so ibukun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mo nri f’aini mi gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Agbara, itunu, ati"
+        },
+        {
+          "dynamic": null,
+          "text": "Alafia."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Eru at' lyemeji tan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan mi f’orun se ile"
+        },
+        {
+          "dynamic": "p",
+          "text": "Omije ’ronupiwada"
+        },
+        {
+          "dynamic": null,
+          "text": "L’a nu kuro."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Titi un o de ’le’bukun na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’anfani to le dun bi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nma tu okan mi fun O"
+        },
+        {
+          "dynamic": null,
+          "text": "Nin’ adura!"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,138 @@
+{
+  "id": 27,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ALE",
+  "meter": "8.7.8.7",
+  "title": "Kiyesi, eniti npa Isreali mo kii togbe, Beni Ki I sun.",
+  "scripture": "OD 121:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "K’a to sun, Olugbala wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun wa n’ibukun ale,"
+        },
+        {
+          "dynamic": null,
+          "text": "A jewo ese wa fun O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo l’O le gba wa la."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "B’ile tile ti su dudu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Okun ko le se wa mo,"
+        },
+        {
+          "dynamic": "Mf",
+          "text": "Iwo Eniti ki ‘sare,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nso awon eniyan Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "B’iparun tile yi wa ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti Ofa nfo wa koja,"
+        },
+        {
+          "dynamic": "Mf",
+          "text": "Awon Angeli yi wa ka,"
+        },
+        {
+          "dynamic": "P",
+          "text": "Awa o wa lailewu."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ma ko wa, ma fi wa sile,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’agbara wa di otun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki imole oro ji wa,"
+        },
+        {
+          "dynamic": "E",
+          "text": "K’a le ma fe ise Re."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "N’irele awa fara wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "S’abe abo Re, Baba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu, ‘Wo t’O sun bi awa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Se orun wa bi tire"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Emi mimo, rado bo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tan’ mole s’okunkun wa,"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "Tit’awa o fi ri ojo"
+        },
+        {
+          "dynamic": "F",
+          "text": "Imole ayeraye."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

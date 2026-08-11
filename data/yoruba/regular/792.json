@@ -1,0 +1,115 @@
+{
+  "id": 792,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "C.M. & Ref.",
+  "title": "Nigbana ni Jesu ba won wa si ibi kan ti a npe ni Getsemane.",
+  "scripture": "Mat. 26:36",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O ba aye mi, mo yin O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo l’ogo ye fun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nma ba gbagb’ade egun,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "TO mi si Kalfari."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Mu mi ranti iboji Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibiti Iwo sun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibe angeli yi O ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won si nso Oba won."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Jeki nmu ebun wa fun O"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi Maria ti se;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nje awoko ife Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "TO mi si Kalfari."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Fun mi n’ife ki nle ma wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon ti ko mo O;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi emi Mimo kun ’nu mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nso ti Kalfari."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "Ki nma gbagbe Getsemane,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ki nma gbagbe iya t’O je;"
+      },
+      {
+        "dynamic": null,
+        "text": "Ki nma gbagbe ife nla Re,"
+      },
+      {
+        "dynamic": "cr",
+        "text": "TO mi si Kalfari."
+      }
+    ]
+  }
+}

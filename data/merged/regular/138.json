@@ -1,0 +1,280 @@
+{
+  "id": 138,
+  "type": "regular",
+  "english": {
+    "id": 138,
+    "language": "english",
+    "type": "regular",
+    "category": "ADVENT",
+    "meter": "7.7.7.7",
+    "title": "Thou long expected Jesus",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou long expected Jesus"
+          },
+          {
+            "dynamic": null,
+            "text": "Who from our sins would save us"
+          },
+          {
+            "dynamic": null,
+            "text": "When shall the salvation come"
+          },
+          {
+            "dynamic": null,
+            "text": "And the love of sin shall cease."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "0 Thou Saviour of mankind"
+          },
+          {
+            "dynamic": null,
+            "text": "Bid the sorrow of heart cease"
+          },
+          {
+            "dynamic": null,
+            "text": "Take away the heavy load"
+          },
+          {
+            "dynamic": null,
+            "text": "Make us rejoice in Thy work."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There are many fake prophets"
+          },
+          {
+            "dynamic": null,
+            "text": "Tho' they perform miracles"
+          },
+          {
+            "dynamic": null,
+            "text": "To deceive all beloved"
+          },
+          {
+            "dynamic": null,
+            "text": "Bid them cease, Lord from henceforth"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord Jesus we beseech Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Give us spirit to endure"
+          },
+          {
+            "dynamic": null,
+            "text": "That we may serve Thee to end"
+          },
+          {
+            "dynamic": null,
+            "text": "And yield not to temptation."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord revive the sleeping souls"
+          },
+          {
+            "dynamic": null,
+            "text": "Drive our weaknesses away"
+          },
+          {
+            "dynamic": null,
+            "text": "That we may in unity be"
+          },
+          {
+            "dynamic": null,
+            "text": "Until we see Thy face, Lord."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Almighty blessed Saviour"
+          },
+          {
+            "dynamic": null,
+            "text": "Source of our joy come from Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Give Thy grace, 0 Lord to us"
+          },
+          {
+            "dynamic": null,
+            "text": "May we ever live with Thee."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 138,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADETI OLUWA",
+    "meter": "7.7.7.7.",
+    "title": "Olorun nikan li okan mi duro je de; lati odo Re wa ni igbala mi.",
+    "scripture": "OD. 62:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Wo Jesu t’a ti nreti"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati gba wa low’ese."
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbawo ni ’gbala yo de,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ao da ide ese?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’Wo Olugbala aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo ’banuje okan san,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Gbe eru wuwo kuro,"
+          },
+          {
+            "dynamic": null,
+            "text": "M’okan wa yo ninu ’se Re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Awon woli eke po,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won si nfi ’se ’yanu han,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati tan ayanfe je;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Oluwa da won lekun."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oluwa awa mbe O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun wa l’emi ’farada,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati le sin O d’opin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ka ma fara fun ’danwo."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mu okan t’o sun soji,"
+          },
+          {
+            "dynamic": null,
+            "text": "Le ailera wa jinna,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ale wa ni isokan"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi ao fi ri O."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Oluwa Olubukun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lodo Re ni ayo wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun wa l’ore-ofe Re"
+          },
+          {
+            "dynamic": null,
+            "text": "K’oma ba wa gbe titi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

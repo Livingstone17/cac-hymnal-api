@@ -1,0 +1,94 @@
+{
+  "id": 386,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "EMI MIMO",
+  "meter": "8s.7s.",
+  "title": "Gbogbo won si kun fun Emi Mimo.",
+  "scripture": "Ise A. 2:4.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Baba wa orun, a wade,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Awa alailagbara:"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Fi Emi mimo Re kun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o so gbogbo wa d’otun"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ranti ileri Re Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tii Emi Re s’ara wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi alafia Re fun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "T’aye ko le fi fun ni,"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Adaba orun! ba le wa"
+        },
+        {
+          "dynamic": "f",
+          "text": "Fi agbara Re fun wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki gbogbo orile ede"
+        },
+        {
+          "dynamic": null,
+          "text": "Teriba f’Olugbala,"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Wa! Emi Mimo jare wa!"
+      },
+      {
+        "dynamic": null,
+        "text": "F’ede titun s’okan wa"
+      },
+      {
+        "dynamic": null,
+        "text": "Ebun nla Re ni l’a ntoro"
+      },
+      {
+        "dynamic": null,
+        "text": "T’ojo nla pentikpsti"
+      }
+    ]
+  }
+}

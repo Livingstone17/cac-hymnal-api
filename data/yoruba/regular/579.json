@@ -1,0 +1,75 @@
+{
+  "id": 579,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "L.M.",
+  "title": "Nitori nibe ni Oluwa gbe pase ibukun.",
+  "scripture": "OD. 133:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Pase ’bukun Re t’oke wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun, s’ara Ijo yi;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Fi ife ti Baba wo wa"
+        },
+        {
+          "dynamic": "p",
+          "text": "’Gbat’ a f’eru gb’oju soke."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Pase ibukun Re, Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a le se omo eyin Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Soro ipa s’okan gbogbo,"
+        },
+        {
+          "dynamic": "p",
+          "text": "So f’alailera, ’tele mi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Pase ’bukun l’akoko yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi oto, kun ibi yi,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "F’agbara iwosan Re kun,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ ore-ofe isoji."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

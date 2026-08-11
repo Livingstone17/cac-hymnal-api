@@ -1,0 +1,260 @@
+{
+  "id": 675,
+  "type": "regular",
+  "english": {
+    "id": 675,
+    "language": "english",
+    "type": "regular",
+    "category": "GUIDANCE",
+    "meter": "5.5.8.8.5.5.",
+    "title": "Jesus, still lead on",
+    "scripture": "Ps. 18:28",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, still lead on,"
+          },
+          {
+            "dynamic": null,
+            "text": "While life’s course is run,"
+          },
+          {
+            "dynamic": null,
+            "text": "And we’ll follow at Thy bidding,"
+          },
+          {
+            "dynamic": null,
+            "text": "Meekly in Thy footsteps treading"
+          },
+          {
+            "dynamic": null,
+            "text": "Guide us by Thy hand"
+          },
+          {
+            "dynamic": null,
+            "text": "To our fatherland."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Should the way be drear,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let us never fear,"
+          },
+          {
+            "dynamic": null,
+            "text": "And in days of greatest sorrow"
+          },
+          {
+            "dynamic": null,
+            "text": "Trust Thee for a bright to-morrow,"
+          },
+          {
+            "dynamic": null,
+            "text": "For, through-weal and woe,"
+          },
+          {
+            "dynamic": null,
+            "text": "To our home we go."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "If we feel the smart"
+          },
+          {
+            "dynamic": null,
+            "text": "Of a wounded heart,"
+          },
+          {
+            "dynamic": null,
+            "text": "Or if others’ griefs oppress us,"
+          },
+          {
+            "dynamic": null,
+            "text": "Still may patience, Lord, possess us;"
+          },
+          {
+            "dynamic": null,
+            "text": "Let us, ever true,"
+          },
+          {
+            "dynamic": null,
+            "text": "Keep the end in view."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Order Thou our way"
+          },
+          {
+            "dynamic": null,
+            "text": "All our earthly stay;"
+          },
+          {
+            "dynamic": null,
+            "text": "Should our path be rough and thorny,"
+          },
+          {
+            "dynamic": null,
+            "text": "Give us grace meet for the journey;"
+          },
+          {
+            "dynamic": null,
+            "text": "Then, when life is o'er,"
+          },
+          {
+            "dynamic": null,
+            "text": "Open wide Thy door."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 675,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ITONI OLORUN",
+    "meter": "5.5.8.8.5.5.",
+    "title": "Oluwa Olorun mi yo tan imole si okunkun mi.",
+    "scripture": "OD. 18:28",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu, ma to wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tit’ ao fi simi;"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Bi ona wa ko tile dan"
+          },
+          {
+            "dynamic": null,
+            "text": "A o tele O l’aifo ’ya."
+          },
+          {
+            "dynamic": null,
+            "text": "F’OWO Re to wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "S’ilu Baba wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "B’ona ba l’ewu,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ota sunmo wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Maje k’aigbagbo m’eru wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki gbagbo on ’reti ma ye,"
+          },
+          {
+            "dynamic": "f",
+            "text": "’Tor’arin ota"
+          },
+          {
+            "dynamic": null,
+            "text": "L’a nlo si le wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "’Gbat’ afe ’tunu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu ’banuje,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbat’ idanwo titun ba de"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa fun wa ni suru;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Fi ’lu ni han wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni b’ekun ko si."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu, ma to wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Tit’ ao fi simi"
+          },
+          {
+            "dynamic": null,
+            "text": "Amona orun, toju wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Dabobo wa, tu wa ninu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi a O fi de"
+          },
+          {
+            "dynamic": null,
+            "text": "Ilu Baba wa."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

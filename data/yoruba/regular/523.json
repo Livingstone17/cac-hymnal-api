@@ -1,0 +1,117 @@
+{
+  "id": 523,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "6.5.6.5.",
+  "title": "E o si mo otito, otito yio si so nyin di Ominira.",
+  "scripture": "Jn. 8:32",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu Onirele,"
+        },
+        {
+          "dynamic": null,
+          "text": "Omo Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Alanu, Olufe,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Gbo ’gbe Omo Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Fi ese waji wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si da wa n’ide,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fo gbogbo orisa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mbe l’okan wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Fun wa ni omnira,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Fife s’okan wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fa wa, Jesu mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "S’ibugbe l’oke."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "To wa l’ona ajo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si je ona wa"
+        },
+        {
+          "dynamic": null,
+          "text": "La okun aye ja"
+        },
+        {
+          "dynamic": null,
+          "text": "S’imole orun."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu Onirele,"
+        },
+        {
+          "dynamic": null,
+          "text": "Omo Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Alanu, Olufe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbo ’gbe Omo Re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

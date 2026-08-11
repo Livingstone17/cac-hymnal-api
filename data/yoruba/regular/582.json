@@ -1,0 +1,123 @@
+{
+  "id": 582,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "8.7.8.7.D.",
+  "title": "Olorun ore-ofe gbogbo ti o ti pe n yin sinu ogo Re ti ko nipekun ninu Kristi Jesu.",
+  "scripture": "I Pet. 5:10",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wa, iwo isun ibukun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu mi korin ore Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Odo anu ti nsan titi"
+        },
+        {
+          "dynamic": null,
+          "text": "Bere orin ’yin kikan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa, ko mi l’orin na"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ogun orun nko l’oke"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki nroyin isura na"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ife Olporun mi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Nihin l’a ran mi lowo de"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo gbe Ebenezer ro"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Mo nreti nipa anu Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ndede l’alafia;"
+        },
+        {
+          "dynamic": "p",
+          "text": "L’alejo ni Jesu wa mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba mo §sako lo l’agbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati yo mi ninu egbe"
+        },
+        {
+          "dynamic": null,
+          "text": "O feje Re s’ etutu."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Nit or’-ofe lojojumo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ’gbese mi si npo si;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ ore-ofe yi ja ewon"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nse ’dena okan mi,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ki nsako sa l’okan mi nfe"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nko Jesu ti mo fe"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Olugbala gba aya mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu ye f’agbara orun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

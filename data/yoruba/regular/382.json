@@ -1,0 +1,142 @@
+{
+  "id": 382,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "EMI MIMO",
+  "meter": "8.7.8.7.D. & Ref.",
+  "title": "Emi o da omi lu eniti ongbe ngbe",
+  "scripture": "Isa. 44:3.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Awa pejo l’oruko Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ile mimo yi."
+        },
+        {
+          "dynamic": null,
+          "text": "Ibukun Baba wa la n fe,"
+        },
+        {
+          "dynamic": null,
+          "text": "A mbere or’ofe Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’ inu ekun ’bukun Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Tio jin ju okun lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "RO ojo na si wa lori"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko fi so wa d’omnira."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Si ferese orun sile,"
+        },
+        {
+          "dynamic": null,
+          "text": "RO ojo na sori wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yo wa kuro n’nu iparun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbe wa soke to ga ju;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki opo awon elese"
+        },
+        {
+          "dynamic": null,
+          "text": "Le wa to ife Re wo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka gba won sinu ’joba Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa ’wenu atunbi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Awa gbagbo pe O mbowa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo ’bukun na nbowa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo eniti ngbadura,"
+        },
+        {
+          "dynamic": null,
+          "text": "Na apa agbara Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo agbara lat’oke"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo ife Kalfari;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu ago wa kunwo sile,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ro ojo nla lat’oke."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Si ferese orun sile"
+      },
+      {
+        "dynamic": null,
+        "text": "Ro ojo na s’ori wa;"
+      },
+      {
+        "dynamic": null,
+        "text": "Ro ojo igbala kikun,"
+      },
+      {
+        "dynamic": null,
+        "text": "We gbogbo abawon nu."
+      }
+    ]
+  }
+}

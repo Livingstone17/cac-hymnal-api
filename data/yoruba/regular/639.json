@@ -1,0 +1,138 @@
+{
+  "id": 639,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ISE IHINRERE",
+  "meter": "C.M.",
+  "title": "E ma sanu awon elomiran, E ma gba awon Elomiran la.",
+  "scripture": "Juda 1:22-23",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A ni ’se to logo kan se,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ise ribiribi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki gbogbo aye dapo mo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati se ise na."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "’Banuje kun opo ile,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’alafia ko si;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Je k’a f’ayo kun ’le wonyi,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a f’Olugbala han."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Eru o ti po yi wa ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won nyira n’nu egbe;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Je k’a da ewon t’o de won"
+        },
+        {
+          "dynamic": null,
+          "text": "K'a pa ibi na re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Opo aya pelu iya,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nsokun fun ’banuje;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Je ki a tu won ni inu"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe, ireti si mbe."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Opolopo l’awon omo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mbe ninu ese;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Je k’a yo won ninu okun"
+        },
+        {
+          "dynamic": null,
+          "text": "Si inu imole."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Je k’a wo ihamora wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun n’ipa wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "On l’o nsamona ogun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ’segun t’o daju."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

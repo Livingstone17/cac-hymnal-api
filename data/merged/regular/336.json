@@ -1,0 +1,280 @@
+{
+  "id": 336,
+  "type": "regular",
+  "english": {
+    "id": 336,
+    "language": "english",
+    "type": "regular",
+    "category": "THE RESURRECTION",
+    "meter": "L.M.",
+    "title": "He dies! the Friend of sinners dies!",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He dies! the Friend of sinners dies!"
+          },
+          {
+            "dynamic": null,
+            "text": "Lo! Salem’s daughters weep around;"
+          },
+          {
+            "dynamic": null,
+            "text": "A solemn darkness veils the skies,"
+          },
+          {
+            "dynamic": null,
+            "text": "A sudden trembling shakes the ground."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, saints, and drop a tear or two"
+          },
+          {
+            "dynamic": null,
+            "text": "For Him who groaned beneath your load:"
+          },
+          {
+            "dynamic": null,
+            "text": "He shed a thousand drops for you,"
+          },
+          {
+            "dynamic": null,
+            "text": "A thousand drops of richer blood."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Here’s love and grief beyond degree:"
+          },
+          {
+            "dynamic": null,
+            "text": "The Lord of Glory dies for men!"
+          },
+          {
+            "dynamic": null,
+            "text": "But lo! what sudden joys we see,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus, the dead, revives again!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The rising God forsakes the tomb;"
+          },
+          {
+            "dynamic": null,
+            "text": "The tomb in vain forbids His rise;"
+          },
+          {
+            "dynamic": null,
+            "text": "Cherubic legions guard Him home,"
+          },
+          {
+            "dynamic": null,
+            "text": "And shout Him welcome to the skies."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Break off your fears, ye saints, and tell"
+          },
+          {
+            "dynamic": null,
+            "text": "How high your great Deliv’rer reigns;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sing how He spoiled the hosts of hell,"
+          },
+          {
+            "dynamic": null,
+            "text": "And led the monster death in chains!"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Say, “Live forever, wondrous King!"
+          },
+          {
+            "dynamic": null,
+            "text": "Born to redeem, and strong to save;”"
+          },
+          {
+            "dynamic": null,
+            "text": "Then ask the monster, “Where’s thy sting?”"
+          },
+          {
+            "dynamic": null,
+            "text": "And, “Where’s thy vict’ry, boasting grave?”"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 336,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "AJINDE",
+    "meter": "L.M.",
+    "title": "Emi li Eniti O mbe laye ti o si ti ku; si kiyesi i, Emi si mbe laye titi lae — Amin.",
+    "scripture": "Ifi. 1:18.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Jesu, Ore elese ku,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon omo Salem nsokun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Okunkun bo oju orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Isele nla se lojiji."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Eyin Mimo, e wa sokun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni t’O jiya n’tori yin;"
+          },
+          {
+            "dynamic": "pp",
+            "text": "On sokun kikoro fun yin,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ta ’je Re Owon fun yin."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ife at’edun yi l’eke;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oba ogo ku fun eda;"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo ayo airotele de;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu t’O ku, si tun jinde!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Olorun ko ’boji sile,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Boji ko le da ’jinde ro!"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogun angel sin LO s’ile;"
+          },
+          {
+            "dynamic": null,
+            "text": "Won fayo gba soke orun."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ma sokun mo, eyin mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "E so p’Olugbala joba,"
+          },
+          {
+            "dynamic": null,
+            "text": "E korin ti isegun Re"
+          },
+          {
+            "dynamic": "f",
+            "text": "L’ori esu ati iku."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "E wipe, “Oba pe titi”,"
+          },
+          {
+            "dynamic": null,
+            "text": "IWO ta bi lati gba wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "E bi ’ku pe “Oro re da?”"
+          },
+          {
+            "dynamic": null,
+            "text": "“Iboji, isegun re da.”"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

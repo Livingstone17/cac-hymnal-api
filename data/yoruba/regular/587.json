@@ -1,0 +1,111 @@
+{
+  "id": 587,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "8.5.8.5. & Ref.",
+  "title": "Enikeni ti o ba pe oruko Oluwa li a o gbala.",
+  "scripture": "Joe. 2:32",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ma koja mi, Olugbala"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbo adura mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ IWO ba np’ elomlran,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Mase koja mi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "N’ite anu, Je k’emi ri"
+        },
+        {
+          "dynamic": null,
+          "text": "Itunu didun,"
+        },
+        {
+          "dynamic": "p",
+          "text": "T’edun t’edun ni mo wole"
+        },
+        {
+          "dynamic": null,
+          "text": "Jo, ran mi lowo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "N’igbekele itoye Re"
+        },
+        {
+          "dynamic": null,
+          "text": "L’em’ o w’oju Re;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Wo ’banuje okan mi san,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ife Re gba mi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Wo orisun itunu mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ju ’ye fun mi lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tani mo ni l’aye lorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Bikose iwo?"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Jesu, Jesu, gbo adura mi"
+      },
+      {
+        "dynamic": null,
+        "text": "’Gbat’ IWO BA np'elomiran,"
+      },
+      {
+        "dynamic": null,
+        "text": "Mase koju mi."
+      }
+    ]
+  }
+}

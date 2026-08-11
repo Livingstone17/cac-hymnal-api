@@ -1,0 +1,165 @@
+{
+  "id": 197,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE SI IRONUPIWADA",
+  "meter": "10.10.10.",
+  "title": "A se bi O ti wi tan, aye si mbe sibe.",
+  "scripture": "Lk. 14:22",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "“Aye si mbe!” ile Od’agutan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ewa ogo re npe o pe “Ma bo”"
+        },
+        {
+          "dynamic": "p",
+          "text": "Wole, wole, wole nisisiyi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ojo lo tan, orun si fere wo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Okunkun de tan, ’mole nkoja lo,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Wole, wole, wole nisisiyi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ile iyawo na kun fun ase;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Wole, wole to oko ’yawo lo;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Wole, wole, wole nisisiyi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "O nkun! o nkun! ile ayo na nkun"
+        },
+        {
+          "dynamic": null,
+          "text": "Yara! mase pe ko kun ju fun O!"
+        },
+        {
+          "dynamic": "p",
+          "text": "Wole, wole, wole nisisiyi."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "“Aye si mbe” ilekun si sile,"
+        },
+        {
+          "dynamic": null,
+          "text": "llekun ife, iwo ko pe ju,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Wole, wole, wole nisisiyi."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wole, wole! tire ni Ase na."
+        },
+        {
+          "dynamic": null,
+          "text": "Wa gb’ebun ’fe ayeraye lofe!"
+        },
+        {
+          "dynamic": "p",
+          "text": "Wole, Wole, wole nisisiyi."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Kiki ayo lo wa nibe, wole!"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon angeli npe o fun ade,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Wole, wole, wole nisisiyi."
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "L’ohun rara n’ipe ife na ndun!"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Wa ma jafara, Wole, ase na!"
+        },
+        {
+          "dynamic": "p",
+          "text": "Wole, wole, wole nisisiyi."
+        }
+      ]
+    },
+    {
+      "no": 9,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "K’ile to su, ilekun na le ti"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbanao k’abamo! “o se! o se!”"
+        },
+        {
+          "dynamic": "cr",
+          "text": "O se, o se, ko s’aye mo; o se!"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

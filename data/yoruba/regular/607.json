@@ -1,0 +1,41 @@
+{
+  "id": 607,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA FUN IBUKUN",
+  "meter": "6.6.6.6.8.8.",
+  "title": "Emi o makorin iyin si Olorun mi.",
+  "scripture": "OD. 104:33",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Si ohun ti a gbin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Se iri ’bukun Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Agbara ni Tire,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati mu k’o dagba:"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki ’kore k’opo sii,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iyin a je Tire nikan."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

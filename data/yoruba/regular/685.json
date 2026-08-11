@@ -1,0 +1,180 @@
+{
+  "id": 685,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "OGO OLORUN",
+  "meter": "L.M.",
+  "title": "Awon orun nsoro Ogo Olorun.",
+  "scripture": "OD. 19:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Tire, Oluwa, li ogbon,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ododo mbe li odo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sibe niwaju ite Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Anu lo da owo Re ro."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Alale nfi ife Re han,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ororo nf’ore nla Re han;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibinu Re ki tete ran,"
+        },
+        {
+          "dynamic": null,
+          "text": "Anu Re tan yi aye ka."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Baba, ore on ’toju Re"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o fun wa n’iye on ’mole,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun t’a ni, ohun t’a je,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ebun atowo Re ni won."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Orisun ire, owo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o nseri ’bukun s’ori wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o nfonje on ayo fawon,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o wa loke, n’ile, l’okun."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "N’ipa Re ni gbogbo nkan wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Agbara Re l’o gbe won ro;"
+        },
+        {
+          "dynamic": null,
+          "text": "Papa awon t’o ngb’ ore Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti won ntapa si ’joba Re."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O pase ki orun k’o ran,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bakanna, sori gbogb’ eda"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro ojo ibukun Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Sor’ eni ’re on buburu."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Awon t’o gan agbara Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o r’ina ibinu Re;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Awon t’o feran Re y’o ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo ati ade didan."
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Tire, Oluwa, n’ijoba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tire ni gbogbo agbara;"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi gbogbo eda tile ku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sibe ogo Re y’o ma tan."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

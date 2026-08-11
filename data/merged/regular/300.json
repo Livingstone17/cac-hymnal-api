@@ -1,0 +1,250 @@
+{
+  "id": 300,
+  "type": "regular",
+  "english": {
+    "id": 300,
+    "language": "english",
+    "type": "regular",
+    "category": "CHRIST THE HIGH PRIEST",
+    "meter": "7.7.7.7.D.",
+    "title": "Great High priest, we see thee stooping",
+    "scripture": "Hebrews 4:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Great High priest, we see thee stooping,"
+          },
+          {
+            "dynamic": null,
+            "text": "With our names upon thy breast;"
+          },
+          {
+            "dynamic": null,
+            "text": "In the garden groaning, drooping,"
+          },
+          {
+            "dynamic": null,
+            "text": "To the ground with horrors prest:"
+          },
+          {
+            "dynamic": null,
+            "text": "Wond’ring angels stood confounded,"
+          },
+          {
+            "dynamic": null,
+            "text": "To behold their maker thus;"
+          },
+          {
+            "dynamic": null,
+            "text": "And can we remain unwounded,"
+          },
+          {
+            "dynamic": null,
+            "text": "When we know ‘twas all for us?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Nothing but Thy blood, O Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "Can our wayward souls convert;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nothing else form guilt release us,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nothing else can melt the heart."
+          },
+          {
+            "dynamic": null,
+            "text": "Law and terrors do but harden,"
+          },
+          {
+            "dynamic": null,
+            "text": "All the while they work alone;"
+          },
+          {
+            "dynamic": null,
+            "text": "But the sense of blood-bought pardon"
+          },
+          {
+            "dynamic": null,
+            "text": "Can dissolve a heart of stone."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, all our consolations"
+          },
+          {
+            "dynamic": null,
+            "text": "Flow from thee, the sovereign good;"
+          },
+          {
+            "dynamic": null,
+            "text": "Love, and faith, and hope, and patience,"
+          },
+          {
+            "dynamic": null,
+            "text": "All are purchas’d by thy blood:"
+          },
+          {
+            "dynamic": null,
+            "text": "From thy fullness we receive them;"
+          },
+          {
+            "dynamic": null,
+            "text": "We have nothing of our own:"
+          },
+          {
+            "dynamic": null,
+            "text": "Freely thou delight’st to give them"
+          },
+          {
+            "dynamic": null,
+            "text": "To the needy who have none."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 300,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IJIYA ATI AGBELEBU KRISTI",
+    "meter": "8.7.8.7.D.",
+    "title": "On o ru aisedede won wonni.",
+    "scripture": "Isa. 53:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "W ’Olori Alufa giga,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’o ti gbe ebe wa LO;"
+          },
+          {
+            "dynamic": "p",
+            "text": "L’ogba O fikedun wole"
+          },
+          {
+            "dynamic": null,
+            "text": "O feru d’oju bole;"
+          },
+          {
+            "dynamic": null,
+            "text": "Angeli fidamu duro"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati ri Eleda be;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Awa o ha wa l’aigb’ogbe,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’a mo pe ’tori wa ni?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Kiki eje Jesu nikan"
+          },
+          {
+            "dynamic": null,
+            "text": "L’o le yi okan pada;"
+          },
+          {
+            "dynamic": null,
+            "text": "On lo le gba wa n’nu ebi,"
+          },
+          {
+            "dynamic": null,
+            "text": "On lo le m’okan wa ro;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ofin at’ikilo ko to,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won ko si le nikan se;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ero yi lo m’okan ro;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa ku dipo mi;"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu, gbogbo itunu wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lat’ odo Re lo ti nwa;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ife, gbagbo, ’reti, suru.'"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo re l’eje Re ra;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Lat’ inu ekun Re l’a ngba,"
+          },
+          {
+            "dynamic": null,
+            "text": "A ko da ohun kan ni;"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ofe n’iwo nfi won tore"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun awon t’o s’alaini."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

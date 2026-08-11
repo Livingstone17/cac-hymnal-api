@@ -1,0 +1,115 @@
+{
+  "id": 494,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "7.8.7.8.7. & Ref.",
+  "title": "Eje Jesu Kristi ni nwe wa nu kuro ninu ese wa gbogbo.",
+  "scripture": "IJn. 1:7",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Kil’o le w’ese minu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko si lehin eje Jesu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki l’o tun le wo mi san,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko si lehin eje Jesu."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Fun wenumo mi, nko ri"
+        },
+        {
+          "dynamic": null,
+          "text": "’Kan mi, lehin eje Jesu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun ti mo gbekele"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ’dariji, l'eje Jesu"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Etutu f’ese ko si,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko si lehin eje Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "lse rere kan ko si,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko si lehin eje Jesu."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Gbogbo igbekele mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ireti mi l’eje Jesu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo ododo mi ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eje, kiki eje Jesu."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mp",
+        "text": "A! eje ’yebiye,"
+      },
+      {
+        "dynamic": null,
+        "text": "To mu mi fun bi sno"
+      },
+      {
+        "dynamic": null,
+        "text": "Ko s’isun miran mo."
+      },
+      {
+        "dynamic": null,
+        "text": "Ko si lehin eje Jesu"
+      }
+    ]
+  }
+}

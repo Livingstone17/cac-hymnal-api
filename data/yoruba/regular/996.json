@@ -1,0 +1,94 @@
+{
+  "id": 996,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IHINRERE - AJHINRARADA",
+  "meter": null,
+  "title": "E lo si gbogbo aye, ki e si ma wasu ihinrere fun gbogbo eda",
+  "scripture": "Mk 16:15",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "To asako lo, lo f’ife ro won"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon t' o sina s' ori oke ,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa sodo mi! ni ohun Jesu wi"
+        },
+        {
+          "dynamic": "p",
+          "text": "Gbo b'Oluwa ti mbebe loni."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "To asako lo, fi Jesu han won"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan are t’o si ti gbogbe"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma sin won lo si ona igbala"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ona iye pipe han won."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "K'a ma te siwaju n'ise rere"
+        },
+        {
+          "dynamic": null,
+          "text": "K'a ma tele Kristi lojojo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka ma se 'anu gb'eni subu ro"
+        },
+        {
+          "dynamic": null,
+          "text": "K'a ma fi Jesu han asako."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "A nrin ajo lo s' ori oke"
+      },
+      {
+        "dynamic": null,
+        "text": "Lati pe asako pada (pe pada)"
+      },
+      {
+        "dynamic": null,
+        "text": "Sinu agbo Olugbala wa"
+      },
+      {
+        "dynamic": null,
+        "text": "Jesu t’a pa fun elese (pa f’elese)"
+      }
+    ]
+  }
+}

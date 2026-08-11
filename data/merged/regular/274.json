@@ -1,0 +1,277 @@
+{
+  "id": 274,
+  "type": "regular",
+  "english": {
+    "id": 274,
+    "language": "english",
+    "type": "regular",
+    "category": "CONSECRATION",
+    "meter": "10.10.10.10. & Ref.",
+    "title": "Once it was the blessing, now it is the Lord",
+    "scripture": "Song of Solomon 2:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Once it was the blessing, now it is the Lord;"
+          },
+          {
+            "dynamic": null,
+            "text": "Once it was the feeling, now it is His Word;"
+          },
+          {
+            "dynamic": null,
+            "text": "Once His gifts I wanted, now the Giver own;"
+          },
+          {
+            "dynamic": null,
+            "text": "Once I sought for healing, now Himself alone."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Once 'twas painful trying, now 'tis perfect trust;"
+          },
+          {
+            "dynamic": null,
+            "text": "Once a half salvation, now the uttermost;"
+          },
+          {
+            "dynamic": null,
+            "text": "Once 'twas ceaseless holding, now He holds me fast;"
+          },
+          {
+            "dynamic": null,
+            "text": "Once 'twas constant drifting, now my anchor’s cast."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Once 'twas busy planning, now 'tis trustful prayer;"
+          },
+          {
+            "dynamic": null,
+            "text": "Once 'twas anxious caring, now He has the care;"
+          },
+          {
+            "dynamic": null,
+            "text": "Once 'twas what I wanted, now what Jesus says;"
+          },
+          {
+            "dynamic": null,
+            "text": "Once 'twas constant asking, now 'tis ceaseless praise."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Once it was my working, His it hence shall be;"
+          },
+          {
+            "dynamic": null,
+            "text": "Once I tried to use Him, now He uses me;"
+          },
+          {
+            "dynamic": null,
+            "text": "Once the power I wanted, now the Mighty One;"
+          },
+          {
+            "dynamic": null,
+            "text": "Once for self I laboured, now for Him alone."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Once I hoped in Jesus, now I know He’s mine;"
+          },
+          {
+            "dynamic": null,
+            "text": "Once my lamps were dying, now they brightly shine;"
+          },
+          {
+            "dynamic": null,
+            "text": "Once for death I waited, now His coming hail;"
+          },
+          {
+            "dynamic": null,
+            "text": "And my hopes are anchored safe, within the veil."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "All in all for ever,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus will I sing;"
+        },
+        {
+          "dynamic": null,
+          "text": "Everything in Jesus,"
+        },
+        {
+          "dynamic": null,
+          "text": "and Jesus everything."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 274,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORE-OFE ATI IGBALA",
+    "meter": "11.11.11.11. & Ref",
+    "title": "Olufe mi ni temi, emi si ni Tirpe.",
+    "scripture": "O. Sol 2:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Lekan mo nwa ’bukun, ’wosan ore Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Nisiyi, Olorun papa ni mo nfe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa funrare t’is’Olubukun"
+          },
+          {
+            "dynamic": null,
+            "text": "Nikan soso ni mo nfe nisisiyi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Lekan mo ngbiyanju laini igbala,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nisisiyi mo ni igbala pipe;"
+          },
+          {
+            "dynamic": null,
+            "text": "Laini ’gbagbo ’gbi aye ngba mi kiri,"
+          },
+          {
+            "dynamic": null,
+            "text": "On ti di mi mu, ’dakoro mi ko ye"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Lekan mo ns’aniyan, mo nsiyemeji;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lekan mo nyan le Oluwa mi lowo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lekan mo nsi bere ninu adura,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife Jesu nikan ni sise loni."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Lekan, mo n’ireti n’nu ’se owo mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lekan, mo nfe aye ati ogo re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lekan, ife ti inu mi ni mo nse,"
+          },
+          {
+            "dynamic": null,
+            "text": "Loni mo d’ohun elo fun Oluwa."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mo ti nreti Jesu, loni t’emi ni;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lekan, mo ngbe oku igbagbo kiri,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lekan, emi ko ni ireti iye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nisiyi bibo Re je ayo fun mi."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Jesu! Jesu! Jesu!"
+        },
+        {
+          "dynamic": null,
+          "text": "L’em’o ko titi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogb’ ohun ti mo nfe"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni mo ri ninu Re."
+        }
+      ]
+    }
+  }
+}

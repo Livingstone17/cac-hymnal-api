@@ -1,0 +1,96 @@
+{
+  "id": 483,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "C.M.",
+  "title": "Eniti on tikarare, fi ara re ru ese wa de ori igi.",
+  "scripture": "1 Pet. 2:24",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Oluwa, nje ’dariji Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Yio gb’eni bi emi?"
+        },
+        {
+          "dynamic": null,
+          "text": "Nje, O gbe ese mi kuro"
+        },
+        {
+          "dynamic": null,
+          "text": "O ferin bukun mi?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Nje fun mi l’O r’agbelebu"
+        },
+        {
+          "dynamic": null,
+          "text": "Lai nani egan Re?"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu, o ha to ki ntiju"
+        },
+        {
+          "dynamic": null,
+          "text": "Biba O lo s’odo?"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O se ’ra Re l’apere nla"
+        },
+        {
+          "dynamic": null,
+          "text": "Li odo Jordani?"
+        },
+        {
+          "dynamic": null,
+          "text": "Igberaga mi yio ha ko"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati s’ohun t’O se?"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesu, itara ife Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Mba ilora mi wi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ese mi nisiyi si nrin"
+        },
+        {
+          "dynamic": null,
+          "text": "Li ona didun Re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,228 @@
+{
+  "id": 408,
+  "type": "regular",
+  "english": {
+    "id": 408,
+    "language": "english",
+    "type": "regular",
+    "category": "TESTIMONY AND PRAISE",
+    "meter": "10.11.10.8.D.",
+    "title": "The beggar sat blind by the wayside road",
+    "scripture": "Luke 18:42",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The beggar sat blind by the wayside road,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till Jesus came along, came along that way;"
+          },
+          {
+            "dynamic": null,
+            "text": "And then he rejoic’d in the pow’r of God,"
+          },
+          {
+            "dynamic": null,
+            "text": "When Jesus came along that way."
+          },
+          {
+            "dynamic": null,
+            "text": "My life was all darkened by guilt of sin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till Jesus came along, came along my way;"
+          },
+          {
+            "dynamic": null,
+            "text": "But now ’tis all brightness and peace within,"
+          },
+          {
+            "dynamic": null,
+            "text": "Since Jesus came along my way."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "One word from the master, his eyes gave sight,"
+          },
+          {
+            "dynamic": null,
+            "text": "When Jesus came along, came along that way;"
+          },
+          {
+            "dynamic": null,
+            "text": "And faith in His word filled his heart with light,"
+          },
+          {
+            "dynamic": null,
+            "text": "When Jesus came along that way."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I heard the sweet sound of the angel throng,"
+          },
+          {
+            "dynamic": null,
+            "text": "When Jesus came along, came along that way;"
+          },
+          {
+            "dynamic": null,
+            "text": "As gladly they sang the redemption song,"
+          },
+          {
+            "dynamic": null,
+            "text": "When Jesus came along my way."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh, come to the Saviour, be heal'd of sin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Today He comes along, comes along your way;"
+          },
+          {
+            "dynamic": null,
+            "text": "The sinner cries out, and the light breaks in,"
+          },
+          {
+            "dynamic": null,
+            "text": "When Jesus comes along that way."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 408,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "10.11.10.8.D.",
+    "title": "Jesu si wifun u pe, Riran; igbagbo re gba o la",
+    "scripture": "Lk. 18:42",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Afoju agbe na, wa leba ona"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi Jesu fi wa, to wa s’ona na;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Inure si dun s’agbara Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "'Gba Jesu gb’ona na koja."
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ebi on ese njoba laye mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki Jesu ko to gba ona mi koja;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Nisisiyi ayo at’alafia de,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gba Jesu gb’ona mi koja."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Gbolohun kan lat’enu Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "Lo l’agbe na loju, gba Jesu nkoja;"
+          },
+          {
+            "dynamic": null,
+            "text": "Igbagbo agbe na nin’oro na"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi imole kun okan re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Mo gbo iro didun ti angeli,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gba Jesu nkoja to ngb’ona mi koja;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi won ti nfayo korin ’rapada"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gba Jesu ngb’ona mi koja."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Elese wa sodo Olugbala,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ka we o nu kuro ninu ese re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jeki ’mole Oluwa wonu re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba Jesu gb’ona yen koja."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

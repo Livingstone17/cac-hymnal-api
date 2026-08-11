@@ -1,0 +1,238 @@
+{
+  "id": 309,
+  "type": "regular",
+  "english": {
+    "id": 309,
+    "language": "english",
+    "type": "regular",
+    "category": "THE PASSION",
+    "meter": "8.7.8.7.",
+    "title": "Sweet the moments, rich in blessing",
+    "scripture": "Isa. 45:22",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Sweet the moments, rich in blessing,"
+          },
+          {
+            "dynamic": null,
+            "text": "Which before the cross I spend;"
+          },
+          {
+            "dynamic": null,
+            "text": "Life, and health, and peace possessing,"
+          },
+          {
+            "dynamic": null,
+            "text": "From the sinner’s dying Friend."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Here I'll sit, for ever viewing"
+          },
+          {
+            "dynamic": null,
+            "text": "Mercy’s streams in streams of blood;"
+          },
+          {
+            "dynamic": null,
+            "text": "Precious drops, my soul bedewing,"
+          },
+          {
+            "dynamic": null,
+            "text": "Plead, and claim my peace with God."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Truly blessed is this station"
+          },
+          {
+            "dynamic": null,
+            "text": "Low before His cross to lie;"
+          },
+          {
+            "dynamic": null,
+            "text": "While I see divine compassion"
+          },
+          {
+            "dynamic": null,
+            "text": "Beaming in His languid eye."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Love and grief my heart dividing,"
+          },
+          {
+            "dynamic": null,
+            "text": "With my tears His feet I’ll bathe;"
+          },
+          {
+            "dynamic": null,
+            "text": "Constant still in faith abiding,"
+          },
+          {
+            "dynamic": null,
+            "text": "Life deriving from His death."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord, in ceaseless contemplation"
+          },
+          {
+            "dynamic": null,
+            "text": "Fix my thankful heart on Thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "Till I taste Thy full salvation,"
+          },
+          {
+            "dynamic": null,
+            "text": "And Thine unveil’d glory see."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 309,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IJIYA ATI AGBELEBU KRISTI",
+    "meter": "8.7.8.7.",
+    "title": "Koju si Mi, ao si gba nyin la.",
+    "scripture": "Isa. 45:22",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Wakati didun ni fun mi"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ni wiwo agbelebu;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Nibe, Jesu fun mi n’iye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ilera at’alafia."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Nihin l’emi o gbe joko"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati wo isun eje"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyiti y’o we okan mi"
+          },
+          {
+            "dynamic": null,
+            "text": "K’Olorun ba le gba mi"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Niwaju agbelebu Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’emi ba buruburu"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbat’ emi ha ri yonu nla"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o farahan l’oju Re"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ife ati omije mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni uno fi we ese Re;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "’Tori mo mo pe iku Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o mu iye wa fun mi."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oluwa, jo gba ebe mi,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Se okan mi ni Tire,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Tit’ emi o fi r’igbala"
+          },
+          {
+            "dynamic": null,
+            "text": "At’oju Re nin’ogo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

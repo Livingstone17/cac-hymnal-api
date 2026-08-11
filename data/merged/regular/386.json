@@ -1,0 +1,221 @@
+{
+  "id": 386,
+  "type": "regular",
+  "english": {
+    "id": 386,
+    "language": "english",
+    "type": "regular",
+    "category": "THE HOLY SPIRIT",
+    "meter": "8.7.8.7.D.",
+    "title": "We come nigh, our heav’nly Father",
+    "scripture": "Act. 2:4",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We come nigh, our heav’nly Father,"
+          },
+          {
+            "dynamic": null,
+            "text": "We Thy children weak and faint;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fill us with Thy Holy Spirit,"
+          },
+          {
+            "dynamic": null,
+            "text": "Grant that we be all renewed;"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, Thou Holy Spirit do, come,"
+          },
+          {
+            "dynamic": null,
+            "text": "Speak through us in a new tongue!"
+          },
+          {
+            "dynamic": null,
+            "text": "For Thy great gift we are pleading,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy great gift of Pentecost."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord, remember Thou Thy promise,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pour Thy Spirit on all flesh,"
+          },
+          {
+            "dynamic": null,
+            "text": "Give us of Thy peace, we pray Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Peace, the world cannot afford,"
+          },
+          {
+            "dynamic": null,
+            "text": "Come Thou Holy Spirit, do come,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sin destroy Thou in our hearts."
+          },
+          {
+            "dynamic": null,
+            "text": "For Thy great gift we are pleading,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy great gift of Pentecost."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Heav’nly Dove; descend upon us,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fill us with Thy pow'r divine,"
+          },
+          {
+            "dynamic": null,
+            "text": "That the nations all may worship,"
+          },
+          {
+            "dynamic": null,
+            "text": "To our Saviour yielded be,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let us hear of Thy great pow’r through"
+          },
+          {
+            "dynamic": null,
+            "text": "This dark continent of ours."
+          },
+          {
+            "dynamic": null,
+            "text": "For thy great gift we are pleading,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy great gift of Pentecost."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 386,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "EMI MIMO",
+    "meter": "8s.7s.",
+    "title": "Gbogbo won si kun fun Emi Mimo.",
+    "scripture": "Ise A. 2:4.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Baba wa orun, a wade,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Awa alailagbara:"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Fi Emi mimo Re kun wa"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o so gbogbo wa d’otun"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ranti ileri Re Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tii Emi Re s’ara wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi alafia Re fun wa"
+          },
+          {
+            "dynamic": null,
+            "text": "T’aye ko le fi fun ni,"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Adaba orun! ba le wa"
+          },
+          {
+            "dynamic": "f",
+            "text": "Fi agbara Re fun wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki gbogbo orile ede"
+          },
+          {
+            "dynamic": null,
+            "text": "Teriba f’Olugbala,"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wa! Emi Mimo jare wa!"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ede titun s’okan wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ebun nla Re ni l’a ntoro"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ojo nla pentikpsti"
+        }
+      ]
+    }
+  }
+}

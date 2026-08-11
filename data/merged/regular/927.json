@@ -1,0 +1,234 @@
+{
+  "id": 927,
+  "type": "regular",
+  "english": {
+    "id": 927,
+    "language": "english",
+    "type": "regular",
+    "category": "FAREWELL",
+    "meter": "P.M.",
+    "title": "God be with you till we meet again",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "God be with you till we meet again;"
+          },
+          {
+            "dynamic": null,
+            "text": "By His counsels guide, uphold you,"
+          },
+          {
+            "dynamic": null,
+            "text": "With His sheep securely fold you;"
+          },
+          {
+            "dynamic": null,
+            "text": "God be with you till we meet again."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "God be with you till we meet again;"
+          },
+          {
+            "dynamic": null,
+            "text": "Neath His wings protecting hide you;"
+          },
+          {
+            "dynamic": null,
+            "text": "Daily manna still provide you;"
+          },
+          {
+            "dynamic": null,
+            "text": "God be with you till we meet again."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "God be with you till we meet again;"
+          },
+          {
+            "dynamic": null,
+            "text": "When life’s perils thick confound you;"
+          },
+          {
+            "dynamic": null,
+            "text": "Put His arms unfailing round you;"
+          },
+          {
+            "dynamic": null,
+            "text": "God be with you till we meet again."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "God be with you till we meet again;"
+          },
+          {
+            "dynamic": null,
+            "text": "Keep love’s banner floating o’er you,"
+          },
+          {
+            "dynamic": null,
+            "text": "Strike death’s threatening wave before you;"
+          },
+          {
+            "dynamic": null,
+            "text": "God be with you till we meet again."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Till we meet, till we meet,"
+        },
+        {
+          "dynamic": null,
+          "text": "Till we meet at Jesus’ feet;"
+        },
+        {
+          "dynamic": null,
+          "text": "Till we meet, till we meet,"
+        },
+        {
+          "dynamic": null,
+          "text": "God be with you till we meet again."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 927,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA FUN ARINRIN-AJO ATI IPINYA",
+    "meter": "9.8.8.9. & Ref.",
+    "title": "Oluwa On ni o nlo saju re; On ni yio pelu re.",
+    "scripture": "Deut. 31:8.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "K ’Olorun so o k’a tun pade!"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki imoran Re gbe o ro;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o ka o mo agutan Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’Olorun so o k’a tun pade!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "K’Olorun so o k’a tun pade!"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o f’iye Re dabobo O,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o maa pese fun aini re,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’Olorun so o k’a tun pade!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "K’Olorun so o k'a tun pade!"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Nigbat’ ewu ba yi o ka,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "K’o f’owo ‘fe Re gba o mu,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’Olorun so o, k’a tun pade."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "K’Olorun so o k’a tun pade."
+          },
+          {
+            "dynamic": null,
+            "text": "K’o fi ife rado bo o,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o opa oro Iku fun o"
+          },
+          {
+            "dynamic": null,
+            "text": "K’Olorun so o, ka tun pade!"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "K’a pade... K’a pade"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a pade... l’ese Jesu;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a pade... K’a pade!"
+        },
+        {
+          "dynamic": null,
+          "text": "K’Olorun so o k’a tun pade!"
+        }
+      ]
+    }
+  }
+}

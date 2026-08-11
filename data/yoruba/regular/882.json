@@ -1,0 +1,115 @@
+{
+  "id": 882,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AYO IGBALA ATI ISEGUn",
+  "meter": "8.7.8.7.D.",
+  "title": "Bi iwo ba gbagbo, iwo o ri ogo Olorun.",
+  "scripture": "Jn. 11:40",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "B’o ti dun lati gba Jesu"
+        },
+        {
+          "dynamic": "di",
+          "text": "Gbo gegebi oro Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a simi lor’ileri Re,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Sa gbagbo l’Oluwa wi"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "B’o ti dun lati gba Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a gb’eje ’wenumo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbagbo ni ki a fi bo"
+        },
+        {
+          "dynamic": null,
+          "text": "Sin ’eje wenumo na."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "B’o ti dun lati gba Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nk’ara ese sile,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ngb’ayo, iye, isimi"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati odo Jesu mi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Mo yo mo gbeke mi le O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu mi, Alabukun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo mo pe O wa pelu mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ntoju mi titi dopin."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Jesu, Jesu, emi gbagbo,"
+      },
+      {
+        "dynamic": null,
+        "text": "Mo gbekele n’gba gbogbo,"
+      },
+      {
+        "dynamic": null,
+        "text": "Jesu, Jesu, Alabukun"
+      },
+      {
+        "dynamic": null,
+        "text": "Ki nle gbekele O si."
+      }
+    ]
+  }
+}

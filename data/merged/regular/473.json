@@ -1,0 +1,196 @@
+{
+  "id": 473,
+  "type": "regular",
+  "english": {
+    "id": 473,
+    "language": "english",
+    "type": "regular",
+    "category": "THE WORD OF GOD",
+    "meter": "C.M.",
+    "title": "How shall our children and young ones",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "How shall our children and young ones"
+          },
+          {
+            "dynamic": null,
+            "text": "Take heed and cleanse their way,"
+          },
+          {
+            "dynamic": null,
+            "text": "Only by taking heed thereto"
+          },
+          {
+            "dynamic": null,
+            "text": "According to thy word."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thy word entered into the heart"
+          },
+          {
+            "dynamic": null,
+            "text": "And sheds its light abroad;"
+          },
+          {
+            "dynamic": null,
+            "text": "It gives wisdom to the simple"
+          },
+          {
+            "dynamic": null,
+            "text": "And the knowledge of God."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thy word, is sun, our light divine,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our guide in noon-day bright,"
+          },
+          {
+            "dynamic": null,
+            "text": "A lamp unto our feet always"
+          },
+          {
+            "dynamic": null,
+            "text": "From dangers of the night."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thy word is everlasting truth,"
+          },
+          {
+            "dynamic": null,
+            "text": "It is all clean and pure,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our guide in all our joyful days,"
+          },
+          {
+            "dynamic": null,
+            "text": "A staff for our old age."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 473,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "C.M.",
+    "title": "Nipa ewo li odomokunrin yio fi mu ona re mo? Nipa ikiyesi gege bi oro re.",
+    "scripture": "OD. 119:9",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Bawo ni awon ewe wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’otima soro won?"
+          },
+          {
+            "dynamic": null,
+            "text": "Bikose “nipa’kiyesi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gege bi oro Re.”"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "’Gba oro na wo’nu okan,"
+          },
+          {
+            "dynamic": null,
+            "text": "A tan imole ka;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oro na ko ope l’ogbon,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ imo Olorun."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Orun ni, imole wa ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Amona wa l’osan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fitila ti nfonahan wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu ewu oru."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oro Re oto ni titi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mimo ni gbogbo re:"
+          },
+          {
+            "dynamic": null,
+            "text": "Amona wa l’ojo ewe."
+          },
+          {
+            "dynamic": null,
+            "text": "Opa l’ojo ogbo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

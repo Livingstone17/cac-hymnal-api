@@ -1,0 +1,128 @@
+{
+  "id": 636,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "OLUSAGUTAN RERE",
+  "meter": "8.7.8.7.8.7.",
+  "title": "Oluwa li Oluso-agutan mi.",
+  "scripture": "OD. 23:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jesu l’Olusagutan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nje k’iberu lo jina:"
+        },
+        {
+          "dynamic": null,
+          "text": "LOWO kiniun at’ ekun,"
+        },
+        {
+          "dynamic": null,
+          "text": "LOWO eranko ibi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yio so agutan Tire,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu y’o pa Tire mo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Nigb’ ota fe lati mu mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "On ni: Agutan mi ni,"
+        },
+        {
+          "dynamic": "p",
+          "text": "O si ku, lati gba wa la;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu ife kil’ eyi?"
+        },
+        {
+          "dynamic": null,
+          "text": "Isegun ni ona Tire,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’ohun t’o le se e."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Lona iye l’o ndari mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Let’ isan t’o nsan pele;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu oko tutu yoyo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nib’ ewe oro ki hu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibe ni mo gbohun Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibe l’o m’okan mi yo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Oba mo ba nlo s’isa oku,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’eru tile wa l’ona,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi ki o berukeru,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tor’ Olusagutan wa;"
+        },
+        {
+          "dynamic": "f",
+          "text": "’Gba mo r’ogo at’opa Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo mo p’agutan Re yo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,96 @@
+{
+  "id": 847,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "L.M.",
+  "title": "Loto o ti ru ibinuje wa, O si gbe ikanu wa lo.",
+  "scripture": "Isa. 53:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Gbogbo iya mi n’Iwo mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo t’a danwo bi emi;"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Wo ’kanu mi, wo ’kanu Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu, K’O ranti Kalfari!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O ko ha mo osi eda?"
+        },
+        {
+          "dynamic": null,
+          "text": "Kristi ha d’ekun anu se?"
+        },
+        {
+          "dynamic": "p",
+          "text": "O ko ha mo’banuje mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ko ha pin n’nu ’rora mi?"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Nko ha ti gbo, nko ha ti mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe, Oluwa ayeraye"
+        },
+        {
+          "dynamic": null,
+          "text": "T’orun at’aye jewo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "A ma mu ileri Re se?"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Emi mo pe ’Wo ki o gan"
+        },
+        {
+          "dynamic": null,
+          "text": "A-ko-bere ’se igbala;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo mo pe Orun ododo"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o la pelu ’mularada."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

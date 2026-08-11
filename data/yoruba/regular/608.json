@@ -1,0 +1,96 @@
+{
+  "id": 608,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA",
+  "meter": "7s",
+  "title": "Enyin o si saferi mi e o si ri mi ti e ba fi okan nyin wa mi.",
+  "scripture": "Jer. 29:13",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluwa, a wa ’do Re"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ese Re l’a kunle si;"
+        },
+        {
+          "dynamic": null,
+          "text": "A! ma kegan ebe wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ao wa O lasan bi?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "L’ona ti O yan fun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’a nwa O lowolowo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa, a ki o lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi ’Wo o bukun wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ranse lat’oro Re wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti o fi ayo fun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki emi Re k’o fun"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan wa ni igbala."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Je k’a wa, k’asi ri O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni Olorun Olore;"
+        },
+        {
+          "dynamic": null,
+          "text": "W’alaisan da ’gbekun si"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki gbogbo wa yo si O."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,102 @@
+{
+  "id": 252,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE ATI IGBALA",
+  "meter": "L.M & Ref",
+  "title": "Ibukun ni fun awon ti a dari Aisedede Won ji, ti a si bo ese won mole.",
+  "scripture": "OD. 32:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "E ro didun nit’ese mi."
+        },
+        {
+          "dynamic": null,
+          "text": "T’a sin s’abe omi okun"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbati agbara Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Dide fun ’gbala okan mi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Won ki y’o tun gb’ogun ti mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tabi yo okan mi lenu,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "’Tori agbara Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni y’o mu idariji wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ko si wahala to le mu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ese mi wa si iranti,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Okan mi s’owon l’oju Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o d’abobo nigbagbogbo."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "“Iwo yooo ran ese won lo s’ogbo okun”"
+      },
+      {
+        "dynamic": null,
+        "text": "Ileri Oluwa ni, o si to fun mi"
+      },
+      {
+        "dynamic": null,
+        "text": "B’omi okun tile nho pelu bibi re"
+      },
+      {
+        "dynamic": null,
+        "text": "Y’o rele, y’o si gbe, ko le de odo mi"
+      },
+      {
+        "dynamic": null,
+        "text": "Nitori Olorun nikan l’o kawo igbi-"
+      },
+      {
+        "dynamic": null,
+        "text": "Omi nla ti ’nu okun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "id": 454,
+  "type": "regular",
+  "english": {
+    "id": 454,
+    "language": "english",
+    "type": "regular",
+    "category": "THE WORD OF GOD",
+    "meter": null,
+    "title": "Break Thou the bread of life, dear Lord, to me",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Break Thou the bread of life, dear Lord, to me,"
+          },
+          {
+            "dynamic": null,
+            "text": "As Thou didst break the loaves beside the sea;"
+          },
+          {
+            "dynamic": null,
+            "text": "Beyond the sacred page I seek Thee, Lord;"
+          },
+          {
+            "dynamic": null,
+            "text": "My spirit pants for Thee, O living Word!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou art the bread of life, O Lord, to me,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy holy Word the truth that saveth me;"
+          },
+          {
+            "dynamic": null,
+            "text": "Give me to eat and live with Thee above;"
+          },
+          {
+            "dynamic": null,
+            "text": "Teach me to love Thy truth, for Thou art love."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O send Thy Spirit, Lord, now unto me,"
+          },
+          {
+            "dynamic": null,
+            "text": "That He may touch my eyes, and make me see;"
+          },
+          {
+            "dynamic": null,
+            "text": "Show me the truth concealed within Thy Word,"
+          },
+          {
+            "dynamic": null,
+            "text": "And in Thy Book revealed I see the Lord."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 454,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "6.4.6.4.D.",
+    "title": "Jesu wifun won pe, e wa jeun owuro.",
+    "scripture": "Jn. 21:12",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "B ’onje lye fun mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’O ti bu akara"
+          },
+          {
+            "dynamic": null,
+            "text": "Leba odo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu iwe mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni mo nwa O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan mi nfa si O."
+          },
+          {
+            "dynamic": null,
+            "text": "Oro iye!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’Wo li onje iye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Otito oro Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni yo gba mi,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Jeki nje ninu Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki mba O gbe;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jeki nfe oto Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife ni O!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Ran Emi Re simi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki O si la ’ju mi,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ki nle riran,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Otito oro Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi han fun mi;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ki nri O, Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu iwe Re"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

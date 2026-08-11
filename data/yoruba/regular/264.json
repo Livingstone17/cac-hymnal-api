@@ -1,0 +1,92 @@
+{
+  "id": 264,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORE-OFE ATI IGBALA",
+  "meter": "C.M.",
+  "title": "Olori Alufa to ba ni kedun ni inu ailera wa.",
+  "scripture": "Heb. 4:15",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Afayo ro ore-ofe"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ Alufa giga wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan Re kun fun iyonu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Inu Renyo fun ’fe."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Tinu-tinu l’On daro wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "O mo ailera wa:"
+        },
+        {
+          "dynamic": null,
+          "text": "O mo bi idanwo ti ri, Nitori O ti ri."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "On papa lojo aye Re"
+        },
+        {
+          "dynamic": "p",
+          "text": "O sokun kikoro;"
+        },
+        {
+          "dynamic": null,
+          "text": "O mba olukuluku pin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu iya ti nje."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jek’ a figbagbo, irele"
+        },
+        {
+          "dynamic": null,
+          "text": "W’anu at’ipa Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa o si ri igbala"
+        },
+        {
+          "dynamic": null,
+          "text": "L’akoko iyonu."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

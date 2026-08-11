@@ -1,0 +1,94 @@
+{
+  "id": 49,
+  "language": "english",
+  "type": "various",
+  "category": "VARIOUS",
+  "meter": null,
+  "title": "Mine eyes have seen the glory of the coming of the Lord",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mine eyes have seen the glory of the coming of the Lord."
+        },
+        {
+          "dynamic": null,
+          "text": "He is trampling out the vintage Where the grapes of wrath are stored."
+        },
+        {
+          "dynamic": null,
+          "text": "He hath loosed the fateful lightning of His terrible swift sword."
+        },
+        {
+          "dynamic": null,
+          "text": "His truth is marching on."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I have seen Him the watch fires of a hundred circling camps,"
+        },
+        {
+          "dynamic": null,
+          "text": "They have builded Him on altar in the evening dews and damps"
+        },
+        {
+          "dynamic": null,
+          "text": "I can read His righteous and sentence By the dim and flaring lamps"
+        },
+        {
+          "dynamic": null,
+          "text": "His day is marching on."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "In the beauty of the lilies, Christ was born across the sea."
+        },
+        {
+          "dynamic": null,
+          "text": "With a glory in His bossom that transfigure you and me."
+        },
+        {
+          "dynamic": null,
+          "text": "As he died to make men Holy, et us live to make men free."
+        },
+        {
+          "dynamic": null,
+          "text": "While God is marching on."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Glory! Glory halleluyah,"
+      },
+      {
+        "dynamic": null,
+        "text": "Glory! Glory halleluyah"
+      },
+      {
+        "dynamic": null,
+        "text": "Glory! Glory halleluyah,"
+      },
+      {
+        "dynamic": null,
+        "text": "Our God is marching on."
+      }
+    ]
+  }
+}

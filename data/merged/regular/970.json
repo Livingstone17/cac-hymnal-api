@@ -1,0 +1,230 @@
+{
+  "id": 970,
+  "type": "regular",
+  "english": {
+    "id": 970,
+    "language": "english",
+    "type": "regular",
+    "category": "HEAVEN",
+    "meter": "8.9.9.9. & Ref",
+    "title": "Oh think of the Home over there",
+    "scripture": "Deut. 3:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh think of the Home over there,"
+          },
+          {
+            "dynamic": null,
+            "text": "By the side of the river of light,"
+          },
+          {
+            "dynamic": null,
+            "text": "Where the saints, all immortal and fair,"
+          },
+          {
+            "dynamic": null,
+            "text": "Are robed in their garments of white."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh, think of the friends over there"
+          },
+          {
+            "dynamic": null,
+            "text": "Who before us the journey have trod;"
+          },
+          {
+            "dynamic": null,
+            "text": "Of the songs that they breathe on the air,"
+          },
+          {
+            "dynamic": null,
+            "text": "In their home in the palace of God."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My saviour is now over tee,"
+          },
+          {
+            "dynamic": null,
+            "text": "There my kindred and friends are at rest;"
+          },
+          {
+            "dynamic": null,
+            "text": "Then, away from my sorrow and care"
+          },
+          {
+            "dynamic": null,
+            "text": "Let me fly to the land of the blest:"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I’ll soon be at home over there,"
+          },
+          {
+            "dynamic": null,
+            "text": "For the end of my journey I see;"
+          },
+          {
+            "dynamic": null,
+            "text": "Many dear to my heart ever there"
+          },
+          {
+            "dynamic": null,
+            "text": "Are watching and waiting for me."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Over there, over there,"
+        },
+        {
+          "dynamic": null,
+          "text": "O think of the Home over there!"
+        },
+        {
+          "dynamic": null,
+          "text": "Over there, over there, over there,"
+        },
+        {
+          "dynamic": null,
+          "text": "O think of the Home over there!"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 970,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN NIPA AWON ENIA OLORUN",
+    "meter": "8.9.9.9. & Ref.",
+    "title": "Ile rere na ti mbe loke Jordani.",
+    "scripture": "Deut. 3:25",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "A! Ro ti ibugbe orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Li eba odo ti imole,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibit’ awon mimo wa laiku"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti a wo won li aso funfun,"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "A! ro t’awon ore nibe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon ti o ti lo saju wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati awon orin ti won nko"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ile won ni afin Olorun"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Olugbala mi wa nibe,"
+          },
+          {
+            "dynamic": null,
+            "text": "N’be l’awon ibatan mi nsimi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ki nfi ’banuje s’apakan"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nsi fo lo s’ile abukun."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo fere de ibugbe na,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nitori mo r’opin ajo mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Opo l’awon ti okan mi nfe"
+          },
+          {
+            "dynamic": null,
+            "text": "Won ns’ona, won si duro demi"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Lok’orun! lok’orun!"
+        },
+        {
+          "dynamic": null,
+          "text": "Lok’orun! lok’orun!"
+        },
+        {
+          "dynamic": null,
+          "text": "A! ro ti ibugbe orun"
+        }
+      ]
+    }
+  }
+}

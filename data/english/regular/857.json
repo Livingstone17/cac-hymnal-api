@@ -1,0 +1,94 @@
+{
+  "id": 857,
+  "language": "english",
+  "type": "regular",
+  "category": "FAITH AND GUIDANCE",
+  "meter": null,
+  "title": "Trust on, trust on, believer!",
+  "scripture": "Ps. 125:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Trust on, trust on, believer!"
+        },
+        {
+          "dynamic": null,
+          "text": "Though long the conflict be,"
+        },
+        {
+          "dynamic": null,
+          "text": "Thou yet shall prove victorious;"
+        },
+        {
+          "dynamic": null,
+          "text": "Thy God shall fight for thee."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Trust on! The danger presses,"
+        },
+        {
+          "dynamic": null,
+          "text": "Temptation strong is near,"
+        },
+        {
+          "dynamic": null,
+          "text": "Over life’s dangerous rapids,"
+        },
+        {
+          "dynamic": null,
+          "text": "He shall thy passage steer."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "The Lord is strong to save us,"
+        },
+        {
+          "dynamic": null,
+          "text": "He is a faithful Friend;"
+        },
+        {
+          "dynamic": null,
+          "text": "Trust on, trust on, believer!"
+        },
+        {
+          "dynamic": null,
+          "text": "On, trust Him to the end!"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Trust on! Trust on!"
+      },
+      {
+        "dynamic": null,
+        "text": "Though dark the night and drear;"
+      },
+      {
+        "dynamic": null,
+        "text": "Trust on! Trust on!"
+      },
+      {
+        "dynamic": null,
+        "text": "The morning dawn is near."
+      }
+    ]
+  }
+}

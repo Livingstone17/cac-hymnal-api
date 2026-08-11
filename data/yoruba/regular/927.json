@@ -1,0 +1,115 @@
+{
+  "id": 927,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA FUN ARINRIN-AJO ATI IPINYA",
+  "meter": "9.8.8.9. & Ref.",
+  "title": "Oluwa On ni o nlo saju re; On ni yio pelu re.",
+  "scripture": "Deut. 31:8.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "K ’Olorun so o k’a tun pade!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki imoran Re gbe o ro;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o ka o mo agutan Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’Olorun so o k’a tun pade!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "K’Olorun so o k’a tun pade!"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o f’iye Re dabobo O,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o maa pese fun aini re,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’Olorun so o k’a tun pade!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "K’Olorun so o k'a tun pade!"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Nigbat’ ewu ba yi o ka,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "K’o f’owo ‘fe Re gba o mu,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’Olorun so o, k’a tun pade."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "K’Olorun so o k’a tun pade."
+        },
+        {
+          "dynamic": null,
+          "text": "K’o fi ife rado bo o,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o opa oro Iku fun o"
+        },
+        {
+          "dynamic": null,
+          "text": "K’Olorun so o, ka tun pade!"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "K’a pade... K’a pade"
+      },
+      {
+        "dynamic": null,
+        "text": "K’a pade... l’ese Jesu;"
+      },
+      {
+        "dynamic": null,
+        "text": "K’a pade... K’a pade!"
+      },
+      {
+        "dynamic": null,
+        "text": "K’Olorun so o k’a tun pade!"
+      }
+    ]
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": 54,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "C.M",
+  "title": "Ranti Ojo isimi, lati ya a simimo.",
+  "scripture": "Eks. 20:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "B’o ti dun to l’oj’owo yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo t’adara ju"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki a pa ‘ronu aye ti,"
+        },
+        {
+          "dynamic": null,
+          "text": "K ronu nkan t’orun!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "B’o ti dun to lati l’aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Bebe fun ‘dariji!"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a fi igboya omo pe"
+        },
+        {
+          "dynamic": null,
+          "text": "“Baba ti mbe l’orun”"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Lati gb’or’ alafia didun"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’enu ranse Re;"
+        },
+        {
+          "dynamic": "P",
+          "text": "Lati mu k’a sokun ese,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ri ona orun"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "B’o ba si je pe o ti wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati le ese lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’o nwo inu okan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o ran or’ ofe wa"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Nje ma wole ojo owo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo t’o dara ju,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’okan pe lati san eje"
+        },
+        {
+          "dynamic": null,
+          "text": "Im’ore fun orun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

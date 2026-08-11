@@ -1,0 +1,131 @@
+{
+  "id": 720,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "8.7.8.7. & Ref.",
+  "title": "Se alabapin pelu mi ninu iponju bi omo-ogun rere Jesu Kristi.",
+  "scripture": "II Tim. 2:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "E dide, omo igbala,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyin t’e fe Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Dide, ilu alagbara"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ota to de Sion."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Egbe mimo ti igbani"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti won ti nrin ona yi;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "W’asia won t’o nfe lele,"
+        },
+        {
+          "dynamic": null,
+          "text": "Asegun nipa Kristi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A ti gbe ’ku mi ni ’segun,"
+        },
+        {
+          "dynamic": null,
+          "text": "lye wa mbe n’nu Kristi;"
+        },
+        {
+          "dynamic": null,
+          "text": "L’OJO ’farahan Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "A o ho iho ayo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Laipe a o de’biite Re."
+        },
+        {
+          "dynamic": null,
+          "text": "Ao si mo Oba Ogo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibe a oke, “Kabiyesi”."
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo wa y’o gba ere."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "F’agbara re korin kikan,"
+      },
+      {
+        "dynamic": null,
+        "text": "Bi iro omi okun,"
+      },
+      {
+        "dynamic": null,
+        "text": "Nipa eje Kristi Jesu"
+      },
+      {
+        "dynamic": null,
+        "text": "Awa ju asegun lo"
+      },
+      {
+        "dynamic": null,
+        "text": "Awa ju asegun lo,"
+      },
+      {
+        "dynamic": null,
+        "text": "Awa ju asegun lo,"
+      },
+      {
+        "dynamic": null,
+        "text": "Nipa eje Kristi Jesu,"
+      },
+      {
+        "dynamic": null,
+        "text": "Awa ju asegun lo"
+      }
+    ]
+  }
+}

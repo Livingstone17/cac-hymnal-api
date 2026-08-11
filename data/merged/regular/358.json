@@ -1,0 +1,296 @@
+{
+  "id": 358,
+  "type": "regular",
+  "english": {
+    "id": 358,
+    "language": "english",
+    "type": "regular",
+    "category": "THE ASCENSION",
+    "meter": null,
+    "title": "God is gone up on high",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "God is gone up on high,"
+          },
+          {
+            "dynamic": null,
+            "text": "With a triumphant noise;"
+          },
+          {
+            "dynamic": null,
+            "text": "The clarions of the sky"
+          },
+          {
+            "dynamic": null,
+            "text": "Proclaim the angelic joys!"
+          },
+          {
+            "dynamic": null,
+            "text": "Join all on earth, rejoice and sing;"
+          },
+          {
+            "dynamic": null,
+            "text": "Glory ascribe to glory’s King."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "God in the flesh below,"
+          },
+          {
+            "dynamic": null,
+            "text": "For us He reigns above:"
+          },
+          {
+            "dynamic": null,
+            "text": "Let all the nations know"
+          },
+          {
+            "dynamic": null,
+            "text": "Our Jesu’s conquering love!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All power to our great Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "Is by the Father given;"
+          },
+          {
+            "dynamic": null,
+            "text": "By angel hosts adored,"
+          },
+          {
+            "dynamic": null,
+            "text": "He reigns supreme in Heav’n:"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "High on His holy seat"
+          },
+          {
+            "dynamic": null,
+            "text": "He bears the righteous sway;"
+          },
+          {
+            "dynamic": null,
+            "text": "His foes beneath His feet"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall sink and die away:"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "His foes and ours are one,"
+          },
+          {
+            "dynamic": null,
+            "text": "Satan, the world, and sin;"
+          },
+          {
+            "dynamic": null,
+            "text": "But He shall tread them down,"
+          },
+          {
+            "dynamic": null,
+            "text": "And bring His kingdom in:"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Till all the earth, renewed"
+          },
+          {
+            "dynamic": null,
+            "text": "In righteousness divine,"
+          },
+          {
+            "dynamic": null,
+            "text": "With all the hosts of God"
+          },
+          {
+            "dynamic": null,
+            "text": "In one great chorus join."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 358,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGOKE RE ORUN",
+    "meter": "6.6.6.6.8.8.",
+    "title": "E ho iho ayo si Oluwa, Enyin ile gbogbo.",
+    "scripture": "OD. 100:1.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Olorun goke lo"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu ariwo nla,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon ipe orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Nf’ayo angeli han;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Gbogbo aye yo, ke gberin"
+          },
+          {
+            "dynamic": null,
+            "text": "E f’ogo fun Oba Ogo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "O j’eniyan laye,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Oba wa ni loke;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki gbogbo ile mo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife nla Jesu wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Baba fi agbara"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun, Jesu Oluwa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogun angel’ mbo O;"
+          },
+          {
+            "dynamic": null,
+            "text": "On l’Oba nla orun."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "L’or’ite Re mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "O gb’opa ododo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo ota Re ni"
+          },
+          {
+            "dynamic": null,
+            "text": "Yio ku LO bere."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ota Re l’ota wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Esu, aye,ese;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon yo rehin won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ijoba Re yo de."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Titi gbogbo aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Ta fododo tun bi"
+          },
+          {
+            "dynamic": null,
+            "text": "Yo ba ogun orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbe orin ayo nla."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

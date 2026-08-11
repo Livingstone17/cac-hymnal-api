@@ -1,0 +1,129 @@
+{
+  "id": 498,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "10.10.",
+  "title": "Ara mi tia fifun nyin ni eyi, E ma se eyi ni iranti mi.",
+  "scripture": "Lk. 22:19",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Sunmo ’hin, k’o gba Ara Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o mu eje mimo t’a ta fun O"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ara at’eje na l’o gba o la"
+        },
+        {
+          "dynamic": "cr",
+          "text": "N’itura okan, f’ope f’Olorun."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Elebun igbala, Omo Baba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Agbelebu Re fun wa n’isegun."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "A fi On rubo fun tagba tewe,"
+        },
+        {
+          "dynamic": null,
+          "text": "On tikare, l’ebo, On l’alufa."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "On l’Oludande, On ni Imole,"
+        },
+        {
+          "dynamic": null,
+          "text": "On nf’Emi ran awon tire lowo."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Nje e fokan igbagbo sunmo, ’hin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki e si gba eri igbala yi."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "On l’o nsakoso eeyan Re laye,"
+        },
+        {
+          "dynamic": null,
+          "text": "On l’o nf’ iye ainipekun fun wa."
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "On nfonje orun fawon t’ebi npa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Omi iye fun okan ti n pongbe."
+        }
+      ]
+    },
+    {
+      "no": 9,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Onidajo wa, Olugbala wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu wa ni ase ife Re yi"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,94 @@
+{
+  "id": 924,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE SI ISE IRANSE",
+  "meter": "11.11.11.11 & Ref.",
+  "title": "Nitoripe Oluwa Olorun re, On ni O mba o lo.",
+  "scripture": "Deut. 31:6.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu y’o pelu re l’ona re gbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu y’o pelu re, y’o si maa to O"
+        },
+        {
+          "dynamic": null,
+          "text": "Larin asale ati l’ori oke,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu y’o wa pelu re nigba gbogbo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesu y’o pelu re l’ona re gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu y’o pelu re, y’o si di o mu"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Larin afonifoji ibanuje,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu y’o pelu re, ma so ’reti nu."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesu y’o pelu re l’ona re gbogbo."
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu y’o pelu re, l’ona ajo re,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Larin isan ’danwo s’ona ilu ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu y’o pelu re, sa gbeke re l’E."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Jesu y’o pelu re, Jesu y’o pelu re,"
+      },
+      {
+        "dynamic": null,
+        "text": "Y’o je ore at’olutunu fun o;"
+      },
+      {
+        "dynamic": null,
+        "text": "Jesu y’o pelu re, Jesu y’o pelu re;"
+      },
+      {
+        "dynamic": null,
+        "text": "Jesu y’o pelu re de opin."
+      }
+    ]
+  }
+}

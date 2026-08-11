@@ -1,0 +1,196 @@
+{
+  "id": 621,
+  "type": "regular",
+  "english": {
+    "id": 621,
+    "language": "english",
+    "type": "regular",
+    "category": "TRUST & HEALING",
+    "meter": null,
+    "title": "I put my trust in Thee",
+    "scripture": "Isa 12:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I put my trust in Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "As I lay on my bed,"
+          },
+          {
+            "dynamic": null,
+            "text": "Deliver me from my great pains"
+          },
+          {
+            "dynamic": null,
+            "text": "Come Thou and make me whole."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "For there is no other"
+          },
+          {
+            "dynamic": null,
+            "text": "In whom I put my trust,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou heal’d Peter's mother-in-law"
+          },
+          {
+            "dynamic": null,
+            "text": "From her fev’rish illness."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The woman, long ago,"
+          },
+          {
+            "dynamic": null,
+            "text": "With her issue of blood"
+          },
+          {
+            "dynamic": null,
+            "text": "By touching the hem of Thy robe"
+          },
+          {
+            "dynamic": null,
+            "text": "She received Thy healing."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Heal me, O Saviour, Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "Raise me from my illness,"
+          },
+          {
+            "dynamic": null,
+            "text": "I should not fear any sickness"
+          },
+          {
+            "dynamic": null,
+            "text": "When my trust is in Thee."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 621,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA FUN IWOSAN",
+    "meter": "S.M.",
+    "title": "Emi o gbekele, emi ki yio si beru.",
+    "scripture": "Isa. 12:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "M o gbeke mi le O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lori ibusun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba mi lowo irora mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki O si wo mi san."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Ko s’elomiran mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti mo tun gbekele,"
+          },
+          {
+            "dynamic": null,
+            "text": "Osan fun ’ya aya Pita"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu ailera re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Obinrin igbani,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu isun eje,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa iseti aso Re"
+          },
+          {
+            "dynamic": null,
+            "text": "O ri ‘mularada."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Wo mi san Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu ailera mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi ko gbodo ber’ aisan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba mo gbekele O."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

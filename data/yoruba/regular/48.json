@@ -1,0 +1,117 @@
+{
+  "id": 48,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "C.M",
+  "title": "E yi li ojo ti Oluwa da; awa o ma yo inu wa yo si ma dun ninu Re.",
+  "scripture": "OD 118:28",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Eyi l’ojo t’Oluwa da,"
+        },
+        {
+          "dynamic": null,
+          "text": "O pe ‘gba na n’ti Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Korun k’o yo, k’aye ko yo"
+        },
+        {
+          "dynamic": null,
+          "text": "K’iyin yi ‘te na ka."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "loni O jinde n’nu oku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ijoba satan ‘tu"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Won mimo tan ‘segun Re ka"
+        },
+        {
+          "dynamic": null,
+          "text": "Won ns’oro ‘yanu Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Hosana si Oba t’a yan"
+        },
+        {
+          "dynamic": null,
+          "text": "S’omo mimo Dafid’,"
+        },
+        {
+          "dynamic": "Mf",
+          "text": "Oluwa, jo sokale wa"
+        },
+        {
+          "dynamic": null,
+          "text": "T’Iwo t’igbala Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Abukun l’Oluwa t’o wa"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ise ore-ofe"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o wa l’oruko Baba Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati gba ran wa la."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Hosana ki ohun goro,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’orin ijo t’aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Orin t’oke orun l’ohun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yio dun ju be lo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

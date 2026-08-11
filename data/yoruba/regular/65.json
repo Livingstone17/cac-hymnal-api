@@ -1,0 +1,117 @@
+{
+  "id": 65,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "S.M",
+  "title": "E dide, ki e fi iyin fun Oluwa Olorun yin lae ati laelae; ibukun si ni fun Oruko Re li o li ogo ti oga ju gbogbo ibukun ati yin lo.",
+  "scripture": "Neh. 9:5",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Dide, yin Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyin ayanfe Re,"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "F’okan, emi at’ohun re"
+        },
+        {
+          "dynamic": "F",
+          "text": "F’ibukun f’Olorun"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "B’O tile ga ju ‘yin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati ibukun lo,"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "Tani k’yo beru oko Re,"
+        },
+        {
+          "dynamic": "F",
+          "text": "Ti ki yo si gbega"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ina ‘mole aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’odo Olorun"
+        },
+        {
+          "dynamic": "F",
+          "text": "To ete wa, m’okan soji,"
+        },
+        {
+          "dynamic": "Di",
+          "text": "M’ero wa lo s’orun"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Olorun, l’agbara,"
+        },
+        {
+          "dynamic": "F",
+          "text": "Orin, igbala wa;"
+        },
+        {
+          "dynamic": "Ff",
+          "text": "Ki gbogb’ agbara wa kede"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife Re n’nu Kristi"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Dide, yin Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Juba Olorun re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Yin Oruko Re t’ologo"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati isiyi lo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

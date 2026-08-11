@@ -1,0 +1,75 @@
+{
+  "id": 509,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBEYAWO",
+  "meter": "11.10.11.10.",
+  "title": "Sugbon ki olukuluku nyin ki o fe ran aya re be gege bi on tikara re.",
+  "scripture": "Efe. 5:33",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ife pipe, t’o tayo ero eda,"
+        },
+        {
+          "dynamic": null,
+          "text": "Niwaju Re l’a wole l’adura"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe, ki ife ailopin le je t’awon"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti IWO so d’okan titi aye."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Iye pipe, ma je igbekele won"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ife on igbagbo ododo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ireti on emi ifarada,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu ’fokantan lai beru iku."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Fun won l’ayo ti nbori ibanuje"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun won l’alafia ti n m’aye dun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi owuro ologo y’o fi mo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo ife on iye ailopin."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

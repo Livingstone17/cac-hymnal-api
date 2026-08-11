@@ -1,0 +1,75 @@
+{
+  "id": 419,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "L.M.",
+  "title": "Nwon o ma Soro ogo ijoba Re, n won o si ma soro agbara Re.",
+  "scripture": "OD. 145:11",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Emi anu oto, ife,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ran agbara Re toke wa;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Mu lyanu ojo oni"
+        },
+        {
+          "dynamic": null,
+          "text": "De opin akoko gbogbo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ki gbogbo orile ede"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko orin ogo Olorun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki a si ko gbogbo aye"
+        },
+        {
+          "dynamic": null,
+          "text": "N'ise Olurapada wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Olutunu at’Amona,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Joba Ijo Eniyan Re;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "K'araye mo ibukun Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi anu, oto ife."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

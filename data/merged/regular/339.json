@@ -1,0 +1,234 @@
+{
+  "id": 339,
+  "type": "regular",
+  "english": {
+    "id": 339,
+    "language": "english",
+    "type": "regular",
+    "category": "THE RESURRECTION",
+    "meter": null,
+    "title": "Hail King of glory lift ye up the gates",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hail King of glory lift ye up the gates"
+          },
+          {
+            "dynamic": null,
+            "text": "Lo, at your door the King of glory waits"
+          },
+          {
+            "dynamic": null,
+            "text": "Unbar the heart draw back the bolts of sin"
+          },
+          {
+            "dynamic": null,
+            "text": "Rise up and let the King of glory in."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Down from the mansions of celestial day"
+          },
+          {
+            "dynamic": null,
+            "text": "See him descend and robe himself in clay"
+          },
+          {
+            "dynamic": null,
+            "text": "Suff’ring and grief for us he meekly bears"
+          },
+          {
+            "dynamic": null,
+            "text": "For us his toils, His agony, and tears."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Nailed to the cross of cruelty and shame"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Twas thus to bleed the Lord of Glory came"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear from his lips the agonizing cry"
+          },
+          {
+            "dynamic": null,
+            "text": "For us forsaken, see the saviour die."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Death could not hold him in its icy gloom"
+          },
+          {
+            "dynamic": null,
+            "text": "Lo’ in the morn He burst the silent tomb"
+          },
+          {
+            "dynamic": null,
+            "text": "Rising, He reigns exalted in the sky"
+          },
+          {
+            "dynamic": null,
+            "text": "Praise ye the lord let all the earth reply."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Who is He? The King of glory? Who?"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus our Lord to Him the Honour due"
+        },
+        {
+          "dynamic": null,
+          "text": "Hail to our King, let all before Him fall"
+        },
+        {
+          "dynamic": null,
+          "text": "And crown Him, crown Him, crown him Lord of all."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 339,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "AJINDE",
+    "meter": "10.10.10.10. & Ref.",
+    "title": "Tali Oba ogo yi? Oluwa awon omo ogun; On na li Oba Ogo.",
+    "scripture": "OD. 24:10.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ke Kabiyesi! gbe ilekun soke;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lenu ona re Oba Ogo nduro!"
+          },
+          {
+            "dynamic": null,
+            "text": "Si okan re, sile ese jade,"
+          },
+          {
+            "dynamic": null,
+            "text": "Dide jeki Oba Ogo wole."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Lati agbala orun lojo na,"
+          },
+          {
+            "dynamic": null,
+            "text": "O Sokale ni ara erupe;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun wa n’ijiya, ibanuje Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ise irora ati ekun Re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "A kan mo ’gi ika ati ’tiju"
+          },
+          {
+            "dynamic": null,
+            "text": "F’eje Re ta ta ’le lo se w’aye;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbo lat’enu Re igbe irora,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nitori wa l’Olugbala se ku."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Iku ko le bori Re niboji,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lowuro lo jade kuro nibe,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ji dide, O njoba ni oke,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki gbogb’aye fiyin fun Oluwa."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Tali On? Tal’Oba Ogo yi?"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu Oluwa li ola ye fun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ke Kabiyesi! Wole n’waju Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Se l’Oba, l’Oba Oba gbogb’eda."
+        }
+      ]
+    }
+  }
+}

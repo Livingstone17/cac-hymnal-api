@@ -1,0 +1,94 @@
+{
+  "id": 196,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE SI IRONUPIWADA",
+  "meter": "7.8.7. & Ref.",
+  "title": "Loni, bi enyin ba gbo ohun Re e mase se aya yin le.",
+  "scripture": "Heb. 4:7",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wa, nigbati Kristi npe o"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, ma rin ’na ese mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, tu gbogb’ ohun t’o de O"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, bere ’re ’je t’orun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Wa, nigbati Kristi mbebe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, gbo ohun ife Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "’WO o ko ohun ife Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo o si ma sako ese"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wa, mase f’akoko d’ola,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, ojo ’gbala ni ’yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa fi ara re fun Kristi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa wo ’le niwaju Re."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "O npe o nisiyi,"
+      },
+      {
+        "dynamic": null,
+        "text": "Gbo b’Olugbala ti npe,"
+      },
+      {
+        "dynamic": null,
+        "text": "O npe o nisiyi,"
+      },
+      {
+        "dynamic": null,
+        "text": "Gbo b’Olugbala ti npe."
+      }
+    ]
+  }
+}

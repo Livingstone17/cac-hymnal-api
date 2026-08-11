@@ -1,0 +1,372 @@
+{
+  "id": 647,
+  "type": "regular",
+  "english": {
+    "id": 647,
+    "language": "english",
+    "type": "regular",
+    "category": "FELLOWSHIP & UNITY",
+    "meter": null,
+    "title": "Behold how good a thing",
+    "scripture": "Ps. 133:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Behold how good a thing"
+          },
+          {
+            "dynamic": null,
+            "text": "It is dwell in peace;"
+          },
+          {
+            "dynamic": null,
+            "text": "How pleasing to our King"
+          },
+          {
+            "dynamic": null,
+            "text": "This fruit of righteousness;"
+          },
+          {
+            "dynamic": null,
+            "text": "When brethren all in one agree,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who knows the joys of unity."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Where unity is found,"
+          },
+          {
+            "dynamic": null,
+            "text": "The sweet anointing grace"
+          },
+          {
+            "dynamic": null,
+            "text": "Extends to all around,"
+          },
+          {
+            "dynamic": null,
+            "text": "And consecrates the place;"
+          },
+          {
+            "dynamic": null,
+            "text": "To every waiting soul it comes,"
+          },
+          {
+            "dynamic": null,
+            "text": "And fills it with divine perfumes."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Grace every morning new,"
+          },
+          {
+            "dynamic": null,
+            "text": "And every night we feel"
+          },
+          {
+            "dynamic": null,
+            "text": "The soft refreshing dew"
+          },
+          {
+            "dynamic": null,
+            "text": "That falls on Hermon’s hill!"
+          },
+          {
+            "dynamic": null,
+            "text": "On Zion it doth sweetly fall;"
+          },
+          {
+            "dynamic": null,
+            "text": "The grace of one descends on all."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ev’n now our Lord doth pour"
+          },
+          {
+            "dynamic": null,
+            "text": "The blessing from above,"
+          },
+          {
+            "dynamic": null,
+            "text": "A kindly, gracious show’r"
+          },
+          {
+            "dynamic": null,
+            "text": "Of heart reviving love"
+          },
+          {
+            "dynamic": null,
+            "text": "The former and the latter rain,"
+          },
+          {
+            "dynamic": null,
+            "text": "The love of God and love of man."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In Him when brethren join,"
+          },
+          {
+            "dynamic": null,
+            "text": "And fellowship divine"
+          },
+          {
+            "dynamic": null,
+            "text": "He promises to bless;"
+          },
+          {
+            "dynamic": null,
+            "text": "His choicest graces to bestow"
+          },
+          {
+            "dynamic": null,
+            "text": "Where two or three are met below."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The riches of His grace"
+          },
+          {
+            "dynamic": null,
+            "text": "In fellowship are giv’n"
+          },
+          {
+            "dynamic": null,
+            "text": "To Zion’s chosen race,"
+          },
+          {
+            "dynamic": null,
+            "text": "He citizens of heav’n:"
+          },
+          {
+            "dynamic": null,
+            "text": "He fills them with His choicest store,"
+          },
+          {
+            "dynamic": null,
+            "text": "He give them life for evermore."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 647,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IDAPO AWON MIMO",
+    "meter": "6.6.6.6.8.8.",
+    "title": "Kiyesii, o ti dara, o si ti dun to fun awon ara lati ma jumo gbe ni irepo.",
+    "scripture": "OD. 133:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "W o b’o ti dara to"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati wa l’alafia;"
+          },
+          {
+            "dynamic": null,
+            "text": "Eso ododo yi"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ti ndun m’Oba wa to,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigbat’ara wa n’irepo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayo isokan ti dun to."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Nibiti sokan kan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibe l’ore-ofe"
+          },
+          {
+            "dynamic": null,
+            "text": "Ntan si ohun gbogbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "O si nya si mimo;"
+          },
+          {
+            "dynamic": null,
+            "text": "O nwa s’okan ti nreti re,"
+          },
+          {
+            "dynamic": null,
+            "text": "O si nfun-ni lohun t’orun."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Lojojumo l’a nri"
+          },
+          {
+            "dynamic": null,
+            "text": "Or’ofe titun gba;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Iri ‘bukun ti nse"
+          },
+          {
+            "dynamic": null,
+            "text": "sor’ oke Hermoni!"
+          },
+          {
+            "dynamic": null,
+            "text": "O nse sori Sion pelu;"
+          },
+          {
+            "dynamic": null,
+            "text": "A npin n’nu ebun ara wa."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Nisiyi, Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "Nro ojo ibukun"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu itura Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ninu okan soji;"
+          },
+          {
+            "dynamic": null,
+            "text": "Akoro at’arokuro,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife Olorun at’eniyan."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ipejopo ara"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nwa alafia,"
+          },
+          {
+            "dynamic": null,
+            "text": "Li On se ileri"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati fi ire fun;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Y’o fi opo ’re-ofe Re."
+          },
+          {
+            "dynamic": null,
+            "text": "F’awon t’o pejo l’oko Re."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "O nf’ ekun ore Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun awon t’o pejo"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon ara Sion,"
+          },
+          {
+            "dynamic": null,
+            "text": "Omo-’bile orun"
+          },
+          {
+            "dynamic": null,
+            "text": "O nfi isura Re fun won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati iye ainipekun."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

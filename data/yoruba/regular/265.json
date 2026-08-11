@@ -1,0 +1,138 @@
+{
+  "id": 265,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORE-OFE ATI IGBALA",
+  "meter": "L.M.",
+  "title": "Ibukun nifun Okunrin na ti o wa ogbon ri.",
+  "scripture": "Owe 3:13",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Alabukun l’eni t’ori"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore-ofe Olorun gba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogbon t’o t’oke sokale,"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbagbo t’o nfi ‘fe sise."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ibukun t’a ko le juwe"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni t’eni mo ’yi ’ku Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ebun t’a ko le fenu so,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oye orun y’o je tire"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ogbon orun; tani le so"
+        },
+        {
+          "dynamic": null,
+          "text": "lye owo t’a le fi ra?"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogbon fuyi pupopupo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ju fadaka on wura lo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Emi gigun mbe lowo re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro at’iyin ti kiku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro Kristi t’a fi Ji wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pel’ ola t’Olorun nfun wa"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ayo pipe l’Ope wasi"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu adun mimo gbogbo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ona didara l’ona Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo ’pa Re kun f’alafia."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "’Bukun nit’eni ri ogbon."
+        },
+        {
+          "dynamic": null,
+          "text": "T’o si di mu titi d’opin!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ini rere ni tire lae;"
+        },
+        {
+          "dynamic": null,
+          "text": "Kristi, Ogbon, at’orun j’okan."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,238 @@
+{
+  "id": 618,
+  "type": "regular",
+  "english": {
+    "id": 618,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER & TRUST",
+    "meter": null,
+    "title": "O Lord my God, on Thee I’ll call",
+    "scripture": "Ps. 77:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Lord my God, on Thee I’ll call"
+          },
+          {
+            "dynamic": null,
+            "text": "I am in pains, O hear my cry;"
+          },
+          {
+            "dynamic": null,
+            "text": "When floods of water cover me"
+          },
+          {
+            "dynamic": null,
+            "text": "Forbid that my heart should backslide."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou Lord art friend of the infirm"
+          },
+          {
+            "dynamic": null,
+            "text": "To whom shall I make my complaint?"
+          },
+          {
+            "dynamic": null,
+            "text": "If not to Thee, and only Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who calls the miserable to Him."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Who has e’er wept to Thee in vain?"
+          },
+          {
+            "dynamic": null,
+            "text": "Has Thou e’er shunned anyone’s cry?"
+          },
+          {
+            "dynamic": null,
+            "text": "Art Thou not the One who promis’d"
+          },
+          {
+            "dynamic": null,
+            "text": "No one shall e’er seek Thee in vain?"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "This could have been my heart sorrcw"
+          },
+          {
+            "dynamic": null,
+            "text": "That Thou Lord does not answer pray’r,"
+          },
+          {
+            "dynamic": null,
+            "text": "But Thou has been answe'ring my pray’rs"
+          },
+          {
+            "dynamic": null,
+            "text": "O Lord, Thou has been my helper."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I know I am needy and poor"
+          },
+          {
+            "dynamic": null,
+            "text": "But Thou God will not forget me"
+          },
+          {
+            "dynamic": null,
+            "text": "He, for whom Jesus is pleading"
+          },
+          {
+            "dynamic": null,
+            "text": "Is set free from all his troubles."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 618,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "WAHALA ATI ITUNU",
+    "meter": "L.M.",
+    "title": "Emi fi ohun mi kigbe si Olorun ............ o si fi eti si mi.",
+    "scripture": "OD. 77:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olorun mi, ‘Wo l’em’ o pe;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ara nni mi, gbo igbe mi:"
+          },
+          {
+            "dynamic": "cr",
+            "text": "‘Gba ‘san omi ba bori mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "ma je k’okan mi fasehin."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Iwo Ore alailera,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tani mba saroye mi fun?"
+          },
+          {
+            "dynamic": null,
+            "text": "Bikose ‘Wo nikansoso,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’O npe otosi w’odo Re?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Tal’ o sokun to lasan ri?"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Wo ko igbe enikan ra?"
+          },
+          {
+            "dynamic": null,
+            "text": "Se Iwo ni O ti so pe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Enikan k’yo wa O lasan?"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Eyi ‘ba je ‘binuje mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe, O ko ndahun adura;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon ‘Wo ti ngbo adura,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo l’O nse iranwo mi."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mo mo pe alaini l’emi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun ko ni gbagbe mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni ti Jesu mbebe fun,"
+          },
+          {
+            "dynamic": null,
+            "text": "O bo lowo gbogbo ‘yonu."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

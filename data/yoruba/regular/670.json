@@ -1,0 +1,157 @@
+{
+  "id": 670,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORE-OFE",
+  "meter": "7.7.7.D.",
+  "title": "Nje nitorina, ara, ajigbese li awa.",
+  "scripture": "Rom. 8:12",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’G bat’ aye yi ba koja,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti orun re ba si wo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti aba wo ’nu ogo."
+        },
+        {
+          "dynamic": null,
+          "text": "T’aboju wo ehin wa,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Gbana, Oluwa, un o mo"
+        },
+        {
+          "dynamic": "di",
+          "text": "Bi ’gbese mi ti po to."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "’Gba mo ba de’b’ite Re"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ewa ti ki se t’emi,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba mo ri O b’O ti ri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mo fe O l’a fe tan;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbana Oluwa un o mo"
+        },
+        {
+          "dynamic": "di",
+          "text": "Bi ’gbese mi ti po to."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "’Gba mba gbo orin orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o ndun bi ohun ara,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi iro omi pupo;"
+        },
+        {
+          "dynamic": "p",
+          "text": "T’o si ndun b’ohunduru,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "’Gbana Oluwa, un o mo"
+        },
+        {
+          "dynamic": "di",
+          "text": "Bi’gbese mi ti po to."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Oluwa jo, je k’a ri"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojiji Re l’aye yi,"
+        },
+        {
+          "dynamic": "p",
+          "text": "K’a mo adun ’dariji"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu iranwo Emi."
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ki ntile mo l’aye yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Die ninu ’gbese mi."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ore-ofe l’o yan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o yo mi ninu ewu,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Jesu l’Olugbala mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi so mi di mimo;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "K'O mi ki nfi han l’aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi’gbese mi ti PO to."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

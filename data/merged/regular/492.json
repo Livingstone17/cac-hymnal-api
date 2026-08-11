@@ -1,0 +1,280 @@
+{
+  "id": 492,
+  "type": "regular",
+  "english": {
+    "id": 492,
+    "language": "english",
+    "type": "regular",
+    "category": "THE LORD'S SUPPER",
+    "meter": "C.M.",
+    "title": "According to Thy gracious word",
+    "scripture": "Luke 22:19",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "According to Thy gracious word,"
+          },
+          {
+            "dynamic": null,
+            "text": "In meek humility,"
+          },
+          {
+            "dynamic": null,
+            "text": "This will I do, my dying Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "I will remember thee."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thy body broken for my sake,"
+          },
+          {
+            "dynamic": null,
+            "text": "My bread from heaven shall be;"
+          },
+          {
+            "dynamic": null,
+            "text": "The testimonial cup I take,"
+          },
+          {
+            "dynamic": null,
+            "text": "And thus remember thee."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Gethsemane can I forget?"
+          },
+          {
+            "dynamic": null,
+            "text": "Or there Thy conflicts see,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thine agony and bloody sweat,"
+          },
+          {
+            "dynamic": null,
+            "text": "And not remember thee?"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When to the cross I turn my eyes,"
+          },
+          {
+            "dynamic": null,
+            "text": "And rest on Calvary,"
+          },
+          {
+            "dynamic": null,
+            "text": "O lamb of God, my sacrifice,"
+          },
+          {
+            "dynamic": null,
+            "text": "I must remember thee."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Remember thee and all Thy pains,"
+          },
+          {
+            "dynamic": null,
+            "text": "And all Thy love to me;"
+          },
+          {
+            "dynamic": null,
+            "text": "Yea, while a breath, a pulse remains,"
+          },
+          {
+            "dynamic": null,
+            "text": "Will I remember thee."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And when these failing lips grow dumb,"
+          },
+          {
+            "dynamic": null,
+            "text": "And mind and memory flee,"
+          },
+          {
+            "dynamic": null,
+            "text": "When thou shalt in Thy Kingdom come,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus, remember me."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 492,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "C.M.",
+    "title": "E ma se eyi ni iranti mi.",
+    "scripture": "Lk. 22:19",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Gege bi oro ore Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu irele nla;"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi o se yi Oluwa,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Emi o ranti Re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ara Re ti a bu fun mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Yio o je ounje mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Uno gba ago ibukun Re"
+          },
+          {
+            "dynamic": "p",
+            "text": "Lati se ranti Re"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Mo le gbagbo Gethsemane,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti mo r’ijamu Re,"
+          },
+          {
+            "dynamic": "pp",
+            "text": "Iya on ogun eje Re,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ki nma si ranti Re."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Gba mo ba nwo agbelebu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni oke Kalfari;"
+          },
+          {
+            "dynamic": null,
+            "text": "’WO Od’agutan Olorun"
+          },
+          {
+            "dynamic": null,
+            "text": "Dandan, un o ranti Re"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Un o ranti gbogbo ’rora Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ ife Re si mi,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Bi o ku emi kan fun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi o ranti Re."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "pp",
+            "text": "Gbati enu mi ba pamo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti lye mi ba ra;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ti o ba de n’ijoba Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu jo ranti mi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

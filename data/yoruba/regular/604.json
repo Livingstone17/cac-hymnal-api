@@ -1,0 +1,96 @@
+{
+  "id": 604,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IYASIMIMO",
+  "meter": "C.M.",
+  "title": "Omo mi, fi okan re fun mi.",
+  "scripture": "Owe 23:26",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gb’ okan mi gege b’o ti ri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Te Ite Re sibe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nle fe o ju aye lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nwa fun O nikan."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Pari ’se Re Oluwa mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu mi je oloto;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’emi le gbohun Re, Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti o kun fun ife."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ohun ti nko mi n’ife Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nso’hun ti mba se;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ndoju ti mi, nigba nko"
+        },
+        {
+          "dynamic": null,
+          "text": "Ba topa ona Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Em’ iba ma ni eko yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o nti odo Re wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nko ’teriba s’ohun Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ oro isoye."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

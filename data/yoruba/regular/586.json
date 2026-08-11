@@ -1,0 +1,138 @@
+{
+  "id": 586,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "C.M.",
+  "title": "Ore-Ofe ki o wa pelu nyin.",
+  "scripture": "II Tim. 4:22",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "F’ore-ofe Re ba wa gbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu Olugbala"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki eni arekereke,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o ma le kolu wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "F’ oro mimo Re ba wa gbe"
+        },
+        {
+          "dynamic": null,
+          "text": "Olurapada wa"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ri igbala on iye,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ohun bi nihin yi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Fi imole ba wa gbe"
+        },
+        {
+          "dynamic": null,
+          "text": "’WO imole aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jek’ oro Re s’amona wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma si jek’a subu."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Fi’bukun Tire bawa gbe"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa, Oloro;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ebun orun rere Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Bu si igbagbo wa."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Fi’pamo Tire bawa gbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "IWO Alagbara;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ma gbe ara le aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ma yen’ ipo wa."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Fi’fe mimo Re bawa gbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun Olore;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ran wa lowo ninu ponju,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu wa duro ti O."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

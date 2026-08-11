@@ -1,0 +1,127 @@
+{
+  "id": 154,
+  "language": "english",
+  "type": "regular",
+  "category": "CHRISTMAS",
+  "meter": "P.M.",
+  "title": "O come, all ye faithful,",
+  "scripture": "Luke 2:15",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O come, all ye faithful,"
+        },
+        {
+          "dynamic": null,
+          "text": "Joyful and triumphant,"
+        },
+        {
+          "dynamic": null,
+          "text": "Come ye. O come ye to Bethlehem;"
+        },
+        {
+          "dynamic": null,
+          "text": "Come and behold Him"
+        },
+        {
+          "dynamic": null,
+          "text": "Born the King of angels;"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "The God of true God,"
+        },
+        {
+          "dynamic": null,
+          "text": "Light of Light eternal,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lo! He abhors not the Virgin’s womb,"
+        },
+        {
+          "dynamic": null,
+          "text": "Son of the Father,"
+        },
+        {
+          "dynamic": null,
+          "text": "Begotten, not created."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Sing, choirs of angels,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sing in exultation,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sing, all ye citizen of heaven above,"
+        },
+        {
+          "dynamic": null,
+          "text": "Glory to God"
+        },
+        {
+          "dynamic": null,
+          "text": "In the highest"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Yea, Lord, we greet Thee,"
+        },
+        {
+          "dynamic": null,
+          "text": "Born this happy morning;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus, to Thee be glory given,"
+        },
+        {
+          "dynamic": null,
+          "text": "Word of the Father,"
+        },
+        {
+          "dynamic": null,
+          "text": "Now in flesh appearing,"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "O come let us adore Him,"
+      },
+      {
+        "dynamic": null,
+        "text": "O come let us adore Him,"
+      },
+      {
+        "dynamic": null,
+        "text": "O come let us adore Him, Christ the Lord"
+      }
+    ]
+  }
+}

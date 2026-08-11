@@ -1,0 +1,70 @@
+{
+  "id": 21,
+  "language": "english",
+  "type": "regular",
+  "category": "EVENING HYMNS",
+  "meter": null,
+  "title": "Thy love has spared our lives today",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Thy love has spared our lives today,"
+        },
+        {
+          "dynamic": null,
+          "text": "Though we lay-down, spend and worn,"
+        },
+        {
+          "dynamic": null,
+          "text": "Guard us in the stillness of night,"
+        },
+        {
+          "dynamic": null,
+          "text": "Us no pow’rs of darkness harm;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus be our Guardian ever,"
+        },
+        {
+          "dynamic": null,
+          "text": "It is sweet to trust in Thee"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Pilgrims in this world and strangers,"
+        },
+        {
+          "dynamic": null,
+          "text": "Dwelling in the midst of foes;"
+        },
+        {
+          "dynamic": null,
+          "text": "Keep us and clear ones from danger,"
+        },
+        {
+          "dynamic": null,
+          "text": "On thy wings in comfort sleep;"
+        },
+        {
+          "dynamic": null,
+          "text": "And when life’s distress is over,"
+        },
+        {
+          "dynamic": null,
+          "text": "May our souls repose in Thee"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

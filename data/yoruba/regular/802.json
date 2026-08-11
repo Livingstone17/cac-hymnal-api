@@ -1,0 +1,186 @@
+{
+  "id": 802,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "EBI ATI EKO OMODE",
+  "meter": "8s. 6s.",
+  "title": "Bi o se temi ati ile mi, Oluwa lawa o sin.",
+  "scripture": "Jos. 24:15",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Emi at’ ara ile mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yoo ma sin Oluwa wa"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Sugbon emi papa"
+        },
+        {
+          "dynamic": null,
+          "text": "Yoo fiwa at’oro han,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe mo mo Oluwa t’orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo nfokan toto sin."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Emi o f’apere ’re le le;"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o mu idena na kuro"
+        },
+        {
+          "dynamic": null,
+          "text": "Lodo om’ odo mi"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Un o f’ise won han ni iwa mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Sibe n’nu ’se mi ki nsi ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Ola na ti ife."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Emi ki y’o soro gb’ipe"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi y’o pe tu ninu"
+        },
+        {
+          "dynamic": null,
+          "text": "Om’eyin Olorun"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Mo si fe je eni mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nsi fa gbogbo ile mi"
+        },
+        {
+          "dynamic": null,
+          "text": "S’oju ona orun."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Jesu, b’o ba da ’na fe na"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun elo t’Iwo felo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba s’owo ara Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Sise ife rere n’nu mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nfi b’onigbagbo toto"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ngbe l’aye han won,"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Fun mi l’or’ofe toto"
+        },
+        {
+          "dynamic": null,
+          "text": "Nje! Emi de lati jeri"
+        },
+        {
+          "dynamic": null,
+          "text": "’Yanu oruko Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti o gba mi lowo egbe"
+        },
+        {
+          "dynamic": null,
+          "text": "Ire eyi t’a mo l’okan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti gbogb’ ahon le so"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Emi t’o bo lowo ese,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo wa lati gba’le mi la"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nwasu ’dariji:"
+        },
+        {
+          "dynamic": null,
+          "text": "F’omo, faya f omo ’do mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati mu won to’na rere"
+        },
+        {
+          "dynamic": null,
+          "text": "Lo si orun mimo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

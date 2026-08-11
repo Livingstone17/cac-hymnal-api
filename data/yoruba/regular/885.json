@@ -1,0 +1,131 @@
+{
+  "id": 885,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AYO IGBALA ATI ISEGUn",
+  "meter": "7.6.7.6. & Ref.",
+  "title": "E ma rin nipa ti emi, enyin ki yio si mu ifekufe ti ara se.",
+  "scripture": "Gal. 5:16",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "‘Gbati mo ti gba Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iyebiye lo je;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ayemi wadi otun,"
+        },
+        {
+          "dynamic": null,
+          "text": "O si dabi orun,"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Un ko n’idalebi lokun"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon ayo orun;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Mo fara mi f’Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ’segun lor’ese"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo nrin lona toro ni"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ibinu je ’rira;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife orun at’ayo –"
+        },
+        {
+          "dynamic": null,
+          "text": "Si kun ’nu okan mi"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Un ko gbe aye s’okan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iberu ko si mo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Adun aye ko le fa mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ni orun nihin."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Aye dabi orun,"
+      },
+      {
+        "dynamic": null,
+        "text": "Aye dabi orun,"
+      },
+      {
+        "dynamic": null,
+        "text": "(Aye dabi orun nihin)"
+      },
+      {
+        "dynamic": null,
+        "text": "Gbati ’fe oruko"
+      },
+      {
+        "dynamic": "cr",
+        "text": "Jesu ba wonu okan eniyan,"
+      },
+      {
+        "dynamic": null,
+        "text": "Aye dabi orun,"
+      },
+      {
+        "dynamic": null,
+        "text": "Gbati Jesu ngbe lokun mi"
+      },
+      {
+        "dynamic": null,
+        "text": "Aye dabi orun."
+      }
+    ]
+  }
+}

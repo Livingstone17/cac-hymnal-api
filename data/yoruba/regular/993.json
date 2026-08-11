@@ -1,0 +1,115 @@
+{
+  "id": 993,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IYIN ATI OPE",
+  "meter": null,
+  "title": "Awon orun nsoro ogo Olorun, ati ofurufu nfi ise Owo Re han.",
+  "scripture": "OD. 19:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Olorun mi’gbati mo f’iyanu wo"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo aye t'o ti f’owo Re da"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ri ‘rawo, mo gbohun ara ti nsan"
+        },
+        {
+          "dynamic": null,
+          "text": "Agbara Re han ni gbobgo aye."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Pelu 'yanu mo wo ‘se Re l’aginju"
+        },
+        {
+          "dynamic": null,
+          "text": "Eye nkorin didun lori igi"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo wo ile lat’ ori oke giga"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo r’agbara odo at’ afefe"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Gbati mo ro b’Iwo ti fi Omo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Sile lati ku, ko tile ye mi"
+        },
+        {
+          "dynamic": null,
+          "text": "L'ori agbelebu l’oru ese mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Eje Re lo ti ki eje mi lo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Gbati Jesu ba de n’nu Ola nla Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati pe mi ayo mi yo ti to"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbana ni 'rele un o wole lati sin"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o wipe Olorun ti tobi to."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mp",
+        "text": "Okan mi nkorin s'Olugbala mi"
+      },
+      {
+        "dynamic": null,
+        "text": "Agbara Re ti to tobi to?"
+      },
+      {
+        "dynamic": null,
+        "text": "Okan mi nkorin s’Olugbala mi"
+      },
+      {
+        "dynamic": null,
+        "text": "Agbara Re ti tobi to?"
+      }
+    ]
+  }
+}

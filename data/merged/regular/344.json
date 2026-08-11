@@ -1,0 +1,202 @@
+{
+  "id": 344,
+  "type": "regular",
+  "english": {
+    "id": 344,
+    "language": "english",
+    "type": "regular",
+    "category": "THE RESURRECTION",
+    "meter": "8.8.6.D.",
+    "title": "Jesus who died to save the world",
+    "scripture": "Ps. 68:18",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus who died to save the world"
+          },
+          {
+            "dynamic": null,
+            "text": "Rose up again from the cold tomb"
+          },
+          {
+            "dynamic": null,
+            "text": "By His great pow'r divine"
+          },
+          {
+            "dynamic": null,
+            "text": "He was set free from pangs of death"
+          },
+          {
+            "dynamic": null,
+            "text": "He led captivity captive"
+          },
+          {
+            "dynamic": null,
+            "text": "He lives, no more to die."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O, ye children of God, behold"
+          },
+          {
+            "dynamic": null,
+            "text": "The blessed Saviour in glory"
+          },
+          {
+            "dynamic": null,
+            "text": "He, vanquisher of death"
+          },
+          {
+            "dynamic": null,
+            "text": "No more sorrows nor any fear"
+          },
+          {
+            "dynamic": null,
+            "text": "He has gone to prepare a place"
+          },
+          {
+            "dynamic": null,
+            "text": "He’ll come and take you home."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He looked down in mercy and love"
+          },
+          {
+            "dynamic": null,
+            "text": "On those He has redeemed on earth"
+          },
+          {
+            "dynamic": null,
+            "text": "They are His rejoicing"
+          },
+          {
+            "dynamic": null,
+            "text": "He sees their joys and afflictions"
+          },
+          {
+            "dynamic": null,
+            "text": "He prayed for them to have vict’ry"
+          },
+          {
+            "dynamic": null,
+            "text": "And reign with Him for aye."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 344,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "AJINDE",
+    "meter": "8.8.6.D.",
+    "title": "Wo ti di igbekun ni igbekun LO",
+    "scripture": "OD. 68:18.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu t’Oku, k’Ogb’aye la"
+          },
+          {
+            "dynamic": null,
+            "text": "Jinde kuro ninu oku,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa agbara Re;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "A da sile lo wo iku,"
+          },
+          {
+            "dynamic": null,
+            "text": "O d’igbekun n’igbekun lo,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Oye, k’O ma kumo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Eyin om’Olorun, e wo"
+          },
+          {
+            "dynamic": null,
+            "text": "Olugbala ninu ogo;"
+          },
+          {
+            "dynamic": null,
+            "text": "O ti segun iku:"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma banuje, ma beru mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "O nio pese aye fun yin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yio mu yin lo ‘le."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "O foju anu at’ife"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo awon ti O ra pada;"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon ni ayo Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "O ri ayo at’ise won,"
+          },
+          {
+            "dynamic": null,
+            "text": "O bebe ki won le segun,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Ki won ba joba lae."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

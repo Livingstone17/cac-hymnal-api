@@ -1,0 +1,96 @@
+{
+  "id": 14,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN OWURO",
+  "meter": "C.M",
+  "title": "Emi dubule, mo si sun’ mo si ji; Nitori ti Oluwa ti mi l’ehin.",
+  "scripture": "OD 3:5",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ninu gbogbo ewu oru,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa l’o so mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa si tun ri ‘mole yi"
+        },
+        {
+          "dynamic": null,
+          "text": "A tun te ekun ba."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oluwa, pa wa mo l’oni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi apa Re so wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Kiki awon ti’wo pamo,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o nyo ninu ewu."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "K’oro wa, ati iwa wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wipe, tire l’awa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Tobe t’imole otito"
+        },
+        {
+          "dynamic": null,
+          "text": "Le tan l’oju aye."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ma je k’a pada lodo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olugbala owon;"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi ao f’oju wa ri"
+        },
+        {
+          "dynamic": null,
+          "text": "Oju Re li opin."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

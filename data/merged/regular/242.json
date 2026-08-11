@@ -1,0 +1,235 @@
+{
+  "id": 242,
+  "type": "regular",
+  "english": {
+    "id": 242,
+    "language": "english",
+    "type": "regular",
+    "category": "CONSECRATION",
+    "meter": "10.7.10.7. & Ref.",
+    "title": "I am Thine, O Lord; I have heard Thy voice",
+    "scripture": "Song of Solomon 1:4",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I am Thine, O Lord; I have heard Thy voice,"
+          },
+          {
+            "dynamic": null,
+            "text": "And it told Thy love to me;"
+          },
+          {
+            "dynamic": null,
+            "text": "But I long to rise in the arms of faith,"
+          },
+          {
+            "dynamic": null,
+            "text": "And be closer drawn to Thee."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Consecrate me now to Thy service, Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "By the pow’r of grace divine;"
+          },
+          {
+            "dynamic": null,
+            "text": "Let my soul look up with a steadfast hope,"
+          },
+          {
+            "dynamic": null,
+            "text": "And my will be lost in Thine."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O the pure delight of a single hour"
+          },
+          {
+            "dynamic": null,
+            "text": "That before Thy throne I spend,"
+          },
+          {
+            "dynamic": null,
+            "text": "When I kneel in pray’r, and with Thee, my God,"
+          },
+          {
+            "dynamic": null,
+            "text": "I commune as friend with friend."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There are depths of love that I cannot know"
+          },
+          {
+            "dynamic": null,
+            "text": "Till I cross the narrow sea;"
+          },
+          {
+            "dynamic": null,
+            "text": "There are heights of joy that I may not reach"
+          },
+          {
+            "dynamic": null,
+            "text": "Till I rest in peace with Thee."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Draw me nearer, nearer, blessed Lord,"
+        },
+        {
+          "dynamic": null,
+          "text": "To the Cross where Thou hast died;"
+        },
+        {
+          "dynamic": null,
+          "text": "Draw me nearer, nearer, nearer, blessed Lord,"
+        },
+        {
+          "dynamic": null,
+          "text": "To Thy precious, bleeding side."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 242,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "10.7.10.7. & Ref.",
+    "title": "Fa mi, awa yo sare to O.",
+    "scripture": "O.Sol. 1:4",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "O luwa, emi sa ti gb’ ohun Re"
+          },
+          {
+            "dynamic": null,
+            "text": "O nso ife Re simi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon mo fe nde l’ apa igbagbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nle tubo sun mo O,"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ya mi si mimo fun ise Tire,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa ore-ofe Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ki nil okan igbagbo w’ oke"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ ife mi'si je Tire,"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "A! ayo mimo ti wakati kan"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti mo lo nib’ ite Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gba mo ngb’ adura si O, Olorun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti a soro bi ore"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ijinle ife mbe ti nko le mo"
+          },
+          {
+            "dynamic": null,
+            "text": "’Titi un\"o koja odo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayo giga ti emi ko le so"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi uno fi de ’simi"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Fa mi mora, mora, Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Sib’ agbelebu t’O ku"
+        },
+        {
+          "dynamic": null,
+          "text": "Fa mi mora, mora, mora Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Sib’ eje Re t’on’iye."
+        }
+      ]
+    }
+  }
+}

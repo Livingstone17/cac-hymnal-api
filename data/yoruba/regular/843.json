@@ -1,0 +1,136 @@
+{
+  "id": 843,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AYO IGBALA ATI ISEGUn",
+  "meter": "9.1.9.1. & Ref.",
+  "title": "Emi wa pelu yin nigbagbogbo, Titi o fi de opin aye.",
+  "scripture": "Mat. 28:20",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Orin kan wa ninu okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu so jeje wipe;"
+        },
+        {
+          "dynamic": "mp",
+          "text": "“Mase beru, mo wa pelu re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ’gbi aye gbogbo”."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ese ti ba ’gbe aye mi je,"
+        },
+        {
+          "dynamic": null,
+          "text": "Irora kun okan mi;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Jesu ti mu gbogbo re kuro,"
+        },
+        {
+          "dynamic": null,
+          "text": "O tun ji mi nin’orun"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Fun ipese ore-ofe Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun isimi l’abe Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun oju rere Re ’gba gbogbo"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ni mo se nkorin kikan."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Bi mo tile nla omi ko ja,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti wahala wa lona;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ona ko si ni igbadun,"
+        },
+        {
+          "dynamic": null,
+          "text": "On sa wa ni iwaju."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ni aipe titi, y’O to mi wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’orun giga l’oke;"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o fo ba lo si orun mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o ma ba joba l’oke"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Jesu, Jesu, Jesu,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ti o dun julo,"
+      },
+      {
+        "dynamic": null,
+        "text": "Gba gbogbo ife mi,"
+      },
+      {
+        "dynamic": null,
+        "text": "O si nmu mi korin lo"
+      }
+    ]
+  }
+}

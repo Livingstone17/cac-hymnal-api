@@ -1,0 +1,250 @@
+{
+  "id": 330,
+  "type": "regular",
+  "english": {
+    "id": 330,
+    "language": "english",
+    "type": "regular",
+    "category": "THE RESURRECTION",
+    "meter": "7.6.7.6.D.",
+    "title": "The day of resurrection!",
+    "scripture": "Matt. 28:9",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The day of resurrection!"
+          },
+          {
+            "dynamic": null,
+            "text": "Earth, tell it out abroad;"
+          },
+          {
+            "dynamic": null,
+            "text": "The passover of gladness,"
+          },
+          {
+            "dynamic": null,
+            "text": "The passover of God!"
+          },
+          {
+            "dynamic": null,
+            "text": "From death to life eternal,"
+          },
+          {
+            "dynamic": null,
+            "text": "From earth unto the sky,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our Christ hath brought us over"
+          },
+          {
+            "dynamic": null,
+            "text": "With hymns of victory."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Our hearts be pure from evil,"
+          },
+          {
+            "dynamic": null,
+            "text": "That we may see aright"
+          },
+          {
+            "dynamic": null,
+            "text": "The Lord in rays eternal"
+          },
+          {
+            "dynamic": null,
+            "text": "Of resurrection light,"
+          },
+          {
+            "dynamic": null,
+            "text": "And, list’ning to His accents,"
+          },
+          {
+            "dynamic": null,
+            "text": "May hear, so calm and plain,"
+          },
+          {
+            "dynamic": null,
+            "text": "His own All hail! and hearing,"
+          },
+          {
+            "dynamic": null,
+            "text": "May raise the victor-strain."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Now let the heav’ns be joyful;"
+          },
+          {
+            "dynamic": null,
+            "text": "Let earth her song begin;"
+          },
+          {
+            "dynamic": null,
+            "text": "The round world keep high triumph,"
+          },
+          {
+            "dynamic": null,
+            "text": "And all that is therein;"
+          },
+          {
+            "dynamic": null,
+            "text": "Let all things seen and unseen,"
+          },
+          {
+            "dynamic": null,
+            "text": "Their notes of gladness blend:"
+          },
+          {
+            "dynamic": null,
+            "text": "For Christ the Lord hath risen,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our joy that hath no end."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 330,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "AJINDE",
+    "meter": "7.6.7.6.D.",
+    "title": "Wo o, Jesu pade won, O wipe Alafia",
+    "scripture": "Mat. 28:9.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Eyi l’ojo ajinde,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wi kakiri aye;"
+          },
+          {
+            "dynamic": null,
+            "text": "Irekoja didun ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’Olorun Olore;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lat’ Inu iku s’iye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lat'aye si orun,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Ni Krist’ ti mu wa koja,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pel’ orin isegun"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oluwa we okan wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko ba le mo toto;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ka ba le ri Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu ’mole ajinde;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ka si feti sohun Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ndun lohunjeje,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe “Alafia fun yin”"
+          },
+          {
+            "dynamic": null,
+            "text": "Ka nde, ka si tele."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Eyin orun, bu sayo"
+          },
+          {
+            "dynamic": null,
+            "text": "K’aye bere gberin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki gbogbo aye yika"
+          },
+          {
+            "dynamic": null,
+            "text": "Dapo lati gberin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Eda nla ati wewe,"
+          },
+          {
+            "dynamic": null,
+            "text": "E gbohun yin soke,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "’Tori Kristi ti jinde,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayo wa ki yo pin."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

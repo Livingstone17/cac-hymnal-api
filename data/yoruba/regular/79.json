@@ -1,0 +1,128 @@
+{
+  "id": 79,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "8.7.8.7.4.7",
+  "title": "Fi ibukun fun Oluwa, Iwo okan mi.",
+  "scripture": "OD. 103:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Okan mi yin Oba orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu Ore wa sode Re,"
+        },
+        {
+          "dynamic": "mp",
+          "text": "‘Wo ta wosan, t’a dariji"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Tal’aba ha yin bi Re?"
+        },
+        {
+          "dynamic": null,
+          "text": "Yin Oluwa, Yin Oluwa"
+        },
+        {
+          "dynamic": "f",
+          "text": "Yin Oba Ainipekun"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Yin fun anu t’o fi han"
+        },
+        {
+          "dynamic": null,
+          "text": "F’awon Baba ‘nu ponju;"
+        },
+        {
+          "dynamic": null,
+          "text": "Yin l’Okan na ni titi"
+        },
+        {
+          "dynamic": null,
+          "text": "O lora lati binu"
+        },
+        {
+          "dynamic": "f",
+          "text": "Yin Oluwa, Yin Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ologo n’nu otito"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Bi Baba ni O ntoju wa"
+        },
+        {
+          "dynamic": null,
+          "text": "O si mo ailera wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jeje l’o ngbe wa lapa Re"
+        },
+        {
+          "dynamic": null,
+          "text": "O gba wa lowo ota,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yin Oluwa, Yin Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Anu Re, yi aye ka"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Angel, e jumo ba wa bo"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyin nri lojukoju"
+        },
+        {
+          "dynamic": null,
+          "text": "Orun, Osupa, e wole"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati gbogbo agbaye"
+        },
+        {
+          "dynamic": null,
+          "text": "E ba wa yin, E ba wa yin"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun Olotito."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

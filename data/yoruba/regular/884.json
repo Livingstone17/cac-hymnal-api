@@ -1,0 +1,160 @@
+{
+  "id": 884,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AYO IGBALA ATI ISEGUn",
+  "meter": "8.6.8.6.8.8.8.3.",
+  "title": "Oluwa li apata mi, ati ilu olodi mi ati Olugbala mi.",
+  "scripture": "OD. 18:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu j’ohun gbogbo fun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo at’aye mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "On l’agbara mi n’gbakugba"
+        },
+        {
+          "dynamic": null,
+          "text": "Laisi Re, un o subu"
+        },
+        {
+          "dynamic": null,
+          "text": "N’gba ’banuje mo sa t’o lo"
+        },
+        {
+          "dynamic": "cr",
+          "text": "N’gba danwo, O mu’nu mi dun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’eni to dabi Jesu;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ore mi"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu, j’ohun gbogbo fun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore mi n’gba danwo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo lo sodo Re fun ’bukun"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ri ’gba ni kikun;"
+        },
+        {
+          "dynamic": null,
+          "text": "O ran orun ati ojo,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’eso to pon fun ’kore,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’opolopo ibukun;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ore mi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu j’ohun gbogbo fun mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o sa j’oloto s’l"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o se ore nlanla yi"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o s’oloto si mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo yege bi mo ba tele"
+        },
+        {
+          "dynamic": null,
+          "text": "O npa mi mo l’osan, loru;"
+        },
+        {
+          "dynamic": null,
+          "text": "Em’o tele l’osan, loru"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ore mi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu j’ohun gbogbo fun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un ko fe ore miran"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo gbekele nisisiyi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati titi d’opin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbesi aye alafia"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ko l’opin pel’Ore yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni y’o je ipin mi titi;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ore mi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

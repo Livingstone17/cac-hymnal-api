@@ -1,0 +1,322 @@
+{
+  "id": 311,
+  "type": "regular",
+  "english": {
+    "id": 311,
+    "language": "english",
+    "type": "regular",
+    "category": "THE PASSION",
+    "meter": "S.M.",
+    "title": "O perfect life of love!",
+    "scripture": "John 19:30",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O perfect life of love!"
+          },
+          {
+            "dynamic": null,
+            "text": "All, all is finished now,"
+          },
+          {
+            "dynamic": null,
+            "text": "All that He left His throne above"
+          },
+          {
+            "dynamic": null,
+            "text": "To do for us below."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "No work is left undone"
+          },
+          {
+            "dynamic": null,
+            "text": "Of all the Father willed;"
+          },
+          {
+            "dynamic": null,
+            "text": "His toils and sorrows, one by one,"
+          },
+          {
+            "dynamic": null,
+            "text": "The Scriptures have fulfilled."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "No pain that we can share"
+          },
+          {
+            "dynamic": null,
+            "text": "But He has felt its smart;"
+          },
+          {
+            "dynamic": null,
+            "text": "All forms of human grief and care"
+          },
+          {
+            "dynamic": null,
+            "text": "Have pierced that tender heart."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And on His thorn-crowned head,"
+          },
+          {
+            "dynamic": null,
+            "text": "And on His sinless soul,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our sins in all their guilt were laid"
+          },
+          {
+            "dynamic": null,
+            "text": "That He might make us whole."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In perfect love He dies;"
+          },
+          {
+            "dynamic": null,
+            "text": "For me He dies, for me!"
+          },
+          {
+            "dynamic": null,
+            "text": "O all-atoning Sacrifice,"
+          },
+          {
+            "dynamic": null,
+            "text": "I cling by faith to Thee."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In every time of need,"
+          },
+          {
+            "dynamic": null,
+            "text": "Before the judgment throne,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy work, O Lamb of God, I’ll plead,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy merits, not my own."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Yet work, O Lord, in me,"
+          },
+          {
+            "dynamic": null,
+            "text": "As Thou for me hast wrought;"
+          },
+          {
+            "dynamic": null,
+            "text": "And let my love the answer be"
+          },
+          {
+            "dynamic": null,
+            "text": "To grace Thy love has brought."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 311,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IJIYA ATI AGBELEBU KRISTI",
+    "meter": "S.M.",
+    "title": "Opari.",
+    "scripture": "Jn. 19:30",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ife l’o to bayi!"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun gbogbo pari,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oti pari gbogbo ise"
+          },
+          {
+            "dynamic": null,
+            "text": "T’O tori re w’aye."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ohun ti Baba fe"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni Jesu ti se tan;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Wahala ati iya Re"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Mu iwe mimo se"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ko s’irora wa kan"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti Jesu ko je ri;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo edun at’aniyan"
+          },
+          {
+            "dynamic": null,
+            "text": "L'okan Re si ti mo"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "L’ori t’a f’egun de,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’okan Re mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "L’a ko gbogbo ese wa le"
+          },
+          {
+            "dynamic": "cr",
+            "text": "K’O ba le wo wa san."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Ife l’omu k’O ku"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun emi otosi,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "’Wo etutu fese gbogbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo figbagbo ro mo"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Nigba aini gbogbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati n’ite ’dajo"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Jesu, ododo Re nikan"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni igbekele mi."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jo, sise ninu mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi O ti se fun mi,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Si je ki ife mi si O"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma fi ore Re han."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

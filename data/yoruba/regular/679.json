@@ -1,0 +1,94 @@
+{
+  "id": 679,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ITOJU OLORUN",
+  "meter": "12.12.12.9.",
+  "title": "Yio pa okan re mo.",
+  "scripture": "OD. 121:7",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo mba rin, mo nba Jesu Oba mi soro"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo si ni ayo nin'orin ’yin Ti mo nko"
+        },
+        {
+          "dynamic": "f",
+          "text": "Bi mo ti gbekele si ni Ojojumo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni o npa mi mo ninu 'fe Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo ni ayo ninu Jesu, Nko sina to"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbadun ti o wa ninu ese lehin"
+        },
+        {
+          "dynamic": "f",
+          "text": "Nitori O nfun mi l’ayo L’ojojumo O"
+        },
+        {
+          "dynamic": null,
+          "text": "Npa mi mo ninu ife Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olurapada mi san ju Gbogb’ore lo."
+        },
+        {
+          "dynamic": null,
+          "text": "O ti f’ese mi ji, O si sure fun mi"
+        },
+        {
+          "dynamic": "f",
+          "text": "Mo si mo pe ao pade ni Orun ’simi"
+        },
+        {
+          "dynamic": null,
+          "text": "O npa mi mo ninu ife Re."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "On pa mi mo ninu ife Re"
+      },
+      {
+        "dynamic": null,
+        "text": "Mo si mo, emi o ba loke"
+      },
+      {
+        "dynamic": null,
+        "text": "Yio so Tire titi'ojiji y'o fi lo"
+      },
+      {
+        "dynamic": null,
+        "text": "O npa mi mo ninu ife Re."
+      }
+    ]
+  }
+}

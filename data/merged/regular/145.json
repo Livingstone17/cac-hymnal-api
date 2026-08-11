@@ -1,0 +1,196 @@
+{
+  "id": 145,
+  "type": "regular",
+  "english": {
+    "id": 145,
+    "language": "english",
+    "type": "regular",
+    "category": "JUDGMENT DAY",
+    "meter": "S.M.",
+    "title": "The great judge is coming",
+    "scripture": "Rev. 1:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The great judge is coming"
+          },
+          {
+            "dynamic": null,
+            "text": "The dead all, shall arise"
+          },
+          {
+            "dynamic": null,
+            "text": "No one may try to escape yet"
+          },
+          {
+            "dynamic": null,
+            "text": "From the light of His face."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "His holy, righteous lips"
+          },
+          {
+            "dynamic": null,
+            "text": "It shall condemn all those"
+          },
+          {
+            "dynamic": null,
+            "text": "Who turned and spurned His great mercy"
+          },
+          {
+            "dynamic": null,
+            "text": "And practice wickedness."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Depart and go from me"
+          },
+          {
+            "dynamic": null,
+            "text": "To everlasting hell"
+          },
+          {
+            "dynamic": null,
+            "text": "That was prepar’d for the devil"
+          },
+          {
+            "dynamic": null,
+            "text": "Who rebell’d against me."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou has waited too long"
+          },
+          {
+            "dynamic": null,
+            "text": "The day is drawing nigh"
+          },
+          {
+            "dynamic": null,
+            "text": "When earth and heav’n shall fly away"
+          },
+          {
+            "dynamic": null,
+            "text": "And melt at His coming."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 145,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IDABO OLUWA",
+    "meter": "S.M.",
+    "title": "Gbogbo oju ni yio ri i.",
+    "scripture": "Ifi. 1:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Onidajo mbo wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon oku jinde,"
+          },
+          {
+            "dynamic": null,
+            "text": "Enikan ko le yo kuro"
+          },
+          {
+            "dynamic": null,
+            "text": "’Nu mole oju Re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Enu ododo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Yio da ebi fun"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon t’o so anu Re nu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti won se buburu."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "“Lo kuro l’odo mi"
+          },
+          {
+            "dynamic": null,
+            "text": "S’ina ’ti ko l’opin"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti a ti pese fun"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o ti n sote simi"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Iwo ti duro to!"
+          },
+          {
+            "dynamic": null,
+            "text": "Ojo na o mbo wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "L'aye at’orun o fo lo"
+          },
+          {
+            "dynamic": null,
+            "text": "Kuro ni wiwa Re."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

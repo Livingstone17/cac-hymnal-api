@@ -1,0 +1,160 @@
+{
+  "id": 438,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "7.6.7.6.7.7.7.6",
+  "title": "Eni-nla ni Oluwa.",
+  "scripture": "OD. 48:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Eni nla l’Olugbala"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu olanla Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "On l’awon torun njuba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ijo Re l’aye nyin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ilu Olorun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Loke mimo Re laye,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Kede oko Re k’aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi titobi Re han."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Nitor’iseun ife Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "A duro n’ile Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nihin f’oto ’fe Re han,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ipa ’gbala Re han:"
+        },
+        {
+          "dynamic": null,
+          "text": "A mo ’yin Re l’oko Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pipe ewa Re logo;"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Gbogbo aye yo jewo"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe, mimo n’ise Re"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ijo Re mbe lailewu,"
+        },
+        {
+          "dynamic": null,
+          "text": "O duro l’apata;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo ’leri re daju;"
+        },
+        {
+          "dynamic": null,
+          "text": "Tani le si n’idi?"
+        },
+        {
+          "dynamic": null,
+          "text": "Kiyes’ awon ofin Re"
+        },
+        {
+          "dynamic": null,
+          "text": "So f’awon ’ran ti mbo, pe,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ijo na ko le baje"
+        },
+        {
+          "dynamic": null,
+          "text": "Lagbara Oluwa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Tiwa l’Olorun Sion,"
+        },
+        {
+          "dynamic": null,
+          "text": "A simi le’fe Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Amo p’O ndariji ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti Kristi li a se:"
+        },
+        {
+          "dynamic": null,
+          "text": "On y’o se Oluto wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si Jerusalem titun;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "On l’Enit’a simile,"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi ayeraye."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,75 @@
+{
+  "id": 191,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE SI IRONUPIWADA",
+  "meter": "L.M.",
+  "title": "Nitorina awon eniyan buburu ki yio dide duro ni idajo.",
+  "scripture": "OD. 1:5",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ojo ‘binu, ojo eru"
+        },
+        {
+          "dynamic": null,
+          "text": "T’aye at’orun y‘o fo lo,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Kin’ igbekele lelse?"
+        },
+        {
+          "dynamic": "p",
+          "text": "Y’o se le y’oju l’ojo na?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Nigbati orun y’o kako"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi awo tia f’ina sun,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ti ipe ajinde y’o ma dun"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Kikankikan, t’eru t’eru"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "A! l’ojo na, ojo'binu."
+        },
+        {
+          "dynamic": null,
+          "text": "T’ eda yio ji S ’dajo."
+        },
+        {
+          "dynamic": "cr",
+          "text": "Kristi jo se’gbekele wa."
+        },
+        {
+          "dynamic": "di",
+          "text": "’Gbat’aye, t’orun ba fo lo"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

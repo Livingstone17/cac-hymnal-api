@@ -1,0 +1,289 @@
+{
+  "id": 241,
+  "type": "regular",
+  "english": {
+    "id": 241,
+    "language": "english",
+    "type": "regular",
+    "category": "REPENTANCE",
+    "meter": "6.4.6.4. & Ref.",
+    "title": "Loving Saviour, hear my cry",
+    "scripture": "Psalm 102:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Loving Saviour, hear my cry,"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear my cry, hear my cry;"
+          },
+          {
+            "dynamic": null,
+            "text": "Trembling to Thy arms I fly,"
+          },
+          {
+            "dynamic": null,
+            "text": "O, save me at the cross."
+          },
+          {
+            "dynamic": null,
+            "text": "I have sinned, but Thou hast died,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou hast died, Thou hast died;"
+          },
+          {
+            "dynamic": null,
+            "text": "In Thy mercy let me hide,"
+          },
+          {
+            "dynamic": null,
+            "text": "O, save me at the cross."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Though I perish I will pray,"
+          },
+          {
+            "dynamic": null,
+            "text": "I will pray, I will pray;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou of life the Living Way,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, save me at the cross."
+          },
+          {
+            "dynamic": null,
+            "text": "Thou hast said Thy grace is free,"
+          },
+          {
+            "dynamic": null,
+            "text": "Grace is free, grace is free;"
+          },
+          {
+            "dynamic": null,
+            "text": "Have compassion, Lord, on me,"
+          },
+          {
+            "dynamic": null,
+            "text": "O, save me at the cross."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Wash me in Thy cleansing blood,"
+          },
+          {
+            "dynamic": null,
+            "text": "Cleansing blood, cleansing blood;"
+          },
+          {
+            "dynamic": null,
+            "text": "Plunge me now beneath the flood,"
+          },
+          {
+            "dynamic": null,
+            "text": "O, save me at the cross."
+          },
+          {
+            "dynamic": null,
+            "text": "Only faith will pardon bring,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pardon bring, pardon bring,"
+          },
+          {
+            "dynamic": null,
+            "text": "In that faith to Thee I cling,"
+          },
+          {
+            "dynamic": null,
+            "text": "O, save me at the cross."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Lord Jesus, receive me,"
+        },
+        {
+          "dynamic": null,
+          "text": "No more would I grieve Thee;"
+        },
+        {
+          "dynamic": null,
+          "text": "Now, blessed Redeemer,"
+        },
+        {
+          "dynamic": null,
+          "text": "O, save me at the cross."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 241,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "7.6.7.6.D. & Ref.",
+    "title": "Gbo adura mi Oluwa, ki o sije ki igbe mi ki o wa sodo Re.",
+    "scripture": "OD. 102:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olugbala, gb’ohun mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Gb’ohun mi, gb’ohun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo wa s’odo Re, gba mi,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Nibi agbelebu di"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi se sugbon Oku;"
+          },
+          {
+            "dynamic": null,
+            "text": "IWO ku, IWO ku,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi anu Re pa mi mo"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibi agbelebu,"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ese mi po lapoju"
+          },
+          {
+            "dynamic": null,
+            "text": "Uno bebe, un o bebe!"
+          },
+          {
+            "dynamic": null,
+            "text": "IWO li Ona iye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibi agbelebu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ore-ofe Re t’a gba,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ofeni! L’ofeni;"
+          },
+          {
+            "dynamic": null,
+            "text": "F’oju anu Re wo mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ibi agbelebu."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "F’eje mimo Re we mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi wemi! fi we mi!"
+          },
+          {
+            "dynamic": null,
+            "text": "Ri mi sinu ibu Re,"
+          },
+          {
+            "dynamic": "p",
+            "text": "N’ibi agbelebu"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbagbo l’o le fun wa ni"
+          },
+          {
+            "dynamic": null,
+            "text": "Dariji Dariji"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo f’igba ro mo O"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ibi agbelebu."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Oluwa, jo gba mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nki y’o bi O ninu mo!"
+        },
+        {
+          "dynamic": null,
+          "text": "Alabukun, gba mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibi agbelebu."
+        }
+      ]
+    }
+  }
+}

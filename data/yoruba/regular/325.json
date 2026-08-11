@@ -1,0 +1,146 @@
+{
+  "id": 325,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AJINDE",
+  "meter": "6.6.6.6.8.8.",
+  "title": "Ko si nihin yi, sugbon O jinde.",
+  "scripture": "Lk. 24:6.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Pelu iye didan"
+        },
+        {
+          "dynamic": null,
+          "text": "L’oro kutukutu,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’angeli sokale,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "O y’okuta kuro."
+        },
+        {
+          "dynamic": "f",
+          "text": "E jumogb’ohun yin"
+        },
+        {
+          "dynamic": null,
+          "text": "E yin Oluwa t’O Jinde"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Gbat’ awon oluso"
+        },
+        {
+          "dynamic": null,
+          "text": "Ri iran eru na"
+        },
+        {
+          "dynamic": null,
+          "text": "Won subu lojiji,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won si dabi oku."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "O nde n’isu oku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oju eda ko ri;"
+        },
+        {
+          "dynamic": null,
+          "text": "O segun Iboji,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa gbogb' aye"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Eyin omo ’mole,"
+        },
+        {
+          "dynamic": null,
+          "text": "E nde pel’ Oluwa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo bi irawo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ntan l’oju orun"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Fi ohun atijo"
+        },
+        {
+          "dynamic": null,
+          "text": "Sile ninu ’boji,"
+        },
+        {
+          "dynamic": null,
+          "text": "A sin yin n’nu Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eba jinde loni."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "A yin O Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu agbara wa"
+        },
+        {
+          "dynamic": null,
+          "text": "N’tori a je Tire,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo si je tiwa lae."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

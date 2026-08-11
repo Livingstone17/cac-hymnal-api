@@ -1,0 +1,107 @@
+{
+  "id": 331,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AJINDE",
+  "meter": "11.11.11.11. & Ref.",
+  "title": "Mo si ni kokoro iku ati ti ipo oku",
+  "scripture": "Ifi. 1:18.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "K abo ojo rere l’ao ma wi titi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Asete ku loni orun di tiwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "’WO oku d’alaye, Oba tit’aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogb’ eda Re, Jesu, ni nwon njuba Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Eleda, Oluwa, Emi alaye!"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’orun l’O ti b’ojuwo ’sina wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Om’Olorun papa ni ’Wo tile se,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’O ba le gba wa la; O di eniyan."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’WO Oluwa iye, O wa to ’ku wo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati fipa Re han, O sun n’iboji;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, Eni Oloto, Si m’oro Re se,"
+        },
+        {
+          "dynamic": null,
+          "text": "OJO keta Re de, jinde Oluwa!"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Tu igbekun sile, t’esu de l’ewon,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon to si subu, jo gbe won dide."
+        },
+        {
+          "dynamic": null,
+          "text": "F’oju rere Re han, je k’aye riran,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tun mu mole wa de, ’WO sa ni ’Mole."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "“Kabo ojo rere,” lao ma wi titi"
+      },
+      {
+        "dynamic": null,
+        "text": "A sete ku loni, orun di ti wa."
+      }
+    ]
+  }
+}

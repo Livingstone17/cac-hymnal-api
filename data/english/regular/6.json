@@ -1,0 +1,99 @@
+{
+  "id": 6,
+  "language": "english",
+  "type": "regular",
+  "category": "MORNING HYMNS",
+  "meter": "7.7.7.7.7.7",
+  "title": "Christ, whose glory fills the skies",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Christ, whose glory fills the skies,"
+        },
+        {
+          "dynamic": null,
+          "text": "Christ, the true, the only light,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sun of Righteousness, arise,"
+        },
+        {
+          "dynamic": null,
+          "text": "Triumph o'er the shades of night;"
+        },
+        {
+          "dynamic": null,
+          "text": "Dayspring from on high, be near;"
+        },
+        {
+          "dynamic": null,
+          "text": "Daystar, in my heart appear."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Dark and cheerless is the morn"
+        },
+        {
+          "dynamic": null,
+          "text": "Unaccompanied by thee;"
+        },
+        {
+          "dynamic": null,
+          "text": "Joyless is the day's return,"
+        },
+        {
+          "dynamic": null,
+          "text": "Till thy mercy's beams I see;"
+        },
+        {
+          "dynamic": null,
+          "text": "Till they inward light impart,"
+        },
+        {
+          "dynamic": null,
+          "text": "Cheer my eyes and warm my heart."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Visit then this soul of mine;"
+        },
+        {
+          "dynamic": null,
+          "text": "Pierce the gloom of sin and grief;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fill me, Radiancy divine,"
+        },
+        {
+          "dynamic": null,
+          "text": "Scatter all my unbelief;"
+        },
+        {
+          "dynamic": null,
+          "text": "More and more thyself display,"
+        },
+        {
+          "dynamic": null,
+          "text": "Shining to the perfect day."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

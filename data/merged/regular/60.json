@@ -1,0 +1,202 @@
+{
+  "id": 60,
+  "type": "regular",
+  "english": {
+    "id": 60,
+    "language": "english",
+    "type": "regular",
+    "category": "THE LORD'S DAY & WORSHIP",
+    "meter": null,
+    "title": "Awake ye saints, awake",
+    "scripture": "Lev 19:30",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Awake ye saints, awake"
+          },
+          {
+            "dynamic": null,
+            "text": "Salute this baby morn"
+          },
+          {
+            "dynamic": null,
+            "text": "With songs of joy and praise"
+          },
+          {
+            "dynamic": null,
+            "text": "In adoration fall"
+          },
+          {
+            "dynamic": null,
+            "text": "Come, bless the blessed Hold day"
+          },
+          {
+            "dynamic": null,
+            "text": "The like of the rest, yet in heaven"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "On this blest holy morn"
+          },
+          {
+            "dynamic": null,
+            "text": "The Lord rose from the dead"
+          },
+          {
+            "dynamic": null,
+            "text": "He broke the gates of death"
+          },
+          {
+            "dynamic": null,
+            "text": "Triumphant over our foe"
+          },
+          {
+            "dynamic": null,
+            "text": "And now He pleads for us above"
+          },
+          {
+            "dynamic": null,
+            "text": "Gathering the harvest of love"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All hail to Thee thou King"
+          },
+          {
+            "dynamic": null,
+            "text": "Hosannas raise above"
+          },
+          {
+            "dynamic": null,
+            "text": "The earth in humble voice"
+          },
+          {
+            "dynamic": null,
+            "text": "Joins in the glad refrain"
+          },
+          {
+            "dynamic": null,
+            "text": "Worthy is the Lamb that was slain"
+          },
+          {
+            "dynamic": null,
+            "text": "To live and reign forever more."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 60,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "6.6.6.6.8.8.",
+    "title": "Ki eniyan ki o si ma pa ojo isimi mi mo, ki eniyan ki o si b’owo fun ibi mimo mi; Emi ni Oluwa.",
+    "scripture": "Lef. 19:30",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ji, eyin mimo ji,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ek’ojo owo yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "E fi orin iyin"
+          },
+          {
+            "dynamic": null,
+            "text": "A’tayo juba Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa bukun ojo t’a bukun"
+          },
+          {
+            "dynamic": null,
+            "text": "Eya isimi ti orun"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ni oro rere yi"
+          },
+          {
+            "dynamic": null,
+            "text": "L’Oluwa ji dide,"
+          },
+          {
+            "dynamic": null,
+            "text": "O fo ‘lekun iku,"
+          },
+          {
+            "dynamic": null,
+            "text": "O segun ota wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "O si ngb’ejo wa ro loke,"
+          },
+          {
+            "dynamic": null,
+            "text": "O nkore eso ife Re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "ff",
+            "text": "Kabiyesi, Oba!"
+          },
+          {
+            "dynamic": null,
+            "text": "Hosana ndun loke;"
+          },
+          {
+            "dynamic": null,
+            "text": "Aye l’ohun ‘rele;"
+          },
+          {
+            "dynamic": null,
+            "text": "Si ngba iyin Re ko;"
+          },
+          {
+            "dynamic": null,
+            "text": "Yiye ‘Od’aguntan t’a pa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati wa, lati joba lea"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

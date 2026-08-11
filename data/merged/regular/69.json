@@ -1,0 +1,234 @@
+{
+  "id": 69,
+  "type": "regular",
+  "english": {
+    "id": 69,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE AND ADORATION",
+    "meter": null,
+    "title": "How sweet the name of Jesus sounds",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "How sweet the name of Jesus sounds,"
+          },
+          {
+            "dynamic": null,
+            "text": "Blessed be the name of Lord;"
+          },
+          {
+            "dynamic": null,
+            "text": "It soothes my sorrows heals my wounds,"
+          },
+          {
+            "dynamic": null,
+            "text": "Blessed be the name of the Lord;"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "It makes the wounded spirit whole,"
+          },
+          {
+            "dynamic": null,
+            "text": "Blessed be the name of the Lord;"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Tis manna to the hungry soul,"
+          },
+          {
+            "dynamic": null,
+            "text": "Blessed be the name of the Lord."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "It soothes the troubled sinner’s breast,"
+          },
+          {
+            "dynamic": null,
+            "text": "Blessed be the name of the Lord;"
+          },
+          {
+            "dynamic": null,
+            "text": "It gives the weary sweetest rest,"
+          },
+          {
+            "dynamic": null,
+            "text": "Blessed be the name of the Lord;"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Then will I tell the sinners round,"
+          },
+          {
+            "dynamic": null,
+            "text": "Blessed be the name of the Lord;"
+          },
+          {
+            "dynamic": null,
+            "text": "What a dear saviour I have found;"
+          },
+          {
+            "dynamic": null,
+            "text": "Blessed be the name of the Lord."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Blessed be the name, blessed be the name,"
+        },
+        {
+          "dynamic": null,
+          "text": "Blessed be the name of the Lord;"
+        },
+        {
+          "dynamic": null,
+          "text": "Blessed be the name, blessed be the name,"
+        },
+        {
+          "dynamic": null,
+          "text": "Blessed be the name of the Lord."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 69,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "L.M & Ref",
+    "title": "Oruko Oluwa ni ki ayin.",
+    "scripture": "OD. 113:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "B’oruko Jesu ti dun to,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo ni fun Oruko Re"
+          },
+          {
+            "dynamic": null,
+            "text": "O tan banuje at’ogbe"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo ni fun Oruko Re"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O wo okan to gb’ogbe san"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo ni fun Oruko Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Onje ni f’okan t’ebi npa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo ni fun Oruko Re"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O tan aniyan elese,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo ni fun oruko Re"
+          },
+          {
+            "dynamic": null,
+            "text": "O fun alare ni simi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo ni fun oruko Re"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Nje un o royin na f’elese,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo ni fun Oruko Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe mo ti ri Olugbala"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo ni fun Oruko Re."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ogo f’oko Re, Ogo f’oko Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo f’oruko Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo f’oko Re, Ogo f’oko Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo f’oruko Oluwa"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "id": 320,
+  "language": "english",
+  "type": "regular",
+  "category": "THE PASSION",
+  "meter": null,
+  "title": "Christ our Redeemer died on the cross",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Christ our Redeemer died on the cross,"
+        },
+        {
+          "dynamic": null,
+          "text": "Died for the sinner, paid all his due;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sprinkle your soul with the blood of the Lamb,"
+        },
+        {
+          "dynamic": null,
+          "text": "And I will pass, will pass over you."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Chiefest of sinners, Jesus will save;"
+        },
+        {
+          "dynamic": null,
+          "text": "All He has promised, that will He do;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wash in the fountain opened for sin,"
+        },
+        {
+          "dynamic": null,
+          "text": "And I will pass, will pass over you."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Judgment is coming, all will be there,"
+        },
+        {
+          "dynamic": null,
+          "text": "Each one receiving justly his due;"
+        },
+        {
+          "dynamic": null,
+          "text": "Hide in the saving, sin-cleansing blood,"
+        },
+        {
+          "dynamic": null,
+          "text": "And I will pass, will pass over you."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oh great compassion! O boundless love!"
+        },
+        {
+          "dynamic": null,
+          "text": "O loving kindness, faithful and true!"
+        },
+        {
+          "dynamic": null,
+          "text": "Find peace and shelter under the blood,"
+        },
+        {
+          "dynamic": null,
+          "text": "And I will pass, will pass over you."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "When I see the blood,"
+      },
+      {
+        "dynamic": null,
+        "text": "When I see the blood,"
+      },
+      {
+        "dynamic": null,
+        "text": "When I see the blood,"
+      },
+      {
+        "dynamic": null,
+        "text": "I will pass, I will pass over you."
+      }
+    ]
+  }
+}

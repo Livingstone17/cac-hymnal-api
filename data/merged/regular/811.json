@@ -1,0 +1,192 @@
+{
+  "id": 811,
+  "type": "regular",
+  "english": {
+    "id": 811,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": "8.7.8.7. & Ref",
+    "title": "There’s a place I love to tarry",
+    "scripture": "Matt. 28:20",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There’s a place I love to tarry"
+          },
+          {
+            "dynamic": null,
+            "text": "When my soul is sad, oppressed,"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Tis alone with Christ my Saviour,"
+          },
+          {
+            "dynamic": null,
+            "text": "Where He bids me “Come and rest.\""
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When the cares of life are heavy,"
+          },
+          {
+            "dynamic": null,
+            "text": "And beneath my cross I bend;"
+          },
+          {
+            "dynamic": null,
+            "text": "Then I go alone with Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "For He is my dearest Friend."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When the tempter would assail me,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus bids me to Him flee;"
+          },
+          {
+            "dynamic": null,
+            "text": "He’s my Refuge, Friend and Saviour,"
+          },
+          {
+            "dynamic": null,
+            "text": "He is all in all to me."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Just to be alone with Jesus,"
+        },
+        {
+          "dynamic": null,
+          "text": "Just to hear Him softly say:"
+        },
+        {
+          "dynamic": null,
+          "text": "Fear not, though the world forsake you,"
+        },
+        {
+          "dynamic": null,
+          "text": "“Lo I'm with you always,”"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 811,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "8.7.8.7.& Ref",
+    "title": "E si kiyesii, Emi wa pelu nyin nigbagbogbo.",
+    "scripture": "Mat. 28:20",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ibi kan wa, ti mo feran"
+          },
+          {
+            "dynamic": "cr",
+            "text": "’Gba t’okan mi poruru;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nwa pelu Kristi nikan"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti O wipe: “Wa simi”."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "’Gba t’eru aye ba wuwo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti o si te’ri mi ba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o lo sodo Jesu nikan"
+          },
+          {
+            "dynamic": null,
+            "text": "’Tori ore mi ni Oun."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "’Gbati esu nfe lepa mi,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Jesu wipe ki nsa wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oun ni abo at’ore mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "O j’ohun gbogbo fun mi."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ki n wa pelu Jesu nikan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ngbohun jeje Re pe:"
+        },
+        {
+          "dynamic": "f",
+          "text": "“Mase beru b’aye ko o ;"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi wapelu re”."
+        }
+      ]
+    }
+  }
+}

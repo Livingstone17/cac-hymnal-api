@@ -1,0 +1,138 @@
+{
+  "id": 222,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE ATI IGBALA",
+  "meter": "S.M.",
+  "title": "E jeki a se lala lati WO inu isimi na.",
+  "scripture": "Heb. 4:11",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "N ibo n’isimi wa"
+        },
+        {
+          "dynamic": null,
+          "text": "’Simi f okan are?"
+        },
+        {
+          "dynamic": null,
+          "text": "Lasan l’a wa s’opin okun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati s’ opin ile."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Aye ko le fun ni"
+        },
+        {
+          "dynamic": null,
+          "text": "N’isimi ti a nfe;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a le pe titi laye ko!"
+        },
+        {
+          "dynamic": "p",
+          "text": "K’a si tete ku ko!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Aye kan mbe loke"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o jinna s’ aye yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won ko nsiro odun nibe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife ni aye na!"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Iku mbe, apa re"
+        },
+        {
+          "dynamic": null,
+          "text": "Kawo’emi wa yi;"
+        },
+        {
+          "dynamic": "pp",
+          "text": "B’ irora kikoro ti to"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ninu iku keji!"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olorun jo ko wa"
+        },
+        {
+          "dynamic": "p",
+          "text": "K’a sa fun iku yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ma ba le wa lodo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a si segbe laelae."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Nihin l’ebe wa mo!"
+        },
+        {
+          "dynamic": null,
+          "text": "Aye ife pipe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati isimi ailopin"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa ninu Re nikan."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

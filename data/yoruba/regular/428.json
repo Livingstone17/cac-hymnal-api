@@ -1,0 +1,138 @@
+{
+  "id": 428,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "6.6.6.6.",
+  "title": "Ki ijoba Re de.",
+  "scripture": "Mat. 6:11",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Krist’ ki ‘joba Re de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ase Re bere;"
+        },
+        {
+          "dynamic": null,
+          "text": "F’opa irin Re fo"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo ipa ese"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ijoba ife da?"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati t’alafia;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba wo ni irira"
+        },
+        {
+          "dynamic": null,
+          "text": "Yio tan bi t’orun?"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Akoko na ha da"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ote yio pari;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ika ati ’reje,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu ifekufe?"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Oluwa, jo dide"
+        },
+        {
+          "dynamic": null,
+          "text": "Wan’nu agbara Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ayo fun awa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti o ns’aferi Re."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Eda ngan oko Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Koko nje agbo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwa ’tiju pupo"
+        },
+        {
+          "dynamic": null,
+          "text": "Nfihan pe ’fe tutu."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Okun bole sibe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ile keferi,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Dide’Rawo oro,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Dide mase wo mo"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

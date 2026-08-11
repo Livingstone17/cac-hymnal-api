@@ -1,0 +1,280 @@
+{
+  "id": 437,
+  "type": "regular",
+  "english": {
+    "id": 437,
+    "language": "english",
+    "type": "regular",
+    "category": "THE CHURCH TRIUMPHANT",
+    "meter": null,
+    "title": "Earth, rejoice, our Lord is King!",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Earth, rejoice, our Lord is King!"
+          },
+          {
+            "dynamic": null,
+            "text": "Sons of men His praises sing;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sing ye in triumphant strains,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus the Messiah reigns!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Pow’r is all to Jesus giv’n,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lord of hell, and earth, and heaven;"
+          },
+          {
+            "dynamic": null,
+            "text": "Every knee to Him shall bow;"
+          },
+          {
+            "dynamic": null,
+            "text": "Satan, hear, and tremble now!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Angels and archangels join,"
+          },
+          {
+            "dynamic": null,
+            "text": "All triumphantly combine,"
+          },
+          {
+            "dynamic": null,
+            "text": "All in Jesus’ praise agree,"
+          },
+          {
+            "dynamic": null,
+            "text": "Carrying on His victory."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Though the sons of night blaspheme,"
+          },
+          {
+            "dynamic": null,
+            "text": "More than are with us than them;"
+          },
+          {
+            "dynamic": null,
+            "text": "God with us, we cannot fear;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fear, ye friends, for Christ is here!"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lo! To faith’s enlightened sight,"
+          },
+          {
+            "dynamic": null,
+            "text": "All the mountain flames with light;"
+          },
+          {
+            "dynamic": null,
+            "text": "Hell’s nigh, but God is nigher,"
+          },
+          {
+            "dynamic": null,
+            "text": "Circling us with hosts of fire."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Christ the Saviour is come down,"
+          },
+          {
+            "dynamic": null,
+            "text": "Points us to the victors crown,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bids us take our seats above,"
+          },
+          {
+            "dynamic": null,
+            "text": "More than conquerors in His love."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 437,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "7.7.7.7",
+    "title": "Oluwa joba; ki aye ki oyo.",
+    "scripture": "OD. 97:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oluwa joba aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Korin ’yin, eyin eda;"
+          },
+          {
+            "dynamic": null,
+            "text": "E korin tayo-tayo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu Messiah joba!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Jesu la f’agbara fun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa gbogbo aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogb’ ekun y’o wole fun:"
+          },
+          {
+            "dynamic": null,
+            "text": "Esu , gbo, k’o wariri!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "ff",
+            "text": "K’awon angel’ d’ohun po"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki won se ajoyo na;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki won jumo yin Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki won kede ’segun Re"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "B’omo okunkun sata,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon tiwa ju won lo"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun mbe ko si nkan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Kristi mbe k’ota damu."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "E foju igbagbo wo,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’awon oke ti mole;"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun mbe nitosi,"
+          },
+          {
+            "dynamic": null,
+            "text": "O fi ’mole yi wa ka."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olugbala sokale,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ntoka s’ade ’segun,"
+          },
+          {
+            "dynamic": null,
+            "text": "O npe wa sipo loke,"
+          },
+          {
+            "dynamic": null,
+            "text": "O fe wa j’asegun lo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

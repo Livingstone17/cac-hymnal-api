@@ -1,0 +1,160 @@
+{
+  "id": 839,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "6.5.6.5.D.",
+  "title": "Mo ti gbadura fun o ki igbagbo re ma seye.",
+  "scripture": "Lk. 22:32",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Jesu nigba ’danwo"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbadura fun mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’emi ma ba se O"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nsi sako lo,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "’Gba mba s’iyemeji"
+        },
+        {
+          "dynamic": null,
+          "text": "KO b’oju wo mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’eru tab’ isaju"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma mu mi subu."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "B’aye ba si nfa mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu adun re,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ohun ’sura aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Fe han mi l’emo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jo mu Getsemani"
+        },
+        {
+          "dynamic": "di",
+          "text": "Was’iranti mi,"
+        },
+        {
+          "dynamic": "pp",
+          "text": "Tabi irora Re"
+        },
+        {
+          "dynamic": null,
+          "text": "L’oke Kalfari."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "B’O ba pon mi l’oju"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ife Re."
+        },
+        {
+          "dynamic": null,
+          "text": "Da ibukun Re le"
+        },
+        {
+          "dynamic": null,
+          "text": "Ori ebo na;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nf ara mi fun O"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ori pepe Re:"
+        },
+        {
+          "dynamic": null,
+          "text": "B’ara ko ago na,"
+        },
+        {
+          "dynamic": null,
+          "text": "lgbagbo y’o mu."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "‘Gba mo ba nre ‘boji"
+        },
+        {
+          "dynamic": null,
+          "text": "Sinu ekuru;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "T’ogo orun si nko"
+        },
+        {
+          "dynamic": null,
+          "text": "l’eti bebe na;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Un o gbekel’ oto Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ‘jakadi ‘ku"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa gb’emi mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "S’iye ailopin"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

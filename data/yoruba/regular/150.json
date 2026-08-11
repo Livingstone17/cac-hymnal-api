@@ -1,0 +1,125 @@
+{
+  "id": 150,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IBI KRISTI",
+  "meter": "8.7.8.7.4.7.",
+  "title": "Awa si wa lati f‘ori bale fun.",
+  "scripture": "Mat. 2:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Eyin angel’ l’orun ogo,"
+        },
+        {
+          "dynamic": null,
+          "text": "To yi gbogbo aye ka;"
+        },
+        {
+          "dynamic": null,
+          "text": "E ti korin dida aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "E so t’ibi Mesaiah"
+        },
+        {
+          "dynamic": "f",
+          "text": "E wa josin"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun Kristi Oba titun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Eyin Oluso-agutan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nso eran yin l’oru,"
+        },
+        {
+          "dynamic": null,
+          "text": "Imanueli wa ti de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Irawo Omo na ntan."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Amoye, f ero yin sile,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo ’ran didan lokere!"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa ’reti nla orile’ de,"
+        },
+        {
+          "dynamic": null,
+          "text": "E ti ri irawo Re"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Onigbagbo ti n teriba"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ’beru, at’ireti,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ojiji l’Oluwa o de"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti yio mu yin re ’le."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "A nwo b’om’owo nisi’yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o gba ite Baba Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ao ko gbogb’ aye s’odo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogb’ekun yo wole fun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

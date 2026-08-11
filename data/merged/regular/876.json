@@ -1,0 +1,280 @@
+{
+  "id": 876,
+  "type": "regular",
+  "english": {
+    "id": 876,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": "8.8.8.6.",
+    "title": "Toss'd with rough winds, and faint with fear",
+    "scripture": "Gen. 26:24",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Toss'd with rough winds, and faint with fear,"
+          },
+          {
+            "dynamic": null,
+            "text": "Above the tempest, soft and clear,"
+          },
+          {
+            "dynamic": null,
+            "text": "What still small accents greet mine ear?"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Tis I; be not afraid."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "‘Tis I, who washed thy spirit white;"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Tis I, who gave thy blind eyes sight;"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Tis I, thy Lord, thy life, thy light:"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Tis I; be not afraid."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "These raging winds, this surging sea."
+          },
+          {
+            "dynamic": null,
+            "text": "Have spent their deadly force on Me:"
+          },
+          {
+            "dynamic": null,
+            "text": "They bear no breath of wrath to thee:"
+          },
+          {
+            "dynamic": null,
+            "text": "Tis I; be not afraid."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "This bitter cup, I drank it first;"
+          },
+          {
+            "dynamic": null,
+            "text": "To thee it is no draught accurst;"
+          },
+          {
+            "dynamic": null,
+            "text": "The hand that gives it thee is pierced:"
+          },
+          {
+            "dynamic": null,
+            "text": "Tis I, be not afraid."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mine eyes are watching by thy bed,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mine arms are underneath thy head,"
+          },
+          {
+            "dynamic": null,
+            "text": "My blessing is around thee shed"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Tis I, be not afraid."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When on the other side thy feet"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall rest, mid thousand welcomes sweet,"
+          },
+          {
+            "dynamic": null,
+            "text": "One well-known Voice thy heart shall greet,"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Tis I, be not afraid."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 876,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "AYO IGBALA ATI ISEGUn",
+    "meter": "8.8.8.6.",
+    "title": "Emi ni, ma beru.",
+    "scripture": "Gen. 26:24",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "N ’irumi at’iji aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo gbo ohun itunu kan;"
+          },
+          {
+            "dynamic": "di",
+            "text": "O nso simi l’eti wipe:"
+          },
+          {
+            "dynamic": "cr",
+            "text": "“Emi ni, mase beru”"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Emi l’o we okan re mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi l’o mu ki o riran;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Emi n’iye imole re,"
+          },
+          {
+            "dynamic": null,
+            "text": "“Emi ni; mase beru”"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Awon igbi omi wonyi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti f’agbara won lu mi ri,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won ko le se o nibi mo;"
+          },
+          {
+            "dynamic": null,
+            "text": "“ Emi ni; mase beru”"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Mo ti mu ago yi l’ekan,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo ko le mo kikoro re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi ti mo bi o ti ri"
+          },
+          {
+            "dynamic": null,
+            "text": "“Emi ni; mase beru”."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo pe lor’eni arun re"
+          },
+          {
+            "dynamic": null,
+            "text": "Oju mi ko ye lara re;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ibukun mi wa l’ori re;"
+          },
+          {
+            "dynamic": null,
+            "text": "“Emi ni; mase beru”."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’Gbat’ emi re ba pin laye"
+          },
+          {
+            "dynamic": null,
+            "text": "T’awon t’orun wa pade re;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo o gbohun kan to mo, pe:"
+          },
+          {
+            "dynamic": null,
+            "text": "“Emi ni;mase beru”."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "id": 417,
+  "type": "regular",
+  "english": {
+    "id": 417,
+    "language": "english",
+    "type": "regular",
+    "category": "SALVATION",
+    "meter": null,
+    "title": "A ruler once came",
+    "scripture": "John 3:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A ruler once came"
+          },
+          {
+            "dynamic": null,
+            "text": "To Jesus by night,"
+          },
+          {
+            "dynamic": null,
+            "text": "To ask Him the way"
+          },
+          {
+            "dynamic": null,
+            "text": "Of salvation and light."
+          },
+          {
+            "dynamic": null,
+            "text": "The Master made answer"
+          },
+          {
+            "dynamic": null,
+            "text": "In words true and plain,"
+          },
+          {
+            "dynamic": null,
+            "text": "\"Ye must be born again.\""
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ye children of men,"
+          },
+          {
+            "dynamic": null,
+            "text": "Attend to the word"
+          },
+          {
+            "dynamic": null,
+            "text": "So solemnly uttered"
+          },
+          {
+            "dynamic": null,
+            "text": "By Jesus, the Lord;"
+          },
+          {
+            "dynamic": null,
+            "text": "And let not this message"
+          },
+          {
+            "dynamic": null,
+            "text": "To you be in vain,"
+          },
+          {
+            "dynamic": null,
+            "text": "\"Ye must be born again.\""
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "\"Ye must be born again;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ye must be born again."
+        },
+        {
+          "dynamic": null,
+          "text": "I verily, verily say unto thee,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ye must be born again.\""
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 417,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "11.11.11.6. & Ref",
+    "title": "Biko sepe a tun eniyan bi, on ko le ri ijoba Olorun.",
+    "scripture": "Jn. 3:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ijoye kan to Jesu wa li ale,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati bere ona ’gbala on ’mole;"
+          },
+          {
+            "dynamic": null,
+            "text": "Olukoni dahun l’oro oto pe,"
+          },
+          {
+            "dynamic": "mp",
+            "text": "“Ao le sai tun yin bi”"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Eyin omo eniyan, e gbo oro"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti Jesu Oluwa so pelu edun"
+          },
+          {
+            "dynamic": null,
+            "text": "Mase je k’oro na bo s’asan fun yin"
+          },
+          {
+            "dynamic": null,
+            "text": "Ao le sai tun yin bi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Eyin te nfe de ’bi simi ogo yi"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati ba awon mimo korin 'bukun:"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi e ba fe gba lye ainipekun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ao le sai tun yin bi"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Olufe t'okan re nsaferi jojo"
+          },
+          {
+            "dynamic": null,
+            "text": "Le ma w’ona re ni ibode orun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nje fetisi ohun orin jeje yi:"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ao le sai tun yin bi"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ao le sai tun yin bi” (2)"
+        },
+        {
+          "dynamic": null,
+          "text": "Otito li oro na ti mo so pe:"
+        },
+        {
+          "dynamic": "cr",
+          "text": "“A o le sai tun yin bi”"
+        }
+      ]
+    }
+  }
+}

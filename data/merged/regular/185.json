@@ -1,0 +1,196 @@
+{
+  "id": 185,
+  "type": "regular",
+  "english": {
+    "id": 185,
+    "language": "english",
+    "type": "regular",
+    "category": "NEW YEAR / PRAISE",
+    "meter": "L.M.",
+    "title": "We would praise Thee, our great helper",
+    "scripture": "Ps. 106:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We would praise Thee, our great helper"
+          },
+          {
+            "dynamic": null,
+            "text": "Whose love remains for e’er the same"
+          },
+          {
+            "dynamic": null,
+            "text": "Under whose care the year began"
+          },
+          {
+            "dynamic": null,
+            "text": "And unto the end of the same."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Through thousands of dangers and snares"
+          },
+          {
+            "dynamic": null,
+            "text": "We can still stand under Thy care"
+          },
+          {
+            "dynamic": null,
+            "text": "When we look back upon the past"
+          },
+          {
+            "dynamic": null,
+            "text": "We have reasons to praise Thy name."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord, so far hath Thy hand led us"
+          },
+          {
+            "dynamic": null,
+            "text": "So far, we report Thy mercy"
+          },
+          {
+            "dynamic": null,
+            "text": "As we walk on our feet tonight,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy mercy asks for a new song."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When our souls safe on Jordan’s shore"
+          },
+          {
+            "dynamic": null,
+            "text": "They shall set up, a new mile stone,"
+          },
+          {
+            "dynamic": null,
+            "text": "And when they reach Thy courts above"
+          },
+          {
+            "dynamic": null,
+            "text": "Eternal love will be their sign."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 185,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN ODUN TITUN",
+    "meter": "L.M",
+    "title": "E fi iyin fun Oluwa.",
+    "scripture": "OD. 106:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "A yin O. Oluranwo wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ife Re wa bakanna lae,"
+          },
+          {
+            "dynamic": null,
+            "text": "OWO ike en’ t’o bere,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti o si pari odun wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Larin egbegberun ’danwo,"
+          },
+          {
+            "dynamic": null,
+            "text": "A duro nipa ’toju Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigbat’ a si bojuw’ eyin"
+          },
+          {
+            "dynamic": null,
+            "text": "A r OPO ohun fun iyin."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "De’hin li apa Re sin wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "De ’hin Fa rohin ahu Re;"
+          },
+          {
+            "dynamic": "di",
+            "text": "‘Gbati a nrinl’asale yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Anu bere orin titun."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Gb’okan wagunle Jordani,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won o tun gbe opo kan ro,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba won ba si d’agbala Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won o gb’ am’ ife ti ki ku."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

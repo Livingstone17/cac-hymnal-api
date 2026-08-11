@@ -1,0 +1,117 @@
+{
+  "id": 29,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ALE",
+  "meter": "9.8.9.8",
+  "title": "Ati lati duro li orowuro lati dupe, ati lati Yin Oluwa ati be gege li asale.",
+  "scripture": "I Kro. 23:30",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluwa, ojo to fun wa pin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Okunkun si de l’ase Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Wo l’a korin owuro wa si,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iyin Re y’o m’ale wa dun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A dupe ti ijo Re ko sun,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’aye ti nyi lo s’imole,"
+        },
+        {
+          "dynamic": null,
+          "text": "O si nsona ni gbogbo aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko si simi t’osan-t’oru."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "B’ile si ti nmo l’ojojumo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni orile at’ekusu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun adura ko dake ri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Be l’orin iyin ko dekun"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Orun t’o wo fun wa, si ti la,"
+        },
+        {
+          "dynamic": null,
+          "text": "S’awon eda iwo-orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbakugba li enu si nso"
+        },
+        {
+          "dynamic": null,
+          "text": "Ise ‘yanu Re di mimo"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Be, Oluwa, lae n’Ijoba Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko dabi ijoba ye;"
+        },
+        {
+          "dynamic": "F",
+          "text": "O duro, o si nse akoso,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tit’ida Re o juba Re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

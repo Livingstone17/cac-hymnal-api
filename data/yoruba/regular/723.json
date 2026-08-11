@@ -1,0 +1,115 @@
+{
+  "id": 723,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "8.5.8.5. & Ref.",
+  "title": "Sugbon eyi ti enyin ni, e di i mu sinsin titi Emi o fi de.",
+  "scripture": "Ifi. 2:25",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ha! egbe mi e w’a si a"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi ti nfe lele!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogun Jesu fere de na,"
+        },
+        {
+          "dynamic": null,
+          "text": "A fere segun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wo opo ogun ti mbo wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Esu nko won bo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon alagbara nsubu,"
+        },
+        {
+          "dynamic": "p",
+          "text": "A fe damu tan!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wo asia Jesu ti nfe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbo ohun ipe;"
+        },
+        {
+          "dynamic": null,
+          "text": "A o segun gbogbo ota"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni oruko Re"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ogun ngbona girigiri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iranwo wa mbo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Balogun wa mbo wa tete,"
+        },
+        {
+          "dynamic": null,
+          "text": "Egbe, tujuka!"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "“D’odi mu, Emi fere de”"
+      },
+      {
+        "dynamic": null,
+        "text": "Beni Jesu nwi,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ran ’dahun pada s’orun, pe"
+      },
+      {
+        "dynamic": null,
+        "text": "“Awa o di mu.”"
+      }
+    ]
+  }
+}

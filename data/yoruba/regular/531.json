@@ -1,0 +1,145 @@
+{
+  "id": 531,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "C.M. & Ref.",
+  "title": "Nwon ti fo aso igunwa won nwon si so won di funfun ninu eje Odo-agutan.",
+  "scripture": "Ifi. 7:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Yika or’ite Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Egberun ewe wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ewe t’a dari ese ji."
+        },
+        {
+          "dynamic": null,
+          "text": "Awon egbe mimo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Wo olukuluku won wo"
+        },
+        {
+          "dynamic": null,
+          "text": "Aso ala mimo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu imole ailopin"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ ayo ti ki sa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ki l’o mu won de aye na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Orun t’o se mimo;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Nib’ alafia at’ayo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi won ti se de be."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Nitori Jesu ta ’ je Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati k’ese won lo;"
+        },
+        {
+          "dynamic": null,
+          "text": "A ri won ninu eje na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won di mimo laulau."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "L’aye won wa Olugbala,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won fe oruko Re;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Nisisiyi won r’oju Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won wa niwaju Re."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Orisun na ha nsan loni?"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu mu wa de be;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a le ri awon mimo na,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a si ba won yin O."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Nkorin Ogo, ogo, ogo."
+      }
+    ]
+  }
+}

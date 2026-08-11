@@ -1,0 +1,320 @@
+{
+  "id": 438,
+  "type": "regular",
+  "english": {
+    "id": 438,
+    "language": "english",
+    "type": "regular",
+    "category": "THE CHURCH",
+    "meter": null,
+    "title": "Great is our redeeming Lord",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Great is our redeeming Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "In pow’r, and truth, and grace;"
+          },
+          {
+            "dynamic": null,
+            "text": "Him, by highest heav’n ador’d,"
+          },
+          {
+            "dynamic": null,
+            "text": "His church on earth doth praise:"
+          },
+          {
+            "dynamic": null,
+            "text": "In the city of our God,"
+          },
+          {
+            "dynamic": null,
+            "text": "In His holy mount below,"
+          },
+          {
+            "dynamic": null,
+            "text": "Publish, spread His name abroad,"
+          },
+          {
+            "dynamic": null,
+            "text": "And all His greatness show."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "For thy lovingkindness, Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "We in Thy temple stay;"
+          },
+          {
+            "dynamic": null,
+            "text": "Here thy faithful love record:"
+          },
+          {
+            "dynamic": null,
+            "text": "With thy name thy praise is known,"
+          },
+          {
+            "dynamic": null,
+            "text": "Glorious thy perfection shine;"
+          },
+          {
+            "dynamic": null,
+            "text": "Earth’s remotest bounds shall own"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy works are all divine."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "See the Gospel Church secure,"
+          },
+          {
+            "dynamic": null,
+            "text": "And founded on a rock;"
+          },
+          {
+            "dynamic": null,
+            "text": "All her promises are sure;"
+          },
+          {
+            "dynamic": null,
+            "text": "Her bulwarks who can shock?"
+          },
+          {
+            "dynamic": null,
+            "text": "Count her every precious shrine;"
+          },
+          {
+            "dynamic": null,
+            "text": "Tell, to after-ages tell,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fortified by pow’r divine,"
+          },
+          {
+            "dynamic": null,
+            "text": "The church can never fail."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Zion’s God is all our own,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who on His Love rely;"
+          },
+          {
+            "dynamic": null,
+            "text": "We His pard’ning love have known,"
+          },
+          {
+            "dynamic": null,
+            "text": "And live to Christ, and die:"
+          },
+          {
+            "dynamic": null,
+            "text": "To the new Jerusalem"
+          },
+          {
+            "dynamic": null,
+            "text": "He our faithful Guide shall be:"
+          },
+          {
+            "dynamic": null,
+            "text": "Him we claim, and rest in Him,"
+          },
+          {
+            "dynamic": null,
+            "text": "Through all eternity."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 438,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "7.6.7.6.7.7.7.6",
+    "title": "Eni-nla ni Oluwa.",
+    "scripture": "OD. 48:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Eni nla l’Olugbala"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu olanla Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "On l’awon torun njuba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ijo Re l’aye nyin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni ilu Olorun wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Loke mimo Re laye,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Kede oko Re k’aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi titobi Re han."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Nitor’iseun ife Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "A duro n’ile Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nihin f’oto ’fe Re han,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ipa ’gbala Re han:"
+          },
+          {
+            "dynamic": null,
+            "text": "A mo ’yin Re l’oko Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pipe ewa Re logo;"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Gbogbo aye yo jewo"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe, mimo n’ise Re"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ijo Re mbe lailewu,"
+          },
+          {
+            "dynamic": null,
+            "text": "O duro l’apata;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo ’leri re daju;"
+          },
+          {
+            "dynamic": null,
+            "text": "Tani le si n’idi?"
+          },
+          {
+            "dynamic": null,
+            "text": "Kiyes’ awon ofin Re"
+          },
+          {
+            "dynamic": null,
+            "text": "So f’awon ’ran ti mbo, pe,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ijo na ko le baje"
+          },
+          {
+            "dynamic": null,
+            "text": "Lagbara Oluwa."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Tiwa l’Olorun Sion,"
+          },
+          {
+            "dynamic": null,
+            "text": "A simi le’fe Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Amo p’O ndariji ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti Kristi li a se:"
+          },
+          {
+            "dynamic": null,
+            "text": "On y’o se Oluto wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si Jerusalem titun;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "On l’Enit’a simile,"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi ayeraye."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

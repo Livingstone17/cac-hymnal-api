@@ -1,0 +1,324 @@
+{
+  "id": 989,
+  "type": "regular",
+  "english": {
+    "id": 989,
+    "language": "english",
+    "type": "regular",
+    "category": "THE SAINTS TRIUMPHANT",
+    "meter": "7.7.7.7.D.",
+    "title": "What are these arrayed in white",
+    "scripture": "Rev. 7:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "What are these arrayed in white,"
+          },
+          {
+            "dynamic": null,
+            "text": "Brighter than the noonday sun?"
+          },
+          {
+            "dynamic": null,
+            "text": "Foremost of the sons of light,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nearest the eternal throne?"
+          },
+          {
+            "dynamic": null,
+            "text": "These are they that bore the cross,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nobly for their Master stood;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sufferers in His righteous cause,"
+          },
+          {
+            "dynamic": null,
+            "text": "Followers of the dying God."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Out of great distress they came,"
+          },
+          {
+            "dynamic": null,
+            "text": "Washed their robes by faith below"
+          },
+          {
+            "dynamic": null,
+            "text": "In the blood of yonder Lamb,"
+          },
+          {
+            "dynamic": null,
+            "text": "Blood that washes white as snow."
+          },
+          {
+            "dynamic": null,
+            "text": "Therefore are they next the throne,"
+          },
+          {
+            "dynamic": null,
+            "text": "Serve their Maker day and night;"
+          },
+          {
+            "dynamic": null,
+            "text": "God resides among His own,"
+          },
+          {
+            "dynamic": null,
+            "text": "God doth in His saints delight."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "More than conquerors at last."
+          },
+          {
+            "dynamic": null,
+            "text": "Here they find their trials o’er;"
+          },
+          {
+            "dynamic": null,
+            "text": "They have all their sufferings pass’d,"
+          },
+          {
+            "dynamic": null,
+            "text": "Hunger now and thirst no more;"
+          },
+          {
+            "dynamic": null,
+            "text": "No excessive heat they feel"
+          },
+          {
+            "dynamic": null,
+            "text": "From the sun’s director ray,"
+          },
+          {
+            "dynamic": null,
+            "text": "in a milder clime they dwell,"
+          },
+          {
+            "dynamic": null,
+            "text": "of eternal day."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He that on the throne doth reign,"
+          },
+          {
+            "dynamic": null,
+            "text": "Them the Lamb shall always feed,"
+          },
+          {
+            "dynamic": null,
+            "text": "With the tree of life sustain,"
+          },
+          {
+            "dynamic": null,
+            "text": "To the living fountains lead;"
+          },
+          {
+            "dynamic": null,
+            "text": "He shall all their sorrows chase,’"
+          },
+          {
+            "dynamic": null,
+            "text": "All their wants at once remove,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wipe the tears from every face,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fill up every soul with love."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 989,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORUN - ILE IBUKUN",
+    "meter": "7.7.7.7.D.",
+    "title": "Awon wonyi li o jade lati inu iponju nla.",
+    "scripture": "Ifi. 7:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Tal’awon yi t’aso won"
+          },
+          {
+            "dynamic": null,
+            "text": "Ndan ju orun osan lo?"
+          },
+          {
+            "dynamic": null,
+            "text": "Asaju omo ’mole."
+          },
+          {
+            "dynamic": null,
+            "text": "T’o sunmo ’te Olorun?"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon yi l’otijiya,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nitori Oluwa won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati ninu isin Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Won l’o to Kristi leyin."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Won t’inu iponju wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won feje Od’agutan"
+          },
+          {
+            "dynamic": null,
+            "text": "Fo ’so won, nipa ’gbagbp"
+          },
+          {
+            "dynamic": null,
+            "text": "Eje na ti we ni mo;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Nitorina won njosin"
+          },
+          {
+            "dynamic": null,
+            "text": "Leba ite Eleda;"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun si mba won gbe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Inu Re si yo si won."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Won ta’won asegun yo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Idanwo won ti pari;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo ise won koja"
+          },
+          {
+            "dynamic": null,
+            "text": "Ebi, ongbe, ko si mo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oru ko mu won, n’tori"
+          },
+          {
+            "dynamic": null,
+            "text": "Owo orun ko de ’be."
+          },
+          {
+            "dynamic": null,
+            "text": "Ilu ’tura ni won ngbe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ibi ’mole ailopin."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Od’agutan, l’ori ’te,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o ma bo won n’gbagbogbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o fonje iye bo won."
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o fomi ’ye fun won mu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o pa ’banuje won re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo aini won y’o tan"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o nu omije won nu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o fife kun okan won."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

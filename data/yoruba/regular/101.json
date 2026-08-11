@@ -1,0 +1,135 @@
+{
+  "id": 101,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "8.8.6.6.6.6.8.",
+  "title": "E yin Olu wa.",
+  "scripture": "OD. 11.1:1.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "E yo loni pel’ohun kan,"
+        },
+        {
+          "dynamic": null,
+          "text": "E korin igbega soke"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyo, e yin Oluwa wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ apa Re mu igbala wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ise ife npokiki"
+        },
+        {
+          "dynamic": null,
+          "text": "Titobi oruko Re."
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun kan laelae"
+        },
+        {
+          "dynamic": null,
+          "text": "To ti fanu Re han:"
+        },
+        {
+          "dynamic": null,
+          "text": "K’eniyan mimo Re juba Re,"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "’Gba ’banuje de, a kepe"
+        },
+        {
+          "dynamic": null,
+          "text": "O si gbo gbogb’ aroye wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbekele boti wu kori,"
+        },
+        {
+          "dynamic": null,
+          "text": "Agbeniro ni ife Re;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Orin iyin ’segun"
+        },
+        {
+          "dynamic": null,
+          "text": "Lokan wa y’o ko si;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogb’ ohun y’o ko pe;"
+        },
+        {
+          "dynamic": null,
+          "text": "“E yin Olorun wa”;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’eniyan mimo Re juba Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "E yo, loni pel’ohun kan,"
+        },
+        {
+          "dynamic": null,
+          "text": "E korin igbega soke;"
+        },
+        {
+          "dynamic": null,
+          "text": "E yo, e yin Oluwa wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "T’apa Re mu igbala wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ise ife npokiki"
+        },
+        {
+          "dynamic": null,
+          "text": "Titobi oruko Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun kan laelae"
+        },
+        {
+          "dynamic": null,
+          "text": "To ti fanu Re han;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’eniyan mimo Re juba Re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

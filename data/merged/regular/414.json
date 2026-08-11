@@ -1,0 +1,238 @@
+{
+  "id": 414,
+  "type": "regular",
+  "english": {
+    "id": 414,
+    "language": "english",
+    "type": "regular",
+    "category": "FELLOWSHIP",
+    "meter": "L.M.",
+    "title": "Brother in Christ, for Jesus sake",
+    "scripture": "Rev. 3:20",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Brother in Christ, for Jesus sake,"
+          },
+          {
+            "dynamic": null,
+            "text": "We accept thee with all our hearts;"
+          },
+          {
+            "dynamic": null,
+            "text": "That we may have eternal joy,"
+          },
+          {
+            "dynamic": null,
+            "text": "Which no one but Jesus would give."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And He who was call’d by Thy care,"
+          },
+          {
+            "dynamic": null,
+            "text": "Send Thy Holy Spirit to him;"
+          },
+          {
+            "dynamic": null,
+            "text": "And let our voices now be sweet,"
+          },
+          {
+            "dynamic": null,
+            "text": "And our hearts zealous with Thy love."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When the believers gather thus,"
+          },
+          {
+            "dynamic": null,
+            "text": "All the thoughts of the world forgot;"
+          },
+          {
+            "dynamic": null,
+            "text": "Now to talk of the Lord who came,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who died for us to reign on us."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let us talk of His words and works,"
+          },
+          {
+            "dynamic": null,
+            "text": "And His suffering, for us below;"
+          },
+          {
+            "dynamic": null,
+            "text": "The path which He prepared for us,"
+          },
+          {
+            "dynamic": null,
+            "text": "And what He’s now doing for us."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Now that the time is passing by,"
+          },
+          {
+            "dynamic": null,
+            "text": "We shall love and serve wondrously;"
+          },
+          {
+            "dynamic": null,
+            "text": "While expecting the glorious day,"
+          },
+          {
+            "dynamic": null,
+            "text": "When we shall meet and part no more."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 414,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "L.M.",
+    "title": "Bi enikeni ba gbo ohun mi, ti o si si ilekun, emi o si Wole to O wa.",
+    "scripture": "Ifi. 3:20",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ara n’nu Krist’, nitori Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "A fi t’okan-tokan gba O;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a le jumo je ayo ti"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko s’en’ti fun ni lehin Re"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "K’Enit’a pe nipa’ke Re,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ran Emi ’re Re sokale,"
+          },
+          {
+            "dynamic": null,
+            "text": "k’O jeki ede wa k’o dun,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’okan wa gbona fun ife."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Gb’onigbagbo ba pe bayi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ero aye a d’igbagbe;"
+          },
+          {
+            "dynamic": null,
+            "text": "A nfe lati s’oro en’t’o"
+          },
+          {
+            "dynamic": null,
+            "text": "Ku, t’O joba fun wa nikan."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Ao, sO t’ise at’oro Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’iya t’Oje fun wa l’aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ona t’O la fun rinrin wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ohun t’O nse lowo fun wa."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Bi akoko ti nrekoja,"
+          },
+          {
+            "dynamic": null,
+            "text": "A o feran so sin n’iyanu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma reti ojo ogo ni"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ao pe li aipinya mo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

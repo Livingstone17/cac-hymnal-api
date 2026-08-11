@@ -1,0 +1,94 @@
+{
+  "id": 710,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "7.9.7.9. & Ref.",
+  "title": "Fa mi, awa o sare to O",
+  "scripture": "Orin Sol. 1:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olugbala mi owon,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o ma sunmo, sunmo O titi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi eje ’yebiye Re."
+        },
+        {
+          "dynamic": null,
+          "text": "Fa mi mora, mora sunmo O;"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "N’nu aye ti nkoja yi"
+        },
+        {
+          "dynamic": "di",
+          "text": "Rora to mi sinu ife Re,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Emi ki y’o si sina"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi IWO funra re ba nto mi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Je ki ntubo feran Re"
+        },
+        {
+          "dynamic": null,
+          "text": "N’igba die un o lo l’aye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nfe O titi dopin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi aye ti ko nipekun."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "cr",
+        "text": "Jojumo, ’gba-kugba,"
+      },
+      {
+        "dynamic": null,
+        "text": "Je ki nmo agbara Re,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ki fife t’Iwo fe mi,"
+      },
+      {
+        "dynamic": null,
+        "text": "Fa mi mora, mora, sunmo O"
+      }
+    ]
+  }
+}

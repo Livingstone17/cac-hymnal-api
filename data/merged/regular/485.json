@@ -1,0 +1,154 @@
+{
+  "id": 485,
+  "type": "regular",
+  "english": {
+    "id": 485,
+    "language": "english",
+    "type": "regular",
+    "category": "BAPTISM",
+    "meter": "L.M.",
+    "title": "Have we e’er heard those weighty words",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Have we e’er heard those weighty words,"
+          },
+          {
+            "dynamic": null,
+            "text": "That we are buried with the Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "Planted together in his death,"
+          },
+          {
+            "dynamic": null,
+            "text": "That body of sin be destroyed."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Our hearts receive a new spirit,"
+          },
+          {
+            "dynamic": null,
+            "text": "As it is raised up from the dead;"
+          },
+          {
+            "dynamic": null,
+            "text": "So Christ also rose from the grave,"
+          },
+          {
+            "dynamic": null,
+            "text": "And lives in heav’n above with God."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Therefore, let not the devil reign"
+          },
+          {
+            "dynamic": null,
+            "text": "No more in your mortal body;"
+          },
+          {
+            "dynamic": null,
+            "text": "All sins that have bound us before,"
+          },
+          {
+            "dynamic": null,
+            "text": "They shall no more have dominion."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 485,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "L.M.",
+    "title": "Nje a si n baptismu sin wa PO pelu re sinu iku.",
+    "scripture": "Rom. 6:4",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ako ha gb’oro wuwo ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "P’a sin wa pelu Oluwa?"
+          },
+          {
+            "dynamic": null,
+            "text": "P’a te wa ri sinu ’ku Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "A si bo ara osi ‘le."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Okan wa gba emi t’orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "A gbe kuro ninu iku;"
+          },
+          {
+            "dynamic": null,
+            "text": "Beni Krist’ Jinde n’iboji,"
+          },
+          {
+            "dynamic": null,
+            "text": "O si mb'Oloorun gbe l’oke."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "K’a ma jek'esu tun joba"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu ara iku wa mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo ese ti a ti nda,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki yio j’oba l’ori wa mo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

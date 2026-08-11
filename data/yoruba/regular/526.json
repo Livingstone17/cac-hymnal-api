@@ -1,0 +1,86 @@
+{
+  "id": 526,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "8.6.8.5. & Ref.",
+  "title": "Nwon o si je temi, li Oluwa awon omo ogun wi, li ojo na nigbati mo ba nsiro oso mi",
+  "scripture": "Mal. 3:17",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "‘Gbat’ O ba t’ O ba de ’gba t’O ba de"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati sir’ oso Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo oso Re iyebiye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon ti O fe."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Yio ko jo, yio ko jo,"
+        },
+        {
+          "dynamic": null,
+          "text": "OSO ijoba Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon mimo, awon didan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon ti O fe."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Awon ewe, awon ewe,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o fe Olugbala;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni oso Re iyebiye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon ti O fe."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Bi irawo owuro, won ns’ade Re loso"
+      },
+      {
+        "dynamic": null,
+        "text": "Ewa won oyo pupo, ewa f’ade Re."
+      }
+    ]
+  }
+}

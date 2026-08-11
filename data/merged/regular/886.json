@@ -1,0 +1,290 @@
+{
+  "id": 886,
+  "type": "regular",
+  "english": {
+    "id": 886,
+    "language": "english",
+    "type": "regular",
+    "category": "JOY AND ASSURANCE",
+    "meter": "7.7.6.D.& Ref.",
+    "title": "There is gladness in my soul",
+    "scripture": "Gal. 3:13",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There is gladness in my soul"
+          },
+          {
+            "dynamic": null,
+            "text": "There is joy beyond control"
+          },
+          {
+            "dynamic": null,
+            "text": "Since Jesus reigns within"
+          },
+          {
+            "dynamic": null,
+            "text": "For He drives all sins away"
+          },
+          {
+            "dynamic": null,
+            "text": "And He brings the perfect day"
+          },
+          {
+            "dynamic": null,
+            "text": "Since Jesus reigns within."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There is rapture, there is peace"
+          },
+          {
+            "dynamic": null,
+            "text": "That for ever will increase"
+          },
+          {
+            "dynamic": null,
+            "text": "Since Jesus reigns within"
+          },
+          {
+            "dynamic": null,
+            "text": "There are blessings waiting me"
+          },
+          {
+            "dynamic": null,
+            "text": "There is glorious victory."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I am never left alone"
+          },
+          {
+            "dynamic": null,
+            "text": "When I am the Lord’s alone"
+          },
+          {
+            "dynamic": null,
+            "text": "Since Jesus reign within"
+          },
+          {
+            "dynamic": null,
+            "text": "And it makes my soul rejoice"
+          },
+          {
+            "dynamic": null,
+            "text": "When by faith I hear His voice."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I have heaven in my soul"
+          },
+          {
+            "dynamic": null,
+            "text": "Tho’ the billows round me roll"
+          },
+          {
+            "dynamic": null,
+            "text": "Since Jesus reigns within"
+          },
+          {
+            "dynamic": null,
+            "text": "As I press my onward way"
+          },
+          {
+            "dynamic": null,
+            "text": "To the land of perfect day."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Since Jesus reigns within"
+        },
+        {
+          "dynamic": null,
+          "text": "Since Jesus reigns within"
+        },
+        {
+          "dynamic": null,
+          "text": "There is peace that fills the soul"
+        },
+        {
+          "dynamic": null,
+          "text": "There is joy beyond control"
+        },
+        {
+          "dynamic": null,
+          "text": "Since Jesus reigns within."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 886,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "AYO IGBALA ATI ISEGUn",
+    "meter": "7.7.6.D. & Ref.",
+    "title": "Kristi ti ra wa pada.",
+    "scripture": "Gal. 1:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ayo wa n’nu okan mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyi t’enu ko le so,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba Jesu njoba n'be"
+          },
+          {
+            "dynamic": null,
+            "text": "O le gbogbo ese lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "O m’ojo ’rapada wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba Jesu njoba n’be,"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ayo at 'alafia de"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti y'o ma po titi lae"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba Jesu njoba n’be"
+          },
+          {
+            "dynamic": null,
+            "text": "Ibukun nduro de mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati ’segun t’ologo"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba Jesu njoba n’be."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ko je femi nikan ’le,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba mo je Tire nikan,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Gba Jesu njoba n’be;"
+          },
+          {
+            "dynamic": null,
+            "text": "O si nmu okan mi yo;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Mo fi gbagbo gbohun Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba Jesu njoba n’be."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Orun wa n’nu okan mi"
+          },
+          {
+            "dynamic": null,
+            "text": "B’igbi tile yi mi ka,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba Jesu njoba n’be"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi mo ti ntesiwaju"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ona t’awon mimo nrin"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba Jesu njoba n’be."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Gba Jesu njoba n’be) 2x"
+        },
+        {
+          "dynamic": null,
+          "text": "Alafia kun okan mi"
+        },
+        {
+          "dynamic": null,
+          "text": "At'ayo ti ko lopin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba Jesu njoba n’be."
+        }
+      ]
+    }
+  }
+}

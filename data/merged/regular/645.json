@@ -1,0 +1,280 @@
+{
+  "id": 645,
+  "type": "regular",
+  "english": {
+    "id": 645,
+    "language": "english",
+    "type": "regular",
+    "category": "FELLOWSHIP & UNITY",
+    "meter": "C.M.",
+    "title": "All praise to our Redeeming Lord",
+    "scripture": "Acts 2:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All praise to our Redeeming Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "Who joins us by His grace"
+          },
+          {
+            "dynamic": null,
+            "text": "And bids us each to each restored"
+          },
+          {
+            "dynamic": null,
+            "text": "Together seek His face."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He bids us build each other up"
+          },
+          {
+            "dynamic": null,
+            "text": "And gathered into one"
+          },
+          {
+            "dynamic": null,
+            "text": "To high callings glorious hope"
+          },
+          {
+            "dynamic": null,
+            "text": "We hand in hand go on."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The gift which He on one bestows"
+          },
+          {
+            "dynamic": null,
+            "text": "We all delight to prove"
+          },
+          {
+            "dynamic": null,
+            "text": "The grace through every vessel flows"
+          },
+          {
+            "dynamic": null,
+            "text": "In purest streams of love."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Even now we think and speak the same"
+          },
+          {
+            "dynamic": null,
+            "text": "And cordially agree"
+          },
+          {
+            "dynamic": null,
+            "text": "Concentrated all through Jesus’ name"
+          },
+          {
+            "dynamic": null,
+            "text": "In perfect harmony."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We all partake the joy of one"
+          },
+          {
+            "dynamic": null,
+            "text": "The common peace we feel"
+          },
+          {
+            "dynamic": null,
+            "text": "A peace to sensual minds unknown"
+          },
+          {
+            "dynamic": null,
+            "text": "A joy unspeakable."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And if our fellowship below"
+          },
+          {
+            "dynamic": null,
+            "text": "In Jesus be so sweet"
+          },
+          {
+            "dynamic": null,
+            "text": "What heights of rapture we shall know"
+          },
+          {
+            "dynamic": null,
+            "text": "When round His throne we meet."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 645,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IDAPO AWON MIMO",
+    "meter": "C.M.",
+    "title": "Gbogbo nwon fi okan kan wa nibi kan.",
+    "scripture": "Ise A. 2:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Eje k’a yin Olugbala"
+          },
+          {
+            "dynamic": null,
+            "text": "T’O da wa po l’okan"
+          },
+          {
+            "dynamic": null,
+            "text": "T’O pase k’a tun jo pade,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati wa oju Re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O pase k’a gbe ‘ra wa ro:"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa jumo nlepa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ipe giga wa t’o logo"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu isokan emi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Ebun t’O fun wa, lokokan"
+          },
+          {
+            "dynamic": null,
+            "text": "L’awa nfi ayo lo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Or’ofe na nsan larin wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu ife mimo."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Ero at’oro wa j’okan"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife wa si j’okan"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa wa n’irepo pipe"
+          },
+          {
+            "dynamic": null,
+            "text": "Li oruko Jesu."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A nse ajopin ayo wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’alafia wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Alafia t’aye ko mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayo t’a ko le so."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "B’idapo wa ninu Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ba dun bayi laye,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ayo wa y’o ti tobi to"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Gba ba yi ‘te Re ka!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

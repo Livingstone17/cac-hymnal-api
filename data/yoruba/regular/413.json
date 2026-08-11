@@ -1,0 +1,96 @@
+{
+  "id": 413,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "L.M.",
+  "title": "On o si fun nyin ni olutunu miran.",
+  "scripture": "Jn. 14:16",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Gbo l’or’ ite Re. Alade,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’oniruru ’bukun ranse,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’awon omo Re ti nwa O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gb’adura t’oro Re ko ni."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Wa, Emi Mimo lat’oke,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ife kun okan t’o tutu;"
+        },
+        {
+          "dynamic": null,
+          "text": "A! s’okan okuta d’eran,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’O jek’ ipa Re di mimo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Soro, oju t’o da yio sun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ekun ’robinuje jade;"
+        },
+        {
+          "dynamic": null,
+          "text": "Won yo si figbona okan"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa ore ti won ko nani."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A! jek’opo awon mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "Duro n’ilekun ile Re;"
+        },
+        {
+          "dynamic": "di",
+          "text": "K’olukuluku se ’tara"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati f’ara rubo fun O."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

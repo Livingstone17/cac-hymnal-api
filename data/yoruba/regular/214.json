@@ -1,0 +1,94 @@
+{
+  "id": 214,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE ATI IGBALA",
+  "meter": "9.9.9.6.D.",
+  "title": "E wa sodo mi gbogbo enyin ti nsise, ti a si di eru wuwo le lori Emi o si fi isimi fun nyin.",
+  "scripture": "Mat. 11:28",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "W a s’odo Jesu, mase duro;"
+        },
+        {
+          "dynamic": null,
+          "text": "L’oro Re l’o ti fona han wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oduro li arin wa loni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Onwi pele pe, wa!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jek’omode wa! E gb’ohun Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jek’okan gbogbo kun fun ayo,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a si yan Jesu l’ayanfe wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ema duro, e wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ranti p’O wa pelu wa loni,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ eti s’ofin Re, k’o si pamo;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Gbo b’ohun Re ti nwi pele pe"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyin omo Mi wa. ."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "cr",
+        "text": "Ipade wa yio je ayo,"
+      },
+      {
+        "dynamic": null,
+        "text": "Gb’okan wa ba bo L’OWO ese."
+      },
+      {
+        "dynamic": null,
+        "text": "T’a o si wa pelu Re,"
+      },
+      {
+        "dynamic": null,
+        "text": "Jesu, N’ile ayeraye!"
+      }
+    ]
+  }
+}

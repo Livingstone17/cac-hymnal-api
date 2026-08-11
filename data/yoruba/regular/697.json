@@ -1,0 +1,159 @@
+{
+  "id": 697,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IFE OLORUN",
+  "meter": "L.M.",
+  "title": "Awa fe e, nitori On tete fe wa.",
+  "scripture": "1 Jn. 4:19",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Awa ko orin ife Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Obangiji Oba Ogo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s'ohun ti lalasi Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ola Re ko si nipekun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "N’nu ife lo s’eda aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "O da eniyan sinu re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati inu s’akoso gbogbo;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "E korin ’fe Eleda wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Lojojumo l’O ntoju wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "O si mbo, O si nsike wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Beni ko gba nkan lowo wa,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Korin ’yin s’Onibu ore."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "O ri wa ninu okunkun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe, a ko mo ojubo re;"
+        },
+        {
+          "dynamic": null,
+          "text": "N’if'e O fi ona han wa;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "E korin ife Olore!"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "N’ife O fi Jesu fun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Omo-bibi Re kan soso;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Owa ra wa lowo ese;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "A yin’fe Re Olugbala!"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ife Re ran oro Re wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife Re l’o si wa leti,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife Re si mu wa duro;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "E korin ore-ofe Re."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Gbogbo eda kun fun’fe Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa wa, Oba aye;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Gbogbo agbaye, e gberin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Orin ife Olorun wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

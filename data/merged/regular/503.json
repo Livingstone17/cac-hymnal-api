@@ -1,0 +1,234 @@
+{
+  "id": 503,
+  "type": "regular",
+  "english": {
+    "id": 503,
+    "language": "english",
+    "type": "regular",
+    "category": "ASSURANCE",
+    "meter": "L.M. & Ref.",
+    "title": "There's One above all earthly friends",
+    "scripture": "John 15:9",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There's One above all earthly friends"
+          },
+          {
+            "dynamic": null,
+            "text": "Whose love all earthly love transcends"
+          },
+          {
+            "dynamic": null,
+            "text": "It is my Lord and Christ divine,"
+          },
+          {
+            "dynamic": null,
+            "text": "My Lord because, I know He’s mine."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He’s mine because He died for me"
+          },
+          {
+            "dynamic": null,
+            "text": "He saved my soul, He set me free,"
+          },
+          {
+            "dynamic": null,
+            "text": "With joy I worship at His shrine,"
+          },
+          {
+            "dynamic": null,
+            "text": "And cry, “Praise God.\" I know He’s mine."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He's mine because He’s in my heart"
+          },
+          {
+            "dynamic": null,
+            "text": "And never, never will we part,"
+          },
+          {
+            "dynamic": null,
+            "text": "Just as the branch is to the vine,"
+          },
+          {
+            "dynamic": null,
+            "text": "I’m joined to Christ, I know He’s mine."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Soon day upon the street of gold"
+          },
+          {
+            "dynamic": null,
+            "text": "Mine eyes His glory shall behold"
+          },
+          {
+            "dynamic": null,
+            "text": "Then while His arms around me twine,"
+          },
+          {
+            "dynamic": null,
+            "text": "I’ll cry for joy, “I know He’s mine’’."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I knew He’s mine, this friend so dear,"
+        },
+        {
+          "dynamic": null,
+          "text": "He lives with me He’s ever near,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ten thousand charms, around Him shine."
+        },
+        {
+          "dynamic": null,
+          "text": "And, best of all, I know He’s mine."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 503,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ONJE ALE OLUWA",
+    "meter": "L.M. & Ref.",
+    "title": "E duro ninu ife mi.",
+    "scripture": "Jn. 15:9",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Kristi mimo, Oluwa mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife Re ju t’arayelo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ore otito li O je"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo mo pe Oluwa mi ni,"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "T’emi ni, O sa ku fun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "O gba mi, O si da mi n’de,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Pelu ayo ni mo nke pe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo ni fun Olorun mi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "T’emi ni, O ngbe okan mi"
+          },
+          {
+            "dynamic": null,
+            "text": "A ki y’o pinya tit’aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi eka l’ara ajara"
+          },
+          {
+            "dynamic": null,
+            "text": "Beni mo je l’ara Kristi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Lojo kan ni ’lu didan ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oju mi y’o ri ogo Re;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Nigbana un o ro mo l’orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o fo f’ayo p’On je t’emi."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Oun je t’emi, Ore mi owon,"
+        },
+        {
+          "dynamic": null,
+          "text": "O mba mi gbe nigbagbogbo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo didan wa yi I ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ju gbogbo re, Oun je t’emi."
+        }
+      ]
+    }
+  }
+}

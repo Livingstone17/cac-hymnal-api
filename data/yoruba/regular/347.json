@@ -1,0 +1,112 @@
+{
+  "id": 347,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ISIN & ADURA",
+  "meter": "8.7.8.7.D.",
+  "title": "Emi o si se awon ati ibiti o yi oke mi ka ni ibukun.",
+  "scripture": "Esek. 34:26",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olorun wa mbe larin wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati bukun gbogbo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo oju orun b’o ti su"
+        },
+        {
+          "dynamic": null,
+          "text": "Yo ro ojo ibukun;"
+        },
+        {
+          "dynamic": "f",
+          "text": "K’o de Oluwa, a be O"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’ojo Ibukun de;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa nduro, awa nduro,"
+        },
+        {
+          "dynamic": null,
+          "text": "M’okan gbogbo wa soji"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olorun wa mbe larinwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ile mimo yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon a nfe ‘tura okan wa"
+        },
+        {
+          "dynamic": null,
+          "text": "At’opo o’ofe Re"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Olorun wa mbe larin wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a mu ebe wa t’O wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ife Re ba le gberan"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati m’okan wa gbona."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesu fi ’bere wa fun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’ati fi ‘gbagbo kunle,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Jo si ferese anu Re"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o tu ’bukun sori wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

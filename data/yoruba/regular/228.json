@@ -1,0 +1,110 @@
+{
+  "id": 228,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE ATI IGBALA",
+  "meter": "9.8.9.7.& Rel .",
+  "title": "Nitori Omo mi yi ti ku, o si tun ye; O ti nu, a si ri i.",
+  "scripture": "Lk. 15:24",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Lekan, mo j’elese, sugbon mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti gba ’dariji l’od’Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ofe l’a fifun mi, mo si ri"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe O npa oro Re mo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo fi ’rele kunle l’ese Krist’"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo si mberu ’binu Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbat’ a si orun, ti mo ri"
+        },
+        {
+          "dynamic": null,
+          "text": "P’a ko ’ruko mi sile;"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Or’-ofe nikan l’o gba mi la,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo ki l’o de si okan mi"
+        },
+        {
+          "dynamic": null,
+          "text": "A ti dariji mi mo si mo"
+        },
+        {
+          "dynamic": null,
+          "text": "P’eJe Krist’ mu mi pe."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Oko titun t’a ko sile n’n’ogo"
+      },
+      {
+        "dynamic": null,
+        "text": "T’emi ni toto, t’emi"
+      },
+      {
+        "dynamic": null,
+        "text": "Awon angeli mimo nko ’rin na"
+      },
+      {
+        "dynamic": null,
+        "text": "Elese kan wa le"
+      },
+      {
+        "dynamic": null,
+        "text": "Tor’oko titun kan ti a ko n’n’ ogo"
+      },
+      {
+        "dynamic": null,
+        "text": "T’emi ni, toto temi,"
+      },
+      {
+        "dynamic": null,
+        "text": "Leyin ’dariji ese, orun ni mo nlo"
+      },
+      {
+        "dynamic": null,
+        "text": "Nko tun sako mo."
+      }
+    ]
+  }
+}

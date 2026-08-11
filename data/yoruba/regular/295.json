@@ -1,0 +1,128 @@
+{
+  "id": 295,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IJIYA ATI AGBELEBU KRISTI",
+  "meter": "8.8.8.D.",
+  "title": "Eniti On tikara Re fi ara Re Ru ese wa lori igi.",
+  "scripture": "I Pet. 2:24",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olorun Olufe, kinla!"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni aiku ti ’ku fun mi"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Omo ayeraye Baba"
+        },
+        {
+          "dynamic": null,
+          "text": "Ru gbogb’ese mi lor' igi;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Eni aiku ti ku fun mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa mi, l’a kan mo ’gi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Eyin ti nkoja lo, e wo"
+        },
+        {
+          "dynamic": "p",
+          "text": "B’eje ti nsan Sara Jesu!"
+        },
+        {
+          "dynamic": "cr",
+          "text": "£lese wo, Eleda ku,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Banuje kan ri bayi ri?"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Wa, k’a j’a nfani eje Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa mi l’a kan mo ’gi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A kan mo 'gi fun gbogbo wa"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a le pada t’Olorun lo;"
+        },
+        {
+          "dynamic": null,
+          "text": "E gba oto eri na gbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe, eje Jesu ti ra yin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lodo Re l’a le ri ’fiji;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa mi l’a kan mo’gi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Je k’a joko t’agbelebu,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Labe isun iwosan na,"
+        },
+        {
+          "dynamic": null,
+          "text": "K'a ka ohun gbogbo s'ofo"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a fi gbogbo okan wa fun,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "K’a ma ro eyi nikan pe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa mi l’a kan mo ’gi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

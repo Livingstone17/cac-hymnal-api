@@ -1,0 +1,96 @@
+{
+  "id": 373,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "EMI MIMO",
+  "meter": "C.M.",
+  "title": "IWO SO mi di aye gege bi oro Re",
+  "scripture": "OD 119:25.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Emi mimo ’Daba orun,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Wa li agbara Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko da inn ife mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "So okan tutu wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Wo ba ti nra pala nihin"
+        },
+        {
+          "dynamic": null,
+          "text": "Tafe ohun asan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan wa ko le fo ko LO"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko de b’ayo titi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oluwa ao ha wa titi"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ni kiku osi yi?"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife wa tutu be si O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tire tobi si wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Emi mimo ’Daba orun"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Wa ni agbara Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa da ’na ’fe, Olugbala"
+        },
+        {
+          "dynamic": null,
+          "text": "Tiwa o si gbina."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

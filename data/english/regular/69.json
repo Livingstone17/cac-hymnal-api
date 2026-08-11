@@ -1,0 +1,115 @@
+{
+  "id": 69,
+  "language": "english",
+  "type": "regular",
+  "category": "PRAISE AND ADORATION",
+  "meter": null,
+  "title": "How sweet the name of Jesus sounds",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "How sweet the name of Jesus sounds,"
+        },
+        {
+          "dynamic": null,
+          "text": "Blessed be the name of Lord;"
+        },
+        {
+          "dynamic": null,
+          "text": "It soothes my sorrows heals my wounds,"
+        },
+        {
+          "dynamic": null,
+          "text": "Blessed be the name of the Lord;"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "It makes the wounded spirit whole,"
+        },
+        {
+          "dynamic": null,
+          "text": "Blessed be the name of the Lord;"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Tis manna to the hungry soul,"
+        },
+        {
+          "dynamic": null,
+          "text": "Blessed be the name of the Lord."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "It soothes the troubled sinner’s breast,"
+        },
+        {
+          "dynamic": null,
+          "text": "Blessed be the name of the Lord;"
+        },
+        {
+          "dynamic": null,
+          "text": "It gives the weary sweetest rest,"
+        },
+        {
+          "dynamic": null,
+          "text": "Blessed be the name of the Lord;"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Then will I tell the sinners round,"
+        },
+        {
+          "dynamic": null,
+          "text": "Blessed be the name of the Lord;"
+        },
+        {
+          "dynamic": null,
+          "text": "What a dear saviour I have found;"
+        },
+        {
+          "dynamic": null,
+          "text": "Blessed be the name of the Lord."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Blessed be the name, blessed be the name,"
+      },
+      {
+        "dynamic": null,
+        "text": "Blessed be the name of the Lord;"
+      },
+      {
+        "dynamic": null,
+        "text": "Blessed be the name, blessed be the name,"
+      },
+      {
+        "dynamic": null,
+        "text": "Blessed be the name of the Lord."
+      }
+    ]
+  }
+}

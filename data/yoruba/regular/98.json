@@ -1,0 +1,159 @@
+{
+  "id": 98,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "C.M.",
+  "title": "Kili emi o san fun Oluwa nitori gbogbo ore Re si mi.",
+  "scripture": "OD. 116:12.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Kini un o fun Olorun mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun gbogbo anu Re?"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o gba ebun Re, un o si fi"
+        },
+        {
+          "dynamic": null,
+          "text": "Irele bere si."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ago or’-ofe igbala"
+        },
+        {
+          "dynamic": null,
+          "text": "L’emi o f’ope gba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o feyinti iieri Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Uno si wa f’ogo Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Loju awon eniyan Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni un o san eje mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Uno f’ara mi on ini mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi josin f’Olorun."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Baba, gbogb’ ohun ti mo ni"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo l’o fijinki mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo je omp Re laye yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo si ra mi pada."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Owo Re l’o da mi, lo si"
+        },
+        {
+          "dynamic": null,
+          "text": "Da mi n’de n’nu ese;"
+        },
+        {
+          "dynamic": null,
+          "text": "Anu Re t’o tu ide mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ti de mi mo O"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olorun Olodumare mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Uno ma kokiki Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Enu y’o ru ebo iyin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o kepe oko Re."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "E f’iyin f’OIorun ife"
+        },
+        {
+          "dynamic": null,
+          "text": "T'o f’ese mi ji mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi ao pelu ’jo toke"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko orin ti orun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

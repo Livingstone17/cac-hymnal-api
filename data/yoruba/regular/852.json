@@ -1,0 +1,115 @@
+{
+  "id": 852,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "10.10.10.7. & Ref.",
+  "title": "E wa S’odo mi gbogbo enyin ti a di eru wuwo le lori, Emi o fi isimi fun yin.",
+  "scripture": "Mat. 11:28",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "B i eru ese ba nwo O l’orun,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ore kan mbe to nm’imi alafia;"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O si nmu k’ailera n’isegun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu l’Oret’iwo nfe."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ninu irin ajo re li aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "On li Ore to le ran o l’owo;"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ayo l’okan to simi le Jesu."
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu l’Ore t’iwo nfe."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "’Gbati 'danwo ba okan re jagun,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Or’ ofe Re bori gbogbo ibi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbekele Ore ti ko le da O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu l’Oret’iwo nfe."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "’Gbati ’kuku okunkun yi o ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni igbekele ore-ofe Re;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ore nla yi yo mu imole wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu l’ore t’iwo nfe"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "Jesu l’Ore t’iwo n fe (ara mi)"
+      },
+      {
+        "dynamic": null,
+        "text": "Jesu ni Ore toto (oto)"
+      },
+      {
+        "dynamic": null,
+        "text": "Fi Jesu s’ore; si gbeke re l’E,"
+      },
+      {
+        "dynamic": null,
+        "text": "N’tori Jesu l’Ore toto."
+      }
+    ]
+  }
+}

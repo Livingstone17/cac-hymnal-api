@@ -1,0 +1,160 @@
+{
+  "id": 900,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IYASIMIMO ILE OLORUN",
+  "meter": "6.5.6.5.D.",
+  "title": "Nitoriti afi ipile re sole lori apata.",
+  "scripture": "Mat. 7:25",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Kristi ni ipile"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile t’a nko yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’odi re je ’gbala"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ona re je ’yin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki iloro sowon"
+        },
+        {
+          "dynamic": null,
+          "text": "L’oju Oluwa;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’okan awon ti nsin"
+        },
+        {
+          "dynamic": null,
+          "text": "Nihin je mimo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Nihin ni k’Emi Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma gbp eje wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’alaisan r’iwosan,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a m’asako bo;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’onirobinuje"
+        },
+        {
+          "dynamic": null,
+          "text": "Ri ’dariji gba;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’awon t’o ti pinya"
+        },
+        {
+          "dynamic": null,
+          "text": "Tun ni irepo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jeki a ri eri"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe, Ombe nihin;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’awon t’a de l’ewon"
+        },
+        {
+          "dynamic": null,
+          "text": "D’ominira nihin;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "K’imole tan nihin"
+        },
+        {
+          "dynamic": null,
+          "text": "Si awon Tire."
+        },
+        {
+          "dynamic": null,
+          "text": "Lati gbe wa soke"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ohun t’orun."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Nihin ni k’a juba"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun Baba"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati Kristi Omo"
+        },
+        {
+          "dynamic": null,
+          "text": "Pel’Emi mimo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi gbogbo eda"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o wole fun O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti won o ma yin O;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa aye."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

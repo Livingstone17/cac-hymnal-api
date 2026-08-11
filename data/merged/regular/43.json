@@ -1,0 +1,230 @@
+{
+  "id": 43,
+  "type": "regular",
+  "english": {
+    "id": 43,
+    "language": "english",
+    "type": "regular",
+    "category": "THE LORD'S DAY & WORSHIP",
+    "meter": null,
+    "title": "0 Lord our God hear Thou our pray’r",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "0 Lord our God hear Thou our pray’r In this Thy house on this Thy day"
+          },
+          {
+            "dynamic": null,
+            "text": "And own as grateful sacrifice Let our song be acceptable."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Sweet is Thy rest, 0 Lord my God"
+          },
+          {
+            "dynamic": null,
+            "text": "But there's a greater rest above"
+          },
+          {
+            "dynamic": null,
+            "text": "Still, with expectation of joy"
+          },
+          {
+            "dynamic": null,
+            "text": "Thus our thirsty soul now desire"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "No more fatigue, no more labour"
+          },
+          {
+            "dynamic": null,
+            "text": "Nor sin, nor death shall reach the place"
+          },
+          {
+            "dynamic": null,
+            "text": "’Die voice of pain shall not sound there"
+          },
+          {
+            "dynamic": null,
+            "text": "Which warble from Immortal tongue"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "No rude alarms of ranging foes"
+          },
+          {
+            "dynamic": null,
+            "text": "The rest without anxiety"
+          },
+          {
+            "dynamic": null,
+            "text": "The daylight will not be dark there"
+          },
+          {
+            "dynamic": null,
+            "text": "But sacred day, eternal noon."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O long expected day begin"
+          },
+          {
+            "dynamic": null,
+            "text": "Dawn on this realms of world of pain"
+          },
+          {
+            "dynamic": null,
+            "text": "With joy we shall walk path of joy"
+          },
+          {
+            "dynamic": null,
+            "text": "And sleep in death to rest with Lord."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 43,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "L.M",
+    "title": "Oluwa yio fun ni li ore-ofe ati ogo: ko si ohun rere ti yio fa Sehin lowo awon ti nrin dede.",
+    "scripture": "OD 84:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Oluwa gbo adura wa"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu le Re l’ojo mimo li;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi ebo ope n’ile yi"
+          },
+          {
+            "dynamic": null,
+            "text": "K’orin wa je itewogba."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Oluwa, isimi Re dun"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon t’oke ju t’aye lo; Sibe"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu ‘reti ayo"
+          },
+          {
+            "dynamic": null,
+            "text": "Li okan ongbe wa nsare."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ko si are, ko si ise,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ese, iku ki y’o de ‘be,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun irora ki y’o dun"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibiti ahon aiku wa."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ko si adagiri ota,"
+          },
+          {
+            "dynamic": null,
+            "text": "Isimi laisi aniyan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oju ojo ko su nibe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Osan gangan ayeraye."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Bere, Ojo t’a ti nreti,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo si aye irora yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ao f’ayo rin l’ona t’ayo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ao si sun ninu Oluwa"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

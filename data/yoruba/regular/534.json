@@ -1,0 +1,33 @@
+{
+  "id": 534,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "L.M.",
+  "title": "Gbogbo eda Olorun li o dara bi a ba fi ope gba a.",
+  "scripture": "I Tim. 4:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A’fope fun O, Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun onje wa, at’ebun mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi onje orun b’okan wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Onje iye lat’ oke wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

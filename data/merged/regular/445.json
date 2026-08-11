@@ -1,0 +1,250 @@
+{
+  "id": 445,
+  "type": "regular",
+  "english": {
+    "id": 445,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE AND THANKSGIVING",
+    "meter": null,
+    "title": "O God of our salvation",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O God of our salvation,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our Spirit, soul and life,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our health, shield and defender,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our everlasting peace."
+          },
+          {
+            "dynamic": null,
+            "text": "We Thy children humbly stand"
+          },
+          {
+            "dynamic": null,
+            "text": "To glorify Thy name,"
+          },
+          {
+            "dynamic": null,
+            "text": "For the great gift you bestow"
+          },
+          {
+            "dynamic": null,
+            "text": "Through Jesus Christ Thy Son."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Our hearts are filled with praises"
+          },
+          {
+            "dynamic": null,
+            "text": "For all Thy ceaseless care,"
+          },
+          {
+            "dynamic": null,
+            "text": "On all of Thy dear children"
+          },
+          {
+            "dynamic": null,
+            "text": "Scattered all o’er the world."
+          },
+          {
+            "dynamic": null,
+            "text": "We implore Thee to help us"
+          },
+          {
+            "dynamic": null,
+            "text": "Continue in Thy will,"
+          },
+          {
+            "dynamic": null,
+            "text": "And that our light may so shine"
+          },
+          {
+            "dynamic": null,
+            "text": "Upon the whole wide world."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Glory to God the Father,"
+          },
+          {
+            "dynamic": null,
+            "text": "Glory to God the Son,"
+          },
+          {
+            "dynamic": null,
+            "text": "To Holy Ghost give glory,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ever blessed Three-in-one."
+          },
+          {
+            "dynamic": null,
+            "text": "Accept our songs of praises,"
+          },
+          {
+            "dynamic": null,
+            "text": "Also the prayer we bring,"
+          },
+          {
+            "dynamic": null,
+            "text": "For the great gift you bestow"
+          },
+          {
+            "dynamic": null,
+            "text": "Through Jesus Christ Thy Son."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 445,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "7.6.7.6.D.",
+    "title": "Beli awa, eniyan Re ati agutan papa Re yio mafi ope fun O lailai, awa o ma fi iyin Re han lati irandiran.",
+    "scripture": "OD. 79:13",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Oorun igbala wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi at’iye wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ilera at’abo wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ alafia wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa omo Re duro"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati f’iyin fun O"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ebun nla t’O fun wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu Kristi Jesu."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Okan wa kun fun ope"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ’toju ’gbagbogbo"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ori awon omo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni gbogbo agbaye."
+          },
+          {
+            "dynamic": "mf",
+            "text": "Awa mbe O jek’awa"
+          },
+          {
+            "dynamic": null,
+            "text": "Le duro n’nu’fe Re;"
+          },
+          {
+            "dynamic": "f",
+            "text": "K’imole wa le ma tan"
+          },
+          {
+            "dynamic": null,
+            "text": "Yi gbogbo aye ka."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "ff",
+            "text": "Ogo f’Olorun Baba,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ Olorun Omo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu Olorun Emi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Metalokan laelae;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jo gba orin iyin wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati adura wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ebun nla t’O fun wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu Kristi Jesu."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

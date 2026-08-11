@@ -1,0 +1,324 @@
+{
+  "id": 489,
+  "type": "regular",
+  "english": {
+    "id": 489,
+    "language": "english",
+    "type": "regular",
+    "category": "BAPTISM",
+    "meter": "7.6.7.6.D.",
+    "title": "The voice that sound in desert",
+    "scripture": "Luke 3:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The voice that sounds in desert,"
+          },
+          {
+            "dynamic": null,
+            "text": "It's the voice of watchman;"
+          },
+          {
+            "dynamic": null,
+            "text": "Hark as the voice now calling,"
+          },
+          {
+            "dynamic": null,
+            "text": "Calling for repentance."
+          },
+          {
+            "dynamic": null,
+            "text": "The voice as it was sounding,"
+          },
+          {
+            "dynamic": null,
+            "text": "Art thou not now concern’d?"
+          },
+          {
+            "dynamic": null,
+            "text": "And why, O brothers, sisters,"
+          },
+          {
+            "dynamic": null,
+            "text": "Do you feel unconcerned?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Kingdom is now at hand,"
+          },
+          {
+            "dynamic": null,
+            "text": "The Kingdom of our Lord;"
+          },
+          {
+            "dynamic": null,
+            "text": "And those that wash their garments"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall sit on royal throne."
+          },
+          {
+            "dynamic": null,
+            "text": "Why do you feel unconcerned"
+          },
+          {
+            "dynamic": null,
+            "text": "To the voice of watchman,"
+          },
+          {
+            "dynamic": null,
+            "text": "Which sounds now to thee dearly,"
+          },
+          {
+            "dynamic": null,
+            "text": "Seeking for repentance?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Abana and Pharpar stream,"
+          },
+          {
+            "dynamic": null,
+            "text": "They may be clean water;"
+          },
+          {
+            "dynamic": null,
+            "text": "But the command of cleansing"
+          },
+          {
+            "dynamic": null,
+            "text": "is in river Jordan."
+          },
+          {
+            "dynamic": null,
+            "text": "Throw all thy thoughts to one side,"
+          },
+          {
+            "dynamic": null,
+            "text": "And do the will of God;"
+          },
+          {
+            "dynamic": null,
+            "text": "Now descend into this stream,"
+          },
+          {
+            "dynamic": null,
+            "text": "And wash and be thou clean."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "What’s now keeping you waiting?"
+          },
+          {
+            "dynamic": null,
+            "text": "What can be your excuse?"
+          },
+          {
+            "dynamic": null,
+            "text": "Behold the stream and thy John,"
+          },
+          {
+            "dynamic": null,
+            "text": "All things are now ready."
+          },
+          {
+            "dynamic": null,
+            "text": "You have argued for long time,"
+          },
+          {
+            "dynamic": null,
+            "text": "Will you die with your pride?"
+          },
+          {
+            "dynamic": null,
+            "text": "Sinners hear the watchman’s voice,"
+          },
+          {
+            "dynamic": null,
+            "text": "And come to repentance."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 489,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "7.6.7.6.D.",
+    "title": "On wasi baptisimu ironunpiwada fun imukuro ese.",
+    "scripture": "Lk3:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ohun ti ndun l’aginju,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun alore ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbo b’o ti ndun rara pe,"
+          },
+          {
+            "dynamic": null,
+            "text": "“E ronupiwada”"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun na ko ha dun to?"
+          },
+          {
+            "dynamic": null,
+            "text": "Ipe na ko kan O?,"
+          },
+          {
+            "dynamic": null,
+            "text": "Kil’ o se, arakunrin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti o ko fi mira?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "“Ijoba ku si dede”"
+          },
+          {
+            "dynamic": null,
+            "text": "Ijoba Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon t'o ti fo ‘so won"
+          },
+          {
+            "dynamic": null,
+            "text": "Nikan ni yio gunwa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ese t’o ko fi nani"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun alore yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ndun l’eti re tantan"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe, “Ronupiwada?”"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Abana eplu Farpar;"
+          },
+          {
+            "dynamic": null,
+            "text": "Le je odo mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon ase ‘wenumo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jordan’ nikan l’o ni;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ju ero re s’apakan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Se ase Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa sinu adagun yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "We, k’o si di mimo."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Kin’ iba da o duro?"
+          },
+          {
+            "dynamic": null,
+            "text": "Awawi kan ko si;"
+          },
+          {
+            "dynamic": null,
+            "text": "W’odo, wo Johannu re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun gbogbo setan:"
+          },
+          {
+            "dynamic": null,
+            "text": "O pe ti o ti njiyan,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ha ba Emi ku?"
+          },
+          {
+            "dynamic": null,
+            "text": "Elese, gbo alore,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si ronupiwada"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

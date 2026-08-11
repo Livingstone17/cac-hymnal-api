@@ -1,0 +1,117 @@
+{
+  "id": 119,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "C.M",
+  "title": "Nitori ti o ti be awOn eniyan Rewo; 0 si da won ni ide",
+  "scripture": "Lk. 1:68.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gbo ’gbe ayo! Oluwa de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu t’a se ’leri;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki gbogbo okan mura de,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ohun mura korin."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O de lati t’onde sile"
+        },
+        {
+          "dynamic": null,
+          "text": "L’oko eru esu,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "’Lekun ide fo n’waju Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Sekeseke ’rin da."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O de larin ’baje aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati tan ’mole Re."
+        },
+        {
+          "dynamic": null,
+          "text": "Lati mu k’awon afoju"
+        },
+        {
+          "dynamic": null,
+          "text": "Le foju won riran."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ode,’Tunu fokan’rora,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwosan f’agbogbe!"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Pelu ’sura or’ofe Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun awon talaka."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Hosana, Oba alafia,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ao kede bibo Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo orun y’o ma korin"
+        },
+        {
+          "dynamic": null,
+          "text": "Oruko t’a feran."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

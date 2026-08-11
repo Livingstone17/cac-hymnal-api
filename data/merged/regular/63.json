@@ -1,0 +1,196 @@
+{
+  "id": 63,
+  "type": "regular",
+  "english": {
+    "id": 63,
+    "language": "english",
+    "type": "regular",
+    "category": "THE LORD'S DAY & WORSHIP",
+    "meter": null,
+    "title": "How our hearts long for Thee",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "How our hearts long for Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou hallowed day of rest"
+          },
+          {
+            "dynamic": null,
+            "text": "All the week long, we long for Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou hallowed day of rest."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou hast taught us to know"
+          },
+          {
+            "dynamic": null,
+            "text": "Christ rose up from the dead,"
+          },
+          {
+            "dynamic": null,
+            "text": "All the week long, we long for thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou hallowed day of rest."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Telling us we shall rise"
+          },
+          {
+            "dynamic": null,
+            "text": "As Jesus also rose"
+          },
+          {
+            "dynamic": null,
+            "text": "All the week long, we long for thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou hallowed day of rest."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We heard of heav’nly rest"
+          },
+          {
+            "dynamic": null,
+            "text": "The peaceful land of God"
+          },
+          {
+            "dynamic": null,
+            "text": "The blessing of the holy men"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou hallowed day of rest."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 63,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "S.M",
+    "title": "Won nkigbe li ohun rara, wipe, Yio ti pe to Oluwa?",
+    "scripture": "Ifi 6:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Abe a fe ri O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ojo ‘simi rere"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo ose a ma wipe"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo o ti pe to?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O ko wa pe Kristi"
+          },
+          {
+            "dynamic": "F",
+            "text": "Jinde ninu oku;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo ose a ma wipe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo o ti po to?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O so t’ajinde wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Gege bi ti Jesu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo ose a a wipe;"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo o ti o pe to?"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Iwo so t’isimi,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ilu alafia;"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ibukun eniyan mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo o ti pe to!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

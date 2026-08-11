@@ -1,0 +1,128 @@
+{
+  "id": 676,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBEKELE",
+  "meter": "7.7.7. D.",
+  "title": "On Opa mi mo ninu ago Re.",
+  "scripture": "OD. 27:5",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Apata ayeraye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Se ibi isadi mi;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Je ki omi on eje"
+        },
+        {
+          "dynamic": null,
+          "text": "T'osan lati iha Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Se iwosan f’ese mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "K'o si so mi di mimo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "K’ise ise oWO mi"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o le mu ofin Re se,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’itara mi ko l’are"
+        },
+        {
+          "dynamic": null,
+          "text": "T’omije mi nsan titi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won ko to fun etutu"
+        },
+        {
+          "dynamic": null,
+          "text": "'Wo nikan l'o le gbala."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ko s'ohun ti mo mu wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ro mo agbelebu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo wa k’od'aso bo mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo nwo O fun iranwo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo wa sib'orisun ni,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "We mi, Olugbala mi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "'Gbati emi mi ba pin,"
+        },
+        {
+          "dynamic": "p",
+          "text": "T'iku ba p'oju mi de,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ti mba lo s’aye aimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nri O n’ite ’dajo;"
+        },
+        {
+          "dynamic": "di",
+          "text": "Apata ayeraye"
+        },
+        {
+          "dynamic": "pp",
+          "text": "Se ibi isadi mi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

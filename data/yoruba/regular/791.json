@@ -1,0 +1,135 @@
+{
+  "id": 791,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "7.6.7.6. & Ref.",
+  "title": "Efi ayo sin Oluwa.",
+  "scripture": "OD. 100:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "J e oloto s’Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O femi Re fun o;"
+        },
+        {
+          "dynamic": null,
+          "text": "'Ninu ewu at’ibi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je akoni toto."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "J’oloto nibikibi,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ojo tabi l’erun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lo sibi to nto O si;"
+        },
+        {
+          "dynamic": null,
+          "text": "N’igbadun, n’irora."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Mase sise imele."
+        },
+        {
+          "dynamic": "mf",
+          "text": "Duro gbonin n’ipa Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu oro na yara de"
+        },
+        {
+          "dynamic": null,
+          "text": "Tao ni ’segun pipe."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "J’oloto bi agbara"
+        },
+        {
+          "dynamic": null,
+          "text": "Okunkun yi o ka;"
+        },
+        {
+          "dynamic": null,
+          "text": "Angel Re y’o ma so o,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ipa Re l’orin re."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "J’oloto si Jesu,"
+      },
+      {
+        "dynamic": null,
+        "text": "Gb’asia Re soke n’bi gbogbo"
+      },
+      {
+        "dynamic": null,
+        "text": "J’oloto si Jesu;"
+      },
+      {
+        "dynamic": null,
+        "text": "Je akoni lati sise;"
+      },
+      {
+        "dynamic": "cr",
+        "text": "Nigba t’ija ba sile"
+      },
+      {
+        "dynamic": null,
+        "text": "Gbekele Olorun Re;"
+      },
+      {
+        "dynamic": null,
+        "text": "Sise rere;"
+      },
+      {
+        "dynamic": "mf",
+        "text": "Korin ’yin Re;"
+      },
+      {
+        "dynamic": null,
+        "text": "J’oloto s’Oba re."
+      }
+    ]
+  }
+}

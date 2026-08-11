@@ -1,0 +1,193 @@
+{
+  "id": 230,
+  "type": "regular",
+  "english": {
+    "id": 230,
+    "language": "english",
+    "type": "regular",
+    "category": "GRACE AND PARDON",
+    "meter": "11.10.11.8.",
+    "title": "If all my sins could be written down",
+    "scripture": "Luke 7:47",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "If all my sins could be written down,"
+          },
+          {
+            "dynamic": null,
+            "text": "So I might their blackness see,"
+          },
+          {
+            "dynamic": null,
+            "text": "No joy of earth could my sorrows drown,"
+          },
+          {
+            "dynamic": null,
+            "text": "But God has forgiven me."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "If I could measure from west to east,"
+          },
+          {
+            "dynamic": null,
+            "text": "To see where my sins might be,"
+          },
+          {
+            "dynamic": null,
+            "text": "I could not find them the worst or least,"
+          },
+          {
+            "dynamic": null,
+            "text": "For God has forgiven me."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Since God remembers my sins no more,"
+          },
+          {
+            "dynamic": null,
+            "text": "But buried them in the sea,"
+          },
+          {
+            "dynamic": null,
+            "text": "I'll sing His praises, His name adore,"
+          },
+          {
+            "dynamic": null,
+            "text": "For God has forgiven me."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "He blotted them out with His precious blood,"
+        },
+        {
+          "dynamic": null,
+          "text": "He wash’d my sins away,"
+        },
+        {
+          "dynamic": null,
+          "text": "And now I belong to the Lord for aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "And He is mine today."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 230,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "9.1.9.1. & Ref",
+    "title": "A dari ese re ti o po ji o",
+    "scripture": "Lk. 7:47",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "B i a ba ko ese mi sile,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nsi ri b’o ti po to,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ibanuje mi yo ti po to,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbpn Baba ti we mi,"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Bi mo ba le wo yika kiri"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati wa ese mi ri,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nko le ri okan soso n’nu re"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo ti gba idariji."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Baba ko ranti ese mi mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won ti lo s’okun ’gbagbe."
+          },
+          {
+            "dynamic": null,
+            "text": "Uno korin iyin s’oruko Re"
+          },
+          {
+            "dynamic": null,
+            "text": "O sa ti dariji mi."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "O f eje Re ’yebiye we mi mo"
+        },
+        {
+          "dynamic": "p",
+          "text": "O ko ese milo,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Nisisiyi mo di t’Oluwa laelae"
+        },
+        {
+          "dynamic": null,
+          "text": "On na si jetemi."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "id": 783,
+  "type": "regular",
+  "english": {
+    "id": 783,
+    "language": "english",
+    "type": "regular",
+    "category": "WORSHIP AND PRAISE",
+    "meter": "L.M.",
+    "title": "God of my life, through all my days",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "God of my life, through all my days,"
+          },
+          {
+            "dynamic": null,
+            "text": "My grateful powers shall sound Thy praise;"
+          },
+          {
+            "dynamic": null,
+            "text": "My song shall wake with opening light,"
+          },
+          {
+            "dynamic": null,
+            "text": "And cheer the dark and silent night."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When anxious cares would break my rest,"
+          },
+          {
+            "dynamic": null,
+            "text": "And griefs would tear my throbbing breast,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy tuneful praises, raised on high,"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall check the murmur and the sigh."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When death o’er nature shall prevail,"
+          },
+          {
+            "dynamic": null,
+            "text": "And all its powers of language fail,"
+          },
+          {
+            "dynamic": null,
+            "text": "Joy through my swimming eyes shall break,"
+          },
+          {
+            "dynamic": null,
+            "text": "And mean the thanks I cannot speak."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "But O! when that last conflict’s o’er,"
+          },
+          {
+            "dynamic": null,
+            "text": "And I am chained to earth no more,"
+          },
+          {
+            "dynamic": null,
+            "text": "With what glad accents shall I rise"
+          },
+          {
+            "dynamic": null,
+            "text": "To join the music of the skies!"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Soon shall I learn the exalted strains"
+          },
+          {
+            "dynamic": null,
+            "text": "Which echo through the heavenly plains;"
+          },
+          {
+            "dynamic": null,
+            "text": "And emulate, with joy unknown,"
+          },
+          {
+            "dynamic": null,
+            "text": "The glowing seraphs round the throne."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The cheerful tribute will I give,"
+          },
+          {
+            "dynamic": null,
+            "text": "Long as a deathless soul shall live;"
+          },
+          {
+            "dynamic": null,
+            "text": "A work so sweet, a theme so high,"
+          },
+          {
+            "dynamic": null,
+            "text": "Demands and crowns eternity."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 783,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "L.M.",
+    "title": "Iyin Oluwa yio ma wa li enu mi titi lae.",
+    "scripture": "OD. 34:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olorun, gbogbo ojo mi"
+          },
+          {
+            "dynamic": null,
+            "text": "L’emi o fi ope yin O;"
+          },
+          {
+            "dynamic": null,
+            "text": "Orin mi yo ba ’mole ji,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yo mu okun oru tuka."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "B’aniyan fe ba ’simi je"
+          },
+          {
+            "dynamic": null,
+            "text": "T’edun fe ba mi n’inu je,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Orin iyin Re t’emi nko"
+          },
+          {
+            "dynamic": null,
+            "text": "Yo ko ’kedun na n’ijanu."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "’Gba ’ku ba bori ara mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti gbogbo ipa ede pin;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Oju mi yo kun fun ayo"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ope t’emi ko le so."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Sugbon ’gbat’ija ’keyin tan"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ago ara ba bo sile;"
+          },
+          {
+            "dynamic": null,
+            "text": "Tayotayo ni un o goke"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati gbe orin ti orun."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Emi o ko orin giga"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ndun larin ode orun:"
+          },
+          {
+            "dynamic": null,
+            "text": "Em’o f’ayo to apere"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon angel to y’ite ka."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Uno ma sin O tayotayo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi emi mi yo ti wa lae;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ise didun, orin giga,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yo je ipin ayeraye."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

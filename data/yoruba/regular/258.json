@@ -1,0 +1,160 @@
+{
+  "id": 258,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBEKELE ATI ITUNU",
+  "meter": "7.7.7.7.D.",
+  "title": "Jesu Oluf'okan mi",
+  "scripture": "OD. 143:9",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Jesu Oluf’okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki nsala s’aya Re,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Sa t’irumi sunmo mi."
+        },
+        {
+          "dynamic": null,
+          "text": "Sa ti iji nfe soke;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Pa mi mo, Olugbala"
+        },
+        {
+          "dynamic": null,
+          "text": "Tit’ iji aye y’o pin,"
+        },
+        {
+          "dynamic": "di",
+          "text": "To mi lo s’ebute Re,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Nikeyin, gba Okan mi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Abo mi, emi ko ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "IWO l’okan mi ro mo;"
+        },
+        {
+          "dynamic": "di",
+          "text": "Ma femi nikan sile;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba, mi si tu mi ninu,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Iwo ni mo gbekele;"
+        },
+        {
+          "dynamic": null,
+          "text": "IWO n’iranlowo mi;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ma sai fiye apa Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Dabo b’ori aibo mi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Krist’ ’Wo nikan ni mo fe;"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu Re mo r’ohun gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Gb’eni to subu dide,"
+        },
+        {
+          "dynamic": null,
+          "text": "W’alaisan, to afoju,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ododo l’oruko Re,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Alais’ododo l’emi"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo kun fun ese pupo,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Iwo kun fun ododo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "’WO l’opo ore-ofe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati fi bo ese mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki omi iwosan"
+        },
+        {
+          "dynamic": null,
+          "text": "We inu Okan mi mo;"
+        },
+        {
+          "dynamic": "f",
+          "text": "IWO l’orisun iye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki mbu n’nu Re l’ofe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ru jade n’nu okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si iye ainipekun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,157 @@
+{
+  "id": 529,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "6.6.6.6.8.8.",
+  "title": "Ma wi, Oluwa, nitori iranse Re n gbo.",
+  "scripture": "I Sam. 3:9",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "‘Gbati Samuel’ ji"
+        },
+        {
+          "dynamic": null,
+          "text": "To gbo ohun Eleda"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni gbolohun kokan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo re ti po to!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibukun ni f’omo t’o ri"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun nitosi re be."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "B’Olorun ba pe mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe, On li Ore mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo mi y’o ti to,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o si f’eti sile;"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o sa f’ese t’o kere ju"
+        },
+        {
+          "dynamic": null,
+          "text": "B’Olorun sunmo ‘tosi be."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ko ha nba ni soro?"
+        },
+        {
+          "dynamic": null,
+          "text": "Beni, n’nu oro Re"
+        },
+        {
+          "dynamic": null,
+          "text": "O n pe mi lati wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun Samuel,"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu Iwe na ni mo ka pe"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun Samuel npe mi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo le l’ori pamo"
+        },
+        {
+          "dynamic": null,
+          "text": "S'abe itoju Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo mo p’Olorun mbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "L'odo mi n ‘gbagbogbo;"
+        },
+        {
+          "dynamic": null,
+          "text": "O ye k’eru ese ba mi"
+        },
+        {
+          "dynamic": null,
+          "text": "N’tor’Olorun sunmo ’tosi."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "‘Gba mba nka oro Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nwi ni Samuel pe"
+        },
+        {
+          "dynamic": null,
+          "text": "\"Ma wi, Oluwa mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi y’o gbo Tire”"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba mo ba si wa nile Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma wi, ’tori ’ranse Re ngbo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

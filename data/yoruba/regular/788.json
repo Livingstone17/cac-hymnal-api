@@ -1,0 +1,96 @@
+{
+  "id": 788,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "C.M.",
+  "title": "Won sijoko li ese re; olukuluku yio gba ninu oro re.",
+  "scripture": "Deut. 33:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Enit’eje Jesu we mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko ni fi ese se;"
+        },
+        {
+          "dynamic": null,
+          "text": "A pa wa mo l’owo Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "A si nrerin ewu."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "L’oniruru ona ’yanu"
+        },
+        {
+          "dynamic": null,
+          "text": "L’OWO Re ndabobo"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon mimo, t’o gbekele"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbala Re nikan."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Woli, Alufa, Oba wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "A f ayo juba Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "A si nfirele gba eko"
+        },
+        {
+          "dynamic": null,
+          "text": "Li abe ese Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oro Re nfi iye fun ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ibukun orun,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Jeki mana ife Re bo"
+        },
+        {
+          "dynamic": null,
+          "text": "Sinu okan gbogbo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

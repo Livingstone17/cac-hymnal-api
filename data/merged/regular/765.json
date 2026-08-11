@@ -1,0 +1,192 @@
+{
+  "id": 765,
+  "type": "regular",
+  "english": {
+    "id": 765,
+    "language": "english",
+    "type": "regular",
+    "category": "PILGRIM'S JOURNEY",
+    "meter": "11.7.10.8.&Ref",
+    "title": "I must needs go home by the way of the cross",
+    "scripture": "Mk. 10:21",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I must needs go home by the way of the cross,"
+          },
+          {
+            "dynamic": null,
+            "text": "There's no other way but this;"
+          },
+          {
+            "dynamic": null,
+            "text": "I shall ne’er get sight of the Gates of Light,"
+          },
+          {
+            "dynamic": null,
+            "text": "If the way of the cross I miss."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I must needs go on in the blood-sprinkled way,"
+          },
+          {
+            "dynamic": null,
+            "text": "The path that the Saviour trod,"
+          },
+          {
+            "dynamic": null,
+            "text": "If I ever climb to the heights sublime,"
+          },
+          {
+            "dynamic": null,
+            "text": "Where the soul is at home with God,"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Then I bid farewell to the way of the world,"
+          },
+          {
+            "dynamic": null,
+            "text": "To walk in it never more;"
+          },
+          {
+            "dynamic": null,
+            "text": "For my Lord says \"Come,” and I seek my home,"
+          },
+          {
+            "dynamic": null,
+            "text": "Where He waits at the open door"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "The way of the cross leads home,"
+        },
+        {
+          "dynamic": null,
+          "text": "The way of the cross leads home;"
+        },
+        {
+          "dynamic": null,
+          "text": "It is sweet to know, as I onward go,"
+        },
+        {
+          "dynamic": null,
+          "text": "The way of the cross leads home."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 765,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "11.7.10.8. & Ref.",
+    "title": "Gbe agbelebu ki o si ma to mi lehin",
+    "scripture": "Mk. 10:21",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "O n’agbelebu ni mo ni ba lo ’le,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko tun si ona mi mo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Un ko ni de enu ona ogo na"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi mo ba so ona yi nu"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo ni lati rin l’ona ta f’eje won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ona t’Olugbala rin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi mo ba fe g’oke lo si orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibiti okan gbe nsimi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "’Gbana uno ki aye pe, “O digbose”"
+          },
+          {
+            "dynamic": null,
+            "text": "Un ko tun rin l’ona re mo;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Tori Kristi duro l’enu ona"
+          },
+          {
+            "dynamic": null,
+            "text": "O si npe mi pe, “Wa ma bo”."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ona agbelebu yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o lo si ile ogo (tara)"
+        },
+        {
+          "dynamic": null,
+          "text": "O dun ki nmo bi mo ti nrin lo pe,"
+        },
+        {
+          "dynamic": null,
+          "text": "On nikan l’ona ile."
+        }
+      ]
+    }
+  }
+}

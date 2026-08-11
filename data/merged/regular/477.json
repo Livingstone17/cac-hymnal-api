@@ -1,0 +1,250 @@
+{
+  "id": 477,
+  "type": "regular",
+  "english": {
+    "id": 477,
+    "language": "english",
+    "type": "regular",
+    "category": "BAPTISM",
+    "meter": "7.7.7.7.D.",
+    "title": "Jesus who came, down to save",
+    "scripture": "Matt 3:17",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus who came, down to save,"
+          },
+          {
+            "dynamic": null,
+            "text": "Went down to River Jordan;"
+          },
+          {
+            "dynamic": null,
+            "text": "He came out from the water,"
+          },
+          {
+            "dynamic": null,
+            "text": "And we know Him as God’s Son,"
+          },
+          {
+            "dynamic": null,
+            "text": "Through the Father’s voice from heav’n"
+          },
+          {
+            "dynamic": null,
+            "text": "And the descent of the dove;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus Christ, my great guide,"
+          },
+          {
+            "dynamic": null,
+            "text": "I would be baptised like thee."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In the garden, where He prayed,"
+          },
+          {
+            "dynamic": null,
+            "text": "Grief o'erflow’d Him like a flood;"
+          },
+          {
+            "dynamic": null,
+            "text": "On the cross of Calvary,"
+          },
+          {
+            "dynamic": null,
+            "text": "There, the Saviour died for me."
+          },
+          {
+            "dynamic": null,
+            "text": "Nail’d together with the Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "My hope is that, Jesus died;"
+          },
+          {
+            "dynamic": null,
+            "text": "I have my place by His feet,"
+          },
+          {
+            "dynamic": null,
+            "text": "I suffer all things for Him."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In a new tomb was He laid,"
+          },
+          {
+            "dynamic": null,
+            "text": "He, the fear and dread removed;"
+          },
+          {
+            "dynamic": null,
+            "text": "He, the stone grave could not hold,"
+          },
+          {
+            "dynamic": null,
+            "text": "And we are glorified for aye;"
+          },
+          {
+            "dynamic": null,
+            "text": "I would be buried with Christ,"
+          },
+          {
+            "dynamic": null,
+            "text": "As the ordinance I partake,"
+          },
+          {
+            "dynamic": null,
+            "text": "As I’m raised from the water,"
+          },
+          {
+            "dynamic": null,
+            "text": "A new life with God to live."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 477,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "7.7.7.7.D.",
+    "title": "Eyi ni ayanfe omo mi, Eni ti inu mi dun si gidigidi.",
+    "scripture": "Mat. 3:17",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Jesu ti o gba mi la"
+          },
+          {
+            "dynamic": null,
+            "text": "WO ’nu odo Jordani;"
+          },
+          {
+            "dynamic": null,
+            "text": "O jade kuro n’nu re,"
+          },
+          {
+            "dynamic": null,
+            "text": "A si m’O’l’Om’Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa ohun ’fe Baba,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’iwa le adaba;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu Oluto t'emi"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi Re mo fe ’tebomi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "pp",
+            "text": "Nin’ogba ibanuje"
+          },
+          {
+            "dynamic": null,
+            "text": "Bo okan Re bi omi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni Kalfari l’origi"
+          },
+          {
+            "dynamic": null,
+            "text": "A! ni Jesu ku fun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "A kan mi po pelu Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Reti mi ni pe O ku;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo ni ’po mi lese Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo njiya nitori Re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "N’nu ’boji titun lo sun,"
+          },
+          {
+            "dynamic": null,
+            "text": "O mu eru Re kuro,"
+          },
+          {
+            "dynamic": null,
+            "text": "O la ’kuta re koja,"
+          },
+          {
+            "dynamic": null,
+            "text": "O l’ogo titi laelae;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo fe ka sin mi mo Krist’"
+          },
+          {
+            "dynamic": null,
+            "text": "Nin’ ase ta bere yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi mo si ti nyo s’oke,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nwa l’otun s’Olorun."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

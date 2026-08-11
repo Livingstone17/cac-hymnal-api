@@ -1,0 +1,202 @@
+{
+  "id": 162,
+  "type": "regular",
+  "english": {
+    "id": 162,
+    "language": "english",
+    "type": "regular",
+    "category": "CHRISTMAS",
+    "meter": null,
+    "title": "All poor men and humble",
+    "scripture": "Luke 2:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All poor men and humble"
+          },
+          {
+            "dynamic": null,
+            "text": "All lame men who stumble"
+          },
+          {
+            "dynamic": null,
+            "text": "Come haste ye nor feel ye afraid"
+          },
+          {
+            "dynamic": null,
+            "text": "For Jesus our treasure"
+          },
+          {
+            "dynamic": null,
+            "text": "With love past all measure"
+          },
+          {
+            "dynamic": null,
+            "text": "In lowly poor manger was laid"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Through wise men who found him"
+          },
+          {
+            "dynamic": null,
+            "text": "Laid rich gifts around him"
+          },
+          {
+            "dynamic": null,
+            "text": "Yet oxen they gave him their hay"
+          },
+          {
+            "dynamic": null,
+            "text": "And Jesus in beauty"
+          },
+          {
+            "dynamic": null,
+            "text": "Accepted their duty"
+          },
+          {
+            "dynamic": null,
+            "text": "Contented in manger He lay"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Then haste we to show him"
+          },
+          {
+            "dynamic": null,
+            "text": "The praises we owe him"
+          },
+          {
+            "dynamic": null,
+            "text": "Our service He never can despise"
+          },
+          {
+            "dynamic": null,
+            "text": "Whose love still is able"
+          },
+          {
+            "dynamic": null,
+            "text": "To show us that stable"
+          },
+          {
+            "dynamic": null,
+            "text": "Where softly in manger He lies"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 162,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IBI ATI ISE JESU",
+    "meter": "6.6.8.6.6.8.",
+    "title": "Nwon si wa logan, nwon si ri Omoo OWO na. O dubule ninu ibuje eran.",
+    "scripture": "Lk. 2:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "E yin onirele,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayaro, amukun,"
+          },
+          {
+            "dynamic": null,
+            "text": "E sare wa, mase beru;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu isura wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ife Re ko n’iwon,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni ibuje’ ran l’ate si."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "B’awon amoye ni"
+          },
+          {
+            "dynamic": null,
+            "text": "Tile f’ebun nla fun"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon malu pelu si fun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni koko fun ‘busun’"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu gba ore won"
+          },
+          {
+            "dynamic": null,
+            "text": "N’itelorun n’ibujeran."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "E yara, je k’ alo."
+          },
+          {
+            "dynamic": null,
+            "text": "San gbese ’yin wa! fun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Isin wa ni On ki yo gan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni ti ife Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Si le s’ampoa wa"
+          },
+          {
+            "dynamic": null,
+            "text": "S’ibuje ‘ran ti a te si."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

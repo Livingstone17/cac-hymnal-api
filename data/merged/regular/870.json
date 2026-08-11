@@ -1,0 +1,208 @@
+{
+  "id": 870,
+  "type": "regular",
+  "english": {
+    "id": 870,
+    "language": "english",
+    "type": "regular",
+    "category": "JOY AND ASSURANCE",
+    "meter": "8.7.8.7.7. &Ref",
+    "title": "Time may tarnish earthly treasures",
+    "scripture": "Ps. 34:9",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Time may tarnish earthly treasures,"
+          },
+          {
+            "dynamic": null,
+            "text": "Take what I have lov’d before;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus gives abidng pleasures"
+          },
+          {
+            "dynamic": null,
+            "text": "Having Him, what need I more?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Tho' the beams of worldly gladness,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fail to light the pathway dim,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus takes away my sadness,"
+          },
+          {
+            "dynamic": null,
+            "text": "All I need I find in Him."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "To His boundless stores of blessing"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus opens wide the door,"
+          },
+          {
+            "dynamic": null,
+            "text": "All-in-all in Him possessing"
+          },
+          {
+            "dynamic": null,
+            "text": "I shall never want for more."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Having Him what need I more?"
+        },
+        {
+          "dynamic": null,
+          "text": "I have Christ and need no more"
+        },
+        {
+          "dynamic": null,
+          "text": "From His hand rich gifts outpour,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lo, I’m singing o’er and o’er,"
+        },
+        {
+          "dynamic": null,
+          "text": "I have Christ I need no more."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 870,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "AYO IGBALA ATI ISEGUn",
+    "meter": "8.7.8.7.7. & Rcl’.",
+    "title": "Nitoriti ko si aini fun awon ti o beru Re.",
+    "scripture": "OD. 34:9",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Oro aye le di ‘baje"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun ti mo fe le bo,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Itura mbe l’odo Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki l’ohun ti mo tun nfe?"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki l’ohun ti mo tun nfe?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Bi ayo aye ba kuna,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati mu inu mi dun,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Jesu ti ru ’banuje mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu Re mo r’ohun gbogbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu Re mo r’ohun gbogbo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Sinu ibu ibukun Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu si ’lekun sile,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ninu Re mo l’ohun gbogbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Aini ko si fun mi mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Aini ko si fun mi mo."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo ni Krist’ ko s’aini"
+        },
+        {
+          "dynamic": null,
+          "text": "Owo Re ntu ebun ka"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o ma korin yin titi"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ni Krist’ ko s’aini mo."
+        }
+      ]
+    }
+  }
+}

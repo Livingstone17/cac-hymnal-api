@@ -1,0 +1,96 @@
+{
+  "id": 621,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA FUN IWOSAN",
+  "meter": "S.M.",
+  "title": "Emi o gbekele, emi ki yio si beru.",
+  "scripture": "Isa. 12:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "M o gbeke mi le O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lori ibusun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba mi lowo irora mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki O si wo mi san."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ko s’elomiran mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mo tun gbekele,"
+        },
+        {
+          "dynamic": null,
+          "text": "Osan fun ’ya aya Pita"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ailera re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Obinrin igbani,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu isun eje,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa iseti aso Re"
+        },
+        {
+          "dynamic": null,
+          "text": "O ri ‘mularada."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Wo mi san Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ailera mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi ko gbodo ber’ aisan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba mo gbekele O."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

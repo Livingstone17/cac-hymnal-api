@@ -1,0 +1,178 @@
+{
+  "id": 883,
+  "type": "regular",
+  "english": {
+    "id": 883,
+    "language": "english",
+    "type": "regular",
+    "category": "JOY AND ASSURANCE",
+    "meter": "L.M.",
+    "title": "My God, I am Thine, what a comfort divine",
+    "scripture": "Joh 17:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My God, I am Thine, what a comfort divine,"
+          },
+          {
+            "dynamic": null,
+            "text": "What a blessing to know that my Jesus is mine!"
+          },
+          {
+            "dynamic": null,
+            "text": "In the heavenly Lamb thrice happy I am,"
+          },
+          {
+            "dynamic": null,
+            "text": "And my heart it doth dance at the sound of His Name."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "True pleasures abound in the rapturous sound;"
+          },
+          {
+            "dynamic": null,
+            "text": "And whoever hath found it hath paradise found:"
+          },
+          {
+            "dynamic": null,
+            "text": "My Jesus to know, and feel His blood flow,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Tis life everlasting, ’tis Heaven below."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Yet onward I haste to the heavenly feast:"
+          },
+          {
+            "dynamic": null,
+            "text": "That, that is the fullness; but this is the taste!"
+          },
+          {
+            "dynamic": null,
+            "text": "And this I shall prove, till with joy I remove"
+          },
+          {
+            "dynamic": null,
+            "text": "To the heaven of heavens in Jesus’ love."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 883,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "AYO IGBALA ATI ISEGUn",
+    "meter": "5.5.11.D",
+    "title": "Tire sa ni gbogbo ohun ti ise temi.",
+    "scripture": "Jn. 17:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "T’Olorun l’emi"
+          },
+          {
+            "dynamic": null,
+            "text": "’Tunu nla l’eyi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ibukun nla ni pe temi ni Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo layo pupo"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu Od’agutan"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ire oko Re si nmu okan mi yo"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Iro ayo na"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni adun oto;"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni ba si ti ri paradise"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a mo Jesu mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati eje Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Iye ailopin ni, orun ni laye."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mo sure tete"
+          },
+          {
+            "dynamic": null,
+            "text": "Lo s’ase t’orun;"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ohun je ekun re t’ihinjetowo"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o mo ’yi daju"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gba mba f’ayo lo"
+          },
+          {
+            "dynamic": null,
+            "text": "S’orun t’o ga julo, n’nu ife Jesu."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

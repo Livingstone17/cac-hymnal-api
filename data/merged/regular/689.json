@@ -1,0 +1,280 @@
+{
+  "id": 689,
+  "type": "regular",
+  "english": {
+    "id": 689,
+    "language": "english",
+    "type": "regular",
+    "category": "GRACE & DEPENDENCE",
+    "meter": "C.M.",
+    "title": "Father to Thee my soul I lift",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Father to Thee my soul I lift"
+          },
+          {
+            "dynamic": null,
+            "text": "My soul on Thee depends"
+          },
+          {
+            "dynamic": null,
+            "text": "Convic’d that every perfect gift"
+          },
+          {
+            "dynamic": null,
+            "text": "From Thee alone descends."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mercy and grace are Thine alone"
+          },
+          {
+            "dynamic": null,
+            "text": "And pow’r and wisdom too"
+          },
+          {
+            "dynamic": null,
+            "text": "Without the Spirit of Thy Son"
+          },
+          {
+            "dynamic": null,
+            "text": "We nothing good an do."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We cannot speak one useful word"
+          },
+          {
+            "dynamic": null,
+            "text": "One holy thought conceive"
+          },
+          {
+            "dynamic": null,
+            "text": "Unless, in answer to our Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "Thyself the blessing give."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "His blood demands the purchased grace"
+          },
+          {
+            "dynamic": null,
+            "text": "His bloods availing plea"
+          },
+          {
+            "dynamic": null,
+            "text": "Obtain’d the help for all our race"
+          },
+          {
+            "dynamic": null,
+            "text": "And sends it down to me."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou all our works in us has wrought"
+          },
+          {
+            "dynamic": null,
+            "text": "Our good is all divine"
+          },
+          {
+            "dynamic": null,
+            "text": "The praise of every virtuous thought"
+          },
+          {
+            "dynamic": null,
+            "text": "And righteous word is Thine."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "From Thee, through Jesus, we receive"
+          },
+          {
+            "dynamic": null,
+            "text": "The pow’r on Thee to call"
+          },
+          {
+            "dynamic": null,
+            "text": "In whom we are, we move, we live"
+          },
+          {
+            "dynamic": null,
+            "text": "Our God is all in all!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 689,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA",
+    "meter": "C.M.",
+    "title": "Oluwa, iwo ni mo gbe okan mi soke si.",
+    "scripture": "OD. 25:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Baba, mo gb’okan mi si O"
+          },
+          {
+            "dynamic": null,
+            "text": "’WO ni mo gbekele;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Mo mo daju pe lodo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ebun pipe ti wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Tire nikan l’anu, ore,"
+          },
+          {
+            "dynamic": null,
+            "text": "Agbara on Ogbon;"
+          },
+          {
+            "dynamic": null,
+            "text": "Li aisi Emi Omo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "A ko le se ’re kan."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "A ko s’oro rere kan,"
+          },
+          {
+            "dynamic": null,
+            "text": "A ko le ro ’re kan,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’Iwo ko ba sure fun wa"
+          },
+          {
+            "dynamic": null,
+            "text": "N’tori Oluwa wa."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O f’eje Re ra or’-ofe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Agbara eje na"
+          },
+          {
+            "dynamic": null,
+            "text": "L’o se ‘ranwo fun iran wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati fun mi pelu."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Gbogbo ise rere t’a nse,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo li O nse won;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Tire n’iyin gbogbo ero"
+          },
+          {
+            "dynamic": null,
+            "text": "At’oro rere adura."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lat’odo Re, nipa Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "L’a gb’ase adura;"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu eni ti a mbe laye;"
+          },
+          {
+            "dynamic": null,
+            "text": "Olodumare wa!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

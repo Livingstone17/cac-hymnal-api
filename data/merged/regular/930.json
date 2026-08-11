@@ -1,0 +1,280 @@
+{
+  "id": 930,
+  "type": "regular",
+  "english": {
+    "id": 930,
+    "language": "english",
+    "type": "regular",
+    "category": "FELLOWSHIP & PARTING",
+    "meter": "S.M.",
+    "title": "Jesus, we look to Thee",
+    "scripture": "John 14:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, we look to Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy promised presence claim;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou in the midst of us shalt be,"
+          },
+          {
+            "dynamic": null,
+            "text": "Assembled in Thy name."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thy name salvation is,"
+          },
+          {
+            "dynamic": null,
+            "text": "Which here we come to pride;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy name is life, and health, and peace,"
+          },
+          {
+            "dynamic": null,
+            "text": "And everlasting love."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Not in the name of pride"
+          },
+          {
+            "dynamic": null,
+            "text": "Or selfishness we meet;"
+          },
+          {
+            "dynamic": null,
+            "text": "From nature's paths we turn aside,"
+          },
+          {
+            "dynamic": null,
+            "text": "And worldly thoughts forget."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We meet, the grace to take"
+          },
+          {
+            "dynamic": null,
+            "text": "Which Thou hast freely given;"
+          },
+          {
+            "dynamic": null,
+            "text": "We meet on earth for Thy dear sake,"
+          },
+          {
+            "dynamic": null,
+            "text": "That we may meet in heav’n."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Present we know Thou art,"
+          },
+          {
+            "dynamic": null,
+            "text": "But O Thyself reveal!"
+          },
+          {
+            "dynamic": null,
+            "text": "Now, Lord, let every bounding heart"
+          },
+          {
+            "dynamic": null,
+            "text": "The mighty comfort feel."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O may Thy quick’ning voice"
+          },
+          {
+            "dynamic": null,
+            "text": "The death of sin remove;"
+          },
+          {
+            "dynamic": null,
+            "text": "And bid our inmost souls rejoice"
+          },
+          {
+            "dynamic": null,
+            "text": "In hope of perfect love!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 930,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA FUN ARINRIN-AJO ATI IPINYA",
+    "meter": "S.M.",
+    "title": "Ohun o si fun yin li Olutunu miran, ki o le ma ba yin gbe.",
+    "scripture": "Jn. 14:16.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "di",
+            "text": "Jesu’Wo li a nwo,"
+          },
+          {
+            "dynamic": null,
+            "text": "A d’ileri Re mu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe, ’Wo y’o wa larin awa"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o pejo l’oko Re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Ooko Re n’igbala,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti a nwa lati mo;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Iye, alafia, f’oko Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ife ailopin."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ki se ni ’gberaga,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tab’ ainife tooto"
+          },
+          {
+            "dynamic": null,
+            "text": "L’a ya kuro l’ona t’eda."
+          },
+          {
+            "dynamic": null,
+            "text": "T’a wa pade nihin."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A wa gba or’-ofe"
+          },
+          {
+            "dynamic": null,
+            "text": "T’O fi fun wa l’ofe;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "A pejo l’aye n’tori Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ale pejo l’orun."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A mo p’O wa nihin,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Sugbon f’ara Re han!"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa, jeki gbogbo wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo itunu nla Re."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "K'ohun isoji Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Pa oku ese run;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Si mu okan wa yo de ’nu,"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ireti ’ fe pipe!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

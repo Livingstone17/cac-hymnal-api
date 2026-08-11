@@ -1,0 +1,117 @@
+{
+  "id": 140,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADETI OLUWA",
+  "meter": "L.M.",
+  "title": "O mbo, lati se idajo aye.",
+  "scripture": "OD. 96:13",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Oluwa mbo; aye yo mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oke y’o sidi n’ipo won;"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ irawo oju orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o mu imole won kuro."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Oluwa mbo; bakanna ko"
+        },
+        {
+          "dynamic": "p",
+          "text": "Bi o ti wa n’irele ri;"
+        },
+        {
+          "dynamic": null,
+          "text": "Odo-agutan ti a pa,"
+        },
+        {
+          "dynamic": "pp",
+          "text": "Eni-iya ti o si ku."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Oluwa mbo; li eru nla,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’owo ina pelu ija"
+        },
+        {
+          "dynamic": null,
+          "text": "L’or’ iye apa Kerubu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mbo, Onidajo araye"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Eyi ha li eniti nrin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi ero l’opopo ayo?"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti a se ’nunibini si?"
+        },
+        {
+          "dynamic": "pp",
+          "text": "A! Eni ti a pa l’eyi?"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ika; b’e wo ’nu apata,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’e wo ’nu iho, lasan ni;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Sugbpn igbagbo t’o segun,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Y’o korin pe, Oluwa de."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

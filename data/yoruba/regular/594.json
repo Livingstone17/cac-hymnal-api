@@ -1,0 +1,186 @@
+{
+  "id": 594,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "8.8.6.D.",
+  "title": "E ji iji ododo, ki e ma si dese.",
+  "scripture": "IKor. 15:34",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Olorun awamaridi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ’fe Re nsi mi bo pele"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’ igba ewe mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "JO, jeki nri ’nu okan mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nmo bi m’ba ni ’dalare"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa or’-ofe Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "B’oba se pe mo m’eru Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mo si f’okan oto je"
+        },
+        {
+          "dynamic": null,
+          "text": "Ipe atoke wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Busi or’-ofe t’O fun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si jek’ okan mi mo adun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ifiji ife Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Nki o wa laini ife Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Laini ’reti n’nu Oro Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Laini imo ’fiji;"
+        },
+        {
+          "dynamic": null,
+          "text": "Baba, nki o tan ’ra mi je,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ns’ alaini Eleri na"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti s’apere Orun."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "B’Eleri na ba ngbe n’nu mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki o ha SO t’ilaja Re"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ase nipa Jesu?"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o fi igbagbo sunmo O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o f’igboya ke pe, Baba!"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o mo 'rami n’Tire."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ohunkohun t’o le dena,"
+        },
+        {
+          "dynamic": null,
+          "text": "Idariji ’fe Re si mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ogo Re letan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jeki okan mi gba O gbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi gbogbo ese mi ji mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ko gbogbo won lo."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Baba, f’Omo Re han n’nu mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Si jeki okan mi le mo"
+        },
+        {
+          "dynamic": null,
+          "text": "B’anu Re ti PO to;"
+        },
+        {
+          "dynamic": null,
+          "text": "F’asiri ife Re han mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma gbe ’nu okan mi titi"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa Emi Mimo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

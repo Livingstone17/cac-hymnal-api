@@ -1,0 +1,97 @@
+{
+  "id": 333,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AJINDE",
+  "meter": "8.8.3.4.",
+  "title": "E korin titun si Oluwa; nitori O ti se ohun iyanu.",
+  "scripture": "OD. 98:1.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ija d’opin, ogun sitan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olugbala jagun molu,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Orin ayo lao ma ko; — Aleluya!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gbogbo ipa n’iku ti lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon Kristi fogun re ka;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Aye! e ho iho ayo; — Aleiuya!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ojo meta na ti koja;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "O jinde kuro nin’oku;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "E fogo fun Oluwa wa —Aleluya!"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "O d’ewon orun apadi,"
+        },
+        {
+          "dynamic": null,
+          "text": "O silekun orun sile,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "E korin iyin ’segun Re — Aleluya!"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Jesu, nipa iya t’O je"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Gba wa lowo oro iku,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "K’a le ye, ka si ma yin 0 - Aleluya"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

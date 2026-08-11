@@ -1,0 +1,115 @@
+{
+  "id": 394,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "BIBO JESU",
+  "meter": "10.7.10.7. & Ref.",
+  "title": "Kiyesii, emi mbo kankan; ere mi si mbe Pelu mi.",
+  "scripture": "Ifi. 22:12.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Gba Jesu de lati fere fun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yala osan tab’ale,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o ha ba wa, ka ma foto sona,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’atupa wa si ma jo?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Nje bo ba je oro kutukutu,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O ba pe wa ni kokan,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ a ba da Talenti wa pada,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y'O ha wi fun Q, “o seun?”"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "A ha soto s’eyi t’O fi fun wa?"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo ipa wa la nsa?"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ko ba si ’dalebi l’okan wa"
+        },
+        {
+          "dynamic": "f",
+          "text": "’Simi ologo lao ni"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Bukun l’awon ti Krist’ ri to nsona,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won o pin nin’ogo Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi l’aro tabi oganjo oru"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’O ha ba wa be nsona?"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "A ha le wipe, a se tan, ara,"
+      },
+      {
+        "dynamic": null,
+        "text": "Fun ’le wa didan l’oke?"
+      },
+      {
+        "dynamic": null,
+        "text": "Wi, y’O ha ba ’WO at’emi nsona?"
+      },
+      {
+        "dynamic": null,
+        "text": "Nsona, nsona n’gb’Oluwa o de?"
+      }
+    ]
+  }
+}

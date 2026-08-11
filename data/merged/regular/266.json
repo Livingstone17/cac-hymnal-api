@@ -1,0 +1,260 @@
+{
+  "id": 266,
+  "type": "regular",
+  "english": {
+    "id": 266,
+    "language": "english",
+    "type": "regular",
+    "category": "REPENTANCE",
+    "meter": "7.6.7.6.D.",
+    "title": "Saviour, cast a pitying eye",
+    "scripture": "Psalm 51:9",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Saviour, cast a pitying eye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bid my sins and sorrows end;"
+          },
+          {
+            "dynamic": null,
+            "text": "Whither should a sinner fly?"
+          },
+          {
+            "dynamic": null,
+            "text": "Art not Thou the sinner's Friend?"
+          },
+          {
+            "dynamic": null,
+            "text": "Rest in Thee I long to find,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wretched I, and poor, and blind."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Haste, O haste to my relief!"
+          },
+          {
+            "dynamic": null,
+            "text": "From the iron furnace take;"
+          },
+          {
+            "dynamic": null,
+            "text": "Rid me of my sin and grief,"
+          },
+          {
+            "dynamic": null,
+            "text": "For Thy love and mercy’s sake;"
+          },
+          {
+            "dynamic": null,
+            "text": "Set my heart at liberty,"
+          },
+          {
+            "dynamic": null,
+            "text": "Show forth all Thy pow’r in me."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Me, the vilest of the race,"
+          },
+          {
+            "dynamic": null,
+            "text": "Most unholy, most unclean;"
+          },
+          {
+            "dynamic": null,
+            "text": "Me, the farthest from Thy face,"
+          },
+          {
+            "dynamic": null,
+            "text": "Full of misery and sin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Me with arms of love receive,"
+          },
+          {
+            "dynamic": null,
+            "text": "Me, of sinners chief, forgive!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, on Thine only name"
+          },
+          {
+            "dynamic": null,
+            "text": "For salvation I depend,"
+          },
+          {
+            "dynamic": null,
+            "text": "In Thy gracious hands I am,"
+          },
+          {
+            "dynamic": null,
+            "text": "Save me, save me to the end;"
+          },
+          {
+            "dynamic": null,
+            "text": "Let the utmost grace be giv’n,"
+          },
+          {
+            "dynamic": null,
+            "text": "Save me quite from hell to heav’n."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 266,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA IDARIJI",
+    "meter": "7.7.7.7.7.7",
+    "title": "Pa oju Re mo kuro lara ese mi ki iwo ki o si nu gbogbo aisedede mi nu kuro.",
+    "scripture": "OD. 51:9",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu, f’oju anu Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu k’ibanuje mi tan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibo lelese ba lo?"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo l’Ore elese,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo fe wa ’simi n’nu Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi otos’elese"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Yara, jo yara gba mi!"
+          },
+          {
+            "dynamic": null,
+            "text": "Yo mi kuro n’nu ’leru,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba mi lowo ese mi!"
+          },
+          {
+            "dynamic": null,
+            "text": "N’itor’ ife at’ anu Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "S’okan mi di ominira"
+          },
+          {
+            "dynamic": null,
+            "text": "F’agbara Re han n’nu mi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Emi otosi julo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Alaimo at’ eleri;"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi t’o jinna si O,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o kun fosi at’ese;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi apa ife gba mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki O si dariji mi!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Jesu, l’oko Re nikan"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni mo n’ireti ’gbala,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo wa l’owo anu Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba mi, gba mi la d’opin"
+          },
+          {
+            "dynamic": null,
+            "text": "F’opo or’-Qfe fun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba mi la s’orun mimo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "id": 717,
+  "type": "regular",
+  "english": {
+    "id": 717,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND TRUST",
+    "meter": "11.11.11.11.",
+    "title": "Jesus I will trust Thee, trust Thee, with my soul",
+    "scripture": "II Tim.1:12",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus I will trust Thee, trust Thee, with my soul;"
+          },
+          {
+            "dynamic": null,
+            "text": "Guilty, lost and helpless. Thou canst make me whole,"
+          },
+          {
+            "dynamic": null,
+            "text": "There is none in heaven or on earth like Thee:"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou hast died for sinners- therefore Lord, for me."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, I may trust Thee, name of matchless worth,"
+          },
+          {
+            "dynamic": null,
+            "text": "Spoken by the angel at Thy wondrous birth;"
+          },
+          {
+            "dynamic": null,
+            "text": "Written, and for ever, on Thy cross of shame,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sinners read and worship, trusting in that name."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, I must trust Thee, pondering Thy ways,"
+          },
+          {
+            "dynamic": null,
+            "text": "Full of love and mercy all Thine earthly days:"
+          },
+          {
+            "dynamic": null,
+            "text": "Sinners gathered round Thee, lepers sought Thy face-"
+          },
+          {
+            "dynamic": null,
+            "text": "None too vile or loathsome for a Saviours grace."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, I can trust Thee, trust Thy written word,"
+          },
+          {
+            "dynamic": null,
+            "text": "Though Thy voice of pity I have never heard"
+          },
+          {
+            "dynamic": null,
+            "text": "When Thy Spirit teacheth to my taste how sweet"
+          },
+          {
+            "dynamic": null,
+            "text": "Only may I hearken, sitting at Thy feet."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, I do trust Thee, trust without a doubt;"
+          },
+          {
+            "dynamic": null,
+            "text": "Whosoever cometh, Thou will not cast out;"
+          },
+          {
+            "dynamic": null,
+            "text": "Faithful is Thy promise, precious is Thy blood;"
+          },
+          {
+            "dynamic": null,
+            "text": "These my soul's salvation, Thou my Saviour God."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 717,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "11.11.11.11.",
+    "title": "On le pa ohun ti mo fe le lowo mo.",
+    "scripture": "II Tim. 1:12",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu, emi o fi okan mi fun O"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Mo jebi mo gbe, Sugbon ’Wo le gba mi"
+          },
+          {
+            "dynamic": "cr",
+            "text": "L’aye ati l’orun ko s’eni bi Re,"
+          },
+          {
+            "dynamic": "p",
+            "text": "IWO ku felese, f’emi na pelu."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu, mo le simi le oruko Re."
+          },
+          {
+            "dynamic": null,
+            "text": "Ti angeli wa so, lojo Ibi Re,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Eyi t’a ko t’o han lor’ agbelebu,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ti elese si ka, won si teriba."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu, emi ko le sai gbekele O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ise Re l’aye kun fanu at’ife,"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Elese yi O ka, adete ri O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko s’eni buruju, ti ’Wo ko le gba."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu, mo le gbeke mi le oro Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi nko tile gbo ohun anu Re ri,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbat’ Emi Re nko ni, o ti dun po to,"
+          },
+          {
+            "dynamic": "di",
+            "text": "Ki nsa fi' barale k’eko lese Re"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Jesu toto-toto mo gbeke le O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Enikeni t’o wa, ’WO ki o ta nu,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Oto ni ’leri Re, Owon l’eje Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Wonyi ni gbala mi, ’WO l’Olorun mi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

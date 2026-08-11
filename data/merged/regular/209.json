@@ -1,0 +1,289 @@
+{
+  "id": 209,
+  "type": "regular",
+  "english": {
+    "id": 209,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "7.6.7.6.D. & Ref.",
+    "title": "There is a cleansing fountain",
+    "scripture": "1 John 1:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There is a cleansing fountain"
+          },
+          {
+            "dynamic": null,
+            "text": "It flows from Calvary;"
+          },
+          {
+            "dynamic": null,
+            "text": "'Twas opened by the Saviour"
+          },
+          {
+            "dynamic": null,
+            "text": "From sin each soul to free."
+          },
+          {
+            "dynamic": null,
+            "text": "And now His voice is calling"
+          },
+          {
+            "dynamic": null,
+            "text": "With accents, oh, so sweet,"
+          },
+          {
+            "dynamic": null,
+            "text": "Come to the cleansing river"
+          },
+          {
+            "dynamic": null,
+            "text": "Down at the Mercy-seat!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Though worn and heavy laden"
+          },
+          {
+            "dynamic": null,
+            "text": "And burdened with your sin,"
+          },
+          {
+            "dynamic": null,
+            "text": "There’s virtue in the river,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, will you enter in?"
+          },
+          {
+            "dynamic": null,
+            "text": "There's healing in its waters,"
+          },
+          {
+            "dynamic": null,
+            "text": "There’s cleansing in its stream,"
+          },
+          {
+            "dynamic": null,
+            "text": "Then look away to Calv’ry"
+          },
+          {
+            "dynamic": null,
+            "text": "Where mercy’s light does beam."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "This stream of life eternal"
+          },
+          {
+            "dynamic": null,
+            "text": "For you is flowing free;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, bow yourself for cleansing"
+          },
+          {
+            "dynamic": null,
+            "text": "And gain your liberty."
+          },
+          {
+            "dynamic": null,
+            "text": "Then Christ shall be your Saviour"
+          },
+          {
+            "dynamic": null,
+            "text": "And out of you shall flow"
+          },
+          {
+            "dynamic": null,
+            "text": "A life of peace and heaven,"
+          },
+          {
+            "dynamic": null,
+            "text": "God's Paradise below."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oh! Calvary's stream is flowing,"
+        },
+        {
+          "dynamic": null,
+          "text": "Calvary's stream is flowing,"
+        },
+        {
+          "dynamic": null,
+          "text": "Flowing so free for you and for me,"
+        },
+        {
+          "dynamic": null,
+          "text": "Calvary’s stream is flowing."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 209,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE SI IRONUPIWADA",
+    "meter": "7.6.7.6.D. & Ref.",
+    "title": "Eje Jesu Kristi Omo Re ni nwe wa nu kuro ninu ese gbogbo.",
+    "scripture": "I Jn. 1:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Isun ’wenumo kan mbe"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Lati oke Kalfari,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa si isun na"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Fun gbogbo elese,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nisiyi ohun re npe"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati SO d’ominira"
+          },
+          {
+            "dynamic": "f",
+            "text": "E wa fun iwenumo"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Nibi ite-anu."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Bi eru ese npao"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti are si mu o,"
+          },
+          {
+            "dynamic": null,
+            "text": "Agbara mbe n’isun na,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa we n’nu isun na."
+          },
+          {
+            "dynamic": "mf",
+            "text": "Iwosan mbe ninu re"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu iwenumo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Omi anu nsan titi"
+          },
+          {
+            "dynamic": null,
+            "text": "Lat’ oke Kalfari."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Orisun iye n’ise,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lofe l’o nsan fun wa,"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Bere, we ki o si mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si gba omnira re,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Gba Kristi l’Oluwa re"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o SO o di kanga"
+          },
+          {
+            "dynamic": null,
+            "text": "Alafia at’ayo"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o ma san ninu re."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Isun ti nsan ni Kalfari"
+        },
+        {
+          "dynamic": null,
+          "text": "Isun Kalfari na nsan"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Lofe lo nsan, fun gbogbo wani"
+        },
+        {
+          "dynamic": null,
+          "text": "Isun Kalfari na nsan."
+        }
+      ]
+    }
+  }
+}

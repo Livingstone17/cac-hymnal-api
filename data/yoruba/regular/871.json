@@ -1,0 +1,142 @@
+{
+  "id": 871,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "7.6.7.6.7.6.D.",
+  "title": "Olorun ayeraye ni ibugbe Re",
+  "scripture": "Deut, 33:27",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Laifoya l’apa Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Laifoya l’aya Re;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Labe ojij’ife Re"
+        },
+        {
+          "dynamic": null,
+          "text": "L’okan mi o simi"
+        },
+        {
+          "dynamic": "p",
+          "text": "Gbo! ohun angeli ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Orin won d’eti mi"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Lati papa ogo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati okun Jaspa;"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "L’aifoya l’apa Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo bo lOW’ aniyan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo bo lowo idanwo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ese ko nipa mo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo bo lowo ’banuje,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo bo lowo eru;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "O ku idanwo die,"
+        },
+        {
+          "dynamic": null,
+          "text": "O k’omije die,"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Jesu, abo okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu ti ku fun mi;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Apata ayeraye"
+        },
+        {
+          "dynamic": null,
+          "text": "L’emi o gbekele;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nihin l’emi o duro"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Tit’oruy’o koja;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Titi un o fi ri ’mole"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ebute ogo."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "L’aifoya l’apa Jesu,"
+      },
+      {
+        "dynamic": null,
+        "text": "L’aifoya l’aya Re,"
+      },
+      {
+        "dynamic": null,
+        "text": "L’abe ojij’ ife Re"
+      },
+      {
+        "dynamic": null,
+        "text": "L’okan mi o simi."
+      }
+    ]
+  }
+}

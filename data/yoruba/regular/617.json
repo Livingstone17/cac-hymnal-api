@@ -1,0 +1,138 @@
+{
+  "id": 617,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IWOSAN",
+  "meter": "L.M.",
+  "title": "Emi ko wa ipe awon olododo, bikose awon elese si ironupiwada.",
+  "scripture": "Lk. 5:32",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Wo t’opo eniyan wa woto,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati gboro iyanu Re"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Jek’elese sunmo ’do Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si f’oju-re tewogba wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’WO SO p’eni t’ara re le"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko wa onisegun rara;"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi ko san, mo nfe ‘wosan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo nfe agbara ‘gbala Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Agbara, oto, ife Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bakanna ni titi aye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbolohun kan lat’ enu Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Le w’arun to buru ju san."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Bi mo ti s’aini ranwo to,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mo si pe let’adagun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbolohun kan yo gbe mi n’de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yo wo mi san lese kan na."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Egberun tab’egba odun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bakanna ni nwon loju Re:"
+        },
+        {
+          "dynamic": null,
+          "text": "Logan, t’or’-ofe Re ba de"
+        },
+        {
+          "dynamic": null,
+          "text": "Arun yo san, emi o bo."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wa, Onisegun okan mi!"
+        },
+        {
+          "dynamic": null,
+          "text": "S’akoko yi n'itewogba:"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ipa iwenumo Re han,"
+        },
+        {
+          "dynamic": null,
+          "text": "F'igbala Re han nisiyi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

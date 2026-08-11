@@ -1,0 +1,138 @@
+{
+  "id": 704,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "C.M.",
+  "title": "Oruko kan ti u bori gbogbo oruko.",
+  "scripture": "Fili. 2:9",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oruko kun mbe ti mo fe"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo fe ma korin Re;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Iro didun ni l'eti mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oruko didun ni."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O so ife Olugbala"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O ku lati ra mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "O so eje Re ’yebiye"
+        },
+        {
+          "dynamic": null,
+          "text": "Etutu elese"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "O so ti iyonu Baba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti O ni s’Omo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "O m’ara mi ya, lati la"
+        },
+        {
+          "dynamic": null,
+          "text": "Aginju aye ja."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jesu, oruko ti'mo fe,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o si dun l’eti mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’eni mimo kan l’aye"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o mo b’o ti po to."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oruko yi j’orun didun"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ona egun t’a nrin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Yio tun ona yangi se"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o lo s’od’Olorun."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Nibe pelu awon mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti won bo nin’ ese"
+        },
+        {
+          "dynamic": "f",
+          "text": "Emi o korin titun ni"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ife Jesu si mi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,238 @@
+{
+  "id": 186,
+  "type": "regular",
+  "english": {
+    "id": 186,
+    "language": "english",
+    "type": "regular",
+    "category": "NEW YEAR / PRAISE",
+    "meter": "P.M.",
+    "title": "Almighty God grant that Thy praise",
+    "scripture": "Gen 1:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Almighty God grant that Thy praise"
+          },
+          {
+            "dynamic": null,
+            "text": "All our voices employ"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy hand has made the days go by"
+          },
+          {
+            "dynamic": null,
+            "text": "Another year has come"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Our sacrifice rise up to thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Father of all goodness"
+          },
+          {
+            "dynamic": null,
+            "text": "For thy mercy from year to year"
+          },
+          {
+            "dynamic": null,
+            "text": "That flows from thy bosom"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In all the changing scenes of life"
+          },
+          {
+            "dynamic": null,
+            "text": "May thy mercy endure?"
+          },
+          {
+            "dynamic": null,
+            "text": "As much as thy goodness to us"
+          },
+          {
+            "dynamic": null,
+            "text": "So let our praises be"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In all the changing scenes of life"
+          },
+          {
+            "dynamic": null,
+            "text": "We feel thy anxious care"
+          },
+          {
+            "dynamic": null,
+            "text": "Let that same mercy Lord we plead"
+          },
+          {
+            "dynamic": null,
+            "text": "Bless the New Year begun"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And if Thou have joy,"
+          },
+          {
+            "dynamic": null,
+            "text": "Draw us closer to Thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "And if suffering, then we shall sing"
+          },
+          {
+            "dynamic": null,
+            "text": "As long as Thou bless us"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 186,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN ODUN TITUN",
+    "meter": "C.M.",
+    "title": "Olorun si wipe, ki imole ki o wa L’ofurufu fun ami, fun akoko, fun ojo, ati fun odun.",
+    "scripture": "Gen. 1:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olorun wa, je k’iyin Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Gb’ohun gbogbo wa kan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Owo Re yi ojo wa po,"
+          },
+          {
+            "dynamic": null,
+            "text": "Odun miran si de."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ebo wa ngoke sodo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Baba, Olore wa:"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun anu ododun ti nsan"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati odo Re wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "N’nu gbogbo ayida aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’anu Re wa sibe:"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ore Re si wa si ti po,"
+          },
+          {
+            "dynamic": null,
+            "text": "Beni k’iyin wa po."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "N’nu gbogbo ayida aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "A nri aniyan Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "JOWO, je k’anu Re ’kanna"
+          },
+          {
+            "dynamic": null,
+            "text": "Bukun odun titun."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "B’ayo ba si wa, k’ayo na'"
+          },
+          {
+            "dynamic": null,
+            "text": "Fa wa si odo Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "B’iya ni, awa o korin"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ibukun Re pelu."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

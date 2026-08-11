@@ -1,0 +1,238 @@
+{
+  "id": 922,
+  "type": "regular",
+  "english": {
+    "id": 922,
+    "language": "english",
+    "type": "regular",
+    "category": "THE MINISTRY",
+    "meter": "L.M.",
+    "title": "Reverence is due Thy anointed",
+    "scripture": "Heb. 13:17",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Reverence is due Thy anointed,"
+          },
+          {
+            "dynamic": null,
+            "text": "Messenger of Thy holy word;"
+          },
+          {
+            "dynamic": null,
+            "text": "His position must honour be,"
+          },
+          {
+            "dynamic": null,
+            "text": "Give him the praise and honour."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "His position is delicate,"
+          },
+          {
+            "dynamic": null,
+            "text": "His garment must not be spotted,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let us support him with’our love"
+          },
+          {
+            "dynamic": null,
+            "text": "And humbly listen to his words."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Since it has pleased Thee to make him"
+          },
+          {
+            "dynamic": null,
+            "text": "A watchman to watch o'er our souls,"
+          },
+          {
+            "dynamic": null,
+            "text": "Grant him patience to lead us still,"
+          },
+          {
+            "dynamic": null,
+            "text": "Abundance of perseverance."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "By our actions not him to grieve"
+          },
+          {
+            "dynamic": null,
+            "text": "Nor his patience us to exhaust;"
+          },
+          {
+            "dynamic": null,
+            "text": "As his days, so shall his strength be"
+          },
+          {
+            "dynamic": null,
+            "text": "Give him grace meet for his office."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let us Thy beauty in him see,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let him grow in humility,"
+          },
+          {
+            "dynamic": null,
+            "text": "His place as shepherd, let him keep"
+          },
+          {
+            "dynamic": null,
+            "text": "And know our own, place as his sheep."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 922,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE SI ISE IRANSE",
+    "meter": "L.M.",
+    "title": "E gba awon ti nse olori yin gbo, ki e sifi ori yin bale, nitori won nso eso nitori okan yin.",
+    "scripture": "Heb. 13:17.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Owo l’eni ororo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ojise oro mimo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ipo eni owo l’o wa."
+          },
+          {
+            "dynamic": null,
+            "text": "Jek’ a f’iyin at’ola fun."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ipo elege n’ipo re,"
+          },
+          {
+            "dynamic": null,
+            "text": "ASO ti ko fe abawon."
+          },
+          {
+            "dynamic": null,
+            "text": "Jek’ a fi ife ran lowo,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a fi irele gb'oro re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Niwon b’o ti wu O lati"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi oluso emi wa,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Fun ni suru lati to wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati opo if’ara da."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ma jek’ise wa mu binu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki iwawa tan ni suru;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun l'agbara bi ojo re,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ipo re, fun lor' ofe Re."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Jek’ a r’ewa Re lara re,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o ma ran n’nu iwa pele,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o mo ’po re bi oluso,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a mo ti wa b’agutan re"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

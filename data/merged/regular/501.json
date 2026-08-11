@@ -1,0 +1,266 @@
+{
+  "id": 501,
+  "type": "regular",
+  "english": {
+    "id": 501,
+    "language": "english",
+    "type": "regular",
+    "category": "HOLY COMMUNION",
+    "meter": "7.7.7.",
+    "title": "Jesus, to Thy table, led",
+    "scripture": "John 21:12",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, to Thy table, led"
+          },
+          {
+            "dynamic": null,
+            "text": "Now let every heart be fed"
+          },
+          {
+            "dynamic": null,
+            "text": "With the true and living Bread."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "While in penitence we kneel,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy sweet presence let us feel,"
+          },
+          {
+            "dynamic": null,
+            "text": "All Thy wondrous love reveal."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "While on Thy dear Cross we gaze,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mourning o’er our sinful ways,"
+          },
+          {
+            "dynamic": null,
+            "text": "Turn our sadness into praise."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When we taste the mystic wine,"
+          },
+          {
+            "dynamic": null,
+            "text": "Of Thine outpoured blood the sign,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fill our hearts with love divine."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Draw us to Thy wounded side,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whence there flow’d the healing tide;"
+          },
+          {
+            "dynamic": null,
+            "text": "There our sins and sorrows hide."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "From the bonds of sin release,"
+          },
+          {
+            "dynamic": null,
+            "text": "Cold and wav’ring faith Increase,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lamb of God, grant us Thy peace."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lead us by Thy pierced hand"
+          },
+          {
+            "dynamic": null,
+            "text": "Till around Thy throne we stand"
+          },
+          {
+            "dynamic": null,
+            "text": "In the bright and better land."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 501,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ONJE ALE OLUWA",
+    "meter": "7.7.7.",
+    "title": "Jesu wi fun won pe, E wa jeun owuro",
+    "scripture": "Jn. 21:12",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu, Iwo t’o pe wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Si tabili Onje Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi onje iye bo wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "B’a ti f’irele kunle"
+          },
+          {
+            "dynamic": null,
+            "text": "Je k’a mo p’O sun mo wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Si fife nla Re han wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "B’a ti nwo agbelebu,"
+          },
+          {
+            "dynamic": "p",
+            "text": "T’a si nkanu ese wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "So ’banuje wa d’ayo."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Nigbat’ a ba mu waini"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ns’ apere eje Re,"
+          },
+          {
+            "dynamic": "2cr",
+            "text": "Fife Re kun okan wa."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Fa wa si bi iha Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibiti isun ti nsan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si we gbogbo ese wa."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Jo tu ide ese wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Si busi igbagbo wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’alafia Re fun wa,"
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Ma fi owo Re to wa,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Tit’ ao fi yi ’te Re ka."
+          },
+          {
+            "dynamic": "f",
+            "text": "N’ile t’odara julo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

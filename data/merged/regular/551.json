@@ -1,0 +1,196 @@
+{
+  "id": 551,
+  "type": "regular",
+  "english": {
+    "id": 551,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER & SUPPLICATION",
+    "meter": "L.M.",
+    "title": "Ye little ones keep close to God",
+    "scripture": "Psalm 2:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ye little ones keep close to God"
+          },
+          {
+            "dynamic": null,
+            "text": "In trembling and humility,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let all knees bow down before Him,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our Lord and Saviour and our friend."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Saviour, let Thy great mercy"
+          },
+          {
+            "dynamic": null,
+            "text": "Fill us with gratitude to Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "And in our pilgrimage on earth"
+          },
+          {
+            "dynamic": null,
+            "text": "May we receive more of Thy grace."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Saviour, may all evil thoughts"
+          },
+          {
+            "dynamic": null,
+            "text": "Be far away flung from our hearts,"
+          },
+          {
+            "dynamic": null,
+            "text": "And each day, give us Thy wisdom"
+          },
+          {
+            "dynamic": null,
+            "text": "To choose to walk the narrow way."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In times of sickness and good health,"
+          },
+          {
+            "dynamic": null,
+            "text": "In times of plenty or in need,"
+          },
+          {
+            "dynamic": null,
+            "text": "And when the hour of death shall come"
+          },
+          {
+            "dynamic": null,
+            "text": "Deliver us with Thy great pow’r."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 551,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN FUN AWON OMODE",
+    "meter": "L.M.",
+    "title": "Efi iberu sin Oluwa.",
+    "scripture": "OD. 2:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Omode, e sunm’ Olorun."
+          },
+          {
+            "dynamic": "p",
+            "text": "Pelu irele at’eru;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ekun gbogbo wole fun"
+          },
+          {
+            "dynamic": null,
+            "text": "Olugbala at’Ore wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oluwa, je k’anu Re nla,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu wa kun fun ope si O;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati b’a ti nrin lo l’aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a ma ri opo anu gba."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oluwa! m’ ero buburu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jinna rere si okan wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ojojumo fun wa l’ogbon,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati yan ona toro ni."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Igba aisan, at’ilera"
+          },
+          {
+            "dynamic": null,
+            "text": "Igba aini tabi oro;"
+          },
+          {
+            "dynamic": "pp",
+            "text": "Ati l’akoko iku wa,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Fi agbara Tire gba wa."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

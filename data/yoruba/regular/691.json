@@ -1,0 +1,176 @@
+{
+  "id": 691,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IFE OLORUN",
+  "meter": "7.6.7.6.8.8. & Ref.",
+  "title": "Anu se e.",
+  "scripture": "Lk. 10:33",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ife l’o fi wa emi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti eru ese npa,"
+        },
+        {
+          "dynamic": null,
+          "text": "O gbe mi s’ejika Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Pada bowa s’agbo"
+        },
+        {
+          "dynamic": "f",
+          "text": "Angeli nfi ayo korin"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu awon ogun orun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Mo gbogbe, mo fere ku"
+        },
+        {
+          "dynamic": null,
+          "text": "O tu ororo si;"
+        },
+        {
+          "dynamic": null,
+          "text": "O so fun mi jeje pe:"
+        },
+        {
+          "dynamic": "pp",
+          "text": "\"Temi ni iwo se!”"
+        },
+        {
+          "dynamic": "f",
+          "text": "Nko gb’ohun t’o dun to ’yi ri"
+        },
+        {
+          "dynamic": null,
+          "text": "O mu okan are mi yo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O f’apa iso han mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "N’tori mi l’O jiya;"
+        },
+        {
+          "dynamic": null,
+          "text": "A de li ade egun"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati fi se esin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nko m’ohun t’O ri l’ara mi"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o fi jiya po be fun mi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Mo joko niwaju Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu ’mole oju Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo si nfi iyanu nla"
+        },
+        {
+          "dynamic": null,
+          "text": "Ranti ibukun Re;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ayeraye fere ma to"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati fi korin iyin Re."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "B’akoko ti nkpja lo"
+        },
+        {
+          "dynamic": null,
+          "text": "N’isimi pipe de;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Mo nreti owuro ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti o dara julo,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba’ On y’o pe wa sodo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "B’iyawo Re, lailaba won."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "A! Ife t’o wa mi,"
+      },
+      {
+        "dynamic": null,
+        "text": "A! Eje t’o ra mi,"
+      },
+      {
+        "dynamic": null,
+        "text": "Suru pelu ore-ofe Re"
+      },
+      {
+        "dynamic": null,
+        "text": "T’o fa mi pada bo wa s’agbo!"
+      }
+    ]
+  }
+}

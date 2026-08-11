@@ -1,0 +1,96 @@
+{
+  "id": 895,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IYASIMIMO ILE OLORUN",
+  "meter": "S.M.",
+  "title": "Emi o sifi ogo kun ileyi, li Oluwa awon omo ogun wi.",
+  "scripture": "Hag. 2:7",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olorun wa tobi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eje k’iyin Re po,"
+        },
+        {
+          "dynamic": null,
+          "text": "O f’ile sin Re se bugbe"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ibujoko Re"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Tempili or’ofe,"
+        },
+        {
+          "dynamic": null,
+          "text": "A! won ti dara to!"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon li ola ilu wa"
+        },
+        {
+          "dynamic": null,
+          "text": "At’odi ile wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ni Sion, Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "L’abo n’igba ’ponju"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Igbala Re ti logo to"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu awon afin Re!"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Bi iponju bade,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "A o lo si’le Re;"
+        },
+        {
+          "dynamic": "di",
+          "text": "A o ranti ore-ofe Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ao wa ’gbala nibe."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

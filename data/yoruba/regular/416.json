@@ -1,0 +1,117 @@
+{
+  "id": 416,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "C.M.",
+  "title": "E mase fe aiye.",
+  "scripture": "1 Jn. 2:15",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Awa fe ohun aye yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won dara l’oju wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "A fe k’a duro pe titi"
+        },
+        {
+          "dynamic": null,
+          "text": "Laifi won sile lo"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Nitori kini a nse bee?"
+        },
+        {
+          "dynamic": null,
+          "text": "Aye kan wa loke;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibe l’ese on buburu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati ewu ko si."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Aye t’o wa loke orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa iba je mo!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo, ife, inu rere,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo re wa nibe"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Iku, o wani aye yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko si loke orun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eniyan Olorun wa mbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni aye, ni aiku."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "K’a ba ona ti Jesu lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyi t’O la fun wa;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Sibi rere, sibi ’simi,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "S’ile Olorun wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

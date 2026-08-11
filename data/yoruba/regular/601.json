@@ -1,0 +1,117 @@
+{
+  "id": 601,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA ATI ORE-OFE",
+  "meter": "C.M.",
+  "title": "E jeki a fi gboiya wa si ibi ite ore-ofe ki a le ri anu gba.",
+  "scripture": "Heb. 4:16",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ite anu! e je k’a lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati gba adura;"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun ’fe y’o sanu fun"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon t’o nsin nibe."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ite anu! a, n’ite na"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ekun wa ti nkunle;"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun si nro ’jo 'bukun"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigba kugba t’a lo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Te anu! eyin mimo ye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ite na si sile;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi edun yin han Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si wa ’di ife Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "A ko le sai fe’te anu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Niwon bi a ti wa,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ati onigbowo, titi"
+        },
+        {
+          "dynamic": null,
+          "text": "Iku y’o pa wa da."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Gbana oju Jesu yoo tan"
+        },
+        {
+          "dynamic": null,
+          "text": "’Mole y’ite na ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "A ki o si mo aini mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "A k’y’o wa’te anu."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

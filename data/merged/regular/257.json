@@ -1,0 +1,196 @@
+{
+  "id": 257,
+  "type": "regular",
+  "english": {
+    "id": 257,
+    "language": "english",
+    "type": "regular",
+    "category": "GRACE AND PARDON",
+    "meter": "C.M.",
+    "title": "Amazing grace how sweet the sound",
+    "scripture": "Romans 5:17",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Amazing grace how sweet the sound,"
+          },
+          {
+            "dynamic": null,
+            "text": "That saved a wretch like me;"
+          },
+          {
+            "dynamic": null,
+            "text": "I once was lost, but now am found,"
+          },
+          {
+            "dynamic": null,
+            "text": "Was blind, but now I see."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "'Twas grace that taught my heart to fear,"
+          },
+          {
+            "dynamic": null,
+            "text": "And grace my fears relieved;"
+          },
+          {
+            "dynamic": null,
+            "text": "How precious did that grace appear"
+          },
+          {
+            "dynamic": null,
+            "text": "The hour I first believed."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Through many dangers, toil and snares,"
+          },
+          {
+            "dynamic": null,
+            "text": "I have already come;"
+          },
+          {
+            "dynamic": null,
+            "text": "'Tis grace has brought me safe thus far,"
+          },
+          {
+            "dynamic": null,
+            "text": "And grace will lead me home."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Yes, when this heart and flesh shall fail"
+          },
+          {
+            "dynamic": null,
+            "text": "And mortal life shall cease,"
+          },
+          {
+            "dynamic": null,
+            "text": "I shall possess within the veil"
+          },
+          {
+            "dynamic": null,
+            "text": "A life of joy and peace."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 257,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "C.M.",
+    "title": "A won ti o ti gba opolopo ore Ore Ofe ati ebun ododo yio joba ninu iye.",
+    "scripture": "Rom. 5:17",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ore-ofe! b’o ti dun to!"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o gba em’ abosi;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Mo ti sonu, O wa mi ri,"
+          },
+          {
+            "dynamic": null,
+            "text": "O si si mi loju."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Or’ofe ko mi ki m’beru,"
+          },
+          {
+            "dynamic": null,
+            "text": "O si l’eru mi LO"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ore-ofe na ti han to"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigba mo ko gbagbo!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Opo ewu at’ idekun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni mo ti la koja;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Or’-ofe npa mi mo doni"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o si sin mi dele."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Leyin aimoye odun n’be"
+          },
+          {
+            "dynamic": null,
+            "text": "T’a si nran bi orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogb’ ojo tao fi ’yin Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o ju ’gba ’saju lo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

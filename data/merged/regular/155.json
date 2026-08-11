@@ -1,0 +1,238 @@
+{
+  "id": 155,
+  "type": "regular",
+  "english": {
+    "id": 155,
+    "language": "english",
+    "type": "regular",
+    "category": "EPIPHANY",
+    "meter": null,
+    "title": "Earth has many noble cities",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Earth has many noble cities"
+          },
+          {
+            "dynamic": null,
+            "text": "Bethlem, thou supersede them"
+          },
+          {
+            "dynamic": null,
+            "text": "Out of thee our Lord from heaven"
+          },
+          {
+            "dynamic": null,
+            "text": "Come and to rule Israel."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The glory of star supersede"
+          },
+          {
+            "dynamic": null,
+            "text": "The glory of the morning sun"
+          },
+          {
+            "dynamic": null,
+            "text": "The star that reveal’d Jesus birth"
+          },
+          {
+            "dynamic": null,
+            "text": "Him that was born in the flesh."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Eastern sages at His cradle"
+          },
+          {
+            "dynamic": null,
+            "text": "Made oblations rich and rare"
+          },
+          {
+            "dynamic": null,
+            "text": "See them give in deep devotion"
+          },
+          {
+            "dynamic": null,
+            "text": "Gold and frankincense and myrth."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Sacred gifts of mystic meaning"
+          },
+          {
+            "dynamic": null,
+            "text": "Incense doth their God disclose"
+          },
+          {
+            "dynamic": null,
+            "text": "Gold the King of kings proclaimeth"
+          },
+          {
+            "dynamic": null,
+            "text": "Myrth His sepulchre foreshows."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus whom the gentile worshipped"
+          },
+          {
+            "dynamic": null,
+            "text": "At thy glad Epiphany"
+          },
+          {
+            "dynamic": null,
+            "text": "Unto thee, with God the Father"
+          },
+          {
+            "dynamic": null,
+            "text": "And the Spirit glory be."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 155,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IBI KRISTI",
+    "meter": "8.7.8.7.",
+    "title": "IWO Betlehemu, IWO ko kere julo nin ’awon Omo alade Juda.",
+    "scripture": "Mat. 2:6",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ilu t’o dara po l’aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Betlehem’, ’wo ta won yo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu re l’Oluwa ti wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati joba Israel’."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ogo ti irawo ni ju"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti orun owuro lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Irawo t’o kede Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti a bi ninu ara,"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Awon ’logbon ila-orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu ’yebiye ore wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "E wo bi won ti fi wura,"
+          },
+          {
+            "dynamic": null,
+            "text": "Turari, ojia fun."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Awon ebun iyebiye;"
+          },
+          {
+            "dynamic": null,
+            "text": "Turari, n f’okan s’oke,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wura won nkede Oba won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ojia nfi ’boji Re han."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesu, ’Wo ti keferi nsin"
+          },
+          {
+            "dynamic": null,
+            "text": "Li ojo ifihan Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun O, Baba l’a f ogo fun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati fun Emi Mimo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

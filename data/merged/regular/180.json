@@ -1,0 +1,250 @@
+{
+  "id": 180,
+  "type": "regular",
+  "english": {
+    "id": 180,
+    "language": "english",
+    "type": "regular",
+    "category": "NEW YEAR / REFLECTION",
+    "meter": "P.M.",
+    "title": "Another year has rolled by",
+    "scripture": "James 4:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Another year has rolled by"
+          },
+          {
+            "dynamic": null,
+            "text": "The time flies so quickly"
+          },
+          {
+            "dynamic": null,
+            "text": "This year which is to pass by"
+          },
+          {
+            "dynamic": null,
+            "text": "May be the last year for some"
+          },
+          {
+            "dynamic": null,
+            "text": "Its thy mercy kept us through"
+          },
+          {
+            "dynamic": null,
+            "text": "Have we been benefited?"
+          },
+          {
+            "dynamic": null,
+            "text": "We should ask are we prepared"
+          },
+          {
+            "dynamic": null,
+            "text": "If we are called home this year?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "This world is a battle ground"
+          },
+          {
+            "dynamic": null,
+            "text": "Thousands are falling down dead"
+          },
+          {
+            "dynamic": null,
+            "text": "The arrows of death that fly"
+          },
+          {
+            "dynamic": null,
+            "text": "Can be sent to me to you"
+          },
+          {
+            "dynamic": null,
+            "text": "When the word is preached we hear"
+          },
+          {
+            "dynamic": null,
+            "text": "Help our hearts to meditate"
+          },
+          {
+            "dynamic": null,
+            "text": "Eternity’s close at hand"
+          },
+          {
+            "dynamic": null,
+            "text": "We are standing on the brink"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "If we are saved from our sins"
+          },
+          {
+            "dynamic": null,
+            "text": "By the grace of God divine"
+          },
+          {
+            "dynamic": null,
+            "text": "We shall hear him say Come home"
+          },
+          {
+            "dynamic": null,
+            "text": "May we see his face in heaven"
+          },
+          {
+            "dynamic": null,
+            "text": "For thy people here on earth"
+          },
+          {
+            "dynamic": null,
+            "text": "Grant us mercy this new year"
+          },
+          {
+            "dynamic": null,
+            "text": "The year that’s more full of Joy"
+          },
+          {
+            "dynamic": null,
+            "text": "Is the one that sees them homes"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 180,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN ODUN TITUN",
+    "meter": "7.7.7.7.D.",
+    "title": "Kili emi nyin?",
+    "scripture": "Jak.4:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Odun miran ti koja"
+          },
+          {
+            "dynamic": null,
+            "text": "Wawa l’akoko na lo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu eyi t’a wa yi"
+          },
+          {
+            "dynamic": "p",
+            "text": "Yio s’arimo opo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Anu l’o fi da wa si,"
+          },
+          {
+            "dynamic": null,
+            "text": "A ha lo anu na bi?"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a bi ’ra wa ba se tan?"
+          },
+          {
+            "dynamic": null,
+            "text": "B’a o pe wa l’odun-ni."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Aye bi ibi ija,"
+          },
+          {
+            "dynamic": null,
+            "text": "Egbegberun l’o n subu;"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Ofa iku l’o si nfo,"
+          },
+          {
+            "dynamic": null,
+            "text": "A le ran s’emi b’iwo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigb'a nwasu t’a si n gbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa je k’a saro"
+          },
+          {
+            "dynamic": null,
+            "text": "P’ayeraye sunmole"
+          },
+          {
+            "dynamic": null,
+            "text": "A nduro l’eti, bebe"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "B’a gba wa lowo ese"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa ore-ofe Re."
+          },
+          {
+            "dynamic": null,
+            "text": "Nje ‘ma bo’ n’ipe o je,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ale LO, k’ ar’oju Re:"
+          },
+          {
+            "dynamic": null,
+            "text": "F’eniyan Re l’aye yi"
+          },
+          {
+            "dynamic": null,
+            "text": "K’anu wa l’odun titun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Odun t’o l’ayo ju yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’eyi t’o mu won de ’le."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

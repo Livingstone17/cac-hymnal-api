@@ -1,0 +1,75 @@
+{
+  "id": 225,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE ATI IGBALA",
+  "meter": "C.M.",
+  "title": "Gbogbo eniti ongbe ngbe, e wa sibi omi",
+  "scripture": "Isa. 55:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "E yin t’ ongbe ngbe, e wa mu"
+        },
+        {
+          "dynamic": null,
+          "text": "Omi iye ti nsan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati orisun ti Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "Laisanwo l ’ awa nbu."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Wo! b’o ti pe to t’e ti nmu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu kanga eke"
+        },
+        {
+          "dynamic": null,
+          "text": "T’e nl’agbara at’ogun yin"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ninu nkan t’o nsegbe."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesu wipe, isura Mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko lopin titi lae"
+        },
+        {
+          "dynamic": null,
+          "text": "Yio filera laelae fun"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon t’o gbo Tire"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

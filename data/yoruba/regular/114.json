@@ -1,0 +1,96 @@
+{
+  "id": 114,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "C.M",
+  "title": "Ibukun, ati Ola, ati Ogo, ati agbara, fun eniti ojoko lori ite ati fun Odo-Agutan na lae ati laelae.",
+  "scripture": "Ifi. 5:13.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A ko ’rin s’Omo Olorun,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Odagutan t’a pa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti orun ati aye mbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O ye lati joba."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Si O l’awon Angeli nke,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ekun gbogbo orun:"
+        },
+        {
+          "dynamic": "p",
+          "text": "“Mimo, mimo, mim’Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ogo, at’om’ogun."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ijo Re li aye dapo,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Lati ma kepe O;"
+        },
+        {
+          "dynamic": null,
+          "text": "Didan Olanla Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O l’agbara gbogbo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Larin won ni gbogbo wa nfe"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati yin eje Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Joba l’aye ati l’orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo Omo Olorun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

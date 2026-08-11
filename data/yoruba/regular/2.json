@@ -1,0 +1,138 @@
+{
+  "id": 2,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN OWURO",
+  "meter": "8.7.8.7",
+  "title": "Oluwa fi igbala Re be mi wo",
+  "scripture": "OD 106:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ife orun lail’egbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo orun sokale,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi okan wa se ‘bugbe Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Se asetan anu Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesu Iwo ni alanu"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo l’onibu ife"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Fi igbala Re be wa wo"
+        },
+        {
+          "dynamic": null,
+          "text": "M’okan eru wa duro"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wa, Olodumare, gba wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun wa l’ore-ofe Re."
+        },
+        {
+          "dynamic": null,
+          "text": "L’ojiji ni k’o pada wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma si fi wa sile mo;"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Iwo l’a o ma yin titi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi won ti’nse ni orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Iyin wa ki yoo lopin"
+        },
+        {
+          "dynamic": null,
+          "text": "A o s’ogo n’nu ‘fe Re."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "S’asepe awa eda Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’awa lailabawon"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ri titobi ‘gbala Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Li aritan ninu Re."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Mu wa lat’ogo de ogo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi di ibugbe wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Toa fi ade wa juba Re"
+        },
+        {
+          "dynamic": null,
+          "text": "N’iyanu, ife, iyin."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

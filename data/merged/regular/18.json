@@ -1,0 +1,280 @@
+{
+  "id": 18,
+  "type": "regular",
+  "english": {
+    "id": 18,
+    "language": "english",
+    "type": "regular",
+    "category": "MORNING & DAILY HYMNS",
+    "meter": null,
+    "title": "Day by day we magnify Thee",
+    "scripture": "Ps 89:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Day by day we magnify Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "When each as new day is born"
+          },
+          {
+            "dynamic": null,
+            "text": "On our knees at home we bless Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "For the mercies of the morn"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Day by day we magnify Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "When our hymns in school we raise"
+          },
+          {
+            "dynamic": null,
+            "text": "Daily work begun and ended"
+          },
+          {
+            "dynamic": null,
+            "text": "With the daily voice of praise"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Day by day we magnify Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "In our hymns before we sleep"
+          },
+          {
+            "dynamic": null,
+            "text": "Angels hear them watching by us"
+          },
+          {
+            "dynamic": null,
+            "text": "Christ’s dear lambs all night to keep"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Day by day we magnify Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Not in words of praise alone"
+          },
+          {
+            "dynamic": null,
+            "text": "Truthful lips and meek obedience"
+          },
+          {
+            "dynamic": null,
+            "text": "Show Thy glory in Thine own"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Day by day we magnify Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "When for Jesus’ sake we try"
+          },
+          {
+            "dynamic": null,
+            "text": "Every wrong to bear with patience"
+          },
+          {
+            "dynamic": null,
+            "text": "Every sin to mortify"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Day by day we magnify Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Till our days on earth shall cease"
+          },
+          {
+            "dynamic": null,
+            "text": "Till we rest from these our labours"
+          },
+          {
+            "dynamic": null,
+            "text": "Waiting for Thy days in peace"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 18,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN ALE",
+    "meter": "8.7.8.7",
+    "title": "Emi o ma korin anu Oluwa lailai.",
+    "scripture": "OD 89:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "L’ojojumo l’a ngbe O ga"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigbati ile ba mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’a ba kunle lati yin O"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun anu ti owuro"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "L’ojojumo l’angbe O ga"
+          },
+          {
+            "dynamic": null,
+            "text": "Pel’orin n’ile-eko,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lojojumo, pelu iyin,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’a nse ise wa gbogbo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "L’ojojumo l’a ngbe O ga"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu orin k’a to sun"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon Angel’gbo, won si nso"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon aguntan Kristi"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "L’ojojumo l’a ngbe O ga"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki se ni iyin lasan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Otito ati igboran"
+          },
+          {
+            "dynamic": null,
+            "text": "Nf’ogo Re han ninu wa."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "L’ojojumo l’a ngbe O ga"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba t’a ngbiyanju fun krist’"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati ma farada iya"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a pa ese run n’nu wa."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "L’ojojumo l’a ngbe O ga"
+          },
+          {
+            "dynamic": null,
+            "text": "Tit’ ojo wa y’o fi pin"
+          },
+          {
+            "dynamic": null,
+            "text": "Tao simi n’nu lala gbogbo"
+          },
+          {
+            "dynamic": null,
+            "text": "L’alafia d’ojo Re"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

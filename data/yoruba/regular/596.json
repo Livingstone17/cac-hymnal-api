@@ -1,0 +1,99 @@
+{
+  "id": 596,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "7.7.7.D.",
+  "title": "Oluwa ni ipin mi nitorina ni emi se ni ireti ninu Re.",
+  "scripture": "Jer. 3:24",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jesu, Olus’-agutan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sanu aiba l’okan mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma to mi, si pa mi mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tit’ ife Re se mi pe;"
+        },
+        {
+          "dynamic": null,
+          "text": "So mi di yiye koro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jek’ igbagbo mi daju."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Nko le duro pe titi"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbagbo ni mo nsipo;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Sugbon O wa bakanna,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ana, l’oni, titi lae;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Fun mi n’iduro-sinsin,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’or’-ofe m’okan mi le."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jek’ igbagbo gbe mi ro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Larin wahala aye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jeki ireti mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "Se ’dakoro okan mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Se mi pe n’ife mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nle je Tire titi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

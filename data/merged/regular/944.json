@@ -1,0 +1,196 @@
+{
+  "id": 944,
+  "type": "regular",
+  "english": {
+    "id": 944,
+    "language": "english",
+    "type": "regular",
+    "category": "DEATH & BURIAL",
+    "meter": "8.8.8.8.",
+    "title": "As the morning bells are ringing",
+    "scripture": "I Cor 15:31",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "As the morning bells are ringing"
+          },
+          {
+            "dynamic": null,
+            "text": "Calling upon the passing souls,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let everyone now ask himself:"
+          },
+          {
+            "dynamic": null,
+            "text": "Are we ready for death if call?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Now forsake all earthly wealth"
+          },
+          {
+            "dynamic": null,
+            "text": "And straight depart the judgement throne,"
+          },
+          {
+            "dynamic": null,
+            "text": "And the voice of the Judge to hear:"
+          },
+          {
+            "dynamic": null,
+            "text": "Who will make known my way to go?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Will I love it if He should say,"
+          },
+          {
+            "dynamic": null,
+            "text": "\"Get thee away from me thou cursed,"
+          },
+          {
+            "dynamic": null,
+            "text": "Into everlasting furnace"
+          },
+          {
+            "dynamic": null,
+            "text": "Prepared for Satan and his hosts?\""
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Lord my saviour now save me,"
+          },
+          {
+            "dynamic": null,
+            "text": "I put all my trust upon Thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "Teach me to see perdition way,"
+          },
+          {
+            "dynamic": null,
+            "text": "Teach me to live ever with thee."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 944,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IKU, ISINKU ATI IRETI AJINDE",
+    "meter": "L.M.",
+    "title": "Emi nku li ojojumo.",
+    "scripture": "IKor. 15:31",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Bi agogo ofo t’a nlu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti npe okan yi koja lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’olukuluku bi ’ra re,"
+          },
+          {
+            "dynamic": null,
+            "text": "“Mo ha setan b’iku pe mi?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Kin fohun ti mo fe sile,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nlo si d’ite idajo?"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ngbohun Onidajo na,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti y’o so ipo mi fun mi.”"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Ara mi ha gba, b’o wipe,"
+          },
+          {
+            "dynamic": null,
+            "text": "“Lo lodo mi eni egun?”"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Sinu ina t’a ti pese"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun Esu ati ogun re?”"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Jesu Oluwa, jo gba mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo ni mo gbeke mi le;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko mi ki nr’ona ewu yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko mi ki mba O gbe titi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

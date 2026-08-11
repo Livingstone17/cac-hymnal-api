@@ -1,0 +1,322 @@
+{
+  "id": 245,
+  "type": "regular",
+  "english": {
+    "id": 245,
+    "language": "english",
+    "type": "regular",
+    "category": "REPENTANCE",
+    "meter": "C.M.",
+    "title": "Come, O Thou all-victorious Lord!",
+    "scripture": "Acts 5:31",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, O Thou all-victorious Lord!"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy power to us make known;"
+          },
+          {
+            "dynamic": null,
+            "text": "Strike with the hammer of Thy Word,"
+          },
+          {
+            "dynamic": null,
+            "text": "And break these hearts of stone."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O that we all might now begin"
+          },
+          {
+            "dynamic": null,
+            "text": "Our foolishness to mourn;"
+          },
+          {
+            "dynamic": null,
+            "text": "And turn at once from every sin,"
+          },
+          {
+            "dynamic": null,
+            "text": "And to our Savior turn!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Give us ourselves and Thee to know,"
+          },
+          {
+            "dynamic": null,
+            "text": "In this our gracious day;"
+          },
+          {
+            "dynamic": null,
+            "text": "Repentance unto life bestow,"
+          },
+          {
+            "dynamic": null,
+            "text": "And take our sins away."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Conclude us first in unbelief,"
+          },
+          {
+            "dynamic": null,
+            "text": "And freely then release;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fill every soul with sacred grief,"
+          },
+          {
+            "dynamic": null,
+            "text": "And then with sacred peace."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Impoverish, Lord, and then relieve,"
+          },
+          {
+            "dynamic": null,
+            "text": "And then enrich the poor;"
+          },
+          {
+            "dynamic": null,
+            "text": "The knowledge of our sickness give,"
+          },
+          {
+            "dynamic": null,
+            "text": "The knowledge of our cure."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "That blessed sense of guilt impart,"
+          },
+          {
+            "dynamic": null,
+            "text": "And then remove the load;"
+          },
+          {
+            "dynamic": null,
+            "text": "Trouble, and wash the troubled heart"
+          },
+          {
+            "dynamic": null,
+            "text": "In the atoning blood."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Our desperate state through sin declare,"
+          },
+          {
+            "dynamic": null,
+            "text": "And speak our sins forgiv’n;"
+          },
+          {
+            "dynamic": null,
+            "text": "By perfect holiness prepare,"
+          },
+          {
+            "dynamic": null,
+            "text": "And take us up to Heav’n."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 245,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "C.M.",
+    "title": "Eyipada kuro ninu ona buburu nyin, nitori kini enyin o se ku.",
+    "scripture": "Esek. 33:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Wa, Oluwa Olusegun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi ipa Re han wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Si fi agbara oro Re"
+          },
+          {
+            "dynamic": null,
+            "text": "FO okan lile wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Gbogbo wa ’ba t’oni bere"
+          },
+          {
+            "dynamic": null,
+            "text": "Si kanu ’sise wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ a peyinda si ese wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ a wa Olugbala!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Jek’ a mo O k’a mo ’ra wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Lojo anu wa yi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Yi wa pada k’a ba le ye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si ko ese wa LO."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Fi opin si aigbagbo wa"
+          },
+          {
+            "dynamic": null,
+            "text": "K’O si da wa n’ide;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jek’a kedun fun ese wa."
+          },
+          {
+            "dynamic": null,
+            "text": "K’aler’ alafia."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Re wa sile, tun gbe wa ro"
+          },
+          {
+            "dynamic": null,
+            "text": "Si bukun otosi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Je k’a mo riri arun wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati iwosan re."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jek’ a mo ebi ese wa."
+          },
+          {
+            "dynamic": null,
+            "text": "Sim’ebi na Kuro;"
+          },
+          {
+            "dynamic": null,
+            "text": "We okan ti ese ndamu"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu eje etutu."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "F’ ipo ewu t’a wa han wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si f’ese wa ji wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Se wa pe ni iwa-mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si mu wa lo s’orun."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

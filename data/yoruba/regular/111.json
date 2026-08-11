@@ -1,0 +1,96 @@
+{
+  "id": 111,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "L.M.",
+  "title": "Nibe ni Oluwa gbe pase ibukun, ani iye lailai.",
+  "scripture": "OD. 133:3.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Baba orun ’jinle ‘fe Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o wa Oludande fun wa;"
+        },
+        {
+          "dynamic": "p",
+          "text": "A wole niwaju ’te Re,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Na ’WO ’dariji Re si wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "’Omo Baba t’O d’eniyan"
+        },
+        {
+          "dynamic": null,
+          "text": "Woli, Alufa, Oluwa,"
+        },
+        {
+          "dynamic": "p",
+          "text": "A wole niwaju ’te Re,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Na ’wo igbala Re si wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Emi at’ayeraye lae,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi ti nji oku dide,"
+        },
+        {
+          "dynamic": "p",
+          "text": "A wole niwaju’te Re,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Na ’wo isoji Re si wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jehofa, Baba, Omo, Emi,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Yanu, 'jinle, Metalokan;"
+        },
+        {
+          "dynamic": "p",
+          "text": "A wole niwaju’te Re,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Na 'wo Emi ’ye Re si wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

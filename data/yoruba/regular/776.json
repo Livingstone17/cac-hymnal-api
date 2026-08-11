@@ -1,0 +1,138 @@
+{
+  "id": 776,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "L.M.",
+  "title": "Bi enikan ba nfe lati to mi lehin ki o se ara re ki o si gbe agbelebu re.",
+  "scripture": "Mat. 16:24",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gb’agbelebu re ni Krist’ wi"
+        },
+        {
+          "dynamic": null,
+          "text": "B’o ba fe s’omo eyin Mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Se ’ra re, ko aye sile,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ma fi ’rele tele Mi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gb’agbelebu re, ma je ki"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwuwo re fo o laya,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ipa Re y’ogb’emi rero,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o m’okan at’apa re le."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gb’agbelebu re matiju,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma je k’okan were re ko;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Oluwa ru agbelebu"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati gba o l’owo iku."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gb’agbelebu re n’ipa Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Rora ma la ewu ja lo;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Y’o mu o de ile ayo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o mu o segun iboji."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gb’agbelebu re, ma tele,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mase gbe sile tit’iku"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’O ru agbelebu"
+        },
+        {
+          "dynamic": "cr",
+          "text": "L’o le reti lati d’ade."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Wo Olorun, Metalokan,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’a o ma yin titi aye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun wa, k’awa le ri n’ile"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo orun ti ko lopin."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,99 @@
+{
+  "id": 677,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ITONI OLORUN",
+  "meter": "8.7.8.7.8.7.",
+  "title": "Iwo o fi imo Re to mi li ona ati nigbehin IWO o gba mi sinu ogo.",
+  "scripture": "OD. 73:24",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ma toju mi, Jehoha nla,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ero l’aye osi yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi ko l’okun, Iwo ni"
+        },
+        {
+          "dynamic": null,
+          "text": "F’owo agbara di mi mu,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Onje orun, onje orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma bo mi titi laelae."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "S'ilekun isun ogo ni;"
+        },
+        {
+          "dynamic": null,
+          "text": "Orisun im'arale;"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki imole Re orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Se amona mi jale;"
+        },
+        {
+          "dynamic": null,
+          "text": "Olugbala, Olugbala"
+        },
+        {
+          "dynamic": "f",
+          "text": "S'agbara at'asa mi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "'Gba mo ba de eba Jordan"
+        },
+        {
+          "dynamic": null,
+          "text": "Fokan eru mi bale,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Iwo t'o ti segun iku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu mi gunle Kenan je;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Orin iyin, Orin iyin"
+        },
+        {
+          "dynamic": null,
+          "text": "L'emi o fun O titi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

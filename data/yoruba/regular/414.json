@@ -1,0 +1,117 @@
+{
+  "id": 414,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "L.M.",
+  "title": "Bi enikeni ba gbo ohun mi, ti o si si ilekun, emi o si Wole to O wa.",
+  "scripture": "Ifi. 3:20",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ara n’nu Krist’, nitori Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "A fi t’okan-tokan gba O;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a le jumo je ayo ti"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’en’ti fun ni lehin Re"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "K’Enit’a pe nipa’ke Re,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ran Emi ’re Re sokale,"
+        },
+        {
+          "dynamic": null,
+          "text": "k’O jeki ede wa k’o dun,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’okan wa gbona fun ife."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Gb’onigbagbo ba pe bayi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ero aye a d’igbagbe;"
+        },
+        {
+          "dynamic": null,
+          "text": "A nfe lati s’oro en’t’o"
+        },
+        {
+          "dynamic": null,
+          "text": "Ku, t’O joba fun wa nikan."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ao, sO t’ise at’oro Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’iya t’Oje fun wa l’aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ona t’O la fun rinrin wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ohun t’O nse lowo fun wa."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Bi akoko ti nrekoja,"
+        },
+        {
+          "dynamic": null,
+          "text": "A o feran so sin n’iyanu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma reti ojo ogo ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ao pe li aipinya mo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

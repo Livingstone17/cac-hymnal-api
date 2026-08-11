@@ -1,0 +1,238 @@
+{
+  "id": 219,
+  "type": "regular",
+  "english": {
+    "id": 219,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "L.M.",
+    "title": "Prepare O sinner to be wise",
+    "scripture": "2 Corinthians 6:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Prepare O sinner to be wise,"
+          },
+          {
+            "dynamic": null,
+            "text": "Do not wait until tomorrow;"
+          },
+          {
+            "dynamic": null,
+            "text": "As long as you deride wisdom,"
+          },
+          {
+            "dynamic": null,
+            "text": "The more hidden wisdom will be."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Get ready to ask for mercy,"
+          },
+          {
+            "dynamic": null,
+            "text": "Do not wait until tomorrow;"
+          },
+          {
+            "dynamic": null,
+            "text": "Before thy days on earth are o'er,"
+          },
+          {
+            "dynamic": null,
+            "text": "Before this world’s sunset arrives."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Prepare, O sinner to return,"
+          },
+          {
+            "dynamic": null,
+            "text": "Do not wait until tomorrow;"
+          },
+          {
+            "dynamic": null,
+            "text": "So you do not become accurs'd"
+          },
+          {
+            "dynamic": null,
+            "text": "Before tomorrow’s day begins."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Prepare to receive a blessing,"
+          },
+          {
+            "dynamic": null,
+            "text": "Do not wait until tomorrow;"
+          },
+          {
+            "dynamic": null,
+            "text": "So that your lamp does not burn out"
+          },
+          {
+            "dynamic": null,
+            "text": "Before you begin a new life."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord, make the sinner to repent,"
+          },
+          {
+            "dynamic": null,
+            "text": "Rouse him from his foolish slumber;"
+          },
+          {
+            "dynamic": null,
+            "text": "May he not kick against wisdom"
+          },
+          {
+            "dynamic": null,
+            "text": "And be slack concerning his doom."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 219,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "L.M.",
+    "title": "Bi enyin o ba gbo ohun re, e ma se aya nyin le.",
+    "scripture": "OD. 95:7,8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "M ura, elese, lati gbon,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma duro de ojo ola;"
+          },
+          {
+            "dynamic": null,
+            "text": "Niwon b’o ti kegan ogbon,"
+          },
+          {
+            "dynamic": null,
+            "text": "Be l’o si soro lati ri."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mura lati bere anu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma duro de ojo Ola;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki igba re o ma batan,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ki ojo ale yi to tan."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Mura, elese, k’o pada,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma duro de ojo ola;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Nitori k’ egun ma ba o,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ ojo ola k’o to bere."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Mura lati gba ibukun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma duro de ojo ola;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ki fitila re ma ba ku,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ise rere re to bere"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Oluwa, y’elese pada,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ji kuro ninu were re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma je k’o tapa s’imo Re,"
+          },
+          {
+            "dynamic": "p",
+            "text": "K’o ma fegbe re se ’lora."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

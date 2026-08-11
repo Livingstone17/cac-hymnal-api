@@ -1,0 +1,136 @@
+{
+  "id": 102,
+  "language": "english",
+  "type": "regular",
+  "category": "PRAISE AND ADORATION",
+  "meter": null,
+  "title": "Praise the Lord who ransomed thee",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Praise the Lord who ransomed thee"
+        },
+        {
+          "dynamic": null,
+          "text": "Glorify His name for ever more"
+        },
+        {
+          "dynamic": null,
+          "text": "Fiathful, He has been and true"
+        },
+        {
+          "dynamic": null,
+          "text": "Glorify His name for ever more"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oh what blessings He bestows"
+        },
+        {
+          "dynamic": null,
+          "text": "Glorify His name for ever more"
+        },
+        {
+          "dynamic": null,
+          "text": "How His grace from heaven flows"
+        },
+        {
+          "dynamic": null,
+          "text": "Glorify His name for ever more"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Has He not bee kind to you?"
+        },
+        {
+          "dynamic": null,
+          "text": "Glorify His name for ever more"
+        },
+        {
+          "dynamic": null,
+          "text": "What more could your Saviour do?"
+        },
+        {
+          "dynamic": null,
+          "text": "Glorify His name for ever more"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Was there ever love like this?"
+        },
+        {
+          "dynamic": null,
+          "text": "Glorify His name for ever more"
+        },
+        {
+          "dynamic": null,
+          "text": "Can the world bestow such peace"
+        },
+        {
+          "dynamic": null,
+          "text": "Glorify His name for ever more"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Let my tongue unloosed be"
+        },
+        {
+          "dynamic": null,
+          "text": "Glorify His name for ever more"
+        },
+        {
+          "dynamic": null,
+          "text": "Let me through eternity"
+        },
+        {
+          "dynamic": null,
+          "text": "Glorify His name for ever more"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Magnify His name, glorify His name"
+      },
+      {
+        "dynamic": null,
+        "text": "Sing your Halleluias more and more"
+      },
+      {
+        "dynamic": null,
+        "text": "Magnify His name, Glorify His name"
+      },
+      {
+        "dynamic": null,
+        "text": "Sing and praise the Lord for ever more"
+      }
+    ]
+  }
+}

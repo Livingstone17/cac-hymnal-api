@@ -1,0 +1,98 @@
+{
+  "id": 37,
+  "language": "english",
+  "type": "various",
+  "category": "VARIOUS",
+  "meter": null,
+  "title": "I Serve a risen Saviour",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I Serve a risen Saviour, He's in the world today."
+        },
+        {
+          "dynamic": null,
+          "text": "I know that He is living, whatever men may say:"
+        },
+        {
+          "dynamic": null,
+          "text": "I see His hand of mercy, I hear His voice of cheer."
+        },
+        {
+          "dynamic": null,
+          "text": "And just the time i need Him He's Always near."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "In all the world around me I see His loving care."
+        },
+        {
+          "dynamic": null,
+          "text": "And though my heart grows weary I never will despair;"
+        },
+        {
+          "dynamic": null,
+          "text": "I know that He is leading, through all the stormy blast,"
+        },
+        {
+          "dynamic": null,
+          "text": "The day of His appearing will come at last"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Rejoice, rejoice, O Christian, lift up your voice and sing."
+        },
+        {
+          "dynamic": null,
+          "text": "Eternal hallelujahs to Jesus Christ the King"
+        },
+        {
+          "dynamic": null,
+          "text": "The hope of all who seek Him, the Help of all who find."
+        },
+        {
+          "dynamic": null,
+          "text": "None other is so loving, so good and kind."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "He lives, He lives, Christ Jesus lives today"
+      },
+      {
+        "dynamic": null,
+        "text": "He walks with me and talks with me along life narrow way."
+      },
+      {
+        "dynamic": null,
+        "text": "He lives, He lives, Salvation to impart!"
+      },
+      {
+        "dynamic": null,
+        "text": "You ask me how I know He lives?"
+      },
+      {
+        "dynamic": null,
+        "text": "He lives within my heart."
+      }
+    ]
+  }
+}

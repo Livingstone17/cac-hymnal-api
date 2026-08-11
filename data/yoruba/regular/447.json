@@ -1,0 +1,128 @@
+{
+  "id": 447,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "8s. 7s.",
+  "title": "Ibi okunkun aiye, o kun fun ibugbe ika.",
+  "scripture": "OD. 74:20",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "E fi oju iyonu wo"
+        },
+        {
+          "dynamic": null,
+          "text": "Okun ile keferi:"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa wo bi opolopo won"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti njowere ’nu ese,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Okunkun bo, Okunkun bo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oju ile aye wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Imole eni okunkun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Dide, mu ibukun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Imole fawon keferi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, pelu ’mularada;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki gbogb’Oba ki gbogb’Oba"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa sinu imole na."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Je k’awon keferi ti mbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Igi ati okuta"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa lati Fi ori bale"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun Olorun alaaye"
+        },
+        {
+          "dynamic": null,
+          "text": "Jek’ogo Re, jek’ogo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bo gbogbo ile aye"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "IWO t’a fi’pa gbogbo fun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Soro na! pa ase Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jeki egbe Oniwasu"
+        },
+        {
+          "dynamic": null,
+          "text": "Tan ’ruko Re ka kiri:"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa pelu won, Wa pelu won"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa titi d’opin."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,144 @@
+{
+  "id": 821,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "6.6.4.6.6.6.4.",
+  "title": "Oju wan wo Oluwa Olorun wa.",
+  "scripture": "OD. 123:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "lgbagbo mi wo O."
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo Od’agutan"
+        },
+        {
+          "dynamic": null,
+          "text": "Olugbala,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Jo, gbo adura mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "M’ese mi gbogbo lo;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "K’emi lat’oni lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Si je Tire."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ki ore-ofe Re"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ilera f’okan mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu mi tara;"
+        },
+        {
+          "dynamic": "p",
+          "text": "B’Iwo ti ku fun mi,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "A! K’ife mi si O"
+        },
+        {
+          "dynamic": null,
+          "text": "K’oma gbona titi"
+        },
+        {
+          "dynamic": null,
+          "text": "B’ina iye."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "’Gbamonrin l’okunkun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ibanuje,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "S’amona mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "So okun di ’mole;"
+        },
+        {
+          "dynamic": null,
+          "text": "Pa ’banuje mi re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nma sako kuro"
+        },
+        {
+          "dynamic": null,
+          "text": "Li odo Re"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Gba ti aye ba pin,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’odo tutu iku"
+        },
+        {
+          "dynamic": null,
+          "text": "Nsan l’ori mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu, ninu ife,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu k’ifoya mi lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbe mi d’oke orun"
+        },
+        {
+          "dynamic": null,
+          "text": "B’okan t’ara."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

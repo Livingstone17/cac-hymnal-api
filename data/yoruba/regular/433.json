@@ -1,0 +1,117 @@
+{
+  "id": 433,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "L.M.",
+  "title": "Emi yio tu ninu Emi mi sara eniyan gbogbo.",
+  "scripture": "Ise A. 2:17",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Emi Olorun alaye,"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu ekun ore-ofe Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibit’ ese eeyan ti te,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sokale s’ori iran wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "F’ebun ahon, okan ife"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun wa, lati Soro’fe Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ibukun at’agbara Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ba l’awQon to ngbo Oro na."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "K’okun ka ’se ni bibo Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ’daru dapo di tito;"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ilera f’okan ailera,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki anu bori ’binu."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Emi Olorun, jo pese"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo aye fun Oluwa,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Mi si won b’ afefe oro,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’okan okuta le soji."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Baptis’ gbogb’ orile-ede,"
+        },
+        {
+          "dynamic": null,
+          "text": "Royin ’segun Jesu yika;"
+        },
+        {
+          "dynamic": null,
+          "text": "Yin oruko Jesu l’ogo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Tit’araye yo jewo Re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

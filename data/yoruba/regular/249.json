@@ -1,0 +1,99 @@
+{
+  "id": 249,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE ATI IGBALA",
+  "meter": "8.8.8.D.",
+  "title": "Oluwa, sanu fun mi, nitori ailera mi.",
+  "scripture": "OD. 6:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Olorun mi, Olorun mi!"
+        },
+        {
+          "dynamic": null,
+          "text": "O to ge, nki o sako mo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nko ra eje Re mole mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nko tun tan O ni suru mo;"
+        },
+        {
+          "dynamic": "di",
+          "text": "Nko fa ’binu Re f’ese mo,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Nko dese si ife Re mo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu, b’anu mbe lodo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Da gbogbo re le mi lori;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Emi olori elese,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o nm’ imi-edun f’anu Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu mi bo s’ or’-ofe Baba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma jeki mbi O ninu mo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Orisun ife ti ki gbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu Abanikedun, gbo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Olugbala mi li oke,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "S’Alagbawi mi l’ekan si,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ igbagbo on ’fiji fun mi;"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Jo jeki nyipada, ki nye!"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

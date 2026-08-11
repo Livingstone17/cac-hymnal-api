@@ -1,0 +1,138 @@
+{
+  "id": 234,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE ATI IGBALA",
+  "meter": "7.7.7.7.",
+  "title": "Olorun san fun mi emi elese",
+  "scripture": "Lk. 18:13",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Elese: mo nfe ’bukun"
+        },
+        {
+          "dynamic": null,
+          "text": "Onde: mo nfe ominira"
+        },
+        {
+          "dynamic": null,
+          "text": "Alare: mo nfe ’simi;"
+        },
+        {
+          "dynamic": "p",
+          "text": "‘Olorun, sanu fun mi. ”"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ire kan, emi ko ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ese sa l’o yi mi ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyi nikan l’ebe mi"
+        },
+        {
+          "dynamic": "p",
+          "text": "“Olorun, sanu fun mi. ”"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Irobinuje Okan!"
+        },
+        {
+          "dynamic": null,
+          "text": "Nko gbodo gb’oju s’oke;"
+        },
+        {
+          "dynamic": null,
+          "text": "IWO sa mo edun mi;"
+        },
+        {
+          "dynamic": "p",
+          "text": "“Qlorun, sanu fun mi.”"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Okan ese mi yi nfe"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa wa simi laya Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’ oni, mo di ti Re"
+        },
+        {
+          "dynamic": "p",
+          "text": "“Olorun, sanu fun mi.”"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mj",
+          "text": "Enikan mbe lor’ Ite."
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu Re nikan soso"
+        },
+        {
+          "dynamic": "f",
+          "text": "N’ieti at' ebe mi"
+        },
+        {
+          "dynamic": "p",
+          "text": "“Olorun, sanu fun mi”"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "On o gba oran mi ro,"
+        },
+        {
+          "dynamic": null,
+          "text": "On ni alagbawi mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nitori Tire nikan,"
+        },
+        {
+          "dynamic": "p",
+          "text": "“Olorun', sanu fun mi’"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

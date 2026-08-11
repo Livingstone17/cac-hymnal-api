@@ -1,0 +1,138 @@
+{
+  "id": 898,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IYASIMIMO ILE OLORUN",
+  "meter": "L.M",
+  "title": "Oluwa Olorun teti sile si adura ti iranse re ngba loni.",
+  "scripture": "I A. Oba 8:28",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Pelu wa, Oluwa loni"
+        },
+        {
+          "dynamic": null,
+          "text": "B’a ti nya ’le yi si mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbo adura iranse Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o si f’eti si igbe won."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Je k’a ri alafia nihin,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ife ati otito;"
+        },
+        {
+          "dynamic": null,
+          "text": "Da won t’a ni tara sile"
+        },
+        {
+          "dynamic": null,
+          "text": "K’okan won kun f’ore-pfe."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Gbo mi edun awon tire"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki alare ri isimi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbo gbe onirobinuje"
+        },
+        {
+          "dynamic": null,
+          "text": "Si bukun fun okan gbogbo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Fi itara kun okan wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si je ki okan wa gbona"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ a ngbo ’hinrere nihin;"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a si nkede oruko Re."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "So Oku d’alaye nihin,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’odi korin, k’aditi gbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si fun awon onirele"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ifiji at’alafia."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Se ile yi n’ibugbe"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ma ri oju Re nihin;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’eyi je ile Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati enu bode orun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

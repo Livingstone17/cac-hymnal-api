@@ -1,0 +1,324 @@
+{
+  "id": 959,
+  "type": "regular",
+  "english": {
+    "id": 959,
+    "language": "english",
+    "type": "regular",
+    "category": "HEAVEN",
+    "meter": "6.6.6.6.D.",
+    "title": "There is a Blessed Home",
+    "scripture": "Joh. 14:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There is a Blessed Home"
+          },
+          {
+            "dynamic": null,
+            "text": "Beyond this land of woe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Where trials never come,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nor tear of sorrow flow:"
+          },
+          {
+            "dynamic": null,
+            "text": "Where faith is lost in sight,"
+          },
+          {
+            "dynamic": null,
+            "text": "And patient hope is crown’d."
+          },
+          {
+            "dynamic": null,
+            "text": "And everlasting Sight"
+          },
+          {
+            "dynamic": null,
+            "text": "its glory throws around."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There is a land of peace,"
+          },
+          {
+            "dynamic": null,
+            "text": "Good Angels know it well;"
+          },
+          {
+            "dynamic": null,
+            "text": "Glad songs that never cease"
+          },
+          {
+            "dynamic": null,
+            "text": "Within its portals swell;"
+          },
+          {
+            "dynamic": null,
+            "text": "Around its glorious Tyrone"
+          },
+          {
+            "dynamic": null,
+            "text": "Ten thousand saints adore"
+          },
+          {
+            "dynamic": null,
+            "text": "Christ, with the Father, One,"
+          },
+          {
+            "dynamic": null,
+            "text": "And Spirit, evermore."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh! joy all joys beyond,"
+          },
+          {
+            "dynamic": null,
+            "text": "To see the Lamb Who died,"
+          },
+          {
+            "dynamic": null,
+            "text": "For ever there enthroned,"
+          },
+          {
+            "dynamic": null,
+            "text": "For ever glorified;"
+          },
+          {
+            "dynamic": null,
+            "text": "To sing, with saints in light,"
+          },
+          {
+            "dynamic": null,
+            "text": "Of every triumph won,"
+          },
+          {
+            "dynamic": null,
+            "text": "And sing through endless days"
+          },
+          {
+            "dynamic": null,
+            "text": "The great things He hath done."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Look up, ye saints of God,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nor fear to tread below"
+          },
+          {
+            "dynamic": null,
+            "text": "The path your Saviour trod"
+          },
+          {
+            "dynamic": null,
+            "text": "Of daily toil and woe;"
+          },
+          {
+            "dynamic": null,
+            "text": "Wait but a little while"
+          },
+          {
+            "dynamic": null,
+            "text": "In uncomplaining love,"
+          },
+          {
+            "dynamic": null,
+            "text": "His own most gracious smile"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall welcome you above."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 959,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN NIPA AWON ENIA OLORUN",
+    "meter": "6.6.6.D.",
+    "title": "Ninu ile Baba mi opolopo ibugbe lo wa.",
+    "scripture": "Jn. 14:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ile ’bukun kan wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Leyin aye wa yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wahala, irora,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ekun ki de ’be"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Igbagbo y’o d’opin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ao de’reti l’ade,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Imole ailopin"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni gbogbo ibe je"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ile kan si tun mbe"
+          },
+          {
+            "dynamic": null,
+            "text": "Ile alafia"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Awon Angeli rere"
+          },
+          {
+            "dynamic": null,
+            "text": "Nkorin n’nu re laelae;"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Yi’te ogo Re ka"
+          },
+          {
+            "dynamic": null,
+            "text": "L’awon egbe mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "Nwole, won nteriba"
+          },
+          {
+            "dynamic": null,
+            "text": "F’eni Metalokan."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ayo won ti po to;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Awon t’o ri Jesu,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Nibit’o gbe gunwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’a si nfi ogo fun,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Won nkorin iyin Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati t’isegun Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Won ko dekun royin"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun nla t’o ti se."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "W’oke, eyin mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "E le iberu lo,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ona hiha kan na"
+          },
+          {
+            "dynamic": null,
+            "text": "L’Olugbala ti gba;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "E fi suru duro"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun igba die sa;"
+          },
+          {
+            "dynamic": "f",
+            "text": "T’erin-t’erin l’On o"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi gba yin s’odo Re"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

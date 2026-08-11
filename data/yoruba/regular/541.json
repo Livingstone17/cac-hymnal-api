@@ -1,0 +1,96 @@
+{
+  "id": 541,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "7.7.7.7.",
+  "title": "Nibe l’Oluwa gbe pase, ibukun, ani iye laelae.",
+  "scripture": "OD. 133:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Baba orun, k’ife Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tan s’ori wa lat’ oke;"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’omo yi ni ipo"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu majemu ore Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ba wa pe, si gb’adura"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu, Omo Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’eje Re ti Kalfari"
+        },
+        {
+          "dynamic": null,
+          "text": "W’ese ibi omo yi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Emi mimo sokale,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ya omo yi si mimo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi agbara nla Re han,"
+        },
+        {
+          "dynamic": null,
+          "text": "S’amona re tit’ opin."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jehofa, Baba, Omo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni meta, Okan ’so;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ibukun t’odo Re wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tire ni gbogbo ogo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

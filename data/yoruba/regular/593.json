@@ -1,0 +1,96 @@
+{
+  "id": 593,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "S.M.",
+  "title": "Wo odagutan Olorun.",
+  "scripture": "Jn. 1:36",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "IWO Od’-agutan,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o ta ’ je Re fun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o mu wa jade ni Egypt;"
+        },
+        {
+          "dynamic": null,
+          "text": "TO awon eni Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Angel’ ore-ofe"
+        },
+        {
+          "dynamic": null,
+          "text": "Jewo agbara Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, be awon ayanfe Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ibudo Israel’."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "F’imole Re to wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ja ona aginju;"
+        },
+        {
+          "dynamic": null,
+          "text": "Je awo-sanma li osan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati ina l’oru."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Fi ibukun orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Gb’emi ara wa ro;"
+        },
+        {
+          "dynamic": null,
+          "text": "Si rojo manna ife Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Sori awon Tire."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,94 @@
+{
+  "id": 811,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "8.7.8.7.& Ref",
+  "title": "E si kiyesii, Emi wa pelu nyin nigbagbogbo.",
+  "scripture": "Mat. 28:20",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ibi kan wa, ti mo feran"
+        },
+        {
+          "dynamic": "cr",
+          "text": "’Gba t’okan mi poruru;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nwa pelu Kristi nikan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti O wipe: “Wa simi”."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "’Gba t’eru aye ba wuwo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti o si te’ri mi ba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o lo sodo Jesu nikan"
+        },
+        {
+          "dynamic": null,
+          "text": "’Tori ore mi ni Oun."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "’Gbati esu nfe lepa mi,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Jesu wipe ki nsa wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oun ni abo at’ore mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "O j’ohun gbogbo fun mi."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Ki n wa pelu Jesu nikan,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ki ngbohun jeje Re pe:"
+      },
+      {
+        "dynamic": "f",
+        "text": "“Mase beru b’aye ko o ;"
+      },
+      {
+        "dynamic": null,
+        "text": "Emi wapelu re”."
+      }
+    ]
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "id": 664,
+  "type": "regular",
+  "english": {
+    "id": 664,
+    "language": "english",
+    "type": "regular",
+    "category": "COMMUNION WITH CHRIST",
+    "meter": "11.8.11.8.",
+    "title": "O Thou in whose presence my soul takes delight",
+    "scripture": "Luke 1:47",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Thou in whose presence my soul takes delight,"
+          },
+          {
+            "dynamic": null,
+            "text": "On whom in affliction I call,"
+          },
+          {
+            "dynamic": null,
+            "text": "My comfort by day and my song in the night,"
+          },
+          {
+            "dynamic": null,
+            "text": "My hope, my salvation, my all!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Where dost Thou, dear Shepherd, resort with thy sheep,"
+          },
+          {
+            "dynamic": null,
+            "text": "To feed them in pastures of love;"
+          },
+          {
+            "dynamic": null,
+            "text": "Say, why in the valley of death should I weep,"
+          },
+          {
+            "dynamic": null,
+            "text": "Or alone in this wilderness rover."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He looks! and the thousands of angels rejoice,"
+          },
+          {
+            "dynamic": null,
+            "text": "And myriads wait for His word,"
+          },
+          {
+            "dynamic": null,
+            "text": "He speaks! and eternity filled with His voice,"
+          },
+          {
+            "dynamic": null,
+            "text": "Re echoes the praise of the Lord."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Dear Shepherd! I hear, and will follow Thy call;"
+          },
+          {
+            "dynamic": null,
+            "text": "I know the sweet sound of Thy voice;"
+          },
+          {
+            "dynamic": null,
+            "text": "Restore and defend me, for Thou art my all,"
+          },
+          {
+            "dynamic": null,
+            "text": "And in Thee I will ever rejoice."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 664,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "AYO NINU OLUWA",
+    "meter": "11.8.11.8.",
+    "title": "Emi mi si yo si Olorun Olugbala mi.",
+    "scripture": "Lk. 1:47",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Iwo niwaju eni t’okan mi nyo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti mo npe nigba iponju,"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Tunu mi l’osan at’ orin mi l’oru"
+          },
+          {
+            "dynamic": null,
+            "text": "’Reti mi at’ igbala mi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Nibo l’o nko awon agutan Re lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati f'onje ife bo won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ese ti Un o fi sokun li ainidi"
+          },
+          {
+            "dynamic": null,
+            "text": "Tabi nikan rin l’aginju?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "O siju wo, opo angeli si yo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pupo si duro d’oro Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "O soro, ayeraye si gb’ohun Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "E korin iyin s'Oluwa."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olugbala emi y’o je Ipe Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi mo adun ohun Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Pa mi mo ’tori Iwo ni gbogbo mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o ma yo ninu Re titi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

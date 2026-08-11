@@ -1,0 +1,280 @@
+{
+  "id": 666,
+  "type": "regular",
+  "english": {
+    "id": 666,
+    "language": "english",
+    "type": "regular",
+    "category": "THE GOOD SHEPHERD",
+    "meter": "8.7.8.7.",
+    "title": "The King of love my Shepherd is",
+    "scripture": "Ps. 23:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The King of love my Shepherd is,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whose goodness faileth never,"
+          },
+          {
+            "dynamic": null,
+            "text": "I nothing lack if I am His"
+          },
+          {
+            "dynamic": null,
+            "text": "And He is mine for ever."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Where streams of living water flow"
+          },
+          {
+            "dynamic": null,
+            "text": "My ransomed soul He leadeth,"
+          },
+          {
+            "dynamic": null,
+            "text": "And where the verdant pasture grow"
+          },
+          {
+            "dynamic": null,
+            "text": "With food celestial feedeth."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Perverse and foolish oft I strayed,"
+          },
+          {
+            "dynamic": null,
+            "text": "But yet in love He sought me,"
+          },
+          {
+            "dynamic": null,
+            "text": "And on His shoulder gently laid,"
+          },
+          {
+            "dynamic": null,
+            "text": "And home rejoicing brought me."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In death’s dark vale I fear no ill"
+          },
+          {
+            "dynamic": null,
+            "text": "With Thee, dear Lord, beside me;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy rod and staff my comfort still,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy Cross before to guide me."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou spread’st a table in my sight;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy unction grace bestoweth;"
+          },
+          {
+            "dynamic": null,
+            "text": "And O what transport of delight"
+          },
+          {
+            "dynamic": null,
+            "text": "From Thy pure chalice floweth!"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And so through all the length of days"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy goodness faileth never;"
+          },
+          {
+            "dynamic": null,
+            "text": "Good Shepherd, may I sing Thy praise"
+          },
+          {
+            "dynamic": null,
+            "text": "Within Thy house for ever!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 666,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "OLUSAGUTAN RERE",
+    "meter": "8.7.8.7.",
+    "title": "Oluwa li Oluso-agutan mi.",
+    "scripture": "OD. 23:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Jesu l’Olus’agutan mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ore Eni ti ki ye!"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko s’ewu bi mo je Tire,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’On si je t’emi titi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Nib’ odo omi iye nsan"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibe l’O nm’ okan mi lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibiti oko tutu nhu,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’O nf onje orun bo mi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Mo ti fi were sako lo,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "N’ife O si wa mi ri;"
+          },
+          {
+            "dynamic": "di",
+            "text": "L’ejika Re l’O gbe mi si,"
+          },
+          {
+            "dynamic": "f",
+            "text": "O f’ayo mumi wa’le."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Nko beru ojiji iku,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "B’iwo bawa l’odo mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo Re ati opa Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon l’o ntu mi ninu."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Iwo te tabili fun mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo d’ororo s’ori mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "A! ayo na ha ti PO to"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nt’ odo Re wa ba mi?"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Be l’ojo aye mi gbogbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ore Re ki o ye lae"
+          },
+          {
+            "dynamic": null,
+            "text": "Olus’agutan, un o yin O"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu ile Re titi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

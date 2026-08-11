@@ -1,0 +1,175 @@
+{
+  "id": 368,
+  "type": "regular",
+  "english": {
+    "id": 368,
+    "language": "english",
+    "type": "regular",
+    "category": "THE HOLY SPIRIT",
+    "meter": "L.M.",
+    "title": "Come, Holy Ghost, our hearts inspire",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, Holy Ghost, our hearts inspire,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let us Thine influence prove:"
+          },
+          {
+            "dynamic": null,
+            "text": "Source of the old prophetic fire,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fountain of life and love."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, Holy Ghost, for moved by Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "The prophets wrote and spoke;"
+          },
+          {
+            "dynamic": null,
+            "text": "Unlock the truth, Thyself the key,"
+          },
+          {
+            "dynamic": null,
+            "text": "Unseal the sacred book."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Expand Thy wings, celestial Dove,"
+          },
+          {
+            "dynamic": null,
+            "text": "Brood o’er our nature’s night;"
+          },
+          {
+            "dynamic": null,
+            "text": "On our disordered spirits move,"
+          },
+          {
+            "dynamic": null,
+            "text": "And let there now be light."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 368,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "EMI MIMO",
+    "meter": "C.M.",
+    "title": "Emi o tu Emi mi jade sara eniyan gbogbo.",
+    "scripture": "Joe. 2:28.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Emi Mimo, mi s’okan wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ka mo agbara Re;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Orisun Emi ’so tele,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’imole at’ife"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Emi Mimo l’agbara Re"
+          },
+          {
+            "dynamic": null,
+            "text": "L’awon Woli sise;"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo lo,nfi oto han wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu iwe mimo"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Adaba orun, na ‘ye Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Bo okun eda wa:"
+          },
+          {
+            "dynamic": null,
+            "text": "Jeki ’mole Re tan sori,"
+          },
+          {
+            "dynamic": "di",
+            "text": "Emi aisoto wa"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "A o mo. Olorun daju"
+          },
+          {
+            "dynamic": null,
+            "text": "B’Iwo ba mbe n’nu wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ao mo ‘jinle ife mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu awon Tire."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": 412,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "C.M.",
+  "title": "Yara lati ran mi lowo Oluwa igbala mi:",
+  "scripture": "OD. .18:22",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Wa, Oluwa l’anu tun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu ’pa 'p’okan da;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ongbe ojo np’oko Sion,"
+        },
+        {
+          "dynamic": null,
+          "text": "Masai ro s’ori re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Okan wa kun fare kikan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati ri b’elese,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nte si iku ailopin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Li airi iranwo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "“Jesu, wa pelu’pa’soji,”"
+        },
+        {
+          "dynamic": null,
+          "text": "L’awon eeyan Re nke"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu ’gbala wa ni sa anu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Majek’ elese ku."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jek’ elese ro s’ile Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won ho isegun."
+        },
+        {
+          "dynamic": "cr",
+          "text": "Gbana l’edun wa y’o d’ayo."
+        },
+        {
+          "dynamic": null,
+          "text": "Ekun, d’orin iyin."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

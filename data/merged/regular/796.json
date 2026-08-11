@@ -1,0 +1,238 @@
+{
+  "id": 796,
+  "type": "regular",
+  "english": {
+    "id": 796,
+    "language": "english",
+    "type": "regular",
+    "category": "PERSEVERANCE AND FAITH",
+    "meter": "L.M.",
+    "title": "I strive earnestly day by day",
+    "scripture": "Luk 13:24",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I strive earnestly day by day"
+          },
+          {
+            "dynamic": null,
+            "text": "And with my might, I strive to be"
+          },
+          {
+            "dynamic": null,
+            "text": "That I may inherit the home"
+          },
+          {
+            "dynamic": null,
+            "text": "Which Jesus had prepared for me."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I crave earnestly day by day"
+          },
+          {
+            "dynamic": null,
+            "text": "And to grasp it with all my might"
+          },
+          {
+            "dynamic": null,
+            "text": "The crown of glory that is bright"
+          },
+          {
+            "dynamic": null,
+            "text": "That is prepared for the lov’d ones,"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I hope earnestly day by day"
+          },
+          {
+            "dynamic": null,
+            "text": "To listen to the voice of joy"
+          },
+          {
+            "dynamic": null,
+            "text": "When here on earth my labour ends"
+          },
+          {
+            "dynamic": null,
+            "text": "Enter into thy Father’s joy."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When friends and world and foes now seek"
+          },
+          {
+            "dynamic": null,
+            "text": "To draw me to perdition way"
+          },
+          {
+            "dynamic": null,
+            "text": "Let me now with boldness repeat"
+          },
+          {
+            "dynamic": null,
+            "text": "That I'll follow Thee to the end."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Look unto me my Lord and God"
+          },
+          {
+            "dynamic": null,
+            "text": "Make me victorious o’er the flesh"
+          },
+          {
+            "dynamic": null,
+            "text": "That I may not stumble and fall"
+          },
+          {
+            "dynamic": null,
+            "text": "Away from path of glorious home."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 796,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "L.M.",
+    "title": "E lakaka lati wo oju ona koto.",
+    "scripture": "Lk. 13:24",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "E mi nlepa l'ojojumo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo si tun nlakaka pelu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nle jogun ibugbe na"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti Jesu ti pese fun mi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Emi nnoga l’ojojumo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati ri pe owo mi te"
+          },
+          {
+            "dynamic": null,
+            "text": "Ade ologo ti ndan ni;"
+          },
+          {
+            "dynamic": null,
+            "text": "T’a se l’oso fun ayanfe"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Emi nreti l’ojojumo"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati gbo ohun ayo ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbati mba siwo ise pe:"
+          },
+          {
+            "dynamic": null,
+            "text": "“Bo sinu ayo Baba re."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "B’aye tabi awon ore"
+          },
+          {
+            "dynamic": null,
+            "text": "Ba fe fa mi s’ona egbe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jeki nle f’igboya so pe:"
+          },
+          {
+            "dynamic": "f",
+            "text": "T’em’ni Jesu, un o ba rele."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "’WO Oluwa Olorun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu mi Segun eran ara,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’emi ma ba kose, subu"
+          },
+          {
+            "dynamic": null,
+            "text": "Kuro lona ile ogo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

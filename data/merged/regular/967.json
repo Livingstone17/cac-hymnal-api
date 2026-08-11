@@ -1,0 +1,280 @@
+{
+  "id": 967,
+  "type": "regular",
+  "english": {
+    "id": 967,
+    "language": "english",
+    "type": "regular",
+    "category": "HEAVEN",
+    "meter": "8.9.8.8.",
+    "title": "We speak of the realms of the Blest",
+    "scripture": "Heb. 11:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We speak of the realms of the Blest,"
+          },
+          {
+            "dynamic": null,
+            "text": "Of that country so bright and so fair,"
+          },
+          {
+            "dynamic": null,
+            "text": "And oft are its glories confess’d"
+          },
+          {
+            "dynamic": null,
+            "text": "But what must it be to be there?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We speak of its path ways of gold,"
+          },
+          {
+            "dynamic": null,
+            "text": "Of its walls deck’d with Jewels most rare;"
+          },
+          {
+            "dynamic": null,
+            "text": "Its wonders and pleasures unfold"
+          },
+          {
+            "dynamic": null,
+            "text": "But what must it be to be there?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We speak of its freedom from sin,"
+          },
+          {
+            "dynamic": null,
+            "text": "From sorrow, temptation, and care,"
+          },
+          {
+            "dynamic": null,
+            "text": "From trials without and within?"
+          },
+          {
+            "dynamic": null,
+            "text": "But what must it be to be there?"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We speak of its anthems of praise,"
+          },
+          {
+            "dynamic": null,
+            "text": "With which we can never compare;"
+          },
+          {
+            "dynamic": null,
+            "text": "The sweetest on earth we can raise;"
+          },
+          {
+            "dynamic": null,
+            "text": "But what must it be to be there?"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We speak of its service of love,"
+          },
+          {
+            "dynamic": null,
+            "text": "Of the robes which the glorified wear,"
+          },
+          {
+            "dynamic": null,
+            "text": "The Church of the First-born above,"
+          },
+          {
+            "dynamic": null,
+            "text": "But what must it be to be there?"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Do Thou, Lord, 'midst pleasure of woe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Still for Heav’n our spirits prepare;"
+          },
+          {
+            "dynamic": null,
+            "text": "And shortly we also shall know"
+          },
+          {
+            "dynamic": null,
+            "text": "And feel what it is to be there."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 967,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN NIPA AWON ENIA OLORUN",
+    "meter": "8.9.8.H.",
+    "title": "Nitori ti o pese ilu kan sile fun won",
+    "scripture": "Heb. 11:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "A nsoro ile ’bukun ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ile didan at’ile ewa;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbagbogbo l’a nso t’ogo re"
+          },
+          {
+            "dynamic": "p",
+            "text": "Y’o ti dun to lati de be!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "A nsoro ita wura Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oso odi re ti ko l’egbe"
+          },
+          {
+            "dynamic": null,
+            "text": "’Faji re ko se f’enu so;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Y’o ti dun to lati de'be!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "A nso p’ese ko si nibe!"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko s’aniyan at’ibanuje,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu 'danwo l'ode, ninu;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Y’o ti dun to lati de ‘be!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "A nsoro orin Iyin re."
+          },
+          {
+            "dynamic": null,
+            "text": "Ti a kole l’orin aye we,"
+          },
+          {
+            "dynamic": "di",
+            "text": "B’o ti wu k'orin wa dun to"
+          },
+          {
+            "dynamic": "p",
+            "text": "Y’o ti dun to lati de’be!"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "A nsoro isin ife re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti agbada t’awon mimo nwo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ijo akobi ti oke;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Y’o ti dun to lati de’be"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Oluwa l’onakona,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sa se emi wa ye fun orun:"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Laipe awa na yio mo"
+          },
+          {
+            "dynamic": null,
+            "text": "B’o ti dun to lati de ’be."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

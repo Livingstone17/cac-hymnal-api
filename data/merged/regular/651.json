@@ -1,0 +1,301 @@
+{
+  "id": 651,
+  "type": "regular",
+  "english": {
+    "id": 651,
+    "language": "english",
+    "type": "regular",
+    "category": "HOPE & HEAVEN",
+    "meter": "7.4.7.4.6.6.6.4. & Ref.",
+    "title": "I shall wear a golden crown",
+    "scripture": "II Tim 4:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I shall wear a golden crown"
+          },
+          {
+            "dynamic": null,
+            "text": "When I get home"
+          },
+          {
+            "dynamic": null,
+            "text": "I shall lay my burdens down"
+          },
+          {
+            "dynamic": null,
+            "text": "When I get home"
+          },
+          {
+            "dynamic": null,
+            "text": "Clad in robes of glory"
+          },
+          {
+            "dynamic": null,
+            "text": "I shall sing the story"
+          },
+          {
+            "dynamic": null,
+            "text": "of the Lord who bought me"
+          },
+          {
+            "dynamic": null,
+            "text": "When I get home."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All the darkness win be past"
+          },
+          {
+            "dynamic": null,
+            "text": "When I get home"
+          },
+          {
+            "dynamic": null,
+            "text": "I shall see the light at last"
+          },
+          {
+            "dynamic": null,
+            "text": "When I get home"
+          },
+          {
+            "dynamic": null,
+            "text": "Light from heaven streaming"
+          },
+          {
+            "dynamic": null,
+            "text": "O’er my pathway beaming"
+          },
+          {
+            "dynamic": null,
+            "text": "Ever guides me onward"
+          },
+          {
+            "dynamic": null,
+            "text": "Till I get home."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I shall see my Saviour’s face"
+          },
+          {
+            "dynamic": null,
+            "text": "When I get home"
+          },
+          {
+            "dynamic": null,
+            "text": "Sing again of sating grace"
+          },
+          {
+            "dynamic": null,
+            "text": "When I get home"
+          },
+          {
+            "dynamic": null,
+            "text": "I shall stand before Him"
+          },
+          {
+            "dynamic": null,
+            "text": "Gladly I'll adore Him"
+          },
+          {
+            "dynamic": null,
+            "text": "Ever to be with Him"
+          },
+          {
+            "dynamic": null,
+            "text": "When I get home."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "When I get home"
+        },
+        {
+          "dynamic": null,
+          "text": "When I get home"
+        },
+        {
+          "dynamic": null,
+          "text": "All sorrow win be over"
+        },
+        {
+          "dynamic": null,
+          "text": "When I get home"
+        },
+        {
+          "dynamic": null,
+          "text": "When I get home"
+        },
+        {
+          "dynamic": null,
+          "text": "When I get home"
+        },
+        {
+          "dynamic": null,
+          "text": "All sorrow win be over"
+        },
+        {
+          "dynamic": null,
+          "text": "When I get home."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 651,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IRETI ORUN",
+    "meter": "7.4.7.4.6.6.6.4.",
+    "title": "Lati isisiyi lo afi ade ododo lele fun mi.",
+    "scripture": "II Tim. 4:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Emi y’od’ade wura"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gba mba dele;"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o bo lowo aniyan"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gba mba dele;"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o wo aso ogo"
+          },
+          {
+            "dynamic": null,
+            "text": "Em’ o korin itan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti Jesu t’o ra mi"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gba mba dele."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Okunkun ko ni si mpo"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gba mba dele;"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o bo si imole nla"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gba mba dele;"
+          },
+          {
+            "dynamic": null,
+            "text": "Imole lat’oke,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si ipa ona mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti y’o ma to mi lo"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi dele."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Un o r’oju Oluwa mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gba mba dele;"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o korin ore-ofe"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gba mba dele;"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o duro n’waju Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o si ma juba Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi lae lodo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gba mba dele."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "’Gba mba dele, ’Gba mba dele"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibanuje y’o dopin"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba mba dele."
+        }
+      ]
+    }
+  }
+}

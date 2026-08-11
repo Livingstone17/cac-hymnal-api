@@ -1,0 +1,226 @@
+{
+  "id": 996,
+  "type": "regular",
+  "english": {
+    "id": 996,
+    "language": "english",
+    "type": "regular",
+    "category": "GOSPEL INVITATION",
+    "meter": "8.7.8.7.4.7.",
+    "title": "Hark! The gospel news is sounding",
+    "scripture": "1 Tim. 1:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hark! The gospel news is sounding,"
+          },
+          {
+            "dynamic": null,
+            "text": "Christ has suffer’d on the tree;"
+          },
+          {
+            "dynamic": null,
+            "text": "Streams of mercy are abounding,"
+          },
+          {
+            "dynamic": null,
+            "text": "Grace for all is rich and tree;"
+          },
+          {
+            "dynamic": null,
+            "text": "Now poor sinner,"
+          },
+          {
+            "dynamic": null,
+            "text": "Come to him who died for thee."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh! escape to yonder mountain,"
+          },
+          {
+            "dynamic": null,
+            "text": "Refuge find in Him today;"
+          },
+          {
+            "dynamic": null,
+            "text": "Christ invites you to the fountain,"
+          },
+          {
+            "dynamic": null,
+            "text": "Come and wash your sins away;"
+          },
+          {
+            "dynamic": null,
+            "text": "Do not tarry;"
+          },
+          {
+            "dynamic": null,
+            "text": "Come to Jesus today."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Grace is flowing like a river,"
+          },
+          {
+            "dynamic": null,
+            "text": "Millions, there have been supplied;"
+          },
+          {
+            "dynamic": null,
+            "text": "Still it flows as fresh as ever,"
+          },
+          {
+            "dynamic": null,
+            "text": "From the Saviour’s wounded side;"
+          },
+          {
+            "dynamic": null,
+            "text": "None need perish,"
+          },
+          {
+            "dynamic": null,
+            "text": "All may live, for Christ hath died."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Christ alone shall be our portion;"
+          },
+          {
+            "dynamic": null,
+            "text": "Soon we hope to meet above;"
+          },
+          {
+            "dynamic": null,
+            "text": "Then we’ll bathe in the full ocean;"
+          },
+          {
+            "dynamic": null,
+            "text": "Of the great Redeemer’s love;"
+          },
+          {
+            "dynamic": null,
+            "text": "All His fullness,"
+          },
+          {
+            "dynamic": null,
+            "text": "We shall then forever prove."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 996,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IHINRERE - AJHINRARADA",
+    "meter": null,
+    "title": "E lo si gbogbo aye, ki e si ma wasu ihinrere fun gbogbo eda",
+    "scripture": "Mk 16:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "To asako lo, lo f’ife ro won"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon t' o sina s' ori oke ,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa sodo mi! ni ohun Jesu wi"
+          },
+          {
+            "dynamic": "p",
+            "text": "Gbo b'Oluwa ti mbebe loni."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "To asako lo, fi Jesu han won"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan are t’o si ti gbogbe"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma sin won lo si ona igbala"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi ona iye pipe han won."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "K'a ma te siwaju n'ise rere"
+          },
+          {
+            "dynamic": null,
+            "text": "K'a ma tele Kristi lojojo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ka ma se 'anu gb'eni subu ro"
+          },
+          {
+            "dynamic": null,
+            "text": "K'a ma fi Jesu han asako."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "A nrin ajo lo s' ori oke"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati pe asako pada (pe pada)"
+        },
+        {
+          "dynamic": null,
+          "text": "Sinu agbo Olugbala wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu t’a pa fun elese (pa f’elese)"
+        }
+      ]
+    }
+  }
+}

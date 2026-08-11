@@ -1,0 +1,136 @@
+{
+  "id": 288,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "OSE MIMO",
+  "meter": "7.6.7.6.D.",
+  "title": "Hosanna fun Omo Dafidi",
+  "scripture": "Mat. 21:9",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Wo l’Oba Israeli,"
+        },
+        {
+          "dynamic": null,
+          "text": "Om’alade Dafid’"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O wa l’oko Oluwa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oba Olubukun,"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Egbe awon Maleka"
+        },
+        {
+          "dynamic": null,
+          "text": "Nyin O l’oke giga;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa at’eda gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Si dapo gbe ”rin na."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Awon Hebru lo s’aju"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu imo 0pe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Iyin, adua at - orin"
+        },
+        {
+          "dynamic": null,
+          "text": "L’a mu wa ‘waju Re"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Si O s’aju iya Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won korin iyin won!"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo t’agbega nisiyi"
+        },
+        {
+          "dynamic": null,
+          "text": "L’an korin iyin si."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "’WO gba orin iyin won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gb’adura t’a mu wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "’WO ti nyo s’ohun rere,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oba wa Olore,"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "Gbogb’ogo, iyin, ola"
+      },
+      {
+        "dynamic": null,
+        "text": "Fun O Oludande,"
+      },
+      {
+        "dynamic": null,
+        "text": "S’Eni t’awon omode"
+      },
+      {
+        "dynamic": null,
+        "text": "Nko Hosanna didun!"
+      }
+    ]
+  }
+}

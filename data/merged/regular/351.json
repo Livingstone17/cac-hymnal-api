@@ -1,0 +1,238 @@
+{
+  "id": 351,
+  "type": "regular",
+  "english": {
+    "id": 351,
+    "language": "english",
+    "type": "regular",
+    "category": "THE ASCENSION",
+    "meter": "L.M.",
+    "title": "I know that my Redeemer lives",
+    "scripture": "Job 19:25",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I know that my Redeemer lives;"
+          },
+          {
+            "dynamic": null,
+            "text": "What comfort this sweet sentence gives!"
+          },
+          {
+            "dynamic": null,
+            "text": "He lives, He lives, Who once was dead;"
+          },
+          {
+            "dynamic": null,
+            "text": "He lives, my everlasting Head."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He lives to bless me with His love,"
+          },
+          {
+            "dynamic": null,
+            "text": "And still He pleads for me above,"
+          },
+          {
+            "dynamic": null,
+            "text": "He lives to raise me from the grave,"
+          },
+          {
+            "dynamic": null,
+            "text": "And me eternally to save."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He lives, my kind, wise, constant Friend;"
+          },
+          {
+            "dynamic": null,
+            "text": "Who still will keep me to the end;"
+          },
+          {
+            "dynamic": null,
+            "text": "He lives, and while He lives I’ll sing,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus, my Prophet, Priest, and King."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He lives my mansion to prepare;"
+          },
+          {
+            "dynamic": null,
+            "text": "And He will bring me safely there;"
+          },
+          {
+            "dynamic": null,
+            "text": "He lives, all glory to His Name!"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus, unchangeably the same!"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He lives, and grants me daily breath;"
+          },
+          {
+            "dynamic": null,
+            "text": "He lives, and I shall conquer death:"
+          },
+          {
+            "dynamic": null,
+            "text": "What joy and blest assurance gives!"
+          },
+          {
+            "dynamic": "f",
+            "text": "I know that my Redeemer lives!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 351,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGOKE RE ORUN",
+    "meter": "L.M.",
+    "title": "Mo mo pe Oludande mi mbe",
+    "scripture": "Jobu 19:25.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "M o mo p’Oludande mi mbe"
+          },
+          {
+            "dynamic": null,
+            "text": "Itunu nla l’eyi fun mi!"
+          },
+          {
+            "dynamic": "p",
+            "text": "O mbe, Eni t’O ku lekan;"
+          },
+          {
+            "dynamic": "f",
+            "text": "O mbe, ori iye mi lae."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "O mbe lati ma bukun mi,"
+          },
+          {
+            "dynamic": "p",
+            "text": "O si mbebe fun mi loke,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "O mbe lati ji mi n’boji,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati gba mi la titi lae."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "O mbe, Ore kori-kosun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti y’o pa mi mo de opin,"
+          },
+          {
+            "dynamic": "f",
+            "text": "O mbe, emi o ma korin ."
+          },
+          {
+            "dynamic": null,
+            "text": "Woli, Alufa, Oba mi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O mbe lati pese aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’O si mu mi de be l’ayo;"
+          },
+          {
+            "dynamic": null,
+            "text": "O mbe, ogo foruko Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu Okan na titi lae."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "O mbe, ogo foruko Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olugbala kanna titi,"
+          },
+          {
+            "dynamic": null,
+            "text": "A! ayo l’oro yi fun mi:"
+          },
+          {
+            "dynamic": "f",
+            "text": "“Mo mo p’Oludande mi mbe”"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "id": 443,
+  "type": "regular",
+  "english": {
+    "id": 443,
+    "language": "english",
+    "type": "regular",
+    "category": "GUIDANCE",
+    "meter": null,
+    "title": "In pity, look on me my God",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In pity, look on me my God,"
+          },
+          {
+            "dynamic": null,
+            "text": "Show Thy wonderful love to me;"
+          },
+          {
+            "dynamic": null,
+            "text": "Forbid that I should plan my life,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou art the One who plans for me;"
+          },
+          {
+            "dynamic": null,
+            "text": "My Father, lead me here on earth,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let me, Thy great salvation find."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh do not let me choose for me,"
+          },
+          {
+            "dynamic": null,
+            "text": "For Thou, my portion ever art;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh do that which Thou has ordained"
+          },
+          {
+            "dynamic": null,
+            "text": "For me, in Thy great heart of love."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord, who can know Thy beginning,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou Lord of glory, good and kind;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou hast with Thee a thousand ways"
+          },
+          {
+            "dynamic": null,
+            "text": "When I have not yet thought out one."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "As far and high as is the heaven,"
+          },
+          {
+            "dynamic": null,
+            "text": "So are Thy thoughts higher than mine;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lead me, that I may follow Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "In the way of Thy righteousness."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 443,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "14.8s",
+    "title": "IWO ofi imo Re to mi li ona, nigbakehin IWO O gba mi sinu ogo.",
+    "scripture": "OD. 73:24",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Olorun mi b’ojuwo mi"
+          },
+          {
+            "dynamic": null,
+            "text": "F’iyanu ’fe nla Re han mi:"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma je ki ngbero fun ’ra mi"
+          },
+          {
+            "dynamic": null,
+            "text": "’Tori ’Wo ni ngbero fun mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Baba mi, to mi l’aye yi"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ki ’gbala Re to fun mi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ma je ki mbu le O lowo,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Tori Wo li onipin mi:"
+          },
+          {
+            "dynamic": null,
+            "text": "S’eyi ti ’Wo ti pinnu re,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Iba je ponju tab’ ogo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oluwa tal’ o ridi Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo Olorun ologo?"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo l’egbegberun ona,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibi ti nko ni ’kansoso."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "B’orun ti ga ju aye 1o"
+          },
+          {
+            "dynamic": null,
+            "text": "Beni ’ro Re ga ju t’emi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma dari mi k’emi le lo"
+          },
+          {
+            "dynamic": null,
+            "text": "S’ipa ona ododo Re."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

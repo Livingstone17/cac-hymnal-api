@@ -1,0 +1,128 @@
+{
+  "id": 980,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ANGELI",
+  "meter": "11.10.11.10.9.11.",
+  "title": "Angeli Oluwa wipe lo so gbogbo oro ipe yi.",
+  "scripture": "Ise A. 5:20",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gbo, okan mi, bi angeli ti nkorin"
+        },
+        {
+          "dynamic": null,
+          "text": "Yika orun ati yika aye;"
+        },
+        {
+          "dynamic": null,
+          "text": "E gbo bi oro orin won ti dun to!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nso’gbati ese ki o si mo;"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "B’asi ti nlo, be l’a si n gbo orin won:"
+        },
+        {
+          "dynamic": "p",
+          "text": "Wa, alare, Jesu l’o ni k’e wa:"
+        },
+        {
+          "dynamic": "cr",
+          "text": "L’okunkun ni a ngbo orin didun won"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Ohun orin won ni f’ona han wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ohun Jesu ni a ngbo l’ona rere,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun na ndun b’agogo y’aye ka;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Egbegberun awon t’o gbo ni si mbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu won w’odo Re, Olugbala wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Isimi de, bi wahala tile po,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile y’o mo, l’eyin okun aye;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Irin ajo pari f’awpn alare,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won o d’orun ’bi ’simi nikeyin."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ma korin nso, eyin angeli rere,"
+        },
+        {
+          "dynamic": null,
+          "text": "E ma korin didun k’a ba ma gbo"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Tit’ao fi nu omije oju wa nu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti a o si ma yo titi laelae."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "p",
+        "text": "Angeli Jesu, angel’ ’mole,"
+      },
+      {
+        "dynamic": null,
+        "text": "Won nkorin ayo pade ero l’ona,"
+      }
+    ]
+  }
+}

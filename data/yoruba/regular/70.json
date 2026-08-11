@@ -1,0 +1,234 @@
+{
+  "id": 70,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "6.6.8.4. D",
+  "title": "E yin oruko Oluwa Olorun yin, eniti o fi iyanu ba yin lo.",
+  "scripture": "Joe 2:26",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Yin Olorun Abra’am,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti O njoba l’oke"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’O ti wa titi lae"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun ‘fe"
+        },
+        {
+          "dynamic": null,
+          "text": "“Jehofa nla Emi”"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo eda jewo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo fi ‘bukun Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi laelae"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Yin Olorun Abra’am,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nip’ase Eni ti"
+        },
+        {
+          "dynamic": null,
+          "text": "Mmo dide, mo si wa ‘tunu"
+        },
+        {
+          "dynamic": null,
+          "text": "Lowo ‘tun Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ko aye sile;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogbon at’ola re;"
+        },
+        {
+          "dynamic": null,
+          "text": "On nikan si ni ipin m"
+        },
+        {
+          "dynamic": null,
+          "text": "At’asa mi"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "On na ti se ‘leri;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo gbekele eyi,"
+        },
+        {
+          "dynamic": null,
+          "text": "U n I fi iye idi goke"
+        },
+        {
+          "dynamic": null,
+          "text": "Lo si orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o ma wo oju Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o si yin ipa Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o korin ‘yanu to’or’ofe"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi laelae"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "B’agbara eda pin,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’aye at’esu nde,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o d’ojuko ona kenan’"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa ‘se Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o re odo koja"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi Jesu wa lokan"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o koja n’nu igbo didi"
+        },
+        {
+          "dynamic": null,
+          "text": "Lo s’ona mi."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oba Oke orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Olor’Angeli nke"
+        },
+        {
+          "dynamic": "P",
+          "text": "Wipe “Mimo, Mimo, Mimo”"
+        },
+        {
+          "dynamic": null,
+          "text": "Oba titi"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "En ‘ti ki yi pada,"
+        },
+        {
+          "dynamic": "F",
+          "text": "Ti y’o si wa laelae"
+        },
+        {
+          "dynamic": "Ff",
+          "text": "Jehofa Baba, “Emi ni”"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa yin O"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gbogbo ‘gbe asegun"
+        },
+        {
+          "dynamic": null,
+          "text": "Yin Olorun loke,"
+        },
+        {
+          "dynamic": null,
+          "text": "Baba, Omo at,Emi, ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Won nke titi"
+        },
+        {
+          "dynamic": "Ff",
+          "text": "Yin Olorun Abra’am!"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o ba won korin na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tire l’agbara at’ola"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu iyin."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

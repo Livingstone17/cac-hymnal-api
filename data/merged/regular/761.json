@@ -1,0 +1,192 @@
+{
+  "id": 761,
+  "type": "regular",
+  "english": {
+    "id": 761,
+    "language": "english",
+    "type": "regular",
+    "category": "DISCIPLESHIP",
+    "meter": "L.M. & Ref",
+    "title": "Where He may lead me I will go",
+    "scripture": "Joh. 10:4",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Where He may lead me I will go,"
+          },
+          {
+            "dynamic": null,
+            "text": "For I have learned to trust Him so,"
+          },
+          {
+            "dynamic": null,
+            "text": "And I remember ’twas for me,"
+          },
+          {
+            "dynamic": null,
+            "text": "That He was slain on Calvary."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O I delight in His command,"
+          },
+          {
+            "dynamic": null,
+            "text": "Love to be led by His dear hand;"
+          },
+          {
+            "dynamic": null,
+            "text": "His divine will is sweet to me,"
+          },
+          {
+            "dynamic": null,
+            "text": "Hallowed by blood-stained Calvary."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Onward I go, nor doubt nor fear,"
+          },
+          {
+            "dynamic": null,
+            "text": "Happy with Christ my Saviour near,"
+          },
+          {
+            "dynamic": null,
+            "text": "Trusting that I some day shall see"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus my Friend of Calvary"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesus shall lead me night and day,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus shall lead me all the way,"
+        },
+        {
+          "dynamic": null,
+          "text": "He is the truest Friend to me,"
+        },
+        {
+          "dynamic": null,
+          "text": "For I remember Calvary."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 761,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "L.M. & Ref.",
+    "title": "O fiwaju won, awon agutan si nto lehin",
+    "scripture": "Jn. 10:4",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "O na t’O yan l’emi o to,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Tori mo gbeke mi le E,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo ranti pe nitori mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni O se ku ni Kalfari"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mo ti feran ase Re to;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo fe k’owo Re ma to mi,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ife rere Re ti dun to"
+          },
+          {
+            "dynamic": null,
+            "text": "T’O fihan l’oke Kalfari."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Mo nlo pel’okan diduro"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu Kristi Olugbala;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni igbekele pe laipe"
+          },
+          {
+            "dynamic": null,
+            "text": "Uno ri Jesu ti Kalfari."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu nto mi l’osan l’oru"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu nto mi l’ona gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "O je Ore toto fun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tori mo ranti Kalfari."
+        }
+      ]
+    }
+  }
+}

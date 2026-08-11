@@ -1,0 +1,280 @@
+{
+  "id": 898,
+  "type": "regular",
+  "english": {
+    "id": 898,
+    "language": "english",
+    "type": "regular",
+    "category": "DEDICATION OF A CHURCH",
+    "meter": "C.M.",
+    "title": "Be with us, gracious Lord, today",
+    "scripture": "1 Kngs. 8:28",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Be with us, gracious Lord, today;"
+          },
+          {
+            "dynamic": null,
+            "text": "This house we dedicate to Thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "O hear Thy servants as they pray,"
+          },
+          {
+            "dynamic": null,
+            "text": "And let Thine ear attentive be!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Within these walls let holy peace,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let love and truth be always found;"
+          },
+          {
+            "dynamic": null,
+            "text": "May burdened hearts find sweet release,"
+          },
+          {
+            "dynamic": null,
+            "text": "And souls with richest grace be crowned."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "May here be heard the suppliant’s sigh,"
+          },
+          {
+            "dynamic": null,
+            "text": "The weary enter into rest;"
+          },
+          {
+            "dynamic": null,
+            "text": "Here may the contrite to Thee cry,"
+          },
+          {
+            "dynamic": null,
+            "text": "And waiting souls be richly blessed."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Here when the Gospel sound is heard,"
+          },
+          {
+            "dynamic": null,
+            "text": "And here proclaimed the saving Name,"
+          },
+          {
+            "dynamic": null,
+            "text": "May hearts be quickened, moved and stirred,"
+          },
+          {
+            "dynamic": null,
+            "text": "And souls be kindled into flame."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Here may the dead be made to live,"
+          },
+          {
+            "dynamic": null,
+            "text": "The dumb to sing, the deaf to hear;"
+          },
+          {
+            "dynamic": null,
+            "text": "And do Thou to the humble give"
+          },
+          {
+            "dynamic": null,
+            "text": "Pardon and peace instead of fear."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Make this, O Lord, Thine own abode;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy presence in these courts be giv’n;"
+          },
+          {
+            "dynamic": null,
+            "text": "Be this, indeed, the house of God,"
+          },
+          {
+            "dynamic": null,
+            "text": "And this in truth the gate of Heav’n."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 898,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IYASIMIMO ILE OLORUN",
+    "meter": "L.M",
+    "title": "Oluwa Olorun teti sile si adura ti iranse re ngba loni.",
+    "scripture": "I A. Oba 8:28",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Pelu wa, Oluwa loni"
+          },
+          {
+            "dynamic": null,
+            "text": "B’a ti nya ’le yi si mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbo adura iranse Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o si f’eti si igbe won."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Je k’a ri alafia nihin,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ife ati otito;"
+          },
+          {
+            "dynamic": null,
+            "text": "Da won t’a ni tara sile"
+          },
+          {
+            "dynamic": null,
+            "text": "K’okan won kun f’ore-pfe."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Gbo mi edun awon tire"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki alare ri isimi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbo gbe onirobinuje"
+          },
+          {
+            "dynamic": null,
+            "text": "Si bukun fun okan gbogbo."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fi itara kun okan wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si je ki okan wa gbona"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbat’ a ngbo ’hinrere nihin;"
+          },
+          {
+            "dynamic": null,
+            "text": "T’a si nkede oruko Re."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "So Oku d’alaye nihin,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’odi korin, k’aditi gbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si fun awon onirele"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ifiji at’alafia."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Se ile yi n’ibugbe"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a ma ri oju Re nihin;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’eyi je ile Olorun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati enu bode orun."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

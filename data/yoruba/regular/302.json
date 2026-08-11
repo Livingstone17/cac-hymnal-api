@@ -1,0 +1,159 @@
+{
+  "id": 302,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IRAPADA ATI EJE KRISTI",
+  "meter": "6.5.6.5.",
+  "title": "Eje Kristi iyebiye.",
+  "scripture": "I Pet. 1:19",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O go ni fun Jesu"
+        },
+        {
+          "dynamic": "p",
+          "text": "T’O fi ’rora nla"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ta eje Re fun mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati iha Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Mo r’iye ailopin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu eje na;"
+        },
+        {
+          "dynamic": null,
+          "text": "Iyonu Re sa po,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore Re ki tan!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ope ni titi lae"
+        },
+        {
+          "dynamic": null,
+          "text": "F’eje ’yebiye"
+        },
+        {
+          "dynamic": null,
+          "text": "T’Ora aye pada"
+        },
+        {
+          "dynamic": null,
+          "text": "Kuro n’nu egbe."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Eje Abel’ nkigbe"
+        },
+        {
+          "dynamic": null,
+          "text": "Si orun f’esan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon eje Jesu nke"
+        },
+        {
+          "dynamic": "f",
+          "text": "Fun ’dariji wa."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Nigbati a bu won"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan ese wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Satan, n’idamu re"
+        },
+        {
+          "dynamic": "f",
+          "text": "F’eru sa jade."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Nigbat’ aye ba nyo,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o n gbe ‘yin Re ga;"
+        },
+        {
+          "dynamic": null,
+          "text": "AWON ogun angel'"
+        },
+        {
+          "dynamic": null,
+          "text": "A ma f’ayo gbe"
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Nje egb'ohun yin ga,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki iro na dun!"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Kikan l’ohun Koto"
+        },
+        {
+          "dynamic": null,
+          "text": "Yin Od’agutan."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,115 @@
+{
+  "id": 31,
+  "language": "english",
+  "type": "various",
+  "category": "VARIOUS",
+  "meter": null,
+  "title": "Softly and tenderly Jesus is calling",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Softly and tenderly Jesus is calling,"
+        },
+        {
+          "dynamic": null,
+          "text": "Calling for you and for me,"
+        },
+        {
+          "dynamic": null,
+          "text": "See, on the portals He's waiting and Watching"
+        },
+        {
+          "dynamic": null,
+          "text": "Watching for you and for me"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Why should we tarry when Jesus is pleading,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pleading for you and for me?"
+        },
+        {
+          "dynamic": null,
+          "text": "Why should we linger and heed not His mercies,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mercies for you and for me?"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Time is now fleeting, the moments are passing"
+        },
+        {
+          "dynamic": null,
+          "text": "Passing from you and from me?"
+        },
+        {
+          "dynamic": null,
+          "text": "Shadows are gathering deathbeds are coming,"
+        },
+        {
+          "dynamic": null,
+          "text": "Coming for you and for me."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oh for the wonderful love He has promised,"
+        },
+        {
+          "dynamic": null,
+          "text": "Promised for you and for me;"
+        },
+        {
+          "dynamic": null,
+          "text": "Though we have sinned He has mercy and pardon,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pardon for you and for me."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Come home, come home"
+      },
+      {
+        "dynamic": null,
+        "text": "Ye who are weary, come home"
+      },
+      {
+        "dynamic": null,
+        "text": "Earnestly, tenderly Jesus is calling."
+      },
+      {
+        "dynamic": null,
+        "text": "Calling, \"O sinner, come home!\""
+      }
+    ]
+  }
+}

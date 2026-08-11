@@ -1,0 +1,115 @@
+{
+  "id": 194,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE SI IRONUPIWADA",
+  "meter": "8.7.8.7. & Ref.",
+  "title": "Ma LO, ma si tun d'ese mo",
+  "scripture": "Jn. 8:11",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O gbo ohun Jesu t’O nwi"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Pe k’o fi ese sile,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ti mu ’gbala ofe wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi iwo ba je tele,"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ese t’o ko f okan re fun"
+        },
+        {
+          "dynamic": "p",
+          "text": "Jesu t’O ku l’ori ’gi?"
+        },
+        {
+          "dynamic": "cr",
+          "text": "O wipe, mo dariji"
+        },
+        {
+          "dynamic": "p",
+          "text": "Gb’agbelebu, tele mi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Uno was’odo Re, Jesu mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Uno fi aye mi fun 0."
+        },
+        {
+          "dynamic": "mf",
+          "text": "Uno feran Re, Uno sin O,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Gba mi loni, Oluwa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu gba mi la, O gba mi."
+        },
+        {
+          "dynamic": "mp",
+          "text": "B’O ti leri lati se,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogb’ eni ese li o ru,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Wa, y’O si gba o pelu."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Wa, tele Oolugbala re,"
+      },
+      {
+        "dynamic": null,
+        "text": "Fi ayo gba Olutunu;"
+      },
+      {
+        "dynamic": null,
+        "text": "Ohun Re npe o, asako,"
+      },
+      {
+        "dynamic": null,
+        "text": "Sa bere. ki o si gbagbo."
+      }
+    ]
+  }
+}

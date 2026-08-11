@@ -1,0 +1,196 @@
+{
+  "id": 415,
+  "type": "regular",
+  "english": {
+    "id": 415,
+    "language": "english",
+    "type": "regular",
+    "category": "CONSECRATION",
+    "meter": null,
+    "title": "All ye people of the Lord",
+    "scripture": "Ruth 1:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All ye people of the Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "I have roamed the world about,"
+          },
+          {
+            "dynamic": null,
+            "text": "The path of sin and mercy,"
+          },
+          {
+            "dynamic": null,
+            "text": "Comfort, I have found no where."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My heart is now changed to thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "As fugitive now I come;"
+          },
+          {
+            "dynamic": null,
+            "text": "Where thy altar is burning,"
+          },
+          {
+            "dynamic": null,
+            "text": "Accept me into Thy rest."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I will no more walk alone,"
+          },
+          {
+            "dynamic": null,
+            "text": "Like wave and breeze in the air;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy house shall be my home Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "And Thy bed my sepulchre."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "For thy God shall be my God,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy Saviour is also mine;"
+          },
+          {
+            "dynamic": null,
+            "text": "The world shall no more draw me,"
+          },
+          {
+            "dynamic": null,
+            "text": "Now all idols forsaken."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 415,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "7.7.7.7",
+    "title": "Olorun re niyio ma se Olorun mi.",
+    "scripture": "Rutu 1:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Eyin eeyan Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo ti kiri aye ka,"
+          },
+          {
+            "dynamic": null,
+            "text": "To ’pa ese on ’kanu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nko r’itunu n’ibikan."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Okan mi pada si yin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi isansa, mo de;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibi pepe yin ba njo,"
+          },
+          {
+            "dynamic": null,
+            "text": "E jo, gba mi s’isimi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Emi k’yo nikan rin mo"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi ategun at’igbi;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Bugbe yin yo je ’le mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Busun yin, iboji mi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "T’emi ni Olorun yin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu yin yio je t’emi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Aye kole tun fa mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo ko gbogb’ osa sile."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

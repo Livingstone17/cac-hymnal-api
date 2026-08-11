@@ -1,0 +1,238 @@
+{
+  "id": 908,
+  "type": "regular",
+  "english": {
+    "id": 908,
+    "language": "english",
+    "type": "regular",
+    "category": "THE MINISTRY",
+    "meter": "L.M.",
+    "title": "The Saviour, when to heav’n He rose",
+    "scripture": "Matt. 28:20",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Saviour, when to heav’n He rose,"
+          },
+          {
+            "dynamic": null,
+            "text": "In splendid triumph o'er His foes,"
+          },
+          {
+            "dynamic": null,
+            "text": "Scatter’d His gifts on men below,"
+          },
+          {
+            "dynamic": null,
+            "text": "And wide His royal bounties flow."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hence sprung the apostles' honoured race,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sacred beyond heroic fame;"
+          },
+          {
+            "dynamic": null,
+            "text": "in Iowlier forms before our eyes,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pastors from hence, and teachers rise."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "From Christ their varied gifts derive,"
+          },
+          {
+            "dynamic": null,
+            "text": "And fed by Christ their graces live;"
+          },
+          {
+            "dynamic": null,
+            "text": "While guarded by His mighty hand,"
+          },
+          {
+            "dynamic": null,
+            "text": "Midst all the rage of hell they stand."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "So shall the bright succession run"
+          },
+          {
+            "dynamic": null,
+            "text": "Through the last courses of the sun;"
+          },
+          {
+            "dynamic": null,
+            "text": "While unborn churches by their care"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall rise and flourish large and fair."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, now teach our hearts to know"
+          },
+          {
+            "dynamic": null,
+            "text": "The spring whence ail these blessings flow"
+          },
+          {
+            "dynamic": null,
+            "text": "Pastors and people shout Thy praise"
+          },
+          {
+            "dynamic": null,
+            "text": "Through the long round of endless days."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 908,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE SI ISE IRANSE",
+    "meter": "L.M",
+    "title": "E si kiyesi, Emi wa pelu yin Nigbagbogbo titi o fi de opin aye",
+    "scripture": "Mat 28:20",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "‘Gbati Jesu g’oke r’orun"
+          },
+          {
+            "dynamic": null,
+            "text": "N’isegun lori ota Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "O tu ebun sori aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ore Re si tan kakiri"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Nibe l’Aposteli ti dide,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mimo won tayo okiki"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi won l’awon eni rele"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ns’alufa at’oluko"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Kristi l’orisun ebun won"
+          },
+          {
+            "dynamic": null,
+            "text": "On ni iye or’ofe won"
+          },
+          {
+            "dynamic": null,
+            "text": "B’o ti nf’owo Re gbe won ro"
+          },
+          {
+            "dynamic": null,
+            "text": "Won duro sinsin n’un ‘ponju"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Be n’iran won ki o dase"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi aye yo fi dopin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa won ni Ijo titun"
+          },
+          {
+            "dynamic": null,
+            "text": "Yo dide, y’o si ma gbile"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Jesu, je ki okan wa mo"
+          },
+          {
+            "dynamic": null,
+            "text": "Orisun ibukun wonyi;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’alufa at’ijo yin O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tit’aye anipekun"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

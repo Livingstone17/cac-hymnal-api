@@ -1,0 +1,324 @@
+{
+  "id": 59,
+  "type": "regular",
+  "english": {
+    "id": 59,
+    "language": "english",
+    "type": "regular",
+    "category": "THE LORD'S DAY & WORSHIP",
+    "meter": null,
+    "title": "Hallowed day and Holy",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hallowed day and Holy"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou holy day of rest"
+          },
+          {
+            "dynamic": null,
+            "text": "We ought to give one full day"
+          },
+          {
+            "dynamic": null,
+            "text": "To God, the good and kind"
+          },
+          {
+            "dynamic": null,
+            "text": "Other days bring the tear drops"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou wipes the tears away"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou art a day of gladness"
+          },
+          {
+            "dynamic": null,
+            "text": "I love thy happy morn."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hallowed day and holy"
+          },
+          {
+            "dynamic": null,
+            "text": "There is no work today"
+          },
+          {
+            "dynamic": null,
+            "text": "We will suspend our labour"
+          },
+          {
+            "dynamic": null,
+            "text": "Until tomorrow’s day"
+          },
+          {
+            "dynamic": null,
+            "text": "How beautiful and how bright"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou blessed day of rest"
+          },
+          {
+            "dynamic": null,
+            "text": "Other days speak of troubles"
+          },
+          {
+            "dynamic": null,
+            "text": "But thou give hope of rest."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hallowed day and holy"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear how the church bell says"
+          },
+          {
+            "dynamic": null,
+            "text": "Give one day to thy maker"
+          },
+          {
+            "dynamic": null,
+            "text": "Who gave to you six days."
+          },
+          {
+            "dynamic": null,
+            "text": "We shall take leave of labour"
+          },
+          {
+            "dynamic": null,
+            "text": "To go and worship there"
+          },
+          {
+            "dynamic": null,
+            "text": "Both we and all our dear friends"
+          },
+          {
+            "dynamic": null,
+            "text": "On to the house of pray’r"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hallowed day and holy"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy hour delights me so"
+          },
+          {
+            "dynamic": null,
+            "text": "A taste of heav’n you give us"
+          },
+          {
+            "dynamic": null,
+            "text": "Like that eternal rest"
+          },
+          {
+            "dynamic": null,
+            "text": "Lord, let me be partaker"
+          },
+          {
+            "dynamic": null,
+            "text": "Of rest beyond the grave"
+          },
+          {
+            "dynamic": null,
+            "text": "To sing and serve thee ever"
+          },
+          {
+            "dynamic": null,
+            "text": "With all Thy saints above."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 59,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "6.6.7.6.7.6.7.6",
+    "title": "Ojo keje li ijo isimi Oluwa Olorun Re.",
+    "scripture": "Eks. 20:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ose, oso rere,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo ojo simi;"
+          },
+          {
+            "dynamic": null,
+            "text": "O ye k’a fi ojo kan"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun Olorun rere;"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ojo mi ba m’ekun wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo n’oju wa nu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo ti s’ojo ayo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi fe dide re"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ose Ose rere,"
+          },
+          {
+            "dynamic": null,
+            "text": "A ki yo sise loni;"
+          },
+          {
+            "dynamic": null,
+            "text": "A o fi’se wa gbogbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun aisimi ola,"
+          },
+          {
+            "dynamic": null,
+            "text": "Didan l’oju re ma dan,"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Wo arewa ojo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ojo mi nso ti lala,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo nso ti simi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ose, Ose rere"
+          },
+          {
+            "dynamic": null,
+            "text": "Ago tile nwipe,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’eleda re l’ojo kan,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’O fun o n’ijo mefa;"
+          },
+          {
+            "dynamic": null,
+            "text": "A o fi ‘se wa sile,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati lo sun nibe"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa ati ore wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "A o lo sile adua"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ose, Ose rere,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wakati re wu mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ojo orun ni ‘wo se;"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Wo apere orun;"
+          },
+          {
+            "dynamic": "Mp",
+            "text": "Oluwa, je ki njogun"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Simi leyin iku;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nle ma sin O titi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu eniyan Re."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

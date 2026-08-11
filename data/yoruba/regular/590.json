@@ -1,0 +1,96 @@
+{
+  "id": 590,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "10.10.10.10.",
+  "title": "Bi O se ti emi, emi o kepe Olorun, yio si gba mi.",
+  "scripture": "OD. 55:16",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Baba Orun mo na ’wo mi si O;"
+        },
+        {
+          "dynamic": null,
+          "text": "Iranlowo miran emi ko mo;"
+        },
+        {
+          "dynamic": null,
+          "text": "IWO t’O fewa bole bi aso"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ibukun Tire WO mi l’ewu."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Olori Ijo orun on aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi Emi Mimo Tire tun mi da;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lo ero, okan ati emi mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’emi le sise iwa saye mi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Olorun Eleda gbogbo aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jeki nwa O, ki nri O, ki nfe O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nfe, ki n huwa ’fe si gbogb’ eniyan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nsi fiwa jo O n’ise anu."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Isun ibukun, ife at’ayo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi orun n’ijoba Re mu mi ran;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati lati aye yi lo k’emi"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ayo at’ ibukun orun rere."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,238 @@
+{
+  "id": 45,
+  "type": "regular",
+  "english": {
+    "id": 45,
+    "language": "english",
+    "type": "regular",
+    "category": "THE LORD'S DAY & WORSHIP",
+    "meter": null,
+    "title": "Lord of the Sabbath, hear our vows",
+    "scripture": "Matt. 12:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord of the Sabbath, hear our vows,"
+          },
+          {
+            "dynamic": null,
+            "text": "On this thy day in this holy house"
+          },
+          {
+            "dynamic": null,
+            "text": "And own as grateful sacrifice"
+          },
+          {
+            "dynamic": null,
+            "text": "The songs which from thy servants rise."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thine earthly Sabbaths Lord we love"
+          },
+          {
+            "dynamic": null,
+            "text": "But there’s a nobler rest above;"
+          },
+          {
+            "dynamic": null,
+            "text": "To that our lab’ring souls aspire"
+          },
+          {
+            "dynamic": null,
+            "text": "With ardent hope and strong desire."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "No more fatigue no more distress,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nor sin nor hell, shall reach the place;"
+          },
+          {
+            "dynamic": null,
+            "text": "No sighs shall mingle with the songs"
+          },
+          {
+            "dynamic": null,
+            "text": "Which warble from immortal tongues."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "No rude alarms of raging foes,"
+          },
+          {
+            "dynamic": null,
+            "text": "No cares to break the long repose"
+          },
+          {
+            "dynamic": null,
+            "text": "No midnight shade, no clouded sun;"
+          },
+          {
+            "dynamic": null,
+            "text": "But sacred, high, eternal noon."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O long-expected day, begin!"
+          },
+          {
+            "dynamic": null,
+            "text": "Dawn on these realms of woe and sin;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fain would we leave this weary road,"
+          },
+          {
+            "dynamic": null,
+            "text": "And sleep in death, to rest with God."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 45,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "L.M",
+    "title": "Nitori omo eniyan je Oluwa ojo isimi.",
+    "scripture": "Mat. 12:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Oluwa ojo Isimi"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbo eje wa nihin, loni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba orin iyin ti a nko"
+          },
+          {
+            "dynamic": null,
+            "text": "Be ebo ope wa si O"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A fe isimi t’aye yi"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon ‘simi t’orun dun ju;"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyi ni l’okan wa nle pa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu itara on ife."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ko saare mo tab’iponju"
+          },
+          {
+            "dynamic": null,
+            "text": "Ese tab’egbe kio de ‘be;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ose ki y’o dapo merin"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti awon eni aiku nko"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "ko si idagiri ota,"
+          },
+          {
+            "dynamic": null,
+            "text": "Beni ko s’ipaya nibe;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko si oru, ko s’ikuku;"
+          },
+          {
+            "dynamic": "Mf",
+            "text": "Afi osan titi lae lae."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Bere, Ojo t’a ti nreti,"
+          },
+          {
+            "dynamic": null,
+            "text": "Afemoju re l’a fe ri,"
+          },
+          {
+            "dynamic": null,
+            "text": "A fe yo! Lona ise yi"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a si de ibi ‘simi na."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

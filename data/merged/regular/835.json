@@ -1,0 +1,238 @@
+{
+  "id": 835,
+  "type": "regular",
+  "english": {
+    "id": 835,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER AND SUPPLICATION",
+    "meter": "C.M.",
+    "title": "O Thou, from whom all goodness flows",
+    "scripture": "Luk. 23:42",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Thou, from whom all goodness flows,"
+          },
+          {
+            "dynamic": null,
+            "text": "I lift my heart to Thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "In all my sorrows, conflicts, woes,"
+          },
+          {
+            "dynamic": null,
+            "text": "Dear Lord, remember me."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When on my aching burden’d heart"
+          },
+          {
+            "dynamic": null,
+            "text": "My sins He heavily,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy pardon grant Thy peace impart;"
+          },
+          {
+            "dynamic": null,
+            "text": "In love remember me."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When trials sore obstruct my way"
+          },
+          {
+            "dynamic": null,
+            "text": "And ills I cannot flee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh let my strength be as my day;"
+          },
+          {
+            "dynamic": null,
+            "text": "For good remember me."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "If on my face for Thy dear name"
+          },
+          {
+            "dynamic": null,
+            "text": "Shame and reproaches be;"
+          },
+          {
+            "dynamic": null,
+            "text": "All hail reproach, and welcome shame"
+          },
+          {
+            "dynamic": null,
+            "text": "If Thou remember me."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And oh, When in the hour of death"
+          },
+          {
+            "dynamic": null,
+            "text": "I own Thy just decree,"
+          },
+          {
+            "dynamic": null,
+            "text": "Be this the pray’r of my last breath,"
+          },
+          {
+            "dynamic": null,
+            "text": "Dear Lord, remember me."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 835,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "C.M",
+    "title": "Oluwa ranti mi.",
+    "scripture": "Lk 23:42",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Iwo low’ Eni t’ire nsan"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo gb’okan mi si O"
+          },
+          {
+            "dynamic": "di",
+            "text": "N’ibanuje at’ise mi,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Oluwa, ranti mi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "‘Gba mo nke ‘rora l’okan mi"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ese wo mi lorun"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Dari gbogbo ese ji mi,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ni Ife, ranti mi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Gba ’danwo kikan yi mi ka"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ibi le mi ba,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Oluwa fun mi l’agbara,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Fun rere, ranti mi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Bi’tiju at’egan ba de"
+          },
+          {
+            "dynamic": null,
+            "text": "N’tori oruko Re"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Un o yo s’egan, un o gba ’tiju"
+          },
+          {
+            "dynamic": null,
+            "text": "B’IWO ba ranti mi."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "di",
+            "text": "Oluwa ’gba iku ba de,"
+          },
+          {
+            "dynamic": null,
+            "text": "Em’o sa ku dandan,"
+          },
+          {
+            "dynamic": "p",
+            "text": "K’eyi j’adura ’gbehin mi:"
+          },
+          {
+            "dynamic": null,
+            "text": "“Oluwa, ranti mi”."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

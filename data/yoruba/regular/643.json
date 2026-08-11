@@ -1,0 +1,117 @@
+{
+  "id": 643,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IFE",
+  "meter": "C.M.",
+  "title": "Sugbon eyiti o tobi ju ninu won ni ife.",
+  "scripture": "I. Kor. 13:13",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Alafia ni f’okan na"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibit’ ife gbe wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife ni o tobi julo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu gbogbo ebun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Asan ni gbogbo imo je,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Asan ni ’beru wa:"
+        },
+        {
+          "dynamic": null,
+          "text": "Ese y’o bori okan wa"
+        },
+        {
+          "dynamic": null,
+          "text": "B’ife ko si nibe."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ife l’ondari ese wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ona igboran;"
+        },
+        {
+          "dynamic": null,
+          "text": "Esu mo yi o nwa riri;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Tori ko le n’ife."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ife nikan ni y’o r’opin"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbagbo on ’reti;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa re l’a o ma korin"
+        },
+        {
+          "dynamic": null,
+          "text": "Loke orun lohun."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "K’a to pa ago ara ti"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile okunkun yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Iye ife y’o gbe wa fo"
+        },
+        {
+          "dynamic": null,
+          "text": "LO ri Olorun wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,99 @@
+{
+  "id": 804,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "10.4.10.4.10.4.",
+  "title": "Sugbon ife ti emi ko, bikose Tire ni ki a fe.",
+  "scripture": "Lk. 22:42",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Oluwa, Olorun mi, se ’fe Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nki o mi ra,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Nko ni dide, ki nma ba sesi ta"
+        },
+        {
+          "dynamic": null,
+          "text": "Owo na nu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nmu mi ro mo aya"
+        },
+        {
+          "dynamic": null,
+          "text": "Baba mi Ni isimi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Okan ti nj’ ijakadi ni Kristi"
+        },
+        {
+          "dynamic": null,
+          "text": "Nfun l’agbara;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Iwaya ija Re oru ’gbati"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’enikan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ju Baba, at’angeli rere kan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nt’U ninu."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "“Baba, ’fe mi ko, Tire ni k’ase"
+        },
+        {
+          "dynamic": null,
+          "text": "Be l’Omo wi,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "K’eyi j’asiri wa larin gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Lala aye,"
+        },
+        {
+          "dynamic": "p",
+          "text": "K’a le ro mo aya"
+        },
+        {
+          "dynamic": null,
+          "text": "Re titi lae Ni isimi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

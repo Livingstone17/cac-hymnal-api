@@ -1,0 +1,192 @@
+{
+  "id": 857,
+  "type": "regular",
+  "english": {
+    "id": 857,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": null,
+    "title": "Trust on, trust on, believer!",
+    "scripture": "Ps. 125:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Trust on, trust on, believer!"
+          },
+          {
+            "dynamic": null,
+            "text": "Though long the conflict be,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou yet shall prove victorious;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy God shall fight for thee."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Trust on! The danger presses,"
+          },
+          {
+            "dynamic": null,
+            "text": "Temptation strong is near,"
+          },
+          {
+            "dynamic": null,
+            "text": "Over life’s dangerous rapids,"
+          },
+          {
+            "dynamic": null,
+            "text": "He shall thy passage steer."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Lord is strong to save us,"
+          },
+          {
+            "dynamic": null,
+            "text": "He is a faithful Friend;"
+          },
+          {
+            "dynamic": null,
+            "text": "Trust on, trust on, believer!"
+          },
+          {
+            "dynamic": null,
+            "text": "On, trust Him to the end!"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Trust on! Trust on!"
+        },
+        {
+          "dynamic": null,
+          "text": "Though dark the night and drear;"
+        },
+        {
+          "dynamic": null,
+          "text": "Trust on! Trust on!"
+        },
+        {
+          "dynamic": null,
+          "text": "The morning dawn is near."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 857,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "7.6.7.6 & Ref",
+    "title": "A won ti o gbekele Oluwa yio da bi oke Sion.",
+    "scripture": "OD. 125:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Gbekele, Onigbagbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi ’ja na tile pe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo ni y’o sa segun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Baba y’o ja fun o"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Gbekele! larin ewu,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Danwo nla wa n’tosi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Larin wahala aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o ma s’amona re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu to lati gba wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ore toto l’O je;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbekele, Onigbagbo!"
+          },
+          {
+            "dynamic": null,
+            "text": "Sa gbekele d’opin."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Sa gbekele"
+        },
+        {
+          "dynamic": null,
+          "text": "B’okunkun tile su"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa gbekele"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile fere mo na"
+        }
+      ]
+    }
+  }
+}

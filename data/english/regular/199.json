@@ -1,0 +1,96 @@
+{
+  "id": 199,
+  "language": "english",
+  "type": "regular",
+  "category": "INVITATION",
+  "meter": "6.4.6.4.",
+  "title": "Today the Saviour calls:",
+  "scripture": "Ps. 95:7-8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Today the Saviour calls:"
+        },
+        {
+          "dynamic": null,
+          "text": "Ye wand’rers, come;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oh, ye benighted souls,"
+        },
+        {
+          "dynamic": null,
+          "text": "Why longer roam?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Today the Saviour calls:"
+        },
+        {
+          "dynamic": null,
+          "text": "Oh, listen now!"
+        },
+        {
+          "dynamic": null,
+          "text": "Within these sacred walls"
+        },
+        {
+          "dynamic": null,
+          "text": "To Jesus bow."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Today thee Saviour calls:"
+        },
+        {
+          "dynamic": null,
+          "text": "For refuge fly:"
+        },
+        {
+          "dynamic": null,
+          "text": "The storm of justice falls,"
+        },
+        {
+          "dynamic": null,
+          "text": "And death is nigh."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "The Spirit calls today:"
+        },
+        {
+          "dynamic": null,
+          "text": "Yield to His power;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oh, grieve Him not away!"
+        },
+        {
+          "dynamic": null,
+          "text": "’Tis mercy’s hour."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

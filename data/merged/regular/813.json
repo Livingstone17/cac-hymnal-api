@@ -1,0 +1,192 @@
+{
+  "id": 813,
+  "type": "regular",
+  "english": {
+    "id": 813,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND GUIDANCE",
+    "meter": null,
+    "title": "Fierce the storm that may beat around me",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fierce the storm that may beat around me"
+          },
+          {
+            "dynamic": null,
+            "text": "And temptation strong confound me"
+          },
+          {
+            "dynamic": null,
+            "text": "Still I need not fear, if my Lord is near"
+          },
+          {
+            "dynamic": null,
+            "text": "While His loving voice I hear."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Friends untrue may oft distress me"
+          },
+          {
+            "dynamic": null,
+            "text": "And the cares of life oppress me"
+          },
+          {
+            "dynamic": null,
+            "text": "Still I’ll trust His love, for He reigns above"
+          },
+          {
+            "dynamic": null,
+            "text": "And my faith in Him I’ll prove."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Though I may not understand it,"
+          },
+          {
+            "dynamic": null,
+            "text": "Still His precious word commands it"
+          },
+          {
+            "dynamic": null,
+            "text": "In the dark or light, trust by faith not sight"
+          },
+          {
+            "dynamic": null,
+            "text": "He will bring all things out right."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "None of these things shall ever move me"
+        },
+        {
+          "dynamic": null,
+          "text": "While I in Him abide"
+        },
+        {
+          "dynamic": null,
+          "text": "He is my comfort and helper"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus the crucified."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 813,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "8.8.10.7. & Ref.",
+    "title": "E tujuka! e ma beru.",
+    "scripture": "Mat. 14:27",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Iji lile le ja yika,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ’danwo kikan damu mi,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Nko je beru b’Oluwa sunmo mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti mo ngb’ohun ife Re"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Eniyan le ba mi n’nu je,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’aniyan aye damu mi;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Sibe, uno gbekele Oba l’oke,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o fi ’gbagbo n’nu Re han."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "B’imo yi ko tile ye mi,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Sibe, oro Re pa lase,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ngbeke le nipa’gbagbo nikan,"
+          },
+          {
+            "dynamic": null,
+            "text": "On yo tun ona mi se."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ko si nkan to le fo mi laya, (Fo mi laya)"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba mo ba wa n’nu Re (Wa n’nu Re)"
+        },
+        {
+          "dynamic": null,
+          "text": "Itunu at’iranwo mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu ta kan mo ’gi."
+        }
+      ]
+    }
+  }
+}

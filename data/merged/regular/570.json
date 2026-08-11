@@ -1,0 +1,280 @@
+{
+  "id": 570,
+  "type": "regular",
+  "english": {
+    "id": 570,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER & SUPPLICATION",
+    "meter": "C.M.",
+    "title": "Shepherd divine, our wants relieve",
+    "scripture": "Genesis 32:26",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Shepherd divine, our wants relieve"
+          },
+          {
+            "dynamic": null,
+            "text": "In this our evil day,"
+          },
+          {
+            "dynamic": null,
+            "text": "To all Thy tempted follow’rs give"
+          },
+          {
+            "dynamic": null,
+            "text": "The pow’r to watch and pray."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Long as our fiery trials last,"
+          },
+          {
+            "dynamic": null,
+            "text": "Long as the cross we bear,"
+          },
+          {
+            "dynamic": null,
+            "text": "O let our souls on Thee be cast"
+          },
+          {
+            "dynamic": null,
+            "text": "In never-ceasing prayer!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Spirit of interceding grace"
+          },
+          {
+            "dynamic": null,
+            "text": "Give us faith to claim;"
+          },
+          {
+            "dynamic": null,
+            "text": "To wrestle till we see Thy face,"
+          },
+          {
+            "dynamic": null,
+            "text": "And know Thy hidden name."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Till Thou Thy perfect love impart,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till Thou Thyself bestow,"
+          },
+          {
+            "dynamic": null,
+            "text": "Be this the cry of every heart,"
+          },
+          {
+            "dynamic": null,
+            "text": "I will not let Thee go."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I will not let Thee go, unless"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou tell Thy name to me"
+          },
+          {
+            "dynamic": null,
+            "text": "With all Thy great salvation bless,"
+          },
+          {
+            "dynamic": null,
+            "text": "And make me all like Thee!"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Then let me on the mountain-top"
+          },
+          {
+            "dynamic": null,
+            "text": "Behold Thy open face,"
+          },
+          {
+            "dynamic": null,
+            "text": "Where faith in sight is swallowed up,"
+          },
+          {
+            "dynamic": null,
+            "text": "And pray’r in endless praise."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 570,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA & IPARI ISIN",
+    "meter": "C.M.",
+    "title": "Emi ki yio jeki O lo, biko sepe O ba sure fun mi.",
+    "scripture": "Gen. 32:26",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Olus’agutan, toju wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Li ojo ibi yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun gbogbo omo-eyin Re"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ipa lati sona."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "B’igba idanwo wa ba pe"
+          },
+          {
+            "dynamic": null,
+            "text": "T’iponju po fun wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jek’ emi wa simi le O"
+          },
+          {
+            "dynamic": null,
+            "text": "L’adura aisimi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "F’ore-ofe emi ebe"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun wa nipa gbagbo"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a du titi a o r’oju Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ao si mo oko Re."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Titi O fun wa l’ara Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati ife pipe,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’eyi je igbe gbogbo wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Nki o jeki O lo."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "O ki O lo biko sepe"
+          },
+          {
+            "dynamic": null,
+            "text": "O s’oko re fun mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o f’igbala Re bukun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si je ndabi Re."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Je ki nroju Re kedere"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gba m’ba d’ori-oke;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Nibi t’ar’ohun t’a gbagbo,"
+          },
+          {
+            "dynamic": "f",
+            "text": "T’adura di iyin."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

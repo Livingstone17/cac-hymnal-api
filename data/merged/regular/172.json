@@ -1,0 +1,317 @@
+{
+  "id": 172,
+  "type": "regular",
+  "english": {
+    "id": 172,
+    "language": "english",
+    "type": "regular",
+    "category": "NEW YEAR / ETERNITY",
+    "meter": "S.M.",
+    "title": "Few more years shall roll,",
+    "scripture": "Jn 16:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Few more years shall roll,"
+          },
+          {
+            "dynamic": null,
+            "text": "A few more seasons come,"
+          },
+          {
+            "dynamic": null,
+            "text": "And we shall be with those that rest"
+          },
+          {
+            "dynamic": null,
+            "text": "Asleep within the tomb."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Then, o my lord, prepare"
+          },
+          {
+            "dynamic": null,
+            "text": "My soul for that great day,"
+          },
+          {
+            "dynamic": null,
+            "text": "O wash me in thy precious blood,"
+          },
+          {
+            "dynamic": null,
+            "text": "And take my sins away."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A few more suns shall set"
+          },
+          {
+            "dynamic": null,
+            "text": "O’er these dark hills of time,"
+          },
+          {
+            "dynamic": null,
+            "text": "And we shall be where suns are not"
+          },
+          {
+            "dynamic": null,
+            "text": "A far serener clime"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A few more storms shall beat"
+          },
+          {
+            "dynamic": null,
+            "text": "On this wild rocky shore"
+          },
+          {
+            "dynamic": null,
+            "text": "And we shall be where tempests cease"
+          },
+          {
+            "dynamic": null,
+            "text": "And surges swell no more"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A few more struggles here"
+          },
+          {
+            "dynamic": null,
+            "text": "A few more partings o'er,"
+          },
+          {
+            "dynamic": null,
+            "text": "A few more toils a few more tears"
+          },
+          {
+            "dynamic": null,
+            "text": "And we shall weep no more"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A few more Sabbaths here"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall cheer us on our way"
+          },
+          {
+            "dynamic": null,
+            "text": "And we shall reach the endless rest"
+          },
+          {
+            "dynamic": null,
+            "text": "The eternal Sabbath day"
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Tis but a little while"
+          },
+          {
+            "dynamic": null,
+            "text": "And he shall come again"
+          },
+          {
+            "dynamic": null,
+            "text": "Who died that we might live, who lives"
+          },
+          {
+            "dynamic": null,
+            "text": "That we with him may reign."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 172,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN ODUN TITUN",
+    "meter": "D.S.M.",
+    "title": "Nigba die ewe, e o si ri mi.",
+    "scripture": "Jn. 16:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Leyin odun die,"
+          },
+          {
+            "dynamic": null,
+            "text": "Leyin lgba die,"
+          },
+          {
+            "dynamic": "di",
+            "text": "A o ko wa jo pel’awon"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ti o sun n’iboji"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Oluwa, mu mi ye"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ojo nlanla na;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jo, we mi ninu eje Re"
+          },
+          {
+            "dynamic": "p",
+            "text": "Siko ese milo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Leyin ojo die"
+          },
+          {
+            "dynamic": null,
+            "text": "L’aye okunkun yi,"
+          },
+          {
+            "dynamic": "di",
+            "text": "A o de’bi orun ko si mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ile dara dara."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Leyin iji die,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ebute giga yi,"
+          },
+          {
+            "dynamic": "di",
+            "text": "A o de b’igbi ko si mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti irumi ko si"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Leyin ’yonu die,"
+          },
+          {
+            "dynamic": null,
+            "text": "Leyin ’pinya die,"
+          },
+          {
+            "dynamic": "di",
+            "text": "Leyin ise on omije,"
+          },
+          {
+            "dynamic": null,
+            "text": "A ki o sokun mo."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ojo ’simi die,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’a ni tun ri l’aye,"
+          },
+          {
+            "dynamic": "mp",
+            "text": "A o de ibi isimi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ki o pin laelae."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ojo die l’o ku,"
+          },
+          {
+            "dynamic": null,
+            "text": "On o tun pada wa,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Eniti O ku, k’awa le pe"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a ba le ba joba."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

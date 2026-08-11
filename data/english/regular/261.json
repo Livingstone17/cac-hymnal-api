@@ -1,0 +1,137 @@
+{
+  "id": 261,
+  "language": "english",
+  "type": "regular",
+  "category": "GRACE AND PARDON",
+  "meter": "S.M. & Ref.",
+  "title": "Grace! 'Tis a charming sound",
+  "scripture": "Ephesians 2:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Grace! 'Tis a charming sound,"
+        },
+        {
+          "dynamic": null,
+          "text": "Harmonious to the ear;"
+        },
+        {
+          "dynamic": null,
+          "text": "Heaven with the echo shall resound,"
+        },
+        {
+          "dynamic": null,
+          "text": "And all the earth shall hear."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "'Twas grace that wrote my name"
+        },
+        {
+          "dynamic": null,
+          "text": "In thy eternal book;"
+        },
+        {
+          "dynamic": null,
+          "text": "'Twas grace that gave me to the Lamb,"
+        },
+        {
+          "dynamic": null,
+          "text": "Who all my sorrows took."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Grace taught my wandering feet"
+        },
+        {
+          "dynamic": null,
+          "text": "To tread the heavenly road;"
+        },
+        {
+          "dynamic": null,
+          "text": "And new supplies each hour I meet"
+        },
+        {
+          "dynamic": null,
+          "text": "While pressing on to God."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Grace taught my soul to pray"
+        },
+        {
+          "dynamic": null,
+          "text": "And made mine eyes o'erflow;"
+        },
+        {
+          "dynamic": null,
+          "text": "'Twas grace that kept me to this day"
+        },
+        {
+          "dynamic": null,
+          "text": "And will not let me go."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oh, let thy grace inspire"
+        },
+        {
+          "dynamic": null,
+          "text": "My soul with strength divine!"
+        },
+        {
+          "dynamic": null,
+          "text": "May all my pow’rs to thee aspire"
+        },
+        {
+          "dynamic": null,
+          "text": "And all my days be thine."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "no": null,
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Saved by grace alone!"
+      },
+      {
+        "dynamic": null,
+        "text": "This is all my plea:"
+      },
+      {
+        "dynamic": null,
+        "text": "Jesus died for all mankind,"
+      },
+      {
+        "dynamic": null,
+        "text": "And Jesus died for me."
+      }
+    ]
+  }
+}

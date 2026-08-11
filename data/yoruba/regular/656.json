@@ -1,0 +1,115 @@
+{
+  "id": 656,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA FUN ISOJI",
+  "meter": "8.7.8.7.",
+  "title": "Ojo ibukun yio si ro.",
+  "scripture": "Esek. 34:26",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ojo ibukun y’o si ro;”"
+        },
+        {
+          "dynamic": null,
+          "text": "Ileri ife l’eyi"
+        },
+        {
+          "dynamic": null,
+          "text": "A o ni itura didun"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’odo Olugbala."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "“Ojo ibukun y’o si ro,”"
+        },
+        {
+          "dynamic": null,
+          "text": "Isoji iyebiye;"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ori oke on petele"
+        },
+        {
+          "dynamic": null,
+          "text": "Iro opo ojo mbo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "“Ojo ibukun y’o si ro,’"
+        },
+        {
+          "dynamic": null,
+          "text": "Ran won si wa, Oluwa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun wa ni itura didun"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa Tola fun oro Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "“Ojo ibukun y’o si ro,”"
+        },
+        {
+          "dynamic": null,
+          "text": "Iba je le ro loni!"
+        },
+        {
+          "dynamic": null,
+          "text": "B’a ti njewo f’Olorun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a npe oruko Jesu."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "Ojo ibukun,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ojo ibukun l’a nfe,"
+      },
+      {
+        "dynamic": null,
+        "text": "Iri anu nse yi waka"
+      },
+      {
+        "dynamic": null,
+        "text": "Sugbon ojo l’a ntoro."
+      }
+    ]
+  }
+}

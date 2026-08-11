@@ -1,0 +1,138 @@
+{
+  "id": 595,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "S.M.",
+  "title": "Oluwa, fi eti si mi.",
+  "scripture": "OD. 143:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu, gb’adura mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fetisi igbe mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "JO ranti Oro oto Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si f or’-ofe dahun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Mase se idajo"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi iranse Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "N’tori ko si alaye kan"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ o pe li oju Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Mote wo mi soke"
+        },
+        {
+          "dynamic": null,
+          "text": "Siha ’bi mimo Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan mi npongbe, b’asale,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ’tura ore Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "Oluwa, jo yara,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gb’okan are mi la!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma m’oju kuro lara mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi dabi oku."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Igbagbo mi nfe ri"
+        },
+        {
+          "dynamic": null,
+          "text": "Imole anu Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "JO jeki nrin niwaju Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo gb’okan mi si O."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Jek’ Emi Re to mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ona ododo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa, n’tori oko Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbe mi leke ibi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

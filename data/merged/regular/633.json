@@ -1,0 +1,181 @@
+{
+  "id": 633,
+  "type": "regular",
+  "english": {
+    "id": 633,
+    "language": "english",
+    "type": "regular",
+    "category": "VICTORY & TEMPTATION",
+    "meter": "11.11.11.11 & Ref.",
+    "title": "Yield not to temptation, for yielding is sin",
+    "scripture": "Eph.4:27",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Yield not to temptation, for yielding is sin"
+          },
+          {
+            "dynamic": null,
+            "text": "Each victory will help you some other to win"
+          },
+          {
+            "dynamic": null,
+            "text": "Fight manfully onward, dark passions subdue."
+          },
+          {
+            "dynamic": null,
+            "text": "Look ever to Jesus, He'll carry you through."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Shun evil companions, bad language disdain"
+          },
+          {
+            "dynamic": null,
+            "text": "God’s name hold in reverence, nor take it in vain,"
+          },
+          {
+            "dynamic": null,
+            "text": "Be thoughtful and earnest, kind hearted and true,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Look ever to Jesus, He’ll carry you through."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "To him that o’er cometh, God giveth a crown."
+          },
+          {
+            "dynamic": null,
+            "text": "Through faith we shall conquer, though often cast down,"
+          },
+          {
+            "dynamic": null,
+            "text": "He who is our Saviour, our strength will renew"
+          },
+          {
+            "dynamic": null,
+            "text": "Look ever to Jesus, Hell carry you through."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ask the Saviour to help you, comfort, strengthen and keep you."
+        },
+        {
+          "dynamic": null,
+          "text": "He is willing to aid you,"
+        },
+        {
+          "dynamic": null,
+          "text": "He will carry you through."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 633,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IDOJUKO IDANWO",
+    "meter": "11.11.11.11.",
+    "title": "E ma si se fi aye fun esu.",
+    "scripture": "Efe. 4:27",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ma f’ara fun ’danwo, nitor’ese ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Isegun kan yo tun fun O l’agbara;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ja bi okunrin, si bori ’fekufe,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Sa tejumo Jesu, y’O mu o laja."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ma kegbe buburu, ma Soro ibi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mase pe oruko Olorun l’asan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Je eni ti nronu at’olotito;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Sa tejumo Jesu, y’O mu O la ja."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olorun y’O f’ade f’eni t’o segun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ao fi ’gbagbo segun, b’ota nde si wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Kristi y’O so agbara wa di otun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sa tejumo Jesu, y’O mu o la ja."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "pp",
+          "text": "Bere ’ranwo at’agbara lodo Olugbala,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "O se tan fun iranwo, Oun y’O mu o la ja."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "id": 902,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IYASIMIMO ILE OLORUN",
+  "meter": "8.7.8.7.4.7.",
+  "title": "Nitori ile adura li a o ma pe ile mi fun gbogbo eniyan.",
+  "scripture": "Isa. 56:7",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olorun Baba, Ologo,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O joko lor’ite lae"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa omo Re teriba."
+        },
+        {
+          "dynamic": null,
+          "text": "A nw’ojure Re nikan;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Oluwa wa,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Jek’anu Re han si wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olorun Omo ’Lugbala,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O duro n’ite anu,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ti jeje ojure Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibit’ eeyan Re ba pe;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Alabukun,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Bukun wab’ati duro."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olorun emi, to nwe ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Mole, Iye, Agbara,"
+        },
+        {
+          "dynamic": null,
+          "text": "OWO ina mimo loke,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu k’oju Re dan si wa"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Emi Mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "S ago yi ni Tire."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Baba, Omo, ati Emi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife’sokan, so kale;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ore-ofe Re si wa"
+        },
+        {
+          "dynamic": null,
+          "text": "SO ile yi di Tire;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Jehofa nla,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ran ogo ’dahun si wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

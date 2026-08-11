@@ -1,0 +1,75 @@
+{
+  "id": 535,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "S.M.",
+  "title": "E sunmo Olorun On yio si sunmo yin.",
+  "scripture": "Jak. 4:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jesu a w’odo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ojo Re mimo yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "To wa wa b’awa ti pejo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ko wa fun ’ra Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Dari ese ji wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun wa l’Emi mimo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ko wa, k’alo aye wa"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a le ye ’bugbe Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "F’ ife kun aya wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bukun oluko wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’awa at’ awon le pade"
+        },
+        {
+          "dynamic": null,
+          "text": "Niwaju Re l’oke."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

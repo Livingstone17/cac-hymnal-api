@@ -1,0 +1,138 @@
+{
+  "id": 440,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "S.M.",
+  "title": "A wa ti ri irawo re ni iha ila-orun.",
+  "scripture": "Mat. 2:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Irawo wo l’eyi?"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo b’o ti dara to,"
+        },
+        {
+          "dynamic": null,
+          "text": "Amona awon keferi"
+        },
+        {
+          "dynamic": null,
+          "text": "S’odo Oba ogo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Wo awon amoye"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ila orun wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Won wa fi ori bale fun"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu Olubukun."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Imole ti Emi,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ma sai tan n’ilu wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ona han wa k’a le lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Imanueli wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gbogbo irun-male,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati igba-male,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti a mbo n’ile keferi,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o yago fun Jesu."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ki gbogbo abore"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mbe ni Afrika,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je amoye li otito,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won gb’ebo Jesu."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Baba Eleda wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti O fi Jesu han"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon keferi igbani;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi han fun wa pelu."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

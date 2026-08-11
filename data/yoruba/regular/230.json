@@ -1,0 +1,94 @@
+{
+  "id": 230,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE ATI IGBALA",
+  "meter": "9.1.9.1. & Ref",
+  "title": "A dari ese re ti o po ji o",
+  "scripture": "Lk. 7:47",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "B i a ba ko ese mi sile,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nsi ri b’o ti po to,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibanuje mi yo ti po to,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbpn Baba ti we mi,"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Bi mo ba le wo yika kiri"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati wa ese mi ri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nko le ri okan soso n’nu re"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ti gba idariji."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Baba ko ranti ese mi mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won ti lo s’okun ’gbagbe."
+        },
+        {
+          "dynamic": null,
+          "text": "Uno korin iyin s’oruko Re"
+        },
+        {
+          "dynamic": null,
+          "text": "O sa ti dariji mi."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "cr",
+        "text": "O f eje Re ’yebiye we mi mo"
+      },
+      {
+        "dynamic": "p",
+        "text": "O ko ese milo,"
+      },
+      {
+        "dynamic": "cr",
+        "text": "Nisisiyi mo di t’Oluwa laelae"
+      },
+      {
+        "dynamic": null,
+        "text": "On na si jetemi."
+      }
+    ]
+  }
+}

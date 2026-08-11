@@ -1,0 +1,222 @@
+{
+  "id": 775,
+  "type": "regular",
+  "english": {
+    "id": 775,
+    "language": "english",
+    "type": "regular",
+    "category": "PERSEVERANCE AND FAITH",
+    "meter": "L.M. & Ref.",
+    "title": "O weary heart, there is a home",
+    "scripture": "Matt. 24:13",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O weary heart, there is a home,"
+          },
+          {
+            "dynamic": null,
+            "text": "Beyond the reach of toil and care,"
+          },
+          {
+            "dynamic": null,
+            "text": "A home where changes never come:"
+          },
+          {
+            "dynamic": null,
+            "text": "Who would not fain be resting there?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Yet when bowed down beneath the load"
+          },
+          {
+            "dynamic": null,
+            "text": "By heaven allowed, thine earthly lot;"
+          },
+          {
+            "dynamic": null,
+            "text": "Look up! thou’lt reach that blest abode;"
+          },
+          {
+            "dynamic": null,
+            "text": "Wait, meekly wait, and murmur not!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "If in thy path some thorns are found,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh, think who bore them on His brow;"
+          },
+          {
+            "dynamic": null,
+            "text": "if grief thy sorrowing heart has found,"
+          },
+          {
+            "dynamic": null,
+            "text": "It reached a holier than thou."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Toil on! nor deem, though sore it be,"
+          },
+          {
+            "dynamic": null,
+            "text": "One sigh unheard, one pray’r forgot;"
+          },
+          {
+            "dynamic": null,
+            "text": "The day of rest Will dawn for thee:"
+          },
+          {
+            "dynamic": null,
+            "text": "Wait, meekly wait, and murmur not!"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oh wait, meekly wait, and murmur not!"
+        },
+        {
+          "dynamic": null,
+          "text": "Oh wait, meekly wait, and murmur not!"
+        },
+        {
+          "dynamic": null,
+          "text": "Oh wait, oh wait, oh wait, and murmur not!"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 775,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "L.M. & Ref.",
+    "title": "Sugbon eniti o baforiti titi de opin oun na li ao gbala",
+    "scripture": "Mat. 24:13",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "O kan aare ile kan mbe"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ona jinjin s’aye ese;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ile t’ayida ko le de,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tani ko fe simi nibe."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Bi wahala bo o mole,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ipin re l’aye ba buru,"
+          },
+          {
+            "dynamic": null,
+            "text": "W’oke s’ile ibukun na;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sa roju duro mase kun:"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Bi egun ba wa l’ona re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ranti ori t’a f’egun de;"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ibanuje bo okan re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oti ri be f’ Olugbala."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Ma sise lo, mase ro pe,"
+          },
+          {
+            "dynamic": null,
+            "text": "A ko gb’adura edun re;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Ojo isimi mbo kankan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sa roju duro, mase kun!"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Duro, roju duro, mase kun (2)"
+        },
+        {
+          "dynamic": null,
+          "text": "Duro, duro, sa roju mase kun."
+        }
+      ]
+    }
+  }
+}

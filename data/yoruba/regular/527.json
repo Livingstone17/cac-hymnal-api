@@ -1,0 +1,186 @@
+{
+  "id": 527,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "8.7.8.7.7.7.",
+  "title": "A si bi Jesu ni Betlehemu ti Judea.",
+  "scripture": "Mat. 2:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Nigba kan ni Betlehemu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile kekere kan wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nib’iya kan te ’mo re si,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lori ibuje eran;"
+        },
+        {
+          "dynamic": null,
+          "text": "Maria n’iya omo na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu Krist si l’omo na."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O t’orun wa s’ode aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "On l’Olorun Oluwa;"
+        },
+        {
+          "dynamic": null,
+          "text": "O file eran se ile"
+        },
+        {
+          "dynamic": null,
+          "text": "’Buje eran fun ’busun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lodo awon otosi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni Jesu gbe li aye."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ni gbogbo igba ewe Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ngboran, O si mb’ola;"
+        },
+        {
+          "dynamic": null,
+          "text": "O feran, O si nteriba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun iya ti ntoju Re!"
+        },
+        {
+          "dynamic": null,
+          "text": "O ye ki gbogb’ omode"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o se olugboran bo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "’Tori On je awose wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "A ma dagba bi awa;"
+        },
+        {
+          "dynamic": null,
+          "text": "O kere ko le da nkan se,"
+        },
+        {
+          "dynamic": "p",
+          "text": "A ma sokun bi awa;"
+        },
+        {
+          "dynamic": null,
+          "text": "O si le ba wa daro,"
+        },
+        {
+          "dynamic": "f",
+          "text": "O le bawa yo pelu."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "A o f’oju wa ri nikehin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni agbara ife Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nitori omo rere yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni Oluwa wa l’orun;"
+        },
+        {
+          "dynamic": null,
+          "text": "O nto awa omo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "S’ona ibiti On lo."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ki se ni ibuje eran"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibiti malu njeun"
+        },
+        {
+          "dynamic": null,
+          "text": "L’awa o ri, sugbon l’orun"
+        },
+        {
+          "dynamic": null,
+          "text": "L'owo otun Olorun;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba won ’mo Re b’irawo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ba wa n’nu aso ala."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

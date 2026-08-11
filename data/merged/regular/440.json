@@ -1,0 +1,276 @@
+{
+  "id": 440,
+  "type": "regular",
+  "english": {
+    "id": 440,
+    "language": "english",
+    "type": "regular",
+    "category": "MISSIONS",
+    "meter": null,
+    "title": "Behold, what star is this?",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Behold, what star is this?"
+          },
+          {
+            "dynamic": null,
+            "text": "How beautiful and bright!"
+          },
+          {
+            "dynamic": null,
+            "text": "A guide it is to the Gentiles,"
+          },
+          {
+            "dynamic": null,
+            "text": "To the king of glory."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Behold the wisemen all"
+          },
+          {
+            "dynamic": null,
+            "text": "Came from afar and made their obeisance"
+          },
+          {
+            "dynamic": null,
+            "text": "To Jesus Christ the Blest."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "May Thou light of the soul"
+          },
+          {
+            "dynamic": null,
+            "text": "Do illumine our land;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sow the way and how to follow"
+          },
+          {
+            "dynamic": null,
+            "text": "Our Lord Emmanuel."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "May ancestral spirits"
+          },
+          {
+            "dynamic": null,
+            "text": "And their groves and green trees"
+          },
+          {
+            "dynamic": null,
+            "text": "That are worshipp’d on heathen lands,"
+          },
+          {
+            "dynamic": null,
+            "text": "Give way to Jesus Christ."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "May high priests of the groves"
+          },
+          {
+            "dynamic": null,
+            "text": "All over Africa"
+          },
+          {
+            "dynamic": null,
+            "text": "Become true wise men indeed, to"
+          },
+          {
+            "dynamic": null,
+            "text": "Receive Jesus’ offering."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Father and Creator,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who revealed Jesus to"
+          },
+          {
+            "dynamic": null,
+            "text": "The heathens of those early days,"
+          },
+          {
+            "dynamic": null,
+            "text": "Reveal Him to us too."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 440,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "S.M.",
+    "title": "A wa ti ri irawo re ni iha ila-orun.",
+    "scripture": "Mat. 2:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Irawo wo l’eyi?"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo b’o ti dara to,"
+          },
+          {
+            "dynamic": null,
+            "text": "Amona awon keferi"
+          },
+          {
+            "dynamic": null,
+            "text": "S’odo Oba ogo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Wo awon amoye"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ila orun wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Won wa fi ori bale fun"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu Olubukun."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Imole ti Emi,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ma sai tan n’ilu wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi ona han wa k’a le lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Imanueli wa."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Gbogbo irun-male,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati igba-male,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti a mbo n’ile keferi,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o yago fun Jesu."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ki gbogbo abore"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti mbe ni Afrika,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je amoye li otito,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki won gb’ebo Jesu."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Baba Eleda wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti O fi Jesu han"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon keferi igbani;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi han fun wa pelu."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

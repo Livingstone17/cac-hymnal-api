@@ -1,0 +1,94 @@
+{
+  "id": 765,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "11.7.10.8. & Ref.",
+  "title": "Gbe agbelebu ki o si ma to mi lehin",
+  "scripture": "Mk. 10:21",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O n’agbelebu ni mo ni ba lo ’le,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko tun si ona mi mo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Un ko ni de enu ona ogo na"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi mo ba so ona yi nu"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo ni lati rin l’ona ta f’eje won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ona t’Olugbala rin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi mo ba fe g’oke lo si orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibiti okan gbe nsimi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "’Gbana uno ki aye pe, “O digbose”"
+        },
+        {
+          "dynamic": null,
+          "text": "Un ko tun rin l’ona re mo;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Tori Kristi duro l’enu ona"
+        },
+        {
+          "dynamic": null,
+          "text": "O si npe mi pe, “Wa ma bo”."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "cr",
+        "text": "Ona agbelebu yi,"
+      },
+      {
+        "dynamic": null,
+        "text": "L’o lo si ile ogo (tara)"
+      },
+      {
+        "dynamic": null,
+        "text": "O dun ki nmo bi mo ti nrin lo pe,"
+      },
+      {
+        "dynamic": null,
+        "text": "On nikan l’ona ile."
+      }
+    ]
+  }
+}

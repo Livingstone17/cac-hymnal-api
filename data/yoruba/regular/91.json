@@ -1,0 +1,157 @@
+{
+  "id": 91,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "8.7.8.7.4.7.",
+  "title": "Jesu Kristi, eleri Olooto, Akobi ninu awon oku.",
+  "scripture": "Ifi. 1:5.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Oluwa gunwa lori’te"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Akobi awon t’o sun"
+        },
+        {
+          "dynamic": null,
+          "text": "On nikan l’Onigbeja wa"
+        },
+        {
+          "dynamic": null,
+          "text": "To ngbe wa leke ota"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Aleluya, Aleluya"
+        },
+        {
+          "dynamic": "f",
+          "text": "Jesu li Onje Iye."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Awa njuba, awa nsape;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Kabiyesi Oba wa,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Busi igbagbo wa loni"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a le tubo mo O si,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Aleluya, Aleluya"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo njoba larin wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Bi a ko tile le ri O"
+        },
+        {
+          "dynamic": null,
+          "text": "Bit’awon ti igbani,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Awa at’awon Angeli"
+        },
+        {
+          "dynamic": null,
+          "text": "Nyin iru-omo Jese."
+        },
+        {
+          "dynamic": null,
+          "text": "Aleluya, Aleluya,"
+        },
+        {
+          "dynamic": null,
+          "text": "TEWO gba ijosin wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Od’agutan t’a fi rubo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti s’etutu f’ese wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko tun si ebo miran mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Eje Re ti to fun wa."
+        },
+        {
+          "dynamic": null,
+          "text": "Aleluya, Aleluya,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eje na lo nwe wa mo."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O nfi onje iye bo wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Manna didun lat’orun"
+        },
+        {
+          "dynamic": null,
+          "text": "K’orun at’aye korin na"
+        },
+        {
+          "dynamic": null,
+          "text": "Orin ’yin s’Od’agutan."
+        },
+        {
+          "dynamic": null,
+          "text": "Aleluya, Aleluya,"
+        },
+        {
+          "dynamic": null,
+          "text": "O jinde, O si goke."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

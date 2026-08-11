@@ -1,0 +1,157 @@
+{
+  "id": 918,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE SI ISE IRANSE",
+  "meter": "8.7.8.7.8.7.",
+  "title": "Emi wa pelu yin ani titi de opin aye.",
+  "scripture": "Mat. 28:20.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Sin awon onse Re, sin won"
+        },
+        {
+          "dynamic": null,
+          "text": "W’oba efufu igbi;"
+        },
+        {
+          "dynamic": null,
+          "text": "A de won, O da won sile,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won nlo’da eru ni’de:"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Wa pelu won, wa pelu won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Apa Re, l’o le gbala."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Won f’ile at’ore sile"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ase Re Oluwa;"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ile ati loju omi"
+        },
+        {
+          "dynamic": null,
+          "text": "Je Alafehinti won,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Jo pelu won, jo pelu won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ma to won lailewu."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "’Biti ’se won ko m’eso wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o dabi ’se won jasan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sunmo won l’anu Re, Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu ireti won duro;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ran won lowo, ran won lowo,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’itara won tun soji."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "N’nu opolopo isoro,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’won gbekele O, Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ ise na ba si ngbile,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won mase gberaga;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ma fi won ’le, ma fi won ’le"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi won o r’oju Re"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Nibiti won o fayo ka"
+        },
+        {
+          "dynamic": null,
+          "text": "Eso irugbin aye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibiti won o wa titi"
+        },
+        {
+          "dynamic": null,
+          "text": "Lodo Olupamo won;"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu ’segun, pelu ’segun"
+        },
+        {
+          "dynamic": null,
+          "text": "Won o maa korin Jesu."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

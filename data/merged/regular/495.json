@@ -1,0 +1,262 @@
+{
+  "id": 495,
+  "type": "regular",
+  "english": {
+    "id": 495,
+    "language": "english",
+    "type": "regular",
+    "category": "THE LORD'S SUPPER",
+    "meter": "10.10.",
+    "title": "O King of mercy, from Thy throne on high",
+    "scripture": "Ps. 80:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O King of mercy, from Thy throne on high"
+          },
+          {
+            "dynamic": null,
+            "text": "Look down in love, and hear our humble cry."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou tender Shepherd of the blood-bought sheep,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy feeble wand’ring flock in safety keep."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O gentle Saviour, by Thy death we live;"
+          },
+          {
+            "dynamic": null,
+            "text": "To contrite sinners life eternal give."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou art the Bread of heav’n, on Thee we feed;"
+          },
+          {
+            "dynamic": null,
+            "text": "Be near to help our souls in time of need."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou art the mourner’s Stay, the sinner’s Friend,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sweet Fount of joy and blessings without end."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O come and cheer us with Thy heav’nly grace;"
+          },
+          {
+            "dynamic": null,
+            "text": "Reveal the brightness of Thy glorious face."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In cooling cloud by day, in fire by night,"
+          },
+          {
+            "dynamic": null,
+            "text": "Be near our steps, and make our darkness light."
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Go where we go, abide where we abide,"
+          },
+          {
+            "dynamic": null,
+            "text": "In life, in death, our Comfort, Strength and Guide."
+          }
+        ]
+      },
+      {
+        "no": 9,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O lead us daily with Thine eye of love,"
+          },
+          {
+            "dynamic": null,
+            "text": "And bring us safely to our home above."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 495,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "10.10.",
+    "title": "Fi eti si mi, Oluso-agutan Israeli, Iwo ti o nda Josefu bi owo-agutan.",
+    "scripture": "OD. 80:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’Wo Oba aanu, lat’ ori ’te Re."
+          },
+          {
+            "dynamic": null,
+            "text": "Fi ife wo wa, si gbo igbe wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "“Wo Olusagutan eniyan Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pa awon agbo agutan Re mo"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Olugbala, iku Re n’iye wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’iye ainipekun fun gbogbo wa."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Onje orun, Iwo ni onje wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Se ’ranwo okan wa nigba ’ponju;"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "’Wol’Alabaro, Ore elese."
+          },
+          {
+            "dynamic": "cr",
+            "text": "’WO n’ibu ayo wa titi laelae."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Wa f’ore-ofe Re mu ’nu wa dun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si je k’a ma ri ojurere Re."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Nigba osan, ati nigba oru,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sunmo wa, k’o s’okun wa d’imole."
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Ma ba wa lo, k’O si ma ba wa gbe,"
+          },
+          {
+            "dynamic": null,
+            "text": "N’iye, n’iku, ma je itunu wa."
+          }
+        ]
+      },
+      {
+        "no": 9,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "L’ojojumo f’oju ’fe Re to wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si mu wa dele wa l’alafia."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

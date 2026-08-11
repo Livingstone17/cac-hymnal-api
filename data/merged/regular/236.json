@@ -1,0 +1,280 @@
+{
+  "id": 236,
+  "type": "regular",
+  "english": {
+    "id": 236,
+    "language": "english",
+    "type": "regular",
+    "category": "REPENTANCE",
+    "meter": "C.M.",
+    "title": "O Lord, turn not Thy face away",
+    "scripture": "Luke 18:13",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Lord, turn not Thy face away"
+          },
+          {
+            "dynamic": null,
+            "text": "From them that lowly lie,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lamenting sore their sinful life"
+          },
+          {
+            "dynamic": null,
+            "text": "With tears and bitter cry."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thy mercy’s gates are open wide"
+          },
+          {
+            "dynamic": null,
+            "text": "To them that mourn their sin."
+          },
+          {
+            "dynamic": null,
+            "text": "O shut them not against us, Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "But let us enter in."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We need not to confess our fault,"
+          },
+          {
+            "dynamic": null,
+            "text": "For surely Thou canst tell"
+          },
+          {
+            "dynamic": null,
+            "text": "What we have done and what we are,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou knowest very well;"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Wherefore to beg and to intreat,"
+          },
+          {
+            "dynamic": null,
+            "text": "With tears we come to Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "As children that have done amiss"
+          },
+          {
+            "dynamic": null,
+            "text": "Fall at their father's knee."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And need we then, O Lord, repeat"
+          },
+          {
+            "dynamic": null,
+            "text": "The blessing which we crave,"
+          },
+          {
+            "dynamic": null,
+            "text": "When Thou dost know before we speak"
+          },
+          {
+            "dynamic": null,
+            "text": "The thing that we would have?"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mercy, O Lord! mercy we ask,"
+          },
+          {
+            "dynamic": null,
+            "text": "This is the total sum:"
+          },
+          {
+            "dynamic": null,
+            "text": "For mercy, Lord, is all our pray’r;"
+          },
+          {
+            "dynamic": null,
+            "text": "O let Thy mercy come!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 236,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "C.M.",
+    "title": "Olorun sanu fun mi, emi elese.",
+    "scripture": "Lk. 18:13",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Oluwa, ma m’oju kuro"
+          },
+          {
+            "dynamic": null,
+            "text": "L’odo mi t’o nyi ‘le,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nsokun ese aye mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Niwaju ite Re"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ilekun kan si f’elese."
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nsokun ese won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mase se Mekun na mo mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba mi s’ile, Baba."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Iwo mo, ki nto jewo re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ise mi l’aye mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ iwa mi nisisiyi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo re ni ’WO mo."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oluwa, mo de ’bi ’te Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibiti anu po!"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo fe ’dariji ese mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o mu okan mi da."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "pp",
+            "text": "Oluwa, ko ye k’emi so"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun ti mba bere,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ti mo k’emi t’ o bere"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun ti emi fe."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oluwa mo toro anu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyiyi l’ opin na;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa, anu l’o ye mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ki nr’ anu Re gba."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

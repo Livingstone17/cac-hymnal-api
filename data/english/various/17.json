@@ -1,0 +1,94 @@
+{
+  "id": 17,
+  "language": "english",
+  "type": "various",
+  "category": "VARIOUS",
+  "meter": null,
+  "title": "Blessed assurance Jesus is mine!",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Blessed assurance Jesus is mine!"
+        },
+        {
+          "dynamic": null,
+          "text": "Oh, what a foretaste of glory divine!"
+        },
+        {
+          "dynamic": null,
+          "text": "Heir of salvation, purchase of God;"
+        },
+        {
+          "dynamic": null,
+          "text": "Born of His Spirit, washed in His blood."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Perfect submission, perfect delight,"
+        },
+        {
+          "dynamic": null,
+          "text": "Vision of rapture now burst on my sight;"
+        },
+        {
+          "dynamic": null,
+          "text": "Angel descending, bring from above"
+        },
+        {
+          "dynamic": null,
+          "text": "Echoes of mercy, whispers of love"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Perfect submission, all is at rest,"
+        },
+        {
+          "dynamic": null,
+          "text": "I in my Saviour am happy and blest"
+        },
+        {
+          "dynamic": null,
+          "text": "Watching and waiting, looking above"
+        },
+        {
+          "dynamic": null,
+          "text": "Fill'd with His goodness, lost in His love."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "This is my story, this is my song"
+      },
+      {
+        "dynamic": null,
+        "text": "Praising my Saviour all the day long"
+      },
+      {
+        "dynamic": null,
+        "text": "This is my story, this is my song"
+      },
+      {
+        "dynamic": null,
+        "text": "Praising my Saviour all the day long."
+      }
+    ]
+  }
+}

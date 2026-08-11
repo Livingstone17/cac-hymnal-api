@@ -1,0 +1,75 @@
+{
+  "id": 8,
+  "language": "english",
+  "type": "regular",
+  "category": "MORNING HYMNS",
+  "meter": "8.7.8.7.",
+  "title": "The morning bright with rosy light",
+  "scripture": "Ps 91:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "The morning bright with rosy light"
+        },
+        {
+          "dynamic": null,
+          "text": "Has waked me from my sleep;"
+        },
+        {
+          "dynamic": null,
+          "text": "Father, I own Thy love alone"
+        },
+        {
+          "dynamic": null,
+          "text": "Thy little one doth keep."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "All through the day, I humbly pray,"
+        },
+        {
+          "dynamic": null,
+          "text": "Be Thou my guard and guide;"
+        },
+        {
+          "dynamic": null,
+          "text": "My sins forgive, and let me live,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lord Jesus, near Thy side."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oh make Thy rest within my breast,"
+        },
+        {
+          "dynamic": null,
+          "text": "Great Spirit of all grace;"
+        },
+        {
+          "dynamic": null,
+          "text": "Make me like Thee, then shall I be"
+        },
+        {
+          "dynamic": null,
+          "text": "Prepared to see Thy face."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

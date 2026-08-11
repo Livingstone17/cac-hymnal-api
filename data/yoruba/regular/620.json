@@ -1,0 +1,117 @@
+{
+  "id": 620,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA FUN IWOSAN",
+  "meter": "7.7.7.7.",
+  "title": "Emi ki yio fi nyin sile.",
+  "scripture": "Jn. 14:18",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesu awa nwo O fun"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wosan alailera yi"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo lo ti se anu nla,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’abirun let’ adagun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ko s’onisegun bi Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti w’ara at’okan san,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo lo ji omobirin"
+        },
+        {
+          "dynamic": null,
+          "text": "Jairu dide nin’oku."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Lasaru ti s’aisan ri,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ku, a sin i n’boji,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbpn ’wo ’nisegun nla,"
+        },
+        {
+          "dynamic": null,
+          "text": "J’oku ’jo kerin dide."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Jesu jo dari ji wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ba wa wo alaisan yi,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "K’o le dide f’ogo Re,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ki a le f’ope fun O."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wo ko w’aisan kan ti ri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu igbe aye Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ti wi nin’ anu Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe ’leri Re ko ni ye."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

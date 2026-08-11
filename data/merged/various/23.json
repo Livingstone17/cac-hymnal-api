@@ -1,0 +1,226 @@
+{
+  "id": 23,
+  "type": "various",
+  "english": {
+    "id": 23,
+    "language": "english",
+    "type": "various",
+    "category": "VARIOUS",
+    "meter": null,
+    "title": "'Tis the promise of God full salvation to give",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "'Tis the promise of God full salvation to give"
+          },
+          {
+            "dynamic": null,
+            "text": "Unto him who on Jesus, His Son, Will believe"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Tho' the pathway be lonely and dangerous too,"
+          },
+          {
+            "dynamic": null,
+            "text": "Surely Jesus is able to carry me through"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Many lov'd ones have I in your heavenly throng:"
+          },
+          {
+            "dynamic": null,
+            "text": "They are safe now in glory, and this is their song"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The little children stool beside Jesus their King"
+          },
+          {
+            "dynamic": null,
+            "text": "And with a smile on His face as they sing their songs"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There are prophets and kings in that throng I behold"
+          },
+          {
+            "dynamic": null,
+            "text": "And they sing while Theymarch thro' the streets of pure gold"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There's a part in that chorus for you and for me"
+          },
+          {
+            "dynamic": null,
+            "text": "And the theme of our praises for ever will be."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Halleluyah 'tis done, I believe on the Son"
+        },
+        {
+          "dynamic": null,
+          "text": "I am saved by the blood of the Crucified One"
+        },
+        {
+          "dynamic": null,
+          "text": "Halleluyah! 'tis done, I believe on the Son"
+        },
+        {
+          "dynamic": null,
+          "text": "I am saved by the blood of the Crucified One."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 23,
+    "language": "yoruba",
+    "type": "various",
+    "category": "ORIN ÌYÌN",
+    "meter": null,
+    "title": "Ìgbàlà kíkún ní Ọlọ́run ṣe 'lérí",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ìgbàlà kíkún ní Ọlọ́run ṣe 'lérí"
+          },
+          {
+            "dynamic": null,
+            "text": "F'ẹnití ó bá gba Jésù Ọmọ Rẹ gbọ́."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Bí ọ̀nà mi tilẹ̀ kún fún ewu púpọ̀"
+          },
+          {
+            "dynamic": null,
+            "text": "Dájúdájú Jésù yóò mú mi làjà."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Olùfẹ́ púpọ̀ ni mo ní l'óde ọ̀run"
+          },
+          {
+            "dynamic": null,
+            "text": "Nwọ́n wà nínú ògo, èyí sì l'orin wọ́n."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Àwọn ọmọdé dúró l'ẹ́gbẹ́ Ọba wọn"
+          },
+          {
+            "dynamic": null,
+            "text": "Ó ńrẹ́rìn-ín sí wọ́n bí wọ́n ti ńkọrin wọ́n."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Wòlíì àt' Ọba wà ní ìpèjọpọ̀ náà"
+          },
+          {
+            "dynamic": null,
+            "text": "Nwọ́n ńkọrin bí wọ́n ti nlá 'tà wúrà kọjá."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Àwa pẹ̀lú ní láti kọ́ n'nú orin náà"
+          },
+          {
+            "dynamic": null,
+            "text": "Ọ̀rọ̀ orin ìyìn wa títí láé léyìí."
+          },
+          {
+            "dynamic": null,
+            "text": "Àmín."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Alelúyà: Ó parí mo gba Ọmọ gbọ́"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo rí 'gbàlà nínú ẹ̀jẹ̀ Olùgbàlà."
+        },
+        {
+          "dynamic": null,
+          "text": "Alelúyà; ó parí mo gba Ọmọ gbọ́."
+        },
+        {
+          "dynamic": null,
+          "text": "Mo rí 'gbàlà nínú ẹ̀jẹ̀ Olùgbàlà."
+        }
+      ]
+    }
+  }
+}

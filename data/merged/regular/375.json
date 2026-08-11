@@ -1,0 +1,202 @@
+{
+  "id": 375,
+  "type": "regular",
+  "english": {
+    "id": 375,
+    "language": "english",
+    "type": "regular",
+    "category": "THE HOLY SPIRIT",
+    "meter": "L.M. 6 lines",
+    "title": "Come, Holy Ghost, our souls inspire",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, Holy Ghost, our souls inspire,"
+          },
+          {
+            "dynamic": null,
+            "text": "And lighten with celestial fire!"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou the anointing Spirit art,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who dost thy sevenfold gifts impart;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy blessed unction from above"
+          },
+          {
+            "dynamic": null,
+            "text": "Is comfort, life, and fire of love."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Enable with perpetual light"
+          },
+          {
+            "dynamic": null,
+            "text": "The dulness of our blinded sight;"
+          },
+          {
+            "dynamic": null,
+            "text": "Anoint and cheer our soiled face"
+          },
+          {
+            "dynamic": null,
+            "text": "With the abundance of thy grace;"
+          },
+          {
+            "dynamic": null,
+            "text": "Keep far our foes, give peace at home"
+          },
+          {
+            "dynamic": null,
+            "text": "Where thou art guide no ill can come."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Teach us to know the Father, Son,"
+          },
+          {
+            "dynamic": null,
+            "text": "And thee, of both, to be but One;"
+          },
+          {
+            "dynamic": null,
+            "text": "That through the ages all along"
+          },
+          {
+            "dynamic": null,
+            "text": "This, this may be our endless song,"
+          },
+          {
+            "dynamic": null,
+            "text": "All praise to thy eternal merit,"
+          },
+          {
+            "dynamic": null,
+            "text": "O Father, Son, and Holy Spirit."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 375,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "EMI MIMO",
+    "meter": "8.8.8.D.",
+    "title": "Nitori eso Emi wa ni ti ohun rere gbogbo, ati ododo, ati otito.",
+    "scripture": "Efe. 5:9.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Wa, mi si wa, Emi Mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tan ’ na orun si okan wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi a fororo yan ni"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti f’ebun meje Re fun ni;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ise nla Re at’oke wa"
+          },
+          {
+            "dynamic": null,
+            "text": "N’itunu, iye, ina, ife."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "F’imole Re igba gbogbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Le okunkun okan wa lo."
+          },
+          {
+            "dynamic": "mf",
+            "text": "F’ororo ore-ofe Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Pa oju eri wa, ko dan;"
+          },
+          {
+            "dynamic": "di",
+            "text": "L’ota jina si ’bugbe wa:"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ire n’igbe’ biti’ Wo nso"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ko wa, ka mo Baba, Omo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu Re li okansoso"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Titi aye ainipekun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni k’eyi ma je orin wa;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Lae, iyin, eye ni fun O ."
+          },
+          {
+            "dynamic": null,
+            "text": "Baba, Omo, Emi Mimo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": 278,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IRONUPIWADA ATI IDARIJI",
+  "meter": "C.M.",
+  "title": "Omokonrin, tujuka, a dari ese re ji o.",
+  "scripture": "Mat. 9:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "E bi ese npa mi l’eru,"
+        },
+        {
+          "dynamic": null,
+          "text": "O te ori mi ba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa fi okan eran"
+        },
+        {
+          "dynamic": null,
+          "text": "Paro t’okuta mi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo de, eru ese npa mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iku mba mi l’eru;"
+        },
+        {
+          "dynamic": null,
+          "text": "F’eje Re te ’dariji mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si le eru mi lo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Okan mi ke le r’isimi"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi uno fi kigbe"
+        },
+        {
+          "dynamic": "p",
+          "text": "Li abe agbelebu Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe, “Jesu ku fun mi,”"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Fun mi lati ni igbagbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati iriri yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi iwa ogbo yoo lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’okan mi yoo d’otun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

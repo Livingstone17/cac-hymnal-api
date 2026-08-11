@@ -1,0 +1,123 @@
+{
+  "id": 824,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "12.12.12.7. & Ref.",
+  "title": "Nitori Emi li Oluwa, Emi koyipada.",
+  "scripture": "Mal. 3:6",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olorun t’O mu Israel la okun ja"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti O si gba won kuro li oko eru;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti O ro ’jo onje sile lati orun,"
+        },
+        {
+          "dynamic": "f",
+          "text": "On ni mo ngbadura si."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olorun t’O gba Daniel lowo kiniun,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O si yo awon meta n’nu ina ’leru,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni ti awon irawo ngba Tire gbo,"
+        },
+        {
+          "dynamic": "f",
+          "text": "On ni mo ngbadura si."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olorun t’O f’oro Re d’afefe duro,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O si nso ’banuje oni d’ayo lola,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni ti O yi okuta ’boji kuro,"
+        },
+        {
+          "dynamic": "f",
+          "text": "On ni mo ngbadura si."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olorun t’O wo itanna igbe l’aso,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’O mu omi san n’iyangbe ile"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti O we elese mo ninu eri re,"
+        },
+        {
+          "dynamic": "f",
+          "text": "On ni mo ngbadura si."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Okan na loni, okan na loni,"
+      },
+      {
+        "dynamic": null,
+        "text": "(Bakan na ni Olorun ti mo ngbadura si)"
+      },
+      {
+        "dynamic": null,
+        "text": "B’ akoko t’O sin Israel la okun"
+      },
+      {
+        "dynamic": null,
+        "text": "(La okun ja)"
+      },
+      {
+        "dynamic": null,
+        "text": "Omo Re ni un o je, ’tori oro Re so"
+      },
+      {
+        "dynamic": null,
+        "text": "Pe, okan na ni Olorun Iyanu loni."
+      }
+    ]
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "id": 708,
+  "type": "regular",
+  "english": {
+    "id": 708,
+    "language": "english",
+    "type": "regular",
+    "category": "GUIDANCE AND TRUST",
+    "meter": null,
+    "title": "He leadeth me, O blessèd thought!",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He leadeth me, O blessèd thought!"
+          },
+          {
+            "dynamic": null,
+            "text": "O words with heav’nly comfort fraught!"
+          },
+          {
+            "dynamic": null,
+            "text": "Whate’er I do, where’er I be"
+          },
+          {
+            "dynamic": null,
+            "text": "Still ’tis God’s hand that leadeth me."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Sometimes mid scenes of deepest gloom,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sometimes where Eden’s bowers bloom,"
+          },
+          {
+            "dynamic": null,
+            "text": "By waters still, over troubled sea,"
+          },
+          {
+            "dynamic": null,
+            "text": "Still ’tis His hand that leadeth me."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord, I would place my hand in Thine,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nor ever murmur nor repine;"
+          },
+          {
+            "dynamic": null,
+            "text": "Content, whatever lot I see,"
+          },
+          {
+            "dynamic": null,
+            "text": "Since ’tis my God that leadeth me."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And when my task on earth is done,"
+          },
+          {
+            "dynamic": null,
+            "text": "When by Thy grace the vict’ry’s won,"
+          },
+          {
+            "dynamic": null,
+            "text": "E’en death’s cold wave I will not flee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Since God through Jordan leadeth me."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "He leadeth me, He leadeth me,"
+        },
+        {
+          "dynamic": null,
+          "text": "By His own hand He leadeth me;"
+        },
+        {
+          "dynamic": null,
+          "text": "His faithful follower I would be,"
+        },
+        {
+          "dynamic": null,
+          "text": "For by His hand He leadeth me."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 708,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "D.L.M.",
+    "title": "Nitori Emi Oluwa Olorun re yo di owo otun re mu.",
+    "scripture": "Isa. 41:13",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "O nto mi lo ero ’bukun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oro t’orun tu mi ninu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun ti o wu k’emi je"
+          },
+          {
+            "dynamic": null,
+            "text": "Sibe Olorun nto mi lo"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Nigba miran t’iponju wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigba miran l’ogba Eden’"
+          },
+          {
+            "dynamic": null,
+            "text": "L’eba odo, l’okun ’poju"
+          },
+          {
+            "dynamic": "f",
+            "text": "Sibe. Olorun nto mo lo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Oluwa mo d’owo Re mu"
+          },
+          {
+            "dynamic": null,
+            "text": "Nko ni kun, nko ni banuje,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ohun y’o wu ti mo le ri"
+          },
+          {
+            "dynamic": null,
+            "text": "Niwon t’Olorun mi nto mi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Nigba’se mi l’aye ba pin"
+          },
+          {
+            "dynamic": null,
+            "text": "T’or’-ofe fun mi ni ’segun"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi ko ni beru iku"
+          },
+          {
+            "dynamic": null,
+            "text": "Niwon t’Olorun mi nto mi."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "O nto mi lo, O nto mi lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Owo Re l’o fi n to mi lo"
+        },
+        {
+          "dynamic": null,
+          "text": "L’otito ni mo fe te l'E"
+        },
+        {
+          "dynamic": null,
+          "text": "Nitoriti O nto mi lo"
+        }
+      ]
+    }
+  }
+}

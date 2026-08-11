@@ -1,0 +1,96 @@
+{
+  "id": 803,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "C.M",
+  "title": "Oju Oluwa mbe nibi gbogbo.",
+  "scripture": "Owe. 15:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ise gbogbo ti awa nse,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni Olorun ti ri;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ero gbogbo t’o wa ninu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni Olorun si mo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "A ko le f’ese wa pamo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo won l’O ti mo:"
+        },
+        {
+          "dynamic": null,
+          "text": "A npuro, a ntan ’ra wa je,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’a ro pe ko mo won."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ohun gbogbo han ni gbangba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni oju Olorun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Okunkun ati imole,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ri bakanna fun."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olorun, je k’a ranti pe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oju re si ri wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Si je ki awa k’o beru'"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati dese si O."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,128 @@
+{
+  "id": 251,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE ATI IGBALA",
+  "meter": "8.8.8.D.",
+  "title": "Tali Olorun bi IWO ti o ndari Aise dede ji.",
+  "scripture": "Mika 7:18",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olorun ‘yanu ogo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nhan ninu gbogbo ise Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon or’ofe ’dariji,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ohun iyanu julo"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun tani dabi Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore tani po bi Tire?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "N’iyanu at’ayo l’a gba"
+        },
+        {
+          "dynamic": null,
+          "text": "Idariji Olorun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Dariji f’ese to tobi"
+        },
+        {
+          "dynamic": null,
+          "text": "T’eje Jesu s’etutu fun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun tani dabi Re?"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore tani po bi Tire?"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "’Dariji lat’ow’ Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "’Dariji fese to tobi"
+        },
+        {
+          "dynamic": null,
+          "text": "’Dariji ni p’eje Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "’Dariji m’olote wa ’le"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun, tani dabi Re?"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore tani po bi Tire?"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Jo, je k’ore-ofe Re yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife iyanu nla Re yi"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Fi iyin kun gbogbo aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi t’egbe akorin l’oke"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun, tani dabi Re?"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore tani po bi Tire?"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

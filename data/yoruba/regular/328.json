@@ -1,0 +1,83 @@
+{
+  "id": 328,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AJINDE",
+  "meter": "6.6.6..6.8.8",
+  "title": "IWO ti di igbekun ni igbekun lo",
+  "scripture": "OD. 68:18.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Oro ayo nade,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olugbala bori;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "O fi ’boji sile"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi Olodumare,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "A d’igbekun ni ’gbekun lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu t’O ku di alaye."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Onigbowo wa ku,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Tani to fi wa sun?"
+        },
+        {
+          "dynamic": null,
+          "text": "Baba da wa lare,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tal’o to da ebi?"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Kristi ti san gbese,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ise ogo pari;"
+        },
+        {
+          "dynamic": null,
+          "text": "O ti ran wa lowo,"
+        },
+        {
+          "dynamic": null,
+          "text": "O ti ba wa segun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,242 @@
+{
+  "id": 287,
+  "type": "regular",
+  "english": {
+    "id": 287,
+    "language": "english",
+    "type": "regular",
+    "category": "CHRIST'S TRIUMPHAL ENTRY",
+    "meter": "L.M.",
+    "title": "Ride on, ride on in majesty!",
+    "scripture": "Psalm 45:4",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ride on, ride on in majesty!"
+          },
+          {
+            "dynamic": null,
+            "text": "Hark! all the tribes Hosanna! cry;"
+          },
+          {
+            "dynamic": null,
+            "text": "O Saviour meek, pursue Thy road,"
+          },
+          {
+            "dynamic": null,
+            "text": "With palms and scattered garments strow’d."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ride on, ride on in majesty!"
+          },
+          {
+            "dynamic": null,
+            "text": "in lowly pomp ride on to die;"
+          },
+          {
+            "dynamic": null,
+            "text": "O Christ, Thy triumphs now begin"
+          },
+          {
+            "dynamic": null,
+            "text": "O'er captive death and conquer’d sin."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ride on, ride on in majesty!"
+          },
+          {
+            "dynamic": null,
+            "text": "The winged squadrons of the sky"
+          },
+          {
+            "dynamic": null,
+            "text": "Look down with sad and wondering eyes"
+          },
+          {
+            "dynamic": null,
+            "text": "To see the approaching sacrifice."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ride on, ride on in majesty!"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy last and fiercest strife is nigh;"
+          },
+          {
+            "dynamic": null,
+            "text": "The Father on His sapphire throne"
+          },
+          {
+            "dynamic": null,
+            "text": "Expects His own anointed Son."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ride on, ride on in majesty!"
+          },
+          {
+            "dynamic": null,
+            "text": "In lowly pomp ride on to die!"
+          },
+          {
+            "dynamic": null,
+            "text": "Bow Thy meek head to mortal pain,"
+          },
+          {
+            "dynamic": null,
+            "text": "Then take, O God, Thy power, and reign."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 287,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "OSE MIMO",
+    "meter": "L.M.",
+    "title": "Ati ninu olanla Re ma gesin lo .",
+    "scripture": "OD. 45:4",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "M ag’esin lo l’olanla Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbo! gbogb’ aye nke,"
+          },
+          {
+            "dynamic": null,
+            "text": "“Hosana”"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Olugbala, Ma lo pele"
+          },
+          {
+            "dynamic": null,
+            "text": "Lori im’ope at’aso."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Mag’esin lo l’olanla Re,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ma f irele g’esin lo ku;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Kristi, ’segun Re bere na"
+          },
+          {
+            "dynamic": "f",
+            "text": "Lori ese ati iku."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Mag’esin lo l’olanla Re,"
+          },
+          {
+            "dynamic": "di",
+            "text": "Ogun angeli lat’ orun"
+          },
+          {
+            "dynamic": "p",
+            "text": "Nfiyanu pelu ikanu"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo ebo to sun mole yi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ma g’esin lo l’olanla Re,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Ija ikehin na de tan,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Baba lor’ite Re lorun"
+          },
+          {
+            "dynamic": null,
+            "text": "Nreti ayanfe Omo Re."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Mag’esin LO l’olanla Re,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ma firele g’esin lo ku,"
+          },
+          {
+            "dynamic": "pp",
+            "text": "F’ara da irora feda,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Leyin na nde, k’O ma joba."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

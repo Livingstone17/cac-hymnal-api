@@ -1,0 +1,196 @@
+{
+  "id": 46,
+  "type": "various",
+  "english": {
+    "id": 46,
+    "language": "english",
+    "type": "various",
+    "category": "VARIOUS",
+    "meter": null,
+    "title": "Days are filled with sorrow and care",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Days are filled with sorrow and care"
+          },
+          {
+            "dynamic": null,
+            "text": "Hearts are lonely and drew."
+          },
+          {
+            "dynamic": null,
+            "text": "Burdens are lifted at Calvary"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus is very near"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Cast your care on Jesus today"
+          },
+          {
+            "dynamic": null,
+            "text": "Leave your worry and fear"
+          },
+          {
+            "dynamic": null,
+            "text": "Burdens are lifted at Calvary"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus is very near"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Troubled soul, the Saviour can see"
+          },
+          {
+            "dynamic": null,
+            "text": "Ev'ry heart ache and tear"
+          },
+          {
+            "dynamic": null,
+            "text": "Burdens are lifted at Calvary"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus is very near"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Burdens are lifted at Calvary"
+        },
+        {
+          "dynamic": null,
+          "text": "Calvary, Calvary"
+        },
+        {
+          "dynamic": null,
+          "text": "Burdens are lifted at Calvary"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus is very near"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 46,
+    "language": "yoruba",
+    "type": "various",
+    "category": "ORIN ÌYÌN",
+    "meter": null,
+    "title": "Wá ìwọ t'ẹrù ẹ̀ṣẹ̀ ńpa",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Wá ìwọ t'ẹrù ẹ̀ṣẹ̀ ńpa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Aláàánú ni Jésù"
+          },
+          {
+            "dynamic": null,
+            "text": "Ìdáríjì mbẹ ní Kálfárì,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jésù súnmọ́ tòsí."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Gb'àìní rẹ tọ́ Jésù lónìí"
+          },
+          {
+            "dynamic": null,
+            "text": "Lé ẹrù rẹ sọnù"
+          },
+          {
+            "dynamic": null,
+            "text": "Ìdáríjì mbẹ ní Kálfárì,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jésù súnmọ́ tòsí."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ọkàn rẹ ha npòrúru bí"
+          },
+          {
+            "dynamic": null,
+            "text": "Olùgbàlà npè ọ"
+          },
+          {
+            "dynamic": null,
+            "text": "Ìdáríjì mbẹ ní Kálfárì,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jésù súnmọ́ tòsí."
+          },
+          {
+            "dynamic": null,
+            "text": "Àmín."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ìdáríjì mbẹ ní Kálfárì,"
+        },
+        {
+          "dynamic": null,
+          "text": "Kálfárì, Kálfárì,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ìdáríjì mbẹ ní Kálfárì,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jésù súnmọ́ tòsí."
+        }
+      ]
+    }
+  }
+}

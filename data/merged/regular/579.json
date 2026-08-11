@@ -1,0 +1,154 @@
+{
+  "id": 579,
+  "type": "regular",
+  "english": {
+    "id": 579,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER & WORSHIP",
+    "meter": "C.M.",
+    "title": "Command thy blessing from above",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Command thy blessing from above,"
+          },
+          {
+            "dynamic": null,
+            "text": "O God, on all assembled here;"
+          },
+          {
+            "dynamic": null,
+            "text": "behold us with a Father's love,"
+          },
+          {
+            "dynamic": null,
+            "text": "while we look up with filial fear."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Command thy blessing, Jesus, Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "may we thy true disciples be;"
+          },
+          {
+            "dynamic": null,
+            "text": "speak to each heart the mighty word;"
+          },
+          {
+            "dynamic": null,
+            "text": "say to the weakest: follow me."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Command thy blessing, in this hour,"
+          },
+          {
+            "dynamic": null,
+            "text": "Spirit of truth, and fill this place"
+          },
+          {
+            "dynamic": null,
+            "text": "with humbling and with healing power,"
+          },
+          {
+            "dynamic": null,
+            "text": "with quickening and confirming grace."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 579,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA & IPARI ISIN",
+    "meter": "L.M.",
+    "title": "Nitori nibe ni Oluwa gbe pase ibukun.",
+    "scripture": "OD. 133:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Pase ’bukun Re t’oke wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Olorun, s’ara Ijo yi;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Fi ife ti Baba wo wa"
+          },
+          {
+            "dynamic": "p",
+            "text": "’Gbat’ a f’eru gb’oju soke."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Pase ibukun Re, Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a le se omo eyin Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Soro ipa s’okan gbogbo,"
+          },
+          {
+            "dynamic": "p",
+            "text": "So f’alailera, ’tele mi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Pase ’bukun l’akoko yi"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi oto, kun ibi yi,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "F’agbara iwosan Re kun,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ ore-ofe isoji."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

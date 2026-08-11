@@ -1,0 +1,95 @@
+{
+  "id": 649,
+  "language": "english",
+  "type": "regular",
+  "category": "TESTIMONY & PRAISE",
+  "meter": null,
+  "title": "Christ is my portion for ever",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Christ is my portion for ever,"
+        },
+        {
+          "dynamic": null,
+          "text": "He is my saviour from sin;"
+        },
+        {
+          "dynamic": null,
+          "text": "He is my blessed salvation,"
+        },
+        {
+          "dynamic": null,
+          "text": "I have the witness within."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "He is my fortress and tower,"
+        },
+        {
+          "dynamic": null,
+          "text": "He is my guide and my King;"
+        },
+        {
+          "dynamic": null,
+          "text": "He is my shepherd, my keeper,"
+        },
+        {
+          "dynamic": null,
+          "text": "Joyfully now I can sing."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Praise to the one who redeems me,"
+        },
+        {
+          "dynamic": null,
+          "text": "Praise to my Crucified Lord,"
+        },
+        {
+          "dynamic": null,
+          "text": "Now I am saved, Hallelujah,"
+        },
+        {
+          "dynamic": null,
+          "text": "Praise for the wonderful word."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "no": null,
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Jesus now saves me from sin,"
+      },
+      {
+        "dynamic": null,
+        "text": "In His heart I’ve a place,"
+      },
+      {
+        "dynamic": null,
+        "text": "I am saved by His grace"
+      },
+      {
+        "dynamic": null,
+        "text": "And I have the witness within."
+      }
+    ]
+  }
+}

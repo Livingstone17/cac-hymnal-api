@@ -1,0 +1,123 @@
+{
+  "id": 577,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "D.L.M.",
+  "title": "Wakati adura.",
+  "scripture": "Ise A. 3:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wakati adura didun!"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o gbe mi lo kuro l’aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lo ’waju ite Baba mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nso gbogbo edun mi fun;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Nigba’banuje at’aro"
+        },
+        {
+          "dynamic": null,
+          "text": "Adua l’abo fun okan mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi si bo lowo esu;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbati mo ba gb’adua didun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wakati adura didun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iye Re y’o gbe ebe mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Lo sod’ Eni t’O se ’leri"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati bukun okan adura,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’O ti ko mi ki nw’oju Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ngbekele, ki nsi gba gbo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o ko gbogb’ aniyan mi le"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni akoko adua didun."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Wakati adura didun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki nma r’itunu Re gba"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi un o fi d’oke Pisga"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti un o r’ile mi l’ okere;"
+        },
+        {
+          "dynamic": null,
+          "text": "Uno bo ago ara sile,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o gba ere ainipekun,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Un o korin bi mo ti nfo lo!"
+        },
+        {
+          "dynamic": "cr",
+          "text": "O digbose adua didun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

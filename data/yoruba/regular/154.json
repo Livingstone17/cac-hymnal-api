@@ -1,0 +1,127 @@
+{
+  "id": 154,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IBI KRISTI",
+  "meter": "6.6.10.5.6. & Ref.",
+  "title": "Eje ki a lo tara si Bethlehem.",
+  "scripture": "Lk. 2:15",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wa eyin olooto!"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ayo at’isegun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa ka lo, wa ka lo si Betlehem"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa kalo woo"
+        },
+        {
+          "dynamic": null,
+          "text": "Qba awon Angel’"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Olodumare ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Imole ododo,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ko si korira inu wundia"
+        },
+        {
+          "dynamic": "f",
+          "text": "Olorun papa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti a bi, t’a ko da!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Angeli, e korin"
+        },
+        {
+          "dynamic": null,
+          "text": "Korin itoye Re!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki gbogbo eda Orun si gberin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo fOlorun"
+        },
+        {
+          "dynamic": null,
+          "text": "L’oke orun lohun!"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Nitoto a wole"
+        },
+        {
+          "dynamic": null,
+          "text": "F’Oba t’a bi loni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu IWO li awa nf ogo fun!"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo Omo Baba,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ogbearawa wo!"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "E wa kalo juba Re"
+      },
+      {
+        "dynamic": null,
+        "text": "E wa kalo juba Re"
+      },
+      {
+        "dynamic": null,
+        "text": "E wa kalo juba Kristi Oluwa"
+      }
+    ]
+  }
+}

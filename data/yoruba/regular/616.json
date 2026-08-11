@@ -1,0 +1,180 @@
+{
+  "id": 616,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IWOSAN",
+  "meter": "C.M.",
+  "title": "Jesu Kristi okan na li ana, ati li oni, ati titi lae.",
+  "scripture": "Heb. 13:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Jesu, p’ase iwosan Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Mbe bakanna d’oni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jek’agbara oruko Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo ailera mi san."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "B’Iwo ba nse ore sibe"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun awon alaini"
+        },
+        {
+          "dynamic": null,
+          "text": "Se ise ’yanu Re fun mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nle f’iyin Re han."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Jesu, mo kepe O loni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tun s’ise-’yanu Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "F’anu wo emi adete."
+        },
+        {
+          "dynamic": null,
+          "text": "Mo wole lese Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Eti mi di si ofin Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu, si mi l’eti,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pase k’owo mi riro na"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ngbe soke si O."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Bi aro l’eti adagun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jeki nri okun gba;"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o fo soke bi agbonrin"
+        },
+        {
+          "dynamic": null,
+          "text": "Uno fo tayo-tayo."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo j’afoju lat’inu wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan mi sokunkun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nko le ri ife Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Nko mo riri ese."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo gbo pe IWO nkoja lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jo mas’aisunmo mi!"
+        },
+        {
+          "dynamic": "f",
+          "text": "Jesu, Iwo Omo Dafid’,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sanu, gbo ebe mi!"
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Wo, mo duro de O lona,"
+        },
+        {
+          "dynamic": null,
+          "text": "IWO ’mole orun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Pase ka fa mi wa, SO pe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Elese, la ’ju re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

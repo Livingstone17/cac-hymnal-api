@@ -1,0 +1,86 @@
+{
+  "id": 633,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IDOJUKO IDANWO",
+  "meter": "11.11.11.11.",
+  "title": "E ma si se fi aye fun esu.",
+  "scripture": "Efe. 4:27",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ma f’ara fun ’danwo, nitor’ese ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Isegun kan yo tun fun O l’agbara;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ja bi okunrin, si bori ’fekufe,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Sa tejumo Jesu, y’O mu o laja."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ma kegbe buburu, ma Soro ibi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mase pe oruko Olorun l’asan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Je eni ti nronu at’olotito;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Sa tejumo Jesu, y’O mu O la ja."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olorun y’O f’ade f’eni t’o segun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ao fi ’gbagbo segun, b’ota nde si wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Kristi y’O so agbara wa di otun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa tejumo Jesu, y’O mu o la ja."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "pp",
+        "text": "Bere ’ranwo at’agbara lodo Olugbala,"
+      },
+      {
+        "dynamic": "mf",
+        "text": "O se tan fun iranwo, Oun y’O mu o la ja."
+      }
+    ]
+  }
+}

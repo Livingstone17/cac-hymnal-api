@@ -1,0 +1,138 @@
+{
+  "id": 511,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBEYAWO",
+  "meter": "8.6.8.4.",
+  "title": "Simi ninu Oluwa, ki o si fi suru duro de E.",
+  "scripture": "OD. 37:7",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Simi le Oluwa - E gbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Orin duru orun;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Simi le’fe Re ailopin;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Si duro je."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Simi, Iwo oko t’o gbe"
+        },
+        {
+          "dynamic": null,
+          "text": "Iyawo re loni;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu Jesu, ’yawo re ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi aye."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "At’iwo ti a fa owo re"
+        },
+        {
+          "dynamic": null,
+          "text": "F’oko n’nu ile yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Simi, Baba f’edidi Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Si eje yin."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "E simi eyin ore won,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’e wa ba won pejo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun won ati ti yin"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba ohun won."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Simi; Jesu oko Ijo"
+        },
+        {
+          "dynamic": null,
+          "text": "Duroti yin nihin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu idapo yin, O nfa"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ijo mora."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "E simi Adaba mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "M’oro Re se n'nu wa,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Simi le’Ife Re ailopin;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Si duro Je."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

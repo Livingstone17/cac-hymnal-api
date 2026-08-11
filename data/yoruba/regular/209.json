@@ -1,0 +1,142 @@
+{
+  "id": 209,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE SI IRONUPIWADA",
+  "meter": "7.6.7.6.D. & Ref.",
+  "title": "Eje Jesu Kristi Omo Re ni nwe wa nu kuro ninu ese gbogbo.",
+  "scripture": "I Jn. 1:7",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Isun ’wenumo kan mbe"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Lati oke Kalfari,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa si isun na"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Fun gbogbo elese,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nisiyi ohun re npe"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati SO d’ominira"
+        },
+        {
+          "dynamic": "f",
+          "text": "E wa fun iwenumo"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Nibi ite-anu."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Bi eru ese npao"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti are si mu o,"
+        },
+        {
+          "dynamic": null,
+          "text": "Agbara mbe n’isun na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa we n’nu isun na."
+        },
+        {
+          "dynamic": "mf",
+          "text": "Iwosan mbe ninu re"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu iwenumo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Omi anu nsan titi"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’ oke Kalfari."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Orisun iye n’ise,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lofe l’o nsan fun wa,"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Bere, we ki o si mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si gba omnira re,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Gba Kristi l’Oluwa re"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o SO o di kanga"
+        },
+        {
+          "dynamic": null,
+          "text": "Alafia at’ayo"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o ma san ninu re."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "p",
+        "text": "Isun ti nsan ni Kalfari"
+      },
+      {
+        "dynamic": null,
+        "text": "Isun Kalfari na nsan"
+      },
+      {
+        "dynamic": "cr",
+        "text": "Lofe lo nsan, fun gbogbo wani"
+      },
+      {
+        "dynamic": null,
+        "text": "Isun Kalfari na nsan."
+      }
+    ]
+  }
+}

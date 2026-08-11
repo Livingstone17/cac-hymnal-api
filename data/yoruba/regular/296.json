@@ -1,0 +1,128 @@
+{
+  "id": 296,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IJIYA ATI AGBELEBU KRISTI",
+  "meter": "7.7.7.D.",
+  "title": "Kinla, enyin ko le ba mi sona ni wakati kan ?",
+  "scripture": "Mat. 26:40",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "LOs’ogba Getsemane,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo eyin t’a ndan wo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo iwaya ’ ja Jesu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ba sona wakati kan!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma keyin s’irora Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko bi Krist’ ti ngbadura."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ba lo, si gbongan ‘dajo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo b'Oluwa ti duro;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ’kedun ati ‘rora,"
+        },
+        {
+          "dynamic": "di",
+          "text": "A! Ibanuje Re po!"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ara da Idanwo."
+        },
+        {
+          "dynamic": null,
+          "text": "Ko lati gb'agbelebu."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Gorioke Kalfari"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o si wole l’ese Re."
+        },
+        {
+          "dynamic": null,
+          "text": "Kiyesi ’se ’yanu na;"
+        },
+        {
+          "dynamic": "di",
+          "text": "Olorun s’etu pari"
+        },
+        {
+          "dynamic": null,
+          "text": "“O pari” gbo igbe na;"
+        },
+        {
+          "dynamic": "pp",
+          "text": "Jeki Krist’ koo b’atiku"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Yara lo si iboji"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibit’ a gbe te E si;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Wobi’ be ti paroro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tani gb’Olugbala lo?"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Krist’ ti jinde, a ti ri I:"
+        },
+        {
+          "dynamic": "f",
+          "text": "Jesu je k’a jinde be"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,320 @@
+{
+  "id": 174,
+  "type": "regular",
+  "english": {
+    "id": 174,
+    "language": "english",
+    "type": "regular",
+    "category": "NEW YEAR / GOD'S ETERNITY",
+    "meter": "8.6.8.6.8.8.",
+    "title": "O GOD, the Rock of Ages,",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O GOD, the Rock of Ages,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who evermore hast been,"
+          },
+          {
+            "dynamic": null,
+            "text": "What time the tempest rages,"
+          },
+          {
+            "dynamic": null,
+            "text": "Our dwelling place serene:"
+          },
+          {
+            "dynamic": null,
+            "text": "Before Thy first creations,"
+          },
+          {
+            "dynamic": null,
+            "text": "O Lord, the same as now,"
+          },
+          {
+            "dynamic": null,
+            "text": "To endless generations"
+          },
+          {
+            "dynamic": null,
+            "text": "The everlasting Thou!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Our years are like the shadows"
+          },
+          {
+            "dynamic": null,
+            "text": "On sunny hills that lie,"
+          },
+          {
+            "dynamic": null,
+            "text": "Or grasses in the meadows"
+          },
+          {
+            "dynamic": null,
+            "text": "That blossom but to die:"
+          },
+          {
+            "dynamic": null,
+            "text": "A sleep, a dream, a story"
+          },
+          {
+            "dynamic": null,
+            "text": "By stangers quickly told,"
+          },
+          {
+            "dynamic": null,
+            "text": "An unremainig glory"
+          },
+          {
+            "dynamic": null,
+            "text": "Of things that soon are old"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Thou, who canst not slumber,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whose light gorws never pale,"
+          },
+          {
+            "dynamic": null,
+            "text": "Teach us aright to number"
+          },
+          {
+            "dynamic": null,
+            "text": "Our years before they fail"
+          },
+          {
+            "dynamic": null,
+            "text": "On us Thy mercy lighten,"
+          },
+          {
+            "dynamic": null,
+            "text": "On us Thy goodness rest,"
+          },
+          {
+            "dynamic": null,
+            "text": "and let thy Spirit brighten"
+          },
+          {
+            "dynamic": null,
+            "text": "The hearts Thyself hast blessed."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord, crown our faith’s endeavour"
+          },
+          {
+            "dynamic": null,
+            "text": "With beauty and with grace,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till, clothed in light for ever,"
+          },
+          {
+            "dynamic": null,
+            "text": "We see Thee face to face"
+          },
+          {
+            "dynamic": null,
+            "text": "A joy no language measures,"
+          },
+          {
+            "dynamic": null,
+            "text": "A fountain brimming o’er,"
+          },
+          {
+            "dynamic": null,
+            "text": "And endless flow of pleasures,"
+          },
+          {
+            "dynamic": null,
+            "text": "An ocean without shore"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 174,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN ODUN TITUN",
+    "meter": "7.6.7.6.D.",
+    "title": "Bakanna ni IWO, odun Re ko lopin",
+    "scripture": "OD. 102:27",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Apata ayeraye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Enit’o mbe laelae"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigbakugba t’iji nja,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo ’bugbe alafia:"
+          },
+          {
+            "dynamic": null,
+            "text": "Saju did’aye wayi Iwo, mbe;"
+          },
+          {
+            "dynamic": null,
+            "text": "bakanna Ti t’aye ainipekun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayeraye ni ’Wo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oj’ odun wa ri b’oji"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o han l’ori oke;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi koriko ipa’do,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o ru ti o si ku:"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi ala tabi b’itan"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ enikan nyara pa:"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo ti ko ni si mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun t’o gbo tan ni."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "'Wo eniti ki togbe,"
+          },
+          {
+            "dynamic": null,
+            "text": "'Mole enit’itan"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko wa bi a o ti ka"
+          },
+          {
+            "dynamic": null,
+            "text": "Ojo wa k’o to tan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Je k’anu Re ba le wa"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ ore Re po fun wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Si je k’Emi Mimo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Mole si okan wa."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesu, f’ewa at'ore"
+          },
+          {
+            "dynamic": null,
+            "text": "De ‘gbagbo wa l’ade"
+          },
+          {
+            "dynamic": null,
+            "text": "Tit’ a o fi ri O gbangba"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu ‘mole laelae"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayo t’enu ko le so,"
+          },
+          {
+            "dynamic": null,
+            "text": "Orisun akunya;"
+          },
+          {
+            "dynamic": null,
+            "text": "Alafia ailopin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Okun ailebute"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": 461,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "CM",
+  "title": "Ilana re li o ti nse orin mi ni ile atipo mi.",
+  "scripture": "OD. 119:54",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Baba orun nin’ oro Re"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ogo ailopin ntan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi lae la ma yin O"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun Bibeli Mimo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Opo ’tunu wa ninu re"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun okan alare;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo okan ti ongbe ngbe"
+        },
+        {
+          "dynamic": null,
+          "text": "Nri omi iye mu."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "To wa s’orun ka le n’ipin"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibi t’ayo gbe wa:"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu wa de odo Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka simi n’nu Re lae."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Iba le ma je ayo mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati ma ka titi;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ki nma ri ogbon titun ko"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu re lojojumo."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluwa Oluko orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mase jina si mi:"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko mi lati fe oro Re ."
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nri Jesu nibe."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,196 @@
+{
+  "id": 990,
+  "type": "regular",
+  "english": {
+    "id": 990,
+    "language": "english",
+    "type": "regular",
+    "category": "THE SAINTS TRIUMPHANT",
+    "meter": "C.M.",
+    "title": "Give us the wings of faith to rise",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Give us the wings of faith to rise"
+          },
+          {
+            "dynamic": null,
+            "text": "within the veil, and see"
+          },
+          {
+            "dynamic": null,
+            "text": "the saints above, how great their joys,"
+          },
+          {
+            "dynamic": null,
+            "text": "how bright their glories be."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I ask them whence their victory came:"
+          },
+          {
+            "dynamic": null,
+            "text": "they, with united breath,"
+          },
+          {
+            "dynamic": null,
+            "text": "ascribe the conquest to the Lamb,"
+          },
+          {
+            "dynamic": null,
+            "text": "their triumph to his death."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "They marked the footsteps that he trod,"
+          },
+          {
+            "dynamic": null,
+            "text": "his zeal inspired their breast,"
+          },
+          {
+            "dynamic": null,
+            "text": "and, following their incarnate God,"
+          },
+          {
+            "dynamic": null,
+            "text": "they reached the promised rest."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Our glorious Leader claims our praise"
+          },
+          {
+            "dynamic": null,
+            "text": "for his own pattern given;"
+          },
+          {
+            "dynamic": null,
+            "text": "while the great cloud of witnesses"
+          },
+          {
+            "dynamic": null,
+            "text": "show the same path to heaven."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 990,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORUN - ILE IBUKUN",
+    "meter": "C.M",
+    "title": "Won si segun re nipa eje Odo-agutan Na ati nitori oro won",
+    "scripture": "Ifi 12:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mba le f’iye igbagbo fo"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo inu ikele,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nri ayo awon mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ogo won ti po to"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Mo bi won, bi won se segun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Won f’ohun kan wipe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Agbara, Od’agutan ni"
+          },
+          {
+            "dynamic": null,
+            "text": "Iku Re l’ayo won"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Won kiyesi ipase Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Itara Re mu won;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa gbigbo t’Oluwa won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won jogun isimi"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "O to k’a yin Amona wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’apere t’ o fun wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi opo awon eleri"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nf’ona orun han."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

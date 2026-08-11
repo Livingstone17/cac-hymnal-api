@@ -1,0 +1,115 @@
+{
+  "id": 855,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AYO IGBALA ATI ISEGUn",
+  "meter": "14.14.14.10. A Ref.",
+  "title": "Beulah nitori inu Oluwa dun si O.",
+  "scripture": "Isa. 62:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Mo n gburo iji ti nja li ona jinjin rere"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo si mo pe ese ndan ni wo ni aye yi"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Iye meji at’eru ko le pami lara mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Wonyi ko le mu mi kuna Beulah."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo jinna s’ibiti iyemeji ndamu aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibiti ota ngbogun ti omo eniyan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ngbe lailewu li ebute oro Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’ewu ’tori mo ngbe ni Beulali."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Bo ti wu ki iji le to, eru ko le ba mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "OWO Olorun li abo to daju fun ini;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibe l’orun nran titi, ko si ifoya tun mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’ewu ’tori mo ngbe ni Beulah."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "‘Gbati mo now ‘se Olorun okan mi wariri"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Mo n gb'ohun ife Re pe On lo nseto fun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi Re nfihan mi pe igbala didun l’eyi"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Un o fi ayo gbe ni ile Beulah."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Mo ngbe ni ori oke, gbogbo ’danwo si fo lo (yin Krist’),"
+      },
+      {
+        "dynamic": null,
+        "text": "Mo nmu n’ibi orisun ti ko le gbe titi,"
+      },
+      {
+        "dynamic": null,
+        "text": "Mo nje onje na t’ise Manna lati oke orun waa"
+      },
+      {
+        "dynamic": null,
+        "text": "Nitori mo ngbe nile Beulah."
+      }
+    ]
+  }
+}

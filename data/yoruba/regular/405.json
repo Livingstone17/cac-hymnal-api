@@ -1,0 +1,178 @@
+{
+  "id": 405,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "8.7.8.7. & Ref.",
+  "title": "Emi wa pelu nyin nigbagbogbo.",
+  "scripture": "Mat. 28:20",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Onisegun nla wa nihin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu abanidaro;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro Re mu ni l’ara da,"
+        },
+        {
+          "dynamic": null,
+          "text": "A gbo ohun ti Jesu."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "A figbogb’ese re ji o,"
+        },
+        {
+          "dynamic": null,
+          "text": "A gbo ohun ti Jesu."
+        },
+        {
+          "dynamic": "cr",
+          "text": "Rin lo s’orun l’alafia"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ba Jesu de ade."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gbogb’ogo fun Krist’ t’O jinde"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo gbagbo nisisiyi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo f’Oruko Olugbala,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo fe Oruko Jesu."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oruko Re l’eru mi lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko si oruko miran:"
+        },
+        {
+          "dynamic": null,
+          "text": "B’okan mi ti nfe lati gbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Oruko Re ’yebiye"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Arakunrin eba mi yin,"
+        },
+        {
+          "dynamic": null,
+          "text": "E yin oruko Jesu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Arabirin, gb’ohun soke,"
+        },
+        {
+          "dynamic": null,
+          "text": "E yin oruko Jesu."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Omode at’agbalagba"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o fe oruko Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "Le gba pe ’fe nisisiyi"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati sise fun Jesu."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Nigbat’ a ba si de orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti a ba si ri Jesu;"
+        },
+        {
+          "dynamic": null,
+          "text": "A o ko ’rin yi ’te ife ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "Orin oruko Jesu."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Iro didun l’orin Seraf’,"
+      },
+      {
+        "dynamic": null,
+        "text": "Oruko didun li ahon;"
+      },
+      {
+        "dynamic": null,
+        "text": "Orin to dun julo ni:"
+      },
+      {
+        "dynamic": "di",
+        "text": "Jesu, Jesu, Jesu"
+      }
+    ]
+  }
+}

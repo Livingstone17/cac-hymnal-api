@@ -1,0 +1,196 @@
+{
+  "id": 751,
+  "type": "regular",
+  "english": {
+    "id": 751,
+    "language": "english",
+    "type": "regular",
+    "category": "HOLY SPIRIT AND CONSECRATION",
+    "meter": "L.M.",
+    "title": "O Thou, who earnest from above",
+    "scripture": "Luk. 3:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Thou, who earnest from above"
+          },
+          {
+            "dynamic": null,
+            "text": "The pure celestial fire impart,"
+          },
+          {
+            "dynamic": null,
+            "text": "Kindle a flame of sacred love"
+          },
+          {
+            "dynamic": null,
+            "text": "On the mean-altar of my heart."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There let it for Thy glory burn"
+          },
+          {
+            "dynamic": null,
+            "text": "Unquench’d, undimm'd in darkest days,"
+          },
+          {
+            "dynamic": null,
+            "text": "And trembling to its source return"
+          },
+          {
+            "dynamic": null,
+            "text": "In humble pray’r and fervent praise."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, confirm my heart’s desire"
+          },
+          {
+            "dynamic": null,
+            "text": "To work, and speak, and think for Thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "Still let me guard the holy fire,"
+          },
+          {
+            "dynamic": null,
+            "text": "And still stir up Thy gift in me."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ready for all Thy perfect will,"
+          },
+          {
+            "dynamic": null,
+            "text": "My acts of faith and love repeat;"
+          },
+          {
+            "dynamic": null,
+            "text": "Till death Thy endless mercy seal,"
+          },
+          {
+            "dynamic": null,
+            "text": "And make the sacrifice complete,"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 751,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "L.M.",
+    "title": "Oun yoo fi Emi Mimo ati ina baptist nyin.",
+    "scripture": "Lk. 3:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "IWO t’o t’oke sokale"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati f’ina orun fun ni,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Da ina ti ife mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "Li ori pepe aya mi!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Je k’o jo f’ogo Re nibe"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu oWO ina aiku;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "K’o ba ebo ati iyin."
+          },
+          {
+            "dynamic": null,
+            "text": "Pada goke si odo Re"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Jesu, mu fe okan mi se"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ise, l’oro, l’ero fun O;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nma so ina mimo na,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ji ebun Re dide n’nu mi;"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Kin mura lati se ’fe Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ntun se ise ’gbagbo mi,"
+          },
+          {
+            "dynamic": "di",
+            "text": "Tit’ iku y’o f’anu Re han"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ebo na y’o si di pipe."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

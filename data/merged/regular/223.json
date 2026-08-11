@@ -1,0 +1,324 @@
+{
+  "id": 223,
+  "type": "regular",
+  "english": {
+    "id": 223,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "8.7.8.7.D.",
+    "title": "O what else should Jesus do",
+    "scripture": "Ezekiel 33:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O what else should Jesus do"
+          },
+          {
+            "dynamic": null,
+            "text": "Other than to die for thee?"
+          },
+          {
+            "dynamic": null,
+            "text": "He hath shed His blood for thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Unto thee to reconcile."
+          },
+          {
+            "dynamic": null,
+            "text": "Why should ye deny Jesus?"
+          },
+          {
+            "dynamic": null,
+            "text": "Why should ye want to perish?"
+          },
+          {
+            "dynamic": null,
+            "text": "He draws thee nigh with His blood,"
+          },
+          {
+            "dynamic": null,
+            "text": "Will it be in vain for thee?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Sinners turn, why will ye die?"
+          },
+          {
+            "dynamic": null,
+            "text": "God resolv'd it so to be,"
+          },
+          {
+            "dynamic": null,
+            "text": "And He will make thee to live."
+          },
+          {
+            "dynamic": null,
+            "text": "All people will He receive."
+          },
+          {
+            "dynamic": null,
+            "text": "If He desires thy death,"
+          },
+          {
+            "dynamic": null,
+            "text": "Will He then call thee to live?"
+          },
+          {
+            "dynamic": null,
+            "text": "Listen to His voice which says,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sinners, why should ye perish?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Sinners turn, why will ye die?"
+          },
+          {
+            "dynamic": null,
+            "text": "The Lord is nigh unto thee."
+          },
+          {
+            "dynamic": null,
+            "text": "Behold thy Saviour standing."
+          },
+          {
+            "dynamic": null,
+            "text": "Stretch the hand of peace to thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wilt thou not come unto me?"
+          },
+          {
+            "dynamic": null,
+            "text": "Giver of life now calls thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ne’er think that I love thee not."
+          },
+          {
+            "dynamic": null,
+            "text": "Sinners, why should ye perish?"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Wilt thou still be doubtful of"
+          },
+          {
+            "dynamic": null,
+            "text": "The love of thy God today?"
+          },
+          {
+            "dynamic": null,
+            "text": "Wilt thou be unbeliever"
+          },
+          {
+            "dynamic": null,
+            "text": "To His promise land His word?"
+          },
+          {
+            "dynamic": null,
+            "text": "See thy Saviour who suffered,"
+          },
+          {
+            "dynamic": "p",
+            "text": "In faith to His affliction,"
+          },
+          {
+            "dynamic": null,
+            "text": "Hark the calling of His blood,"
+          },
+          {
+            "dynamic": null,
+            "text": "Saying, why should ye perish?"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 223,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "7.7.7.7.D.",
+    "title": "Nitori kini enyin o se ku, ile Israel?",
+    "scripture": "Esek. 18:31",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "K ini Jesu ’ba tun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ju b’O ti ku fun o lo?"
+          },
+          {
+            "dynamic": null,
+            "text": "O ta eje Re sile"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ’repo ’wo Qlorun."
+          },
+          {
+            "dynamic": "di",
+            "text": "E se t’iwo nse Jesu?"
+          },
+          {
+            "dynamic": null,
+            "text": "Ese ti o fe segbe?"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife Ret’O nfi fa o,"
+          },
+          {
+            "dynamic": null,
+            "text": "Asan l’o je fun o bi?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Elese, e yipada,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Olorun ti pinnu pe,"
+          },
+          {
+            "dynamic": null,
+            "text": "On y’o so yin di aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "On y’o gba gbogbo eniyan,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ iku yin je ife Re"
+          },
+          {
+            "dynamic": null,
+            "text": "O ha le pe yin s’ iye?"
+          },
+          {
+            "dynamic": "di",
+            "text": "F’eti s’ohun Re t’o ni"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ese ti e fi segbe?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "EIese, e yipada,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Olorun mbe nitosi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olugbala re duro,"
+          },
+          {
+            "dynamic": null,
+            "text": "O na ’wo alafia,"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Eyin ko ni to Mi wa!"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi t’o nfi ’ye fun ’ni!"
+          },
+          {
+            "dynamic": null,
+            "text": "Mase ro pe nko n’ife,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ese ti e fi segbe!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Iwo y’o siyemeji"
+          },
+          {
+            "dynamic": null,
+            "text": "Si ife Olorun re?"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo ki ha ni ’gbagbo"
+          },
+          {
+            "dynamic": null,
+            "text": "S’ileri at’oro Re?"
+          },
+          {
+            "dynamic": null,
+            "text": "Wo Jesu t’o jiyare!"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni ’gbagbo si iya Re"
+          },
+          {
+            "dynamic": "di",
+            "text": "Gb’ohun eje Re nke pe,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ese tie fi segbe!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

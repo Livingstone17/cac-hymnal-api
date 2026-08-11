@@ -1,0 +1,234 @@
+{
+  "id": 599,
+  "type": "regular",
+  "english": {
+    "id": 599,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER & SUPPLICATION",
+    "meter": null,
+    "title": "Divine Father of all creatures",
+    "scripture": "Song of Solomon 1:4",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Divine Father of all creatures"
+          },
+          {
+            "dynamic": null,
+            "text": "Hearken Thou unto our pray’rs"
+          },
+          {
+            "dynamic": null,
+            "text": "With Thy grace and mercy fill us"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy disciple we may be."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All those that sought Thee in thy days"
+          },
+          {
+            "dynamic": null,
+            "text": "No one empty handed went"
+          },
+          {
+            "dynamic": null,
+            "text": "As our necessity so great"
+          },
+          {
+            "dynamic": null,
+            "text": "They receiv’d blessing from thee."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Our kneeling ones before Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "But with different request came"
+          },
+          {
+            "dynamic": null,
+            "text": "The infirmities want reliefs"
+          },
+          {
+            "dynamic": null,
+            "text": "And the needy want blessings."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Give unto us our request now"
+          },
+          {
+            "dynamic": null,
+            "text": "Lord as we look unto Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "That all who are here with joy say"
+          },
+          {
+            "dynamic": null,
+            "text": "Our requests are now fulfilled."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Bless us father we beseech Thee"
+        },
+        {
+          "dynamic": null,
+          "text": "Answer our supplications"
+        },
+        {
+          "dynamic": null,
+          "text": "Let us not go empty handed"
+        },
+        {
+          "dynamic": null,
+          "text": "Bless us with Thy goodness Lord."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 599,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA & IPARI ISIN",
+    "meter": "8.7.8.7.D.",
+    "title": "Ki Olorun ki o sanu fun wa ki O si busi fun wa.",
+    "scripture": "OD. 67:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Baba wa, Eleda orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbo ti wa l’akoko yi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi ore ofe Re kun wa"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a le j’omo eyin Re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Awon t’o wa O n’gb’aye Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Enikan, ko lo lofo;"
+          },
+          {
+            "dynamic": null,
+            "text": "B’aini gbogbo won ti po to,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’O si bukun fun won to."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Ikunle wa j’okan soso"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon ebe wa yato;"
+          },
+          {
+            "dynamic": null,
+            "text": "Alailera nfe iwosan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Alaini ntoro ’bukun."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fi ’dahun ’bere wa fun wa"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ a ti nw’oju Re loni;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki gbogbo wa f’ayo wipe,"
+          },
+          {
+            "dynamic": null,
+            "text": "“ A ti ri idahun gba. ”"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Bukun wa, Baba, a mbe O"
+        },
+        {
+          "dynamic": null,
+          "text": "Dahun ebe wa loni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mase je k’awa lo lofo,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ ire kari wa, Baba."
+        }
+      ]
+    }
+  }
+}

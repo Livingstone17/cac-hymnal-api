@@ -1,0 +1,238 @@
+{
+  "id": 21,
+  "type": "various",
+  "english": {
+    "id": 21,
+    "language": "english",
+    "type": "various",
+    "category": "VARIOUS",
+    "meter": null,
+    "title": "Take the name of Jesus with you",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Take the name of Jesus with you"
+          },
+          {
+            "dynamic": null,
+            "text": "Child of sorrow and of woe"
+          },
+          {
+            "dynamic": null,
+            "text": "It will joy and comfort give you"
+          },
+          {
+            "dynamic": null,
+            "text": "Take it then where'er you go"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Take the name of Jesus ever"
+          },
+          {
+            "dynamic": null,
+            "text": "As a shield from every snare"
+          },
+          {
+            "dynamic": null,
+            "text": "If temptation round you gather"
+          },
+          {
+            "dynamic": null,
+            "text": "Breathe that holy name in prayer"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh! The precious name of Jesus"
+          },
+          {
+            "dynamic": null,
+            "text": "How it thrills our souls with joy"
+          },
+          {
+            "dynamic": null,
+            "text": "When his loving arms receives us"
+          },
+          {
+            "dynamic": null,
+            "text": "And His songs our tongues employ"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "At the name of Jesus bowing"
+          },
+          {
+            "dynamic": null,
+            "text": "Falling prostrate at his feet"
+          },
+          {
+            "dynamic": null,
+            "text": "King of kings in heaven we'll crown Him"
+          },
+          {
+            "dynamic": null,
+            "text": "When our journey is complete."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Precious name, oh how sweet"
+        },
+        {
+          "dynamic": null,
+          "text": "Hope of earth and joy of heav'n"
+        },
+        {
+          "dynamic": null,
+          "text": "Precious name, oh how sweet"
+        },
+        {
+          "dynamic": null,
+          "text": "Hope of the earth and joy of heav'n"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 21,
+    "language": "yoruba",
+    "type": "various",
+    "category": "ORIN ÌYÌN",
+    "meter": null,
+    "title": "Ṣá di orúkọ Jésù mú",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ṣá di orúkọ Jésù mú"
+          },
+          {
+            "dynamic": null,
+            "text": "N'ìgbà ìbànújẹ́ rẹ"
+          },
+          {
+            "dynamic": null,
+            "text": "Y'Ó sì fi ìtùnú fún ọ"
+          },
+          {
+            "dynamic": null,
+            "text": "Rọ̀ mọ́ ni ibi gbogbo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Máa fi orúkọ Jésù ṣe"
+          },
+          {
+            "dynamic": null,
+            "text": "Asà nígbà ìdánwò"
+          },
+          {
+            "dynamic": null,
+            "text": "B'ìdàmú kan bá dé bá ọ"
+          },
+          {
+            "dynamic": null,
+            "text": "F'orúkọ náà gbàdúrà."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ìyebíye l'ọ́kọ Jésù"
+          },
+          {
+            "dynamic": null,
+            "text": "Ó nmú kí ọkàn wa yọ̀,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbàt' apá 'fẹ́ Rẹ bá gbà wá."
+          },
+          {
+            "dynamic": null,
+            "text": "A ó kọrin ìyìn Rẹ."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A ó júbà orúkọ Jésù"
+          },
+          {
+            "dynamic": null,
+            "text": "A ó wólẹ̀ li ẹsẹ̀ Rẹ"
+          },
+          {
+            "dynamic": null,
+            "text": "A ó dé Ọba wa l'ádé"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbàt' àjò wá bá parí."
+          },
+          {
+            "dynamic": null,
+            "text": "Àmín."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Orúkọ... Ìyebíye"
+        },
+        {
+          "dynamic": null,
+          "text": "Ìrètí wá l'áyé yìí"
+        },
+        {
+          "dynamic": null,
+          "text": "Orúkọ ... ìyebíye"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayọ̀ fún àwọn t'ọ̀run."
+        }
+      ]
+    }
+  }
+}

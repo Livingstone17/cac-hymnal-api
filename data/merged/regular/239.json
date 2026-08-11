@@ -1,0 +1,322 @@
+{
+  "id": 239,
+  "type": "regular",
+  "english": {
+    "id": 239,
+    "language": "english",
+    "type": "regular",
+    "category": "REPENTANCE",
+    "meter": "8.8.8.6.",
+    "title": "Just as I am, without one plea",
+    "scripture": "John 6:37",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Just as I am, without one plea"
+          },
+          {
+            "dynamic": null,
+            "text": "But that Thy blood was shed for me,"
+          },
+          {
+            "dynamic": null,
+            "text": "And that Thou bidd'st me come to Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "O Lamb of God, I come!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Just as I am, and waiting not"
+          },
+          {
+            "dynamic": null,
+            "text": "To rid my soul of one dark blot,"
+          },
+          {
+            "dynamic": null,
+            "text": "To Thee, whose blood can cleanse each spot,"
+          },
+          {
+            "dynamic": null,
+            "text": "O Lamb of God, I come!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Just as I am, though tossed about"
+          },
+          {
+            "dynamic": null,
+            "text": "With many a conflict, many a doubt,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fighting and fears within, without,"
+          },
+          {
+            "dynamic": null,
+            "text": "O Lamb of God, I come!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Just as I am, poor, wretched, blind;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sight, riches, healing of the mind,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yea, all I need, in Thee to find,"
+          },
+          {
+            "dynamic": null,
+            "text": "O Lamb of God, I come!"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Just as I am, Thou wilt receive,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wilt welcome, pardon, cleanse, relieve;"
+          },
+          {
+            "dynamic": null,
+            "text": "Because Thy promise I believe,"
+          },
+          {
+            "dynamic": null,
+            "text": "O Lamb of God, I come!"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Just as I am, Thy love unknown"
+          },
+          {
+            "dynamic": null,
+            "text": "Has broken every barrier down;"
+          },
+          {
+            "dynamic": null,
+            "text": "Now to be Thine, yea, Thine alone,"
+          },
+          {
+            "dynamic": null,
+            "text": "O Lamb of God, I come!"
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Just as I am, of that free love"
+          },
+          {
+            "dynamic": null,
+            "text": "The breadth, length, depth, and height to prove,"
+          },
+          {
+            "dynamic": null,
+            "text": "Here for a season, then above,"
+          },
+          {
+            "dynamic": null,
+            "text": "O Lamb of God, I come!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 239,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "8.8.8.6,",
+    "title": "Enikeni ti o to mi wa, Emi kiyio ta a nu, bi o ti wu ko ri.",
+    "scripture": "Jn. 6:37",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "B i mo ti ri, lai s’awawi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon nitori eje Re"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ o si ti pe mi pe ki nwa;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Olugbala, mo de."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Bi mo ti ri, laiduro pe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo fe k’ okan mi mo toto,"
+          },
+          {
+            "dynamic": null,
+            "text": "S’odo Re to le we mi mo,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Olugbala, mo de."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Bi mo ti ri, b’o tile je"
+          },
+          {
+            "dynamic": null,
+            "text": "Ija l’ode, ija ninu"
+          },
+          {
+            "dynamic": "p",
+            "text": "Eru l’ode, eru ninu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olugbala, mo de."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "di",
+            "text": "Bi mo ti ri, osi are;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo si nwa imularada,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "IWO le s’awotan mi,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Olugbala, mo de."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Bi mo ti ri ’WO o gba mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo o gba mi, t’owo t’ese;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "’Tori mo gba ’leri Re gbo;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Olugbala, mo de."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Bi mo ti ri ife Tire,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’o sete mi patapata,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo di Tire, Tire nikan;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Olugbala, mo de."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Bi mo ti ri, n’nu fe nla ni"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o fi titobi Re han mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nihin yi ati ni oke;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Olugbala, mo de."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

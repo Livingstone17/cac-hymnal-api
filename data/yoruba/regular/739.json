@@ -1,0 +1,162 @@
+{
+  "id": 739,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "4.10.10.10.4.",
+  "title": "LO sise loni ninu ogba ajara mi.",
+  "scripture": "Mat. 21:28",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Wa, ma sise,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Tani gbodo s’ole ninu oko"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbati gbogbo eniyan nkore jo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Kaluku ni Baba pe fun ise;"
+        },
+        {
+          "dynamic": null,
+          "text": "“Sise loni.”"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Wa, ma sise,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba ’pe giga ti angeli ko ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu ’hinrere to t’agba t’ewe lo,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Ra ’gba pada, wawa l’akoko nlo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile su tan."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wa, ma sise,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oko po, alagbase ko si to,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Aye titun po fun wa lati kun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun ona jinjin, at’itosi"
+        },
+        {
+          "dynamic": null,
+          "text": "Nkigbe pe; “ Wa”"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wa, ma sise"
+        },
+        {
+          "dynamic": null,
+          "text": "Le ’yemeji on aigbagbo jina,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o s’alailera ti ko le se nkan,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Ailera f’Olorun a ma lo ju '"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun’se nla Re"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Wa, ma sise,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Simi ko si nigbat’ ise osan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi orun yio fi WO l’ale,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ti awa o si gbo ohun ni pe:"
+        },
+        {
+          "dynamic": null,
+          "text": "“O seun, omo”"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Wa, ma sise,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lala na dun ere re si daju,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "’Bukun f’awon t’o fori ti d’opin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo won, ’simi won y’o ti po to!"
+        },
+        {
+          "dynamic": "p",
+          "text": "“Lo d’ Oluwa”."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

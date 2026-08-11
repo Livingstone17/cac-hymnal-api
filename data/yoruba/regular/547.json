@@ -1,0 +1,73 @@
+{
+  "id": 547,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "C.M.",
+  "title": "Awon omode nke ni tempili wipe, Hosana.",
+  "scripture": "Mat. 21:15",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gba Jesu wo tempili lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun iyin l’a gbo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Omode jewo eto Re,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Gbogbo won si nyo si I."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oluwa ’sojo wa d’otun,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ omode yin O;"
+        },
+        {
+          "dynamic": null,
+          "text": "Agbara at’ ore Re po"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi t’ojo igbani."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "Hosana mu tempili ro,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ahon pipo dalu;"
+      },
+      {
+        "dynamic": null,
+        "text": "Hosana si Oba t’orun,"
+      },
+      {
+        "dynamic": null,
+        "text": "S’ iru mimo Dafidi."
+      }
+    ]
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "id": 38,
+  "type": "regular",
+  "english": {
+    "id": 38,
+    "language": "english",
+    "type": "regular",
+    "category": "THE LORD'S DAY & WORSHIP",
+    "meter": null,
+    "title": "0 come, and let us sing to the Lord",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "0 come, and let us sing to the Lord In songs our voices raise."
+          },
+          {
+            "dynamic": null,
+            "text": "I With joyful noise let us the Rock Of our salvation praise."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let us before his presence come With praise and thankful voice;"
+          },
+          {
+            "dynamic": null,
+            "text": "Let us sing psalms to him with grace, And make a joyful noise."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Lord’s a great God and great King"
+          },
+          {
+            "dynamic": null,
+            "text": "Above all gods he is"
+          },
+          {
+            "dynamic": null,
+            "text": "Depths of the earth are in his hand."
+          },
+          {
+            "dynamic": null,
+            "text": "The strength of hills is his."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "To him the spacious sea belongs,"
+          },
+          {
+            "dynamic": null,
+            "text": "For he the same did make;"
+          },
+          {
+            "dynamic": null,
+            "text": "The dry land also from his hands Its form at first did take"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "0 come and let us worship him,"
+          },
+          {
+            "dynamic": null,
+            "text": "Let us bow down withal ,"
+          },
+          {
+            "dynamic": null,
+            "text": "And on our knees before the Lord Our Maker let us fall."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 38,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN ALE",
+    "meter": "C.M",
+    "title": "E wa, e je ki a korin si Oluwa.",
+    "scripture": "OD95:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "E wa k’a korin s’Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olukuluku wa;"
+          },
+          {
+            "dynamic": "F",
+            "text": "Ki a ho iho ayo si"
+          },
+          {
+            "dynamic": null,
+            "text": "Apata ‘gbala wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "e je k’a wa siwaju Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu ‘yin at’ope;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ka ko orin pel’ore ofe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ka si yo ayo nla."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "ff",
+            "text": "Olorun yi tobi l’Oba"
+          },
+          {
+            "dynamic": null,
+            "text": "J’awon orisa lo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo’aye wa nikawo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "At’awon oke nla"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Tire li awon okun nla,"
+          },
+          {
+            "dynamic": null,
+            "text": "On ni O si da won;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati ‘yangbe ile pelu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Owo Re lo si da."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "E wa, e je ki a wole"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki a teriba fun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki a si kunle niwaju"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa Eleda."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

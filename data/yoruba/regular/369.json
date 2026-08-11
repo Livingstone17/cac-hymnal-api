@@ -1,0 +1,138 @@
+{
+  "id": 369,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "EMI MIMO",
+  "meter": "8.6.8.4.",
+  "title": "Emi o si bere lowo Baba On o si fun nyin li Olutunu miran ki o le ba nyin gbe titi.",
+  "scripture": "Jn. 14:16,",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Olurapada wa, k’On to"
+        },
+        {
+          "dynamic": null,
+          "text": "Dagbere ikehin,"
+        },
+        {
+          "dynamic": null,
+          "text": "O fi Olutunu fun ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mba wa gbe."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "O wa ni awo adaba,"
+        },
+        {
+          "dynamic": null,
+          "text": "O na iye bo wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Otan ’fe on alafia"
+        },
+        {
+          "dynamic": null,
+          "text": "S’ori aye."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O de, O mu ’wa rere wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Alejo Olore;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ O ba r’okan irele"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati magbe."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Tire l’ohun jeje tangbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun kelekele;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mbani wi, ti nl’eru lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nso t’orun."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Gbogbo iwa rere ta nhu"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo isegun wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo ero iwa mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "Tire ni won."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Emi Mimo Olutunu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ’yonu be wa wo,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Jo s’okan wa ni ’bugbe"
+        },
+        {
+          "dynamic": null,
+          "text": "Re Koye fun O."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

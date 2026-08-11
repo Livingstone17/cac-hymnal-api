@@ -1,0 +1,234 @@
+{
+  "id": 881,
+  "type": "regular",
+  "english": {
+    "id": 881,
+    "language": "english",
+    "type": "regular",
+    "category": "SALVATION",
+    "meter": "10.10.10.8. & Ref.",
+    "title": "If you want pardon if you want peace",
+    "scripture": "Isa. 35:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "If you want pardon if you want peace"
+          },
+          {
+            "dynamic": null,
+            "text": "If you- want sorrow or sighing to cease"
+          },
+          {
+            "dynamic": null,
+            "text": "Look up to Jesus who died on the tree"
+          },
+          {
+            "dynamic": null,
+            "text": "To purchase a full salvation."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "If you want Jesus to reign in your soul"
+          },
+          {
+            "dynamic": null,
+            "text": "Plung in the fountain and you shall be whole"
+          },
+          {
+            "dynamic": null,
+            "text": "Washed in the blood of the crucified One"
+          },
+          {
+            "dynamic": null,
+            "text": "Enjoying a full salvation."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "If you want boldness, take part in the fight"
+          },
+          {
+            "dynamic": null,
+            "text": "If you want purify, walk in the light"
+          },
+          {
+            "dynamic": null,
+            "text": "If you want liberty, shout and be free"
+          },
+          {
+            "dynamic": null,
+            "text": "Enjoying a full salvation."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "If you want holiness, cling to the Cross"
+          },
+          {
+            "dynamic": null,
+            "text": "Counting the riches of earth as dross"
+          },
+          {
+            "dynamic": null,
+            "text": "Down at His feet you’ll be cleans’d and made free"
+          },
+          {
+            "dynamic": null,
+            "text": "Enjoying full salvation."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Living beneath the shade of the cross"
+        },
+        {
+          "dynamic": null,
+          "text": "Counting the jewels of earth but dross"
+        },
+        {
+          "dynamic": null,
+          "text": "Cleans’d in the blood that flows- from His side"
+        },
+        {
+          "dynamic": null,
+          "text": "Enjoying a full salvation."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 881,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "AYO IGBALA ATI ISEGUn",
+    "meter": "10.10.10.8. & Ref.",
+    "title": "Awon eni irapada Oluwa nwon o ri ayo ati inu didun gba.",
+    "scripture": "Isa. 35:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Bi iwo nfe ri idariji gba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Alafia ti nle ‘banuje lo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Woke sodo Jesu t’o ku fun o"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati ra igbala kikun"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Bi o nfe ki o joba l’okan re"
+          },
+          {
+            "dynamic": null,
+            "text": "We ninu isun si gba iwosan"
+          },
+          {
+            "dynamic": "di",
+            "text": "Wa we ninu eje Odagutan"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba igbala re ni kikun"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Bi o nfe ni igboya lati ja"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma rin n’nu mole at’iwa mimo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati ma sin ni omnira okan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba igbala re ni kikun"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ro m’agbelebu fun iwa-mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ka oro aye yi s’ohun asan;"
+          },
+          {
+            "dynamic": "di",
+            "text": "Wole lese Re, yio we o mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba igbala re ni kikun."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Wa si abe agbelebu Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "ka isura aye yi sofo"
+        },
+        {
+          "dynamic": "di",
+          "text": "We nin’ eje t’o nsan lat’ oke"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Gba igbala re ni kikun"
+        }
+      ]
+    }
+  }
+}

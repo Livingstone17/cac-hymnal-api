@@ -1,0 +1,238 @@
+{
+  "id": 64,
+  "type": "regular",
+  "english": {
+    "id": 64,
+    "language": "english",
+    "type": "regular",
+    "category": "THE LORD'S DAY & WORSHIP",
+    "meter": null,
+    "title": "All times and Seasons months and years",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All times and Seasons months and years"
+          },
+          {
+            "dynamic": null,
+            "text": "These are created by God"
+          },
+          {
+            "dynamic": null,
+            "text": "Day is given for us to work"
+          },
+          {
+            "dynamic": null,
+            "text": "But night is meant for sleep"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He also made a day of rest"
+          },
+          {
+            "dynamic": null,
+            "text": "Out of seven days He gave one"
+          },
+          {
+            "dynamic": null,
+            "text": "So that man may have a whole day"
+          },
+          {
+            "dynamic": null,
+            "text": "Given to worship His God"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Six days there are in which to work"
+          },
+          {
+            "dynamic": null,
+            "text": "Let us do it as we ought"
+          },
+          {
+            "dynamic": null,
+            "text": "On the seventh let us gather"
+          },
+          {
+            "dynamic": null,
+            "text": "In Gods house to worship there"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "On this day we all meet to pray"
+          },
+          {
+            "dynamic": null,
+            "text": "And we sing our sings to him"
+          },
+          {
+            "dynamic": null,
+            "text": "We praise and glorify our God"
+          },
+          {
+            "dynamic": null,
+            "text": "Who is the greatness of all"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Now let us lift high our praises"
+          },
+          {
+            "dynamic": null,
+            "text": "The praises of our Lord God"
+          },
+          {
+            "dynamic": null,
+            "text": "Raise the anthem swell the music"
+          },
+          {
+            "dynamic": null,
+            "text": "In sweet praises of our God"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 64,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "8.7.8.7",
+    "title": "Oluwa si simi nijo k’eje,",
+    "scripture": "Eks. 20:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Akoko odun at’osu"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo won l’Olorun da;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ojumo ni fun ise wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oru si ni lati sun"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O si da ojo isimi;"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu ‘jo meje, O mu ‘kan,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’eniyan ba le r’aye se"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati sin olorun won"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "L’ojo mefa ni k’a sise"
+          },
+          {
+            "dynamic": null,
+            "text": "B’o ti ye ni ki a se;"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ojo keje je k’a pejo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni ile Olorun wa"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "L’ojo na yi a ngbadura,"
+          },
+          {
+            "dynamic": null,
+            "text": "A nkorin didun si I"
+          },
+          {
+            "dynamic": null,
+            "text": "A si nyin Olorun l’ogo"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o ju ohun gbogbo lo"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Nissiyi korin iyin,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’Olorun Oluwa wa;"
+          },
+          {
+            "dynamic": "Ff",
+            "text": "Korin didun, Korin soke,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni yiyin Oluwa wa."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

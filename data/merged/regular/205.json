@@ -1,0 +1,260 @@
+{
+  "id": 205,
+  "type": "regular",
+  "english": {
+    "id": 205,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "7.7.7.D.",
+    "title": "Weary souls, that wander wide",
+    "scripture": "Psalm 143:9",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Weary souls, that wander wide"
+          },
+          {
+            "dynamic": null,
+            "text": "From the central point of bliss,"
+          },
+          {
+            "dynamic": null,
+            "text": "Turn to Jesus crucified;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fly to those dear wounds of His:"
+          },
+          {
+            "dynamic": null,
+            "text": "Sink into the cleansing flood;"
+          },
+          {
+            "dynamic": null,
+            "text": "Rise into the life of God!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Find in Christ the way of peace,"
+          },
+          {
+            "dynamic": null,
+            "text": "Peace unspeakable, unknown;"
+          },
+          {
+            "dynamic": null,
+            "text": "By His pain He gives you ease,"
+          },
+          {
+            "dynamic": null,
+            "text": "Life by His expiring groan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Rise, exalted by His fall,"
+          },
+          {
+            "dynamic": null,
+            "text": "Find in Christ your all in all."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O believe the record true,"
+          },
+          {
+            "dynamic": null,
+            "text": "God to you His Son hath given!"
+          },
+          {
+            "dynamic": null,
+            "text": "Ye may now be happy too,"
+          },
+          {
+            "dynamic": null,
+            "text": "Find on earth the life of heaven;"
+          },
+          {
+            "dynamic": null,
+            "text": "Live the life of heav’n above,"
+          },
+          {
+            "dynamic": null,
+            "text": "All the life of glorious love."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "This the universal bliss,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bliss for every soul design'd;"
+          },
+          {
+            "dynamic": null,
+            "text": "God’s original promise this,"
+          },
+          {
+            "dynamic": null,
+            "text": "God's great gift to all mankind:"
+          },
+          {
+            "dynamic": null,
+            "text": "Blest in Christ this moment be!"
+          },
+          {
+            "dynamic": null,
+            "text": "Blest to all eternity!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 205,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE SI IRONUPIWADA",
+    "meter": "7.7.7.D.",
+    "title": "Oluwa-odo Re ni mo sapamo si.",
+    "scripture": "OD. 143:9",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Emi are ti nsako"
+          },
+          {
+            "dynamic": null,
+            "text": "Kuro li arin ayo,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Wo Jesu t’a kan mo 'gi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sa lo s’ibi ogbe Re:"
+          },
+          {
+            "dynamic": null,
+            "text": "Ri n’nu eje ’wenuno,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Dide si iwa-mimo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "N’nu Kristi l’alafia wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Alafia t’a ko le so;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Rora Ren’itura re"
+          },
+          {
+            "dynamic": null,
+            "text": "Iku Re ni iye re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Dide nipa ’rele Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun gbogbo mbe n’nu Kristi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Gba eri otito gbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyin t’a fi Jesu fun!"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyin si le kun fayo,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’e m’adun orun l’aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki igbe aye yin je"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ife t’o kun f’ogo."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Eyi l’ alafia na,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ta pese fun gbogb’ eda,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ileri Olorun ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ebun Re ran araye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba ’bukun yi ninu"
+          },
+          {
+            "dynamic": null,
+            "text": "Krist Nisiyi ati laelae."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

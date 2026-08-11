@@ -1,0 +1,75 @@
+{
+  "id": 603,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IRONUPIWADA",
+  "meter": "C.M.",
+  "title": "IWO ni ki o se ibujoko apata mi.",
+  "scripture": "OD. 71:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oluwa, ’WO ki o si gba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni osi b’emi,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’emi le sunmo ite Re."
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nke Aba, Baba?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesu, jowo fi oro Re"
+        },
+        {
+          "dynamic": null,
+          "text": "S’okunkun mi d’osan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki gbogbo ayo tun pada,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mo f’ese gbon nu."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oluwa mo fiyanu sin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore Re tobi ju:"
+        },
+        {
+          "dynamic": null,
+          "text": "Pa mi mo ninu ife Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’emi ma d’ese mo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

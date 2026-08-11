@@ -1,0 +1,160 @@
+{
+  "id": 661,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AJODUN",
+  "meter": "6.6.6.6.D.",
+  "title": "Awon enia mimo Re yio si mafi ibukun fun O.",
+  "scripture": "OD. 145:10",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ogo, iyin, ola,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun Olugbala wa"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o da emi wa si"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi d’ojo oni"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo kun okan wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun anfani nla yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati sise fun O"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu ogba Re laye."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A dupe fun ’toni"
+        },
+        {
+          "dynamic": null,
+          "text": "On agbara t’emi"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ebun ife nla"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti o fi so wa po,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olusagutan wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tewo gba iyin wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nitori anu Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Se wa l’okan laelae."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Bukun wa, Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Loni ajodun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ran ami Re si wa"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a layo n’nu ’sin Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka si s’aseyori"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu ise isin wa"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a si fi Jesu se"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbekele wa lae."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Eleda, Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Orisun ’gbala wa,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Se waye f’ajodun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ibugbe loke;"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ipari ajo wa"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu aye osi yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a le ni ibugbe"
+        },
+        {
+          "dynamic": null,
+          "text": "Lodo Re Oluwa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

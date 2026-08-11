@@ -1,0 +1,196 @@
+{
+  "id": 82,
+  "type": "regular",
+  "english": {
+    "id": 82,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE AND ADORATION",
+    "meter": "L.M.",
+    "title": "All people that on earth do dwell",
+    "scripture": "Ps 100:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All people that on earth do dwell,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sing to the Lord with cheerful voice;"
+          },
+          {
+            "dynamic": null,
+            "text": "Him serve with fear His praise forth tell,"
+          },
+          {
+            "dynamic": null,
+            "text": "Come ye before Him and rejoice."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Lord, ye know, is God indeed,"
+          },
+          {
+            "dynamic": null,
+            "text": "Without our aid He did us make;"
+          },
+          {
+            "dynamic": null,
+            "text": "We are His flock, He doth us feed"
+          },
+          {
+            "dynamic": null,
+            "text": "And for His sheep He doth us take."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O, enter then His gates with praise,"
+          },
+          {
+            "dynamic": null,
+            "text": "Approach with joy His courts unto;"
+          },
+          {
+            "dynamic": null,
+            "text": "Praise laud and bless His name always,"
+          },
+          {
+            "dynamic": null,
+            "text": "For it is seemly so to do."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "For why the Lord our God is good,"
+          },
+          {
+            "dynamic": null,
+            "text": "His mercy is forever sure;"
+          },
+          {
+            "dynamic": null,
+            "text": "His truth at all times firmly stood,"
+          },
+          {
+            "dynamic": null,
+            "text": "And shall from age to age endure."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 82,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "L.M.",
+    "title": "Efi ayo sin Oluwa",
+    "scripture": "OD. 100:2.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Gbogbo eyin ti ngbe aye"
+          },
+          {
+            "dynamic": null,
+            "text": "E f ayo korin s’Oluwa;"
+          },
+          {
+            "dynamic": null,
+            "text": "F’iberu sin, e yin l’ogo"
+          },
+          {
+            "dynamic": null,
+            "text": "E wa s’odo Re, k’e si yo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oluwa, On ni Qlorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Laisi ’ranwo wa O da wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Agbo Re ni wa, O mbo wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "O si fi wa s’agutan Re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Nje, f’iyin wo ile Re wa"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ayo sunmo agbala Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Yin, k’e bukun oruko Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Tori o ye be lati se."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ese! rere l’Olorun wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Anu Re o wa titi lae,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oto Re ko fi ’gbakan ye,"
+          },
+          {
+            "dynamic": null,
+            "text": "O duro lat’ irandiran."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

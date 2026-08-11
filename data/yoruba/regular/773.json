@@ -1,0 +1,159 @@
+{
+  "id": 773,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "C.M.",
+  "title": "Da aya titun sinu mi, Olorun: ki o si tun okan diduro sinsin se sinu mi.",
+  "scripture": "OD. 51:10",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olorun! mo mo O n’temi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nki o fi O sile"
+        },
+        {
+          "dynamic": null,
+          "text": "Tit’ini mi yo di Tire"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ao si SO mi d’otun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Mo fiwariri di O mu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nki o fi O sile;"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi un o duro n’nu ’gbagbo."
+        },
+        {
+          "dynamic": null,
+          "text": "Ti uno mo ore Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "’Gbawo l’akoko na yo de"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ’WO yo gbe n’nu mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi iye at’agbara,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’omnira pipe?"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu, tan ife asegun"
+        },
+        {
+          "dynamic": null,
+          "text": "Si inu okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ese mi mase yapa mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o mule ninu Re"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ina mimo Iba je le"
+        },
+        {
+          "dynamic": null,
+          "text": "Gberan ni inu mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o jo Idaro 'fekule,"
+        },
+        {
+          "dynamic": null,
+          "text": "K'o si Yo apata"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ina iba je sokale,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o run gbogb’ ese mi:"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa Emi Mimo je ’pe mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi bi ina, wa!"
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ina atunse, wonu mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tan ’mole s’okan mi,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Fi emi Re kun gbogbo re,"
+        },
+        {
+          "dynamic": "mp",
+          "text": "K’o si ya si mimo"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

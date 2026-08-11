@@ -1,0 +1,277 @@
+{
+  "id": 42,
+  "type": "various",
+  "english": {
+    "id": 42,
+    "language": "english",
+    "type": "various",
+    "category": "VARIOUS",
+    "meter": null,
+    "title": "There's not a friend like the lowly Jesus",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There's not a friend like the lowly Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "No, not one! No not one!"
+          },
+          {
+            "dynamic": null,
+            "text": "None else could heal all our souls's diseases"
+          },
+          {
+            "dynamic": null,
+            "text": "No, not one! No not one!"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus knows all about our struggles"
+          },
+          {
+            "dynamic": null,
+            "text": "He will guide till day is done"
+          },
+          {
+            "dynamic": null,
+            "text": "There's not a friend like the lowly Jesus"
+          },
+          {
+            "dynamic": null,
+            "text": "No, not one! No not one!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "No friend like Him is so high and holy"
+          },
+          {
+            "dynamic": null,
+            "text": "No, not one! No not one!"
+          },
+          {
+            "dynamic": null,
+            "text": "And yet no friend is so meek and lowl."
+          },
+          {
+            "dynamic": null,
+            "text": "No, not one! No not one!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There's not an hour that He is not near us"
+          },
+          {
+            "dynamic": null,
+            "text": "No, not one! No not one!"
+          },
+          {
+            "dynamic": null,
+            "text": "No noght so dark but His love can cheer us"
+          },
+          {
+            "dynamic": null,
+            "text": "No, not one! No not one!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Did ever saint find this Friend for sake him?"
+          },
+          {
+            "dynamic": null,
+            "text": "No, not one! No not one!"
+          },
+          {
+            "dynamic": null,
+            "text": "Or sinner find that He would not take him?"
+          },
+          {
+            "dynamic": null,
+            "text": "No,not one! No not one!"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Was e'er a gift the Saviour given?"
+          },
+          {
+            "dynamic": null,
+            "text": "No, not one! No not one!"
+          },
+          {
+            "dynamic": null,
+            "text": "Will He refuse us a home in heaven?"
+          },
+          {
+            "dynamic": null,
+            "text": "No, not one! No not one!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 42,
+    "language": "yoruba",
+    "type": "various",
+    "category": "ORIN ÌYÌN",
+    "meter": null,
+    "title": "Kò s'ọ́rẹ́ bíi Jésù onírẹ̀lẹ́",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Kò s'ọ́rẹ́ bíi Jésù onírẹ̀lẹ́"
+          },
+          {
+            "dynamic": null,
+            "text": "Kò s'ọ́rẹ́ bí ti Rẹ̀"
+          },
+          {
+            "dynamic": null,
+            "text": "Kò s' oníṣègùn tó lè w'ẹ̀ṣẹ̀ sàn"
+          },
+          {
+            "dynamic": null,
+            "text": "Kò s'ọ́rẹ́ bí ti Rẹ̀."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Kòs'ọ́rẹ́ tó ga bíi Rẹ̀ ní mímọ́"
+          },
+          {
+            "dynamic": null,
+            "text": "Kò s'ọ́rẹ́ bí ti Rẹ̀"
+          },
+          {
+            "dynamic": null,
+            "text": "Kò s'ọ́rẹ́ tó n'írẹ̀lẹ̀ bí ti Rẹ̀"
+          },
+          {
+            "dynamic": null,
+            "text": "Kò s'ọ́rẹ́ bí ti Rẹ̀."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Kò s'àkókò kan tí kò súnmọ́ wá"
+          },
+          {
+            "dynamic": null,
+            "text": "Kò s'ọ́rẹ́ bí ti Rẹ̀"
+          },
+          {
+            "dynamic": null,
+            "text": "Nínú 'dánwò y'ó máa tú wá nínú"
+          },
+          {
+            "dynamic": null,
+            "text": "Kò s'ọ́rẹ́ bí ti Rẹ̀."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Àwọn t'ó gbàgbọ́ mọ̀ L'Ẹni rere"
+          },
+          {
+            "dynamic": null,
+            "text": "Kòs'ọ́rẹ́ bí ti Rẹ̀"
+          },
+          {
+            "dynamic": null,
+            "text": "Àwọn t'ó wà l'óde ngbọ́hùn 'fẹ́ Rẹ̀"
+          },
+          {
+            "dynamic": null,
+            "text": "Kòs'ọ́rẹ́ bí ti Rẹ̀."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ẹ̀bùn kan ha wà tó ju Jésù lọ?"
+          },
+          {
+            "dynamic": null,
+            "text": "Kò s'ọ́rẹ́ bí ti Rẹ̀"
+          },
+          {
+            "dynamic": null,
+            "text": "Y'ó ha kọ̀ fún wá k'á n'ílé l'ọ̀run?"
+          },
+          {
+            "dynamic": null,
+            "text": "Kò jẹ́ kọ̀! Kò jẹ́ kọ̀!"
+          },
+          {
+            "dynamic": null,
+            "text": "Àmín."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jésù mọ gbogbo 'jàkàdì wá"
+        },
+        {
+          "dynamic": null,
+          "text": "Y'ó rán wa lọ́wọ́ dé òpin"
+        },
+        {
+          "dynamic": null,
+          "text": "Kò s'ọ́rẹ́ bíi Jésù onírẹ̀lẹ́"
+        },
+        {
+          "dynamic": null,
+          "text": "Kò s'ọ́rẹ́ bí ti Rẹ̀."
+        }
+      ]
+    }
+  }
+}

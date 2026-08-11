@@ -1,0 +1,123 @@
+{
+  "id": 167,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IBI ATI ISE JESU",
+  "meter": "7.6.7.6.D.",
+  "title": "Olorun si li Oro na, Oro na si di ara.",
+  "scripture": "Jn. 1:1,14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "E ji, eyin,eniyan"
+        },
+        {
+          "dynamic": null,
+          "text": "E ma se sun titi;"
+        },
+        {
+          "dynamic": "f",
+          "text": "A! Imole wa nlanla"
+        },
+        {
+          "dynamic": null,
+          "text": "On li o yo de yi."
+        },
+        {
+          "dynamic": null,
+          "text": "Orun n’imole ara,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu ni ti Okan?"
+        },
+        {
+          "dynamic": null,
+          "text": "Ireti awon baba"
+        },
+        {
+          "dynamic": null,
+          "text": "Yio hade lasan?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "O de k’ewon ese tu"
+        },
+        {
+          "dynamic": null,
+          "text": "O de k'okunkun lo;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Eyo ijoba Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "O ni rorun pupo,"
+        },
+        {
+          "dynamic": null,
+          "text": "E je k’a mu ore wa"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a juba Oba wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon amoye mu wa"
+        },
+        {
+          "dynamic": null,
+          "text": "A ki o mu wa bi?"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Je k’a fi Okan wa fun,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o te ’te Re sibe;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a fi ohun gbogbo fun"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a si se ife Re."
+        },
+        {
+          "dynamic": "ff",
+          "text": "Eyo! Eyo! E tunyo!"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu Oluwa de"
+        },
+        {
+          "dynamic": null,
+          "text": "F’otosi at’oloro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Kristi Oluwa de."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

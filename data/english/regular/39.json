@@ -1,0 +1,143 @@
+{
+  "id": 39,
+  "language": "english",
+  "type": "regular",
+  "category": "THE LORD'S DAY & WORSHIP",
+  "meter": null,
+  "title": "Come, ye that love the Lord",
+  "scripture": "I Pet. 1:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Come, ye that love the Lord,"
+        },
+        {
+          "dynamic": null,
+          "text": "And let your joys be known"
+        },
+        {
+          "dynamic": null,
+          "text": "Join in a song with sweet accord,"
+        },
+        {
+          "dynamic": null,
+          "text": "Join in a song with sweet accord,"
+        },
+        {
+          "dynamic": null,
+          "text": "And thus surround the throne"
+        },
+        {
+          "dynamic": null,
+          "text": "And thus surround the throne."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Let those refuse to sing"
+        },
+        {
+          "dynamic": null,
+          "text": "Who never knew our God:"
+        },
+        {
+          "dynamic": null,
+          "text": "But children of the heavenly King,"
+        },
+        {
+          "dynamic": null,
+          "text": "But children of the heavenly King,"
+        },
+        {
+          "dynamic": null,
+          "text": "Must speak their joys abroad,"
+        },
+        {
+          "dynamic": null,
+          "text": "Must speak their joys abroad,"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "The hill of Zion yields"
+        },
+        {
+          "dynamic": null,
+          "text": "A thousand sacred sweets"
+        },
+        {
+          "dynamic": null,
+          "text": "Before we reach the heav’nly fields,"
+        },
+        {
+          "dynamic": null,
+          "text": "Before we reach the heav’nly fields."
+        },
+        {
+          "dynamic": null,
+          "text": "Or walk the golden streets,"
+        },
+        {
+          "dynamic": null,
+          "text": "Or walk the golden streets."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Then let our songs abound,"
+        },
+        {
+          "dynamic": null,
+          "text": "And every tear be dry,"
+        },
+        {
+          "dynamic": null,
+          "text": "We’re marching through Immanuel’s ground"
+        },
+        {
+          "dynamic": null,
+          "text": "To fairer worlds on high"
+        },
+        {
+          "dynamic": null,
+          "text": "To fairer worlds on high."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "We’re marching to Zion,"
+      },
+      {
+        "dynamic": null,
+        "text": "Beautiful, beautiful Zion;"
+      },
+      {
+        "dynamic": null,
+        "text": "We’re marching upward to Zion"
+      },
+      {
+        "dynamic": null,
+        "text": "The beautiful city of God."
+      }
+    ]
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "id": 175,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ODUN TITUN",
+  "meter": "8.7.8.7.",
+  "title": "Ko wa lati ma ka iye ojo wa, ki a lefi okan wa sipa Ogbon.",
+  "scripture": "OD. 90:12",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ojo ati akoko nlo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Won nsun wa s’eti ’boji"
+        },
+        {
+          "dynamic": "p",
+          "text": "Awa fere dubule na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu iho ’busun wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu ’Wo Olurapada"
+        },
+        {
+          "dynamic": null,
+          "text": "Ji okan t’o ku s’ese:"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ji gbogbo okan ti nto gbe"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati yan ipo iye."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Bi akoko ti nsunmo ’le,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’a ro ’biti a nlo"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi lati r’ayo ailopin,"
+        },
+        {
+          "dynamic": "pp",
+          "text": "Tabi egbe ailopin."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Aye wa nlo, iku de tan"
+        },
+        {
+          "dynamic": "pp",
+          "text": "Jesu so wa di abo Re,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "K’a ba O gbe, K’a ba O ku,"
+        },
+        {
+          "dynamic": "pp",
+          "text": "K’a ba O joba titi."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Aye wan koja b’ojiji"
+        },
+        {
+          "dynamic": null,
+          "text": "O si nfo lo bi ’kuku,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Fun gbogbo odun t’o koja"
+        },
+        {
+          "dynamic": null,
+          "text": "Dariji wa, mu wa gbon."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ko wa lati ka ojo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati ba ese wa ja,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ma s’are k’a ma togbe"
+        },
+        {
+          "dynamic": null,
+          "text": "Tit’ao fi ri ’simi."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gbogbo wa fere duro na"
+        },
+        {
+          "dynamic": null,
+          "text": "Niwaju ite ’dajo"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Jesu ’w o t’o segun iku"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi wa s’apa Otun Re."
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ay wa nlo, iku de tan"
+        },
+        {
+          "dynamic": "pp",
+          "text": "Olugbala, pa wa mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ba O gbe, k’a ba O ku"
+        },
+        {
+          "dynamic": "f",
+          "text": "K’a ba O joba titi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

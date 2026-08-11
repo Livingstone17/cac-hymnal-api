@@ -1,0 +1,136 @@
+{
+  "id": 253,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE ATI IGBALA",
+  "meter": "7.6.7.7. & Ref.",
+  "title": "Bi iwo ba rewesi li OJO iponju, agbara re ko to nkan.",
+  "scripture": "Owe 24:10",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "M o gbo Jesu wipe"
+        },
+        {
+          "dynamic": null,
+          "text": "“Agbara re kere”"
+        },
+        {
+          "dynamic": null,
+          "text": "Alare, sora, gbadua,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pipe re mbe lodo mi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Oluwa, toto mo mo"
+        },
+        {
+          "dynamic": null,
+          "text": "P’ agbara Re nikan"
+        },
+        {
+          "dynamic": null,
+          "text": "Le s’adete di mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "O le m’okan lile ro."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ko si ’re ’kan ti mo ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati ni ore Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Em’o fo aso mi mo"
+        },
+        {
+          "dynamic": null,
+          "text": "N’n’ eje Jesu Oluwa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Gbati ’pe ’keyin ba dun"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o n pe mi s’odo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu ti san gbogbo re,"
+        },
+        {
+          "dynamic": null,
+          "text": "E m’o ba g’oke orun."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "N’iwaju ’te uno duro"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu pipe ewa Kristi"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o fi ade ogo ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Lel li ese Jesu."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Jesu san gbogbo"
+      },
+      {
+        "dynamic": null,
+        "text": "’Gbese ti mo je,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ese to m’abawon wa"
+      },
+      {
+        "dynamic": null,
+        "text": "Lo ti fo nu kuro."
+      }
+    ]
+  }
+}

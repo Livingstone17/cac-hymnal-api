@@ -1,0 +1,196 @@
+{
+  "id": 549,
+  "type": "regular",
+  "english": {
+    "id": 549,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER & SUPPLICATION",
+    "meter": "C.M.",
+    "title": "O God the throne of Thy glory",
+    "scripture": "Psalm 68:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O God the throne of Thy glory"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall for ever exist"
+          },
+          {
+            "dynamic": null,
+            "text": "Our parents all are very poor"
+          },
+          {
+            "dynamic": null,
+            "text": "Give us Thy blessings now."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "As it please Thee to make us poor"
+          },
+          {
+            "dynamic": null,
+            "text": "We now beseech The Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "To be our Master and our Friend"
+          },
+          {
+            "dynamic": null,
+            "text": "When we are in the world."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We know that we belong to Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "And we are called by Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "We are but strangers now make us"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy chosen children be."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come Thou Our Shepherd visit us"
+          },
+          {
+            "dynamic": null,
+            "text": "Preserve Thy little flock"
+          },
+          {
+            "dynamic": null,
+            "text": "Lead us with Thy rod and Thy staff"
+          },
+          {
+            "dynamic": null,
+            "text": "We children of Thy flock."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 549,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN FUN AWON OMODE",
+    "meter": "C.M.",
+    "title": "Iwo Olorun ninu ore Re li o ti npese fun awon talaka",
+    "scripture": "OD. 68:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olorun, ite ogo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yio wa titi lae;"
+          },
+          {
+            "dynamic": null,
+            "text": "Obi wa, talaka ni won,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ibukun Re fun wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O wu O ni, lati se wa"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ni talaka; sugbon"
+          },
+          {
+            "dynamic": null,
+            "text": "Maa se alabojuto wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbati a wal’aye."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A mo, b’atile je Tire,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ a j' oruko mo O,"
+          },
+          {
+            "dynamic": null,
+            "text": "A j'alejo; sugbon se wa"
+          },
+          {
+            "dynamic": null,
+            "text": "L’omo asayan Re."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oluso agutan wa, wo"
+          },
+          {
+            "dynamic": null,
+            "text": "Agbo kekere Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "F’Ogo at’opa Re to wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Omo agbo Tire."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

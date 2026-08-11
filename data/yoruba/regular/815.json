@@ -1,0 +1,102 @@
+{
+  "id": 815,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AYO IGBALA ATI ISEGUn",
+  "meter": "11.11.11.11. & Ref.",
+  "title": "A wa ju eniti o segun lo, nipa eniti o fe wa.",
+  "scripture": "Rom. 8:37",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A Segun ati ajogun ni a je,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa eje Kristi a ni isegun;"
+        },
+        {
+          "dynamic": null,
+          "text": "B’Oluwa je tiwa, a ki yo subu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’ohun to le bori agbara Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A nlo l’oruko Olorun Israel"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati segun ese at’aisododo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Kise fun wa, sugbpn Tire ni iyin"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ’gbala at’isegun ta f’eje ra."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Eni t’O ba si segun li ao fi fun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati je manna to t’orun wa nihin"
+        },
+        {
+          "dynamic": null,
+          "text": "L’orun yo si gbe imo ’pe asegun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yo wo ’so funfun, yo si dade wura."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Asegun ni wa, nipa eje Jesu;"
+      },
+      {
+        "dynamic": null,
+        "text": "Baba fun wa ni ’segun, nipa eje Jesu;"
+      },
+      {
+        "dynamic": null,
+        "text": "Eni t’apa felese"
+      },
+      {
+        "dynamic": null,
+        "text": "Sibe, O wa, O njoba;"
+      },
+      {
+        "dynamic": "ff",
+        "text": "Awa ju asegun lo,"
+      },
+      {
+        "dynamic": null,
+        "text": "Awa ju asegun lo."
+      }
+    ]
+  }
+}

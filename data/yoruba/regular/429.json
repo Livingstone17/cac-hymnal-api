@@ -1,0 +1,123 @@
+{
+  "id": 429,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "13.6.13.6.13.13.13.15.13.6.13.6.",
+  "title": "E wi larin awon keferi pe Oluwa joba",
+  "scripture": "OD. 96:10",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Wi jade larin keferi p'Oluwa l’Oba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wi jade! Wi jade!"
+        },
+        {
+          "dynamic": null,
+          "text": "Wi jade forile-ede mu ki won korin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wi jade! Wi jade!"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Wi jade tiyin tiyin pe, On o ma po si,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe, Oba nla Ologo l’Oba alafia,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Wi jade tayotayo bi iji tile nja"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe O joko lor’isan omi, Oba wa titi lae."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Wi jade larin keferi pe, Jesu njoba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wijade! Wijade!"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Wi jade f’orile-ede mu k’ide won ja,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wijade! Wijade!"
+        },
+        {
+          "dynamic": "p",
+          "text": "Wi jade fun awon ti nsokun pe, Jesu ye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wi jade f’alare pe, O nfun ni n’isimi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wi jade f’elese pe O wa lati gbala;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wi jade fun awon ti nku pe, O ti segun iku."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wi jade larin keferi Krist’ njoba loke,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wijade! Wijade!"
+        },
+        {
+          "dynamic": null,
+          "text": "Wi jade fun keferi ife n’ijoba Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wijade! Wijade!"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Wi jade l’ona opopo l’abuja ona"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ko dun jakejado ni gbogbo agbaye,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "B’iro omi pupo ni k’iho ayo wa je,"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi gbohun-gbohun yo fi gbe iro na de'kangun iye"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,128 @@
+{
+  "id": 237,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE ATI IGBALA",
+  "meter": "8.8.8.D.",
+  "title": "Sa wo o, awa to O wa nitori IWO li Oluwa Olorun wa.",
+  "scripture": "Jer. 3:22",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "O su mi lati ma sako,"
+        },
+        {
+          "dynamic": null,
+          "text": "O toge, uno wa Olorun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo teriba fun opa Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun O, mo ns’ofo n’nu ’reti,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Mo n’ Alagbawi kan l’oke,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore niwaju ’te ife"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A! Jesu t’o kun f or’-ofe"
+        },
+        {
+          "dynamic": null,
+          "text": "Ju bi mo ti kun fun ese,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lekan si mo tun nwo ’ju Re"
+        },
+        {
+          "dynamic": null,
+          "text": "N’apa Re si gba mi mo ’ra"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ofe wo faseyin mi san;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fe em’ alaigbagbo sibe"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "’Wo m’ona lati pe mi bo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati gb’ eni t’o subu ro;"
+        },
+        {
+          "dynamic": null,
+          "text": "A! tor’ anu at’oto Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Dariji, ma je ki n’se mo,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Tun ibaje okan mi se,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko si se n’ile adura"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "A! fun mi ni kan riro"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti y’o ma wa riri f’ese,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun mi ni iberu f’ese"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu ko ta gbongbo ninu mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nle beru agbara Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nma tun d’ese si O mo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

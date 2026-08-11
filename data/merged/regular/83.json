@@ -1,0 +1,198 @@
+{
+  "id": 83,
+  "type": "regular",
+  "english": {
+    "id": 83,
+    "language": "english",
+    "type": "regular",
+    "category": "THE HOLY TRINITY",
+    "meter": "7.7.7.5.",
+    "title": "To Thee, O comforter divine",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "To Thee, O comforter divine"
+          },
+          {
+            "dynamic": null,
+            "text": "For all Thy grace and pow’r benign"
+          },
+          {
+            "dynamic": null,
+            "text": "Sing we Alleluia!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "To Thee, whose faithful love had place"
+          },
+          {
+            "dynamic": null,
+            "text": "In God’s great covenant of grace"
+          },
+          {
+            "dynamic": null,
+            "text": "Sing we Alleluia!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "To Thee, whose faithful pow’r Doth heal"
+          },
+          {
+            "dynamic": null,
+            "text": "Enlighten, sanctify and seal"
+          },
+          {
+            "dynamic": null,
+            "text": "Sing we Alleluia!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "To Thee, our teacher and our friend"
+          },
+          {
+            "dynamic": null,
+            "text": "Our faithful leader to the end"
+          },
+          {
+            "dynamic": null,
+            "text": "Sing we Alleluia!"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "To Thee, by Jesus Christ sent down"
+          },
+          {
+            "dynamic": null,
+            "text": "Of all his gifts the sum and crown"
+          },
+          {
+            "dynamic": null,
+            "text": "Sing we Alleluia!"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 83,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "8.8.6.",
+    "title": "Emi o Soro iyin olanla Re ti o logo, ati ti ise iyanu Re.",
+    "scripture": "OD. 145:5.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Si O Olutunu Orun"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ore at’agbara Re,"
+          },
+          {
+            "dynamic": "f",
+            "text": "A nko, Aleluya."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Si O, ife enit’O wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu Majemu Olorun"
+          },
+          {
+            "dynamic": null,
+            "text": "A nko, Aleluya."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Si O, agbara Eni ti"
+          },
+          {
+            "dynamic": null,
+            "text": "O nwe ni mo, t’o nwo ni san"
+          },
+          {
+            "dynamic": null,
+            "text": "A nko, Aleluya."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Si O, Oluko at’ore."
+          },
+          {
+            "dynamic": null,
+            "text": "Amona wa toto d’opin,"
+          },
+          {
+            "dynamic": null,
+            "text": "A nko, Aleluya."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Si O, Eniti Kristi ran,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ade on gbogbo ebun Re,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "A nko, Aleluya."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

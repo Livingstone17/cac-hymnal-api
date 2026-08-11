@@ -1,0 +1,117 @@
+{
+  "id": 254,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE ATI IGBALA",
+  "meter": "CM.",
+  "title": "Isun kan yio ,si sile fun ese ati iwa aimo.",
+  "scripture": "Sek. 13:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Isun kan wu to kun f’eje"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ o ti ’ha Jesu yo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Elese mokun ninu re,"
+        },
+        {
+          "dynamic": null,
+          "text": "O bo ninu ebi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "’Gbamo figbagbo r’isun na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nsan fun eje Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Irapada d’orin fun mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti uno ma ko titi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Orin t’odun ju eyi lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Li emi o ma ko;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbati ore-ofe Re ba"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu mi de odo Re-"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo gbagbo p’O pese fun mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi mo tile s’aiye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ebun ofe t’a feje ra"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati duru wura."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Duru t’a t’ow’ Olorun se,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ko ni baje lae,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ao ma fi yin Baba wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Oruko Re nikan."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

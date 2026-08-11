@@ -1,0 +1,134 @@
+{
+  "id": 714,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "S.M.",
+  "title": "E je ki a maa sore fun gbogbo eniyan.",
+  "scripture": "Gal 6:10",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ohun t’a fi fun O Tire ni, Oluwa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo ohun ti a si ni;"
+        },
+        {
+          "dynamic": null,
+          "text": "Owo Re l’o tiwa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Je k’a gba ebun Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi iriju rere;"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi o si ti nbukun wa to,"
+        },
+        {
+          "dynamic": null,
+          "text": "Be l’a o fi fun O"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Opo ni ise n se,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti won ko r’ounje je"
+        },
+        {
+          "dynamic": null,
+          "text": "Opo l’o si ti sako lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Kuro l’agbo Jesu."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "K’a ma tu ni ninu,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ma re ni ’lekun,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ma bo alaini baba"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ise t’a ba ma se."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "K’a tu onde sile,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a mu asako bo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka ko ni l’ona Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’iwa Kristi l’o ri."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "A gba oro Re gbo,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Busi igbagbo wa,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ohun t’a se fun eni Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu, ase fun O."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

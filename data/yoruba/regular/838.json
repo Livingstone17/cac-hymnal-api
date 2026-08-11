@@ -1,0 +1,138 @@
+{
+  "id": 838,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "C.M.",
+  "title": "Ongbe Olprun ngbe okan mi.",
+  "scripture": "OD. 42:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Bi agbonrin ti nmi hele"
+        },
+        {
+          "dynamic": null,
+          "text": "S’ipa odo omi,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Beni okan mi nmi si O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo Olorun mi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Orungbe Re ngbe okan mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun alaye:"
+        },
+        {
+          "dynamic": "p",
+          "text": "Nigba wo ni un o r’oju Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun Olanla?"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Okan mi o se rewesi?"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbekele Olorun"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Eni ti y’O re ekun re"
+        },
+        {
+          "dynamic": null,
+          "text": "D’orin ayo fun o."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Y’o ti pe to Olorun mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti un o deni 'gbagbe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ta o ma ti mi sihin, sohun"
+        },
+        {
+          "dynamic": null,
+          "text": "B’eni ko ni ’bugbe."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Okan mi o se rewesi?"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Gbagbo ’wo o si ko"
+        },
+        {
+          "dynamic": "f",
+          "text": "Orin iyin s’Olorun re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Orisun emi re."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Si Baba, Omo at’Emi"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun ti a nsin"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ogo ati ola ye fun"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi ayeraye."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

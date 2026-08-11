@@ -1,0 +1,175 @@
+{
+  "id": 418,
+  "language": "english",
+  "type": "regular",
+  "category": "THE HOLY SPIRIT",
+  "meter": "12.12.12.6.D.",
+  "title": "Oh, spread the tidings round",
+  "scripture": "John 14:16",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oh, spread the tidings round,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wherever man is found,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wherever human hearts"
+        },
+        {
+          "dynamic": null,
+          "text": "And human woes abound;"
+        },
+        {
+          "dynamic": null,
+          "text": "Let every Christian tongue"
+        },
+        {
+          "dynamic": null,
+          "text": "Proclaim the joyful sound:"
+        },
+        {
+          "dynamic": null,
+          "text": "The Comforter has come!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "The mighty King of Kings,"
+        },
+        {
+          "dynamic": null,
+          "text": "With healing in His wings,"
+        },
+        {
+          "dynamic": null,
+          "text": "To every captive soul"
+        },
+        {
+          "dynamic": null,
+          "text": "A full deliverance brings;"
+        },
+        {
+          "dynamic": null,
+          "text": "And through the vacant cells"
+        },
+        {
+          "dynamic": null,
+          "text": "The song of triumph rings;"
+        },
+        {
+          "dynamic": null,
+          "text": "The Comforter has come!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oh, boundless love divine!"
+        },
+        {
+          "dynamic": null,
+          "text": "How shall this tongue of mine"
+        },
+        {
+          "dynamic": null,
+          "text": "To wandering mortals tell"
+        },
+        {
+          "dynamic": null,
+          "text": "The matchless grace divine;"
+        },
+        {
+          "dynamic": null,
+          "text": "That I may with Him dwell"
+        },
+        {
+          "dynamic": null,
+          "text": "And in His image shine;"
+        },
+        {
+          "dynamic": null,
+          "text": "The Comforter has come!"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oh, let the echoes fly"
+        },
+        {
+          "dynamic": null,
+          "text": "Above the vaulted sky,"
+        },
+        {
+          "dynamic": null,
+          "text": "And all the saints above"
+        },
+        {
+          "dynamic": null,
+          "text": "To all below reply;"
+        },
+        {
+          "dynamic": null,
+          "text": "In strains of endless love,"
+        },
+        {
+          "dynamic": null,
+          "text": "The song that ne’er will die:"
+        },
+        {
+          "dynamic": null,
+          "text": "The Comforter has come!"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "The Comforter has come!"
+      },
+      {
+        "dynamic": null,
+        "text": "The Comforter has come!"
+      },
+      {
+        "dynamic": null,
+        "text": "The Holy Ghost from heaven,"
+      },
+      {
+        "dynamic": null,
+        "text": "The Father’s promise given;"
+      },
+      {
+        "dynamic": null,
+        "text": "Oh, spread the tidings round,"
+      },
+      {
+        "dynamic": null,
+        "text": "Wherever man is found;"
+      },
+      {
+        "dynamic": null,
+        "text": "The comforter has come!"
+      }
+    ]
+  }
+}

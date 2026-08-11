@@ -1,0 +1,125 @@
+{
+  "id": 432,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "6.6.6.6.8.8.",
+  "title": "O ti ran mi lati kede idasile fun awon igbekun.",
+  "scripture": "Isa. 61:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "E fun ’pe na kikan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ipe ihinrere;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o dun jake jado"
+        },
+        {
+          "dynamic": null,
+          "text": "L’eti gbogbo eda:"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Odun idasile ti de"
+        },
+        {
+          "dynamic": null,
+          "text": "Pada elese, e pada."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesu Alufa wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti s’etu lasepe:"
+        },
+        {
+          "dynamic": null,
+          "text": "Alare, e simi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Asofo, tujuka."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Fun’pe t’od’agutan"
+        },
+        {
+          "dynamic": null,
+          "text": "Tati pa setutu;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Je ki agbaye mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Agbara eje Re"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Eyin eru ese;"
+        },
+        {
+          "dynamic": null,
+          "text": "E so ra yin d’omo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lowo Kristi Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "E gb’ominira yin."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gbo ’pe ihinrere,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ihin ore-ofe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Agba yin low’aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "E wa ’waju Jesu."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,117 @@
+{
+  "id": 612,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IWOSAN",
+  "meter": "7.7.7.7.",
+  "title": "Nigbati O ri opo eniyan, anu won se E.",
+  "scripture": "Mat. 9:36",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "‘Gbati Jesu wa l’aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "O nsore, O si nsanu;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ko s’eni t’o kere ju"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ko sai f’anu han fun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Awon afoju nyika"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayaro at’aditi;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Gbogbo won li O nwosan,"
+        },
+        {
+          "dynamic": null,
+          "text": "O si nbukun gbogbo won."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O le wo adete san"
+        },
+        {
+          "dynamic": null,
+          "text": "O f’onje be egberun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Iji okun ngbo Tire"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro Re ji oku n’de."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Awon elese yi ka;"
+        },
+        {
+          "dynamic": null,
+          "text": "Won nyo lati gb’oro Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon ota Re papa"
+        },
+        {
+          "dynamic": null,
+          "text": "L’oro Re ya lenu ju."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "F’ife Re han mi, Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’Ore-Ofe Re kun mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "F’owo iwosan to mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sure fun mi, bukun mi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,280 @@
+{
+  "id": 377,
+  "type": "regular",
+  "english": {
+    "id": 377,
+    "language": "english",
+    "type": "regular",
+    "category": "THE HOLY SPIRIT",
+    "meter": "C.M.",
+    "title": "Spirit divine, attend our prayers",
+    "scripture": "Eph. 5:9",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Spirit divine, attend our prayers"
+          },
+          {
+            "dynamic": null,
+            "text": "And make this house Thy home;"
+          },
+          {
+            "dynamic": null,
+            "text": "Descend with all Thy gracious pow'rs,"
+          },
+          {
+            "dynamic": null,
+            "text": "O come, great Spirit, come!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come as the light: to us reveal"
+          },
+          {
+            "dynamic": null,
+            "text": "Our emptiness and woe;"
+          },
+          {
+            "dynamic": null,
+            "text": "And lead us in those paths of life"
+          },
+          {
+            "dynamic": null,
+            "text": "Where all the righteous go."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come as the fire, and purge our hearts"
+          },
+          {
+            "dynamic": null,
+            "text": "Like sacrificial flame;"
+          },
+          {
+            "dynamic": null,
+            "text": "Let our whole soul an offering be"
+          },
+          {
+            "dynamic": null,
+            "text": "To our Redeemer’s name."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come as the dew, and sweetly bless"
+          },
+          {
+            "dynamic": null,
+            "text": "This consecrated hour;"
+          },
+          {
+            "dynamic": null,
+            "text": "May barrenness rejoice to own"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy fertilizing pow’r."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come as the dove, and spread Thy wings,"
+          },
+          {
+            "dynamic": null,
+            "text": "The wings of peaceful love;"
+          },
+          {
+            "dynamic": null,
+            "text": "And let Thy Church on earth become"
+          },
+          {
+            "dynamic": null,
+            "text": "Blest as the Church above."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Spirit divine, attend our prayers;"
+          },
+          {
+            "dynamic": null,
+            "text": "Make a lost world Thy home;"
+          },
+          {
+            "dynamic": null,
+            "text": "Descend with all Thy gracious pow’rs;"
+          },
+          {
+            "dynamic": null,
+            "text": "O come, great Spirit, come."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 377,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "EMI MIMO",
+    "meter": "C.M.",
+    "title": "Nitori eso Emi wa ni ti ohun rere gbogbo, ati ododo ati otito.",
+    "scripture": "Efe. 5:9.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Emi orun, gb’adura wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa gbe ’nu ile yi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sokale pel’agbara Re,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Wa, Emi Mimo, wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Wa bi ’mole si fihan wa"
+          },
+          {
+            "dynamic": null,
+            "text": "B’aini wa ti po to;"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa to wa si ona iye"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti olododo nrin."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Wa, bi ina ebo mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "S’okan wa di mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ki okan wa je ore"
+          },
+          {
+            "dynamic": null,
+            "text": "F’oruko Oluwa."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Wa, bi iri, si wa bukun"
+          },
+          {
+            "dynamic": null,
+            "text": "Akoko mimo yi,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ki okan alaileso wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Le yo l’agbara Re."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Wa, bi adaba, n’apa Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Apa ife mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa, je ki Ijo Re l’aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Dabi Ijo t’orun."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Emi orun, gb’adura wa."
+          },
+          {
+            "dynamic": null,
+            "text": "S’aye yi d’ile Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sokale pel’agbara Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa, Emi Mimo wa."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

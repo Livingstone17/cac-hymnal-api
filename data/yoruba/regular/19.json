@@ -1,0 +1,117 @@
+{
+  "id": 19,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ALE",
+  "meter": "L.M",
+  "title": "Nigbati iwo ba sun, yio ma so O.",
+  "scripture": "Owe 6:22",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ogo f’Olorun l’ale yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun gbogbo ore Imole,"
+        },
+        {
+          "dynamic": null,
+          "text": "So mi, Oba awon Oba"
+        },
+        {
+          "dynamic": null,
+          "text": "L’abe ojiji iye Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Oluwa f’ese mi ji mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nitori omo Re, loni"
+        },
+        {
+          "dynamic": null,
+          "text": "K’emi le wa l’alafia,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu iwo ati aye"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Je k’okan mi le sun le O,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’orun didun p’oju mi de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Orun ti y’o m’ara mi le,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nle sin O li owuro"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Bi mo ba dubule laisun,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ero orun kun okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma je ki nl’ala bururu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma je k’ipa okun bo mi"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Yin Olorun, Ibu ore;"
+        },
+        {
+          "dynamic": null,
+          "text": "E yin, eyin eda aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "E yin, eyin eda Orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yin Baba, Omo on Emi"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,250 @@
+{
+  "id": 268,
+  "type": "regular",
+  "english": {
+    "id": 268,
+    "language": "english",
+    "type": "regular",
+    "category": "SALVATION AND ASSURANCE",
+    "meter": "7.6.8.6.7.6.7.6.",
+    "title": "By grace through faith in Jesus",
+    "scripture": "Ephesians 2:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "By grace through faith in Jesus"
+          },
+          {
+            "dynamic": null,
+            "text": "Hath made me new creature,"
+          },
+          {
+            "dynamic": null,
+            "text": "It's not by the work of my hand"
+          },
+          {
+            "dynamic": null,
+            "text": "But of Christ who was slain;"
+          },
+          {
+            "dynamic": null,
+            "text": "In Thee I became new man,"
+          },
+          {
+            "dynamic": null,
+            "text": "Vanity's other hopes,"
+          },
+          {
+            "dynamic": null,
+            "text": "By grace through faith in Jesus"
+          },
+          {
+            "dynamic": null,
+            "text": "Hath made me new creature."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "By grace through faith in Jesus"
+          },
+          {
+            "dynamic": null,
+            "text": "Hath sav'd me from my sins,"
+          },
+          {
+            "dynamic": null,
+            "text": "The fear of guilt hath pass'd away,"
+          },
+          {
+            "dynamic": null,
+            "text": "Peace hath now reign’d supreme;"
+          },
+          {
+            "dynamic": null,
+            "text": "Unto the Lord my Saviour"
+          },
+          {
+            "dynamic": null,
+            "text": "All backsliders to bring,"
+          },
+          {
+            "dynamic": null,
+            "text": "By grace through faith in Jesus"
+          },
+          {
+            "dynamic": null,
+            "text": "Only hath made me sav'd."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "By grace through faith in Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wonderful joy is mine;"
+          },
+          {
+            "dynamic": null,
+            "text": "The gift of heav’nly joy for me"
+          },
+          {
+            "dynamic": null,
+            "text": "Is everlasting life;"
+          },
+          {
+            "dynamic": null,
+            "text": "E'en though I am not worthy,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy love is my delight,"
+          },
+          {
+            "dynamic": null,
+            "text": "By grace through faith in Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wonderful joy is mine."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 268,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORE-OFE ATI IGBALA",
+    "meter": "7.6.8.6.7.6.7.6.",
+    "title": "Ore-ofe a ti fi gba yin la nipa igbagbo",
+    "scripture": "Efe. 2:8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ore ofe nipa ’gbagbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Lo so mi d’atunbi"
+          },
+          {
+            "dynamic": null,
+            "text": "Kise nipa ’se owo mi"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Sugbon ti Kristi t’a pa;"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu Re mo d’eda titun,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Reti miran, asan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Or’ ofe nipa ’gbagbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Loso mi d’atunbi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Or’ ofe nipa ’gbagbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Lo gba mi low’ese;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Eru ebi na ti folo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Alafia wa njoba;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sodo Krist’ Olugbala"
+          },
+          {
+            "dynamic": null,
+            "text": "Uno koa sakolo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Or’ ofe nipa ’gbagbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Nikan lo gba mi la."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Or’ ofe nipa ’gbagbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayo ’yanu  n’temi!"
+          },
+          {
+            "dynamic": null,
+            "text": "Ebun ife orun fun mi"
+          },
+          {
+            "dynamic": null,
+            "text": "N’iye ainipekun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi mo tile s’alaiye;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife Re ni mole mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Or’ ofe nipa ’gbagbo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayo ’yanu n’ temi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

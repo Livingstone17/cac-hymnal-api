@@ -1,0 +1,115 @@
+{
+  "id": 271,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IWA MIMO",
+  "meter": "10.9.10.9.D.",
+  "title": "Nigbati awa je elese, Kristi ku fun wa.",
+  "scripture": "Rom. 5:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Lekan mo wa ninu ide ese"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi eru nko si le ja ’jabo;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Sugbon mo ri idande ologo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba Jesu ja ide mi sonu."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Omnira kuro n’nu ife ara,"
+        },
+        {
+          "dynamic": null,
+          "text": "Owu, ikorira on ija;"
+        },
+        {
+          "dynamic": null,
+          "text": "Omnira kuro n’nu asan aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati gbogbo ikoro aye."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Omnira low’ ese igberaga,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife owo egbin on wura,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ero ibi at’ oro ibinu"
+        },
+        {
+          "dynamic": null,
+          "text": "Omnira ayo at’ologo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Omnira lowo ’beru on ’rora,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lowo aniyan at’edun re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Omnira n’nu Krist’ Olurapada"
+        },
+        {
+          "dynamic": null,
+          "text": "Enit’O jaide mi sonu."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Ominira ologo at’iyanu"
+      },
+      {
+        "dynamic": null,
+        "text": "Nko si ninu ide ese mo,"
+      },
+      {
+        "dynamic": null,
+        "text": "Jesu Oludande at’ologo"
+      },
+      {
+        "dynamic": null,
+        "text": "Y’O je t’emi loni, titi lae"
+      }
+    ]
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "id": 885,
+  "type": "regular",
+  "english": {
+    "id": 885,
+    "language": "english",
+    "type": "regular",
+    "category": "JOY AND ASSURANCE",
+    "meter": "7.6.7.6.&.Ref",
+    "title": "Since I have found my Saviour",
+    "scripture": "Gal. 5:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Since I have found my Saviour"
+          },
+          {
+            "dynamic": null,
+            "text": "Each day He grows more dear"
+          },
+          {
+            "dynamic": null,
+            "text": "My life is chang’d completely"
+          },
+          {
+            "dynamic": null,
+            "text": "And I have heaven here."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I have no condemnation"
+          },
+          {
+            "dynamic": null,
+            "text": "But joy and peace within"
+          },
+          {
+            "dynamic": null,
+            "text": "I made a full surrender"
+          },
+          {
+            "dynamic": null,
+            "text": "For vict’ry over sin."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I’m walking in the high way"
+          },
+          {
+            "dynamic": null,
+            "text": "Where nothing can annoy"
+          },
+          {
+            "dynamic": null,
+            "text": "God’s love my soul is filling"
+          },
+          {
+            "dynamic": null,
+            "text": "And I have heaven's joy."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I’ve put the world behind me"
+          },
+          {
+            "dynamic": null,
+            "text": "I’ve nothing now to fear"
+          },
+          {
+            "dynamic": null,
+            "text": "Its charms cannot allure me"
+          },
+          {
+            "dynamic": null,
+            "text": "For I have heaven here."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O I have heaven here"
+        },
+        {
+          "dynamic": null,
+          "text": "Yes I have heaven here"
+        },
+        {
+          "dynamic": null,
+          "text": "My soul is all a flame"
+        },
+        {
+          "dynamic": null,
+          "text": "With the love of Jesus precious name"
+        },
+        {
+          "dynamic": null,
+          "text": "For I have heaven here"
+        },
+        {
+          "dynamic": null,
+          "text": "Yes I have heaven here"
+        },
+        {
+          "dynamic": null,
+          "text": "Since Jesus dwells within my soul"
+        },
+        {
+          "dynamic": null,
+          "text": "O, I have a heaven here."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 885,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "AYO IGBALA ATI ISEGUn",
+    "meter": "7.6.7.6. & Ref.",
+    "title": "E ma rin nipa ti emi, enyin ki yio si mu ifekufe ti ara se.",
+    "scripture": "Gal. 5:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "‘Gbati mo ti gba Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iyebiye lo je;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ayemi wadi otun,"
+          },
+          {
+            "dynamic": null,
+            "text": "O si dabi orun,"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Un ko n’idalebi lokun"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon ayo orun;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Mo fara mi f’Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ’segun lor’ese"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mo nrin lona toro ni"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ibinu je ’rira;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife orun at’ayo –"
+          },
+          {
+            "dynamic": null,
+            "text": "Si kun ’nu okan mi"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Un ko gbe aye s’okan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iberu ko si mo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Adun aye ko le fa mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo ni orun nihin."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Aye dabi orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Aye dabi orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "(Aye dabi orun nihin)"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbati ’fe oruko"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Jesu ba wonu okan eniyan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Aye dabi orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbati Jesu ngbe lokun mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Aye dabi orun."
+        }
+      ]
+    }
+  }
+}

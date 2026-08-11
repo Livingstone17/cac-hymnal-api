@@ -1,0 +1,180 @@
+{
+  "id": 648,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IDAPO AWON MIMO",
+  "meter": "7.7.7.7.",
+  "title": "E wa, e je ki a korin si Oluwa.",
+  "scripture": "OD. 95:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "E wa, e jek’a jumo"
+        },
+        {
+          "dynamic": null,
+          "text": "F’orin mimo yin Kristi;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a f ohun kan fi ogo"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun Oluwa gbogbo wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "K’agb’okan at’ohun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Soke bi t’aye ’gbani;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a bere ayo orun;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a s’ajo ase-ife."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "A ngbiyanju n’nu ife;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Jek’ ina ife soji,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti njo n’nu awon martyr"
+        },
+        {
+          "dynamic": null,
+          "text": "T’oku n’tori Olorun."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Awa le ni’fe bi won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ale pin n’nu ayo won,"
+        },
+        {
+          "dynamic": null,
+          "text": "A gba wa lowo.’ binu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa igbagbo kanna."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A nkorin iyin Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Okanna l’ana, l’oni;"
+        },
+        {
+          "dynamic": null,
+          "text": "Okanna nigbagbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olore-ofe julo."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "A duro f’Oluwa wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi ’mole ni’le okun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ajewo Jesu t’o ku"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa ni eleri Re."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Eleri pe, Krist’ ti ku,"
+        },
+        {
+          "dynamic": null,
+          "text": "A kan awa Re mo ’gi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Krist’ ti da ide iku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi iye Re l’a nmi;"
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Krist’ti goke lo s’orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "On ni ife wa nfa si;"
+        },
+        {
+          "dynamic": null,
+          "text": "O wa l’otun Olorun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibe l’ao ba joba."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

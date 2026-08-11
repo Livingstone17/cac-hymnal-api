@@ -1,0 +1,75 @@
+{
+  "id": 934,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA FUN ARINRIN-AJO ATI IPINYA",
+  "meter": "7.7.7.7.",
+  "title": "Ki Oluwa ki o so temitire nigbati a o ya kuro lodo ara wa.",
+  "scripture": "Gen. 31:49.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ni akoko ipinya"
+        },
+        {
+          "dynamic": null,
+          "text": "Jeki a fi ara wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "S’abe oju at’okan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore korikosun wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Jesu gbo adura wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "’WO ti nso agutan Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’anu atitoju Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pa gbogbo okan wa mo"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "K’a l’agbara n’ipa Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’adun s’irora gbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o si da emi wa si,"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi ao fi tun pade."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

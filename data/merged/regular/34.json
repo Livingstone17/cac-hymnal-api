@@ -1,0 +1,266 @@
+{
+  "id": 34,
+  "type": "regular",
+  "english": {
+    "id": 34,
+    "language": "english",
+    "type": "regular",
+    "category": "EVENING HYMNS",
+    "meter": null,
+    "title": "Day is dying in the west",
+    "scripture": "Ps 91:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Day is dying in the west"
+          },
+          {
+            "dynamic": null,
+            "text": "Heav'n is touching earth with rest;"
+          },
+          {
+            "dynamic": null,
+            "text": "Wait and worship while the night"
+          },
+          {
+            "dynamic": null,
+            "text": "Sets her evening lamps alight,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thro' all the sky."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord of life, beneath the dome,"
+          },
+          {
+            "dynamic": null,
+            "text": "Of the universe Thy home;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gather us, who seek Thy face,"
+          },
+          {
+            "dynamic": null,
+            "text": "To the fold of Thy embrace"
+          },
+          {
+            "dynamic": null,
+            "text": "For Thou art nigh."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "While the deepening shadows fall"
+          },
+          {
+            "dynamic": null,
+            "text": "Heart of love enfolding all,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thro' the glory and the grace"
+          },
+          {
+            "dynamic": null,
+            "text": "Of the stars that veil Thy face;"
+          },
+          {
+            "dynamic": null,
+            "text": "Our hearts ascend."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When forever from our sight,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pass the stars the day;"
+          },
+          {
+            "dynamic": null,
+            "text": "The night Lord of angels,"
+          },
+          {
+            "dynamic": null,
+            "text": "On our eyes let eternal morning rise,"
+          },
+          {
+            "dynamic": null,
+            "text": "And shadows end."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Holy, holy, holy Lord, God of hosts"
+        },
+        {
+          "dynamic": null,
+          "text": "Heav'n and earth are full of Thee;"
+        },
+        {
+          "dynamic": null,
+          "text": "Heav'n and earth are praising Thee,"
+        },
+        {
+          "dynamic": null,
+          "text": "O Lord, Most High."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 34,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN ALE",
+    "meter": "7.7.7.7.4 &  Ref",
+    "title": "Emi o gbe leke, nitori ti o mo oruko mi.",
+    "scripture": "OD 91:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Orun ti de iwo re,"
+          },
+          {
+            "dynamic": null,
+            "text": "‘simi nt’orun bo w’aye;"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa ka josin bi ale"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ntan ‘na fitila re"
+          },
+          {
+            "dynamic": null,
+            "text": "Loju sanma"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Oluwa iye, labe"
+          },
+          {
+            "dynamic": null,
+            "text": "Orun ti se ‘bugbe Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko awa ti nw’oju Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Jo sin’agbo ife Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Wo mbe n’tosi."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Bi ile si ti nsu lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Wo t’o f’ife d’aye mu"
+          },
+          {
+            "dynamic": null,
+            "text": "L’okan wa nwa, rekoja"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo at’ewa ‘rawo"
+          },
+          {
+            "dynamic": null,
+            "text": "To boju Re."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Gba irawo at’osan,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’oru ki o si mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa awon agenl’,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je kari ‘mole aye"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki okun pin."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "Mp",
+          "text": "Mimo, mimo, mimo Oba Ogo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Torun-taye kun fun O,"
+        },
+        {
+          "dynamic": "F",
+          "text": "Torun-taye l’o nyin O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oga ogo"
+        }
+      ]
+    }
+  }
+}

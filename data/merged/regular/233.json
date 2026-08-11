@@ -1,0 +1,238 @@
+{
+  "id": 233,
+  "type": "regular",
+  "english": {
+    "id": 233,
+    "language": "english",
+    "type": "regular",
+    "category": "REPENTANCE",
+    "meter": "C.M.",
+    "title": "Approach, my soul, the mercy seat",
+    "scripture": "Hebrews 4:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Approach, my soul, the mercy seat,"
+          },
+          {
+            "dynamic": null,
+            "text": "Where Jesus answers prayer;"
+          },
+          {
+            "dynamic": null,
+            "text": "There humbly fall before His feet,"
+          },
+          {
+            "dynamic": null,
+            "text": "For none can perish there."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thy promise is my only plea,"
+          },
+          {
+            "dynamic": null,
+            "text": "With this I venture nigh;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou callest burdened souls to Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "And such, O Lord, am I."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Bowed down beneath a load of sin,"
+          },
+          {
+            "dynamic": null,
+            "text": "By Satan sorely pressed,"
+          },
+          {
+            "dynamic": null,
+            "text": "By war without and fears within,"
+          },
+          {
+            "dynamic": null,
+            "text": "I come to Thee for rest."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Be Thou my Shield and hiding Place,"
+          },
+          {
+            "dynamic": null,
+            "text": "That, sheltered by Thy side,"
+          },
+          {
+            "dynamic": null,
+            "text": "I may my fierce accuser face,"
+          },
+          {
+            "dynamic": null,
+            "text": "And tell him Thou hast died!"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O wondrous love! to bleed and die,"
+          },
+          {
+            "dynamic": null,
+            "text": "To bear the cross and shame,"
+          },
+          {
+            "dynamic": null,
+            "text": "That guilty sinners, such as I,"
+          },
+          {
+            "dynamic": null,
+            "text": "Might plead Thy gracious Name."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 233,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "C.M.",
+    "title": "Nitorina ejeki a wa si ibi ite ore-ofe pelu igboya ,",
+    "scripture": "Heb. 4:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "O kan mi, sunmo ’te anu,"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ ibi Jesu ngb’ebe,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ irele wole lese Re."
+          },
+          {
+            "dynamic": null,
+            "text": "A ko segbe n’ be"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ileri Re ni ebe mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyi ni mo mu wa"
+          },
+          {
+            "dynamic": null,
+            "text": "IWO npe okan t'eru npa"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi emi Oluwa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Eru ese WO mi l’or un,"
+          },
+          {
+            "dynamic": null,
+            "text": "Esu nse mi n’ise;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogun l’ode eru ninu"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo wa isimi mi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "se apata at’ asami,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nfi O se abo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nd’oju ti Olufisun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nso pe, “Kristi ku”"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ife iyanu! IWO ku,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "IWO ru itiju"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki elese b’iru emi"
+          },
+          {
+            "dynamic": null,
+            "text": "Le be l’oruko Re."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

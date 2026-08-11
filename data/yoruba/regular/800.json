@@ -1,0 +1,94 @@
+{
+  "id": 800,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "12.12.13.11. & Ref.",
+  "title": "A won ti nla, afonifoji omije lo, WON SO O di kanga, akoro - ojo si fi ibukun bo o.",
+  "scripture": "OD. 84:6",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Un o ba Oluwa mi lo si eba odo"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibiti omi tutu yoyo nsun jade;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibikibi ti o ba to mi si ni uno lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o ma tele ipase Re de opin."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Uno ba Oluwa mi lo si eba odo"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Nibiti iji nja, ti okunkun si su;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbati owo Re nto mi, eru kole ba ml,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ko si ewu bi Jesu wa nitosi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Un o ba Oluwa mi lo si ibikibi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Leba Oluwa mi li okan mi nle gbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o ma samona mi li ona ti O n ti rin"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi d’oke giga, ilu Olorun."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Tele, tele, un o ma tele Jesu"
+      },
+      {
+        "dynamic": null,
+        "text": "’Bikibi ti O nlo l’emi o tele"
+      },
+      {
+        "dynamic": null,
+        "text": "Tele, tele, un o ma tele Jesu"
+      },
+      {
+        "dynamic": null,
+        "text": "’Bit’O ba to mi si l’emi o ba lo"
+      }
+    ]
+  }
+}

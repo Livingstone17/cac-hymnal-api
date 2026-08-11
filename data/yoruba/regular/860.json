@@ -1,0 +1,123 @@
+{
+  "id": 860,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA FUN IJO ATI Orile-EDE",
+  "meter": "C.M",
+  "title": "OluwagbO, Oluwa dariji.",
+  "scripture": "Dan. 9:19",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gb’adura wa, Oba aye"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ a wole fun O;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Gbogbo wa nkigbe n’irele,"
+        },
+        {
+          "dynamic": "di",
+          "text": "A mbebe fun anu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Tiwa l’ebi, Tire l’anu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma se le wa pada;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon gbo ’gbe wa n’ite Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ran ebe wa lowo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ese awon baba wa po,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tiwa ko si kese"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon lati irandiran"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o ti f’ore Re han"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigba ewu, b’omi jija"
+        },
+        {
+          "dynamic": null,
+          "text": "Yi ilu wa yi ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "IWO l’a wo, t’a si ke pe;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ma ri ’ranwo Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "L’ohun kan gbogbo wa wole"
+        },
+        {
+          "dynamic": null,
+          "text": "L’abe ibawi Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo wa njewo ese wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "A ngb’awe fun ’le wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’oju anu wo aini wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi a ti nke pe O;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi idajo Re ba wa wi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Da wa si l’anu re"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

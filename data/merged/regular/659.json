@@ -1,0 +1,324 @@
+{
+  "id": 659,
+  "type": "regular",
+  "english": {
+    "id": 659,
+    "language": "english",
+    "type": "regular",
+    "category": "HARVEST & PRAISE",
+    "meter": "8.7.8.7.D",
+    "title": "To Thee, O Lord, our hearts we raise",
+    "scripture": "Ps. 40:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "To Thee, 0 Lord, our hearts we raise"
+          },
+          {
+            "dynamic": null,
+            "text": "In hymns of adoration,"
+          },
+          {
+            "dynamic": null,
+            "text": "To Thee bring sacrifice of praise"
+          },
+          {
+            "dynamic": null,
+            "text": "With shouts of exultation;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bright robes of gold the fields adorn,"
+          },
+          {
+            "dynamic": null,
+            "text": "The hills with joy are ringing,"
+          },
+          {
+            "dynamic": null,
+            "text": "The valleys stand so thick with corn"
+          },
+          {
+            "dynamic": null,
+            "text": "That even they are singing."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And now, on this our festal day,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy bounteous hand confessing,"
+          },
+          {
+            "dynamic": null,
+            "text": "Before Thee thankfully we lay"
+          },
+          {
+            "dynamic": null,
+            "text": "The first-fruits of Thy blessing"
+          },
+          {
+            "dynamic": null,
+            "text": "By Thee the souls of men are fed"
+          },
+          {
+            "dynamic": null,
+            "text": "With gifts of grace supernal;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou who dost give us earthly bread,"
+          },
+          {
+            "dynamic": null,
+            "text": "Give us the bread eternal."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We bear the burden of the day,"
+          },
+          {
+            "dynamic": null,
+            "text": "And often toil seems dreary;"
+          },
+          {
+            "dynamic": null,
+            "text": "But labour ends with sunset ray,"
+          },
+          {
+            "dynamic": null,
+            "text": "And rest comes for the weary:"
+          },
+          {
+            "dynamic": null,
+            "text": "May we, the angel-reaping o'er,"
+          },
+          {
+            "dynamic": null,
+            "text": "Stand at the last accepted,"
+          },
+          {
+            "dynamic": null,
+            "text": "Christ s golden sheaves for evermore"
+          },
+          {
+            "dynamic": null,
+            "text": "To garners bright elected."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O blessed is that land of God"
+          },
+          {
+            "dynamic": null,
+            "text": "Where saints abide for ever,"
+          },
+          {
+            "dynamic": null,
+            "text": "Where golden fields spread far and broad"
+          },
+          {
+            "dynamic": null,
+            "text": "Where flows the crystal river."
+          },
+          {
+            "dynamic": null,
+            "text": "The strains of all its holy throng;"
+          },
+          {
+            "dynamic": null,
+            "text": "With ours to-day are blending;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thrice blessed is that harvest song"
+          },
+          {
+            "dynamic": null,
+            "text": "Which never hath an ending."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 659,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IKORE ATI IDUPE",
+    "meter": "8.7.8.7.D.",
+    "title": "Emi ko pa iseun ife Re ati otito Re kuro lodo ijo nla ni.",
+    "scripture": "OD. 40:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Oluwa, a gbe okan wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Si O n’nu orin iyin;"
+          },
+          {
+            "dynamic": null,
+            "text": "A m’ore ope wa fun O"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu iho ayo nla;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo papa f’ewa bora"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon oke nho f’ayo"
+          },
+          {
+            "dynamic": null,
+            "text": "Oka po l’afonifoji"
+          },
+          {
+            "dynamic": null,
+            "text": "Tobe ti won fi nkorin."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Loni, ojo ikore wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa jewo ore Re,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Awa f’ope mu ebun wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Akoso ibukun Re"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo l’o nfi ore-ofe bo"
+          },
+          {
+            "dynamic": null,
+            "text": "Okan awa eda Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Wo ti npese onje ojo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi onje orun bo wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "A nfarada oru ojo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Laalaa a si ma su-ni;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Sugbon nigbati oorun wo"
+          },
+          {
+            "dynamic": null,
+            "text": "'Simi de fun alaare;"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Se wa l’eni itewogba,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbat’ angeli ba nkore,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a je alikama Kristi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti O n y’o to si aba."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Abukun n’ile Olorun"
+          },
+          {
+            "dynamic": null,
+            "text": "’ Bit’ awon mimo wa lae"
+          },
+          {
+            "dynamic": null,
+            "text": "Papa wura teju nibe"
+          },
+          {
+            "dynamic": null,
+            "text": "Odo re ndan bi Kristal,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Orin egbe mimo t’ohun"
+          },
+          {
+            "dynamic": null,
+            "text": "Dapo mo tiwa loni;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Bukun orin ’kore na po"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti a o maa ko titi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

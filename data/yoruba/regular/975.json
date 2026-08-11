@@ -1,0 +1,136 @@
+{
+  "id": 975,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN NIPA AWON ENIA OLORUN",
+  "meter": "8.7.8.7 & Ref.",
+  "title": "Odo omi iye mimo, o mo gara bi Krista",
+  "scripture": "Ifi. 22:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A o pade l’eti odo"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ese angeli ti te;"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o mo gara bi Kristali"
+        },
+        {
+          "dynamic": null,
+          "text": "L’eba ite Olorun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "L’eti bebe odo na yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Pel’Olus’agutan wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "A o ma rin a o ma sin"
+        },
+        {
+          "dynamic": null,
+          "text": "B’a ti ntele ’pase Re"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Nje l’eba odo tutu na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ao r’oju Olugbala;"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi wa ki o pinya mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Yio korin ogo Re"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "K’a to de odo didan na,"
+        },
+        {
+          "dynamic": null,
+          "text": "A o s’eru wa kale;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Jesu y’o gba eru ese"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon ti O de l’ade."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "A fe de odo didan na,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Rin-ajo wa fere pin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan wa fere kun f’orin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo at’Alafia."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "A o pade l’eti odo"
+      },
+      {
+        "dynamic": null,
+        "text": "Odo didan; odo didan na,"
+      },
+      {
+        "dynamic": null,
+        "text": "Pel’awon mimo l’eba odo"
+      },
+      {
+        "dynamic": null,
+        "text": "T’o nsan l’eba ite ni."
+      }
+    ]
+  }
+}

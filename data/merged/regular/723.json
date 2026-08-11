@@ -1,0 +1,234 @@
+{
+  "id": 723,
+  "type": "regular",
+  "english": {
+    "id": 723,
+    "language": "english",
+    "type": "regular",
+    "category": "CHRISTIAN WARFARE",
+    "meter": null,
+    "title": "Ho, my comrades! See the signal",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ho, my comrades! See the signal"
+          },
+          {
+            "dynamic": null,
+            "text": "Waving in the sky!"
+          },
+          {
+            "dynamic": null,
+            "text": "Reinforcements now appearing,"
+          },
+          {
+            "dynamic": null,
+            "text": "Victory is nigh!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "See the mighty host advancing,"
+          },
+          {
+            "dynamic": null,
+            "text": "Satan leading on:"
+          },
+          {
+            "dynamic": null,
+            "text": "Mighty men around us falling"
+          },
+          {
+            "dynamic": null,
+            "text": "Courage almost gone!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "See the glorious banner waving!"
+          },
+          {
+            "dynamic": null,
+            "text": "Hear the trumpet blow!"
+          },
+          {
+            "dynamic": null,
+            "text": "In our Leader’s name we’ll triumph"
+          },
+          {
+            "dynamic": null,
+            "text": "Over every foe!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Fierce and long the battle rages,"
+          },
+          {
+            "dynamic": null,
+            "text": "But our help is near:"
+          },
+          {
+            "dynamic": null,
+            "text": "Onward comes our great commander,"
+          },
+          {
+            "dynamic": null,
+            "text": "Cheer, my comrades, cheer!"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "“Hold the fort, for I am coming!”"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus signals still;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wave the answer back to heaven,"
+        },
+        {
+          "dynamic": null,
+          "text": "“By thy grace we will!”"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 723,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "8.5.8.5. & Ref.",
+    "title": "Sugbon eyi ti enyin ni, e di i mu sinsin titi Emi o fi de.",
+    "scripture": "Ifi. 2:25",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ha! egbe mi e w’a si a"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi ti nfe lele!"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogun Jesu fere de na,"
+          },
+          {
+            "dynamic": null,
+            "text": "A fere segun."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Wo opo ogun ti mbo wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Esu nko won bo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon alagbara nsubu,"
+          },
+          {
+            "dynamic": "p",
+            "text": "A fe damu tan!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Wo asia Jesu ti nfe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbo ohun ipe;"
+          },
+          {
+            "dynamic": null,
+            "text": "A o segun gbogbo ota"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni oruko Re"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ogun ngbona girigiri,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iranwo wa mbo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Balogun wa mbo wa tete,"
+          },
+          {
+            "dynamic": null,
+            "text": "Egbe, tujuka!"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "“D’odi mu, Emi fere de”"
+        },
+        {
+          "dynamic": null,
+          "text": "Beni Jesu nwi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ran ’dahun pada s’orun, pe"
+        },
+        {
+          "dynamic": null,
+          "text": "“Awa o di mu.”"
+        }
+      ]
+    }
+  }
+}

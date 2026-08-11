@@ -1,0 +1,94 @@
+{
+  "id": 667,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ITONI OLORUN",
+  "meter": "9.6.9.8.",
+  "title": "Sugbon On mo ona ti emi nto.",
+  "scripture": "Jobu 23:10",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo l’ore kan to wa nitosi'"
+        },
+        {
+          "dynamic": null,
+          "text": "L’osan ati l’oru,"
+        },
+        {
+          "dynamic": null,
+          "text": "O nfi oju Re SO mi titi"
+        },
+        {
+          "dynamic": null,
+          "text": "O mo ona ti emi ngba."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo ni ore kan t’o sunmo mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko je ko mi sile;"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi ona mi tile s’okunkun"
+        },
+        {
+          "dynamic": null,
+          "text": "O mo ona ti emi ngba."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo l’ore kan ti y’o ma to mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Tit’ opin y’o fi de"
+        },
+        {
+          "dynamic": null,
+          "text": "O nto mi titi un o fi d’ade"
+        },
+        {
+          "dynamic": null,
+          "text": "O mo ona ti emi ngba."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "O mo ona ti emi ngba,"
+      },
+      {
+        "dynamic": null,
+        "text": "O si npa mi mo l’osan, loru"
+      },
+      {
+        "dynamic": null,
+        "text": "O nto mi li oruko Re,"
+      },
+      {
+        "dynamic": null,
+        "text": "O mo ona ti emi ngba."
+      }
+    ]
+  }
+}

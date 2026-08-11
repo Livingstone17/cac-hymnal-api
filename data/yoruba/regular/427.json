@@ -1,0 +1,75 @@
+{
+  "id": 427,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "11.11.11.11",
+  "title": "Olorun tikarara si wa pelu wa li Olori wa.",
+  "scripture": "IIKro. 13:12",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Gbo iro efufu lat’ ona jinjin,"
+        },
+        {
+          "dynamic": null,
+          "text": "O nsoro ’jakadi ti ogun mimo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun mbe fun wa. O ti soro Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "O si nso gbogbo yin, Ojise orun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Lo! ’wo ihinrere, ma segun titi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Okunkun ndimole ni gbogbo aye;"
+        },
+        {
+          "dynamic": null,
+          "text": "O sa wole fun O, ile won si wo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogb’eda bu jewo pe ’Wo l’Oluwa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olugbala mimo ti njoba loke,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’awon om’ogun Re ma ri O titi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’oro Re ma tan lat’ile de ’le,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki gbogbo agbaye teriba fun O."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

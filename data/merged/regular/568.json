@@ -1,0 +1,250 @@
+{
+  "id": 568,
+  "type": "regular",
+  "english": {
+    "id": 568,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER & SUPPLICATION",
+    "meter": "8.7.8.7.D.",
+    "title": "What a Friend we have in Jesus",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "What a Friend we have in Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "All our sins and griefs to bear!"
+          },
+          {
+            "dynamic": null,
+            "text": "What a privilege to carry"
+          },
+          {
+            "dynamic": null,
+            "text": "Everything to God in prayer!"
+          },
+          {
+            "dynamic": null,
+            "text": "O what peace we often forfeit,"
+          },
+          {
+            "dynamic": null,
+            "text": "O what needless pain we bear,"
+          },
+          {
+            "dynamic": null,
+            "text": "All because we do not carry"
+          },
+          {
+            "dynamic": null,
+            "text": "Everything to God in prayer!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Have we trials and temptations?"
+          },
+          {
+            "dynamic": null,
+            "text": "Is there trouble anywhere?"
+          },
+          {
+            "dynamic": null,
+            "text": "We should never be discouraged,"
+          },
+          {
+            "dynamic": null,
+            "text": "Take it to the Lord in prayer."
+          },
+          {
+            "dynamic": null,
+            "text": "Can we find a friend so faithful"
+          },
+          {
+            "dynamic": null,
+            "text": "who will all our sorrows share?"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus Knows our every weakness;"
+          },
+          {
+            "dynamic": null,
+            "text": "Take it to the Lord in prayer."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Are we weak and heavy-laden,"
+          },
+          {
+            "dynamic": null,
+            "text": "Cumbered with a load of care?"
+          },
+          {
+            "dynamic": null,
+            "text": "Precious Saviour, still our refuge,"
+          },
+          {
+            "dynamic": null,
+            "text": "Take it to the Lord in prayer."
+          },
+          {
+            "dynamic": null,
+            "text": "Do thy friends despise, forsake thee?"
+          },
+          {
+            "dynamic": null,
+            "text": "Take it to the Lord in prayer;"
+          },
+          {
+            "dynamic": null,
+            "text": "In His arms He‘ll take and shield thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou wilt find a solace there."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 568,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA & IPARI ISIN",
+    "meter": "H.7.8.7.D.",
+    "title": "Oro mi li enyin ise.",
+    "scripture": "Jn. 15:14",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ore wo l'a ni bi Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti o ru ’banuje wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Anfani wo l’o po bayi"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati ma gbadura si?"
+          },
+          {
+            "dynamic": null,
+            "text": "Alafia pupo l’a nsonu"
+          },
+          {
+            "dynamic": null,
+            "text": "A si ti je’rora po,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "N’tori a ko nfi gbogbo kan"
+          },
+          {
+            "dynamic": null,
+            "text": "S’adura niwaju Re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Idanwo ha wa fun wa bi?"
+          },
+          {
+            "dynamic": null,
+            "text": "A ha ni wahala bi?"
+          },
+          {
+            "dynamic": null,
+            "text": "A ko gbodo so reti nu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sa gbadura s’Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko s’oloto ore bi Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti o le ba wa daro"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Jesu ti mo ailera wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sa gbadura s’Oluwa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Eru ha nwo wa l’orun bi?"
+          },
+          {
+            "dynamic": null,
+            "text": "Aniyan ha po fun wa?"
+          },
+          {
+            "dynamic": null,
+            "text": "Olugbala je abo wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sa gbadura s’Oluwa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon ore ha sa O ti,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sa gbadura s’Oluwa,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Y’o gbe o s’oke l’apa Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "IWO y’o si ni ’tunu."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

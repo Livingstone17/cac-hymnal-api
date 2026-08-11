@@ -1,0 +1,196 @@
+{
+  "id": 895,
+  "type": "regular",
+  "english": {
+    "id": 895,
+    "language": "english",
+    "type": "regular",
+    "category": "DEDICATION OF A CHURCH",
+    "meter": "S.M.",
+    "title": "Great is the Lord our God",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Great is the Lord our God,"
+          },
+          {
+            "dynamic": null,
+            "text": "And let his praise be great;"
+          },
+          {
+            "dynamic": null,
+            "text": "He makes his churches his abode,"
+          },
+          {
+            "dynamic": null,
+            "text": "His most delightful seat."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "These temples of his grace,"
+          },
+          {
+            "dynamic": null,
+            "text": "How beautiful they stand!"
+          },
+          {
+            "dynamic": null,
+            "text": "The honours of our native place,"
+          },
+          {
+            "dynamic": null,
+            "text": "And bulwarks of our land."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In Zion God is known"
+          },
+          {
+            "dynamic": null,
+            "text": "A refuge in distress;"
+          },
+          {
+            "dynamic": null,
+            "text": "How bright has his salvation shone"
+          },
+          {
+            "dynamic": null,
+            "text": "Through all her palaces!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In every new distress"
+          },
+          {
+            "dynamic": null,
+            "text": "We'll to his house repair;"
+          },
+          {
+            "dynamic": null,
+            "text": "We'll think upon his wondrous grace,"
+          },
+          {
+            "dynamic": null,
+            "text": "And seek deliverance there."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 895,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IYASIMIMO ILE OLORUN",
+    "meter": "S.M.",
+    "title": "Emi o sifi ogo kun ileyi, li Oluwa awon omo ogun wi.",
+    "scripture": "Hag. 2:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Olorun wa tobi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eje k’iyin Re po,"
+          },
+          {
+            "dynamic": null,
+            "text": "O f’ile sin Re se bugbe"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ibujoko Re"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Tempili or’ofe,"
+          },
+          {
+            "dynamic": null,
+            "text": "A! won ti dara to!"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon li ola ilu wa"
+          },
+          {
+            "dynamic": null,
+            "text": "At’odi ile wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Ni Sion, Olorun"
+          },
+          {
+            "dynamic": null,
+            "text": "L’abo n’igba ’ponju"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Igbala Re ti logo to"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu awon afin Re!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Bi iponju bade,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "A o lo si’le Re;"
+          },
+          {
+            "dynamic": "di",
+            "text": "A o ranti ore-ofe Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ao wa ’gbala nibe."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

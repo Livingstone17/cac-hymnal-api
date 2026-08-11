@@ -1,0 +1,117 @@
+{
+  "id": 147,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IBI KRISTI",
+  "meter": "C.M.",
+  "title": "E pese Okan nyin sile-",
+  "scripture": "I Sam. 7:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jesu t’o ga julo l’orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ipa Re l’o d’aye;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo f’ogo nlanla Re sile,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati gba aye la."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O w’aye ninu irele"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ni ara osi wa;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Nitori k’okan t’o rele"
+        },
+        {
+          "dynamic": null,
+          "text": "Le t’ipase Re la."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wiwa Re ya angel’ l’enu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife t’o tobi ni;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eniyan Lanfani iye"
+        },
+        {
+          "dynamic": null,
+          "text": "Angeli se, ko ni."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Nje araye yo; sa yin de,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "E ho iho ayo:"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbala mbo fun elese;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu, Olorun ni."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oluwa, je ki bibo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigba erinkeji,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ohun ti nduro de,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o le ba wa l’ayo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

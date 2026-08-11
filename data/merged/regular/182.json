@@ -1,0 +1,196 @@
+{
+  "id": 182,
+  "type": "regular",
+  "english": {
+    "id": 182,
+    "language": "english",
+    "type": "regular",
+    "category": "NEW YEAR / REFLECTION",
+    "meter": "P.M.",
+    "title": "As moving sun did not stop",
+    "scripture": "Isa 38:19",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "As moving sun did not stop"
+          },
+          {
+            "dynamic": null,
+            "text": "That appeared through the past years"
+          },
+          {
+            "dynamic": null,
+            "text": "So many had reached their end"
+          },
+          {
+            "dynamic": null,
+            "text": "Never to be seen again"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "They are kept eternally"
+          },
+          {
+            "dynamic": null,
+            "text": "No more to see in the world"
+          },
+          {
+            "dynamic": null,
+            "text": "We would wait for little time"
+          },
+          {
+            "dynamic": null,
+            "text": "For how long we cannot tell"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We thank Thee for mercies past"
+          },
+          {
+            "dynamic": null,
+            "text": "And forgive our trespasses"
+          },
+          {
+            "dynamic": null,
+            "text": "Teach us Lord so that we may"
+          },
+          {
+            "dynamic": null,
+            "text": "Remember the world to come"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Bless the children and adults"
+          },
+          {
+            "dynamic": null,
+            "text": "Fill us with the love of God"
+          },
+          {
+            "dynamic": null,
+            "text": "And when our days end on earth"
+          },
+          {
+            "dynamic": null,
+            "text": "For ever to live with Thee"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 182,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN ODUN TITUN",
+    "meter": "7.7.7.7.",
+    "title": "Alaye, alaye on ni yio yin O, bi mo ti nse loniyi.",
+    "scripture": "Isa. 38:19",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "B’orun l’aiduro ti rin,"
+          },
+          {
+            "dynamic": null,
+            "text": "La odun tio lo ja,"
+          },
+          {
+            "dynamic": null,
+            "text": "Be l’opo ti dopin won"
+          },
+          {
+            "dynamic": null,
+            "text": "A ki o si ri won mo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A so won l’ojo laelae"
+          },
+          {
+            "dynamic": null,
+            "text": "Tiwon pari li aye;"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa duro die na,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o ti pe to, a ko mo"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Gb’ope f’anu t’o koja,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Tun dari ese ji wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko wa b’a ti wa, k’a maa"
+          },
+          {
+            "dynamic": null,
+            "text": "Se ’ranti aye ti mbo."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Bukun fewe at’agba,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ifo Oluwa kun wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gba ojo aye wa pin"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a gbe odo Re l’oke."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": 170,
+  "language": "english",
+  "type": "regular",
+  "category": "ADVENT",
+  "meter": "C.M.",
+  "title": "Behold Christ the Lord hath come",
+  "scripture": "Isa. 9:6",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Behold Christ the Lord hath come"
+        },
+        {
+          "dynamic": null,
+          "text": "From His dwelling place on high"
+        },
+        {
+          "dynamic": null,
+          "text": "From the throne of peace in heav’n"
+        },
+        {
+          "dynamic": null,
+          "text": "To this wilderness of sin."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Prince of peace and Lord of lords"
+        },
+        {
+          "dynamic": null,
+          "text": "Our tribulation He bore"
+        },
+        {
+          "dynamic": null,
+          "text": "He came to give us His light"
+        },
+        {
+          "dynamic": null,
+          "text": "To drive our darkness away."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

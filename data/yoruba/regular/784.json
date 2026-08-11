@@ -1,0 +1,117 @@
+{
+  "id": 784,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "L.M.",
+  "title": "Sugbpn awon ti o ba duro de Oluwa yio tun agbara Won se.",
+  "scripture": "Isa. 40:31",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ji, okan wa, k’eru wa lo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ero ijaya wa lo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ji, ko sure ije t’orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko si gbe ’gboya ayo WO."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Loto, ona na kun f’egun"
+        },
+        {
+          "dynamic": null,
+          "text": "Are si mu emi eniyan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon won gbagbe Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti n f’agbara bo eniyan Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Olodumare, ipa Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Leke, o mbe l’otun titi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sinsin lo duro, bi odun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nyipo li ainipekun."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Lodo Re n’isun na ti nsan"
+        },
+        {
+          "dynamic": null,
+          "text": "L’okan wa yo ma mu, titi"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba’won to gbekele’pa won"
+        },
+        {
+          "dynamic": null,
+          "text": "Yo yo danu, yo re, yo ku."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "B’idi ti nyara fo l’orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Lao goke lo s’ibugbe Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan wu yo fiye ’fe fo"
+        },
+        {
+          "dynamic": null,
+          "text": "Laise are lona orun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,54 @@
+{
+  "id": 170,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IBI ATI ISE JESU",
+  "meter": "7.7.7.7.",
+  "title": "Omo Alade Alafia",
+  "scripture": "Isa. 9:6",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O de, Kristi Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’ ibugbe Re l’orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’ ite alafia,"
+        },
+        {
+          "dynamic": null,
+          "text": "O wa si aginju wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Alade Alafia"
+        },
+        {
+          "dynamic": null,
+          "text": "De, lati ru ’ponju wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "O de, lati f’imole"
+        },
+        {
+          "dynamic": null,
+          "text": "Le okun oru wa LO."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

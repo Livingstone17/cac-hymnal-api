@@ -1,0 +1,138 @@
+{
+  "id": 873,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AYO IGBALA ATI ISEGUn",
+  "meter": "C.M.",
+  "title": "Oruko Re dabi ikunra ti a tu jade.",
+  "scripture": "O. Sol. 1:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "B’oruko Jesu ti dun to"
+        },
+        {
+          "dynamic": null,
+          "text": "L’eti onigbagbo;"
+        },
+        {
+          "dynamic": null,
+          "text": "O tan ’banuje on ogbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "O le eru re lo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O wo okan t’o gb’ogbe, san,"
+        },
+        {
+          "dynamic": null,
+          "text": "O mu aya bale;"
+        },
+        {
+          "dynamic": null,
+          "text": "Manna ni fun okan ebi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Isimi f’alare."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Apata ti mo kole le,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibi isadi mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile isura mi t’o kun"
+        },
+        {
+          "dynamic": null,
+          "text": "F’opo ore-ofe"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Jesu, oko mi, ore mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Woli mi, Oba mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Alufa mi, Oba iye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba orin iyin mi."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ailera f’agbara 'nu mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Tutu si l’ero mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "'Gba mo ba ri O b’O ti ri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o yin O b’o ti ye."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Tit’igba na, ni ohun mi"
+        },
+        {
+          "dynamic": "di",
+          "text": "Y’o ma royin ’ fe Re;"
+        },
+        {
+          "dynamic": "di",
+          "text": "Nigba iku k’oruko Re"
+        },
+        {
+          "dynamic": "p",
+          "text": "F’itura fokan mi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

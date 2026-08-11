@@ -1,0 +1,292 @@
+{
+  "id": 132,
+  "type": "regular",
+  "english": {
+    "id": 132,
+    "language": "english",
+    "type": "regular",
+    "category": "JUDGMENT DAY",
+    "meter": "8.7.8.7.7.7.8.8",
+    "title": "Great God, what do I see and hear?",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Great God, what do I see and hear?"
+          },
+          {
+            "dynamic": null,
+            "text": "The end of things created!"
+          },
+          {
+            "dynamic": null,
+            "text": "The Judge of all men doth appear,"
+          },
+          {
+            "dynamic": null,
+            "text": "on clouds of glory seated."
+          },
+          {
+            "dynamic": null,
+            "text": "The trumpet sounds, the graves restore,"
+          },
+          {
+            "dynamic": null,
+            "text": "the dead which they contained before!"
+          },
+          {
+            "dynamic": null,
+            "text": "Prepare, my soul, to meet him."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The dead in Christ shall first arise"
+          },
+          {
+            "dynamic": null,
+            "text": "at that last trumpet's sounding."
+          },
+          {
+            "dynamic": null,
+            "text": "caught up to meet him in the skies,"
+          },
+          {
+            "dynamic": null,
+            "text": "with joy their Lord surrounding."
+          },
+          {
+            "dynamic": null,
+            "text": "No gloomy fears their souls dismay,"
+          },
+          {
+            "dynamic": null,
+            "text": "his presence sheds eternal day"
+          },
+          {
+            "dynamic": null,
+            "text": "on those prepared to meet Him."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "But sinners, fill’d with guilty fears,"
+          },
+          {
+            "dynamic": null,
+            "text": "Behold His wrath prevailing;"
+          },
+          {
+            "dynamic": null,
+            "text": "For they shall rise, and find their tears"
+          },
+          {
+            "dynamic": null,
+            "text": "And signs are unavailing:"
+          },
+          {
+            "dynamic": null,
+            "text": "The day of grace is past and gone;"
+          },
+          {
+            "dynamic": null,
+            "text": "Trembling they stand before the throne"
+          },
+          {
+            "dynamic": null,
+            "text": "All unprepared to meet Him"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Great God, what do I see and hear:"
+          },
+          {
+            "dynamic": null,
+            "text": "the end of things created!"
+          },
+          {
+            "dynamic": null,
+            "text": "the Judge of all men doth appear,"
+          },
+          {
+            "dynamic": null,
+            "text": "on clouds of glory seated:"
+          },
+          {
+            "dynamic": null,
+            "text": "low at his cross I view the day"
+          },
+          {
+            "dynamic": null,
+            "text": "when heaven and earth shall pass away,"
+          },
+          {
+            "dynamic": null,
+            "text": "and thus prepare to meet him."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 132,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADETI OLUWA",
+    "meter": "8.7.8.7.8.8.7.",
+    "title": "A o si ji awon oku dide li aidibaje",
+    "scripture": "I.Kor. 15:52",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Olorun! kini mo ri yi!"
+          },
+          {
+            "dynamic": null,
+            "text": "Opin de f’ohun gbogbo!"
+          },
+          {
+            "dynamic": null,
+            "text": "Onidajo araye yo,"
+          },
+          {
+            "dynamic": null,
+            "text": "O gunwa n’ite ’dajo,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Ipe dun, iboji si tu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo awon oku sile,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Mura lo ko emi mi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oku’nu Krist’ y’o ko jinde"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigba ’pe ’keyin ba dun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won o lo ko l’awosanma,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won o fi ayo yi ka;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko s’eru ti y’o b’okan won;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oju Re da impoe bo"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon ti o mura de."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Sugbpn elese t’on t’eru!"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni gbigbona ’binu Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won o dide, won o si ri"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe, o se, won ko ba mo;"
+          },
+          {
+            "dynamic": "pp",
+            "text": "Ojo ore ofe koja;"
+          },
+          {
+            "dynamic": null,
+            "text": "Won ngbon niwaju ’te ’dajo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon ti ko mura de."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Olorun, kini mo ri yi!"
+          },
+          {
+            "dynamic": null,
+            "text": "Opin de f ohun gbogbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Onidajo araye yo,"
+          },
+          {
+            "dynamic": null,
+            "text": "O gunwa n’ite ’dajo,"
+          },
+          {
+            "dynamic": "p",
+            "text": "L’ese agbelebu mo nwo,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbat’ ohun gbogbo y’o koja,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Bayi ni mo nmura de."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

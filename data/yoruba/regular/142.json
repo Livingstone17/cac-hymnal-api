@@ -1,0 +1,128 @@
+{
+  "id": 142,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADETI OLUWA",
+  "meter": "6.6.6.6.8.8.",
+  "title": "Oru bukoja tan, ile si fere mo.",
+  "scripture": "Rom. 13:12",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oru bu koja tan"
+        },
+        {
+          "dynamic": null,
+          "text": "Qsan ku si dede;"
+        },
+        {
+          "dynamic": null,
+          "text": "Iboju fere ya"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o bo Olugbala;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sanma ti o di wa loju"
+        },
+        {
+          "dynamic": null,
+          "text": "L’a fere tu kakiri na."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "E gb’ori yin soke,"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbala sunmo ’le,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo biorun ti ran,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oju orun mole;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Eniyan mimo, e si ma so;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa fere fara han."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "B’eniyan nrerin yin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti won ko fe gbagbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyin gb’oro Re gbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "On ko le tan yin je"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbati aye ba koja,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyin o ri ogo Re na."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Fun yin ni Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pese ile didan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko si ’kanu nibe"
+        },
+        {
+          "dynamic": null,
+          "text": "Kik’ ayo l’okun ’be;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Eyin mimo, bere si ’yo,"
+        },
+        {
+          "dynamic": null,
+          "text": "E fere gbohun Angel’ na."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

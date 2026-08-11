@@ -1,0 +1,390 @@
+{
+  "id": 984,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IJO OLORUN L'AYE",
+  "meter": "7.7.7.6",
+  "title": "Kristi feran ijo Re O si fi ara Re fun u.",
+  "scripture": "Efe. 5:25",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu, ba ijo Re gbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "S’amona at’odi re,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’o ti nla ’danwo koja"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa mbe O, gbo wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "F’owo ife Re yi ka;"
+        },
+        {
+          "dynamic": null,
+          "text": "Dabobo l’owo ota,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tu ninu nigba ibi,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Awa mbe O gbo wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "M’eko at’iwa re mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’o fi suru duro;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o simi le ’leri Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa mbe O, gbo wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Pelu re l’ojo gbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o bo lowo isina,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o ma sise fun ’yin Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa mbe O, gbo wa."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "K’ohun re ma ja goro"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ikilo ’dajo ti mbe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni sise ife Jesu,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Awa mbe O, gbo wa."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wa tun ibaje re se,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa tun Tempili Re ko;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ara Re han nibe,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Awa mbe O, gbo wa."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Wa da gbogbo ide re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu ’lara at’ija tan;"
+        },
+        {
+          "dynamic": null,
+          "text": "M’alafia orun wa,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Awa mbe O, gbo wa."
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mu gbogbo ona re to,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma je k’owo esu te"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki aye ma le tan je,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Awa mbe O, gbo wa."
+        }
+      ]
+    },
+    {
+      "no": 9,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "K’eko re je okan na"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu otito at’ife;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o fa opo si ’gbagbo,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Awa mbe O, gbo wa."
+        }
+      ]
+    },
+    {
+      "no": 10,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "K’o ma toju alaini"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o si ma wa asako"
+        },
+        {
+          "dynamic": null,
+          "text": "At’oni robinuje;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa mbe O, gbo wa."
+        }
+      ]
+    },
+    {
+      "no": 11,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ma je k’ife re tutu,"
+        },
+        {
+          "dynamic": null,
+          "text": "M’awon oluso gboya,"
+        },
+        {
+          "dynamic": null,
+          "text": "S’agbara y’agbo Re ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa mbe O, gbo wa."
+        }
+      ]
+    },
+    {
+      "no": 12,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "K’awon alufa ma bo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won j’oluso toto ."
+        },
+        {
+          "dynamic": null,
+          "text": "Lati ma to ijo Re,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Awa mbe O, gbo wa."
+        }
+      ]
+    },
+    {
+      "no": 13,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ki won se bi won ti nso,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’won f’apere mimo han"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi asaju agbo Re,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Awa mbe O, gbo wa."
+        }
+      ]
+    },
+    {
+      "no": 14,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "F’or’ofe eni t’O ku,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ife Baba ba gbe;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’Emi ma s’amona re,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Awa mbe O, gbo wa."
+        }
+      ]
+    },
+    {
+      "no": 15,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "We gbogbo arun re nu,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’eru on ’yemeji lo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu ’segun Re de kankan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa mbe O, gbo wa."
+        }
+      ]
+    },
+    {
+      "no": 16,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ran ’lowo nigba awe"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Tit’ise re o pari;"
+        },
+        {
+          "dynamic": "f",
+          "text": "T’Oko ’yawo y’o si de"
+        },
+        {
+          "dynamic": "p",
+          "text": "Awa mbe O, gbo wa."
+        }
+      ]
+    },
+    {
+      "no": 17,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Nigbana k’o se logo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati ni ailabawon,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ewa didan t’o ye O"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa nbe O, gbo wa."
+        }
+      ]
+    },
+    {
+      "no": 18,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mu ye ki on ba le pin"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu aye t’Iwo npese;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o n’ibukun nibe lae,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Awa mbe O, gbo wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

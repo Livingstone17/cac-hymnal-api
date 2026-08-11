@@ -1,0 +1,129 @@
+{
+  "id": 495,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "10.10.",
+  "title": "Fi eti si mi, Oluso-agutan Israeli, Iwo ti o nda Josefu bi owo-agutan.",
+  "scripture": "OD. 80:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Wo Oba aanu, lat’ ori ’te Re."
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ife wo wa, si gbo igbe wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "“Wo Olusagutan eniyan Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pa awon agbo agutan Re mo"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Olugbala, iku Re n’iye wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’iye ainipekun fun gbogbo wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Onje orun, Iwo ni onje wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Se ’ranwo okan wa nigba ’ponju;"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "’Wol’Alabaro, Ore elese."
+        },
+        {
+          "dynamic": "cr",
+          "text": "’WO n’ibu ayo wa titi laelae."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wa f’ore-ofe Re mu ’nu wa dun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si je k’a ma ri ojurere Re."
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Nigba osan, ati nigba oru,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sunmo wa, k’o s’okun wa d’imole."
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ma ba wa lo, k’O si ma ba wa gbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "N’iye, n’iku, ma je itunu wa."
+        }
+      ]
+    },
+    {
+      "no": 9,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "L’ojojumo f’oju ’fe Re to wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si mu wa dele wa l’alafia."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

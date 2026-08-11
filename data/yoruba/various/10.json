@@ -1,0 +1,119 @@
+{
+  "id": 10,
+  "language": "yoruba",
+  "type": "various",
+  "category": "ORIN ÌYÌN",
+  "meter": null,
+  "title": "Àwọn ọmọdé ṣ'ẹkà wẹ́wẹ́ àt' imọ́pẹ s'ọ́nà",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Àwọn ọmọdé ṣ'ẹkà wẹ́wẹ́ àt' imọ́pẹ s'ọ́nà,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wọ́n sì nké, Hósánà,"
+        },
+        {
+          "dynamic": null,
+          "text": "Èyí ni orin 'ṣẹ́gun t'a kọ́ wọ́nù Jérúsálẹ́mù"
+        },
+        {
+          "dynamic": null,
+          "text": "Hósánà! Hósánà!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Àwọn àgbàgbà gbìyànjú láti pa wọ́n l'ẹ́nu mọ́."
+        },
+        {
+          "dynamic": null,
+          "text": "Wọ́n tún nké Hósánà;"
+        },
+        {
+          "dynamic": null,
+          "text": "B'àwọn wọ̀nyí pa ẹnu wọ́n mọ́, òkúta yóò sọ̀rọ̀,"
+        },
+        {
+          "dynamic": null,
+          "text": "Hósánà! Hósánà!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ẹ sọ fún ọmọbìnrin Síónì pé Ọba rẹ mbọ̀ wá"
+        },
+        {
+          "dynamic": null,
+          "text": "Hósánà! Hósánà!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ó tẹnú, Ó sì jókòó lórí ọmọ kẹ́tẹ́kẹ́tẹ́,"
+        },
+        {
+          "dynamic": null,
+          "text": "Hósánà! Hósánà!"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Olùbùkún l'Ẹni tí mbọ̀ wá l'orúkọ Olúwa!"
+        },
+        {
+          "dynamic": null,
+          "text": "Hósánà! Hósánà!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ẹ tẹ́ ọkàn yín sí ọ̀nà fún Kristi, Ọba Ògo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Hósánà! Hósánà!"
+        },
+        {
+          "dynamic": null,
+          "text": "Àmín."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Èyí l'Ọmọ ńlá Dáfídì àti Ọba Ísírẹ́lì!"
+      },
+      {
+        "dynamic": null,
+        "text": "Ó gùn kẹ́tẹ́kẹ́tẹ́ lọ fún ìgbàlà ọmọ ènìyàn,"
+      },
+      {
+        "dynamic": null,
+        "text": "Hósánà! Hósánà!"
+      },
+      {
+        "dynamic": null,
+        "text": "Hósánà sí Ọmọ Dáfídì!"
+      }
+    ]
+  }
+}

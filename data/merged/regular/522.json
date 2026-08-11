@@ -1,0 +1,196 @@
+{
+  "id": 522,
+  "type": "regular",
+  "english": {
+    "id": 522,
+    "language": "english",
+    "type": "regular",
+    "category": "JESUS OUR SHEPHERD",
+    "meter": "11.11.11.11.",
+    "title": "Jesus is our Shepherd, wiping every tear",
+    "scripture": "John 10:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus is our Shepherd, wiping every tear;"
+          },
+          {
+            "dynamic": null,
+            "text": "Folded in His bosom, what have we to fear?"
+          },
+          {
+            "dynamic": null,
+            "text": "Only let us follow whither He doth lead,"
+          },
+          {
+            "dynamic": null,
+            "text": "To the thirsty desert, or the dewy mead."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus is our Shepherd; well we know His voice,"
+          },
+          {
+            "dynamic": null,
+            "text": "How its gentlest whisper makes-our heart rejoice;"
+          },
+          {
+            "dynamic": null,
+            "text": "Even when He chideth, tender is His tone:"
+          },
+          {
+            "dynamic": null,
+            "text": "None but He shall guide us; we are His alone."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus is our Shepherd, for the sheep He bled;"
+          },
+          {
+            "dynamic": null,
+            "text": "Every lamb is sprinkled with the blood He shed:"
+          },
+          {
+            "dynamic": null,
+            "text": "Then on each He setteth His own secret sign?"
+          },
+          {
+            "dynamic": null,
+            "text": "They that have My Spirit, these, saith He, are Mine."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus is our Shepherd; Guarded by His arm,"
+          },
+          {
+            "dynamic": null,
+            "text": "Though the wolves may ravin, none can do us harm;"
+          },
+          {
+            "dynamic": null,
+            "text": "When we tread death’s valley, dark with fearful gloom,"
+          },
+          {
+            "dynamic": null,
+            "text": "We will fear no evil victors o’er the tomb."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 522,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN FUN AWON OMODE",
+    "meter": "11.11.11.11",
+    "title": "Emi li oluso agutan rere.",
+    "scripture": "Jn. 10:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oluso-agutan l’Olugbala wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’a ba wa l’aya Re kil’ a o beru,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sa je k’a lo s’ibiti O nto wa si,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ibaje asale tab’oko tutu."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oluso-agutan awa m’ohun Re"
+          },
+          {
+            "dynamic": "p",
+            "text": "Wo b’oro kele Re ti nm’okan wa dun;"
+          },
+          {
+            "dynamic": null,
+            "text": "B’o tile mba wa wi jeje l’ohun Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Laisi Re l’ehin wa awa o segbe."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Oluso-agutan ku f’agutan Re,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "O feje Re won awon agutan Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "O si fi ami Re s’ara won, o ni;"
+          },
+          {
+            "dynamic": null,
+            "text": "“Awon t’O l’Emi Mi, awon ni t’Emi”."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oluso-agutan, l’abe iso Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi koriko ba wa, ki y’o le se nkan;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Bi awa tile nrin l’ojiji iku,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awa ki y’o beru, awa o segun."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

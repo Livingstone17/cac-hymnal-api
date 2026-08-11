@@ -1,0 +1,94 @@
+{
+  "id": 994,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IYIN ATI OPE",
+  "meter": null,
+  "title": "Ounje mi ni temi emi si ni tire",
+  "scripture": "O Sol. 2:16",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "O damiloju, mo ni Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "Itowo adun orun l'eyi je"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo di ajogun igbala nla"
+        },
+        {
+          "dynamic": null,
+          "text": "Eje re we mi, a tun mi bi,"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Un o teriba fun tayotayo"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo le ri iran ogo bibo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Angeli nmu ihin didun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ife at’anu Re si mi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Un o teriba fun, un o simi le"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo di ti Jesu mo d' eni 'bukun ."
+        },
+        {
+          "dynamic": null,
+          "text": "Un o ma sora, un o si gbadura"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ore Re ma fi mi sile."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Un o so itan na, un o korin na"
+      },
+      {
+        "dynamic": null,
+        "text": "Un o yin Olugbala mi titi"
+      },
+      {
+        "dynamic": null,
+        "text": "Un o SO itan na, un o korin na"
+      },
+      {
+        "dynamic": null,
+        "text": "Un o yin Olugbala mi titi."
+      }
+    ]
+  }
+}

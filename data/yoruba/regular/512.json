@@ -1,0 +1,160 @@
+{
+  "id": 512,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBEYAWO",
+  "meter": "7.6.7.6.D.",
+  "title": "Ohun ti Olorun ba so sokan, ki enia kio mase ya won.",
+  "scripture": "Mat. 19:6",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Baba, Eleda gbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ogbon Re nla;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lo so awon meji po"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ogba Eden;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Fifun awon ’mo Re yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife atorun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’ibukun wa n’ile won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile t’Olorun ngbe."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "N’igbeyawo Galili,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo ba won pejo"
+        },
+        {
+          "dynamic": null,
+          "text": "Jo, sokale s’arin wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bukun oko, aya;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "So ikoro di adun,"
+        },
+        {
+          "dynamic": null,
+          "text": "So ekun di erin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko won lati mo O li"
+        },
+        {
+          "dynamic": null,
+          "text": "Onise iyanu."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Emi Orun alaye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mi si won lat’oke;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun won ni iwa-mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun won n’ife pipe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jo, ma je amona won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won le sa fese"
+        },
+        {
+          "dynamic": null,
+          "text": "Se akoso aye won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won le dabi Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "B’lwo ko ko ile na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wuhala asan ni;"
+        },
+        {
+          "dynamic": null,
+          "text": "B’IWO ko si n’ile won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Asan ni ayo won;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Sugbon ile T’IWO wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Idapo didun ni;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Biti ife Re ba wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife ailopin ni."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

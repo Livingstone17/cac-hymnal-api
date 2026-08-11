@@ -1,0 +1,217 @@
+{
+  "id": 995,
+  "type": "regular",
+  "english": {
+    "id": 995,
+    "language": "english",
+    "type": "regular",
+    "category": "REPENTANCE & FORGIVENESS",
+    "meter": "11.9.11.9. & Ref.",
+    "title": "Ring, the bells of heaven! There is joy today",
+    "scripture": "Luke 15:32",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ring, the bells of heaven! There is joy today;"
+          },
+          {
+            "dynamic": null,
+            "text": "For a soul returning from the wild;"
+          },
+          {
+            "dynamic": null,
+            "text": "See! the Father meets him out up on the way,"
+          },
+          {
+            "dynamic": null,
+            "text": "Welcoming His weary, wand ring child."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ring the bells of heaven! There is joy today;"
+          },
+          {
+            "dynamic": null,
+            "text": "For the wanderer now is reconciled,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yes, a soul is rescued from his sinful way;"
+          },
+          {
+            "dynamic": null,
+            "text": "And is born a new a ransomed child."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ring the bells of heaven! spread the feast today;"
+          },
+          {
+            "dynamic": null,
+            "text": "Angels swell the glad triumphant strain!"
+          },
+          {
+            "dynamic": null,
+            "text": "Tell the joyful tiding! Bear it far away!"
+          },
+          {
+            "dynamic": null,
+            "text": "For a precious soul is born again."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Glory! glory! how the angels sing!"
+        },
+        {
+          "dynamic": null,
+          "text": "Glory! glory! how the loud harps ring!"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Tis the ransom’d army, like a mighty sea,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pealing forth the anthem of the free!"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 995,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": null,
+    "title": "Nitoripe bi o wu ki ileri Olorun e to, ninu Re ni beni ati inu re ni Amin, si ogo Olorun nipase wa",
+    "scripture": "II Kor. 1:20",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo nduro lori ileri Krist' Oba"
+          },
+          {
+            "dynamic": null,
+            "text": "Eniti a o ma yin titi laelae"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo f’Olorun, emi yo ma korin"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo nduro lori ileri Re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo nduro le ileri ko le ye"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbati iji 'yemeji at’ eru ba de"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa Oro Re li emi yo segun"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo nduro lori ileri Re,"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ileri Re la mi loju lati ri"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwenumo pipe ninu eje Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ileri Re SO okan mi d’ominira"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo nduro lori ileri Re."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo nduro le ileri Krist' Oluwa"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife lo fi so mi po mo ara Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa oro Re mo nsegun lojojo"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo nduro lori ileri Re"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Emi nduro................."
+        },
+        {
+          "dynamic": null,
+          "text": "(Mo nduro de ’leri, Monduro de ’leri)"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi nduro lori ileri Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi nduro ileri nduro"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi nduro lori ileri Re."
+        }
+      ]
+    }
+  }
+}

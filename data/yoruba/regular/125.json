@@ -1,0 +1,96 @@
+{
+  "id": 125,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADETI OLUWA",
+  "meter": "8.7.8.7.",
+  "title": "Ife gbogbo orile-ede yio si de.",
+  "scripture": "Hag. 2:7",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wa, IWO Jesu t’a nreti,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a bi lati da nin’de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba wa l’owo ’eru at’ese,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’a ri isimi Re"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "IWO n’itunu Israel’,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ireti onigbagbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife gbogb’orile ede"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo okan ti nwona."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "’Wo t’a bi lati gba wa la."
+        },
+        {
+          "dynamic": null,
+          "text": "Omo ti a bi l’Oba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti a bi lati joba lae,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jeki ijoba Re de."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Fi Emi Mimo Re nikan"
+        },
+        {
+          "dynamic": null,
+          "text": "Se akoso aya wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa ekun itoye Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbe wa sori ite Re"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

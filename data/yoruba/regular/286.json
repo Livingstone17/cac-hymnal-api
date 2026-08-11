@@ -1,0 +1,123 @@
+{
+  "id": 286,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE SI ESE",
+  "meter": "7.7.6.6s",
+  "title": "Wo o! emi duro ti ilekun emi si nkankun",
+  "scripture": "Ifi. 3:20",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "A! Jesu, iwo nduro."
+        },
+        {
+          "dynamic": null,
+          "text": "Lode, leyin ’lekun,"
+        },
+        {
+          "dynamic": null,
+          "text": "lwo fi suru duro"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati koja sile:"
+        },
+        {
+          "dynamic": "cr",
+          "text": "’Tiju ni fun wa, Kristian,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa ti nj’oko Re!"
+        },
+        {
+          "dynamic": null,
+          "text": "Itiju gidigidi,"
+        },
+        {
+          "dynamic": "p",
+          "text": "B’aba jo Re sode."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A! Jesu, lwo nkankun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Owo na si l’apa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Egun yi ori Re ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ekun b’oju Reje:"
+        },
+        {
+          "dynamic": "cr",
+          "text": "A! ife ’yanu l’eyi,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o nfi suru duro!"
+        },
+        {
+          "dynamic": "di",
+          "text": "A! ese ti ko l’egbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o ha lekun pinpin!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "A! Jesu, Iwo mbebe"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ohun pelepele,"
+        },
+        {
+          "dynamic": "pp",
+          "text": "“Mo ku f’eyin omo mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Bayi l’e se mi si?”"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Oluwa, a silekun"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ikanu on ’tiju!"
+        },
+        {
+          "dynamic": null,
+          "text": "Olugbala, wa wole"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma fi wa sile lo"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

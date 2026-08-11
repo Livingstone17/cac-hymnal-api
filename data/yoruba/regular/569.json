@@ -1,0 +1,157 @@
+{
+  "id": 569,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADURA & IPARI ISIN",
+  "meter": "8.8.8.8.D.",
+  "title": "E ma gbadura li aisimi.",
+  "scripture": "I Tes. 5:17",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu Oluwa gbogbo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O wa bakanna titi lae"
+        },
+        {
+          "dynamic": null,
+          "text": "F’eti si ’gbe Om’eyin Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ko wa b’a ti ngb’adura,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun wa li ebun adura,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ji wa dide k’a w’oju Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "Ao le ro ero rere kan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ao le ni ife rere kan"
+        },
+        {
+          "dynamic": null,
+          "text": "Afi bi’Wo t’Oda aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Mi agbara na s’okan wa;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Gba na l’a o k’edun l’emi"
+        },
+        {
+          "dynamic": null,
+          "text": "Re L’ao fun O li ohun Tire."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "Jesu, f’eti si aroye"
+        },
+        {
+          "dynamic": null,
+          "text": "Omo-eyin Re t’a ndanwo"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Fun wa l’ohun ni t’a ko ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ran Olutunu Sokale;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi Emi adura fun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi ajele Re s’okan wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Fi Alagbawi na fun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o si fun wa li ara Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ailera wa le dinku,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’aniyan elese le tan"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a le f’okun fun ebe wa"
+        },
+        {
+          "dynamic": null,
+          "text": "K’okan wa d’ile adura."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Sokale l’emi adura"
+        },
+        {
+          "dynamic": null,
+          "text": "S’odo awa ti nw’ona Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ebun agbara adura,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nikan la ntoro lowo Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi eyi ke wa; Oluwa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo ki oduwa n’iyoku."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

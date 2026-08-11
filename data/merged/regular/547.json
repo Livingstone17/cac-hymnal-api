@@ -1,0 +1,152 @@
+{
+  "id": 547,
+  "type": "regular",
+  "english": {
+    "id": 547,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE & ADORATION",
+    "meter": "C.M.",
+    "title": "When Jesus enter’d the Temple",
+    "scripture": "Matthew 21:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When Jesus enter’d the Temple"
+          },
+          {
+            "dynamic": null,
+            "text": "The shout of praise, we heard"
+          },
+          {
+            "dynamic": null,
+            "text": "The children acknowledged His right"
+          },
+          {
+            "dynamic": null,
+            "text": "And they rejoic’d in Him."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hosannah raise the Temple high"
+          },
+          {
+            "dynamic": null,
+            "text": "And mixed with divers tongues"
+          },
+          {
+            "dynamic": null,
+            "text": "Hosannah to the King of heav'n"
+          },
+          {
+            "dynamic": null,
+            "text": "Unto the David’s seed."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Renew our days, O Lord in Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "O when children praise Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "Great is Thy strength and goodness Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "As in the days of old."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 547,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN FUN AWON OMODE",
+    "meter": "C.M.",
+    "title": "Awon omode nke ni tempili wipe, Hosana.",
+    "scripture": "Mat. 21:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Gba Jesu wo tempili lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun iyin l’a gbo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Omode jewo eto Re,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Gbogbo won si nyo si I."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oluwa ’sojo wa d’otun,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbat’ omode yin O;"
+          },
+          {
+            "dynamic": null,
+            "text": "Agbara at’ ore Re po"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi t’ojo igbani."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Hosana mu tempili ro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ahon pipo dalu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Hosana si Oba t’orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "S’ iru mimo Dafidi."
+        }
+      ]
+    }
+  }
+}

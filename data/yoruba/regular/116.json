@@ -1,0 +1,115 @@
+{
+  "id": 116,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "9.10.10.7. & Ref.",
+  "title": "Emi o tun pada wa, Emi o si mu yin LO S’odo emi tikarami.",
+  "scripture": "Jn. 14:3.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu mbo! ko oro ayo na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mbo f’awon t’O Feje Re rapada,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mbo lati joba b’Oluwa ogo."
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu y’o tun pada wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu mbo; Oku yio jinde,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon ore y’o pade pel’ayo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won o goke s’odo Re ni sanma,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu y’o tun pada wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesu mbo lati da’yanfe nde,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati f’ alafia f aye ija,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ese aro, ’banuje y’o d’opin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu y’o tun pada wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesu mbo, ileri na j’oto,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tal’awon die t’a yan ti nsoto,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nduro, ti nsona fun ibewo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu y’o tun pada wa."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Jesu y’o tun wa, y’o tun pada wa,"
+      },
+      {
+        "dynamic": null,
+        "text": "Jesu y’o tun pada wa,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ho iho ayo na ka ’bi gbogbo,"
+      },
+      {
+        "dynamic": null,
+        "text": "Jesu y’o tun pada wa."
+      }
+    ]
+  }
+}

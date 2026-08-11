@@ -1,0 +1,96 @@
+{
+  "id": 472,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "C.M",
+  "title": "Omokunrin tujuka, a dari ese re ji o.",
+  "scripture": "Mat. 9:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jesu mi, mu mi gb’ohun Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "S’oro alafia;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo ipa mi y’o dalu"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati yin ore Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Fi iyonu pe mi l’omo,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’O si dariji mi:"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun na yio dunmo mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’iro orin orun."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ibikibi t’O to mi si,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’emi o f’ayo lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Tayotayo l’emi o si"
+        },
+        {
+          "dynamic": null,
+          "text": "Dapo m’awon oku."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "’Gba eru ebi ba koja,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eru mi ko si mo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Owo t’o fun ’dariji ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’O pin ade iye."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

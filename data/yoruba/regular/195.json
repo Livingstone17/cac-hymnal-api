@@ -1,0 +1,136 @@
+{
+  "id": 195,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE SI IRONUPIWADA",
+  "meter": "6.6.6.5. & Ref.",
+  "title": "E wa s’odo mi gbogbo Enyin ti n sise, Emi o si fi isimi fun yin.",
+  "scripture": "Mat. 11:28",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wa gba isimi re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mase je ’rora mo,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Wa s’odo Jesu re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma se jafara,"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Okunkun l’aye yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Lala inu re po,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Wa s’agb’ Olugbala"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Mase jafara."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gb’eru ese re wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu ti ku fun o,"
+        },
+        {
+          "dynamic": "f",
+          "text": "On y’o t’ewo gba o,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mase jafara."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Igba ko duro pe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wawa l’akoko nlo,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Idajo si mbo wa,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Mase jafara."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wa, awa mbe o, wa;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Wa, ye gb’oke gb’odo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa mura fun ile,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mase jafara."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mp",
+        "text": "Adura, ng’oke lo,"
+      },
+      {
+        "dynamic": null,
+        "text": "Angel’ nteri won ba,"
+      },
+      {
+        "dynamic": "mf",
+        "text": "Aye dapo mo won,"
+      },
+      {
+        "dynamic": null,
+        "text": "Mase jafara."
+      }
+    ]
+  }
+}

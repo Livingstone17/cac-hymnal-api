@@ -1,0 +1,398 @@
+{
+  "id": 123,
+  "type": "regular",
+  "english": {
+    "id": 123,
+    "language": "english",
+    "type": "regular",
+    "category": "SECOND COMING",
+    "meter": null,
+    "title": "Hark, 'tis the watchman's cry,",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hark, 'tis the watchman's cry,"
+          },
+          {
+            "dynamic": null,
+            "text": "wake, brethren, wake:"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus himself is nigh;"
+          },
+          {
+            "dynamic": null,
+            "text": "wake brethren, wake."
+          },
+          {
+            "dynamic": null,
+            "text": "Sleep is for sons of night;"
+          },
+          {
+            "dynamic": null,
+            "text": "ye are children of the light;"
+          },
+          {
+            "dynamic": null,
+            "text": "yours is the glory bright;"
+          },
+          {
+            "dynamic": null,
+            "text": "wake, brethren, wake."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Call to each wakening band,"
+          },
+          {
+            "dynamic": null,
+            "text": "watch, brethren, watch;"
+          },
+          {
+            "dynamic": null,
+            "text": "clear is our Lord's command,"
+          },
+          {
+            "dynamic": null,
+            "text": "watch, brethren, watch."
+          },
+          {
+            "dynamic": null,
+            "text": "Be ye as men that wait"
+          },
+          {
+            "dynamic": null,
+            "text": "always at their Master's gate,"
+          },
+          {
+            "dynamic": null,
+            "text": "e'en though he tarry late;"
+          },
+          {
+            "dynamic": null,
+            "text": "watch, brethren, watch."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Heed we the Steward's call,"
+          },
+          {
+            "dynamic": null,
+            "text": "work, brethren, work:"
+          },
+          {
+            "dynamic": null,
+            "text": "there's room enough for all:"
+          },
+          {
+            "dynamic": null,
+            "text": "work, brethren, work."
+          },
+          {
+            "dynamic": null,
+            "text": "This vineyard of the Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "constant labor will afford;"
+          },
+          {
+            "dynamic": null,
+            "text": "he will your work reward;"
+          },
+          {
+            "dynamic": null,
+            "text": "work, brethren, work."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hear we the Shepherd's voice,"
+          },
+          {
+            "dynamic": null,
+            "text": "pray, brethren, pray:"
+          },
+          {
+            "dynamic": null,
+            "text": "would ye his heart rejoice,"
+          },
+          {
+            "dynamic": null,
+            "text": "pray, brethren, pray."
+          },
+          {
+            "dynamic": null,
+            "text": "Sin calls for ceaseless fear,"
+          },
+          {
+            "dynamic": null,
+            "text": "weakness needs the Strong One near."
+          },
+          {
+            "dynamic": null,
+            "text": "Long as ye struggle hear,"
+          },
+          {
+            "dynamic": null,
+            "text": "pray, brethren, pray."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Sound now the final chord,"
+          },
+          {
+            "dynamic": null,
+            "text": "praise, brethren, praise:"
+          },
+          {
+            "dynamic": null,
+            "text": "thrice holy is the Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "praise, brethren, praise."
+          },
+          {
+            "dynamic": null,
+            "text": "What more befits the tongues"
+          },
+          {
+            "dynamic": null,
+            "text": "soon to join the angels' songs?"
+          },
+          {
+            "dynamic": null,
+            "text": "While heaven the note prolongs"
+          },
+          {
+            "dynamic": null,
+            "text": "praise, brethren, praise."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 123,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "6,4.6.4.6.7.6.4.",
+    "title": "O ti to wakati nisisiyi fun yin lati ji l’oju orun.",
+    "scripture": "Rom. 13:11.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Gbo ohun alore,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ji araji"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu ma fere de,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ji, ara, ji,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Omo oru ni ’sun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Omp imole l’eyin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti yin l’ogo didan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ji, ara, ji."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "So f’egbe t’o ti ji,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ara sora,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ase Jesu daju,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ara, sora."
+          },
+          {
+            "dynamic": "p",
+            "text": "E se b’Olusona"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni ’lekun Oluwa yin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi O tile pe de,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ara, sora."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Gbo ohun iriju,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ara sise:"
+          },
+          {
+            "dynamic": null,
+            "text": "Ise na kari wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ara, sise;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogba Oluwa wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Kun fun ’se nigbagbogbo"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o si fun wal’ere,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ara, sise"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Gb’ohun Oluwa wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "E gbadura,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’efe k’inu Re dun,"
+          },
+          {
+            "dynamic": null,
+            "text": "E gbadura,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ese mu ’beru wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Alailera si ni wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni ijakadi yin,"
+          },
+          {
+            "dynamic": null,
+            "text": "E gbadura."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ko orin ikeyin"
+          },
+          {
+            "dynamic": null,
+            "text": "Yin ara yin,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Mimo ni Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yin, ara, yin"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Ki l'o tun ye ahpn"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o fere b’Agenl’ Korin"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ y’o ro lorun titi"
+          },
+          {
+            "dynamic": null,
+            "text": "Yin, ara, yin."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

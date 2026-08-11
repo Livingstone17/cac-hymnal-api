@@ -1,0 +1,324 @@
+{
+  "id": 661,
+  "type": "regular",
+  "english": {
+    "id": 661,
+    "language": "english",
+    "type": "regular",
+    "category": "HARVEST & THANKSGIVING",
+    "meter": null,
+    "title": "Glory praise and honour",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Glory praise and honour"
+          },
+          {
+            "dynamic": null,
+            "text": "Unto Jesus our Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "For keeping us alive"
+          },
+          {
+            "dynamic": null,
+            "text": "And to witness this day"
+          },
+          {
+            "dynamic": null,
+            "text": "Our hearts are fill’d with joy"
+          },
+          {
+            "dynamic": null,
+            "text": "For His great privilege"
+          },
+          {
+            "dynamic": null,
+            "text": "And to labour for thee"
+          },
+          {
+            "dynamic": null,
+            "text": "In thy vineyard on earth."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "We thank thee for guidance"
+          },
+          {
+            "dynamic": null,
+            "text": "And the pow’r of spirit"
+          },
+          {
+            "dynamic": null,
+            "text": "And the gift of great love"
+          },
+          {
+            "dynamic": null,
+            "text": "That blinds is together"
+          },
+          {
+            "dynamic": null,
+            "text": "O Jesus, our shepherd"
+          },
+          {
+            "dynamic": null,
+            "text": "Accept our praises now"
+          },
+          {
+            "dynamic": null,
+            "text": "For Thy compassion sake"
+          },
+          {
+            "dynamic": null,
+            "text": "Unite us for ever."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Bless us heav’nly Father"
+          },
+          {
+            "dynamic": null,
+            "text": "On this our harvest day"
+          },
+          {
+            "dynamic": null,
+            "text": "Send thy sign unto us"
+          },
+          {
+            "dynamic": null,
+            "text": "To have joy in thy praise"
+          },
+          {
+            "dynamic": null,
+            "text": "Let us be successful"
+          },
+          {
+            "dynamic": null,
+            "text": "Lord in our daily tast"
+          },
+          {
+            "dynamic": null,
+            "text": "Let’s put our trust in Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "For ever and ever."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Lord our creator"
+          },
+          {
+            "dynamic": null,
+            "text": "Fountain of Salvation"
+          },
+          {
+            "dynamic": null,
+            "text": "Make us worthy O Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "In thy heavenly home"
+          },
+          {
+            "dynamic": null,
+            "text": "At the end of our lives"
+          },
+          {
+            "dynamic": null,
+            "text": "In this world of misery"
+          },
+          {
+            "dynamic": null,
+            "text": "That we may have a place"
+          },
+          {
+            "dynamic": null,
+            "text": "In thy Kingdom, O Lord."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 661,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "AJODUN",
+    "meter": "6.6.6.6.D.",
+    "title": "Awon enia mimo Re yio si mafi ibukun fun O.",
+    "scripture": "OD. 145:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ogo, iyin, ola,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun Olugbala wa"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o da emi wa si"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi d’ojo oni"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayo kun okan wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun anfani nla yi"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati sise fun O"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu ogba Re laye."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "A dupe fun ’toni"
+          },
+          {
+            "dynamic": null,
+            "text": "On agbara t’emi"
+          },
+          {
+            "dynamic": null,
+            "text": "At’ebun ife nla"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti o fi so wa po,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olusagutan wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tewo gba iyin wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nitori anu Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Se wa l’okan laelae."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Bukun wa, Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Loni ajodun wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ran ami Re si wa"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a layo n’nu ’sin Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ka si s’aseyori"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu ise isin wa"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a si fi Jesu se"
+          },
+          {
+            "dynamic": null,
+            "text": "Igbekele wa lae."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Eleda, Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Orisun ’gbala wa,"
+          },
+          {
+            "dynamic": "di",
+            "text": "Se waye f’ajodun"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ibugbe loke;"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ipari ajo wa"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu aye osi yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a le ni ibugbe"
+          },
+          {
+            "dynamic": null,
+            "text": "Lodo Re Oluwa."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

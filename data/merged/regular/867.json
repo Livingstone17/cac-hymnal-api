@@ -1,0 +1,196 @@
+{
+  "id": 867,
+  "type": "regular",
+  "english": {
+    "id": 867,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "8.7.8.7",
+    "title": "I will go to Thee, Lord Jesus",
+    "scripture": "Isa. 55:5",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I will go to Thee, Lord Jesus"
+          },
+          {
+            "dynamic": null,
+            "text": "He who has called me to come"
+          },
+          {
+            "dynamic": null,
+            "text": "He who is the blessed Saviour"
+          },
+          {
+            "dynamic": null,
+            "text": "For a sinner such as I."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I will go to Thee, Lord Jesus"
+          },
+          {
+            "dynamic": null,
+            "text": "Abomination and wrath"
+          },
+          {
+            "dynamic": null,
+            "text": "Wickedness and all evil work"
+          },
+          {
+            "dynamic": null,
+            "text": "That men do, Thou possess not."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I will go to Thee, Lord Jesus"
+          },
+          {
+            "dynamic": null,
+            "text": "It delights me so to do;"
+          },
+          {
+            "dynamic": null,
+            "text": "Who love me like the Lord Jesus"
+          },
+          {
+            "dynamic": null,
+            "text": "He who can save one from sin."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I will go to Thee, Lord Jesus"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus Christ who is our friend"
+          },
+          {
+            "dynamic": null,
+            "text": "With Him is abundant mercy"
+          },
+          {
+            "dynamic": null,
+            "text": "For a sinner such as I."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 867,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "AYO IGBALA ATI ISEGUn",
+    "meter": "8.7.8.7.",
+    "title": "Wa Sodo mi.",
+    "scripture": "Isa. 55:3",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "E mi o lo s’odo Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni npe mi pe ki’m wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni t’O se Olugbala"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun elese bi emi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Emi o lo sodo Jesu,"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Irira at’ibinu,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ika at’ise t’o buru,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’eyan nse, On ko ni."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Emi o lo sodo Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "O dun mo mi ki nse be;"
+          },
+          {
+            "dynamic": null,
+            "text": "Tal’ o femi bi ti Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni ti O gba ni la?"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Emi o lo sodo Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu t’o se Ore wa:"
+          },
+          {
+            "dynamic": null,
+            "text": "Anu wa ninu Re pupo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun elese bi emi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

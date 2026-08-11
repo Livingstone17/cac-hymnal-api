@@ -1,0 +1,364 @@
+{
+  "id": 3,
+  "type": "various",
+  "english": {
+    "id": 3,
+    "language": "english",
+    "type": "various",
+    "category": "VARIOUS",
+    "meter": null,
+    "title": "O praise my soul the Lord of glory",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O praise my soul the Lord of glory"
+          },
+          {
+            "dynamic": null,
+            "text": "The wonderful King who sought for me"
+          },
+          {
+            "dynamic": null,
+            "text": "I will ring bell to praise Thee about"
+          },
+          {
+            "dynamic": null,
+            "text": "I will show the love of His greatness"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Should have perish'd like animal"
+          },
+          {
+            "dynamic": null,
+            "text": "If Thou Almighty hath not sav'd me"
+          },
+          {
+            "dynamic": null,
+            "text": "The Holy Spirit came un-aware"
+          },
+          {
+            "dynamic": null,
+            "text": "And He fill'd my tongue with new language."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My heart's joy is beyond expression"
+          },
+          {
+            "dynamic": null,
+            "text": "In the morning, day and middle night"
+          },
+          {
+            "dynamic": null,
+            "text": "And the Spirit now dwells within me"
+          },
+          {
+            "dynamic": null,
+            "text": "What should I give unto my Saviour?"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The Lord hath open'd my inward eyes"
+          },
+          {
+            "dynamic": null,
+            "text": "I now listen to deep voice of God"
+          },
+          {
+            "dynamic": null,
+            "text": "And the Spirit now dwells within me"
+          },
+          {
+            "dynamic": null,
+            "text": "What should I give unto my Saviour?"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I will glory in God my Saviour"
+          },
+          {
+            "dynamic": null,
+            "text": "So that I may not be ungrateful"
+          },
+          {
+            "dynamic": null,
+            "text": "For His call is wonderful to me"
+          },
+          {
+            "dynamic": null,
+            "text": "The angels now becomes my belov'd."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Now I'm prepare to serve my Jesus"
+          },
+          {
+            "dynamic": null,
+            "text": "Not caring for Satan in this world"
+          },
+          {
+            "dynamic": null,
+            "text": "Where ever the Saviour directs me"
+          },
+          {
+            "dynamic": null,
+            "text": "Surely, He'll not let me be troubled."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And when my journey's ended on earth"
+          },
+          {
+            "dynamic": null,
+            "text": "O dear Saviour let me not loose thee"
+          },
+          {
+            "dynamic": null,
+            "text": "In the last hour let me hear Thy voice"
+          },
+          {
+            "dynamic": null,
+            "text": "Enter into everlasting joy."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O my Lord, I give thanks to Thee"
+        },
+        {
+          "dynamic": null,
+          "text": "Thou hast appointed me with Thy grace"
+        },
+        {
+          "dynamic": null,
+          "text": "Uphold me O Lord unto the end"
+        },
+        {
+          "dynamic": null,
+          "text": "That I may reign with Thee above."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 3,
+    "language": "yoruba",
+    "type": "various",
+    "category": "ORIN ÌYÌN",
+    "meter": null,
+    "title": "Ọkàn mi yin Olúwa lógo",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ọkàn mi yin Olúwa lógo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ọba ìyanu t'Ó wá mi rí:"
+          },
+          {
+            "dynamic": null,
+            "text": "'Un ó l'agogo ìyìn y'ayé ká"
+          },
+          {
+            "dynamic": null,
+            "text": "'Un ó sì f'ìfẹ́ Atóbi-jù hàn."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Bí ẹranko l'èmí bà ségbé"
+          },
+          {
+            "dynamic": null,
+            "text": "Bíìkòṣe ti Oyígíyigì;"
+          },
+          {
+            "dynamic": null,
+            "text": "Láìròtẹ́lẹ̀ l'Ẹ̀mí Mímọ́ dé"
+          },
+          {
+            "dynamic": null,
+            "text": "T'Ó f'èdè titun sí mi l'ẹ́nu."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ayọ̀ ọkàn mi kò ṣe ròyìn"
+          },
+          {
+            "dynamic": null,
+            "text": "L'ọ́ọ̀rọ̀, l'ọ́sàn, l'ógànjó òru;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbàt' Ẹ̀mí Mímọ́ ti dé 'nú mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo ńkọrin ọ̀run lójojúmọ́."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jésù ti là mí lójú ẹ̀mí,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo sì f'etí gbọ́hùn ìjìnlẹ̀"
+          },
+          {
+            "dynamic": null,
+            "text": "Ó nsé fàájì nínú ọkàn mi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Kíni nbá fi fún Olùgbàlà?"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ẹm' ó ṣògo nínú Olúwa"
+          },
+          {
+            "dynamic": null,
+            "text": "K'èmí má bàá di aláìmọ̀rẹ́;"
+          },
+          {
+            "dynamic": null,
+            "text": "B'Ó ti pè mí ìyanu l'ó jẹ́"
+          },
+          {
+            "dynamic": null,
+            "text": "Àwọn áńgẹ́lì d'olùfẹ́ mi."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mo dámùrè láti sin Jésù"
+          },
+          {
+            "dynamic": null,
+            "text": "Láì f'ọ̀tá pè lárin ayé yìí;"
+          },
+          {
+            "dynamic": null,
+            "text": "Níbikíbi t'Ó bá ntọ́ mi sí"
+          },
+          {
+            "dynamic": null,
+            "text": "Ó dájú kò ní jẹ́kí nDàmú."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Bí mbá parí 'rè-ìje l'áyé,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olùgbàlà, má jẹ́ kí npòfo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ní wákàtí náà jẹ́kí ngbọ́ pé,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bọ́ sínú ayọ̀ ayérayé."
+          },
+          {
+            "dynamic": null,
+            "text": "Àmín."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Olúwa, ọpẹ́ ni fún O"
+        },
+        {
+          "dynamic": null,
+          "text": "Fún oore-ọ̀fẹ́ t'Ó fi yàn mí,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jọ̀wọ́ dì mí mú títí d'ópìn"
+        },
+        {
+          "dynamic": null,
+          "text": "Kí nlè jọba pẹ̀lú Rẹ l'ókè."
+        }
+      ]
+    }
+  }
+}

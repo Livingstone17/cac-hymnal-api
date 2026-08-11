@@ -1,0 +1,117 @@
+{
+  "id": 74,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "C.M",
+  "title": "Kili emi o fi fun Oluwa, nitori gbogbo ore Re simi?",
+  "scripture": "OD 116:12",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Fun anu t’o po b’iyanrin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mo ngbo lojumo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’odo Jesu Oluwa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki l’emi o fi fun?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Kini un o fi fun Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’inu Okan mi?"
+        },
+        {
+          "dynamic": null,
+          "text": "Ese ti ba gbogbo re je,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko tile jamo nkan"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Eyi l’ohun t’emi o se"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ohun t’O se fun mi:"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi o mu ago igbala,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o kepe Olorun"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Eyi l’ope ti mo le da,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi osi, are;"
+        },
+        {
+          "dynamic": null,
+          "text": "Em’o ma soro ebun Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o si ma bere si."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Emi ko le sin boti to,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nko n’ise kan to pe,"
+        },
+        {
+          "dynamic": "F",
+          "text": "Sugbon em’o sogo yi pe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbese ope mi po"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

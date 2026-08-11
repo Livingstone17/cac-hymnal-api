@@ -1,0 +1,128 @@
+{
+  "id": 455,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "8.8.8.D.",
+  "title": "Ki iwo ki o si ma fi won ko awon omo re nigbati iwo bajoko ninu ile re.",
+  "scripture": "Deut. 6:7",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Nigba mo joko n’ile mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki iwe Re se ’keji mi;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ki nma f’ayo ka oro Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nsi ma rohun ife Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nwadi oro mimo na"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi yoo fi je temi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jek’oro ore-ofe Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Je kiki oro enu mi!"
+        },
+        {
+          "dynamic": null,
+          "text": "Be l’Oluwa yo ba mi rin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o tikare ba mi soro"
+        },
+        {
+          "dynamic": null,
+          "text": "Be l’okan mi yo m’oju Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o si kun fun ’fe ailopin."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Nigbati mo ba dubule,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jeki oro ilana na"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki o fi aya mi bale,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nsimi laya Baba mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nsun fonfon ki nsi l’ayo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nsi r’iran ayeraye."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ki nyin Oluwa ’gba mba ji,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nkede Re l’ojo gbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nje k’oro or’-ofe Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Kun okan ati ahon mi;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "K’ife Re gba emi mi kan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ka mi mo ijo t’oke."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

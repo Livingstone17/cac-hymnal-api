@@ -1,0 +1,157 @@
+{
+  "id": 144,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IDABO OLUWA",
+  "meter": "8.7.8.7.4.7.",
+  "title": "Wakati mbo, ninu eyiti gbogbo awon ti o wa ni isa oku yio gbo ohun Re, Won si jade wa.",
+  "scripture": "Jn. 5:28-29",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ojo ’dajo, ojo eru!"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbo bi ipe ti ndun to!"
+        },
+        {
+          "dynamic": null,
+          "text": "O ju egberun ara lo"
+        },
+        {
+          "dynamic": null,
+          "text": "O si nmi gbogbo aye."
+        },
+        {
+          "dynamic": "p",
+          "text": "Bi esun na"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o ti damu elese!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wo Onidajo l’awo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o wo ogo nla l’aso."
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo won ti nwo ona Re."
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbana ni won o ma yo"
+        },
+        {
+          "dynamic": "p",
+          "text": "Olugbala,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jewo mi ni ijo na."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ni pipe Re o ku o ji"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’ okun, ile, s’iye:"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo ipa aye y’o mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won o salo loju Re."
+        },
+        {
+          "dynamic": "p",
+          "text": "Alaironu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yoo ha ti ri fun o?"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Esu ti ntan o nisiyi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo ma se gbo tire,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbati oro yi koja tan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o ri o ninu ina;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Iwo ronu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ipo re ninu ina!"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Labe ippoju, at’egan,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’eyi gba o n’iyanju;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo Olorun mbo tete,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbana ekun y’o d’ayo,"
+        },
+        {
+          "dynamic": "f",
+          "text": "A o segun"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbati aye ba gbina."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

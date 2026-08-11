@@ -1,0 +1,157 @@
+{
+  "id": 164,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IBI ATI ISE JESU",
+  "meter": "8.7.8.7.8.7.",
+  "title": "Awao mayo, inu wayio si ma dun",
+  "scripture": "OD. 118:24",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Onigbagbo, ebu s’ayo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo nla l’eyi fun wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "E gbo bi awon Angeli"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nf’ ogo fun Olorun:"
+        },
+        {
+          "dynamic": null,
+          "text": "Alafia, Alafia"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni fun gbogbo eniyan."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Ki gbogbo aye ho fayo,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a f’ogo fun Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Omo bibi Re l’o fun wa"
+        },
+        {
+          "dynamic": "mf",
+          "text": "T’a bi ninu Wundia:"
+        },
+        {
+          "dynamic": null,
+          "text": "En’ Iyanu, En’ Iyanu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni Omo t’a bi loni."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ninu gbogbo rudurudu,"
+        },
+        {
+          "dynamic": null,
+          "text": "On ibi t’o kun aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu idamu nla ese"
+        },
+        {
+          "dynamic": null,
+          "text": "L’Om’ Olorun wa gba wa:"
+        },
+        {
+          "dynamic": null,
+          "text": "Olugbimo, Olugbimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Alade Alafia."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olorun Olodumare"
+        },
+        {
+          "dynamic": null,
+          "text": "L’abi, bi omo titun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Baba! Eni ayeraye"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o di alakoso wa:"
+        },
+        {
+          "dynamic": "ff",
+          "text": "E bu s’ayo, E bu s’ayo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Omo Dafidi joba."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "O wa gba wa L’OWO ese,"
+        },
+        {
+          "dynamic": null,
+          "text": "O wa d’onigbowo wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati fo itegun Esu"
+        },
+        {
+          "dynamic": null,
+          "text": "A se ni Oba ogo:"
+        },
+        {
+          "dynamic": "f",
+          "text": "E ku ayo, E ku ayo,"
+        },
+        {
+          "dynamic": null,
+          "text": "A gba wa L’OWO iku."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

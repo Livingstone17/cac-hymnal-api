@@ -1,0 +1,128 @@
+{
+  "id": 712,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "8.8.8.D.",
+  "title": "Baba mi, iwo ni ayanfe igba ewe mi.",
+  "scripture": "Jer. 3:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Oluwa, n’igba ewe wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "A mbe O, ma s’Oluto wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sunmo wa si fa wa lowo,"
+        },
+        {
+          "dynamic": null,
+          "text": "To wa lo si ’le rere na;"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu ’mole l’osan l’oru,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa pelu wa l’on’ajo wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Awa nlo sinu aginju,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ao le sairi etan Esu;"
+        },
+        {
+          "dynamic": null,
+          "text": "A ko lokun, ija si le,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Sibe ao segun n’ipa Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi ao bori gbogb’ ota"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ ao fi ounje orun bo wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "’Gba ’banuje on wahala"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu wa sunmo O, Oluwa;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "’Gba ti ayo toyi waka"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu k’okan wa kun fun ope,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "’Gbat’ irin-ajo wa ba pin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba wa sinu isimi Re"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "M’ese wa duro l’ona Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma si jek’ okan wa sako,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi suru se amona wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pa wa mo n’nu ewu gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Bu Iya on aini wa ku,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ese wa mule de opin."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

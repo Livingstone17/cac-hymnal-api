@@ -1,0 +1,94 @@
+{
+  "id": 613,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IWOSAN",
+  "meter": "10.6.10.6.",
+  "title": "Nitori O wi ninu ara repe, bi mo ba sa le fi owo kan aso Re, ara mi o da.",
+  "scripture": "Mat. 9:21",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Iseti Re lo f’owo kan"
+        },
+        {
+          "dynamic": null,
+          "text": "Bo ti sunmo ’do Re;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Larin opo eniyan to pejo"
+        },
+        {
+          "dynamic": null,
+          "text": "O si r’iwosan gba."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Teruteru l’obinrin na wole,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olugbala ti de;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ase iwosan jade lara Re"
+        },
+        {
+          "dynamic": null,
+          "text": "O si mu larada."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Jesu yipada, O soro ’tunu:"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ma lo pelu ’gbagbo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Alafia de sin’ obinrin na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayo kun okan re."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Dide, f’owokan aso Re;"
+      },
+      {
+        "dynamic": null,
+        "text": "IWO yo r’iwosan,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ase iwosan Re sibe"
+      },
+      {
+        "dynamic": null,
+        "text": "Yo mu o lara le."
+      }
+    ]
+  }
+}

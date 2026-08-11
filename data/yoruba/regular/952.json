@@ -1,0 +1,112 @@
+{
+  "id": 952,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN NIPA AWON ENIA OLORUN",
+  "meter": "8.7.8.7.",
+  "title": "Olorun yio si nu omije gbogbo nu kuro li oju won.",
+  "scripture": "Ifi. 21:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ibanuje ko si l’orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Beni ko si ipinya"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Fun awon ta ti dariji;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ekun ki y’o si l’orun."
+        },
+        {
+          "dynamic": null,
+          "text": "Ibanuje ko si ni ’lu na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Beni ailera ko si,"
+        },
+        {
+          "dynamic": "f",
+          "text": "’Tori gbogbo ilu naje imole"
+        },
+        {
+          "dynamic": null,
+          "text": "’Tori ekun ko si l’orun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Aisedede ko si nibe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’oju t’o n’omije"
+        },
+        {
+          "dynamic": null,
+          "text": "’Tori itelorun y’o wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ekun ki y’o si l’orun"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ko si ’robinuje l’oke,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko si si imi-edun;"
+        },
+        {
+          "dynamic": null,
+          "text": "A ki y’o s’oro kikoro,"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "Ekun ki y’o si l’orun."
+        },
+        {
+          "dynamic": null,
+          "text": "’Banuje kun okan nihin,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Tori ipinya ti mbe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon ayo l’o wa l’ohun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ekun ki y’o si l’orun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

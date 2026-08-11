@@ -1,0 +1,96 @@
+{
+  "id": 856,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "11.11.11.5",
+  "title": "Okan wa duro de Oluwa: On ni iranlowo 'wa ati asa wa.",
+  "scripture": "OD. 33:20",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olorun emi wa at’igbala wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Mole okunkun on ’reti gbogb’aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbo, ki O si gba ebe ijo Re yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olodumare."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Wo bi ibinu ti yi Ijo Re ka,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo b’awon ota Re ti nt’asia won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi won si ti nju oko oloro won,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo le pa wa mo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "’Wo le ’ranwo b’iranwo aye ye,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo le gba ni low’ese ti npa ni run,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Iku at’esu ko le bor’ijo Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "F’alafia fun wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ran wa lowo tit’ ota o pehinda"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun won l’oto Re, k’a le dariji won"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a r’alafia l’aye, leyin ija wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Alafia l’orun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

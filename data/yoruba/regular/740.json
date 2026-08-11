@@ -1,0 +1,96 @@
+{
+  "id": 740,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "C.M.",
+  "title": "A npawada si aworan kanna, lati ogo de ogo.",
+  "scripture": "II Kor. 3:18",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu mase je k’a simi"
+        },
+        {
+          "dynamic": null,
+          "text": "Tit’ O fi d’okan wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O fun wa ni ’bale aya,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O wo ite ese"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "A ba le wo agbelebu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi iran nla na"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o so ohun aye d’ofo,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’y'o mu ’banuje tan."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Titi okan wa yo goke,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ao bo lowo ara;"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ao fi r’alafia pipe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati ayo orun."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Bi a si ti ntejumo O,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a d’okan pelu Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a si ri pipe ewa Re"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ile ayo l’oke."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

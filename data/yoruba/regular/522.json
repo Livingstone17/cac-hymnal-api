@@ -1,0 +1,96 @@
+{
+  "id": 522,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "11.11.11.11",
+  "title": "Emi li oluso agutan rere.",
+  "scripture": "Jn. 10:11",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluso-agutan l’Olugbala wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’a ba wa l’aya Re kil’ a o beru,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sa je k’a lo s’ibiti O nto wa si,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibaje asale tab’oko tutu."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oluso-agutan awa m’ohun Re"
+        },
+        {
+          "dynamic": "p",
+          "text": "Wo b’oro kele Re ti nm’okan wa dun;"
+        },
+        {
+          "dynamic": null,
+          "text": "B’o tile mba wa wi jeje l’ohun Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Laisi Re l’ehin wa awa o segbe."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Oluso-agutan ku f’agutan Re,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "O feje Re won awon agutan Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "O si fi ami Re s’ara won, o ni;"
+        },
+        {
+          "dynamic": null,
+          "text": "“Awon t’O l’Emi Mi, awon ni t’Emi”."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluso-agutan, l’abe iso Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi koriko ba wa, ki y’o le se nkan;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Bi awa tile nrin l’ojiji iku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa ki y’o beru, awa o segun."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

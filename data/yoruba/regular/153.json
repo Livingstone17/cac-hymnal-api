@@ -1,0 +1,115 @@
+{
+  "id": 153,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IBI KRISTI",
+  "meter": "C.M. & Ref.",
+  "title": "A oma pe Oruko Re ni Imanueli",
+  "scripture": "Mat. 1:23",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ayo kun okan wa l’oni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Abi omo Oba!"
+        },
+        {
+          "dynamic": null,
+          "text": "Opo awon ogun orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Nso ibi re loni!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "A wole n’ibuje eran,"
+        },
+        {
+          "dynamic": null,
+          "text": "N’iyanul’a josin,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ibukun kan ko ta yi yo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’ayo bi eyi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Aye ko n’adun fun wa mo"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbati a ba nwo O"
+        },
+        {
+          "dynamic": null,
+          "text": "L’OWO wundia iya Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo Omo iyanu."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Imole lat’inu ’Mole,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tan ’mole s’okun wa!"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a le ma fi isin mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "se ’ranti ojo Re."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "E yo, Olorun d’eniyan!"
+      },
+      {
+        "dynamic": null,
+        "text": "O wa joko l’aye!"
+      },
+      {
+        "dynamic": null,
+        "text": "Oruko wo l’o dun to yi"
+      },
+      {
+        "dynamic": null,
+        "text": "Imanuel’"
+      }
+    ]
+  }
+}

@@ -1,0 +1,363 @@
+{
+  "id": 267,
+  "type": "regular",
+  "english": {
+    "id": 267,
+    "language": "english",
+    "type": "regular",
+    "category": "JOY AND PRAISE",
+    "meter": "7.6.7.6.D. & Ref.",
+    "title": "The world is full of singing",
+    "scripture": "Isaiah 55:12",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The world is full of singing,"
+          },
+          {
+            "dynamic": null,
+            "text": "I hear it everywhere;"
+          },
+          {
+            "dynamic": null,
+            "text": "The flow'rs their bells are ringing"
+          },
+          {
+            "dynamic": null,
+            "text": "Out on the scented air;"
+          },
+          {
+            "dynamic": null,
+            "text": "And up above, around me,"
+          },
+          {
+            "dynamic": null,
+            "text": "The silent anthems roll;"
+          },
+          {
+            "dynamic": null,
+            "text": "The glorious Lord has found me,"
+          },
+          {
+            "dynamic": null,
+            "text": "There's music in my soul."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My heart was fond of sighing,"
+          },
+          {
+            "dynamic": null,
+            "text": "With just some breaks of song,"
+          },
+          {
+            "dynamic": null,
+            "text": "As self was ever trying"
+          },
+          {
+            "dynamic": null,
+            "text": "To make its weakness strong;"
+          },
+          {
+            "dynamic": null,
+            "text": "But now in Him confiding,"
+          },
+          {
+            "dynamic": null,
+            "text": "His word has made me whole;"
+          },
+          {
+            "dynamic": null,
+            "text": "And e’re in Christ abiding,"
+          },
+          {
+            "dynamic": null,
+            "text": "There's music in my soul."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My life was full of sadness,"
+          },
+          {
+            "dynamic": null,
+            "text": "Of ever weighing care;"
+          },
+          {
+            "dynamic": null,
+            "text": "But now the oil of gladness"
+          },
+          {
+            "dynamic": null,
+            "text": "Has turn’d to praise the prayer;"
+          },
+          {
+            "dynamic": null,
+            "text": "And so I keep pursuing"
+          },
+          {
+            "dynamic": null,
+            "text": "And pressing t'ward the goal,"
+          },
+          {
+            "dynamic": null,
+            "text": "But praying, waiting, doing,"
+          },
+          {
+            "dynamic": null,
+            "text": "There's music in my soul."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And so my heart keeps clinging"
+          },
+          {
+            "dynamic": null,
+            "text": "To this dear master’s word,"
+          },
+          {
+            "dynamic": null,
+            "text": "And it is always singing"
+          },
+          {
+            "dynamic": null,
+            "text": "To Jesus like a spring time bird;"
+          },
+          {
+            "dynamic": null,
+            "text": "I know not what the harps be"
+          },
+          {
+            "dynamic": null,
+            "text": "Where heavenly anthem roll,"
+          },
+          {
+            "dynamic": null,
+            "text": "I know that heaven is near me,"
+          },
+          {
+            "dynamic": null,
+            "text": "There’s music in my soul."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "The blood of Christ is flowing,"
+        },
+        {
+          "dynamic": null,
+          "text": "Its waves around me roll;"
+        },
+        {
+          "dynamic": null,
+          "text": "My heart with love is glowing,"
+        },
+        {
+          "dynamic": null,
+          "text": "There’s music in my soul."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 267,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "AYO ATI ISIN",
+    "meter": "7.6.7.6.7.6.D.",
+    "title": "A won oke nla ati awon oke Kekeke yio bu si orin niwaju yin.",
+    "scripture": "Isa. 55:12",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Gbogb’ aye kun fun orin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo ngbo nibi gbogbo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon ’tanna papa ndun"
+          },
+          {
+            "dynamic": null,
+            "text": "Layo n’nu afefe."
+          },
+          {
+            "dynamic": null,
+            "text": "Loke, li ayika mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Orin jeje nyin lo"
+          },
+          {
+            "dynamic": null,
+            "text": "Oba ogo wa mi ri,"
+          },
+          {
+            "dynamic": null,
+            "text": "Orin wa n’n’ okan mi!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Teleri, imi edun"
+          },
+          {
+            "dynamic": null,
+            "text": "Li okan mi ma nfe;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nitori ailera mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni o se fi ri be"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigba mo fokan mi fun"
+          },
+          {
+            "dynamic": null,
+            "text": "Oro Re wo mi san,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lae mo wa lodo Kristi"
+          },
+          {
+            "dynamic": null,
+            "text": "Orin wa ri’n’okan mi!"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Gbogb’ aye mi ti kun fun,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Banuje at’aro;"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon lat’isiyi lo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ororo ayo de;"
+          },
+          {
+            "dynamic": null,
+            "text": "Adura d’orin iyin"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo si wa nlepa nso"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni adura at’ise"
+          },
+          {
+            "dynamic": null,
+            "text": "Orin wa n’n’okan mi!"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Beni okan mi si nyo"
+          },
+          {
+            "dynamic": null,
+            "text": "Si oro Oluwa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo ’gba lo si nkorin"
+          },
+          {
+            "dynamic": null,
+            "text": "Gege b’awon eye;"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi ko mo ibiti"
+          },
+          {
+            "dynamic": null,
+            "text": "Orin harp na ti ndun,"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Mo mo p’orun sunmo mi."
+          },
+          {
+            "dynamic": "f",
+            "text": "Orin wan’n’ okan mi."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Eje Jesu Kristi nsan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbi Re yi mi ka;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife mole lokan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Orin wa n’n’okan mi!"
+        }
+      ]
+    }
+  }
+}

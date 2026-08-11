@@ -1,0 +1,115 @@
+{
+  "id": 806,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "7.7.7.7.D.",
+  "title": "Olorun mi, eniti emi gbekele",
+  "scripture": "OD. 91:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Sa gbekele l’ojojo."
+        },
+        {
+          "dynamic": null,
+          "text": "Gbekele l’arin ’danwo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi ’gbagbo tile kere"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbekele Jesu nikan."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Emi Re ntan Imole"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ona okunkun mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "L’OWO Re, nko le subu"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbekele Jesu nikan."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "B’ona ba mo un o ko’rin"
+        },
+        {
+          "dynamic": "cr",
+          "text": "B’o ba di, un o gbadura;"
+        },
+        {
+          "dynamic": null,
+          "text": "Larin ewu, un o kepe,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Gbekele Jesu nikan."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Gbekele titi d’opin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tit’aye yo fi koja;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ao si de ’nu ogo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbekele Jesu nikan."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Gbekele ni 'gbagbogbo"
+      },
+      {
+        "dynamic": null,
+        "text": "Gbekele lojojumo;"
+      },
+      {
+        "dynamic": null,
+        "text": "Gbekele lonakona,"
+      },
+      {
+        "dynamic": null,
+        "text": "Gbekele Jesu nikan."
+      }
+    ]
+  }
+}

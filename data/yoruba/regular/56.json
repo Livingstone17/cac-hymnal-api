@@ -1,0 +1,123 @@
+{
+  "id": 56,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "8.7.8.7.D",
+  "title": "Mo si gbo bi enipe ohun opolopo eniyan ati bi iron omi pupo, ati bi iro ara nlanla, nwipe, Aleluya nitori Oluwa Olorun wa, Olodumare njoba.",
+  "scripture": "Ifi 19:6",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gbogb’ogun orun nro keke,"
+        },
+        {
+          "dynamic": "E",
+          "text": "Angeli mu harpu won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon mimo nt’ohun won se,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati josin t’o l’ogo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo ‘simi t’Olorun de"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo t’o l’ogo julo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Orun kun fun iho ayo"
+        },
+        {
+          "dynamic": null,
+          "text": "A! b’isin won ti dun to."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jek’a pelu awon t’orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yin Olorun Oba wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jek’a pa ‘le okan wa mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a f’ohun mimo korin"
+        },
+        {
+          "dynamic": null,
+          "text": "Apere ni ti wa le je"
+        },
+        {
+          "dynamic": null,
+          "text": "T’isimi ti won loke"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi ao fi ri Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti a nsi l’ojukoju"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "K’o to d’igba na, e jeki"
+        },
+        {
+          "dynamic": null,
+          "text": "A ma sin l’ojo keje,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a f’aniyan wa s’apakan"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a pe sinu ile Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "O ti pase k’a ma se be,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o bukun ipejo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "E je k’a sin li aisare"
+        },
+        {
+          "dynamic": null,
+          "text": "Ere re y’o je tiwa"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

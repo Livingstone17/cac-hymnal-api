@@ -1,0 +1,96 @@
+{
+  "id": 304,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IJIYA ATI AGBELEBU KRISTI",
+  "meter": "C.M.",
+  "title": "E duro nihinyi ki e si ma Bami sona.",
+  "scripture": "Mat. 26:38",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Okun l’ale tutu n'ile"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibi Kristi wole;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ogun Re bi iro eje"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ’waya ija."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "“Baba gb’ago kikoro yi"
+        },
+        {
+          "dynamic": null,
+          "text": "B’O ba se ife Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi beko, emi o si mu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife Re nik’ase.”"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Elese lo WO l’agbala"
+        },
+        {
+          "dynamic": null,
+          "text": "Eje mimo wonni;"
+        },
+        {
+          "dynamic": "p",
+          "text": "O r’eru ’wuwo ni fun o"
+        },
+        {
+          "dynamic": null,
+          "text": "O si mu ’po ’rele."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "KO lati gbe agbelebu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Se ife ti Baba;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigba idanwo sun mo le"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Ji, sora, gbadura."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,235 @@
+{
+  "id": 668,
+  "type": "regular",
+  "english": {
+    "id": 668,
+    "language": "english",
+    "type": "regular",
+    "category": "JOY & PRAISE",
+    "meter": null,
+    "title": "My happy heart is singing",
+    "scripture": "Ps 86:4",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My happy heart is singing"
+          },
+          {
+            "dynamic": null,
+            "text": "My heaven’ly Father’s love"
+          },
+          {
+            "dynamic": null,
+            "text": "He sends so many blessings"
+          },
+          {
+            "dynamic": null,
+            "text": "Like sunbeams from above."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Tho’ other joy may fail me"
+          },
+          {
+            "dynamic": null,
+            "text": "And sorrows may befall"
+          },
+          {
+            "dynamic": null,
+            "text": "My Saviour will be with me"
+          },
+          {
+            "dynamic": null,
+            "text": "And He is best of all."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O let me tell to others"
+          },
+          {
+            "dynamic": null,
+            "text": "The story of His grace"
+          },
+          {
+            "dynamic": null,
+            "text": "Rejoicing in His service"
+          },
+          {
+            "dynamic": null,
+            "text": "Until I see his face."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And when I view the glory"
+          },
+          {
+            "dynamic": null,
+            "text": "Within the jasper wall"
+          },
+          {
+            "dynamic": null,
+            "text": "I’ll sing with al the ransomed"
+          },
+          {
+            "dynamic": null,
+            "text": "My Saviour’s best of all."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "But Jesus is the best of all"
+        },
+        {
+          "dynamic": null,
+          "text": "Yes Jesus is the best of all"
+        },
+        {
+          "dynamic": null,
+          "text": "Of all the joys that may surround me"
+        },
+        {
+          "dynamic": null,
+          "text": "The best of all is Jesus."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 668,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "AYO NINU OLUWA",
+    "meter": "7.6.7.6.",
+    "title": "Mu okan iranse Re yo nitori Iwo Oluwa ni mo gbe okan mi s 'oke si.",
+    "scripture": "OD. 86:4",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Okan ayo mi nko ‘rin"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife Baba orun;"
+          },
+          {
+            "dynamic": null,
+            "text": "O ran opo ibukun,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’orun opo ibukun."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "B’ayo miran gbogbo pin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti ‘banuje si de,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Jesu yio pelu mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Onsi dara julo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Un o so fun elomiran"
+          },
+          {
+            "dynamic": null,
+            "text": "Itan or’ofe Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o ma yo n’nu isin Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi un o r’oju Re."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "‘Gba mo ba si ri ogo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu odi Jasper;"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o ko ‘rin irapada,"
+          },
+          {
+            "dynamic": null,
+            "text": "P’Olugbala san ju."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Sugbon Jesu l’O san julo (Jesu l’o san ju)"
+        },
+        {
+          "dynamic": null,
+          "text": "Be ni Jesu l’O san julo (Jesu l’o san ju)"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu gbogbo ti o yi ka (Ninu gbogbo ayo ti o yika to yika)"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu nikan l’O julo."
+        }
+      ]
+    }
+  }
+}

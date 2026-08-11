@@ -1,0 +1,238 @@
+{
+  "id": 852,
+  "type": "regular",
+  "english": {
+    "id": 852,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER AND SUPPLICATION",
+    "meter": "10.10.10.7.&.Ref.",
+    "title": "Bowed beneath the load of Your guilt and sin",
+    "scripture": "Matt. 11:28",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Bowed beneath the load of Your guilt and sin"
+          },
+          {
+            "dynamic": null,
+            "text": "There’s a Friend whose love breathes a peace within"
+          },
+          {
+            "dynamic": null,
+            "text": "By His pow’r the weak can the vict’ry win"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus is the Friend you need."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "As through life you go, through the light and shade"
+          },
+          {
+            "dynamic": null,
+            "text": "He’s the Friend to help and to give you aid"
+          },
+          {
+            "dynamic": null,
+            "text": "Happy is the heart on the Saviour stayed"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus is the Friend you need."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When temptations sore shall your soul assail"
+          },
+          {
+            "dynamic": null,
+            "text": "Over ev’ry ill shall His grace prevail"
+          },
+          {
+            "dynamic": null,
+            "text": "Trust the precious friend who will never fail"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus is the Friend you need."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When around you dose darkest clouds of night"
+          },
+          {
+            "dynamic": null,
+            "text": "Trusting in His grace and His saving might"
+          },
+          {
+            "dynamic": null,
+            "text": "This dear Friend will bring everlasting light"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus is the Friend you need."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesus is the Friend you need"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus is the Friend you need"
+        },
+        {
+          "dynamic": null,
+          "text": "Take Him for your own"
+        },
+        {
+          "dynamic": null,
+          "text": "Trust in Him alone"
+        },
+        {
+          "dynamic": null,
+          "text": "For Jesus is the Friend you need."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 852,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "10.10.10.7. & Ref.",
+    "title": "E wa S’odo mi gbogbo enyin ti a di eru wuwo le lori, Emi o fi isimi fun yin.",
+    "scripture": "Mat. 11:28",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "B i eru ese ba nwo O l’orun,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Ore kan mbe to nm’imi alafia;"
+          },
+          {
+            "dynamic": null,
+            "text": "T’O si nmu k’ailera n’isegun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu l’Oret’iwo nfe."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ninu irin ajo re li aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "On li Ore to le ran o l’owo;"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ayo l’okan to simi le Jesu."
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu l’Ore t’iwo nfe."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "’Gbati 'danwo ba okan re jagun,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Or’ ofe Re bori gbogbo ibi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbekele Ore ti ko le da O,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu l’Oret’iwo nfe."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "’Gbati ’kuku okunkun yi o ka,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni igbekele ore-ofe Re;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Ore nla yi yo mu imole wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu l’ore t’iwo nfe"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu l’Ore t’iwo n fe (ara mi)"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu ni Ore toto (oto)"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi Jesu s’ore; si gbeke re l’E,"
+        },
+        {
+          "dynamic": null,
+          "text": "N’tori Jesu l’Ore toto."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": 761,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "L.M. & Ref.",
+  "title": "O fiwaju won, awon agutan si nto lehin",
+  "scripture": "Jn. 10:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "O na t’O yan l’emi o to,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Tori mo gbeke mi le E,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ranti pe nitori mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni O se ku ni Kalfari"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo ti feran ase Re to;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo fe k’owo Re ma to mi,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ife rere Re ti dun to"
+        },
+        {
+          "dynamic": null,
+          "text": "T’O fihan l’oke Kalfari."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Mo nlo pel’okan diduro"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu Kristi Olugbala;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni igbekele pe laipe"
+        },
+        {
+          "dynamic": null,
+          "text": "Uno ri Jesu ti Kalfari."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "Jesu nto mi l’osan l’oru"
+      },
+      {
+        "dynamic": null,
+        "text": "Jesu nto mi l’ona gbogbo"
+      },
+      {
+        "dynamic": null,
+        "text": "O je Ore toto fun mi,"
+      },
+      {
+        "dynamic": null,
+        "text": "Tori mo ranti Kalfari."
+      }
+    ]
+  }
+}

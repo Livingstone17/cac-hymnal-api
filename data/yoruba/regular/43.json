@@ -1,0 +1,117 @@
+{
+  "id": 43,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "L.M",
+  "title": "Oluwa yio fun ni li ore-ofe ati ogo: ko si ohun rere ti yio fa Sehin lowo awon ti nrin dede.",
+  "scripture": "OD 84:11",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Oluwa gbo adura wa"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu le Re l’ojo mimo li;"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi ebo ope n’ile yi"
+        },
+        {
+          "dynamic": null,
+          "text": "K’orin wa je itewogba."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Oluwa, isimi Re dun"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon t’oke ju t’aye lo; Sibe"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu ‘reti ayo"
+        },
+        {
+          "dynamic": null,
+          "text": "Li okan ongbe wa nsare."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ko si are, ko si ise,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ese, iku ki y’o de ‘be,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun irora ki y’o dun"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibiti ahon aiku wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ko si adagiri ota,"
+        },
+        {
+          "dynamic": null,
+          "text": "Isimi laisi aniyan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oju ojo ko su nibe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Osan gangan ayeraye."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Bere, Ojo t’a ti nreti,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo si aye irora yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ao f’ayo rin l’ona t’ayo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ao si sun ninu Oluwa"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

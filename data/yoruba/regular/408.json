@@ -1,0 +1,112 @@
+{
+  "id": 408,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "10.11.10.8.D.",
+  "title": "Jesu si wifun u pe, Riran; igbagbo re gba o la",
+  "scripture": "Lk. 18:42",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Afoju agbe na, wa leba ona"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi Jesu fi wa, to wa s’ona na;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Inure si dun s’agbara Olorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "'Gba Jesu gb’ona na koja."
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ebi on ese njoba laye mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki Jesu ko to gba ona mi koja;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Nisisiyi ayo at’alafia de,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba Jesu gb’ona mi koja."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gbolohun kan lat’enu Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Lo l’agbe na loju, gba Jesu nkoja;"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbagbo agbe na nin’oro na"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi imole kun okan re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Mo gbo iro didun ti angeli,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba Jesu nkoja to ngb’ona mi koja;"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi won ti nfayo korin ’rapada"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba Jesu ngb’ona mi koja."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Elese wa sodo Olugbala,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka we o nu kuro ninu ese re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jeki ’mole Oluwa wonu re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba Jesu gb’ona yen koja."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

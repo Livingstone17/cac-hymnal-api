@@ -1,0 +1,96 @@
+{
+  "id": 145,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IDABO OLUWA",
+  "meter": "S.M.",
+  "title": "Gbogbo oju ni yio ri i.",
+  "scripture": "Ifi. 1:7",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Onidajo mbo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon oku jinde,"
+        },
+        {
+          "dynamic": null,
+          "text": "Enikan ko le yo kuro"
+        },
+        {
+          "dynamic": null,
+          "text": "’Nu mole oju Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Enu ododo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Yio da ebi fun"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon t’o so anu Re nu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti won se buburu."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "“Lo kuro l’odo mi"
+        },
+        {
+          "dynamic": null,
+          "text": "S’ina ’ti ko l’opin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti a ti pese fun"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o ti n sote simi"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Iwo ti duro to!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo na o mbo wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "L'aye at’orun o fo lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Kuro ni wiwa Re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

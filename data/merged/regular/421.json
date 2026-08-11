@@ -1,0 +1,464 @@
+{
+  "id": 421,
+  "type": "regular",
+  "english": {
+    "id": 421,
+    "language": "english",
+    "type": "regular",
+    "category": "THE KINGDOM OF GOD",
+    "meter": null,
+    "title": "Hail to the Lord’s anointed",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hail to the Lord’s anointed,"
+          },
+          {
+            "dynamic": null,
+            "text": "great David’s greater Son!"
+          },
+          {
+            "dynamic": null,
+            "text": "Hail in the time appointed,"
+          },
+          {
+            "dynamic": null,
+            "text": "His reign on earth begun!"
+          },
+          {
+            "dynamic": null,
+            "text": "He comes to break oppression,"
+          },
+          {
+            "dynamic": null,
+            "text": "To set the captive free;"
+          },
+          {
+            "dynamic": null,
+            "text": "To take away transgression"
+          },
+          {
+            "dynamic": null,
+            "text": "and rule in equity."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He comes in succour speedy,"
+          },
+          {
+            "dynamic": null,
+            "text": "to those who suffer wrong;"
+          },
+          {
+            "dynamic": null,
+            "text": "To help the poor and needy,"
+          },
+          {
+            "dynamic": null,
+            "text": "and bid the weak be strong;"
+          },
+          {
+            "dynamic": null,
+            "text": "To give them songs for sighing,"
+          },
+          {
+            "dynamic": null,
+            "text": "Their darkness turn to light,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whose souls, condemned and dying,"
+          },
+          {
+            "dynamic": null,
+            "text": "Were precious in His sight."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He shall come down like showers"
+          },
+          {
+            "dynamic": null,
+            "text": "Upon the fruitful earth:"
+          },
+          {
+            "dynamic": null,
+            "text": "And Love, joy, hope, like flowers,"
+          },
+          {
+            "dynamic": null,
+            "text": "Spring in His path to birth."
+          },
+          {
+            "dynamic": null,
+            "text": "Before Him, on the mountains,"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall peace, the herald, go;"
+          },
+          {
+            "dynamic": null,
+            "text": "And righteousness, in fountains,"
+          },
+          {
+            "dynamic": null,
+            "text": "From hill to valley flow."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Arabs, the nomadic race"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall bow themselves to Him;"
+          },
+          {
+            "dynamic": null,
+            "text": "Stranger from Ethiopia"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall seek his glory bright;"
+          },
+          {
+            "dynamic": null,
+            "text": "All offering their worship,"
+          },
+          {
+            "dynamic": null,
+            "text": "Bringing treasures of the seas"
+          },
+          {
+            "dynamic": null,
+            "text": "To worship before Him."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Kings shall fall down before Him,"
+          },
+          {
+            "dynamic": null,
+            "text": "and gold and incense bring;"
+          },
+          {
+            "dynamic": null,
+            "text": "All nations shall adore Him,"
+          },
+          {
+            "dynamic": null,
+            "text": "His praise all people sing;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ships from the isle shall meet"
+          },
+          {
+            "dynamic": null,
+            "text": "To pour the wealth of ocean"
+          },
+          {
+            "dynamic": null,
+            "text": "In tribute at his feet."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "To Him shall prayer unceasing,"
+          },
+          {
+            "dynamic": null,
+            "text": "and daily vows ascend;"
+          },
+          {
+            "dynamic": null,
+            "text": "His kingdom still increasing,"
+          },
+          {
+            "dynamic": null,
+            "text": "A kingdom without end:"
+          },
+          {
+            "dynamic": null,
+            "text": "The mountain dews shall nourish"
+          },
+          {
+            "dynamic": null,
+            "text": "A seed in weakness sown,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whose fruit shall spread, and flourish,"
+          },
+          {
+            "dynamic": null,
+            "text": "And shake like Lebanon."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 421,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "7.6.7.6.D",
+    "title": "Lojojumo li a o si ma yin I.",
+    "scripture": "OD. 72:15",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Alafia fun Jesu"
+          },
+          {
+            "dynamic": null,
+            "text": "Omo nla Dafidi."
+          },
+          {
+            "dynamic": null,
+            "text": "Ni akoko ti a yan,"
+          },
+          {
+            "dynamic": null,
+            "text": "N'igba Re bere;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "O de lati tan iya,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati tu igbekun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati mu ese kuro."
+          },
+          {
+            "dynamic": null,
+            "text": "Yo joba l’aisegbe"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "O mbo wa pelu’ranwo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun awon ti njiya,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yo ran alaini lowo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yo gb’alailera ro;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Yo f’orin dipo ose,"
+          },
+          {
+            "dynamic": null,
+            "text": "Okun yo di ’mole"
+          },
+          {
+            "dynamic": null,
+            "text": "F’okan ebi ti nku lo."
+          },
+          {
+            "dynamic": null,
+            "text": "To s’owon loju Re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Yo s’okale bi ojo"
+          },
+          {
+            "dynamic": null,
+            "text": "Sori ile aye:"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife, ayo, ireti,"
+          },
+          {
+            "dynamic": null,
+            "text": "So jade l’ona Re;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Alafia yo kede Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Lori awon oke,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ododo b’isun omi"
+          },
+          {
+            "dynamic": null,
+            "text": "Yo toke san sile."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "di",
+            "text": "Araba, alarinkiri,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yio wole fun U;"
+          },
+          {
+            "dynamic": null,
+            "text": "Alejo Etiopea"
+          },
+          {
+            "dynamic": null,
+            "text": "Yio wa w’ogo Re:"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Oko okun o pade"
+          },
+          {
+            "dynamic": null,
+            "text": "Pelu ore isin:"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati f’isura okun"
+          },
+          {
+            "dynamic": null,
+            "text": "Josin lab’ese Re"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Oba yio wole fun"
+          },
+          {
+            "dynamic": null,
+            "text": "T’awon ti turari"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo orile ede"
+          },
+          {
+            "dynamic": null,
+            "text": "Yo korin iyin Re"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Lojojumo l’adura"
+          },
+          {
+            "dynamic": null,
+            "text": "Yio ma goke lo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ijoba Re yo gb’ile"
+          },
+          {
+            "dynamic": null,
+            "text": "Ijoba ailopin."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Yo segun gbogbo ota"
+          },
+          {
+            "dynamic": null,
+            "text": "Yo joko n’ite Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ogo Re yio ma ran,"
+          },
+          {
+            "dynamic": null,
+            "text": "Alabukun laelae"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Ayida aye ko le"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu majemu Re ye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ife li oruko Re."
+          },
+          {
+            "dynamic": null,
+            "text": "Ki o pada laelae"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

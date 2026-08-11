@@ -1,0 +1,266 @@
+{
+  "id": 158,
+  "type": "regular",
+  "english": {
+    "id": 158,
+    "language": "english",
+    "type": "regular",
+    "category": "CHRISTMAS",
+    "meter": null,
+    "title": "All thanks to the Almighty God",
+    "scripture": "Luke 2:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All thanks to the Almighty God"
+          },
+          {
+            "dynamic": null,
+            "text": "For sending Thy son to us"
+          },
+          {
+            "dynamic": null,
+            "text": "Let the whole world be filled with joy"
+          },
+          {
+            "dynamic": null,
+            "text": "Shout and rejoice all ye people"
+          },
+          {
+            "dynamic": null,
+            "text": "For thy great love upon us"
+          },
+          {
+            "dynamic": null,
+            "text": "Shout and rejoice ye believers"
+          },
+          {
+            "dynamic": null,
+            "text": "Let our souls be filled with joy"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All thanks to Thee Almighty God"
+          },
+          {
+            "dynamic": null,
+            "text": "For thy great love upon us"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou hast sent the Saviour"
+          },
+          {
+            "dynamic": null,
+            "text": "On this day as we rejoice"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let all the seeds of the forests"
+          },
+          {
+            "dynamic": null,
+            "text": "Cocoa, palm tree and rubber"
+          },
+          {
+            "dynamic": null,
+            "text": "All the hidden treasures of ground"
+          },
+          {
+            "dynamic": null,
+            "text": "Give praises unto our King"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let all the fishes in the Ocean"
+          },
+          {
+            "dynamic": null,
+            "text": "And all the birds of the air"
+          },
+          {
+            "dynamic": null,
+            "text": "Let all the beasts of the forests"
+          },
+          {
+            "dynamic": null,
+            "text": "Now give praise to our Lord"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "As we are rejoicing today"
+          },
+          {
+            "dynamic": null,
+            "text": "We beseech Thee trinity"
+          },
+          {
+            "dynamic": null,
+            "text": "Give us that we may adore thee"
+          },
+          {
+            "dynamic": null,
+            "text": "And the coming year to praise"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 158,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IBI KRISTI",
+    "meter": "8.7.8.7.D.",
+    "title": "A bi Olugbala fun yin loni ti ise Kristi Oluwa.",
+    "scripture": "Lk. 2:11",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A f’ope fun Olorun wa"
+          },
+          {
+            "dynamic": null,
+            "text": "To ran Omo Re w’aye;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ayo gba gbogbo aye kan"
+          },
+          {
+            "dynamic": null,
+            "text": "F’omo nat’abi loni."
+          },
+          {
+            "dynamic": null,
+            "text": "E ho, eyo, gbogb’eniyan,"
+          },
+          {
+            "dynamic": null,
+            "text": "E fiyin f Olorun wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "E ho, eyo, onigbagbo;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’iyin gba okan wa kan."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A fope fun Olorun wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun ’fe nla to ni si wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "O ran Olugbala w’aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lojo oni awa nyo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ki gbogb’ eso inu igbo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Koko, ope on roba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo isura ’nu ile"
+          },
+          {
+            "dynamic": null,
+            "text": "Ba wa fiyin f’Oba wa."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Je ki eja inu ibu"
+          },
+          {
+            "dynamic": null,
+            "text": "At’eye oju orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki gbogbo eranko igbe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa fiyin f Oluwa wa."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Bi a tin je ti odun yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "A mbe O, Metalokan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jek’a le wa fiyin fun O"
+          },
+          {
+            "dynamic": null,
+            "text": "Niwoyi odun to mbo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

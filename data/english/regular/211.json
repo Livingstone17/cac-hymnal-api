@@ -1,0 +1,116 @@
+{
+  "id": 211,
+  "language": "english",
+  "type": "regular",
+  "category": "INVITATION",
+  "meter": "S.M. & Ref.",
+  "title": "I hear Thy welcome voice",
+  "scripture": "John 6:37",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I hear Thy welcome voice"
+        },
+        {
+          "dynamic": null,
+          "text": "That calls me, Lord, to Thee"
+        },
+        {
+          "dynamic": null,
+          "text": "For cleansing in Thy precious blood"
+        },
+        {
+          "dynamic": null,
+          "text": "That flowed on Calvary."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Though coming weak and vile,"
+        },
+        {
+          "dynamic": null,
+          "text": "Thou dost my strength assure;"
+        },
+        {
+          "dynamic": null,
+          "text": "Thou dost my vileness fully cleanse,"
+        },
+        {
+          "dynamic": null,
+          "text": "Till spotless all and pure."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "'Tis Jesus calls me on"
+        },
+        {
+          "dynamic": null,
+          "text": "To perfect faith and love,"
+        },
+        {
+          "dynamic": null,
+          "text": "To perfect hope and peace and trust,"
+        },
+        {
+          "dynamic": null,
+          "text": "For earth and heaven above."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "All hail, atoning blood!"
+        },
+        {
+          "dynamic": null,
+          "text": "All hail, redeeming grace!"
+        },
+        {
+          "dynamic": null,
+          "text": "All hail, the Gift of Christ our Lord,"
+        },
+        {
+          "dynamic": null,
+          "text": "Our strength and Righteousness!"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "no": null,
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "I am coming, Lord!"
+      },
+      {
+        "dynamic": null,
+        "text": "Coming now to Thee!"
+      },
+      {
+        "dynamic": null,
+        "text": "Wash me, cleanse me, in the blood"
+      },
+      {
+        "dynamic": null,
+        "text": "That flowed on Calvary."
+      }
+    ]
+  }
+}

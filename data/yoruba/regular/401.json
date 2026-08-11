@@ -1,0 +1,115 @@
+{
+  "id": 401,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "C.M. & Ref.",
+  "title": "E gba ajaga mi si orun nyin, enyin o ri isimi fun okan nyin.",
+  "scripture": "Mat. 11:29",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Wa, okan t’eru ese npa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Alanu l’Oluwa;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Oun yo si fun O n’isimi"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi o ba gbeke le."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "N’tori Jesu ta eje Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati fun O l’ayo:"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Wa m’okun ninu eje na"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nso ni di mimo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Beni, Jesu l’oto, l’ona"
+        },
+        {
+          "dynamic": null,
+          "text": "Yo f’isimi fun 0;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gb’eke re le, ma jafara;"
+        },
+        {
+          "dynamic": null,
+          "text": "’WOO ri ’bukun gba."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wa, WO ’nu egbe mimo yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ka lo sinu ogo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati gbe ilu mimo na"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibit’ayo ki tan."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Sa gbeke le — (2)"
+      },
+      {
+        "dynamic": null,
+        "text": "Gbeke le loni,"
+      },
+      {
+        "dynamic": null,
+        "text": "Yo gba o la — (2)"
+      },
+      {
+        "dynamic": null,
+        "text": "Yo gba o loni."
+      }
+    ]
+  }
+}

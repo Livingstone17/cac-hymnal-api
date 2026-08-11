@@ -1,0 +1,280 @@
+{
+  "id": 235,
+  "type": "regular",
+  "english": {
+    "id": 235,
+    "language": "english",
+    "type": "regular",
+    "category": "REPENTANCE",
+    "meter": "C.M.",
+    "title": "Lord Jesus, think on me",
+    "scripture": "Psalm 119:132",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord Jesus think on me"
+          },
+          {
+            "dynamic": null,
+            "text": "And purge away my sin:"
+          },
+          {
+            "dynamic": null,
+            "text": "From earth born passions set me free"
+          },
+          {
+            "dynamic": null,
+            "text": "And make me pure within."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord Jesus think on me"
+          },
+          {
+            "dynamic": null,
+            "text": "With many a care oppress’d;"
+          },
+          {
+            "dynamic": null,
+            "text": "Let me Thy loving servant be,"
+          },
+          {
+            "dynamic": null,
+            "text": "And taste Thy promised rest."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord Jesus think on me"
+          },
+          {
+            "dynamic": null,
+            "text": "Amid the battle’s strife;"
+          },
+          {
+            "dynamic": null,
+            "text": "In all my pain and misery"
+          },
+          {
+            "dynamic": null,
+            "text": "Be Thou my health and life."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord Jesus think on me,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nor let me go astray;"
+          },
+          {
+            "dynamic": null,
+            "text": "Through darkness and perplexity"
+          },
+          {
+            "dynamic": null,
+            "text": "Point Thou the heav’nly way."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord Jesus think on me,"
+          },
+          {
+            "dynamic": null,
+            "text": "That, when the flood is past,"
+          },
+          {
+            "dynamic": null,
+            "text": "I may the eternal brightness see"
+          },
+          {
+            "dynamic": null,
+            "text": "And share Thy joy at last."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lord Jesus think on me,"
+          },
+          {
+            "dynamic": null,
+            "text": "That I may sing above"
+          },
+          {
+            "dynamic": null,
+            "text": "To Father, Holy Ghost and Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "The songs of praise and love."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 235,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "S.M.",
+    "title": "Bojuwo mi, ki O si sanu fun mi.",
+    "scripture": "OD. 119:132",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "J esu, jo ranti mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko si w’ese mi nu"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Gba mi low’ese ’binibi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si we okan mi mo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Jesu, jo ranti mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo kun fun aniyan,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ki n’ je ’ranse t’o n ife Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki njogun ’simi Re"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu, jo ranti mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’arin ’gbona ogun"
+          },
+          {
+            "dynamic": null,
+            "text": "N’nu ’rora on banuje mi."
+          },
+          {
+            "dynamic": "cr",
+            "text": "Je ’lera, Iye mi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Jesu, jo ranti mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma je ki nsako lo"
+          },
+          {
+            "dynamic": "cr",
+            "text": "N’nu ’damu on okun aye"
+          },
+          {
+            "dynamic": null,
+            "text": "F’ ona orun han mi."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu, jo ranti mi,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Gbat’iji ru s’oke"
+          },
+          {
+            "dynamic": "f",
+            "text": "’Gbati ota wa nitosi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu, jo sun mo mi."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesu, jo ranti mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gba gbogbo re koja."
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nle r’ogo ainipekun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nsi le ba O yo."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": 323,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IYA JESU",
+  "meter": "L.M.",
+  "title": "O si ti se alafia nipa eje agbelebu Re.",
+  "scripture": "Kol. 1:20.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Agbelebu ni ere mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibe ni a rubo fun mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibe l’a kan Oluwa mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibe l’Olugbala mi ku."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Kinio le fa okan Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati teri gba iya mi?"
+        },
+        {
+          "dynamic": null,
+          "text": "Aimohun na daju l’o se"
+        },
+        {
+          "dynamic": "p",
+          "text": "T’okan mi tutu be si O"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Aifohun na oju ti mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Niwaju Jesu mimo mi,"
+        },
+        {
+          "dynamic": "p",
+          "text": "T'O taje Re sile fun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tori o fe mi l’afeju."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

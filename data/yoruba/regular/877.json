@@ -1,0 +1,180 @@
+{
+  "id": 877,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "S.M.",
+  "title": "Ma beru, nitori Emi wa pelu re.",
+  "scripture": "Gen. 26:24",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "F’eru re f’afefe;"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ireti, ma foya;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Olprun gbo ’mikanle re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o gbe ori re ga."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "N’irumi at’iji,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o s’ona re fefe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Duro de igba Re; oru"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o pin s'ojo ayo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Okan re ha wuwo?"
+        },
+        {
+          "dynamic": null,
+          "text": "O re emi re bi?"
+        },
+        {
+          "dynamic": "f",
+          "text": "Gbon gbogbo ifoya kuro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Le gbogbo eru lo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "B’o ko tile kuro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sibe orun, aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Nso p’Olorun wa lori ’te,"
+        },
+        {
+          "dynamic": null,
+          "text": "O njoba lododo!"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Fi yiyan on sise"
+        },
+        {
+          "dynamic": null,
+          "text": "Le ase re lowo;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo y’o si f’iyanu jewo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogbon at’ipa Re"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Y’o han pe imo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Gaju ero re lo"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ On ba yori ise na"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nfo o li aya;"
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "IWO r’ailera wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "O si mo ero wa;"
+        },
+        {
+          "dynamic": "di",
+          "text": "Gbe owo t’are mu s’oke,"
+        },
+        {
+          "dynamic": null,
+          "text": "M’ekun ailera le!"
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "N’nu iye tab’iku,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a kede oto Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’aso t’ife o n ’toju Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Tit’ opin emi wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

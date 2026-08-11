@@ -1,0 +1,123 @@
+{
+  "id": 550,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "8.7.8.7.D.",
+  "title": "Lati enu awon omo-owo, ati omo omu, ni Iwo ti se ilana agbara.",
+  "scripture": "OD. 8:2",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jehofa! Olorun ogo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki omode yin O;"
+        },
+        {
+          "dynamic": "p",
+          "text": "A wole n’irele fun O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore Re ni orin wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogun Seraf’ dupo gberin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife Re l’oke orun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun ogo, gbo tiwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’a ti nyin oruko Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Imanueli! Iwo t’a bi,"
+        },
+        {
+          "dynamic": "p",
+          "text": "T’a si fi ko or’ igi,"
+        },
+        {
+          "dynamic": null,
+          "text": "O pe omode kekere,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati wa si odo Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa, b’o ti pe, a de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’ari aanu Re gba!"
+        },
+        {
+          "dynamic": null,
+          "text": "K’awa, pel’ awon omo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a sin O, k’a si fe O."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "A ba le wa, k’a si fe O,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a si beru Rce l’aye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nikehin, k’a wa pelu Re,"
+        },
+        {
+          "dynamic": "f",
+          "text": "K’a ri O, k’a si yin O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu! Olorun itunu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olori ore! dide,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Fi igbala Re bukun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "JO tewo gba orin wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

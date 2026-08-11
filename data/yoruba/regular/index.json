@@ -1,0 +1,7007 @@
+{
+  "language": "yoruba",
+  "type": "regular",
+  "count": 1000,
+  "hymns": [
+    {
+      "id": 1,
+      "title": "Ago Re wonni ti li ewa to, Oluwa awon omo Ogun",
+      "category": "ORIN OWURO",
+      "meter": "C.M",
+      "scripture": "OD. 84:1"
+    },
+    {
+      "id": 2,
+      "title": "Oluwa fi igbala Re be mi wo",
+      "category": "ORIN OWURO",
+      "meter": "8.7.8.7",
+      "scripture": "OD 106:4"
+    },
+    {
+      "id": 3,
+      "title": "Emi tikara mi yio si ji ni kutukutu.",
+      "category": "ORIN OWURO",
+      "meter": "L.M",
+      "scripture": "OD 108:2"
+    },
+    {
+      "id": 4,
+      "title": "Ma rin niwaji mi, ki iwo ki o si pe.",
+      "category": "ORIN OWURO",
+      "meter": "L.M",
+      "scripture": "Gen. 17:1"
+    },
+    {
+      "id": 5,
+      "title": "Nigbawo ni ikwo o to mi wa?",
+      "category": "ORIN OWURO",
+      "meter": "L.M",
+      "scripture": "OD. 101:2"
+    },
+    {
+      "id": 6,
+      "title": "Sugbon orun ododo yio la fun eniyan ti O beru oruko Mi.",
+      "category": "ORIN OWURO",
+      "meter": "7.7.7.D",
+      "scripture": "Mal 4:2"
+    },
+    {
+      "id": 7,
+      "title": "Li ale, li owuro, ati li osan li emi o ma gbadura",
+      "category": "ORIN OWURO",
+      "meter": "S.M.",
+      "scripture": "OD 55:17"
+    },
+    {
+      "id": 8,
+      "title": "Yi o fi iye Re bo o",
+      "category": "ORIN OWURO",
+      "meter": "C.M",
+      "scripture": "OD 91:4"
+    },
+    {
+      "id": 9,
+      "title": "Ohun mi ni Iwo o gbo li owuro, Oluwa.",
+      "category": "ORIN OWURO",
+      "meter": "7.7.7.7.3",
+      "scripture": "OD 5:3"
+    },
+    {
+      "id": 10,
+      "title": "Gbo ekun mi, Olorun; fiyesi adura mi.",
+      "category": "ORIN OWURO",
+      "meter": "6.6.6.6",
+      "scripture": "OD 61:1"
+    },
+    {
+      "id": 11,
+      "title": "Fi ona re le Oluwa lowo.",
+      "category": "ORIN OWURO",
+      "meter": "C.M",
+      "scripture": "OD 37:5"
+    },
+    {
+      "id": 12,
+      "title": "Abrahamu si sunmo odo Oluwa.",
+      "category": "ORIN OWURO",
+      "meter": "9.6.9.6",
+      "scripture": "Gen. 18:23"
+    },
+    {
+      "id": 13,
+      "title": "Olorun si wipe, Ki imole ki o wa; imole si wa.",
+      "category": "ORIN OWURO",
+      "meter": "8.7.11.8.7.11 & Ref",
+      "scripture": "Gen. 1:3"
+    },
+    {
+      "id": 14,
+      "title": "Emi dubule, mo si sun’ mo si ji; Nitori ti Oluwa ti mi l’ehin.",
+      "category": "ORIN OWURO",
+      "meter": "C.M",
+      "scripture": "OD 3:5"
+    },
+    {
+      "id": 15,
+      "title": "A ti tan ife Olorun ka okan wa lati odo Emi Mimo wa ti a fi fun wa.",
+      "category": "ORIN OWURO",
+      "meter": "6.6.11.D",
+      "scripture": "Rom. 5:5"
+    },
+    {
+      "id": 16,
+      "title": "Emi o ma fi otito re han lati irandiran.",
+      "category": "ORIN OWURO",
+      "meter": "L.M",
+      "scripture": "OD 89:1"
+    },
+    {
+      "id": 17,
+      "title": "Ona mi iba je la sile lati ma pa olana Re Mo!",
+      "category": "ORIN OWURO",
+      "meter": "C.M",
+      "scripture": "OD119:5"
+    },
+    {
+      "id": 18,
+      "title": "Emi o ma korin anu Oluwa lailai.",
+      "category": "ORIN ALE",
+      "meter": "8.7.8.7",
+      "scripture": "OD 89:1"
+    },
+    {
+      "id": 19,
+      "title": "Nigbati iwo ba sun, yio ma so O.",
+      "category": "ORIN ALE",
+      "meter": "L.M",
+      "scripture": "Owe 6:22"
+    },
+    {
+      "id": 20,
+      "title": "Je ki adura mi ki o wa si iwaju Re bi ebo asale.",
+      "category": "ORIN ALE",
+      "meter": "6.4.6.6",
+      "scripture": "OD 141:2"
+    },
+    {
+      "id": 21,
+      "title": "Eni ti npa o mo ki yio togbe.",
+      "category": "ORIN ALE",
+      "meter": "8.7.8.7.7.7",
+      "scripture": "Od. 121:3"
+    },
+    {
+      "id": 22,
+      "title": "Ba wa duro: nitori o di ojo ale.",
+      "category": "ORIN ALE",
+      "meter": "10.10.10.10",
+      "scripture": "Lk 24:29"
+    },
+    {
+      "id": 23,
+      "title": "Emi o dubule pelu li alafia, emi o si sin.",
+      "category": "ORIN ALE",
+      "meter": "L.M",
+      "scripture": "OD 4:8"
+    },
+    {
+      "id": 24,
+      "title": "Nigbati o di asale, nwon kogbogbo Awon Alaisan to o wa.",
+      "category": "ORIN ALE",
+      "meter": "L.M",
+      "scripture": "MK 1:32"
+    },
+    {
+      "id": 25,
+      "title": "Emi o dide, emi o si to baba mi lo.",
+      "category": "ORIN ALE",
+      "meter": "10.10.10.10",
+      "scripture": "LK 15:18"
+    },
+    {
+      "id": 26,
+      "title": "Li osan pelu, o fi awosanma se amona Won ati li Oru Gbogbo pelu imole ina",
+      "category": "ORIN ALE",
+      "meter": "10.4.10.4.10.10",
+      "scripture": ""
+    },
+    {
+      "id": 27,
+      "title": "Kiyesi, eniti npa Isreali mo kii togbe, Beni Ki I sun.",
+      "category": "ORIN ALE",
+      "meter": "8.7.8.7",
+      "scripture": "OD 121:4"
+    },
+    {
+      "id": 28,
+      "title": "Nitori Oluwa yio je imole ainipekun Fun O.",
+      "category": "ORIN ALE",
+      "meter": "8.8.8.D",
+      "scripture": "Isa. 60:20"
+    },
+    {
+      "id": 29,
+      "title": "Ati lati duro li orowuro lati dupe, ati lati Yin Oluwa ati be gege li asale.",
+      "category": "ORIN ALE",
+      "meter": "9.8.9.8",
+      "scripture": "I Kro. 23:30"
+    },
+    {
+      "id": 30,
+      "title": "Nitori ojo nlo.",
+      "category": "ORIN ALE",
+      "meter": "7.6.7.6.8.8",
+      "scripture": "Jer. 6:4"
+    },
+    {
+      "id": 31,
+      "title": "Oorun ki yio pa o nigba Osan, tabi osupa nigba oru.",
+      "category": "ORIN ALE",
+      "meter": "8.8.8.4",
+      "scripture": "OD 121:6"
+    },
+    {
+      "id": 32,
+      "title": "Emi o ma yin O tinu-tinu mi gbogbo.",
+      "category": "ORIN ALE",
+      "meter": "8.3.3.8",
+      "scripture": "OD 138:1"
+    },
+    {
+      "id": 33,
+      "title": "Iwo o pa mo li alafia pipe, okan eniti o simi le O.",
+      "category": "ORIN ALE",
+      "meter": "7.7.7.7.7.7",
+      "scripture": "Isa. 26:3"
+    },
+    {
+      "id": 34,
+      "title": "Emi o gbe leke, nitori ti o mo oruko mi.",
+      "category": "ORIN ALE",
+      "meter": "7.7.7.7.4 &  Ref",
+      "scripture": "OD 91:14"
+    },
+    {
+      "id": 35,
+      "title": "Iwo ti ngbo adura, si odo re ni gbogbo eniyan mbo.",
+      "category": "ORIN ALE",
+      "meter": "7.7.7.7",
+      "scripture": "OD 65:2"
+    },
+    {
+      "id": 36,
+      "title": "Jesu si duro larin, O ni, ‘Alafia fun Nyin’.",
+      "category": "ORIN ALE",
+      "meter": "6.5.6.5",
+      "scripture": "Jn., 20:26"
+    },
+    {
+      "id": 37,
+      "title": "E ma sin Oluw Ewa iwa mimo.",
+      "category": "ORIN ALE",
+      "meter": "13.10.13.10",
+      "scripture": "OD 96:9"
+    },
+    {
+      "id": 38,
+      "title": "E wa, e je ki a korin si Oluwa.",
+      "category": "ORIN ALE",
+      "meter": "C.M",
+      "scripture": "OD95:1"
+    },
+    {
+      "id": 39,
+      "title": "Eniti enyin fe lairi.",
+      "category": "ORIN IYIN",
+      "meter": "S.M & Refrain",
+      "scripture": "1 Peter 1:8"
+    },
+    {
+      "id": 40,
+      "title": "Eniti enyin fe lairi.",
+      "category": "ORIN IYIN",
+      "meter": "D.S.M",
+      "scripture": "1 pet 1:8"
+    },
+    {
+      "id": 41,
+      "title": "E ma ba ara nyin soro ninu psalmu, ati orin iyin ati orin Emi.",
+      "category": "ORIN IYIN",
+      "meter": "13.9.13.9 & Ref.",
+      "scripture": "Efe. 5:9"
+    },
+    {
+      "id": 42,
+      "title": "Eyi li ojo ti Oluwa da.",
+      "category": "ORIN IYIN",
+      "meter": "C.M",
+      "scripture": "OD 118:24"
+    },
+    {
+      "id": 43,
+      "title": "Oluwa yio fun ni li ore-ofe ati ogo: ko si ohun rere ti yio fa Sehin lowo awon ti nrin dede.",
+      "category": "ORIN IYIN",
+      "meter": "L.M",
+      "scripture": "OD 84:11"
+    },
+    {
+      "id": 44,
+      "title": "Mo wa ninu emi li ojo Oluwa.",
+      "category": "ORIN IYIN",
+      "meter": "7.6.7.D.",
+      "scripture": "Ifi. 1:10"
+    },
+    {
+      "id": 45,
+      "title": "Nitori omo eniyan je Oluwa ojo isimi.",
+      "category": "ORIN IYIN",
+      "meter": "L.M",
+      "scripture": "Mat. 12:8"
+    },
+    {
+      "id": 46,
+      "title": "Oni li ojo isimi fun Oluwa.",
+      "category": "ORIN IYIN",
+      "meter": "6.6.6.6.D",
+      "scripture": "Eks. 16:25"
+    },
+    {
+      "id": 47,
+      "title": "Oluwa busi Ojo meje, o si ya si mimo.",
+      "category": "ORIN IYIN",
+      "meter": "L.M",
+      "scripture": "Eks. 20:11"
+    },
+    {
+      "id": 48,
+      "title": "E yi li ojo ti Oluwa da; awa o ma yo inu wa yo si ma dun ninu Re.",
+      "category": "ORIN IYIN",
+      "meter": "C.M",
+      "scripture": "OD 118:28"
+    },
+    {
+      "id": 49,
+      "title": "Nitori Iwo, Oluwa li o ti mu mi yo nipa Ise re.",
+      "category": "ORIN IYIN",
+      "meter": "L.M",
+      "scripture": "OD 92:4"
+    },
+    {
+      "id": 50,
+      "title": "Nitorina, isimi kan ku fun awon eniyan Olorun.",
+      "category": "ORIN IYIN",
+      "meter": "7.7.7.7",
+      "scripture": "Heb. 4:9"
+    },
+    {
+      "id": 51,
+      "title": "Yio si dabi imole oro nigbati orun ba la ati ti ko ni kuku.",
+      "category": "ORIN IYIN",
+      "meter": "S.M",
+      "scripture": "II Sam. 23:4"
+    },
+    {
+      "id": 52,
+      "title": "Emi o si bere lowo Baba, oun o si fun Yin li Olutunu miran, ki o le ma ba yin gbe titi laelae.",
+      "category": "ORIN IYIN",
+      "meter": "S.M",
+      "scripture": "Jn. 14:6"
+    },
+    {
+      "id": 53,
+      "title": "Mo wa ninu emi li ojo Oluwa.",
+      "category": "ORIN IYIN",
+      "meter": "C.M",
+      "scripture": "Ifi. 1:10"
+    },
+    {
+      "id": 54,
+      "title": "Ranti Ojo isimi, lati ya a simimo.",
+      "category": "ORIN IYIN",
+      "meter": "C.M",
+      "scripture": "Eks. 20:8"
+    },
+    {
+      "id": 55,
+      "title": "Ranti ojo isimi, lati ya a simimo.",
+      "category": "ORIN IYIN",
+      "meter": "S.M",
+      "scripture": "Eks. 20:8"
+    },
+    {
+      "id": 56,
+      "title": "Mo si gbo bi enipe ohun opolopo eniyan ati bi iron omi pupo, ati bi iro ara nlanla, nwipe, Aleluya nitori Oluwa Olorun wa, Olodumare njoba.",
+      "category": "ORIN IYIN",
+      "meter": "8.7.8.7.D",
+      "scripture": "Ifi 19:6"
+    },
+    {
+      "id": 57,
+      "title": "Inu mi dun nigbati won wi fun mi pe, E je ka lo sile Oluwa.",
+      "category": "ORIN IYIN",
+      "meter": "C.M",
+      "scripture": "OD 122:1"
+    },
+    {
+      "id": 58,
+      "title": "Awon ne emi o si mu wa si oke mimo Mi, emi o si mu inu won dun, ninu ile Adua mi.",
+      "category": "ORIN IYIN",
+      "meter": "L.M",
+      "scripture": "Isa. 56:7"
+    },
+    {
+      "id": 59,
+      "title": "Ojo keje li ijo isimi Oluwa Olorun Re.",
+      "category": "ORIN IYIN",
+      "meter": "6.6.7.6.7.6.7.6",
+      "scripture": "Eks. 20:10"
+    },
+    {
+      "id": 60,
+      "title": "Ki eniyan ki o si ma pa ojo isimi mi mo, ki eniyan ki o si b’owo fun ibi mimo mi; Emi ni Oluwa.",
+      "category": "ORIN IYIN",
+      "meter": "6.6.6.6.8.8.",
+      "scripture": "Lef. 19:30"
+    },
+    {
+      "id": 61,
+      "title": "Nibe ni awon igbekun simi po, nwon ko si gbohun amunisin mo.",
+      "category": "ORIN IYIN",
+      "meter": "7.7.7.7.",
+      "scripture": "Jobu 3:18"
+    },
+    {
+      "id": 62,
+      "title": "Ni ijo mefa ni iwo o sise.",
+      "category": "ORIN IYIN",
+      "meter": "L.M",
+      "scripture": "Eks. 20:9"
+    },
+    {
+      "id": 63,
+      "title": "Won nkigbe li ohun rara, wipe, Yio ti pe to Oluwa?",
+      "category": "ORIN IYIN",
+      "meter": "S.M",
+      "scripture": "Ifi 6:10"
+    },
+    {
+      "id": 64,
+      "title": "Oluwa si simi nijo k’eje,",
+      "category": "ORIN IYIN",
+      "meter": "8.7.8.7",
+      "scripture": "Eks. 20:11"
+    },
+    {
+      "id": 65,
+      "title": "E dide, ki e fi iyin fun Oluwa Olorun yin lae ati laelae; ibukun si ni fun Oruko Re li o li ogo ti oga ju gbogbo ibukun ati yin lo.",
+      "category": "ORIN IYIN",
+      "meter": "S.M",
+      "scripture": "Neh. 9:5"
+    },
+    {
+      "id": 66,
+      "title": "E fi iyin fun Oluwa.",
+      "category": "ORIN IYIN",
+      "meter": "12.10.12.10. D",
+      "scripture": "OD. 106:1"
+    },
+    {
+      "id": 67,
+      "title": "Emi o ma korin anu Oluwa laelae.",
+      "category": "ORIN IYIN",
+      "meter": "10.11.10.11 & Ref",
+      "scripture": "OD 89:1"
+    },
+    {
+      "id": 68,
+      "title": "E korin titun si Oluwa; nitori O ti se ohun iyanu.",
+      "category": "ORIN IYIN",
+      "meter": "11.11.11.11 & Ref",
+      "scripture": "OD 98:1"
+    },
+    {
+      "id": 69,
+      "title": "Oruko Oluwa ni ki ayin.",
+      "category": "ORIN IYIN",
+      "meter": "L.M & Ref",
+      "scripture": "OD. 113:3"
+    },
+    {
+      "id": 70,
+      "title": "E yin oruko Oluwa Olorun yin, eniti o fi iyanu ba yin lo.",
+      "category": "ORIN IYIN",
+      "meter": "6.6.8.4. D",
+      "scripture": "Joe 2:26"
+    },
+    {
+      "id": 71,
+      "title": "Nitori ti anu Re duro laelae.",
+      "category": "ORIN IYIN",
+      "meter": "7.7.7.7",
+      "scripture": "OD 136:1"
+    },
+    {
+      "id": 72,
+      "title": "E ho iho ayo si Oluwa, eniyan ile gbogbo.",
+      "category": "ORIN IYIN",
+      "meter": "L.M",
+      "scripture": "OD 100:1"
+    },
+    {
+      "id": 73,
+      "title": "Emi o ma fi ibukun fun Oluwa nigbagbogbo",
+      "category": "ORIN IYIN",
+      "meter": "C.M",
+      "scripture": "OD 34:1"
+    },
+    {
+      "id": 74,
+      "title": "Kili emi o fi fun Oluwa, nitori gbogbo ore Re simi?",
+      "category": "ORIN IYIN",
+      "meter": "C.M",
+      "scripture": "OD 116:12"
+    },
+    {
+      "id": 75,
+      "title": "Emi mi si yo si Oorun Olugbala mi.",
+      "category": "ORIN IYIN",
+      "meter": "C.M",
+      "scripture": "Lk. 1:47"
+    },
+    {
+      "id": 76,
+      "title": "Oluwa, Olorun mi, Iwo tobi jojo.",
+      "category": "ORIN IYIN",
+      "meter": "610.10.11.11",
+      "scripture": "OD. 104:1"
+    },
+    {
+      "id": 77,
+      "title": "Oun li Oluwa awon luwa ati Oba awon oba.",
+      "category": "ORIN IYIN",
+      "meter": "C.M",
+      "scripture": "Ifi. 17:14"
+    },
+    {
+      "id": 78,
+      "title": "Mo gbohun nla kan ti opolopo eniyan Lorun, wipe Aleluya.",
+      "category": "ORIN IYIN",
+      "meter": "8.7.8.7.8.7",
+      "scripture": "Ifi 19:1"
+    },
+    {
+      "id": 79,
+      "title": "Fi ibukun fun Oluwa, Iwo okan mi.",
+      "category": "ORIN IYIN",
+      "meter": "8.7.8.7.4.7",
+      "scripture": "OD. 103:1"
+    },
+    {
+      "id": 80,
+      "title": "Emi o so ti iseun ife Oluwa.",
+      "category": "ORIN IYIN",
+      "meter": "L.M",
+      "scripture": "Isa. 63:7"
+    },
+    {
+      "id": 81,
+      "title": "Ninu iponju li awa o de Ijoba orun.",
+      "category": "ORIN IYIN",
+      "meter": "7.7.8.7.D",
+      "scripture": "Ise A. 14:22"
+    },
+    {
+      "id": 82,
+      "title": "Efi ayo sin Oluwa",
+      "category": "ORIN IYIN",
+      "meter": "L.M.",
+      "scripture": "OD. 100:2."
+    },
+    {
+      "id": 83,
+      "title": "Emi o Soro iyin olanla Re ti o logo, ati ti ise iyanu Re.",
+      "category": "ORIN IYIN",
+      "meter": "8.8.6.",
+      "scripture": "OD. 145:5."
+    },
+    {
+      "id": 84,
+      "title": "Won ko simi li osan ati li oru wipe, Mimo, Mimo, Mimo, Oluwa Olorun Olodumare.",
+      "category": "ORIN IYIN",
+      "meter": "11.12.12.10.",
+      "scripture": "Ifi. 4:8."
+    },
+    {
+      "id": 85,
+      "title": "Tani ki yio beru, Oluwa ti ki yio si fi ogo fun oruko Re? Nitoripe iwo nikan soso ni Mimo.",
+      "category": "ORIN IYIN",
+      "meter": "6.6.4.6.6.6.4.",
+      "scripture": "Ifi. 15:4."
+    },
+    {
+      "id": 86,
+      "title": "Awon eni-irapada Oluwa yio pada, WON o si wa si Sioni ti awon ti orin; ikanu ati ofo yio fo LO.",
+      "category": "ORIN IYIN",
+      "meter": "7.7.7.5.",
+      "scripture": "Isa. 51:11."
+    },
+    {
+      "id": 87,
+      "title": "E fi iyin fun Oluwa.",
+      "category": "ORIN IYIN",
+      "meter": "6.6.6.6.8.8.",
+      "scripture": "OD. 146:1."
+    },
+    {
+      "id": 88,
+      "title": "Eniti o nfi onje fun eda gbogbo: nitori anu Re duro laelae.",
+      "category": "ORIN IYIN",
+      "meter": "7.7.7.7.",
+      "scripture": "OD. 136:25."
+    },
+    {
+      "id": 89,
+      "title": "Olorun yi, Olorun wa ni lae ati laelae.",
+      "category": "ORIN IYIN",
+      "meter": "6.7.6.7.6.6.6.6.",
+      "scripture": "OD. 48:14."
+    },
+    {
+      "id": 90,
+      "title": "Emi o si fi Ota sarin iwo ati obirin na, ati sarin iru-Omo re ati iru-Omo re. On o foo li ori, iwo yio si pa a ni gigise",
+      "category": "ORIN IYIN",
+      "meter": "C.M",
+      "scripture": "Gen. 3:15."
+    },
+    {
+      "id": 91,
+      "title": "Jesu Kristi, eleri Olooto, Akobi ninu awon oku.",
+      "category": "ORIN IYIN",
+      "meter": "8.7.8.7.4.7.",
+      "scripture": "Ifi. 1:5."
+    },
+    {
+      "id": 92,
+      "title": "Je ki gbogbo eniyan ki o yin O.",
+      "category": "ORIN IYIN",
+      "meter": "8.6.8.6.7.7.7.4. and Ref.",
+      "scripture": "OD. 67:3."
+    },
+    {
+      "id": 93,
+      "title": "E fi ogo fun Oluwa.",
+      "category": "ORIN IYIN",
+      "meter": "11.11.11.11. & Ref.",
+      "scripture": "OD. 29:2."
+    },
+    {
+      "id": 94,
+      "title": "Li ori Re re li ade pupo wa.",
+      "category": "ORIN IYIN",
+      "meter": "D.S.M.",
+      "scripture": "Ifi. 19:12."
+    },
+    {
+      "id": 95,
+      "title": "Nitori ninu Re li a ti da ohun gbogbo, ohun ti mbe li orun ati ohun ti mbe li aye",
+      "category": "ORIN IYIN",
+      "meter": "14.14.4.7.8.",
+      "scripture": "Kol. 1:16."
+    },
+    {
+      "id": 96,
+      "title": "Oluwa jOba: O joko larin a won Kerubu.",
+      "category": "ORIN IYIN",
+      "meter": "8.7.8.7.4.7.",
+      "scripture": "OD. 99:1."
+    },
+    {
+      "id": 97,
+      "title": "Emi o ma korin anu Oluwa laelae.",
+      "category": "ORIN IYIN",
+      "meter": "C.M.",
+      "scripture": "OD. 89:1."
+    },
+    {
+      "id": 98,
+      "title": "Kili emi o san fun Oluwa nitori gbogbo ore Re si mi.",
+      "category": "ORIN IYIN",
+      "meter": "C.M.",
+      "scripture": "OD. 116:12."
+    },
+    {
+      "id": 99,
+      "title": "Fun Oba ayeraye, aidibaje, airi, Olorun kansoso ni Ola ati ogo wa fun lae ati laelae.",
+      "category": "ORIN IYIN",
+      "meter": "11.11.11.11.",
+      "scripture": "I Tim. 1:17."
+    },
+    {
+      "id": 100,
+      "title": "Ki iru awon ti of fe igbala re ki o ma wi nigbagbogbo pe: \"Ki a gbe Olorun ga. ”",
+      "category": "ORIN IYIN",
+      "meter": "7.4.7.4.5.7.4.",
+      "scripture": "OD. 70:4."
+    },
+    {
+      "id": 101,
+      "title": "E yin Olu wa.",
+      "category": "ORIN IYIN",
+      "meter": "8.8.6.6.6.6.8.",
+      "scripture": "OD. 11.1:1."
+    },
+    {
+      "id": 102,
+      "title": "Emi o ma yin oruko Re nitori iseun - ife Re ati otito Re",
+      "category": "ORIN IYIN",
+      "meter": "7.9.7.9. & Ref.",
+      "scripture": "OD. 138:2."
+    },
+    {
+      "id": 103,
+      "title": "Gbe Oluwa ga pelu mi, ki a si jumo gbe oruko Re leke.",
+      "category": "ORIN IYIN",
+      "meter": "8.8.8.5.",
+      "scripture": "OD. 34:3."
+    },
+    {
+      "id": 104,
+      "title": "Eni ti o fe wa, ti o si we wa ninu eje Re kuro ninu ese wa: Tire li ogo ati ijoba lae ati lae:",
+      "category": "ORIN IYIN",
+      "meter": "C.M. & Ref.",
+      "scripture": "Amin. Ifi. 1:5-6."
+    },
+    {
+      "id": 105,
+      "title": "Ohun opolopo eniyan nwipe, Alleluya.",
+      "category": "ORIN IYIN",
+      "meter": "8.7.8.7.D.",
+      "scripture": "Ifi. 19:6."
+    },
+    {
+      "id": 106,
+      "title": "Ewe ati agba, nwon duro niwaju ite .",
+      "category": "ORIN IYIN",
+      "meter": "P.M.",
+      "scripture": "Ifi. 20:12."
+    },
+    {
+      "id": 107,
+      "title": "Nje fun Oba ayeraye, aidibaje, airi, Olprun kansoso, ni ola ati ogo Wa fun lae ati laelae.",
+      "category": "ORIN IYIN",
+      "meter": "8.7.8.7.4.7.",
+      "scripture": "I Tim. 1:17."
+    },
+    {
+      "id": 108,
+      "title": "A wa si nyin oruke re laelae.",
+      "category": "ORIN IYIN",
+      "meter": "7.7.7.7.",
+      "scripture": "OD. 44:8."
+    },
+    {
+      "id": 109,
+      "title": "Ogo ni fun Olorun loke orun.",
+      "category": "ORIN IYIN",
+      "meter": "7.7.7.7.",
+      "scripture": "Lk. 2:14."
+    },
+    {
+      "id": 110,
+      "title": "Awon eni irapada Oluwa yio pada, won a si wa si Sioni ti awon ti orin. Ikanu ati ofo yio si fo lo.",
+      "category": "ORIN IYIN",
+      "meter": "7.7.7.5.",
+      "scripture": "Isa. 51:11"
+    },
+    {
+      "id": 111,
+      "title": "Nibe ni Oluwa gbe pase ibukun, ani iye lailai.",
+      "category": "ORIN IYIN",
+      "meter": "L.M.",
+      "scripture": "OD. 133:3."
+    },
+    {
+      "id": 112,
+      "title": "Oluwa, iwo li o ye lati gba ogo, Ola ati agbara.",
+      "category": "ORIN IYIN",
+      "meter": "6.6.6.8.8.",
+      "scripture": "ifi.4 :11"
+    },
+    {
+      "id": 113,
+      "title": "A o si ma pe oruko Re ni Iyanu.",
+      "category": "ORIN IYIN",
+      "meter": "CM.",
+      "scripture": "Isa. 9:6"
+    },
+    {
+      "id": 114,
+      "title": "Ibukun, ati Ola, ati Ogo, ati agbara, fun eniti ojoko lori ite ati fun Odo-Agutan na lae ati laelae.",
+      "category": "ORIN IYIN",
+      "meter": "C.M",
+      "scripture": "Ifi. 5:13."
+    },
+    {
+      "id": 115,
+      "title": "Oluwa, IWO li o ye loti gba ogo, ati Ola, ati agbara.",
+      "category": "ORIN IYIN",
+      "meter": "6.6.6.6.8.8.",
+      "scripture": "Ifi. 4:11."
+    },
+    {
+      "id": 116,
+      "title": "Emi o tun pada wa, Emi o si mu yin LO S’odo emi tikarami.",
+      "category": "ORIN IYIN",
+      "meter": "9.10.10.7. & Ref.",
+      "scripture": "Jn. 14:3."
+    },
+    {
+      "id": 117,
+      "title": "Kiyesi i, O mbo ninu awosanma.",
+      "category": "ORIN IYIN",
+      "meter": "10.8.10.7.10.11.10.7.",
+      "scripture": "Ifi. 1:7."
+    },
+    {
+      "id": 118,
+      "title": "Nitorina e ma sona; nitori eyin ko mo wakati ti Oluwa nyin yio de.",
+      "category": "ORIN IYIN",
+      "meter": "15.15.15.15. & Ref.",
+      "scripture": "Mat. 24:42."
+    },
+    {
+      "id": 119,
+      "title": "Nitori ti o ti be awOn eniyan Rewo; 0 si da won ni ide",
+      "category": "ORIN IYIN",
+      "meter": "C.M",
+      "scripture": "Lk. 1:68."
+    },
+    {
+      "id": 120,
+      "title": "Ati emi, ati iyawo wipe, Ma bo",
+      "category": "ORIN IYIN",
+      "meter": "8.7.8.8.7.7.7.7.7.",
+      "scripture": "Ifi. 22:17."
+    },
+    {
+      "id": 121,
+      "title": "Nitoto Emi mbo kankan.",
+      "category": "ORIN IYIN",
+      "meter": "D.S.M. & Ref",
+      "scripture": "Amin Ifi. 22:20."
+    },
+    {
+      "id": 122,
+      "title": "Ohun eniti o mi aye nigbana.",
+      "category": "ORIN IYIN",
+      "meter": "8.7.8.7.8.8.7,",
+      "scripture": "Heb. 12:26."
+    },
+    {
+      "id": 123,
+      "title": "O ti to wakati nisisiyi fun yin lati ji l’oju orun.",
+      "category": "ORIN IYIN",
+      "meter": "6,4.6.4.6.7.6.4.",
+      "scripture": "Rom. 13:11."
+    },
+    {
+      "id": 124,
+      "title": "Wo! Oko Iyawo n mbo, ejade LO PADE RE.",
+      "category": "ORIN IYIN",
+      "meter": "7.6.7.6.D.",
+      "scripture": "Mat. 25:6."
+    },
+    {
+      "id": 125,
+      "title": "Ife gbogbo orile-ede yio si de.",
+      "category": "ADETI OLUWA",
+      "meter": "8.7.8.7.",
+      "scripture": "Hag. 2:7"
+    },
+    {
+      "id": 126,
+      "title": "Eniti o ba to mi lehin kiyo rin ninu okunkun.",
+      "category": "ADETI OLUWA",
+      "meter": "7.7.8.4.",
+      "scripture": "Jn. 8:12"
+    },
+    {
+      "id": 127,
+      "title": "Olurapada yio si wa si Sioni.",
+      "category": "ADETI OLUWA",
+      "meter": "8.8.8.8.8.8.",
+      "scripture": "Isa. 59-20"
+    },
+    {
+      "id": 128,
+      "title": "Emi o si tun pada wa.",
+      "category": "ADETI OLUWA",
+      "meter": "L.M.",
+      "scripture": "Jn. 14:3"
+    },
+    {
+      "id": 129,
+      "title": "E ma Sora, ki e si ma gbadura.",
+      "category": "ADETI OLUWA",
+      "meter": "D.S.M.",
+      "scripture": "Mk. 13:33"
+    },
+    {
+      "id": 130,
+      "title": "E ma wa ninu Oluwa nigbagbogbo.",
+      "category": "ADETI OLUWA",
+      "meter": "6.6.6.6.8.8.",
+      "scripture": "Fili 4:4"
+    },
+    {
+      "id": 131,
+      "title": "Kiyesi i, O mbo li awosama.",
+      "category": "ADETI OLUWA",
+      "meter": "8.7.8.7.4.7.",
+      "scripture": "Ifi. 1:7"
+    },
+    {
+      "id": 132,
+      "title": "A o si ji awon oku dide li aidibaje",
+      "category": "ADETI OLUWA",
+      "meter": "8.7.8.7.8.8.7.",
+      "scripture": "I.Kor. 15:52"
+    },
+    {
+      "id": 133,
+      "title": "Oluwa awon omo ogun. On na li Oba Ogo.",
+      "category": "ADETI OLUWA",
+      "meter": "8.8.8.8.7.7.6.6.8.",
+      "scripture": "OD. 24:10"
+    },
+    {
+      "id": 134,
+      "title": "Wo o, oko iyawo mbo.",
+      "category": "ADETI OLUWA",
+      "meter": "5.7.6.4. Ref.",
+      "scripture": "Mat 25:6"
+    },
+    {
+      "id": 135,
+      "title": "Kiyesi i, Emi mbo kankan, ere mi si mbe pelu mi.",
+      "category": "ADETI OLUWA",
+      "meter": "8.7.8.7.",
+      "scripture": "Ifi. 22:12"
+    },
+    {
+      "id": 136,
+      "title": "Ki enyin ki o mura sile; nitori ni wakati ti enyin ko ro tele li Omo-eniyan yio de.",
+      "category": "ADETI OLUWA",
+      "meter": "8.7.8.7.",
+      "scripture": "Mat. 24:44"
+    },
+    {
+      "id": 137,
+      "title": "Ife gbogbo orile ede yio si de.",
+      "category": "ADETI OLUWA",
+      "meter": "8.7.8.7.D.",
+      "scripture": "Hag. 2:7"
+    },
+    {
+      "id": 138,
+      "title": "Olorun nikan li okan mi duro je de; lati odo Re wa ni igbala mi.",
+      "category": "ADETI OLUWA",
+      "meter": "7.7.7.7.",
+      "scripture": "OD. 62:1"
+    },
+    {
+      "id": 139,
+      "title": "Emi o si tun pada.",
+      "category": "ADETI OLUWA",
+      "meter": "7.7.7.7.D.",
+      "scripture": "Jn. 14:3"
+    },
+    {
+      "id": 140,
+      "title": "O mbo, lati se idajo aye.",
+      "category": "ADETI OLUWA",
+      "meter": "L.M.",
+      "scripture": "OD. 96:13"
+    },
+    {
+      "id": 141,
+      "title": "Ji iwo Eniti o sun.",
+      "category": "ADETI OLUWA",
+      "meter": "8.7.8.7.8.7.",
+      "scripture": "Efe. 5:14"
+    },
+    {
+      "id": 142,
+      "title": "Oru bukoja tan, ile si fere mo.",
+      "category": "ADETI OLUWA",
+      "meter": "6.6.6.6.8.8.",
+      "scripture": "Rom. 13:12"
+    },
+    {
+      "id": 143,
+      "title": "Kiyesi i, emi mbo kankan",
+      "category": "ADETI OLUWA",
+      "meter": "C.M.",
+      "scripture": "Ifi. 22:7"
+    },
+    {
+      "id": 144,
+      "title": "Wakati mbo, ninu eyiti gbogbo awon ti o wa ni isa oku yio gbo ohun Re, Won si jade wa.",
+      "category": "IDABO OLUWA",
+      "meter": "8.7.8.7.4.7.",
+      "scripture": "Jn. 5:28-29"
+    },
+    {
+      "id": 145,
+      "title": "Gbogbo oju ni yio ri i.",
+      "category": "IDABO OLUWA",
+      "meter": "S.M.",
+      "scripture": "Ifi. 1:7"
+    },
+    {
+      "id": 146,
+      "title": "Tani Oba ogo yi?",
+      "category": "IDABO OLUWA",
+      "meter": "7.7.7.7.",
+      "scripture": "OD. 24:8"
+    },
+    {
+      "id": 147,
+      "title": "E pese Okan nyin sile-",
+      "category": "IBI KRISTI",
+      "meter": "C.M.",
+      "scripture": "I Sam. 7:3"
+    },
+    {
+      "id": 148,
+      "title": "Ogo ni fun Olorun loke orun.",
+      "category": "IBI KRISTI",
+      "meter": "8.8.8.6.8.8.8.8. & Ref.",
+      "scripture": "Lk. 2:14"
+    },
+    {
+      "id": 149,
+      "title": "Sa wo o, mo mu ihinrere ayo nla fun yin wa.",
+      "category": "IBI KRISTI",
+      "meter": "10.10.10.D.",
+      "scripture": "Lk.2:10"
+    },
+    {
+      "id": 150,
+      "title": "Awa si wa lati f‘ori bale fun.",
+      "category": "IBI KRISTI",
+      "meter": "8.7.8.7.4.7.",
+      "scripture": "Mat. 2:2"
+    },
+    {
+      "id": 151,
+      "title": "Nitori a bi Omo kan fun wa, a fi Omo kunrin kan fun wa.",
+      "category": "IBI KRISTI",
+      "meter": "7777.7777.77.",
+      "scripture": "Isa. 9:6"
+    },
+    {
+      "id": 152,
+      "title": "Oluwa joba",
+      "category": "IBI KRISTI",
+      "meter": "C.M.",
+      "scripture": "OD. 97:1"
+    },
+    {
+      "id": 153,
+      "title": "A oma pe Oruko Re ni Imanueli",
+      "category": "IBI KRISTI",
+      "meter": "C.M. & Ref.",
+      "scripture": "Mat. 1:23"
+    },
+    {
+      "id": 154,
+      "title": "Eje ki a lo tara si Bethlehem.",
+      "category": "IBI KRISTI",
+      "meter": "6.6.10.5.6. & Ref.",
+      "scripture": "Lk. 2:15"
+    },
+    {
+      "id": 155,
+      "title": "IWO Betlehemu, IWO ko kere julo nin ’awon Omo alade Juda.",
+      "category": "IBI KRISTI",
+      "meter": "8.7.8.7.",
+      "scripture": "Mat. 2:6"
+    },
+    {
+      "id": 156,
+      "title": "Nigbati nwon si ri irawo na, nwon yo ayo nlanla.",
+      "category": "IBI KRISTI",
+      "meter": "7.7.7.7.7.7.",
+      "scripture": "Mat. 2:10"
+    },
+    {
+      "id": 157,
+      "title": "Nitori a bi Olugbala fun yin loni ni ilu Dafidi, ti ise Kristi Oluwa.",
+      "category": "IBI KRISTI",
+      "meter": "C.M.",
+      "scripture": "Lk. 2:11"
+    },
+    {
+      "id": 158,
+      "title": "A bi Olugbala fun yin loni ti ise Kristi Oluwa.",
+      "category": "IBI KRISTI",
+      "meter": "8.7.8.7.D.",
+      "scripture": "Lk. 2:11"
+    },
+    {
+      "id": 159,
+      "title": "Gbogbo ahon ni ki o ma jewo pe, Jesu Kristi ni Oluwa.",
+      "category": "IBI KRISTI",
+      "meter": "10.8.10.8.",
+      "scripture": "Fili. 2:11"
+    },
+    {
+      "id": 160,
+      "title": "A ti li aye alafia; ife inu rere si eniyan.",
+      "category": "IBI KRISTI",
+      "meter": "8.7.8.7.",
+      "scripture": "Lk. 2:14"
+    },
+    {
+      "id": 161,
+      "title": "Lati wasu ihinrere fun awon otosi, lati se awotan awon onirobinuje Okan, lati kede idasile fun awon igbekun.",
+      "category": "ORIN IBI ATI ISE JESU",
+      "meter": "C.M.",
+      "scripture": "Isa. 61:1"
+    },
+    {
+      "id": 162,
+      "title": "Nwon si wa logan, nwon si ri Omoo OWO na. O dubule ninu ibuje eran.",
+      "category": "ORIN IBI ATI ISE JESU",
+      "meter": "6.6.8.6.6.8.",
+      "scripture": "Lk. 2:16"
+    },
+    {
+      "id": 163,
+      "title": "Awa ti ri irawo Re ni ila orun, Awa si wa lati f’oribale fun u.",
+      "category": "ORIN IBI ATI ISE JESU",
+      "meter": "11.10.11.10",
+      "scripture": "Mat. 2:2"
+    },
+    {
+      "id": 164,
+      "title": "Awao mayo, inu wayio si ma dun",
+      "category": "ORIN IBI ATI ISE JESU",
+      "meter": "8.7.8.7.8.7.",
+      "scripture": "OD. 118:24"
+    },
+    {
+      "id": 165,
+      "title": "A wa si wa foribale fun",
+      "category": "ORIN IBI ATI ISE JESU",
+      "meter": "8.7.8.7.8.7.",
+      "scripture": "Mat. 2:2"
+    },
+    {
+      "id": 166,
+      "title": "Mo mu ihin ayo nla fun nyin wa.",
+      "category": "ORIN IBI ATI ISE JESU",
+      "meter": "L.M.",
+      "scripture": "Lk. 2:10"
+    },
+    {
+      "id": 167,
+      "title": "Olorun si li Oro na, Oro na si di ara.",
+      "category": "ORIN IBI ATI ISE JESU",
+      "meter": "7.6.7.6.D.",
+      "scripture": "Jn. 1:1,14"
+    },
+    {
+      "id": 168,
+      "title": "Ogo ni fun Olorun loke Orun.",
+      "category": "ORIN IBI ATI ISE JESU",
+      "meter": "7.7.7.7.",
+      "scripture": "Lk. 2:14"
+    },
+    {
+      "id": 169,
+      "title": "Emi Mimo yio to O wa, ati agbara Oga-Ogo yio siji bo O.",
+      "category": "ORIN IBI ATI ISE JESU",
+      "meter": "8.7.8.7.",
+      "scripture": "Lk. 1:35"
+    },
+    {
+      "id": 170,
+      "title": "Omo Alade Alafia",
+      "category": "ORIN IBI ATI ISE JESU",
+      "meter": "7.7.7.7.",
+      "scripture": "Isa. 9:6"
+    },
+    {
+      "id": 171,
+      "title": "Ki a le ma yin Olorun l’ogo li ohun gbogbo nipa Jesu Kristi",
+      "category": "ORIN ODUN TITUN",
+      "meter": "7.5.7.5. D.",
+      "scripture": "I Pet. 4:11"
+    },
+    {
+      "id": 172,
+      "title": "Nigba die ewe, e o si ri mi.",
+      "category": "ORIN ODUN TITUN",
+      "meter": "D.S.M.",
+      "scripture": "Jn. 16:16"
+    },
+    {
+      "id": 173,
+      "title": "Igba mi mbe li OWO Re.",
+      "category": "ORIN ODUN TITUN",
+      "meter": "S.M.",
+      "scripture": "OD. 31:15"
+    },
+    {
+      "id": 174,
+      "title": "Bakanna ni IWO, odun Re ko lopin",
+      "category": "ORIN ODUN TITUN",
+      "meter": "7.6.7.6.D.",
+      "scripture": "OD. 102:27"
+    },
+    {
+      "id": 175,
+      "title": "Ko wa lati ma ka iye ojo wa, ki a lefi okan wa sipa Ogbon.",
+      "category": "ORIN ODUN TITUN",
+      "meter": "8.7.8.7.",
+      "scripture": "OD. 90:12"
+    },
+    {
+      "id": 176,
+      "title": "Oluwa, IWO li o ti nse ibujoko wa lati irandiron.",
+      "category": "ORIN ODUN TITUN",
+      "meter": "CM.",
+      "scripture": "OD. 90:1"
+    },
+    {
+      "id": 177,
+      "title": "Nje Oluwa niyio ma se Olorun mi.",
+      "category": "ORIN ODUN TITUN",
+      "meter": "C.M.",
+      "scripture": "Gen. 28:21"
+    },
+    {
+      "id": 178,
+      "title": "IWO ma beru, nitori mo wa pelu re.",
+      "category": "ORIN ODUN TITUN",
+      "meter": "11.11.11.11. & Ref.",
+      "scripture": "Isa. 41:10"
+    },
+    {
+      "id": 179,
+      "title": "Olorun si wipe,..... Ki nwon ma wafun ami, akoko ojo ati fun Odun.",
+      "category": "ORIN ODUN TITUN",
+      "meter": "8.7.8.7.4.7.",
+      "scripture": "Gen. 1:14"
+    },
+    {
+      "id": 180,
+      "title": "Kili emi nyin?",
+      "category": "ORIN ODUN TITUN",
+      "meter": "7.7.7.7.D.",
+      "scripture": "Jak.4:15"
+    },
+    {
+      "id": 181,
+      "title": "Je ki ise Re ki o han si awon Omo-odo Re.",
+      "category": "ORIN ODUN TITUN",
+      "meter": "C.M.",
+      "scripture": "OD. 90:16"
+    },
+    {
+      "id": 182,
+      "title": "Alaye, alaye on ni yio yin O, bi mo ti nse loniyi.",
+      "category": "ORIN ODUN TITUN",
+      "meter": "7.7.7.7.",
+      "scripture": "Isa. 38:19"
+    },
+    {
+      "id": 183,
+      "title": "O si pe oruko re ni Ebeneseri wipe: Titi de ihin li Oluwa ran wa L’OWO.",
+      "category": "ORIN ODUN TITUN",
+      "meter": "D.L.M.",
+      "scripture": "I Sam. 7:12"
+    },
+    {
+      "id": 184,
+      "title": "Mu mi mo ona ti emi iba ma to.",
+      "category": "ORIN ODUN TITUN",
+      "meter": "CM",
+      "scripture": "OD. 143:8"
+    },
+    {
+      "id": 185,
+      "title": "E fi iyin fun Oluwa.",
+      "category": "ORIN ODUN TITUN",
+      "meter": "L.M",
+      "scripture": "OD. 106:1"
+    },
+    {
+      "id": 186,
+      "title": "Olorun si wipe, ki imole ki o wa L’ofurufu fun ami, fun akoko, fun ojo, ati fun odun.",
+      "category": "ORIN ODUN TITUN",
+      "meter": "C.M.",
+      "scripture": "Gen. 1:14"
+    },
+    {
+      "id": 187,
+      "title": "Igba mi mbe li OWO re.",
+      "category": "ORIN ODUN TITUN",
+      "meter": "7.7.7.7.",
+      "scripture": "OD. 31:15"
+    },
+    {
+      "id": 188,
+      "title": "Eyipada kuro ninu ona buburu nyin; nitori kini eyin o seku.",
+      "category": "IPE SI IRONUPIWADA",
+      "meter": "7.7.7.7.D.",
+      "scripture": "Esek. 33:11"
+    },
+    {
+      "id": 189,
+      "title": "Nitori ti Oluwa mbo wa se idajo aye",
+      "category": "IPE SI IRONUPIWADA",
+      "meter": "6.5.9.14.9. & Ref.",
+      "scripture": "OD. 96:13"
+    },
+    {
+      "id": 190,
+      "title": "Nitoriti O mbo wa se idajo aye.",
+      "category": "IPE SI IRONUPIWADA",
+      "meter": "8.8.8.",
+      "scripture": "I Kro. 16:33"
+    },
+    {
+      "id": 191,
+      "title": "Nitorina awon eniyan buburu ki yio dide duro ni idajo.",
+      "category": "IPE SI IRONUPIWADA",
+      "meter": "L.M.",
+      "scripture": "OD. 1:5"
+    },
+    {
+      "id": 192,
+      "title": "Nitori ailabawon li ebun ati ipe Olorun.",
+      "category": "IPE SI IRONUPIWADA",
+      "meter": "11.11.11.9 & Ref.",
+      "scripture": "Rom 11:29"
+    },
+    {
+      "id": 193,
+      "title": "Pe Kristi Jesu wa si aye lati gba eleese la.",
+      "category": "IPE SI IRONUPIWADA",
+      "meter": "7.6.8.6.7.6.11. & Ref.",
+      "scripture": "I Tim. 1:15"
+    },
+    {
+      "id": 194,
+      "title": "Ma LO, ma si tun d'ese mo",
+      "category": "IPE SI IRONUPIWADA",
+      "meter": "8.7.8.7. & Ref.",
+      "scripture": "Jn. 8:11"
+    },
+    {
+      "id": 195,
+      "title": "E wa s’odo mi gbogbo Enyin ti n sise, Emi o si fi isimi fun yin.",
+      "category": "IPE SI IRONUPIWADA",
+      "meter": "6.6.6.5. & Ref.",
+      "scripture": "Mat. 11:28"
+    },
+    {
+      "id": 196,
+      "title": "Loni, bi enyin ba gbo ohun Re e mase se aya yin le.",
+      "category": "IPE SI IRONUPIWADA",
+      "meter": "7.8.7. & Ref.",
+      "scripture": "Heb. 4:7"
+    },
+    {
+      "id": 197,
+      "title": "A se bi O ti wi tan, aye si mbe sibe.",
+      "category": "IPE SI IRONUPIWADA",
+      "meter": "10.10.10.",
+      "scripture": "Lk. 14:22"
+    },
+    {
+      "id": 198,
+      "title": "Jesu ti Nasareti li o nkoja",
+      "category": "IPE SI IRONUPIWADA",
+      "meter": "8.8.8.8.8.9.8.9.",
+      "scripture": "Lk. 18:37"
+    },
+    {
+      "id": 199,
+      "title": "Loni bi enyin ba gbo ohun Re, e mape se aya nyin le.",
+      "category": "IPE SI IRONUPIWADA",
+      "meter": "6.4.6.4.",
+      "scripture": "OD. 95:7-8"
+    },
+    {
+      "id": 200,
+      "title": "Eniti o ba si to Mi wa, Emi ki yio taa nu, bi o ti wu ki o ri.",
+      "category": "IPE SI IRONUPIWADA",
+      "meter": "7.6.7.6.",
+      "scripture": "Jn. 6:37"
+    },
+    {
+      "id": 201,
+      "title": "E teti lele, ki e wa S’odo mi.",
+      "category": "IPE SI IRONUPIWADA",
+      "meter": "7.7.7.7.",
+      "scripture": "Isa. 55:3"
+    },
+    {
+      "id": 202,
+      "title": "Enikeni ti o ba sife, ki o gba omi iye na lo fe",
+      "category": "IPE SI IRONUPIWADA",
+      "meter": "8.7.8.7.11.",
+      "scripture": "Ifi- 22:17"
+    },
+    {
+      "id": 203,
+      "title": "Israeli, yipada si Oluwa Olorun Re.",
+      "category": "IPE SI IRONUPIWADA",
+      "meter": "8.6.8.6.4.",
+      "scripture": "Hos. 14:1"
+    },
+    {
+      "id": 204,
+      "title": "E wa nitori ohun gbogbo fetan.",
+      "category": "IPE SI IRONUPIWADA",
+      "meter": "L.M.",
+      "scripture": "Lk. 14:17"
+    },
+    {
+      "id": 205,
+      "title": "Oluwa-odo Re ni mo sapamo si.",
+      "category": "IPE SI IRONUPIWADA",
+      "meter": "7.7.7.D.",
+      "scripture": "OD. 143:9"
+    },
+    {
+      "id": 206,
+      "title": "Nigbati o ba wo o, yio ye.",
+      "category": "IPE SI IRONUPIWADA",
+      "meter": "12.9.12.9. & Ref.",
+      "scripture": "Num. 21:8"
+    },
+    {
+      "id": 207,
+      "title": "Filipi SO fun pe, “Wa wo O”.",
+      "category": "IPE SI IRONUPIWADA",
+      "meter": "11.11.11.7. & Ref.",
+      "scripture": "Jn. 1:46"
+    },
+    {
+      "id": 208,
+      "title": "Nigbati o ba wo o, Yio ye.",
+      "category": "IPE SI IRONUPIWADA",
+      "meter": "11.9.11.9. & Ref.",
+      "scripture": "Num. 21:8"
+    },
+    {
+      "id": 209,
+      "title": "Eje Jesu Kristi Omo Re ni nwe wa nu kuro ninu ese gbogbo.",
+      "category": "IPE SI IRONUPIWADA",
+      "meter": "7.6.7.6.D. & Ref.",
+      "scripture": "I Jn. 1:7"
+    },
+    {
+      "id": 210,
+      "title": "Nitori Olorun fe araye tobe ge, ti o fi Ome bibi Re kan soso fun ni",
+      "category": "IPE ATI IGBALA",
+      "meter": "7.7.8.7.6.7.8.7. & Ref.",
+      "scripture": "Jn. 3:16"
+    },
+    {
+      "id": 211,
+      "title": "Eniti o ba TO mi wa, Emi k i yio taanu bi o ti wu ki o ri",
+      "category": "IPE ATI IGBALA",
+      "meter": "S.M.&Rcf.",
+      "scripture": "Jn 6:17"
+    },
+    {
+      "id": 212,
+      "title": "Nje gbogbo eniti ongbe ngbe, e wa si ibi omi.",
+      "category": "IPE ATI IGBALA",
+      "meter": "L.M.",
+      "scripture": "Isa. 55:1"
+    },
+    {
+      "id": 213,
+      "title": "E wa SODO mi gbogbo enyin ti nsise, ti a si di eru wuwo le lori",
+      "category": "IPE ATI IGBALA",
+      "meter": "7.7.7.7.D.",
+      "scripture": "Mat. 11:28"
+    },
+    {
+      "id": 214,
+      "title": "E wa sodo mi gbogbo enyin ti nsise, ti a si di eru wuwo le lori Emi o si fi isimi fun nyin.",
+      "category": "IPE ATI IGBALA",
+      "meter": "9.9.9.6.D.",
+      "scripture": "Mat. 11:28"
+    },
+    {
+      "id": 215,
+      "title": "Bi enikeni ba nsin mi, ki o ma to mi lehin",
+      "category": "IPE ATI IGBALA",
+      "meter": "9.8.10.8. & Ref.",
+      "scripture": "Jn. 12:26"
+    },
+    {
+      "id": 216,
+      "title": "E ba Olorun laja.",
+      "category": "IPE ATI IGBALA",
+      "meter": "12.11.12.11. & Ref.",
+      "scripture": "II Kor. 5:20"
+    },
+    {
+      "id": 217,
+      "title": "Nitori ailabawon li ebun ati ipe Olorun.",
+      "category": "IPE ATI IGBALA",
+      "meter": "7.10.7.7.& Ref.",
+      "scripture": "Rom. 11:29"
+    },
+    {
+      "id": 218,
+      "title": "Nitori bayi li Oluwa wi fun ile Isreali, e wa mi, enyin o si ye.",
+      "category": "IPE ATI IGBALA",
+      "meter": "8.7.8.7.4.7.",
+      "scripture": "Amo. 5:4"
+    },
+    {
+      "id": 219,
+      "title": "Bi enyin o ba gbo ohun re, e ma se aya nyin le.",
+      "category": "IPE ATI IGBALA",
+      "meter": "L.M.",
+      "scripture": "OD. 95:7,8"
+    },
+    {
+      "id": 220,
+      "title": "Eje Jesu Kristi Omo re ni n we wanu kuro ninu ese wa gbogbo.",
+      "category": "IPE ATI IGBALA",
+      "meter": "CM.",
+      "scripture": "I Jn. 1:7"
+    },
+    {
+      "id": 221,
+      "title": "E wa Oluwa nigbati e le ri i, Epe E nigbatio wa nitosi.",
+      "category": "IPE ATI IGBALA",
+      "meter": "7.7.7.7.",
+      "scripture": "Isa. 55:6"
+    },
+    {
+      "id": 222,
+      "title": "E jeki a se lala lati WO inu isimi na.",
+      "category": "IPE ATI IGBALA",
+      "meter": "S.M.",
+      "scripture": "Heb. 4:11"
+    },
+    {
+      "id": 223,
+      "title": "Nitori kini enyin o se ku, ile Israel?",
+      "category": "IPE ATI IGBALA",
+      "meter": "7.7.7.7.D.",
+      "scripture": "Esek. 18:31"
+    },
+    {
+      "id": 224,
+      "title": "Ema gba ara nyin niyanju lojojumo nigbati a npe loni.",
+      "category": "IPE ATI IGBALA",
+      "meter": "S.M.",
+      "scripture": "Heb. 3:13"
+    },
+    {
+      "id": 225,
+      "title": "Gbogbo eniti ongbe ngbe, e wa sibi omi",
+      "category": "IPE ATI IGBALA",
+      "meter": "C.M.",
+      "scripture": "Isa. 55:1"
+    },
+    {
+      "id": 226,
+      "title": "Emi ati lyawo wipe, Ma bo wa.",
+      "category": "IPE ATI IGBALA",
+      "meter": "S.M.",
+      "scripture": "Ifi. 22:17"
+    },
+    {
+      "id": 227,
+      "title": "E o si mo otito, otito yio si SO nyin di ominira.",
+      "category": "IPE ATI IGBALA",
+      "meter": "L.M.&Ref.",
+      "scripture": "Jn. 8:32"
+    },
+    {
+      "id": 228,
+      "title": "Nitori Omo mi yi ti ku, o si tun ye; O ti nu, a si ri i.",
+      "category": "IPE ATI IGBALA",
+      "meter": "9.8.9.7.& Rel .",
+      "scripture": "Lk. 15:24"
+    },
+    {
+      "id": 229,
+      "title": "Nigbati awa je elese. Kristi ku fun wa.",
+      "category": "IPE ATI IGBALA",
+      "meter": "12.12.12.13. & Ref.",
+      "scripture": "Rom. 5:8"
+    },
+    {
+      "id": 230,
+      "title": "A dari ese re ti o po ji o",
+      "category": "IPE ATI IGBALA",
+      "meter": "9.1.9.1. & Ref",
+      "scripture": "Lk. 7:47"
+    },
+    {
+      "id": 231,
+      "title": "A wa ti fi gbogbo re sile, awa si nto O lehin",
+      "category": "IPE ATI IGBALA",
+      "meter": "9.9.9.8 & Ref",
+      "scripture": "Mat. 19:27"
+    },
+    {
+      "id": 232,
+      "title": "Jeki nwon wipe, da awon eniyan re si, Oluwa, ma si se fi ini re fun egan.",
+      "category": "IPE ATI IGBALA",
+      "meter": "7.7.7.",
+      "scripture": "Joe. 2:17"
+    },
+    {
+      "id": 233,
+      "title": "Nitorina ejeki a wa si ibi ite ore-ofe pelu igboya ,",
+      "category": "IPE ATI IGBALA",
+      "meter": "C.M.",
+      "scripture": "Heb. 4:16"
+    },
+    {
+      "id": 234,
+      "title": "Olorun san fun mi emi elese",
+      "category": "IPE ATI IGBALA",
+      "meter": "7.7.7.7.",
+      "scripture": "Lk. 18:13"
+    },
+    {
+      "id": 235,
+      "title": "Bojuwo mi, ki O si sanu fun mi.",
+      "category": "IPE ATI IGBALA",
+      "meter": "S.M.",
+      "scripture": "OD. 119:132"
+    },
+    {
+      "id": 236,
+      "title": "Olorun sanu fun mi, emi elese.",
+      "category": "IPE ATI IGBALA",
+      "meter": "C.M.",
+      "scripture": "Lk. 18:13"
+    },
+    {
+      "id": 237,
+      "title": "Sa wo o, awa to O wa nitori IWO li Oluwa Olorun wa.",
+      "category": "IPE ATI IGBALA",
+      "meter": "8.8.8.D.",
+      "scripture": "Jer. 3:22"
+    },
+    {
+      "id": 238,
+      "title": "Nitori oruko Re, dari ese miji.",
+      "category": "IPE ATI IGBALA",
+      "meter": "6.4.6.4.6.6.6.4.",
+      "scripture": "OD. 25:11"
+    },
+    {
+      "id": 239,
+      "title": "Enikeni ti o to mi wa, Emi kiyio ta a nu, bi o ti wu ko ri.",
+      "category": "IPE ATI IGBALA",
+      "meter": "8.8.8.6,",
+      "scripture": "Jn. 6:37"
+    },
+    {
+      "id": 240,
+      "title": "E mase je ki okan nyin daru.",
+      "category": "IPE ATI IGBALA",
+      "meter": "7.7.7.7.",
+      "scripture": "Jn. 14:1"
+    },
+    {
+      "id": 241,
+      "title": "Gbo adura mi Oluwa, ki o sije ki igbe mi ki o wa sodo Re.",
+      "category": "IPE ATI IGBALA",
+      "meter": "7.6.7.6.D. & Ref.",
+      "scripture": "OD. 102:1"
+    },
+    {
+      "id": 242,
+      "title": "Fa mi, awa yo sare to O.",
+      "category": "IPE ATI IGBALA",
+      "meter": "10.7.10.7. & Ref.",
+      "scripture": "O.Sol. 1:4"
+    },
+    {
+      "id": 243,
+      "title": "Lati wasu idasile fun awon igbekun.",
+      "category": "IPE ATI IGBALA",
+      "meter": null,
+      "scripture": "Lk. 4:18"
+    },
+    {
+      "id": 244,
+      "title": "Lehin igbati o ti ru ebo kan fun ese titi lae, ojoko li OWO Otun Olorun.",
+      "category": "IPE ATI IGBALA",
+      "meter": "S.M.",
+      "scripture": "Heb. 10:12"
+    },
+    {
+      "id": 245,
+      "title": "Eyipada kuro ninu ona buburu nyin, nitori kini enyin o se ku.",
+      "category": "IPE ATI IGBALA",
+      "meter": "C.M.",
+      "scripture": "Esek. 33:11"
+    },
+    {
+      "id": 246,
+      "title": "E wa sodo mi gbogbo enyin ti nsise, emi o si fi isimi fun yin.",
+      "category": "IPE ATI IGBALA",
+      "meter": "L.M",
+      "scripture": "Mat. 11:28"
+    },
+    {
+      "id": 247,
+      "title": "Olorun sanu fun mi, emi elese.",
+      "category": "IPE ATI IGBALA",
+      "meter": "7.7.7.7.7.7",
+      "scripture": "Lk. 18:13"
+    },
+    {
+      "id": 248,
+      "title": "Nitori ife Kristi nro wa.",
+      "category": "IPE ATI IGBALA",
+      "meter": "S.M",
+      "scripture": "IIKor. 5:14"
+    },
+    {
+      "id": 249,
+      "title": "Oluwa, sanu fun mi, nitori ailera mi.",
+      "category": "IPE ATI IGBALA",
+      "meter": "8.8.8.D.",
+      "scripture": "OD. 6:2"
+    },
+    {
+      "id": 250,
+      "title": "Emi o fe O, Oluwa agbara mi",
+      "category": "IPE ATI IGBALA",
+      "meter": "L.M",
+      "scripture": "OD. 18:1"
+    },
+    {
+      "id": 251,
+      "title": "Tali Olorun bi IWO ti o ndari Aise dede ji.",
+      "category": "IPE ATI IGBALA",
+      "meter": "8.8.8.D.",
+      "scripture": "Mika 7:18"
+    },
+    {
+      "id": 252,
+      "title": "Ibukun ni fun awon ti a dari Aisedede Won ji, ti a si bo ese won mole.",
+      "category": "IPE ATI IGBALA",
+      "meter": "L.M & Ref",
+      "scripture": "OD. 32:1"
+    },
+    {
+      "id": 253,
+      "title": "Bi iwo ba rewesi li OJO iponju, agbara re ko to nkan.",
+      "category": "IPE ATI IGBALA",
+      "meter": "7.6.7.7. & Ref.",
+      "scripture": "Owe 24:10"
+    },
+    {
+      "id": 254,
+      "title": "Isun kan yio ,si sile fun ese ati iwa aimo.",
+      "category": "IPE ATI IGBALA",
+      "meter": "CM.",
+      "scripture": "Sek. 13:1"
+    },
+    {
+      "id": 255,
+      "title": "Eyi ha ise akoko ati gba fadaka ati lati gba ASO;",
+      "category": "IPE ATI IGBALA",
+      "meter": "7.6.7.6.D. & Ref.",
+      "scripture": "II A. Oba 5:26"
+    },
+    {
+      "id": 256,
+      "title": "Bere ohun ti Emi o fi fun o.",
+      "category": "IPE ATI IGBALA",
+      "meter": "L.M.",
+      "scripture": "IA. Qba 3:5"
+    },
+    {
+      "id": 257,
+      "title": "A won ti o ti gba opolopo ore Ore Ofe ati ebun ododo yio joba ninu iye.",
+      "category": "IPE ATI IGBALA",
+      "meter": "C.M.",
+      "scripture": "Rom. 5:17"
+    },
+    {
+      "id": 258,
+      "title": "Jesu Oluf'okan mi",
+      "category": "IGBEKELE ATI ITUNU",
+      "meter": "7.7.7.7.D.",
+      "scripture": "OD. 143:9"
+    },
+    {
+      "id": 259,
+      "title": "E mayo ninu Oluwa nigba gbogbo, mo si tun wi, “E mayo.”",
+      "category": "AYO ATI ISIN",
+      "meter": "9.8.9.8. & Ref.",
+      "scripture": "Fili. 4:4"
+    },
+    {
+      "id": 260,
+      "title": "Awa ni alagbawi kan lodo Baba, Jesu Kristi Olododo.",
+      "category": "ORE-OFE ATI IGBALA",
+      "meter": "6.6.6.6.8.8.",
+      "scripture": "I Jn. 2:1"
+    },
+    {
+      "id": 261,
+      "title": "Ore ofe Jesu Kristi Oluwa ki o pelu nyin.",
+      "category": "ORE-OFE ATI IGBALA",
+      "meter": "S.M. & Ref.",
+      "scripture": "IKor. 16:23"
+    },
+    {
+      "id": 262,
+      "title": "Ki ise nipa ise ti awa se ninu ododo, sugbon gegebi anu Re li o gba wa la.",
+      "category": "ORE-OFE ATI IGBALA",
+      "meter": "D.L.M.",
+      "scripture": "Titu 3:5"
+    },
+    {
+      "id": 263,
+      "title": "Enyin si nyo ayo ti a ko lefi enu SO ti o si kunfun ogo.",
+      "category": "AYO ATI ISIN",
+      "meter": "9.1.9.1. & Ref.",
+      "scripture": "I Pet. 1:8"
+    },
+    {
+      "id": 264,
+      "title": "Olori Alufa to ba ni kedun ni inu ailera wa.",
+      "category": "ORE-OFE ATI IGBALA",
+      "meter": "C.M.",
+      "scripture": "Heb. 4:15"
+    },
+    {
+      "id": 265,
+      "title": "Ibukun nifun Okunrin na ti o wa ogbon ri.",
+      "category": "ORE-OFE ATI IGBALA",
+      "meter": "L.M.",
+      "scripture": "Owe 3:13"
+    },
+    {
+      "id": 266,
+      "title": "Pa oju Re mo kuro lara ese mi ki iwo ki o si nu gbogbo aisedede mi nu kuro.",
+      "category": "ADURA IDARIJI",
+      "meter": "7.7.7.7.7.7",
+      "scripture": "OD. 51:9"
+    },
+    {
+      "id": 267,
+      "title": "A won oke nla ati awon oke Kekeke yio bu si orin niwaju yin.",
+      "category": "AYO ATI ISIN",
+      "meter": "7.6.7.6.7.6.D.",
+      "scripture": "Isa. 55:12"
+    },
+    {
+      "id": 268,
+      "title": "Ore-ofe a ti fi gba yin la nipa igbagbo",
+      "category": "ORE-OFE ATI IGBALA",
+      "meter": "7.6.8.6.7.6.7.6.",
+      "scripture": "Efe. 2:8"
+    },
+    {
+      "id": 269,
+      "title": "Isun kan yio si silefun ese ati fun iwa aimo.",
+      "category": "IWA MIMO",
+      "meter": "10.8.10.8. & Ref",
+      "scripture": "Sek. 13:1"
+    },
+    {
+      "id": 270,
+      "title": "Nigbati okan ninu WON ripe a mu on larada o pada, o si yin Olorun l’ogo.",
+      "category": "IWA MIMO",
+      "meter": "10.10.10.10 & Ref.",
+      "scripture": "Lk. 17:15"
+    },
+    {
+      "id": 271,
+      "title": "Nigbati awa je elese, Kristi ku fun wa.",
+      "category": "IWA MIMO",
+      "meter": "10.9.10.9.D.",
+      "scripture": "Rom. 5:8"
+    },
+    {
+      "id": 272,
+      "title": "Ki a si gbe Olorun Igbala mi soke.",
+      "category": "IWA MIMO",
+      "meter": "6.6.10.D. & Ref.",
+      "scripture": "OD. 18:46"
+    },
+    {
+      "id": 273,
+      "title": "Enikeni ti o ba to mi wa, Emi ki yio taa nu bi o ti wu ki o ri.",
+      "category": "ADURA ATI IBEBE",
+      "meter": "12.11.12.12. & Ref.",
+      "scripture": "Jn. 6:37"
+    },
+    {
+      "id": 274,
+      "title": "Olufe mi ni temi, emi si ni Tirpe.",
+      "category": "ORE-OFE ATI IGBALA",
+      "meter": "11.11.11.11. & Ref",
+      "scripture": "O. Sol 2:16"
+    },
+    {
+      "id": 275,
+      "title": "Ore-ofe li a fi gba yin la",
+      "category": "ORE-OFE ATI IGBALA",
+      "meter": "10.10.9.9.& Ref.",
+      "scripture": "Efe. 2:8"
+    },
+    {
+      "id": 276,
+      "title": "Okari mi nfa nitoto, o tile pe ongbe fun agbala Oluwa: aya mi ati ara mi nkigbe si Olorun alaye.",
+      "category": "IRONUPIWADA ATI IDARIJI",
+      "meter": "S.M.",
+      "scripture": "OD. 84:2"
+    },
+    {
+      "id": 277,
+      "title": "Bikosepe a tun eniyan bi nipa omi ati nipa Emi on ki yoo le WO ijoba Olorun.",
+      "category": "ATUNBI",
+      "meter": "C.M.",
+      "scripture": "Jn. 3:5"
+    },
+    {
+      "id": 278,
+      "title": "Omokonrin, tujuka, a dari ese re ji o.",
+      "category": "IRONUPIWADA ATI IDARIJI",
+      "meter": "C.M.",
+      "scripture": "Mat. 9:2"
+    },
+    {
+      "id": 279,
+      "title": "A WON omo Israeli si wi fun Oluwa pe, A wa ti se: ohunkohun ti o ba to li oju re ni ki ofi wa se; sa gba wa li oniyi, awa be o.",
+      "category": "IRONUPIWADA ATI IDARIJI",
+      "meter": "L.M.",
+      "scripture": "A. Oni. 10:15"
+    },
+    {
+      "id": 280,
+      "title": "Olorun sanu fun elese",
+      "category": "IRONUPIWADA ATI IDARIJI",
+      "meter": "C.M.",
+      "scripture": "Lk. 18:13"
+    },
+    {
+      "id": 281,
+      "title": "Wa, eniyan mi.",
+      "category": "IDAPO MIMO",
+      "meter": "S.M.",
+      "scripture": "Isa. 26:20"
+    },
+    {
+      "id": 282,
+      "title": "Emi korira ara mi, mo si ronupiwada se toto ninu ekuru ati eru.",
+      "category": "IRONUPIWADA ATI IDARIJI",
+      "meter": "S.M.",
+      "scripture": "Job 42:6"
+    },
+    {
+      "id": 283,
+      "title": "Enyin to tijina rere nigba atijo ri li a mu yin sunmo tosi nipa eje Kristi.",
+      "category": "ORE-OFE ATI IGBALA",
+      "meter": "8.8.7. & Ref.",
+      "scripture": "Efe. 2:13"
+    },
+    {
+      "id": 284,
+      "title": "Isun kan yio si silefun ati fun iwa aimo",
+      "category": "IRAPADA ATI EJE KRISTI",
+      "meter": "C.M. & Ref.",
+      "scripture": "Sek. 13:1"
+    },
+    {
+      "id": 285,
+      "title": "O fi orin titun si mi li enu",
+      "category": "IRAPADA ATI EJE KRISTI",
+      "meter": "C.M. & Ref.",
+      "scripture": "OD, 40:3"
+    },
+    {
+      "id": 286,
+      "title": "Wo o! emi duro ti ilekun emi si nkankun",
+      "category": "IPE SI ESE",
+      "meter": "7.7.6.6s",
+      "scripture": "Ifi. 3:20"
+    },
+    {
+      "id": 287,
+      "title": "Ati ninu olanla Re ma gesin lo .",
+      "category": "OSE MIMO",
+      "meter": "L.M.",
+      "scripture": "OD. 45:4"
+    },
+    {
+      "id": 288,
+      "title": "Hosanna fun Omo Dafidi",
+      "category": "OSE MIMO",
+      "meter": "7.6.7.6.D.",
+      "scripture": "Mat. 21:9"
+    },
+    {
+      "id": 289,
+      "title": "Lati enu awon omo owo ati omo omu ni Iwo ti mu iyin pe",
+      "category": "OSE MIMO",
+      "meter": "7.7.7.7. & Ref.",
+      "scripture": "Mat. 21:16"
+    },
+    {
+      "id": 290,
+      "title": "Yo gidigidi, iwo omobinrin Sioni, ho, iwo omobinrin Jerusalem, kiyesi i, oba re mbo wa sodo re.",
+      "category": "OSE MIMO",
+      "meter": "8.8.8.D.",
+      "scripture": "Sek. 9:9"
+    },
+    {
+      "id": 291,
+      "title": "Hosanna fun Omo Dafidi",
+      "category": "OSE MIMO",
+      "meter": "C.M.",
+      "scripture": "Mat.21:9"
+    },
+    {
+      "id": 292,
+      "title": "Nitori irapada okan WON iyebiye ni.",
+      "category": "IRAPADA ATI EJE KRISTI",
+      "meter": "9.8.9.8. & Ref.",
+      "scripture": "OD. 49:8"
+    },
+    {
+      "id": 293,
+      "title": "Won o ma wo Eni ti agun li OKO",
+      "category": "IRAPADA ATI EJE KRISTI",
+      "meter": "11.8.11.9. & Ref.",
+      "scripture": "Jn. 19:37"
+    },
+    {
+      "id": 294,
+      "title": "WON kigbe wipe, kan a mo agbelebu, kan a mo agbelebu.",
+      "category": "IJIYA ATI AGBELEBU KRISTI",
+      "meter": "9.6.10.7.& Ref.",
+      "scripture": "Jn. 19:6"
+    },
+    {
+      "id": 295,
+      "title": "Eniti On tikara Re fi ara Re Ru ese wa lori igi.",
+      "category": "IJIYA ATI AGBELEBU KRISTI",
+      "meter": "8.8.8.D.",
+      "scripture": "I Pet. 2:24"
+    },
+    {
+      "id": 296,
+      "title": "Kinla, enyin ko le ba mi sona ni wakati kan ?",
+      "category": "IJIYA ATI AGBELEBU KRISTI",
+      "meter": "7.7.7.D.",
+      "scripture": "Mat. 26:40"
+    },
+    {
+      "id": 297,
+      "title": "Nigbana ni Jesu ba Won wa si ibikan ti a npe ni Getsemane.",
+      "category": "IJIYA ATI AGBELEBU KRISTI",
+      "meter": "L.M.",
+      "scripture": "Mat. 26:36"
+    },
+    {
+      "id": 298,
+      "title": "O si wifun mi pe, O pari. Emi ni Alfa ati Omega, Ipinlese ati opin.",
+      "category": "IJIYA ATI AGBELEBU KRISTI",
+      "meter": "L.M.",
+      "scripture": "Ifi. 21:6"
+    },
+    {
+      "id": 299,
+      "title": "Sa ro ti Eniti O farada iru isoro-odi yi lati odo awon elese si ara won.",
+      "category": "IJIYA ATI AGBELEBU KRISTI",
+      "meter": "C.M.",
+      "scripture": "Heb. 12:3"
+    },
+    {
+      "id": 300,
+      "title": "On o ru aisedede won wonni.",
+      "category": "IJIYA ATI AGBELEBU KRISTI",
+      "meter": "8.7.8.7.D.",
+      "scripture": "Isa. 53:11"
+    },
+    {
+      "id": 301,
+      "title": "Emi nsokun nitori nkan wonyi; oju mi san omi sile.",
+      "category": "IJIYA ATI AGBELEBU KRISTI",
+      "meter": "L.M.",
+      "scripture": "E. Jer. 1:16"
+    },
+    {
+      "id": 302,
+      "title": "Eje Kristi iyebiye.",
+      "category": "IRAPADA ATI EJE KRISTI",
+      "meter": "6.5.6.5.",
+      "scripture": "I Pet. 1:19"
+    },
+    {
+      "id": 303,
+      "title": "Nigbati won de ibi ti a npe ni Agbari, nibe ni nwon gbe kan A mo agbelebu.",
+      "category": "IJIYA ATI AGBELEBU KRISTI",
+      "meter": "C.M.",
+      "scripture": "Lk. 23:33"
+    },
+    {
+      "id": 304,
+      "title": "E duro nihinyi ki e si ma Bami sona.",
+      "category": "IJIYA ATI AGBELEBU KRISTI",
+      "meter": "C.M.",
+      "scripture": "Mat. 26:38"
+    },
+    {
+      "id": 305,
+      "title": "Alabapin ninu iya Re.",
+      "category": "IJIYA ATI AGBELEBU KRISTI",
+      "meter": "C.M.",
+      "scripture": "Fili. 3:10"
+    },
+    {
+      "id": 306,
+      "title": "O pari.",
+      "category": "IJIYA ATI AGBELEBU KRISTI",
+      "meter": "8.7.8.7.4.7.",
+      "scripture": "Jn. 19:30"
+    },
+    {
+      "id": 307,
+      "title": "O fi emi Re lelefun awon agutan Re.",
+      "category": "IJIYA ATI AGBELEBU KRISTI",
+      "meter": "6.6.6.6.6.6.",
+      "scripture": "Jn. 10:11"
+    },
+    {
+      "id": 308,
+      "title": "Wo Odo-agutan Olorun. .",
+      "category": "IJIYA ATI AGBELEBU KRISTI",
+      "meter": "C.M.",
+      "scripture": "Jn. 1:36"
+    },
+    {
+      "id": 309,
+      "title": "Koju si Mi, ao si gba nyin la.",
+      "category": "IJIYA ATI AGBELEBU KRISTI",
+      "meter": "8.7.8.7.",
+      "scripture": "Isa. 45:22"
+    },
+    {
+      "id": 310,
+      "title": "Sugbon ki a mase ri pe, emi nsogo Biko se ninu agbelebu Jesu Kristi Oluwa wa.",
+      "category": "IJIYA ATI AGBELEBU KRISTI",
+      "meter": "L.M.",
+      "scripture": "Gal. 6:14"
+    },
+    {
+      "id": 311,
+      "title": "Opari.",
+      "category": "IJIYA ATI AGBELEBU KRISTI",
+      "meter": "S.M.",
+      "scripture": "Jn. 19:30"
+    },
+    {
+      "id": 312,
+      "title": "Ko ha kan nyin bi, gbogbo enyin ti nkoja?",
+      "category": "IYA JESU",
+      "meter": "5.5.11.D.",
+      "scripture": "E. Jer. 1:12."
+    },
+    {
+      "id": 313,
+      "title": "Wo o ki e si ri bi ibanuje kan ba wa. Bi ibanuje mi.",
+      "category": "IYA JESU",
+      "meter": "C.M. & Ref.",
+      "scripture": "E- Jer. 1:12."
+    },
+    {
+      "id": 314,
+      "title": "Baba Dariji won nitori ti n won Ko mo ohun ti nwon nse",
+      "category": "IYA JESU",
+      "meter": "7.7.7.6.",
+      "scripture": "Lk. 23:34."
+    },
+    {
+      "id": 315,
+      "title": "ITAN ORI AGBELEBU Won o ma wo eniti a gun li oko.",
+      "category": "IYA JESU",
+      "meter": "10.9",
+      "scripture": "Jn. 19:37"
+    },
+    {
+      "id": 316,
+      "title": "On si tifi eje agbelebu Re se ilaja.",
+      "category": "IYA JESU",
+      "meter": "C.M. & Ref.",
+      "scripture": "Kol, 1:20."
+    },
+    {
+      "id": 317,
+      "title": "A kegan Re, a si koo lodo awon eniyan.",
+      "category": "IYA JESU",
+      "meter": "7.7.7.8.",
+      "scripture": "Isa. 53:3."
+    },
+    {
+      "id": 318,
+      "title": "Nigbati awaje elese, Kristi ku fun wa.",
+      "category": "IYA JESU",
+      "meter": "8.8.8.8.8.8.",
+      "scripture": "Rom. 5:8."
+    },
+    {
+      "id": 319,
+      "title": "Kristi Jesu, eniti Olorun fi fe Ogbon ati ododo, ati isodi mimo ati idandefun wa.",
+      "category": "IYA JESU",
+      "meter": "L.M.",
+      "scripture": "IKor. 1:30."
+    },
+    {
+      "id": 320,
+      "title": "Nigbati emi ba ri eje na, emi o re nyin koja.",
+      "category": "IYA JESU",
+      "meter": "9.9.9.9. & Ref.",
+      "scripture": "Eks. 12:13."
+    },
+    {
+      "id": 321,
+      "title": "Li ojo ti mo kepe, iwo da mi lohun, Iwo sifi ipa mu mi lara le li okan.",
+      "category": "ORIN IGBAGBO ATI IRETI",
+      "meter": "11.11.11.77. & Ref.",
+      "scripture": "OD. 138:3."
+    },
+    {
+      "id": 322,
+      "title": "Olufe mi ni temi, emi si ni Tire.",
+      "category": "ORIN IFE",
+      "meter": "8.8.8.6.D.",
+      "scripture": "O. Sol. 2:16."
+    },
+    {
+      "id": 323,
+      "title": "O si ti se alafia nipa eje agbelebu Re.",
+      "category": "IYA JESU",
+      "meter": "L.M.",
+      "scripture": "Kol. 1:20."
+    },
+    {
+      "id": 324,
+      "title": "Awon wonyi ni not Odo-aguntan Lehin, nibikibi ti nre.",
+      "category": "IYA JESU",
+      "meter": "C.M.",
+      "scripture": "Ifi 14:4"
+    },
+    {
+      "id": 325,
+      "title": "Ko si nihin yi, sugbon O jinde.",
+      "category": "AJINDE",
+      "meter": "6.6.6.6.8.8.",
+      "scripture": "Lk. 24:6."
+    },
+    {
+      "id": 326,
+      "title": "Nwipe, Oluwa jinde, nitoto, O si tifi ara han fun Simoni.",
+      "category": "AJINDE",
+      "meter": "S.M.",
+      "scripture": "Lk. 24:34."
+    },
+    {
+      "id": 327,
+      "title": "A woran re yio te mi lorun nigba ti mo baji",
+      "category": "AJINDE",
+      "meter": "8.7.8.3",
+      "scripture": "OD. 17:15."
+    },
+    {
+      "id": 328,
+      "title": "IWO ti di igbekun ni igbekun lo",
+      "category": "AJINDE",
+      "meter": "6.6.6..6.8.8",
+      "scripture": "OD. 68:18."
+    },
+    {
+      "id": 329,
+      "title": "Kiyesi i, Emi mbe laye titi lae Amin.",
+      "category": "AJINDE",
+      "meter": "7.8.7.8.4.",
+      "scripture": "Ifi. 1:18."
+    },
+    {
+      "id": 330,
+      "title": "Wo o, Jesu pade won, O wipe Alafia",
+      "category": "AJINDE",
+      "meter": "7.6.7.6.D.",
+      "scripture": "Mat. 28:9."
+    },
+    {
+      "id": 331,
+      "title": "Mo si ni kokoro iku ati ti ipo oku",
+      "category": "AJINDE",
+      "meter": "11.11.11.11. & Ref.",
+      "scripture": "Ifi. 1:18."
+    },
+    {
+      "id": 332,
+      "title": "Ji ohun elo orin mimo ati duru emi tikara mi yio si ji ni kutukutu.",
+      "category": "AJINDE",
+      "meter": "D.C.M.",
+      "scripture": "OD. 108:2."
+    },
+    {
+      "id": 333,
+      "title": "E korin titun si Oluwa; nitori O ti se ohun iyanu.",
+      "category": "AJINDE",
+      "meter": "8.8.3.4.",
+      "scripture": "OD. 98:1."
+    },
+    {
+      "id": 334,
+      "title": "Kristi ti jinde",
+      "category": "AJINDE",
+      "meter": "7.7.7.7. & Aleluya",
+      "scripture": "Mk. 16:6."
+    },
+    {
+      "id": 335,
+      "title": "Eniti O tun wa bi sinu ireti aye nipa ajinde Jesu.",
+      "category": "AJINDE",
+      "meter": "8.7.8.7.D.",
+      "scripture": "I Pet. 1:3."
+    },
+    {
+      "id": 336,
+      "title": "Emi li Eniti O mbe laye ti o si ti ku; si kiyesi i, Emi si mbe laye titi lae — Amin.",
+      "category": "AJINDE",
+      "meter": "L.M.",
+      "scripture": "Ifi. 1:18."
+    },
+    {
+      "id": 337,
+      "title": "Nigbati Jesu gbo, O da li ohun pe: Ma beru.",
+      "category": "AJINDE",
+      "meter": "C.M.",
+      "scripture": "Lk. 8:50."
+    },
+    {
+      "id": 338,
+      "title": "Ko ha ye ki Kristi ki o jiya nkan Wonyi ki o si WO inu ogo Re lo?",
+      "category": "AJINDE",
+      "meter": "10.11.11.11. & Ref.",
+      "scripture": "Lk. 24:26."
+    },
+    {
+      "id": 339,
+      "title": "Tali Oba ogo yi? Oluwa awon omo ogun; On na li Oba Ogo.",
+      "category": "AJINDE",
+      "meter": "10.10.10.10. & Ref.",
+      "scripture": "OD. 24:10."
+    },
+    {
+      "id": 340,
+      "title": "O jinde nitori idalare wa.",
+      "category": "AJINDE",
+      "meter": "S.M.",
+      "scripture": "Rom. 4:25,"
+    },
+    {
+      "id": 341,
+      "title": "O si wi fun awon omo ehin pe, On ti ri Oluwa.",
+      "category": "AJINDE",
+      "meter": "7.7.7.7.",
+      "scripture": "Jn 20:18"
+    },
+    {
+      "id": 342,
+      "title": "E yara lo so fun awon omo ehin Re pe, O Jinde.",
+      "category": "AJINDE",
+      "meter": "C.M.",
+      "scripture": "Mat. 28:7."
+    },
+    {
+      "id": 343,
+      "title": "Awon Oba aye kese jo, ati awon ijoye ngbimo po si Oluwa.",
+      "category": "AJINDE",
+      "meter": "6.6.6.6.8.8.",
+      "scripture": "OD. 2:2."
+    },
+    {
+      "id": 344,
+      "title": "Wo ti di igbekun ni igbekun LO",
+      "category": "AJINDE",
+      "meter": "8.8.6.D.",
+      "scripture": "OD. 68:18."
+    },
+    {
+      "id": 345,
+      "title": "Kristi ti jinde kuro ninu oku",
+      "category": "AJINDE",
+      "meter": "S.M.",
+      "scripture": "I. Kor. 15:20."
+    },
+    {
+      "id": 346,
+      "title": "Nigbati nwon wo inu iboji, nwon ko Si ba oku Jesu Oluwa.",
+      "category": "AJINDE",
+      "meter": "6s. 8s.",
+      "scripture": "Lk. 24:3"
+    },
+    {
+      "id": 347,
+      "title": "Emi o si se awon ati ibiti o yi oke mi ka ni ibukun.",
+      "category": "ISIN & ADURA",
+      "meter": "8.7.8.7.D.",
+      "scripture": "Esek. 34:26"
+    },
+    {
+      "id": 348,
+      "title": "Ojo kan ninu agbala Re san ju egberun ojo lo",
+      "category": "ISIN & ADURA",
+      "meter": "S.M.",
+      "scripture": "OD. 84:10."
+    },
+    {
+      "id": 349,
+      "title": "Ago Re wonni ti lewa to?",
+      "category": "ISIN & ADURA",
+      "meter": "7.7.7.7.D.",
+      "scripture": "OD. 84:1."
+    },
+    {
+      "id": 350,
+      "title": "Gba mi nisisiyi, mo be O Oluwa.",
+      "category": "ISIN & ADURA",
+      "meter": "L.M. & Ref.",
+      "scripture": "OD. 118:25."
+    },
+    {
+      "id": 351,
+      "title": "Mo mo pe Oludande mi mbe",
+      "category": "IGOKE RE ORUN",
+      "meter": "L.M.",
+      "scripture": "Jobu 19:25."
+    },
+    {
+      "id": 352,
+      "title": "Oluwa, mu ise Re soji.",
+      "category": "ORIN IHINRERE",
+      "meter": "C.M.",
+      "scripture": "Hab.3:2."
+    },
+    {
+      "id": 353,
+      "title": "E gbe ori nyin soke enyin enu ona ki Oba Ogo WO inu ile wa.",
+      "category": "IGOKE RE ORUN",
+      "meter": "C.M.",
+      "scripture": "OD 24:7"
+    },
+    {
+      "id": 354,
+      "title": "Jesu na yi, ti a gba soke orun yio pada be, bi e ti rii ti o nlo si orun.",
+      "category": "IGOKE RE ORUN",
+      "meter": "6.6.6,6.8.8.",
+      "scripture": "Ise. A . 1:11."
+    },
+    {
+      "id": 355,
+      "title": "OWO otun Re, ati apa Re mimo, Li o ti mu igbala wa fun ara Re.",
+      "category": "IGOKE RE ORUN",
+      "meter": "8.7.8.7. D.",
+      "scripture": "OD. 98:1."
+    },
+    {
+      "id": 356,
+      "title": "Nigbati Oluwa si ti ba won soro tan, a si gba A lo soke orun.",
+      "category": "IGOKE RE ORUN",
+      "meter": "7.7.7.7. & Aleluya",
+      "scripture": "Mk. 16:19."
+    },
+    {
+      "id": 357,
+      "title": "IWO ti goke si ibi giga.",
+      "category": "IGOKE RE ORUN",
+      "meter": "7.6.7.6.D.",
+      "scripture": "OD. 68:18."
+    },
+    {
+      "id": 358,
+      "title": "E ho iho ayo si Oluwa, Enyin ile gbogbo.",
+      "category": "IGOKE RE ORUN",
+      "meter": "6.6.6.6.8.8.",
+      "scripture": "OD. 100:1."
+    },
+    {
+      "id": 359,
+      "title": "Eniti o ti Sokale li o si ti rekoja gbogbo awon Orun.",
+      "category": "IGOKE RE ORUN",
+      "meter": "D.S.M.",
+      "scripture": "Efe. 4:10."
+    },
+    {
+      "id": 360,
+      "title": "A gbe E soke; awosanmo si gba A kuro li oju won.",
+      "category": "IGOKE RE ORUN",
+      "meter": "7.7.7.7.D.",
+      "scripture": "Ise A. 1:9."
+    },
+    {
+      "id": 361,
+      "title": "Emi nlo, lati pese aye sile fun yin.",
+      "category": "IGOKE RE ORUN",
+      "meter": "10.10.10.10.",
+      "scripture": "Jn. 14:2."
+    },
+    {
+      "id": 362,
+      "title": "A wa ni olori Alufa nla kan ti o ti koja LO sinu awon orun.",
+      "category": "IGOKE RE ORUN",
+      "meter": "6.6.6.6.8.8.",
+      "scripture": "Heb. 4:14."
+    },
+    {
+      "id": 363,
+      "title": "Bi o ti nsure fun nwon, a ya a kuro LODO nwon a si gbe e LO si Qrun.",
+      "category": "IGOKE RE ORUN",
+      "meter": "C.M.",
+      "scripture": "Lk. 24:51."
+    },
+    {
+      "id": 364,
+      "title": "E mase pa ina Emi.",
+      "category": "EMI MIMO",
+      "meter": "11.11.11.11.",
+      "scripture": "I Tes. 5:19."
+    },
+    {
+      "id": 365,
+      "title": "Emi mi siyo si Olorun Olugbala mi.",
+      "category": "EMI MIMO",
+      "meter": "9.4.9.4. & Ref.",
+      "scripture": "Lk. 1:47."
+    },
+    {
+      "id": 366,
+      "title": "Sugbon enyin o gba agbara, nigbati Emi Mimo ba ba le nyin.",
+      "category": "EMI MIMO",
+      "meter": "8.7.8.7. & Ref.",
+      "scripture": "Ise. A. 1:8."
+    },
+    {
+      "id": 367,
+      "title": "Emi o tu ninu Emi mi jade sara eniyan gbogbo.",
+      "category": "EMI MIMO",
+      "meter": "L.M.",
+      "scripture": "Ise. A. 2:17."
+    },
+    {
+      "id": 368,
+      "title": "Emi o tu Emi mi jade sara eniyan gbogbo.",
+      "category": "EMI MIMO",
+      "meter": "C.M.",
+      "scripture": "Joe. 2:28."
+    },
+    {
+      "id": 369,
+      "title": "Emi o si bere lowo Baba On o si fun nyin li Olutunu miran ki o le ba nyin gbe titi.",
+      "category": "EMI MIMO",
+      "meter": "8.6.8.4.",
+      "scripture": "Jn. 14:16,"
+    },
+    {
+      "id": 370,
+      "title": "Emi Olorun si nrababa loju omi.",
+      "category": "EMI MIMO",
+      "meter": "C.M.",
+      "scripture": "Gen. 1:2."
+    },
+    {
+      "id": 371,
+      "title": "Nwon si kun fun Emi Mimo",
+      "category": "EMI MIMO",
+      "meter": "D.S.M.",
+      "scripture": "Ise. A. 2:4."
+    },
+    {
+      "id": 372,
+      "title": "Emi Olorun si nra baba loju omi.",
+      "category": "EMI MIMO",
+      "meter": "8.8.8.D.",
+      "scripture": "Gen. 1:2."
+    },
+    {
+      "id": 373,
+      "title": "IWO SO mi di aye gege bi oro Re",
+      "category": "EMI MIMO",
+      "meter": "C.M.",
+      "scripture": "OD 119:25."
+    },
+    {
+      "id": 374,
+      "title": "Emi o si fi Emi titun sinu yin.",
+      "category": "EMI MIMO",
+      "meter": "7.7.7.",
+      "scripture": "Esek. 11:19."
+    },
+    {
+      "id": 375,
+      "title": "Nitori eso Emi wa ni ti ohun rere gbogbo, ati ododo, ati otito.",
+      "category": "EMI MIMO",
+      "meter": "8.8.8.D.",
+      "scripture": "Efe. 5:9."
+    },
+    {
+      "id": 376,
+      "title": "lye awon ti a fi Emi Mimo Olorun to, awon ni ise omo Olorun.",
+      "category": "EMI MIMO",
+      "meter": "L.M.",
+      "scripture": "Rom. 8:14."
+    },
+    {
+      "id": 377,
+      "title": "Nitori eso Emi wa ni ti ohun rere gbogbo, ati ododo ati otito.",
+      "category": "EMI MIMO",
+      "meter": "C.M.",
+      "scripture": "Efe. 5:9."
+    },
+    {
+      "id": 378,
+      "title": "Emi o dabi iri si Israeli.",
+      "category": "EMI MIMO",
+      "meter": "7.7.7.6.",
+      "scripture": "Hos. 14 : 5"
+    },
+    {
+      "id": 379,
+      "title": "Sugbon enyin o gba agbara nigbati Emi Mimo ba ba le yin.",
+      "category": "EMI MIMO",
+      "meter": "S.M.",
+      "scripture": "Ise A. 1:8"
+    },
+    {
+      "id": 380,
+      "title": "Enyin ha gba Emi Mimo na nigbati enyin gbagbo?",
+      "category": "EMI MIMO",
+      "meter": "8.6.8.8.6. & Ref.",
+      "scripture": "Ise A. 19:2."
+    },
+    {
+      "id": 381,
+      "title": "Ki ise ami ati ise iyanu ki o ma se li Oruko Jesu",
+      "category": "EMI MIMO",
+      "meter": "8.8.8.8.8.8.",
+      "scripture": "Ise A. 4:30."
+    },
+    {
+      "id": 382,
+      "title": "Emi o da omi lu eniti ongbe ngbe",
+      "category": "EMI MIMO",
+      "meter": "8.7.8.7.D. & Ref.",
+      "scripture": "Isa. 44:3."
+    },
+    {
+      "id": 383,
+      "title": "O mi si won",
+      "category": "EMI MIMO",
+      "meter": "S.M.",
+      "scripture": "Jn. 20:22."
+    },
+    {
+      "id": 384,
+      "title": "Nitoripe Olorun wa, ina ti ijonirun ni.",
+      "category": "EMI MIMO",
+      "meter": "11.10.11.10.",
+      "scripture": "Heb. 12:29."
+    },
+    {
+      "id": 385,
+      "title": "Emi otito ni yio si wa ninu yin.",
+      "category": "EMI MIMO",
+      "meter": "7.7.7.D.",
+      "scripture": "Jn. 14:17."
+    },
+    {
+      "id": 386,
+      "title": "Gbogbo won si kun fun Emi Mimo.",
+      "category": "EMI MIMO",
+      "meter": "8s.7s.",
+      "scripture": "Ise A. 2:4."
+    },
+    {
+      "id": 387,
+      "title": "Kiyesi, mo duro li enu ilekun, mo si nkankun.",
+      "category": "EMI MIMO",
+      "meter": "7.3.7.3.7.7.7.3.",
+      "scripture": "Ifi. 3:20."
+    },
+    {
+      "id": 388,
+      "title": "Ongbe re ngbe okan mi, Bi ile gbigbe.",
+      "category": "EMI MIMO",
+      "meter": "7.6.7.6.D.",
+      "scripture": "OD. 143:6."
+    },
+    {
+      "id": 389,
+      "title": "Oluwa, mu ise Re Soji.",
+      "category": "ORIN IHINRERE",
+      "meter": "S.M. & Ref.",
+      "scripture": "Hab. 3:2."
+    },
+    {
+      "id": 390,
+      "title": "Igbagbo re gba o la.",
+      "category": "ORIN IHINRERE",
+      "meter": "8.7.8.7. & Ref.",
+      "scripture": "Lk. 7:50."
+    },
+    {
+      "id": 391,
+      "title": "Ki enikeni ti o ba gba A gbo ma ba segbe sugbon ki o le ni iye ainipekun.",
+      "category": "ORIN IHINRERE",
+      "meter": "11.11.11.11. & Ref.",
+      "scripture": "Jn. 3:16."
+    },
+    {
+      "id": 392,
+      "title": "Jesu wipe, Emi li Ona, ati otito ati iye.",
+      "category": "ORIN IHINRERE",
+      "meter": "S.M & Ref.",
+      "scripture": "Jn. 14:6."
+    },
+    {
+      "id": 393,
+      "title": "Wo o, Odo-agutan Qlorun, Eniti o ko ese aye lo.",
+      "category": "ORIN IHINRERE",
+      "meter": "7.7.7.D. & Ref.",
+      "scripture": "Jn. 1:29."
+    },
+    {
+      "id": 394,
+      "title": "Kiyesii, emi mbo kankan; ere mi si mbe Pelu mi.",
+      "category": "BIBO JESU",
+      "meter": "10.7.10.7. & Ref.",
+      "scripture": "Ifi. 22:12."
+    },
+    {
+      "id": 395,
+      "title": "On ni olusesan fun awon ti ofi arabale wa.",
+      "category": "ORIN IHINRERE",
+      "meter": "8.5.8.3.",
+      "scripture": "Heb. 11:6."
+    },
+    {
+      "id": 396,
+      "title": "Pelu ipinnu okan, e fi ara mo Oluwa",
+      "category": "ORIN IWA-MIMO",
+      "meter": "7.5.7 .6. & Ref",
+      "scripture": "Ife A. 11:23."
+    },
+    {
+      "id": 397,
+      "title": "E wo iru ife ti Baba fife wa",
+      "category": "ORIN IFE",
+      "meter": "7.6.7.6.8.8.8.7 & Ref",
+      "scripture": "Jn. 3:1."
+    },
+    {
+      "id": 398,
+      "title": "Nitori ajaga mi rorun, Eru mi si fuye.",
+      "category": "ORIN IHINRERE",
+      "meter": "7.7.7.7. & Ref.",
+      "scripture": "Mat. 11:30."
+    },
+    {
+      "id": 399,
+      "title": "E mase je ki Okan yin daru.",
+      "category": "ORIN IHINRERE",
+      "meter": "10.10.10.7 & Ref.",
+      "scripture": "Jn. 14:1."
+    },
+    {
+      "id": 400,
+      "title": "Okan mi ti mura, Olorun okan mi ti mura.",
+      "category": "ORIN IYASOTO",
+      "meter": "10.6.10.6. & Ref.",
+      "scripture": "OD. 57 : 7."
+    },
+    {
+      "id": 401,
+      "title": "E gba ajaga mi si orun nyin, enyin o ri isimi fun okan nyin.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "C.M. & Ref.",
+      "scripture": "Mat. 11:29"
+    },
+    {
+      "id": 402,
+      "title": "Ebo Olorun ni irobinuje okan.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "8.8.8.6. & Ref.",
+      "scripture": "OD. 51:17"
+    },
+    {
+      "id": 403,
+      "title": "Nitori Oro Olorun ye, o si li agbara.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "8.6.8.6.6.6. & Ref.",
+      "scripture": "Heb. 4:12"
+    },
+    {
+      "id": 404,
+      "title": "Oro re ti dun mo mi li enu to!",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "7.6.7.6.D. & Ref.",
+      "scripture": "OD. 119:103"
+    },
+    {
+      "id": 405,
+      "title": "Emi wa pelu nyin nigbagbogbo.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "8.7.8.7. & Ref.",
+      "scripture": "Mat. 28:20"
+    },
+    {
+      "id": 406,
+      "title": "Emi ni Olorun Olodumare: ma rin niwaju mi, ki iwo ki o si pe",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "C.M.",
+      "scripture": "Gen. 17:1"
+    },
+    {
+      "id": 407,
+      "title": "Bi enikeni ba wa ninu Krisit, O di eda titun.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "12.8.12.8 & Ref",
+      "scripture": "II Kor. 5:17"
+    },
+    {
+      "id": 408,
+      "title": "Jesu si wifun u pe, Riran; igbagbo re gba o la",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "10.11.10.8.D.",
+      "scripture": "Lk. 18:42"
+    },
+    {
+      "id": 409,
+      "title": "Awa o tun nkan yi gbo li enu re.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "11.11.11.11.10.9.11.11.&Ref.",
+      "scripture": "lse. A. 17:32"
+    },
+    {
+      "id": 410,
+      "title": "O je ki o mu oyin lati inu apata wa.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "11.10.11.11. & Ref",
+      "scripture": "Deut. 32:13"
+    },
+    {
+      "id": 411,
+      "title": "A ko fi ohun ti idibaje ra nyin pada bikose eje Jesu....",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "7.7.7.7.7.7.",
+      "scripture": "I Pet. 1:18-19"
+    },
+    {
+      "id": 412,
+      "title": "Yara lati ran mi lowo Oluwa igbala mi:",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "C.M.",
+      "scripture": "OD. .18:22"
+    },
+    {
+      "id": 413,
+      "title": "On o si fun nyin ni olutunu miran.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "L.M.",
+      "scripture": "Jn. 14:16"
+    },
+    {
+      "id": 414,
+      "title": "Bi enikeni ba gbo ohun mi, ti o si si ilekun, emi o si Wole to O wa.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "L.M.",
+      "scripture": "Ifi. 3:20"
+    },
+    {
+      "id": 415,
+      "title": "Olorun re niyio ma se Olorun mi.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "7.7.7.7",
+      "scripture": "Rutu 1:16"
+    },
+    {
+      "id": 416,
+      "title": "E mase fe aiye.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "C.M.",
+      "scripture": "1 Jn. 2:15"
+    },
+    {
+      "id": 417,
+      "title": "Biko sepe a tun eniyan bi, on ko le ri ijoba Olorun.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "11.11.11.6. & Ref",
+      "scripture": "Jn. 3:3"
+    },
+    {
+      "id": 418,
+      "title": "Emi o si bere lowo Baba, On O si fun yin li Olutunu miran",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "12.12.12.6.D.",
+      "scripture": "Jn. 14:16"
+    },
+    {
+      "id": 419,
+      "title": "Nwon o ma Soro ogo ijoba Re, n won o si ma soro agbara Re.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "L.M.",
+      "scripture": "OD. 145:11"
+    },
+    {
+      "id": 420,
+      "title": "Oluwa, Olorun Olodumare njoba.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "7.7.7.7.D.",
+      "scripture": "Ifi. 19:6"
+    },
+    {
+      "id": 421,
+      "title": "Lojojumo li a o si ma yin I.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "7.6.7.6.D",
+      "scripture": "OD. 72:15"
+    },
+    {
+      "id": 422,
+      "title": "Ji, ji, gbe agbara WO, Iwo apa Olorun.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "L.M.",
+      "scripture": "Isa. 51:9"
+    },
+    {
+      "id": 423,
+      "title": "Wa, ki o si ran wa lowo",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "7.6.7.6.D.",
+      "scripture": "lse. A. 16:9"
+    },
+    {
+      "id": 424,
+      "title": "Wasu oro na.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "L.M.",
+      "scripture": "II Tim. 4:2"
+    },
+    {
+      "id": 425,
+      "title": "E ma po si i ni ife Oluwa nigba gbogbo.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "L.M.",
+      "scripture": "IKor. 15:58"
+    },
+    {
+      "id": 426,
+      "title": "Olorun si wipe. \"Jeki imole ki o wa”, imole si wa.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "6.6.4.6.6.6.4.",
+      "scripture": "Gen. 1:3"
+    },
+    {
+      "id": 427,
+      "title": "Olorun tikarara si wa pelu wa li Olori wa.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "11.11.11.11",
+      "scripture": "IIKro. 13:12"
+    },
+    {
+      "id": 428,
+      "title": "Ki ijoba Re de.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "6.6.6.6.",
+      "scripture": "Mat. 6:11"
+    },
+    {
+      "id": 429,
+      "title": "E wi larin awon keferi pe Oluwa joba",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "13.6.13.6.13.13.13.15.13.6.13.6.",
+      "scripture": "OD. 96:10"
+    },
+    {
+      "id": 430,
+      "title": "Nitori mi ati nitori ihinrere.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "8.7.8.7.D.",
+      "scripture": "Mk. 8:35"
+    },
+    {
+      "id": 431,
+      "title": "On o joba lot'okun de okun.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "L.M.",
+      "scripture": "OD. 72:8"
+    },
+    {
+      "id": 432,
+      "title": "O ti ran mi lati kede idasile fun awon igbekun.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "6.6.6.6.8.8.",
+      "scripture": "Isa. 61:1"
+    },
+    {
+      "id": 433,
+      "title": "Emi yio tu ninu Emi mi sara eniyan gbogbo.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "L.M.",
+      "scripture": "Ise A. 2:17"
+    },
+    {
+      "id": 434,
+      "title": "E ji iji ododo.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "8.8.8.6. & Ref.",
+      "scripture": "IKor.l5:34"
+    },
+    {
+      "id": 435,
+      "title": "Kristi si ni ori Ijo Re",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "7.6.7.6.D",
+      "scripture": "Efe. 5:23"
+    },
+    {
+      "id": 436,
+      "title": "Ki ife ara Ki o wa titi.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "D.C.M.",
+      "scripture": "Heb. 13:1"
+    },
+    {
+      "id": 437,
+      "title": "Oluwa joba; ki aye ki oyo.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "7.7.7.7",
+      "scripture": "OD. 97:1"
+    },
+    {
+      "id": 438,
+      "title": "Eni-nla ni Oluwa.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "7.6.7.6.7.7.7.6",
+      "scripture": "OD. 48:1"
+    },
+    {
+      "id": 439,
+      "title": "Ma ja ija rere ti igbagbo.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "7.7.11 .D. & Ref.",
+      "scripture": "1 Tim. 6:12"
+    },
+    {
+      "id": 440,
+      "title": "A wa ti ri irawo re ni iha ila-orun.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "S.M.",
+      "scripture": "Mat. 2:2"
+    },
+    {
+      "id": 441,
+      "title": "Yio si joba ni ile Jakobu titi aiye.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "6.6.6.6.8.8.",
+      "scripture": "Lk. 1:33"
+    },
+    {
+      "id": 442,
+      "title": "Nigbati oko iyawo pe, gbogbo nwon to gbe, nwon si sun.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "7s. 6s. D",
+      "scripture": "Mat .25:5"
+    },
+    {
+      "id": 443,
+      "title": "IWO ofi imo Re to mi li ona, nigbakehin IWO O gba mi sinu ogo.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "14.8s",
+      "scripture": "OD. 73:24"
+    },
+    {
+      "id": 444,
+      "title": "imole lati mole si awon Keferi.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "8.7.8.7.8.7.",
+      "scripture": "Lk. 2:32"
+    },
+    {
+      "id": 445,
+      "title": "Beli awa, eniyan Re ati agutan papa Re yio mafi ope fun O lailai, awa o ma fi iyin Re han lati irandiran.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "7.6.7.6.D.",
+      "scripture": "OD. 79:13"
+    },
+    {
+      "id": 446,
+      "title": "E lo, e ma ko orile-ede gbogbo.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "L.M.",
+      "scripture": "Mat. 28:19"
+    },
+    {
+      "id": 447,
+      "title": "Ibi okunkun aiye, o kun fun ibugbe ika.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "8s. 7s.",
+      "scripture": "OD. 74:20"
+    },
+    {
+      "id": 448,
+      "title": "Awon Oba Seba ati ti Seba yio mu ebun wa.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "6s. 4.",
+      "scripture": "OD. 72:10"
+    },
+    {
+      "id": 449,
+      "title": "Oluwa wipe, wa nisisiyi Bi nyin ba ri bi ododo, nwon fun bi sno.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "8.7.8.7.",
+      "scripture": "Isa. 1:18"
+    },
+    {
+      "id": 450,
+      "title": "Ma wi Oluwa, nitori iranse Re ngbo.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "8.7.8.7.7.7.",
+      "scripture": "I Sam. 3:9"
+    },
+    {
+      "id": 451,
+      "title": "Emi o si pelu enu re, Emi o si ko o li eyiti iwo o wi.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "6.6.6.6.D.",
+      "scripture": "Eks. 4:12"
+    },
+    {
+      "id": 452,
+      "title": "Kiyesii, Igboran sanju ebo lo.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "7.7.9.7.7.10. & Ref.",
+      "scripture": "I Sam. 15:22"
+    },
+    {
+      "id": 453,
+      "title": "Oro Re ni fitila fun ese mi ati imole si ipa ona mi.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "8.8.9.8. & Ref.",
+      "scripture": "OD. 119:105"
+    },
+    {
+      "id": 454,
+      "title": "Jesu wifun won pe, e wa jeun owuro.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "6.4.6.4.D.",
+      "scripture": "Jn. 21:12"
+    },
+    {
+      "id": 455,
+      "title": "Ki iwo ki o si ma fi won ko awon omo re nigbati iwo bajoko ninu ile re.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "8.8.8.D.",
+      "scripture": "Deut. 6:7"
+    },
+    {
+      "id": 456,
+      "title": "Ibukun nifun awon ti ngbo oro Olorun ti nwon si ona mo.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "8.,7.8.7.",
+      "scripture": "Lk. 11:28"
+    },
+    {
+      "id": 457,
+      "title": "Emi ti fe ofin Re to!",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "7.7.7.7",
+      "scripture": "OD. 119:97"
+    },
+    {
+      "id": 458,
+      "title": "Oro Re ni fitila fun ese mi ati imolesi ipa ona mi.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "6.6.6.6.",
+      "scripture": "OD. 119:105"
+    },
+    {
+      "id": 459,
+      "title": "Oro Re ni fitila fun ese mi ati imole si ipa ona mi.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "7.6.7.6.D.",
+      "scripture": "OD. 119:105"
+    },
+    {
+      "id": 460,
+      "title": "Oluwa ise Re ti PO to!",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "C.M.",
+      "scripture": "OD. 104:24"
+    },
+    {
+      "id": 461,
+      "title": "Ilana re li o ti nse orin mi ni ile atipo mi.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "CM",
+      "scripture": "OD. 119:54"
+    },
+    {
+      "id": 462,
+      "title": "Oro mi ki yio pada sodo Mi lofo.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "C.M",
+      "scripture": "Isa. 55:11"
+    },
+    {
+      "id": 463,
+      "title": "Ma wi, Oluwa, nitori iranse Re ngbo,",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "6.5.6.5.",
+      "scripture": "I Sam. 3:9"
+    },
+    {
+      "id": 464,
+      "title": "Gbogbo iwe mimo ti o ni imisi Olorun li o si ni ere fun eko.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "8.8.8.D.",
+      "scripture": "II Tim. 3:16"
+    },
+    {
+      "id": 465,
+      "title": "Oro re dunju oyinlo li enu mi.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "L.M.",
+      "scripture": "OD. 119:103"
+    },
+    {
+      "id": 466,
+      "title": "Ki o si gbo gbogbo eyiti Oluwa Olorun wa yio wi.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "7.6.7.6.D. & Ref.",
+      "scripture": "Deut. 5:27"
+    },
+    {
+      "id": 467,
+      "title": "La mi li oju ki emi ki o le ma wo ohun iyanu wonni lati inu ofin re",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "C.M",
+      "scripture": "OD 119:18"
+    },
+    {
+      "id": 468,
+      "title": "Oro re ni fitila fun ese mi, Ati imole si ipa ona mi.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "8.8.8.D",
+      "scripture": "OD 119:105"
+    },
+    {
+      "id": 469,
+      "title": "Ifihan Oro Re fun ni ni imole; o si fi oye fun awon ope.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "C.M.",
+      "scripture": "OD 119:130"
+    },
+    {
+      "id": 470,
+      "title": "E ma wa inu iwe mimo",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "11.10.11.10. & Ref",
+      "scripture": "Jn. 5:39"
+    },
+    {
+      "id": 471,
+      "title": "Iwe mimo ti o le mu O di Ologbon si igbala.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "8.8.8.D.",
+      "scripture": "II Tim. 3:15"
+    },
+    {
+      "id": 472,
+      "title": "Omokunrin tujuka, a dari ese re ji o.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "C.M",
+      "scripture": "Mat. 9:2"
+    },
+    {
+      "id": 473,
+      "title": "Nipa ewo li odomokunrin yio fi mu ona re mo? Nipa ikiyesi gege bi oro re.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "C.M.",
+      "scripture": "OD. 119:9"
+    },
+    {
+      "id": 474,
+      "title": "Mo ri Oro Re mo si je won.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "C.M.",
+      "scripture": "Jer. 15:16"
+    },
+    {
+      "id": 475,
+      "title": "La mi li oju ki emi ki o le ma wo ohun iyanu wonni lati inu ofin Re.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "8.8.9.8.8.8.8.4.",
+      "scripture": "OD. 119:18"
+    },
+    {
+      "id": 476,
+      "title": "Okan wa ko ha gbina ninu wa, nigbati O mba wa soro li ona",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "C.M.",
+      "scripture": "Lk. 24:32"
+    },
+    {
+      "id": 477,
+      "title": "Eyi ni ayanfe omo mi, Eni ti inu mi dun si gidigidi.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "7.7.7.7.D.",
+      "scripture": "Mat. 3:17"
+    },
+    {
+      "id": 478,
+      "title": "Kiyesi, iru ife ti Baba ti fun wa, Pe ki a le ma pe wa ni omo Olorun",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "10.10.10.10. & Ref.",
+      "scripture": "I Jn3:1"
+    },
+    {
+      "id": 479,
+      "title": "Gbogbo wa ta ti baptisi sinu Kristi Jesu a ti baptisi wa sinu iku Re.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "C.M.",
+      "scripture": "Rom. 6:3"
+    },
+    {
+      "id": 480,
+      "title": "Baptist won li oruko Baba ati ni ti Omo ati ni ti Emi mimo.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "L.M.",
+      "scripture": "Mat. 28:19"
+    },
+    {
+      "id": 481,
+      "title": "Dide, ki a si baptisi re.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "S.M.",
+      "scripture": "Ise A. 22:15"
+    },
+    {
+      "id": 482,
+      "title": "Nitorina e LO, e ma ko orile-ede gbogbo, ki e si ma baptisi won ni oruko Baba, ati ni ti Omo ati ni ti Emi Mimo",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "8.7.8.7.",
+      "scripture": "Mat. 28:19"
+    },
+    {
+      "id": 483,
+      "title": "Eniti on tikarare, fi ara re ru ese wa de ori igi.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "C.M.",
+      "scripture": "1 Pet. 2:24"
+    },
+    {
+      "id": 484,
+      "title": "Bi a ti sin nyin PO pelu re nipa baptismu, nipase eyiti a si tiji nyin dide pelu re nipa igbagbo ti ise ife Olorun.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "C.M.",
+      "scripture": "Kol. 2:12"
+    },
+    {
+      "id": 485,
+      "title": "Nje a si n baptismu sin wa PO pelu re sinu iku.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "L.M.",
+      "scripture": "Rom. 6:4"
+    },
+    {
+      "id": 486,
+      "title": "Enikeni ti o ba gbaagbo ki yio segbe, fugbon yio ni iye ti ko nipekun.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "L.M.",
+      "scripture": "Jn. 3:16"
+    },
+    {
+      "id": 487,
+      "title": "Eyiyi li ayanfe Omo mi, eniti inu mi dun si gidigidi; e ma gbo tire.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "L.M.",
+      "scripture": "Mat. 17:5"
+    },
+    {
+      "id": 488,
+      "title": "Eni ti o ba gbagbo, ti a ba si baptisi re yio la; sugbon eniti ko ba gbagbo yio jebi.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "8.7.8.7.4.7.",
+      "scripture": "Mk. 16:16"
+    },
+    {
+      "id": 489,
+      "title": "On wasi baptisimu ironunpiwada fun imukuro ese.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "7.6.7.6.D.",
+      "scripture": "Lk3:3"
+    },
+    {
+      "id": 490,
+      "title": "Eje Jesu Kristi Omo Re ni nwe wa nu kuro ninu ese wa gbogbo.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "9.7.10.7. & Ref.",
+      "scripture": "IJn. 1:7"
+    },
+    {
+      "id": 491,
+      "title": "Emi li onje iye na.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "L.M.",
+      "scripture": "Jn. 6:48"
+    },
+    {
+      "id": 492,
+      "title": "E ma se eyi ni iranti mi.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "C.M.",
+      "scripture": "Lk. 22:19"
+    },
+    {
+      "id": 493,
+      "title": "Onje na ti emi o si fifunni li ara mi, fun iye araiye.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "6.6.6.6.",
+      "scripture": "Jn. 6:51"
+    },
+    {
+      "id": 494,
+      "title": "Eje Jesu Kristi ni nwe wa nu kuro ninu ese wa gbogbo.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "7.8.7.8.7. & Ref.",
+      "scripture": "IJn. 1:7"
+    },
+    {
+      "id": 495,
+      "title": "Fi eti si mi, Oluso-agutan Israeli, Iwo ti o nda Josefu bi owo-agutan.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "10.10.",
+      "scripture": "OD. 80:1"
+    },
+    {
+      "id": 496,
+      "title": "Oluwa Odo tali awa o lo?",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "7.7.7.7.D.",
+      "scripture": "Jn. 6:68"
+    },
+    {
+      "id": 497,
+      "title": "Emi o siferan Re, emi o si fi ara mi han fun U.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "10.10.10.10.",
+      "scripture": "Jn. 14:21"
+    },
+    {
+      "id": 498,
+      "title": "Ara mi tia fifun nyin ni eyi, E ma se eyi ni iranti mi.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "10.10.",
+      "scripture": "Lk. 22:19"
+    },
+    {
+      "id": 499,
+      "title": "Enyin fi iku Oluwa han titi yio fide.",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "7.7.7.D.",
+      "scripture": "I Kor. 11:26"
+    },
+    {
+      "id": 500,
+      "title": "Nwon si nrohin nkan ti o se li ona ati bi o ti di mimo fun won ni bibu akara",
+      "category": "ÌHÌNRERE ÀTI ÌJỌ",
+      "meter": "C.M.",
+      "scripture": "Lk. 24:25"
+    },
+    {
+      "id": 501,
+      "title": "Jesu wi fun won pe, E wa jeun owuro",
+      "category": "ONJE ALE OLUWA",
+      "meter": "7.7.7.",
+      "scripture": "Jn. 21:12"
+    },
+    {
+      "id": 502,
+      "title": "O fi eje Re we wa nu kuro ninu ese wa gbogbo.",
+      "category": "ONJE ALE OLUWA",
+      "meter": "11.9.11.9. & Ref.",
+      "scripture": "Ifi. 1:5"
+    },
+    {
+      "id": 503,
+      "title": "E duro ninu ife mi.",
+      "category": "ONJE ALE OLUWA",
+      "meter": "L.M. & Ref.",
+      "scripture": "Jn. 15:9"
+    },
+    {
+      "id": 504,
+      "title": "Lati mo ife Kristi to poju imo gbogbo lo.",
+      "category": "ONJE ALE OLUWA",
+      "meter": "H.C. 437. t. H.C. 141.3.7s.",
+      "scripture": "Efe. 3:19"
+    },
+    {
+      "id": 505,
+      "title": "Emi ki yio mu ninu eso ajara yi mo, titi yio fi di ojo na, nigbati emi o si ba nyin mu u ti titun ni ijoba Baba mi.",
+      "category": "ONJE ALE OLUWA",
+      "meter": "C.M.",
+      "scripture": "Mat. 26:29"
+    },
+    {
+      "id": 506,
+      "title": "Nitori eyi li eje mi ti majemu titun, ti a ta sile fun opo enia fun imukuro",
+      "category": "ONJE ALE OLUWA",
+      "meter": "S.M. & Ref.",
+      "scripture": "Mat. 26:28"
+    },
+    {
+      "id": 507,
+      "title": "Wo o, awa ti fi gbogbo re sile",
+      "category": "ONJE ALE OLUWA",
+      "meter": "8.8.8.6. & Ref.",
+      "scripture": "Mat. 19:27"
+    },
+    {
+      "id": 508,
+      "title": "Bikosepe enyin ba je ara Omo enia, ki enyin ki o si mu eje Re, enyin ko ni iye ninu nyin.",
+      "category": "ONJE ALE OLUWA",
+      "meter": "L.M.",
+      "scripture": "Jn. 6:53"
+    },
+    {
+      "id": 509,
+      "title": "Sugbon ki olukuluku nyin ki o fe ran aya re be gege bi on tikara re.",
+      "category": "IGBEYAWO",
+      "meter": "11.10.11.10.",
+      "scripture": "Efe. 5:33"
+    },
+    {
+      "id": 510,
+      "title": "Olorun si sure fun won.",
+      "category": "IGBEYAWO",
+      "meter": "7.6.7.6.",
+      "scripture": "Gen. 1:28"
+    },
+    {
+      "id": 511,
+      "title": "Simi ninu Oluwa, ki o si fi suru duro de E.",
+      "category": "IGBEYAWO",
+      "meter": "8.6.8.4.",
+      "scripture": "OD. 37:7"
+    },
+    {
+      "id": 512,
+      "title": "Ohun ti Olorun ba so sokan, ki enia kio mase ya won.",
+      "category": "IGBEYAWO",
+      "meter": "7.6.7.6.D.",
+      "scripture": "Mat. 19:6"
+    },
+    {
+      "id": 513,
+      "title": "Beni Olorun da enia t’ako, t’abo O si sure fun nwon.",
+      "category": "IGBEYAWO",
+      "meter": "8.8.8.6.",
+      "scripture": "Gen. 1:27 & 28"
+    },
+    {
+      "id": 514,
+      "title": "Olorun, Olorun wa tikarare yio bu si fun wa.",
+      "category": "IGBEYAWO",
+      "meter": "7.6.7.6.",
+      "scripture": "OD. 67:6"
+    },
+    {
+      "id": 515,
+      "title": "Nitori eyi li okunrin yio se fi baba ati iya re sile, on o si dapo mo aya re.",
+      "category": "IGBEYAWO",
+      "meter": "7.7.7.D.",
+      "scripture": "Efe. 5:31"
+    },
+    {
+      "id": 516,
+      "title": "Ko dara ki okunrin na ki o nikan ma gbe emi o se oluranlowo ti o dabi re fun u.",
+      "category": "IGBEYAWO",
+      "meter": "6.6.4.6.6.6.4.",
+      "scripture": "Gen. 2:18"
+    },
+    {
+      "id": 517,
+      "title": "A si pe Jesu ati awon omo ehin re pelu si ibi iyawo.",
+      "category": "IGBEYAWO",
+      "meter": "C.M.",
+      "scripture": "Jn. 2:2"
+    },
+    {
+      "id": 518,
+      "title": "A si pe Jesu ati awon omo ehin re pelu si ibi igbeyawo",
+      "category": "IGBEYAWO",
+      "meter": "C.M.",
+      "scripture": "Jn. 2:2"
+    },
+    {
+      "id": 519,
+      "title": "IWO O dubule, orun re yio si dun.",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "6.5.6.5.",
+      "scripture": "Owe. 3:24"
+    },
+    {
+      "id": 520,
+      "title": "Omo na si ndagba, o si nlagbara",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "C.M.",
+      "scripture": "Lk. 2:40"
+    },
+    {
+      "id": 521,
+      "title": "Tani ha kegan ojo ohun kekere?",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "6.5.6.5",
+      "scripture": "Sek. 4:10"
+    },
+    {
+      "id": 522,
+      "title": "Emi li oluso agutan rere.",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "11.11.11.11",
+      "scripture": "Jn. 10:11"
+    },
+    {
+      "id": 523,
+      "title": "E o si mo otito, otito yio si so nyin di Ominira.",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "6.5.6.5.",
+      "scripture": "Jn. 8:32"
+    },
+    {
+      "id": 524,
+      "title": "E si ma ko eko lodo mi, nitori oninu tutu ati onirele okan li emi.",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "7.6.8.6.",
+      "scripture": "Mat. 11:29"
+    },
+    {
+      "id": 525,
+      "title": "O gbe owo Re le won O si sure fun won",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "7.7.7.7.",
+      "scripture": "Mk. 10:16"
+    },
+    {
+      "id": 526,
+      "title": "Nwon o si je temi, li Oluwa awon omo ogun wi, li ojo na nigbati mo ba nsiro oso mi",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "8.6.8.5. & Ref.",
+      "scripture": "Mal. 3:17"
+    },
+    {
+      "id": 527,
+      "title": "A si bi Jesu ni Betlehemu ti Judea.",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "8.7.8.7.7.7.",
+      "scripture": "Mat. 2:1"
+    },
+    {
+      "id": 528,
+      "title": "Ti nyin ni gbogbo won, enyin ni ti Kristi.",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "8.6.7.6.7.6.7.6.",
+      "scripture": "I Kor. 3:22 & 23"
+    },
+    {
+      "id": 529,
+      "title": "Ma wi, Oluwa, nitori iranse Re n gbo.",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "6.6.6.6.8.8.",
+      "scripture": "I Sam. 3:9"
+    },
+    {
+      "id": 530,
+      "title": "Nitori ibi hiha li enu ona na ati toro loju ona na ti o lo si ibi iye",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "C.M.",
+      "scripture": "Mat. 7:14"
+    },
+    {
+      "id": 531,
+      "title": "Nwon ti fo aso igunwa won nwon si so won di funfun ninu eje Odo-agutan.",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "C.M. & Ref.",
+      "scripture": "Ifi. 7:14"
+    },
+    {
+      "id": 532,
+      "title": "Kristi jiya lekan nitori ese wa, olotito fun alaisoto ki o le mu wa de odo Olorun.",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "L.M.",
+      "scripture": "I Pet. 3:18"
+    },
+    {
+      "id": 533,
+      "title": "O mu isu akara marun ati eja meji, O gbe oju soke, Osure, Osibuu, Osi fi fun awon Omo ehin Re.",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "L.M.",
+      "scripture": "Mk. 6:41"
+    },
+    {
+      "id": 534,
+      "title": "Gbogbo eda Olorun li o dara bi a ba fi ope gba a.",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "L.M.",
+      "scripture": "I Tim. 4:4"
+    },
+    {
+      "id": 535,
+      "title": "E sunmo Olorun On yio si sunmo yin.",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "S.M.",
+      "scripture": "Jak. 4:8"
+    },
+    {
+      "id": 536,
+      "title": "Omiran si be si ile rere, o si so eso",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "C.M.",
+      "scripture": "Mat. 13:8"
+    },
+    {
+      "id": 537,
+      "title": "Kojuja si ese, on a si sa kuro lodo nyin",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "6.5.6.5.",
+      "scripture": "Jak. 4:7"
+    },
+    {
+      "id": 538,
+      "title": "Awon omode si nke ninu Tempili wipe, Hosanna si omo Dafidi.",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "C.M.",
+      "scripture": "Mat. 21:15"
+    },
+    {
+      "id": 539,
+      "title": "Ore kan si mbe ti o fi ara moni ju arakunrin lo.",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "8.4.8.4.8.8.8.4",
+      "scripture": "Owe. 18:24"
+    },
+    {
+      "id": 540,
+      "title": "O si gbe won lapa Re....... O si sure fun won.",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "C.M.",
+      "scripture": "Mk. 10:16"
+    },
+    {
+      "id": 541,
+      "title": "Nibe l’Oluwa gbe pase, ibukun, ani iye laelae.",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "7.7.7.7.",
+      "scripture": "OD. 133:3"
+    },
+    {
+      "id": 542,
+      "title": "E je ki awon omo kekere wa Sodo mi",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "6.7.8.6.8.1.1.",
+      "scripture": "Lk. 18:16"
+    },
+    {
+      "id": 543,
+      "title": "E je awon omo kekere ki o wa sodo mi, E ma si se da won lekun.",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "6.5.6.5.",
+      "scripture": "Mk. 10:14"
+    },
+    {
+      "id": 544,
+      "title": "Ko mi li ona Re Oluwa, ki O si to mi li ona otito.",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "10.4.10.4.10.10.",
+      "scripture": "OD. 27:11"
+    },
+    {
+      "id": 545,
+      "title": "Jesu si pe omo kekere kan sodo Re",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "1.1.1.1.",
+      "scripture": "Mat. 18:2"
+    },
+    {
+      "id": 546,
+      "title": "Jesu si wipe, “e jeki awon omo kekere wa si odo mi. Nitori ti iru won ni ijoba Olorun.” O si sure fun won.",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "7.8.7.8.8.8.",
+      "scripture": "Mk. 10:14 & 16"
+    },
+    {
+      "id": 547,
+      "title": "Awon omode nke ni tempili wipe, Hosana.",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "C.M.",
+      "scripture": "Mat. 21:15"
+    },
+    {
+      "id": 548,
+      "title": "Emi ni Oluso-agutan rere",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "8.7.8.7.",
+      "scripture": "Jn. 10:14"
+    },
+    {
+      "id": 549,
+      "title": "Iwo Olorun ninu ore Re li o ti npese fun awon talaka",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "C.M.",
+      "scripture": "OD. 68:10"
+    },
+    {
+      "id": 550,
+      "title": "Lati enu awon omo-owo, ati omo omu, ni Iwo ti se ilana agbara.",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "8.7.8.7.D.",
+      "scripture": "OD. 8:2"
+    },
+    {
+      "id": 551,
+      "title": "Efi iberu sin Oluwa.",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "L.M.",
+      "scripture": "OD. 2:11"
+    },
+    {
+      "id": 552,
+      "title": "Ojo nlo, ojiji ojo ale na jade.",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "4.4.8.",
+      "scripture": "Jer. 6:4"
+    },
+    {
+      "id": 553,
+      "title": "E korin si Oluwa.",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "C.M.",
+      "scripture": "OD. 96:2"
+    },
+    {
+      "id": 554,
+      "title": "Ranti ojo isimi lati ya si mimo",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "L.M.",
+      "scripture": "Eks. 20:8"
+    },
+    {
+      "id": 555,
+      "title": "Nigbana li eni-buburu ni wa, a si mu eyi ti a fun si aiya re kuro.",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "10.10.",
+      "scripture": "Mat. 13:19"
+    },
+    {
+      "id": 556,
+      "title": "Inu mi dun nigbati nwon wifun mi pe, E jeki a lo si ile Oluwa.",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "C.M.",
+      "scripture": "OD. 122:1"
+    },
+    {
+      "id": 557,
+      "title": "Fi eti si ni, Oluso-agutan Israeli",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "6.5.6.5.",
+      "scripture": "OD. 80:1"
+    },
+    {
+      "id": 558,
+      "title": "Kiyesii, awon omo ni ini Oluwa: omo inu si li ere re.",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "7.7.7.7.",
+      "scripture": "OD. 127:3"
+    },
+    {
+      "id": 559,
+      "title": "A gbe awon Omo-Owo wa s’Odo re.",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "S.M.",
+      "scripture": "Mat. 19:13"
+    },
+    {
+      "id": 560,
+      "title": "Bi awa ba se Omo, nje awa li ajogun",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "8.7.8.7.",
+      "scripture": "Rom. 8:17"
+    },
+    {
+      "id": 561,
+      "title": "IWO ki ise eru mo bikose omo.",
+      "category": "ORIN FUN AWON OMODE",
+      "meter": "7.7.7.7.",
+      "scripture": "Gal. 4:7"
+    },
+    {
+      "id": 562,
+      "title": "Oluwa, emi nfe ibujoko Re, ibi ago Ola Re",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "6.6.6.6.",
+      "scripture": "OD. 26:8"
+    },
+    {
+      "id": 563,
+      "title": "Nibiti eni meji, tabi meta ba ko ara won JO li oruko Mi, nibe li Emi o wa li arin won.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "L.M.",
+      "scripture": "Mat. 18:20"
+    },
+    {
+      "id": 564,
+      "title": "Ojo ibukun yo si ro",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "8.7.8.7.6.7.",
+      "scripture": "Esek. 34:26"
+    },
+    {
+      "id": 565,
+      "title": "IWO SO mi di aye gege bi Oro Re",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "11.11.11.11.",
+      "scripture": "OD. 119:25"
+    },
+    {
+      "id": 566,
+      "title": "E ma ko gbogbo aniyan nyin le e.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "10.8.10.8. & Ref.",
+      "scripture": "I Pet. 5:7"
+    },
+    {
+      "id": 567,
+      "title": "Oluwa yio ma to o nigbagbogbo.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "8.7.8.7.D.",
+      "scripture": "Isa. 58:11"
+    },
+    {
+      "id": 568,
+      "title": "Oro mi li enyin ise.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "H.7.8.7.D.",
+      "scripture": "Jn. 15:14"
+    },
+    {
+      "id": 569,
+      "title": "E ma gbadura li aisimi.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "8.8.8.8.D.",
+      "scripture": "I Tes. 5:17"
+    },
+    {
+      "id": 570,
+      "title": "Emi ki yio jeki O lo, biko sepe O ba sure fun mi.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "C.M.",
+      "scripture": "Gen. 32:26"
+    },
+    {
+      "id": 571,
+      "title": "O ye ki enia ma gbadura nigbagbogbo laisimi ati lai sare",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "10.10.",
+      "scripture": "Lk. 18:1"
+    },
+    {
+      "id": 572,
+      "title": "Nibe lemi O pade re, emi o si ba O SORO lati oke ite anu wa.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "L.M.",
+      "scripture": "Eks. 25:22"
+    },
+    {
+      "id": 573,
+      "title": "E ma gbadura laisimi.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "7.6.7.6.D.",
+      "scripture": "1 Tes. 5:17"
+    },
+    {
+      "id": 574,
+      "title": "Oju Oluwa mbe lara awon olododo, Eti Re si si igbe won.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "C.M.",
+      "scripture": "OD. 34:15"
+    },
+    {
+      "id": 575,
+      "title": "E ma duro sinsin ninu Adura igba pelu idupe.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "L.M.",
+      "scripture": "Kol. 4:2"
+    },
+    {
+      "id": 576,
+      "title": "Wakati adura.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "8.8.8.4.",
+      "scripture": "Ife. A. 3:1"
+    },
+    {
+      "id": 577,
+      "title": "Wakati adura.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "D.L.M.",
+      "scripture": "Ise A. 3:1"
+    },
+    {
+      "id": 578,
+      "title": "Igboiya lati wo inu ibi mimo nipase Eje Jesu.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "S.M.",
+      "scripture": "Heb. 10:19"
+    },
+    {
+      "id": 579,
+      "title": "Nitori nibe ni Oluwa gbe pase ibukun.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "L.M.",
+      "scripture": "OD. 133:3"
+    },
+    {
+      "id": 580,
+      "title": "Kini iwo nfe ti emi iba se fun o.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "7.7.7.7.",
+      "scripture": "Lk. 18:41"
+    },
+    {
+      "id": 581,
+      "title": "Ki ore-ofe Oluwa wa Jesu Kristi ki o wa pelu nyin.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "8.7.8.7.8.7.",
+      "scripture": "I Tes. 5:28"
+    },
+    {
+      "id": 582,
+      "title": "Olorun ore-ofe gbogbo ti o ti pe n yin sinu ogo Re ti ko nipekun ninu Kristi Jesu.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "8.7.8.7.D.",
+      "scripture": "I Pet. 5:10"
+    },
+    {
+      "id": 583,
+      "title": "Oluwa yio fi di alafia bu si i fun awon enia Re.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "10.10.10.10.",
+      "scripture": "OD. 29:11"
+    },
+    {
+      "id": 584,
+      "title": "Ore ofe Jesu Kristi Oluwa.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "8.7.8.7.D.",
+      "scripture": "IIKor. 13:14"
+    },
+    {
+      "id": 585,
+      "title": "Nigbana ni O sore-ofe fun un, O si wipe, Gbaa kuro ninu lilo sinu iho, emi ti ri irapada!",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "L.M.",
+      "scripture": "Jobu 33:24"
+    },
+    {
+      "id": 586,
+      "title": "Ore-Ofe ki o wa pelu nyin.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "C.M.",
+      "scripture": "II Tim. 4:22"
+    },
+    {
+      "id": 587,
+      "title": "Enikeni ti o ba pe oruko Oluwa li a o gbala.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "8.5.8.5. & Ref.",
+      "scripture": "Joe. 2:32"
+    },
+    {
+      "id": 588,
+      "title": "O ti ku fun gbogbo won, pe ki awon ti o wa laye ki o ma si pe wa laye fun ara won mo.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "L.M.",
+      "scripture": "IIKor. 5:15"
+    },
+    {
+      "id": 589,
+      "title": "Teti sile si ebe awon enia Re: ti nwon ba gbadura ki O si gbo li orun; gbo, ki O si dariji.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "7.7.7.7.D.",
+      "scripture": "I.A. Oba 8:30"
+    },
+    {
+      "id": 590,
+      "title": "Bi O se ti emi, emi o kepe Olorun, yio si gba mi.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "10.10.10.10.",
+      "scripture": "OD. 55:16"
+    },
+    {
+      "id": 591,
+      "title": "Emi o gbe oju mi si ori oke wonni nibiti iranlowo mi ti nwa.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "C.M.",
+      "scripture": "OD. 121:1"
+    },
+    {
+      "id": 592,
+      "title": "Oluwa, emi ko gbe okan mi ga, beni oju mi ko gbe soke.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "7.7.7.7.D.",
+      "scripture": "OD. 131:1"
+    },
+    {
+      "id": 593,
+      "title": "Wo odagutan Olorun.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "S.M.",
+      "scripture": "Jn. 1:36"
+    },
+    {
+      "id": 594,
+      "title": "E ji iji ododo, ki e ma si dese.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "8.8.6.D.",
+      "scripture": "IKor. 15:34"
+    },
+    {
+      "id": 595,
+      "title": "Oluwa, fi eti si mi.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "S.M.",
+      "scripture": "OD. 143:1"
+    },
+    {
+      "id": 596,
+      "title": "Oluwa ni ipin mi nitorina ni emi se ni ireti ninu Re.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "7.7.7.D.",
+      "scripture": "Jer. 3:24"
+    },
+    {
+      "id": 597,
+      "title": "Ninu ohun gbogbo ki O le ni ipo ti o ga julo.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "10.11.11.11.",
+      "scripture": "kol. 1:18"
+    },
+    {
+      "id": 598,
+      "title": "Fa mi, awa o sare to O.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "8.6.8.6 & Ref.",
+      "scripture": "O. Sol. 1:4"
+    },
+    {
+      "id": 599,
+      "title": "Ki Olorun ki o sanu fun wa ki O si busi fun wa.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "8.7.8.7.D.",
+      "scripture": "OD. 67:1"
+    },
+    {
+      "id": 600,
+      "title": "Emi kigbepe O, Oluwa.",
+      "category": "ADURA & IPARI ISIN",
+      "meter": "7.7.7.7.",
+      "scripture": "OD. 30:8"
+    },
+    {
+      "id": 601,
+      "title": "E jeki a fi gboiya wa si ibi ite ore-ofe ki a le ri anu gba.",
+      "category": "ADURA ATI ORE-OFE",
+      "meter": "C.M.",
+      "scripture": "Heb. 4:16"
+    },
+    {
+      "id": 602,
+      "title": "Nitori ti awa gbekele Olorun alaye.",
+      "category": "IGBEKELE",
+      "meter": "11.10.11.10.",
+      "scripture": "I Tim. 4:10"
+    },
+    {
+      "id": 603,
+      "title": "IWO ni ki o se ibujoko apata mi.",
+      "category": "IRONUPIWADA",
+      "meter": "C.M.",
+      "scripture": "OD. 71:3"
+    },
+    {
+      "id": 604,
+      "title": "Omo mi, fi okan re fun mi.",
+      "category": "IYASIMIMO",
+      "meter": "C.M.",
+      "scripture": "Owe 23:26"
+    },
+    {
+      "id": 605,
+      "title": "Oluwa kiyesi aroye mi.",
+      "category": "ISIN",
+      "meter": "L.M.",
+      "scripture": "OD. 5:1"
+    },
+    {
+      "id": 606,
+      "title": "Oluwa si nlo niwaju won.",
+      "category": "AFERA-KRISTI",
+      "meter": "6.4.6.4.6.6.6.4.",
+      "scripture": "Eks. 13:21"
+    },
+    {
+      "id": 607,
+      "title": "Emi o makorin iyin si Olorun mi.",
+      "category": "ADURA FUN IBUKUN",
+      "meter": "6.6.6.6.8.8.",
+      "scripture": "OD. 104:33"
+    },
+    {
+      "id": 608,
+      "title": "Enyin o si saferi mi e o si ri mi ti e ba fi okan nyin wa mi.",
+      "category": "ADURA",
+      "meter": "7s",
+      "scripture": "Jer. 29:13"
+    },
+    {
+      "id": 609,
+      "title": "O ti to wakati nisisiyi fun nyin latiji loju orun.",
+      "category": "ISORA ATI ADURA",
+      "meter": "S.M.",
+      "scripture": "Rom. 13:11"
+    },
+    {
+      "id": 610,
+      "title": "Nitori Emi ni Oluwa ti o mu o larada.",
+      "category": "IWOSAN",
+      "meter": "13.13.12.12.",
+      "scripture": "Eks. 15:26"
+    },
+    {
+      "id": 611,
+      "title": "Won si to wa lati iha gbogbo wa.",
+      "category": "IWOSAN",
+      "meter": "L.M.",
+      "scripture": "Mk. 1:45"
+    },
+    {
+      "id": 612,
+      "title": "Nigbati O ri opo eniyan, anu won se E.",
+      "category": "IWOSAN",
+      "meter": "7.7.7.7.",
+      "scripture": "Mat. 9:36"
+    },
+    {
+      "id": 613,
+      "title": "Nitori O wi ninu ara repe, bi mo ba sa le fi owo kan aso Re, ara mi o da.",
+      "category": "IWOSAN",
+      "meter": "10.6.10.6.",
+      "scripture": "Mat. 9:21"
+    },
+    {
+      "id": 614,
+      "title": "Nse dida ara gbogbo awon ti esu si n pon loju.",
+      "category": "IWOSAN",
+      "meter": "D.C.M.",
+      "scripture": "Ise A. 10:38"
+    },
+    {
+      "id": 615,
+      "title": "Jesu Kristi okan na ni li ana ati li oni, ati titi lae.",
+      "category": "IWOSAN",
+      "meter": "8.7.8.7.D.",
+      "scripture": "Heb. 13:8"
+    },
+    {
+      "id": 616,
+      "title": "Jesu Kristi okan na li ana, ati li oni, ati titi lae.",
+      "category": "IWOSAN",
+      "meter": "C.M.",
+      "scripture": "Heb. 13:8"
+    },
+    {
+      "id": 617,
+      "title": "Emi ko wa ipe awon olododo, bikose awon elese si ironupiwada.",
+      "category": "IWOSAN",
+      "meter": "L.M.",
+      "scripture": "Lk. 5:32"
+    },
+    {
+      "id": 618,
+      "title": "Emi fi ohun mi kigbe si Olorun ............ o si fi eti si mi.",
+      "category": "WAHALA ATI ITUNU",
+      "meter": "L.M.",
+      "scripture": "OD. 77:1"
+    },
+    {
+      "id": 619,
+      "title": "Oluwa, mase ba mi wi ni ibinu Re.",
+      "category": "ADURA FUN ANU",
+      "meter": "7.7.7.7.",
+      "scripture": "OD. 6:1"
+    },
+    {
+      "id": 620,
+      "title": "Emi ki yio fi nyin sile.",
+      "category": "ADURA FUN IWOSAN",
+      "meter": "7.7.7.7.",
+      "scripture": "Jn. 14:18"
+    },
+    {
+      "id": 621,
+      "title": "Emi o gbekele, emi ki yio si beru.",
+      "category": "ADURA FUN IWOSAN",
+      "meter": "S.M.",
+      "scripture": "Isa. 12:2"
+    },
+    {
+      "id": 622,
+      "title": "Alaye, alaye, on ni yio yin O.",
+      "category": "ADURA FUN IWOSAN",
+      "meter": "S.M.",
+      "scripture": "Isa. 38:19"
+    },
+    {
+      "id": 623,
+      "title": "Tujuka, a dari ese re ji O.",
+      "category": "ADURA FUN IWOSAN",
+      "meter": "7.7.7.7.",
+      "scripture": "Mat. 9:2"
+    },
+    {
+      "id": 624,
+      "title": "Eniti o si tan gbogbo arun re.",
+      "category": "IYIN FUN IWOSAN",
+      "meter": "C.M.",
+      "scripture": "OD. 103:3"
+    },
+    {
+      "id": 625,
+      "title": "Awon ti n wa Oluwa ki yio se alaini ohun ti o dara.",
+      "category": "IGBEKELE",
+      "meter": "11.12.11.",
+      "scripture": "OD. 34:10"
+    },
+    {
+      "id": 626,
+      "title": "Alafia kio wa bi? Alafia ni.",
+      "category": "IGBEKELE",
+      "meter": "8.4.8.4.8.8.8.4.",
+      "scripture": "II A. Qba 4:26"
+    },
+    {
+      "id": 627,
+      "title": "Nitoriti afi ipile re sole lori apata.",
+      "category": "IGBEKELE",
+      "meter": "8.8.8.D.",
+      "scripture": "Mat. 7:25"
+    },
+    {
+      "id": 628,
+      "title": "Bu si igbagbo wa.",
+      "category": "IGBAGBO",
+      "meter": "C.M.",
+      "scripture": "Lk. 17:5"
+    },
+    {
+      "id": 629,
+      "title": "Nipa ore-ofe ni a ngba nyin la.",
+      "category": "IGBAGBO",
+      "meter": "6.7.7.7.6.",
+      "scripture": "Efe. 2:8"
+    },
+    {
+      "id": 630,
+      "title": "Alabukun li awon ti ko ri Mi, sugbon ti nwon gbagbo.",
+      "category": "IGBAGBO",
+      "meter": "8.8.8.D.",
+      "scripture": "Jn. 20:29"
+    },
+    {
+      "id": 631,
+      "title": "Laisi, igbagbo, o soro lati wu u.",
+      "category": "IGBAGBO",
+      "meter": "C.M.",
+      "scripture": "Heb. 11:6"
+    },
+    {
+      "id": 632,
+      "title": "Ma da mi ro.",
+      "category": "ITONI OLORUN",
+      "meter": "C.M.",
+      "scripture": "Gen. 24:56"
+    },
+    {
+      "id": 633,
+      "title": "E ma si se fi aye fun esu.",
+      "category": "IDOJUKO IDANWO",
+      "meter": "11.11.11.11.",
+      "scripture": "Efe. 4:27"
+    },
+    {
+      "id": 634,
+      "title": "Ki o ri fun nyin, gege bi igbagbo nyin.",
+      "category": "IGBAGBO",
+      "meter": "C.M.",
+      "scripture": "Mat. 9:29"
+    },
+    {
+      "id": 635,
+      "title": "Bere a o si fifun nyin.",
+      "category": "ADURA ATI IGBAGBO",
+      "meter": "7.7.7.5.",
+      "scripture": "Mat. 7:7"
+    },
+    {
+      "id": 636,
+      "title": "Oluwa li Oluso-agutan mi.",
+      "category": "OLUSAGUTAN RERE",
+      "meter": "8.7.8.7.8.7.",
+      "scripture": "OD. 23:1"
+    },
+    {
+      "id": 637,
+      "title": "Abrahamu si pe oruko ibe na ni Jehofa-jire.",
+      "category": "IGBEKELE",
+      "meter": "C.M.",
+      "scripture": "Gen. 22:14"
+    },
+    {
+      "id": 638,
+      "title": "Nitori ti itara ile re ti je mi tan.",
+      "category": "ITARA FUN OLORUN",
+      "meter": "8.8.8.D.",
+      "scripture": "OD. 69:9"
+    },
+    {
+      "id": 639,
+      "title": "E ma sanu awon elomiran, E ma gba awon Elomiran la.",
+      "category": "ISE IHINRERE",
+      "meter": "C.M.",
+      "scripture": "Juda 1:22-23"
+    },
+    {
+      "id": 640,
+      "title": "Ki ife ara ki o wa titi.",
+      "category": "IDAPO AWON MIMO",
+      "meter": "7.7.7.7.",
+      "scripture": "Heb. 13:1"
+    },
+    {
+      "id": 641,
+      "title": "E ma ru eru omonikeji nyin, ki e si fi be mu ofin Kristi se.",
+      "category": "IDAPO AWON MIMO",
+      "meter": "C.M.",
+      "scripture": "Gal. 6:2"
+    },
+    {
+      "id": 642,
+      "title": "Kiyesii, o ti dara, o si ti dun to fun awon ara lati ma jumo gbe ni irepo.",
+      "category": "IDAPO AWON MIMO",
+      "meter": "C.M.",
+      "scripture": "OD. 133:1"
+    },
+    {
+      "id": 643,
+      "title": "Sugbon eyiti o tobi ju ninu won ni ife.",
+      "category": "IFE",
+      "meter": "C.M.",
+      "scripture": "I. Kor. 13:13"
+    },
+    {
+      "id": 644,
+      "title": "Ijo awon ti o gbagbo si wa li okan kan ati inu kan.",
+      "category": "IDAPO AWON MIMO",
+      "meter": "S.M.",
+      "scripture": "Ise A. 4:32"
+    },
+    {
+      "id": 645,
+      "title": "Gbogbo nwon fi okan kan wa nibi kan.",
+      "category": "IDAPO AWON MIMO",
+      "meter": "C.M.",
+      "scripture": "Ise A. 2:1"
+    },
+    {
+      "id": 646,
+      "title": "O ti dara, o si ti dun-to fun awon ara lati majumo gbe ni irepo.",
+      "category": "IDAPO AWON MIMO",
+      "meter": "8.8.8.8.D.",
+      "scripture": "OD. 133:1"
+    },
+    {
+      "id": 647,
+      "title": "Kiyesii, o ti dara, o si ti dun to fun awon ara lati ma jumo gbe ni irepo.",
+      "category": "IDAPO AWON MIMO",
+      "meter": "6.6.6.6.8.8.",
+      "scripture": "OD. 133:1"
+    },
+    {
+      "id": 648,
+      "title": "E wa, e je ki a korin si Oluwa.",
+      "category": "IDAPO AWON MIMO",
+      "meter": "7.7.7.7.",
+      "scripture": "OD. 95:1"
+    },
+    {
+      "id": 649,
+      "title": "Oluwa, Iwo ni ipin mi.",
+      "category": "AYO IGBALA",
+      "meter": "8.7.8.7.",
+      "scripture": "OD. 119:57"
+    },
+    {
+      "id": 650,
+      "title": "Nitori ojo wa gbogbo nyi po lo ninu Ibinu Re. awa nlo ojo wa bi ala ti a nro.",
+      "category": "IRETI ORUN",
+      "meter": "14.10.8.8.15.10.",
+      "scripture": "OD. 90:9"
+    },
+    {
+      "id": 651,
+      "title": "Lati isisiyi lo afi ade ododo lele fun mi.",
+      "category": "IRETI ORUN",
+      "meter": "7.4.7.4.6.6.6.4.",
+      "scripture": "II Tim. 4:8"
+    },
+    {
+      "id": 652,
+      "title": "Lati isisiyi lo a fi ade ododo lele fun mi.",
+      "category": "IRETI ORUN",
+      "meter": "C.M.",
+      "scripture": "II Tim. 4:8"
+    },
+    {
+      "id": 653,
+      "title": "E fi okan nyin bale; nitori ipadawa Oluwa ku si dede.",
+      "category": "IRETI ORUN",
+      "meter": "6.4.6.7.7.",
+      "scripture": "Jak. 5:8"
+    },
+    {
+      "id": 654,
+      "title": "Won nyo niwaju re gege bi ayo ikore.",
+      "category": "IKORE ATI IDUPE",
+      "meter": "8.8.8.8.8.8.",
+      "scripture": "Isa. 9:3"
+    },
+    {
+      "id": 655,
+      "title": "Eniti nji ekun rin lo, ti o si gbe Irugbin lowo, loto yio fi ayo pada wa, yio si ru iti re.",
+      "category": "IKORE ATI IDUPE",
+      "meter": "7.7.7.7.D.",
+      "scripture": "OD. 126:6"
+    },
+    {
+      "id": 656,
+      "title": "Ojo ibukun yio si ro.",
+      "category": "ADURA FUN ISOJI",
+      "meter": "8.7.8.7.",
+      "scripture": "Esek. 34:26"
+    },
+    {
+      "id": 657,
+      "title": "Niwon igba ti aye yio wa, igba irugbin ati ikore ki yio dopin.",
+      "category": "IKORE ATI IDUPE",
+      "meter": "7.6.7.6.D.",
+      "scripture": "Gen. 8:22"
+    },
+    {
+      "id": 658,
+      "title": "Afunrugbin kan jade lo lati funrugbin.",
+      "category": "IKORE ATI IDUPE",
+      "meter": "7.6.7.6. Triple",
+      "scripture": "Mat. 13:3"
+    },
+    {
+      "id": 659,
+      "title": "Emi ko pa iseun ife Re ati otito Re kuro lodo ijo nla ni.",
+      "category": "IKORE ATI IDUPE",
+      "meter": "8.7.8.7.D.",
+      "scripture": "OD. 40:10"
+    },
+    {
+      "id": 660,
+      "title": "Ojo oni ni yio si ma se ojo iranti fun yin, enyin o si ma fe li ajo fun Oluwa.",
+      "category": "AJODUN",
+      "meter": "6.5.6.5. Triple",
+      "scripture": "Eks. 12:14"
+    },
+    {
+      "id": 661,
+      "title": "Awon enia mimo Re yio si mafi ibukun fun O.",
+      "category": "AJODUN",
+      "meter": "6.6.6.6.D.",
+      "scripture": "OD. 145:10"
+    },
+    {
+      "id": 662,
+      "title": "Nitori ohun gbogbo odo Re ni o ti wa, ati ninu ohun owo Re li awa tifi fun o.",
+      "category": "ORE-SISE",
+      "meter": "8.8.8.4.",
+      "scripture": "I Kro. 29:14"
+    },
+    {
+      "id": 663,
+      "title": "Ife ni Olorun.",
+      "category": "IFE OLORUN",
+      "meter": "8.6.8.6.8.8.8.6.",
+      "scripture": "I Jn. 4:8"
+    },
+    {
+      "id": 664,
+      "title": "Emi mi si yo si Olorun Olugbala mi.",
+      "category": "AYO NINU OLUWA",
+      "meter": "11.8.11.8.",
+      "scripture": "Lk. 1:47"
+    },
+    {
+      "id": 665,
+      "title": "Sugbon emi gbekele le O Oluwa; Emi ni IWO ni Olorun mi.",
+      "category": "IGBEKELE",
+      "meter": "8.8.8.6.",
+      "scripture": "OD. 31:14"
+    },
+    {
+      "id": 666,
+      "title": "Oluwa li Oluso-agutan mi.",
+      "category": "OLUSAGUTAN RERE",
+      "meter": "8.7.8.7.",
+      "scripture": "OD. 23:1"
+    },
+    {
+      "id": 667,
+      "title": "Sugbon On mo ona ti emi nto.",
+      "category": "ITONI OLORUN",
+      "meter": "9.6.9.8.",
+      "scripture": "Jobu 23:10"
+    },
+    {
+      "id": 668,
+      "title": "Mu okan iranse Re yo nitori Iwo Oluwa ni mo gbe okan mi s 'oke si.",
+      "category": "AYO NINU OLUWA",
+      "meter": "7.6.7.6.",
+      "scripture": "OD. 86:4"
+    },
+    {
+      "id": 669,
+      "title": "Awa feran Re; nitori On li o ko feran.",
+      "category": "IFE FUN OLORUN",
+      "meter": "D.C.M.",
+      "scripture": "I Jn. 4:19"
+    },
+    {
+      "id": 670,
+      "title": "Nje nitorina, ara, ajigbese li awa.",
+      "category": "ORE-OFE",
+      "meter": "7.7.7.D.",
+      "scripture": "Rom. 8:12"
+    },
+    {
+      "id": 671,
+      "title": "IWO fe mi bi?",
+      "category": "IFE FUN OLORUN",
+      "meter": "7.7.7.7.",
+      "scripture": "Jn. 21:16"
+    },
+    {
+      "id": 672,
+      "title": "E duro ninu ife mi.",
+      "category": "IFE FUN OLORUN",
+      "meter": "8.8.8.D.",
+      "scripture": "Jn. 15:9"
+    },
+    {
+      "id": 673,
+      "title": "Ma fi mi sile, beni ki o mase ko mi, Olorun igbala mi.",
+      "category": "IFE FUN OLORUN",
+      "meter": "6.4.6.4.",
+      "scripture": "OD. 27:9"
+    },
+    {
+      "id": 674,
+      "title": "Oluwa li Oluso-agutan mi.",
+      "category": "ITONI OLORUN",
+      "meter": "7.8.7.8.7.7.7.8.",
+      "scripture": "OD. 23:1"
+    },
+    {
+      "id": 675,
+      "title": "Oluwa Olorun mi yo tan imole si okunkun mi.",
+      "category": "ITONI OLORUN",
+      "meter": "5.5.8.8.5.5.",
+      "scripture": "OD. 18:28"
+    },
+    {
+      "id": 676,
+      "title": "On Opa mi mo ninu ago Re.",
+      "category": "IGBEKELE",
+      "meter": "7.7.7. D.",
+      "scripture": "OD. 27:5"
+    },
+    {
+      "id": 677,
+      "title": "Iwo o fi imo Re to mi li ona ati nigbehin IWO o gba mi sinu ogo.",
+      "category": "ITONI OLORUN",
+      "meter": "8.7.8.7.8.7.",
+      "scripture": "OD. 73:24"
+    },
+    {
+      "id": 678,
+      "title": "Awon aguntan mi kin yio segbe.",
+      "category": "IYASIMIMO",
+      "meter": "7.7.7.7.",
+      "scripture": "Jn. 10:28"
+    },
+    {
+      "id": 679,
+      "title": "Yio pa okan re mo.",
+      "category": "ITOJU OLORUN",
+      "meter": "12.12.12.9.",
+      "scripture": "OD. 121:7"
+    },
+    {
+      "id": 680,
+      "title": "Jesu wipe: Iwo o ha fi emi re lele nitori mi?",
+      "category": "IYASIMIMO",
+      "meter": "6.6.6.D.",
+      "scripture": "Jn. 13:38"
+    },
+    {
+      "id": 681,
+      "title": "Emi fi ifeni ayeraye fe O.",
+      "category": "IFE AYERAYE",
+      "meter": "7.7.7.7.D.",
+      "scripture": "Jer. 31:3"
+    },
+    {
+      "id": 682,
+      "title": "Oju mi yio ma ba o lo, emi o si fun o ni isimi.",
+      "category": "ITONI OLORUN",
+      "meter": "8.7.8.7.8.7.",
+      "scripture": "Eks. 33:14"
+    },
+    {
+      "id": 683,
+      "title": "Lati fi oso fun won nipo eru, ororo ayo nipo ofo, aso iyin nipo emi ibanuje.",
+      "category": "ITUNU",
+      "meter": "9.7.9.7.9.8.9.7. & Ref",
+      "scripture": "Isa. 61:3"
+    },
+    {
+      "id": 684,
+      "title": "Ki a si pa emi ati okan ati ara nyin mo patapata li ailabuku.",
+      "category": "IGBALA KIKUN",
+      "meter": "8.7.8.7.4.7.",
+      "scripture": "I Tes. 5:23"
+    },
+    {
+      "id": 685,
+      "title": "Awon orun nsoro Ogo Olorun.",
+      "category": "OGO OLORUN",
+      "meter": "L.M.",
+      "scripture": "OD. 19:1"
+    },
+    {
+      "id": 686,
+      "title": "E teti lele, ki e si wa sodo mi.",
+      "category": "IPE JESU",
+      "meter": "D.C.M.",
+      "scripture": "Isa. 55:3"
+    },
+    {
+      "id": 687,
+      "title": "Kili emi o san fun Oluwa, nitori gbogbo ore re si mi.",
+      "category": "ORE-OFE",
+      "meter": "10.10.11.11.",
+      "scripture": "OD. 116:12"
+    },
+    {
+      "id": 688,
+      "title": "Ko si enikan ti o ni ife ti o tobiju eyi lo, pe enikan fi emi re lele nitori awon ore re.",
+      "category": "IFE KRISTI",
+      "meter": "8.7.8.7.D.",
+      "scripture": "Jn. 15:13"
+    },
+    {
+      "id": 689,
+      "title": "Oluwa, iwo ni mo gbe okan mi soke si.",
+      "category": "ADURA",
+      "meter": "C.M.",
+      "scripture": "OD. 25:1"
+    },
+    {
+      "id": 690,
+      "title": "Iwo li o da mi ni ide ninu iponju.",
+      "category": "IDUPE",
+      "meter": "8.7.8.7.D.",
+      "scripture": "OD. 4:1"
+    },
+    {
+      "id": 691,
+      "title": "Anu se e.",
+      "category": "IFE OLORUN",
+      "meter": "7.6.7.6.8.8. & Ref.",
+      "scripture": "Lk. 10:33"
+    },
+    {
+      "id": 692,
+      "title": "Eniti o ba fe Olorun, o fe arakunrin re.",
+      "category": "IFE ARA",
+      "meter": "8.7.8.7.D.",
+      "scripture": "I Jn. 4:21"
+    },
+    {
+      "id": 693,
+      "title": "Nkan wonyi ni mo palase fun nyin pe ki enyin ki o fe omonikeji nyin.",
+      "category": "IFE OMONIKEJI",
+      "meter": "S.M.",
+      "scripture": "Jn. 15:17"
+    },
+    {
+      "id": 694,
+      "title": "Ema ru eru omonikeji nyin.",
+      "category": "IDAPO AWON MIMO",
+      "meter": "S.M.",
+      "scripture": "Gal. 6:2"
+    },
+    {
+      "id": 695,
+      "title": "Ife tire ni ki a se, bi ti orun, beni li aiye.",
+      "category": "IGBORAN",
+      "meter": "C.M.",
+      "scripture": "Mat. 6:10"
+    },
+    {
+      "id": 696,
+      "title": "Emi ko ri ese lowo okunrin yi.",
+      "category": "IYASIMIMO",
+      "meter": "7.7.7.7.",
+      "scripture": "Lk. 23:4"
+    },
+    {
+      "id": 697,
+      "title": "Awa fe e, nitori On tete fe wa.",
+      "category": "IFE OLORUN",
+      "meter": "L.M.",
+      "scripture": "1 Jn. 4:19"
+    },
+    {
+      "id": 698,
+      "title": "Nigbati nwon ko si ni ti nwon o san, Tinu-tinu li o dariji awon mejeji.",
+      "category": "IDARIJI",
+      "meter": "S.M.",
+      "scripture": "Lk. 7:42"
+    },
+    {
+      "id": 699,
+      "title": "Eniti ojoko ni ibi ikoko Oga-ogo ni yio ma gbe a be ojiji Olodumare.",
+      "category": "ABO OLORUN",
+      "meter": "8.7.8.7.D.",
+      "scripture": "OD. 91:1"
+    },
+    {
+      "id": 700,
+      "title": "Olorun fe araiye to be ge ti O fi Omo bibi re kan soso fun ni.",
+      "category": "IFE OLORUN",
+      "meter": "7.6.7.6.D.",
+      "scripture": "Jn. 3:16"
+    },
+    {
+      "id": 701,
+      "title": "Ngo fe O Oluwa agbara mi.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "8.8.8.D",
+      "scripture": "OD. 18:1"
+    },
+    {
+      "id": 702,
+      "title": "Ki Kristi ki o le ma gbe inu okan nyin nipa igbagbo.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "C.M.",
+      "scripture": "Efe. 3:17"
+    },
+    {
+      "id": 703,
+      "title": "Beni Oluwa, iwo mo pe, mo feran Re.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "C.M.",
+      "scripture": "Jn. 21:15"
+    },
+    {
+      "id": 704,
+      "title": "Oruko kan ti u bori gbogbo oruko.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "C.M.",
+      "scripture": "Fili. 2:9"
+    },
+    {
+      "id": 705,
+      "title": "Beni Oluwa: IWO mope, mofe O.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "6.4.6.4.6.6.4",
+      "scripture": "Jn. 21:15"
+    },
+    {
+      "id": 706,
+      "title": "Oluwa, ko mi ni ilana Re.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "8.8.8.D.",
+      "scripture": "OD. 119:64"
+    },
+    {
+      "id": 707,
+      "title": "Oluwa ni Oluso-agutan mi, emi ki yio se alaini.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "C.M.",
+      "scripture": "OD. 23: 1"
+    },
+    {
+      "id": 708,
+      "title": "Nitori Emi Oluwa Olorun re yo di owo otun re mu.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "D.L.M.",
+      "scripture": "Isa. 41:13"
+    },
+    {
+      "id": 709,
+      "title": "Fi ibukun fun Oluwa, iwo okan mi, ma si se gbagbe gbogbo ore Re",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "S.M.",
+      "scripture": "OD. 103:2"
+    },
+    {
+      "id": 710,
+      "title": "Fa mi, awa o sare to O",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "7.9.7.9. & Ref.",
+      "scripture": "Orin Sol. 1:4"
+    },
+    {
+      "id": 711,
+      "title": "Emi ogbon, ati oye",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "8.8.6.D.",
+      "scripture": "Isa. 11:2"
+    },
+    {
+      "id": 712,
+      "title": "Baba mi, iwo ni ayanfe igba ewe mi.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "8.8.8.D.",
+      "scripture": "Jer. 3:4"
+    },
+    {
+      "id": 713,
+      "title": "Emi mo pe, ninu mi ko si nkan to dara.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "8.7.8.7.",
+      "scripture": "Rom. 7:18"
+    },
+    {
+      "id": 714,
+      "title": "E je ki a maa sore fun gbogbo eniyan.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "S.M.",
+      "scripture": "Gal 6:10"
+    },
+    {
+      "id": 715,
+      "title": "E ma a ru eru omonikeji yin.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "C.M.",
+      "scripture": "Gal. 6:2"
+    },
+    {
+      "id": 716,
+      "title": "Nigbagbogbo li enyin sa ni talaka pelu yin.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "10.10.",
+      "scripture": "Mk. 14:7"
+    },
+    {
+      "id": 717,
+      "title": "On le pa ohun ti mo fe le lowo mo.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "11.11.11.11.",
+      "scripture": "II Tim. 1:12"
+    },
+    {
+      "id": 718,
+      "title": "Gbe agbelebu re ki o si ma to mi lehin.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "8.8.8.9.D.",
+      "scripture": "Mat. 16:24"
+    },
+    {
+      "id": 719,
+      "title": "Ongbe Olorun ngbe okan mi.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "C.M.",
+      "scripture": "OD. 42:2"
+    },
+    {
+      "id": 720,
+      "title": "Se alabapin pelu mi ninu iponju bi omo-ogun rere Jesu Kristi.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "8.7.8.7. & Ref.",
+      "scripture": "II Tim. 2:3"
+    },
+    {
+      "id": 721,
+      "title": "SO fun awon omo Israeli ki won ki o tesiwaju",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "11.11.11.11. & Ref.",
+      "scripture": "Eks. 14:15"
+    },
+    {
+      "id": 722,
+      "title": "Iwo ti fi opagun fun awon ti o beru Re.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "11.11.11.11. & Ref.",
+      "scripture": "OD. 60:4"
+    },
+    {
+      "id": 723,
+      "title": "Sugbon eyi ti enyin ni, e di i mu sinsin titi Emi o fi de.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "8.5.8.5. & Ref.",
+      "scripture": "Ifi. 2:25"
+    },
+    {
+      "id": 724,
+      "title": "Nitorina, e gbe gbogbo ihamora Olorun WO.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "7.6.7.6.D.",
+      "scripture": "Efe. 6:13"
+    },
+    {
+      "id": 725,
+      "title": "E je alagbara ninu Oluwa, ati ninu agbara ipa Re.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "S.M.",
+      "scripture": "Efe. 6:10"
+    },
+    {
+      "id": 726,
+      "title": "Awon ogun orun si nto O lehin.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "C.M.",
+      "scripture": "Ifi. 19:14"
+    },
+    {
+      "id": 727,
+      "title": "Ma aja ija rere ti igbagbo.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "C.M.",
+      "scripture": "1 Tim. 6:12"
+    },
+    {
+      "id": 728,
+      "title": "E ma sona ki e si ma gbadura, ki e ma ba bo sinu idewo.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "S.M.",
+      "scripture": "Mk. 14:38"
+    },
+    {
+      "id": 729,
+      "title": "Sugbon, awon ti o ba duro, de Oluwa yio tun agbara won se.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "9.6.9.6. Ref.",
+      "scripture": "Isa. 40:31"
+    },
+    {
+      "id": 730,
+      "title": "Tire li emi, gba mi.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "S.M.",
+      "scripture": "OD. 119:94"
+    },
+    {
+      "id": 731,
+      "title": "Emi nlepa lati de opin ire-ije ni fun ere ipe giga Olorun.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "C.M.",
+      "scripture": "Fili. 3:14"
+    },
+    {
+      "id": 732,
+      "title": "Sugbon ohunkohun ti o jasi ere fun mi, awon ni mo ti kasi ofo nitori Kristi",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "8.7.8.7.D.",
+      "scripture": "Fili. 3:7"
+    },
+    {
+      "id": 733,
+      "title": "E fi ayo sin Oluwa.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "10.9.10.9. & Ref.",
+      "scripture": "OD. 100:2"
+    },
+    {
+      "id": 734,
+      "title": "Omo, lo loni ninu ogba ajara mi.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "8.7.8.7. & Ref.",
+      "scripture": "Mat. 21:28"
+    },
+    {
+      "id": 735,
+      "title": "Ki enyin kofi ara nyin fun Olorun li ebo aaye mimo, itewogba.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "L.M.",
+      "scripture": "Rom. 12:1"
+    },
+    {
+      "id": 736,
+      "title": "Emi ngbagbe awon nkan ti o wa lehin, mo si n noga wo awon nkan ti o wa niwaju.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "7.6.7.3.7.7.7.3",
+      "scripture": "Fili. 3:13"
+    },
+    {
+      "id": 737,
+      "title": "Oru mbo wa nigbati enikan ki yo le sise.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "7.6.7.5.D. or 13.12.13.12.",
+      "scripture": "Jn. 9:4"
+    },
+    {
+      "id": 738,
+      "title": "Awa o duro sinsin ninu iranse na. .",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "12.12.12. & Ref.",
+      "scripture": "Ise A. 6:4"
+    },
+    {
+      "id": 739,
+      "title": "LO sise loni ninu ogba ajara mi.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "4.10.10.10.4.",
+      "scripture": "Mat. 21:28"
+    },
+    {
+      "id": 740,
+      "title": "A npawada si aworan kanna, lati ogo de ogo.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "C.M.",
+      "scripture": "II Kor. 3:18"
+    },
+    {
+      "id": 741,
+      "title": "E fi ayo sin Oluwa.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "L.M.",
+      "scripture": "OD. 100:2"
+    },
+    {
+      "id": 742,
+      "title": "E ma ni igbona okan, e ma sin Oluwa.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "8.8.6.D.",
+      "scripture": "Rom. 12:11"
+    },
+    {
+      "id": 743,
+      "title": "Ni ise sise e ma se ole.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "8.8.8.D.",
+      "scripture": "Rom. 12:11"
+    },
+    {
+      "id": 744,
+      "title": "Baba mi nsise titi di isisiyi, emi si nsise",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "8.6.8.6.8.6.",
+      "scripture": "Jn. 5:17"
+    },
+    {
+      "id": 745,
+      "title": "E ya Barnaba on Saulu soto fun mi fun ife ti mo ti pe won si.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "8.7.8.7.D.",
+      "scripture": "Ise A. 13:2"
+    },
+    {
+      "id": 746,
+      "title": "Wo o, awa ti fi gbogbo re sile awa si nto O lehin.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "8.7.8.7. & Ref.",
+      "scripture": "Mat. 19:27"
+    },
+    {
+      "id": 747,
+      "title": "E ma ronu awon nkan ti mbe loke, ki i se awon nkan ti mbe li aiye:",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "L.M.",
+      "scripture": "Kol. 3:2"
+    },
+    {
+      "id": 748,
+      "title": "Nje nisisiyi, Oluwa, kini moduro de? Ireti mi mbe li Odo Re",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "L.M.",
+      "scripture": "OD. 39:7"
+    },
+    {
+      "id": 749,
+      "title": "Ki eyin ki o fi ara nyin fun Olorun li ebo aaye",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "7.6.7.6.D.",
+      "scripture": "Rom. 12:1"
+    },
+    {
+      "id": 750,
+      "title": "Nigbana li emi wipe, Emi niyi: ran mi.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "6.5.6.5.D. & Ref.",
+      "scripture": "Isa. 6:8"
+    },
+    {
+      "id": 751,
+      "title": "Oun yoo fi Emi Mimo ati ina baptist nyin.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "L.M.",
+      "scripture": "Lk. 3:16"
+    },
+    {
+      "id": 752,
+      "title": "Busi igbagbo wa.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "S.M.",
+      "scripture": "Lk. 17:5"
+    },
+    {
+      "id": 753,
+      "title": "Tani yoo ha ya wa kuro n 'nu ife Kristi?",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "C.M.",
+      "scripture": "Rom. 8:35"
+    },
+    {
+      "id": 754,
+      "title": "Ni igbona okan, e ma sin Oluwa.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "8.8.8. D.",
+      "scripture": "Rom. 12:11"
+    },
+    {
+      "id": 755,
+      "title": "Emi wa ki won le ni iye, ani ki won le ni lopolopo.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "11.11.11.11. & Ref.",
+      "scripture": "Jn. 10:10"
+    },
+    {
+      "id": 756,
+      "title": "Awon eni irapada Oluwa yio wa si Sioni ti awon ti orin; ikanu ati ofo yio fo lo",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "8.7.8.7. & Ref.",
+      "scripture": "Isa. 51:11"
+    },
+    {
+      "id": 757,
+      "title": "Eniti eyin fe lairi.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "11.11.11.11.",
+      "scripture": "I Pet. 1:8"
+    },
+    {
+      "id": 758,
+      "title": "A fi ipile re sole lori apata.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "14.9.14.9. & Ref.",
+      "scripture": "Mat. 7:25"
+    },
+    {
+      "id": 759,
+      "title": "Omo, lo loni ninu ogba ajara mi.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "7.7.7.7.D",
+      "scripture": "Mat. 21:28"
+    },
+    {
+      "id": 760,
+      "title": "Enu bode mejeji lajo pearli mejila",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "8.7.8.7.D. & Ref.",
+      "scripture": "Ifi. 21:21"
+    },
+    {
+      "id": 761,
+      "title": "O fiwaju won, awon agutan si nto lehin",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "L.M. & Ref.",
+      "scripture": "Jn. 10:4"
+    },
+    {
+      "id": 762,
+      "title": "E lakaka lati wo oju-ona koto",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "8.8.8.6. & Ref.",
+      "scripture": "Lk. 13:24"
+    },
+    {
+      "id": 763,
+      "title": "We mi nu kuro ninu ese mi.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "7.6.7.6.D.",
+      "scripture": "OD. 51:2"
+    },
+    {
+      "id": 764,
+      "title": "Nitori Emi ni Olorun re: Emi yoo fun o ni okun",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "C.M. & Ref.",
+      "scripture": "Isa. 41:10"
+    },
+    {
+      "id": 765,
+      "title": "Gbe agbelebu ki o si ma to mi lehin",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "11.7.10.8. & Ref.",
+      "scripture": "Mk. 10:21"
+    },
+    {
+      "id": 766,
+      "title": "Pelu ipinnu okan, efi ara mo Oluwa",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "11.8.11.8. & Ref.",
+      "scripture": "Ise. A. 11:23"
+    },
+    {
+      "id": 767,
+      "title": "A WON ogun ti mbe li orun si nto lehin",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "9.8.9.7. & Ref.",
+      "scripture": "Ifi. 19:14"
+    },
+    {
+      "id": 768,
+      "title": "E ma sona, ki e si ma gbadura, ki eyin ki o ma ba bo sinu idewo.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "7.7.7.3.",
+      "scripture": "Mat. 26:41"
+    },
+    {
+      "id": 769,
+      "title": "Je alagbara ninu Oluwa, ati ninu agbara ipa Re.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "L.M.",
+      "scripture": "Efe. 6:10"
+    },
+    {
+      "id": 770,
+      "title": "Jesu wipe: Emi li ona ati otito ati iye.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "C.M.",
+      "scripture": "Jn. 14:6"
+    },
+    {
+      "id": 771,
+      "title": "O si wi fun won pe: e ma to mi lehin, lojukanna nwon si nto O lehin.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "8.7.8.7",
+      "scripture": "Mat. 4:19 & 20"
+    },
+    {
+      "id": 772,
+      "title": "Enikeni ti a ti pa Olorun bi ki i dese",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "S.M.",
+      "scripture": "I Jn. 3:9"
+    },
+    {
+      "id": 773,
+      "title": "Da aya titun sinu mi, Olorun: ki o si tun okan diduro sinsin se sinu mi.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "C.M.",
+      "scripture": "OD. 51:10"
+    },
+    {
+      "id": 774,
+      "title": "Emi o fi okan titun fun yin pelu.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "C.M.",
+      "scripture": "Esek. 36:26"
+    },
+    {
+      "id": 775,
+      "title": "Sugbon eniti o baforiti titi de opin oun na li ao gbala",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "L.M. & Ref.",
+      "scripture": "Mat. 24:13"
+    },
+    {
+      "id": 776,
+      "title": "Bi enikan ba nfe lati to mi lehin ki o se ara re ki o si gbe agbelebu re.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "L.M.",
+      "scripture": "Mat. 16:24"
+    },
+    {
+      "id": 777,
+      "title": "Sugbon e bowo fun Kristi bi Oluwa li okan yin.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "D.S.M.",
+      "scripture": "I Pet. 3:15"
+    },
+    {
+      "id": 778,
+      "title": "Bi enikeni ba nsin mi ki o ma to mi lehin.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "7.6.7.6.D.",
+      "scripture": "Jn. 12:26"
+    },
+    {
+      "id": 779,
+      "title": "Iwo ba wa kalo, awa o si pe o ni ire.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "8.7.8.7.8.8.8.7.8.7.",
+      "scripture": "Num. 10:29"
+    },
+    {
+      "id": 780,
+      "title": "Enoku si ba Olorun rin.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "C.M",
+      "scripture": "Gen. 5:24"
+    },
+    {
+      "id": 781,
+      "title": "Enikeni ti o ba tiju mi, Omo eniyan yio tiju re pelu.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "L.M.",
+      "scripture": "Mk. 8:38"
+    },
+    {
+      "id": 782,
+      "title": "Awon eni irapada Oluwa yio pada, nwon o wa si Sioni ti awon ti orin.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "15.9.15.9. & Ref.",
+      "scripture": "Isa. 35:10"
+    },
+    {
+      "id": 783,
+      "title": "Iyin Oluwa yio ma wa li enu mi titi lae.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "L.M.",
+      "scripture": "OD. 34:1"
+    },
+    {
+      "id": 784,
+      "title": "Sugbpn awon ti o ba duro de Oluwa yio tun agbara Won se.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "L.M.",
+      "scripture": "Isa. 40:31"
+    },
+    {
+      "id": 785,
+      "title": "Ki emi ki o le ma wo ewa Oluwa ki emi ki o sifi inu didun wo tempili Re.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "C.M.",
+      "scripture": "OD. 27:4"
+    },
+    {
+      "id": 786,
+      "title": "KO mi li Ona Re, Oluwa.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "6.6.6.6.",
+      "scripture": "OD. 27:11"
+    },
+    {
+      "id": 787,
+      "title": "Sa wo, awa to O wa. nitori iwo li Oluwa Olorun wa!",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "L.M.",
+      "scripture": "Jer. 3:22"
+    },
+    {
+      "id": 788,
+      "title": "Won sijoko li ese re; olukuluku yio gba ninu oro re.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "C.M.",
+      "scripture": "Deut. 33:3"
+    },
+    {
+      "id": 789,
+      "title": "Emi kojefi O sile, beni Emi ko je ko o sile",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "7.6.7.6.6.6.6.5. & Ref.",
+      "scripture": "Heb. 13:5"
+    },
+    {
+      "id": 790,
+      "title": "Oluwa yio fi alafia bu si fun awon eniyan Re-",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "11.10.11.10.",
+      "scripture": "OD. 29:11"
+    },
+    {
+      "id": 791,
+      "title": "Efi ayo sin Oluwa.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "7.6.7.6. & Ref.",
+      "scripture": "OD. 100:2"
+    },
+    {
+      "id": 792,
+      "title": "Nigbana ni Jesu ba won wa si ibi kan ti a npe ni Getsemane.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "C.M. & Ref.",
+      "scripture": "Mat. 26:36"
+    },
+    {
+      "id": 793,
+      "title": "Eyin ni imOle aye.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "10.10.10.8. & Ref.",
+      "scripture": "Mat. 5:14"
+    },
+    {
+      "id": 794,
+      "title": "Emi o ma too lehin nibikibi ti iwo nlo.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "11.11.11.11. & Ref.",
+      "scripture": "Mat. 8:19"
+    },
+    {
+      "id": 795,
+      "title": "Sugbon emi nlepa nso.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "C.M.",
+      "scripture": "Fili. 3:12"
+    },
+    {
+      "id": 796,
+      "title": "E lakaka lati wo oju ona koto.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "L.M.",
+      "scripture": "Lk. 13:24"
+    },
+    {
+      "id": 797,
+      "title": "Gbo adura mi, Oluwa.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "C.M.",
+      "scripture": "OD. 102:7"
+    },
+    {
+      "id": 798,
+      "title": "Ma rin niwaju mi ki iwo ki o si pe.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "L.M.",
+      "scripture": "Gen. 17:1"
+    },
+    {
+      "id": 799,
+      "title": "A la bukun, fun ni eyin ti n fonrugbin niha omi gbogbo.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "8.7.8.7. & Ref.",
+      "scripture": "Isa. 32:20"
+    },
+    {
+      "id": 800,
+      "title": "A won ti nla, afonifoji omije lo, WON SO O di kanga, akoro - ojo si fi ibukun bo o.",
+      "category": "IGBAGBO ATI ISE",
+      "meter": "12.12.13.11. & Ref.",
+      "scripture": "OD. 84:6"
+    },
+    {
+      "id": 801,
+      "title": "To Omode li ona ti yio to.",
+      "category": "EBI ATI EKO OMODE",
+      "meter": "C.M.",
+      "scripture": "Owe 22:6"
+    },
+    {
+      "id": 802,
+      "title": "Bi o se temi ati ile mi, Oluwa lawa o sin.",
+      "category": "EBI ATI EKO OMODE",
+      "meter": "8s. 6s.",
+      "scripture": "Jos. 24:15"
+    },
+    {
+      "id": 803,
+      "title": "Oju Oluwa mbe nibi gbogbo.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "C.M",
+      "scripture": "Owe. 15:3"
+    },
+    {
+      "id": 804,
+      "title": "Sugbon ife ti emi ko, bikose Tire ni ki a fe.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "10.4.10.4.10.4.",
+      "scripture": "Lk. 22:42"
+    },
+    {
+      "id": 805,
+      "title": "Emi ni Alfa ati Omega, li Oluwa wi.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "8.8.8.5. & Ref.",
+      "scripture": "Ifi. 1:8"
+    },
+    {
+      "id": 806,
+      "title": "Olorun mi, eniti emi gbekele",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "7.7.7.7.D.",
+      "scripture": "OD. 91:2"
+    },
+    {
+      "id": 807,
+      "title": "E gba ajaga mi si orun nyin: Ki e si ma ko eko lodo mi; enyin yo si ri isimi fun okan nyin.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "7.6.7.6.D.",
+      "scripture": "Mat. 11:29"
+    },
+    {
+      "id": 808,
+      "title": "Eyi ha ise akoko atigba fadaka Ati lati gba ASO?",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "13.13.13.13. & Ref.",
+      "scripture": "II A. Oba 5:26"
+    },
+    {
+      "id": 809,
+      "title": "’Gbat’ab’Oluwarin N’nu ’mole oro Re",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "6.6.9.6.6.9. & Ref.",
+      "scripture": "Mat. 11:29"
+    },
+    {
+      "id": 810,
+      "title": "Ko si enikan ti o ni ife ti o tobiju Eyi lo pe enikan fi emi re lele nitori awon ore Re",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "9.9.7.7.9. &Ref.",
+      "scripture": "Jn. 15:13"
+    },
+    {
+      "id": 811,
+      "title": "E si kiyesii, Emi wa pelu nyin nigbagbogbo.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "8.7.8.7.& Ref",
+      "scripture": "Mat. 28:20"
+    },
+    {
+      "id": 812,
+      "title": "E tujuka, mo ti segun aye.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "L.M.& Ref.",
+      "scripture": "Jn. 16:33"
+    },
+    {
+      "id": 813,
+      "title": "E tujuka! e ma beru.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "8.8.10.7. & Ref.",
+      "scripture": "Mat. 14:27"
+    },
+    {
+      "id": 814,
+      "title": "Nitoto Oun o gba O LOWO ikekun awon peyepeye.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "11.12.11.10 & Ref.",
+      "scripture": "OD. 91:3"
+    },
+    {
+      "id": 815,
+      "title": "A wa ju eniti o segun lo, nipa eniti o fe wa.",
+      "category": "AYO IGBALA ATI ISEGUn",
+      "meter": "11.11.11.11. & Ref.",
+      "scripture": "Rom. 8:37"
+    },
+    {
+      "id": 816,
+      "title": "Aye si nkoja lo ati ifekufe re, sugbpn eniti o ba nse ife Olorun ni yio duro laelae.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "10.10.10.7. & Ref.",
+      "scripture": "I Jn. 2:17"
+    },
+    {
+      "id": 817,
+      "title": "Oluwa ni mo gbeke mi le.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "8.7.8.7. & Ref.",
+      "scripture": "OD. 11:1"
+    },
+    {
+      "id": 818,
+      "title": "Sugbon emi kiyo gbagbe re.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "9.8.9.7. & Ref.",
+      "scripture": "Isa. 49:15"
+    },
+    {
+      "id": 819,
+      "title": "Alabukun fun li awon ti ko ri mi ti won si gbagbo.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "10.10.11.11",
+      "scripture": "Jn. 20:29"
+    },
+    {
+      "id": 820,
+      "title": "IWQ o pa a mo li alafia pipe.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "10.10.",
+      "scripture": "Isa. 26:3"
+    },
+    {
+      "id": 821,
+      "title": "Oju wan wo Oluwa Olorun wa.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "6.6.4.6.6.6.4.",
+      "scripture": "OD. 123:2"
+    },
+    {
+      "id": 822,
+      "title": "Nitori Emi li Oluwa, Emi koyipada.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "6.6.8.6.8.8.",
+      "scripture": "Mal. 3:6"
+    },
+    {
+      "id": 823,
+      "title": "Ipase Re li a ko si mo.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "C.M",
+      "scripture": "OD. 77:19"
+    },
+    {
+      "id": 824,
+      "title": "Nitori Emi li Oluwa, Emi koyipada.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "12.12.12.7. & Ref.",
+      "scripture": "Mal. 3:6"
+    },
+    {
+      "id": 825,
+      "title": "SO fun awon omo Israeli ki won ki o tesiwaju.",
+      "category": "AYO IGBALA ATI ISEGUn",
+      "meter": "11.11.11.7. & Ref.",
+      "scripture": "Eks. 14:15"
+    },
+    {
+      "id": 826,
+      "title": "Abo mi mbe l’odo Olorun ti O nse igbala olotito li aya.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "8.8.8.6.",
+      "scripture": "OD. 7:10"
+    },
+    {
+      "id": 827,
+      "title": "Nitorina enikeni ti o ba rope on duro ki o kiyesara ki o ma ba subu.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "L.M.",
+      "scripture": "IKor. 10:12"
+    },
+    {
+      "id": 828,
+      "title": "lya igba isisiyi ko ye latifi se aka we ogo ti a ofi han wa.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "11.11.11.11 & Ref",
+      "scripture": "Rom. 8:18"
+    },
+    {
+      "id": 829,
+      "title": "E mayo ninu Oluwa nigbagbogbo.",
+      "category": "AYO IGBALA ATI ISEGUn",
+      "meter": "L.M.&Ref.",
+      "scripture": "Fili. 4:4"
+    },
+    {
+      "id": 830,
+      "title": "Ninu aye, enyin o ni iponju; Sugbon e tujuka; Mo ti segun aye.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "10.10.10.10 & Ref",
+      "scripture": "Jn. 16:33"
+    },
+    {
+      "id": 831,
+      "title": "Ore ofe mi to fun o.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "9.9.9.8. & Ref.",
+      "scripture": "II Kor. 12:9"
+    },
+    {
+      "id": 832,
+      "title": "Oluwa yio ma to o nigbagbogbo.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "C.M. & Ref.",
+      "scripture": "Isa. 58:11"
+    },
+    {
+      "id": 833,
+      "title": "Fa mi lo ni ile ti o teju.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "6.4.6.4.6.6.4.",
+      "scripture": "OD. 143:10"
+    },
+    {
+      "id": 834,
+      "title": "Ki a mase ri pe emi nsogo bikose ninu agbelebu Jesu Kristi Oluwa wa.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "7.7.7.7.D.",
+      "scripture": "Gal. 6:14"
+    },
+    {
+      "id": 835,
+      "title": "Oluwa ranti mi.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "C.M",
+      "scripture": "Lk 23:42"
+    },
+    {
+      "id": 836,
+      "title": "A wa sokun nigbati awa ranti Sion.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "S.M.",
+      "scripture": "OD. 137:1"
+    },
+    {
+      "id": 837,
+      "title": "Lati inu ibu wa li emi kepe O, Oluwa.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "7.7.7.5.",
+      "scripture": "OD. 130:1"
+    },
+    {
+      "id": 838,
+      "title": "Ongbe Olprun ngbe okan mi.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "C.M.",
+      "scripture": "OD. 42:2"
+    },
+    {
+      "id": 839,
+      "title": "Mo ti gbadura fun o ki igbagbo re ma seye.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "6.5.6.5.D.",
+      "scripture": "Lk. 22:32"
+    },
+    {
+      "id": 840,
+      "title": "Ife Tire ni ki a se,",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "C.M.",
+      "scripture": "Mat. 26:42"
+    },
+    {
+      "id": 841,
+      "title": "Alejo ni ile ajeji",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "6.4.6.4.6.4",
+      "scripture": "Eks. 2:22"
+    },
+    {
+      "id": 842,
+      "title": "Oluwa mbe fun mi, emi ki yio beru: kili eniyan le fe si mi?",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "8.8.8.",
+      "scripture": "OD. 118:6"
+    },
+    {
+      "id": 843,
+      "title": "Emi wa pelu yin nigbagbogbo, Titi o fi de opin aye.",
+      "category": "AYO IGBALA ATI ISEGUn",
+      "meter": "9.1.9.1. & Ref.",
+      "scripture": "Mat. 28:20"
+    },
+    {
+      "id": 844,
+      "title": "Awon eni irapada Oluwa yi o pada, Won o si wa Sioni ti awon ti orin.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "8.7.8.7",
+      "scripture": "Isa 51:11"
+    },
+    {
+      "id": 845,
+      "title": "Ma ja ogun rere; ma ni igbagbo.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "L.M.",
+      "scripture": "I Tim. 1:18-19"
+    },
+    {
+      "id": 846,
+      "title": "Bi igi opoto ki yio tile tanna, sugbon emi o mayo ninu Oluwa,",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "7.6.7.6.D.",
+      "scripture": "Hab. 3:17-18"
+    },
+    {
+      "id": 847,
+      "title": "Loto o ti ru ibinuje wa, O si gbe ikanu wa lo.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "L.M.",
+      "scripture": "Isa. 53:4"
+    },
+    {
+      "id": 848,
+      "title": "Abo mi mbe l’odo Olorun ti O nse igbala olotito li aiya.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "8.8.8.D.",
+      "scripture": "OD. 7:10"
+    },
+    {
+      "id": 849,
+      "title": "Mo ti pe o li oruko re; ti emi ni iwo.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "8.8.8.D.",
+      "scripture": "Isa. 43:1"
+    },
+    {
+      "id": 850,
+      "title": "Nitoriti O ni ife si Mi, nitorina li Emi O se gba.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "15.7.15.7. & Ref.",
+      "scripture": "OD. 91:14"
+    },
+    {
+      "id": 851,
+      "title": "iya igba isisiyi ko ye latifi se akawe ogo ti a ofi han ninu wa.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "8.8.8.6. & Ref.",
+      "scripture": "Rom. 8:18"
+    },
+    {
+      "id": 852,
+      "title": "E wa S’odo mi gbogbo enyin ti a di eru wuwo le lori, Emi o fi isimi fun yin.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "10.10.10.7. & Ref.",
+      "scripture": "Mat. 11:28"
+    },
+    {
+      "id": 853,
+      "title": "Bi igi Opoto ki yio tile tanna, sibe emi o mayo ninu Olorun igbala mi.",
+      "category": "AYO IGBALA ATI ISEGUn",
+      "meter": "8.7.10.7.D. & Ref.",
+      "scripture": "Hab. 3:17 & 18"
+    },
+    {
+      "id": 854,
+      "title": "Nitori ti Oun nse itoju n yin",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "8.8.8.6. & Ref.",
+      "scripture": "I Pet. 5:7"
+    },
+    {
+      "id": 855,
+      "title": "Beulah nitori inu Oluwa dun si O.",
+      "category": "AYO IGBALA ATI ISEGUn",
+      "meter": "14.14.14.10. A Ref.",
+      "scripture": "Isa. 62:4"
+    },
+    {
+      "id": 856,
+      "title": "Okan wa duro de Oluwa: On ni iranlowo 'wa ati asa wa.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "11.11.11.5",
+      "scripture": "OD. 33:20"
+    },
+    {
+      "id": 857,
+      "title": "A won ti o gbekele Oluwa yio da bi oke Sion.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "7.6.7.6 & Ref",
+      "scripture": "OD. 125:1"
+    },
+    {
+      "id": 858,
+      "title": "Olorun li abo wa ati agbara.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "L.M",
+      "scripture": "OD. 46:1"
+    },
+    {
+      "id": 859,
+      "title": "O si ji, O ba afefe na wi.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "8.7.9.7.8.6.10.7. & Ref.",
+      "scripture": "Mk. 4:39"
+    },
+    {
+      "id": 860,
+      "title": "OluwagbO, Oluwa dariji.",
+      "category": "ADURA FUN IJO ATI Orile-EDE",
+      "meter": "C.M",
+      "scripture": "Dan. 9:19"
+    },
+    {
+      "id": 861,
+      "title": "Gbo, Oluwa, nigbati mo bafi ohun mi pe: sanu fun mi.",
+      "category": "ADURA FUN IJO ATI Orile-EDE",
+      "meter": "1.1.1.5.",
+      "scripture": "OD. 27:7"
+    },
+    {
+      "id": 862,
+      "title": "Dide, Oluwa, Olorun gbe owo Re soke: mase gbagbe oluponju:",
+      "category": "ADURA FUN IJO ATI Orile-EDE",
+      "meter": "C.M.",
+      "scripture": "OD. 10:12"
+    },
+    {
+      "id": 863,
+      "title": "Iranlowo wa mbe li oruko Oluwa ti O da Orun on aye.",
+      "category": "ADURA FUN IJO ATI Orile-EDE",
+      "meter": "6.6.6.6. & Ref.",
+      "scripture": "OD. 124:8"
+    },
+    {
+      "id": 864,
+      "title": "Oluwa Olorun wa Olodumare njoba.",
+      "category": "AYO IGBALA ATI ISEGUn",
+      "meter": "11.11.7.7.11.4.",
+      "scripture": "Ifi. 19:6"
+    },
+    {
+      "id": 865,
+      "title": "Jakobu yio ha sele dide?",
+      "category": "ADURA FUN IJO ATI Orile-EDE",
+      "meter": "C.M.",
+      "scripture": "Amo. 7:2"
+    },
+    {
+      "id": 866,
+      "title": "Nibo ni iwo wa?",
+      "category": "AYO IGBALA ATI ISEGUn",
+      "meter": "8.8.8.8.D.",
+      "scripture": "Gen. 3:9"
+    },
+    {
+      "id": 867,
+      "title": "Wa Sodo mi.",
+      "category": "AYO IGBALA ATI ISEGUn",
+      "meter": "8.7.8.7.",
+      "scripture": "Isa. 55:3"
+    },
+    {
+      "id": 868,
+      "title": "Mase je ki awon ti nwa O ki o damu.",
+      "category": "ADURA FUN IJO ATI Orile-EDE",
+      "meter": "C.M.",
+      "scripture": "OD. 69:6"
+    },
+    {
+      "id": 869,
+      "title": "Eni ti o si gbekele Oluwa, ibukun nifun.",
+      "category": "AYO IGBALA ATI ISEGUn",
+      "meter": "L.M. & Ref.",
+      "scripture": "Owe 16:20"
+    },
+    {
+      "id": 870,
+      "title": "Nitoriti ko si aini fun awon ti o beru Re.",
+      "category": "AYO IGBALA ATI ISEGUn",
+      "meter": "8.7.8.7.7. & Rcl’.",
+      "scripture": "OD. 34:9"
+    },
+    {
+      "id": 871,
+      "title": "Olorun ayeraye ni ibugbe Re",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "7.6.7.6.7.6.D.",
+      "scripture": "Deut, 33:27"
+    },
+    {
+      "id": 872,
+      "title": "Oluwa, IWO ni mo gbeke mi le.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "S.M",
+      "scripture": "OD. 31:1"
+    },
+    {
+      "id": 873,
+      "title": "Oruko Re dabi ikunra ti a tu jade.",
+      "category": "AYO IGBALA ATI ISEGUn",
+      "meter": "C.M.",
+      "scripture": "O. Sol. 1:3"
+    },
+    {
+      "id": 874,
+      "title": "Emi ni itanna lili awon afonifoji.",
+      "category": "AYO IGBALA ATI ISEGUn",
+      "meter": "13.11.13.11.13.11.14.11.& Rcl",
+      "scripture": "O. Sol. 2:1"
+    },
+    {
+      "id": 875,
+      "title": "E wa sodo mi, gbogbo enyin ti n sise, ti a si di eru wiwo le lori, Emi o sifi isimi fun nyin.",
+      "category": "AYO IGBALA ATI ISEGUn",
+      "meter": "10.8.10.8. & Ref.",
+      "scripture": "Mat. 11:28"
+    },
+    {
+      "id": 876,
+      "title": "Emi ni, ma beru.",
+      "category": "AYO IGBALA ATI ISEGUn",
+      "meter": "8.8.8.6.",
+      "scripture": "Gen. 26:24"
+    },
+    {
+      "id": 877,
+      "title": "Ma beru, nitori Emi wa pelu re.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "S.M.",
+      "scripture": "Gen. 26:24"
+    },
+    {
+      "id": 878,
+      "title": "Bi enikeni ba wa ninu Kristi, O di eda titun.",
+      "category": "AYO IGBALA ATI ISEGUn",
+      "meter": "D.C.M.",
+      "scripture": "II Kor. 5:17"
+    },
+    {
+      "id": 879,
+      "title": "E gba ajaga mi si orun nyin, enyin o si ni isimi fun okan nyin",
+      "category": "AYO IGBALA ATI ISEGUn",
+      "meter": "6.6.8.6.8.8.",
+      "scripture": "Mat. 11:29"
+    },
+    {
+      "id": 880,
+      "title": "IWO ni ibi ipamo.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "D.C.M.",
+      "scripture": "OD. 32:7"
+    },
+    {
+      "id": 881,
+      "title": "Awon eni irapada Oluwa nwon o ri ayo ati inu didun gba.",
+      "category": "AYO IGBALA ATI ISEGUn",
+      "meter": "10.10.10.8. & Ref.",
+      "scripture": "Isa. 35:10"
+    },
+    {
+      "id": 882,
+      "title": "Bi iwo ba gbagbo, iwo o ri ogo Olorun.",
+      "category": "AYO IGBALA ATI ISEGUn",
+      "meter": "8.7.8.7.D.",
+      "scripture": "Jn. 11:40"
+    },
+    {
+      "id": 883,
+      "title": "Tire sa ni gbogbo ohun ti ise temi.",
+      "category": "AYO IGBALA ATI ISEGUn",
+      "meter": "5.5.11.D",
+      "scripture": "Jn. 17:10"
+    },
+    {
+      "id": 884,
+      "title": "Oluwa li apata mi, ati ilu olodi mi ati Olugbala mi.",
+      "category": "AYO IGBALA ATI ISEGUn",
+      "meter": "8.6.8.6.8.8.8.3.",
+      "scripture": "OD. 18:2"
+    },
+    {
+      "id": 885,
+      "title": "E ma rin nipa ti emi, enyin ki yio si mu ifekufe ti ara se.",
+      "category": "AYO IGBALA ATI ISEGUn",
+      "meter": "7.6.7.6. & Ref.",
+      "scripture": "Gal. 5:16"
+    },
+    {
+      "id": 886,
+      "title": "Kristi ti ra wa pada.",
+      "category": "AYO IGBALA ATI ISEGUn",
+      "meter": "7.7.6.D. & Ref.",
+      "scripture": "Gal. 1:1"
+    },
+    {
+      "id": 887,
+      "title": "Bi iwo ba le gbagbo, ohun gbogbo ni sise fun eni ti o ba gbagbo",
+      "category": "AYO IGBALA ATI ISEGUn",
+      "meter": "8.8.8.D.",
+      "scripture": "Mk. 9:23"
+    },
+    {
+      "id": 888,
+      "title": "Emi ni Oluso agutan rere.",
+      "category": "AYO IGBALA ATI ISEGUn",
+      "meter": "8.7.8.7.",
+      "scripture": "Jn. 10:11"
+    },
+    {
+      "id": 889,
+      "title": "Ese ti enyin fi se ojo be, enyin onigbagbo kekere?",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "L.M.",
+      "scripture": "Mat. 8:26"
+    },
+    {
+      "id": 890,
+      "title": "Jesu so fun won pe.........Emi wa pelu yin Nigba gbogbo, titi o fide opin aye.",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": "10.9.10.9 & Ref",
+      "scripture": "Mat. 28:20"
+    },
+    {
+      "id": 891,
+      "title": "Bikose a tun eniyan bi, on kole ri ijoba Olorun.",
+      "category": "AYO IGBALA ATI ISEGUn",
+      "meter": "C.M",
+      "scripture": "Jn. 3:3"
+    },
+    {
+      "id": 892,
+      "title": "Ki oju Re le si si ile yi li osan ati li oru.",
+      "category": "IYASIMIMO ILE OLORUN",
+      "meter": "8.7.8.7.8.7.",
+      "scripture": "I A. Oba 8:29"
+    },
+    {
+      "id": 893,
+      "title": "Ibukun ni fun awon ti ngbe inu ile R.",
+      "category": "IYASIMIMO ILE OLORUN",
+      "meter": "6.6.6.6.8.8.",
+      "scripture": "OD. 84:4"
+    },
+    {
+      "id": 894,
+      "title": "Ki oju Re le fi si ile yi li osan ati li oru.",
+      "category": "IYASIMIMO ILE OLORUN",
+      "meter": "L.M",
+      "scripture": "I A.Oba 8:29"
+    },
+    {
+      "id": 895,
+      "title": "Emi o sifi ogo kun ileyi, li Oluwa awon omo ogun wi.",
+      "category": "IYASIMIMO ILE OLORUN",
+      "meter": "S.M.",
+      "scripture": "Hag. 2:7"
+    },
+    {
+      "id": 896,
+      "title": "Ki O si gbo li orun, ibugbe Re, gbo, ki O si dariji.",
+      "category": "IYASIMIMO ILE OLORUN",
+      "meter": "7.5.7.5.7.5.7.5.8.8.",
+      "scripture": "I A. Oba 8:30"
+    },
+    {
+      "id": 897,
+      "title": "Nitori Ogo Oluwa kun ile Oluwa.",
+      "category": "IYASIMIMO ILE OLORUN",
+      "meter": "7.6.7.6.7.6.7.6.",
+      "scripture": "I A. Oba 8:11"
+    },
+    {
+      "id": 898,
+      "title": "Oluwa Olorun teti sile si adura ti iranse re ngba loni.",
+      "category": "IYASIMIMO ILE OLORUN",
+      "meter": "L.M",
+      "scripture": "I A. Oba 8:28"
+    },
+    {
+      "id": 899,
+      "title": "Nigbati afi ipile ile yi lele, awon pupo si ho iho nla fun ayo.",
+      "category": "IYASIMIMO ILE OLORUN",
+      "meter": "L.M.",
+      "scripture": "Esra 3:12"
+    },
+    {
+      "id": 900,
+      "title": "Nitoriti afi ipile re sole lori apata.",
+      "category": "IYASIMIMO ILE OLORUN",
+      "meter": "6.5.6.5.D.",
+      "scripture": "Mat. 7:25"
+    },
+    {
+      "id": 901,
+      "title": "Solomoni si beresi iko ile Oluwa.",
+      "category": "IYASIMIMO ILE OLORUN",
+      "meter": "12.9.12.9. & Ref.",
+      "scripture": "IIKro. 3:1"
+    },
+    {
+      "id": 902,
+      "title": "Nitori ile adura li a o ma pe ile mi fun gbogbo eniyan.",
+      "category": "IYASIMIMO ILE OLORUN",
+      "meter": "8.7.8.7.4.7.",
+      "scripture": "Isa. 56:7"
+    },
+    {
+      "id": 903,
+      "title": "Adura ki adura tabi ebe ki ebe ti a ba ti odo enikeni gba ki iwo ki o gbo, ki o si dahun.",
+      "category": "IYASIMIMO ILE OLORUN",
+      "meter": "L.M.",
+      "scripture": "II Kro. 6:29-30"
+    },
+    {
+      "id": 904,
+      "title": "Nitori nibiti eni meji tabi meta ba ko ara won jo li oruko mi, nibe li emi o wa li arin won.",
+      "category": "IYASIMIMO ILE OLORUN",
+      "meter": "L.M.",
+      "scripture": "Mat. 18:20"
+    },
+    {
+      "id": 905,
+      "title": "Ibukun ni fun awon ti ngbe inu ile re:",
+      "category": "IYASIMIMO ILE OLORUN",
+      "meter": "7.7.7.7.D",
+      "scripture": "OD. 84:4"
+    },
+    {
+      "id": 906,
+      "title": "E LO wasu ihinrere fun gbogbo eda.",
+      "category": "IPE SI ISE IRANSE",
+      "meter": "11.10.11.10.11.10.",
+      "scripture": "Mk. 16:15"
+    },
+    {
+      "id": 907,
+      "title": "E wa enyin tikara nyin si apakan, ki enyin ki o si simi die,",
+      "category": "IPE SI ISE IRANSE",
+      "meter": "10.10.10.10.",
+      "scripture": "Mat. 6:31"
+    },
+    {
+      "id": 908,
+      "title": "E si kiyesi, Emi wa pelu yin Nigbagbogbo titi o fi de opin aye",
+      "category": "IPE SI ISE IRANSE",
+      "meter": "L.M",
+      "scripture": "Mat 28:20"
+    },
+    {
+      "id": 909,
+      "title": "E ma duro sinsin laiyese. Ki e si mapo Si ni ise Oluwa nigbagbogbo",
+      "category": "IPE SI ISE IRANSE",
+      "meter": "7.6.7.6.d",
+      "scripture": "I Kor. 15:58"
+    },
+    {
+      "id": 910,
+      "title": "Ke enyin fi ara nyin rubo si Olorun, Eyi ni ise isin nyin ti o tona",
+      "category": "IPE SI ISE IRANSE",
+      "meter": "C.M",
+      "scripture": "Rom. 12:1"
+    },
+    {
+      "id": 911,
+      "title": "Ibukun Re si mbe lara awon Eniyan Re.",
+      "category": "IPE SI ISE IRANSE",
+      "meter": "C.M",
+      "scripture": "OD 3:8"
+    },
+    {
+      "id": 912,
+      "title": "Won tete ko fi awon tikarawon fun Oluwa.",
+      "category": "IPE SI ISE IRANSE",
+      "meter": "L.M",
+      "scripture": "II Kor 8:5"
+    },
+    {
+      "id": 913,
+      "title": "Sugbon nitori oro re, emi o ju awon Na si isale",
+      "category": "IPE SI ISE IRANSE",
+      "meter": "S.M",
+      "scripture": "Lk. 5:5"
+    },
+    {
+      "id": 914,
+      "title": "E di amure nyin, ki fitila nyin si ma tan.",
+      "category": "IPE SI ISE IRANSE",
+      "meter": "S.M.",
+      "scripture": "Lk 12:35."
+    },
+    {
+      "id": 915,
+      "title": "Ki emi ki o le mo bi a ti i soro li akoko fun alare.",
+      "category": "IPE SI ISE IRANSE",
+      "meter": "L.M.",
+      "scripture": "Isa. 50:4."
+    },
+    {
+      "id": 916,
+      "title": "Alabukun fun ni enyin ti nfunrugbin niha omi gbogbo.",
+      "category": "IPE SI ISE IRANSE",
+      "meter": "S.M.",
+      "scripture": "Isa. 32:20."
+    },
+    {
+      "id": 917,
+      "title": "Niti ise sise, E mase sole.",
+      "category": "IPE SI ISE IRANSE",
+      "meter": "C.M",
+      "scripture": "Rom. 12:11."
+    },
+    {
+      "id": 918,
+      "title": "Emi wa pelu yin ani titi de opin aye.",
+      "category": "IPE SI ISE IRANSE",
+      "meter": "8.7.8.7.8.7.",
+      "scripture": "Mat. 28:20."
+    },
+    {
+      "id": 919,
+      "title": "Oluwa si mba won sise",
+      "category": "IPE SI ISE IRANSE",
+      "meter": "6.6.4.6.6.6.4.",
+      "scripture": "Mk. 16:20."
+    },
+    {
+      "id": 920,
+      "title": "Ohun na wipe, Kigbe.",
+      "category": "IPE SI ISE IRANSE",
+      "meter": "C.M.",
+      "scripture": "Isa. 40:6."
+    },
+    {
+      "id": 921,
+      "title": "Ki enyin ki o be Oluwa Ikore, ki o le ran alagbase sinu ikore Re.",
+      "category": "IPE SI ISE IRANSE",
+      "meter": "L.M.",
+      "scripture": "Lk. 10:2."
+    },
+    {
+      "id": 922,
+      "title": "E gba awon ti nse olori yin gbo, ki e sifi ori yin bale, nitori won nso eso nitori okan yin.",
+      "category": "IPE SI ISE IRANSE",
+      "meter": "L.M.",
+      "scripture": "Heb. 13:17."
+    },
+    {
+      "id": 923,
+      "title": "E ma ko won lati ma kiyesi ohun gbogbo.",
+      "category": "IPE SI ISE IRANSE",
+      "meter": "S.M.",
+      "scripture": "Mat. 28:20."
+    },
+    {
+      "id": 924,
+      "title": "Nitoripe Oluwa Olorun re, On ni O mba o lo.",
+      "category": "IPE SI ISE IRANSE",
+      "meter": "11.11.11.11 & Ref.",
+      "scripture": "Deut. 31:6."
+    },
+    {
+      "id": 925,
+      "title": "Olorun igbala wa, Eni ti ise igbekele eniyan gbogbo opin ile aye ati okun ti o jina rere.",
+      "category": "ADURA FUN ARINRIN-AJO ATI IPINYA",
+      "meter": "L.M.",
+      "scripture": "OD. 65:5."
+    },
+    {
+      "id": 926,
+      "title": "Awon ti o nsise ninu omi nla won ri ife Oluwa, ati ise iyanu Re ninu ibu.",
+      "category": "ADURA FUN ARINRIN-AJO ATI IPINYA",
+      "meter": "8.8.8.D.",
+      "scripture": "OD. 107:23-24."
+    },
+    {
+      "id": 927,
+      "title": "Oluwa On ni o nlo saju re; On ni yio pelu re.",
+      "category": "ADURA FUN ARINRIN-AJO ATI IPINYA",
+      "meter": "9.8.8.9. & Ref.",
+      "scripture": "Deut. 31:8."
+    },
+    {
+      "id": 928,
+      "title": "Abo mi mbe lodo Olprun",
+      "category": "ADURA FUN ARINRIN-AJO ATI IPINYA",
+      "meter": "L.M",
+      "scripture": "O.D 7.10."
+    },
+    {
+      "id": 929,
+      "title": "Ohun rere ni lati ma fi ope fun Oluwa.",
+      "category": "ADURA FUN ARINRIN-AJO ATI IPINYA",
+      "meter": "S.M.",
+      "scripture": "OD. 92:1"
+    },
+    {
+      "id": 930,
+      "title": "Ohun o si fun yin li Olutunu miran, ki o le ma ba yin gbe.",
+      "category": "ADURA FUN ARINRIN-AJO ATI IPINYA",
+      "meter": "S.M.",
+      "scripture": "Jn. 14:16."
+    },
+    {
+      "id": 931,
+      "title": "Alafia mi ni mo fi fun yin.",
+      "category": "ADURA FUN ARINRIN-AJO ATI IPINYA",
+      "meter": "S.M.",
+      "scripture": "Jn. 14:27."
+    },
+    {
+      "id": 932,
+      "title": "Ki Oluwa alafia tikarare, ma fun yin ni alafia nigbagbogbo.",
+      "category": "ADURA FUN ARINRIN-AJO ATI IPINYA",
+      "meter": "6.6.8.4.",
+      "scripture": "II Tes. 3:16."
+    },
+    {
+      "id": 933,
+      "title": "O mu won wa si ebute ife won.",
+      "category": "ADURA FUN ARINRIN-AJO ATI IPINYA",
+      "meter": "c.m.",
+      "scripture": "OD. 107:30."
+    },
+    {
+      "id": 934,
+      "title": "Ki Oluwa ki o so temitire nigbati a o ya kuro lodo ara wa.",
+      "category": "ADURA FUN ARINRIN-AJO ATI IPINYA",
+      "meter": "7.7.7.7.",
+      "scripture": "Gen. 31:49."
+    },
+    {
+      "id": 935,
+      "title": "Ati opolopo ninu awon ti o sun ninu erupe ile ni yio ji, awon miran s 'iye ainippkun,",
+      "category": "IKÚ, ISINKU ATI IRETI AJINDE",
+      "meter": "10.10.10.6.",
+      "scripture": "Dan. 12:2."
+    },
+    {
+      "id": 936,
+      "title": "O si wi fun u pe ma sokun mo.",
+      "category": "IKÚ, ISINKU ATI IRETI AJINDE",
+      "meter": "7.7.7.7.",
+      "scripture": "Lk. 7:13."
+    },
+    {
+      "id": 937,
+      "title": "Won wo inu alafia; Won simi lori akete won.",
+      "category": "IKÚ, ISINKU ATI IRETI AJINDE",
+      "meter": "L.M",
+      "scripture": "Isa. 57:2."
+    },
+    {
+      "id": 938,
+      "title": "Li owo Re ni mo fi emi mi le.",
+      "category": "IKÚ, ISINKU ATI IRETI AJINDE",
+      "meter": "7.7.7.7.",
+      "scripture": "OD. 31:5."
+    },
+    {
+      "id": 939,
+      "title": "O seun, iwo omo odo rere ati Olotito..... bo sinu ayo Oluwa re",
+      "category": "IKÚ, ISINKU ATI IRETI AJINDE",
+      "meter": "D.S.M.",
+      "scripture": "Mat. 25:21."
+    },
+    {
+      "id": 940,
+      "title": "Ibukun ni fun oku ti o ku nipa ti Oluwa.",
+      "category": "IKÚ, ISINKU ATI IRETI AJINDE",
+      "meter": "6.6.6.6",
+      "scripture": "Ifi. 14:13."
+    },
+    {
+      "id": 941,
+      "title": "Ranti Elede re nisisiyi li ojo ewe re.",
+      "category": "IKU, ISINKU ATI IRETI AJINDE",
+      "meter": "L.M.",
+      "scripture": "A. Oni 12:1."
+    },
+    {
+      "id": 942,
+      "title": "Adorin odun, ni iye ojo odun wa.",
+      "category": "IKU, ISINKU ATI IRETI AJINDE",
+      "meter": "L.M",
+      "scripture": "OD. 90:10"
+    },
+    {
+      "id": 943,
+      "title": "Goke Jordani.",
+      "category": "IKU, ISINKU ATI IRETI AJINDE",
+      "meter": "7.6.7.7.6.",
+      "scripture": "Jos. 3:17"
+    },
+    {
+      "id": 944,
+      "title": "Emi nku li ojojumo.",
+      "category": "IKU, ISINKU ATI IRETI AJINDE",
+      "meter": "L.M.",
+      "scripture": "IKor. 15:31"
+    },
+    {
+      "id": 945,
+      "title": "Ni kutukutu o li aWO lara, o si dagba soke, li asale, a kee lule, O si ro.",
+      "category": "IKU, ISINKU ATI IRETI AJINDE",
+      "meter": "C.M.",
+      "scripture": "OD. 90:6"
+    },
+    {
+      "id": 946,
+      "title": "Sisun li osun.",
+      "category": "IKU, ISINKU ATI IRETI AJINDE",
+      "meter": "S.M.",
+      "scripture": "Lk. 8:52"
+    },
+    {
+      "id": 947,
+      "title": "Emi yio si pada to Olorun ti ofi i funni.",
+      "category": "IKU, ISINKU ATI IRETI AJINDE",
+      "meter": "P.M.",
+      "scripture": "A. Oni. 12:7"
+    },
+    {
+      "id": 948,
+      "title": "Awon emi, nipa igbagbo ati suru, li o jogun ileri wonni.",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "S.M.",
+      "scripture": "Heb. 6:12"
+    },
+    {
+      "id": 949,
+      "title": "A fi awosanma fi eri pupo yi wa ka",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "10.10.10.4.",
+      "scripture": "Heb. 12:1"
+    },
+    {
+      "id": 950,
+      "title": "Ohun ogo li a nso ni tire, ilu Olorun.",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "8.7.8.7.D.",
+      "scripture": "OD. 87:3"
+    },
+    {
+      "id": 951,
+      "title": "Ninu ile baba mi, opolopo ibugbe lo wa.",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "7.5.6.6.7.7.7.7.",
+      "scripture": "Jn. 14:2"
+    },
+    {
+      "id": 952,
+      "title": "Olorun yio si nu omije gbogbo nu kuro li oju won.",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "8.7.8.7.",
+      "scripture": "Ifi. 21:4"
+    },
+    {
+      "id": 953,
+      "title": "Nitori ipeyo dun, a o siji awon oku dide.",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "15.11.15.11.& Ref.",
+      "scripture": "I Kor. 15:52"
+    },
+    {
+      "id": 954,
+      "title": "Lati isisiyi lo, a fi ade ododo lele fun mi.",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "10.10.10.10.",
+      "scripture": "II Tim. 4:8"
+    },
+    {
+      "id": 955,
+      "title": "O sifi orin titun si mi li enu, ani orin iyin si Olorun wa.",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "15.15.15.15. & Ref.",
+      "scripture": "OD. 40:3"
+    },
+    {
+      "id": 956,
+      "title": "Osi fi ilu nla ni han mi Jerusalemu mimo",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "15.15.15.14 & Ref",
+      "scripture": "Ifi. 21:10"
+    },
+    {
+      "id": 957,
+      "title": "O ti pese ilu nla kan sile fun won.",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "7.6.7.6. & Ref.",
+      "scripture": "Heb. 11:16"
+    },
+    {
+      "id": 958,
+      "title": "Eni ti o ba segun ni yio jogun nkan wonyi.",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "11.11.11.11.",
+      "scripture": "Ifi. 21:7"
+    },
+    {
+      "id": 959,
+      "title": "Ninu ile Baba mi opolopo ibugbe lo wa.",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "6.6.6.D.",
+      "scripture": "Jn. 14:2"
+    },
+    {
+      "id": 960,
+      "title": "Baba, emife ki a won ti iwo fifun mi, ki o wa lodo mi, nibiti emi gbe wa.",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "L.M.",
+      "scripture": "Jn. 17:24"
+    },
+    {
+      "id": 961,
+      "title": "A wa ti ni Olori Alufa nla kan ti o ti Koja lo sinu awon orun.",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "L.M.",
+      "scripture": "Heb. 4:14"
+    },
+    {
+      "id": 962,
+      "title": "O si fi ilu nla han mi Jerusalemu mimo",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "C.M.",
+      "scripture": "Ifi. 21:10"
+    },
+    {
+      "id": 963,
+      "title": "Sugbon nisisiyi won nfe ilu kan ti O dara ju belo.",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "6.6.6.6.8.8.",
+      "scripture": "Heb. 11:16"
+    },
+    {
+      "id": 964,
+      "title": "A wa si nlo si ibiti Oluwa wipe emi o fi fun yin Iwo ba wa kalo.",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "6.4.6.4.6.7.6.4.",
+      "scripture": "Num. 10:29"
+    },
+    {
+      "id": 965,
+      "title": "Beli awa o si wa lae lodo Oluwa",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "D.S.M.",
+      "scripture": "I Tes. 4:17"
+    },
+    {
+      "id": 966,
+      "title": "Mo ni ife lati lo ki emi wa lodo Kristi.",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "C.M. & Ref.",
+      "scripture": "Fili. 1:23"
+    },
+    {
+      "id": 967,
+      "title": "Nitori ti o pese ilu kan sile fun won",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "8.9.8.H.",
+      "scripture": "Heb. 11:16"
+    },
+    {
+      "id": 968,
+      "title": "Awa ko ni ilu ti o duro pe nihin awa nwa okan ti mbe.",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "7.6.7.6.",
+      "scripture": "Heb. 13:14"
+    },
+    {
+      "id": 969,
+      "title": "A wa nyo ni ireti ogo Olorun.",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "8.8.6.D.",
+      "scripture": "Rom. 5:2"
+    },
+    {
+      "id": 970,
+      "title": "Ile rere na ti mbe loke Jordani.",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "8.9.9.9. & Ref.",
+      "scripture": "Deut. 3:25"
+    },
+    {
+      "id": 971,
+      "title": "Nitori Odo-Agutan ti mbe larin ite na ni yio si ma se amona won si ibi orisun omi iye.",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "8.6.8.6.7.7.7.6.",
+      "scripture": "lfi. 7:17"
+    },
+    {
+      "id": 972,
+      "title": "Okan mi nfa nitoto fun agbala Oluwa.",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "6.6.6.6.8.8.",
+      "scripture": "OD. 84:2"
+    },
+    {
+      "id": 973,
+      "title": "Isimi kan ku fun awon eniyan Olorun",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "10.10.10.10.",
+      "scripture": "Heb. 4:9"
+    },
+    {
+      "id": 974,
+      "title": "A gbo kan ati Oluso agutan kan ni yoo si je.",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "7.7.6. & Ref.",
+      "scripture": "Jn. 10:16"
+    },
+    {
+      "id": 975,
+      "title": "Odo omi iye mimo, o mo gara bi Krista",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "8.7.8.7 & Ref.",
+      "scripture": "Ifi. 22:1"
+    },
+    {
+      "id": 976,
+      "title": "Jerusalemu mimo, ti nti orun sokale lati odo Olorun wa.",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "8.7.8.7.8.7.",
+      "scripture": "Ifi. 21:10"
+    },
+    {
+      "id": 977,
+      "title": "A won Ologbon yio si ma tan bi imole ofurufu.",
+      "category": "ORIN NIPA AWON ENIA OLORUN",
+      "meter": "8.7.8.7.7.7.",
+      "scripture": "Dan. 12:3"
+    },
+    {
+      "id": 978,
+      "title": "Idile kan li orun ati li aiye.",
+      "category": "IDAPO AWON ENIA OLORUN",
+      "meter": "C.M.",
+      "scripture": "Efe. 3:15"
+    },
+    {
+      "id": 979,
+      "title": "Oluwa mo awon ti ise Tire.",
+      "category": "IDAPO AWON ENIA OLORUN",
+      "meter": "8.7.8.7.",
+      "scripture": "II Tim. 2:19"
+    },
+    {
+      "id": 980,
+      "title": "Angeli Oluwa wipe lo so gbogbo oro ipe yi.",
+      "category": "ORIN ANGELI",
+      "meter": "11.10.11.10.9.11.",
+      "scripture": "Ise A. 5:20"
+    },
+    {
+      "id": 981,
+      "title": "E wo iru ife ti Baba fi fe wa, ti a fi npe wa ni omo Olorun.",
+      "category": "IDAPO AWON ENIA OLORUN",
+      "meter": "7.7.7.D.",
+      "scripture": "I Jn. 3:1"
+    },
+    {
+      "id": 982,
+      "title": "Gbogbo awon angeli si duro yi ite na.",
+      "category": "ORIN ANGELI",
+      "meter": "D.C.M.",
+      "scripture": "Ifi. 7:11"
+    },
+    {
+      "id": 983,
+      "title": "Mo si gbo ohun awon angeli pupo yi ite na ka.",
+      "category": "ORIN ANGELI",
+      "meter": "C.M",
+      "scripture": "Ifi. 5:11"
+    },
+    {
+      "id": 984,
+      "title": "Kristi feran ijo Re O si fi ara Re fun u.",
+      "category": "IJO OLORUN L'AYE",
+      "meter": "7.7.7.6",
+      "scripture": "Efe. 5:25"
+    },
+    {
+      "id": 985,
+      "title": "Won nfe ilu kan ti o dara jube lo.",
+      "category": "ORUN - ILE IBUKUN",
+      "meter": "8.8.8.6. & Ref.",
+      "scripture": "Heb. 11:16"
+    },
+    {
+      "id": 986,
+      "title": "Nigbati O ba farahan, a o dabi Re.",
+      "category": "ORUN - ILE IBUKUN",
+      "meter": "8.7.8.7.8.7.8.7. & Ref.",
+      "scripture": "I Jn. 3:2"
+    },
+    {
+      "id": 987,
+      "title": "Mo si ri ilu mimo ni, Jerusalemu titun, Ilu na si je kiki wura",
+      "category": "ORUN - ILE IBUKUN",
+      "meter": "7.6.7.6.D",
+      "scripture": "Ifi. 21:2,18"
+    },
+    {
+      "id": 988,
+      "title": "Iwo si ti if eje Re si irapada Eniyan si Olorun lati inu eya gbogbo.",
+      "category": "ORUN - ILE IBUKUN",
+      "meter": "7.6.8.6.D.",
+      "scripture": "Ifi 1:9"
+    },
+    {
+      "id": 989,
+      "title": "Awon wonyi li o jade lati inu iponju nla.",
+      "category": "ORUN - ILE IBUKUN",
+      "meter": "7.7.7.7.D.",
+      "scripture": "Ifi. 7:14"
+    },
+    {
+      "id": 990,
+      "title": "Won si segun re nipa eje Odo-agutan Na ati nitori oro won",
+      "category": "ORUN - ILE IBUKUN",
+      "meter": "C.M",
+      "scripture": "Ifi 12:11"
+    },
+    {
+      "id": 991,
+      "title": "Nwon simi kuro ninu lala won.",
+      "category": "ORUN - ILE IBUKUN",
+      "meter": "8.8.8.D",
+      "scripture": "Ifi 14:13"
+    },
+    {
+      "id": 992,
+      "title": "Matha gba a sile re Maria si gbo oro Re",
+      "category": "ORIN FUN IDILE KRISTIAN",
+      "meter": null,
+      "scripture": "Luk. 10:38 & 39"
+    },
+    {
+      "id": 993,
+      "title": "Awon orun nsoro ogo Olorun, ati ofurufu nfi ise Owo Re han.",
+      "category": "IYIN ATI OPE",
+      "meter": null,
+      "scripture": "OD. 19:1"
+    },
+    {
+      "id": 994,
+      "title": "Ounje mi ni temi emi si ni tire",
+      "category": "IYIN ATI OPE",
+      "meter": null,
+      "scripture": "O Sol. 2:16"
+    },
+    {
+      "id": 995,
+      "title": "Nitoripe bi o wu ki ileri Olorun e to, ninu Re ni beni ati inu re ni Amin, si ogo Olorun nipase wa",
+      "category": "IGBAGBO ATI IGBEKELE",
+      "meter": null,
+      "scripture": "II Kor. 1:20"
+    },
+    {
+      "id": 996,
+      "title": "E lo si gbogbo aye, ki e si ma wasu ihinrere fun gbogbo eda",
+      "category": "IHINRERE - AJHINRARADA",
+      "meter": null,
+      "scripture": "Mk 16:15"
+    },
+    {
+      "id": 997,
+      "title": "Ko si igbala lodo elomiran nitori ko Si oruko miran labe orun ti a fi fun ni ninu eniyan nipa eyiti a le fi gba wa La.",
+      "category": "IHINRERE - AJHINRARADA",
+      "meter": null,
+      "scripture": "Ise A. 4:12"
+    },
+    {
+      "id": 998,
+      "title": "Nigbana li a o si gba awa ti o wa laye ti o si ku lehin soke pelu won sinu awonsanma",
+      "category": "ORUN - ILE IBUKUN",
+      "meter": null,
+      "scripture": "Thess. 4:17"
+    },
+    {
+      "id": 999,
+      "title": "E ma sowo titi emi ofide",
+      "category": "ISE ONIGBAGBO",
+      "meter": null,
+      "scripture": "Luk 19:13"
+    },
+    {
+      "id": 1000,
+      "title": "Fa mi lo si Apata ti o ga ju mi lo",
+      "category": "ORIN ADURA ATI IGBEKELE",
+      "meter": null,
+      "scripture": "OD. 61:2"
+    }
+  ]
+}

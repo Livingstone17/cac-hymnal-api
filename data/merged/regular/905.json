@@ -1,0 +1,172 @@
+{
+  "id": 905,
+  "type": "regular",
+  "english": {
+    "id": 905,
+    "language": "english",
+    "type": "regular",
+    "category": "DEDICATION OF A CHURCH",
+    "meter": "P.M.",
+    "title": "God's peace be unto this house",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "God’s peace be unto this house"
+          },
+          {
+            "dynamic": null,
+            "text": "And all those dwelling therein"
+          },
+          {
+            "dynamic": null,
+            "text": "May God’s peace from heav’n above"
+          },
+          {
+            "dynamic": null,
+            "text": "Dwell on earth with men of peace;"
+          },
+          {
+            "dynamic": null,
+            "text": "Let the holy ghost descend"
+          },
+          {
+            "dynamic": null,
+            "text": "That the blessing may come down;"
+          },
+          {
+            "dynamic": null,
+            "text": "And the fullness of thy grace."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 905,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IYASIMIMO ILE OLORUN",
+    "meter": "7.7.7.7.D",
+    "title": "Ibukun ni fun awon ti ngbe inu ile re:",
+    "scripture": "OD. 84:4",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Alafia fun ’le yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "At’awon ti ngbe ’nu re:"
+          },
+          {
+            "dynamic": null,
+            "text": "K’alafia Olorun"
+          },
+          {
+            "dynamic": null,
+            "text": "B’eni alafia gbe."
+          },
+          {
+            "dynamic": null,
+            "text": "Jeki Emi sokale;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ibukun na ba le wa!"
+          },
+          {
+            "dynamic": null,
+            "text": "Om’alafia, gb’ade re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ekun-rere or’-ofe."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Kristi, ’Wo l’Oluwa mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ki nje akede Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma s’ai ranti oro Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Be won wo, si be mi wo!"
+          },
+          {
+            "dynamic": null,
+            "text": "K’igbala wo ile yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’awon ti ngbe inu re"
+          },
+          {
+            "dynamic": null,
+            "text": "Gba okan wa low’ese,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi wa se ibugbe Re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mase jek’ a se are,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tit’ileri na y’o se,"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi ao fi je Tire"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa isodimimo;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Fun wan’ife akotun,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a le ri ’re t’o sonu,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a je tempil’Olorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Baba, Omo at’Emi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

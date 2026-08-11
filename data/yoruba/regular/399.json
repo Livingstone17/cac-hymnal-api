@@ -1,0 +1,119 @@
+{
+  "id": 399,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IHINRERE",
+  "meter": "10.10.10.7 & Ref.",
+  "title": "E mase je ki Okan yin daru.",
+  "scripture": "Jn. 14:1.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Aw re mu O, okan re poruru"
+        },
+        {
+          "dynamic": null,
+          "text": "So fun Jesu, SO fun Jesu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibanuje dipo ayo fun O?"
+        },
+        {
+          "dynamic": null,
+          "text": "SO fun Jesu nikan."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Asun-dekun omije lo nsun bi?"
+        },
+        {
+          "dynamic": null,
+          "text": "SO fun Jesu, SO fun Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo l’ese ti enikan ko mo?"
+        },
+        {
+          "dynamic": null,
+          "text": "SO fun Jesu nikan."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "IWO nfoya ’banuje ti mbe bi?"
+        },
+        {
+          "dynamic": null,
+          "text": "SO fun Jesu, SO fun Jesu:"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo ns’aniyan ojo ola bi?"
+        },
+        {
+          "dynamic": null,
+          "text": "SO fun Jesu nikan."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ironu iku nda o lamu bi?"
+        },
+        {
+          "dynamic": null,
+          "text": "So fun Jesu, SO fun Jesu:"
+        },
+        {
+          "dynamic": null,
+          "text": "O nsaferi ijoba Jesu bi?"
+        },
+        {
+          "dynamic": null,
+          "text": "So fun Jesu nikan."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "SO fun Jesu, SO fun Jesu,"
+      },
+      {
+        "dynamic": null,
+        "text": "On l’Oro ti o mo;"
+      },
+      {
+        "dynamic": null,
+        "text": "Ko si Ore"
+      },
+      {
+        "dynamic": null,
+        "text": "Tabi ’yekan bi Re"
+      },
+      {
+        "dynamic": null,
+        "text": "SO fun Jesu nikan."
+      }
+    ]
+  }
+}

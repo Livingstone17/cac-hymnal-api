@@ -1,0 +1,96 @@
+{
+  "id": 310,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IJIYA ATI AGBELEBU KRISTI",
+  "meter": "L.M.",
+  "title": "Sugbon ki a mase ri pe, emi nsogo Biko se ninu agbelebu Jesu Kristi Oluwa wa.",
+  "scripture": "Gal. 6:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "‘Gbati mo ri agbelebu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti a kan Oba Ogo mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ka gbogbo oro s’ofo"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo kegan gbogbo ogo mi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "K’a mase gbo pe mo nhale"
+        },
+        {
+          "dynamic": null,
+          "text": "B’o ye n’iku Oluwa mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo nkan asan ti mo fe"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo da sile fun eje Re"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Wo, lat’ ori, OWO, ese"
+        },
+        {
+          "dynamic": null,
+          "text": "B’ikanu at’ife ti nsan;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "’Banuje at’ ife papo,"
+        },
+        {
+          "dynamic": null,
+          "text": "A fegun se ade ogo"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gbogbo aye ’baje t’emi."
+        },
+        {
+          "dynamic": null,
+          "text": "Ebun abere ni fun mi;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ife nla ti nyanilenu"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba gbogbo okan, emi mi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

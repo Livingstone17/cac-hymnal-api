@@ -1,0 +1,144 @@
+{
+  "id": 102,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "7.9.7.9. & Ref.",
+  "title": "Emi o ma yin oruko Re nitori iseun - ife Re ati otito Re",
+  "scripture": "OD. 138:2.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Yin Olurapada re"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ogo Poruko Re titi lae!"
+        },
+        {
+          "dynamic": null,
+          "text": "Oloto li on sa je,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "F’ogo Poruko Re titi lae!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Fun ’bukun to nfi fun wa!"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ogo f’oruko Re titi lae!"
+        },
+        {
+          "dynamic": null,
+          "text": "B’ or’-ofe Re ti po to,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ ogo f’oruko Re titi lae!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ko ha se o l’ore bi?"
+        },
+        {
+          "dynamic": "mf",
+          "text": "F’ogo Poruko Re titi lae!"
+        },
+        {
+          "dynamic": null,
+          "text": "Kil’o ku k’O se fun o?"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ogo Poruko Re titi lae!"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ife wo lo po bayi?"
+        },
+        {
+          "dynamic": "mf",
+          "text": "F’ogo f’oruko Re titi lae!"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Alafia bayi wa bi?"
+        },
+        {
+          "dynamic": "mf",
+          "text": "F’ogo f’oruko Re titi lae."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Ki ahon mi tu lati"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ogo f’oruko Re titi lae!"
+        },
+        {
+          "dynamic": null,
+          "text": "K’emi lat’ ayeraye"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ogo f’oruko Re titi lae!"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Gb’oruko Re ga! F’ogo"
+      },
+      {
+        "dynamic": null,
+        "text": "F’oko Re;"
+      },
+      {
+        "dynamic": null,
+        "text": "Korin Aleluya titi lae!"
+      },
+      {
+        "dynamic": null,
+        "text": "Gb’oruko Re ga!"
+      },
+      {
+        "dynamic": null,
+        "text": "F’ogo f’oko Re!"
+      },
+      {
+        "dynamic": null,
+        "text": "Korin ’yin s’Oluwa titi lae!"
+      }
+    ]
+  }
+}

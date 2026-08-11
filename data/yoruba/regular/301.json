@@ -1,0 +1,138 @@
+{
+  "id": 301,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IJIYA ATI AGBELEBU KRISTI",
+  "meter": "L.M.",
+  "title": "Emi nsokun nitori nkan wonyi; oju mi san omi sile.",
+  "scripture": "E. Jer. 1:16",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ara, e wa ba mi s’ofo;"
+        },
+        {
+          "dynamic": null,
+          "text": "E wa s’odo Olugbala;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, e je ka jumo s’ofo;"
+        },
+        {
+          "dynamic": "p",
+          "text": "A kan Jesu m’agbelebu."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ko ha s’omije l’oju wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi awon Ju ti nfi s’efe?"
+        },
+        {
+          "dynamic": null,
+          "text": "A! e wo, b’O ti teriba;"
+        },
+        {
+          "dynamic": "p",
+          "text": "A kan Jesu m’agbelebu."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Emeje l’O s’ore ife,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Idake wakati meta"
+        },
+        {
+          "dynamic": null,
+          "text": "L’O fi ntoro anu f’eyan"
+        },
+        {
+          "dynamic": null,
+          "text": "A kan Jesu m’agbelebu."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Bu sekun, okan lile mi,"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Ese at’igberaga re"
+        },
+        {
+          "dynamic": null,
+          "text": "L’o da Oluwa re l’ebi;"
+        },
+        {
+          "dynamic": "p",
+          "text": "A kan Jesu m’agbelebu."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ibanuje at’omije"
+        },
+        {
+          "dynamic": null,
+          "text": "Bere a ki o fi du o;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Banuje t’O nf’ ife Re han;"
+        },
+        {
+          "dynamic": "p",
+          "text": "A kan Jesu m’agbelebu."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ife Baba ese eda"
+        },
+        {
+          "dynamic": null,
+          "text": "N’ihin Pa ri agbara Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife l’O si di asegun,"
+        },
+        {
+          "dynamic": "p",
+          "text": "A kan Olufe wa mo ’gi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

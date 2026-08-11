@@ -1,0 +1,266 @@
+{
+  "id": 434,
+  "type": "regular",
+  "english": {
+    "id": 434,
+    "language": "english",
+    "type": "regular",
+    "category": "THE KINGDOM OF GOD",
+    "meter": null,
+    "title": "Awake to righteousness",
+    "scripture": "1 Cor 15:34",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Awake and in his strength renewed,"
+          },
+          {
+            "dynamic": null,
+            "text": "The battle cry take up again;"
+          },
+          {
+            "dynamic": null,
+            "text": "All enemies be subdued,"
+          },
+          {
+            "dynamic": null,
+            "text": "And Christ the Lord shall reign."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Too long his followers idly stood,"
+          },
+          {
+            "dynamic": null,
+            "text": "By selfish creed and doctrine rent;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nor knew that for one Brotherhood"
+          },
+          {
+            "dynamic": null,
+            "text": "His own short life was spent."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Unite and in His strength go on,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nor count a life as lost but gain;"
+          },
+          {
+            "dynamic": null,
+            "text": "And soon the victory shall be won,"
+          },
+          {
+            "dynamic": null,
+            "text": "For Jesus Christ must reign."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "To dare and do for Him is meet,"
+          },
+          {
+            "dynamic": null,
+            "text": "The struggle shall not be in vain;"
+          },
+          {
+            "dynamic": null,
+            "text": "The Trumpet shall not call “Retreat”,"
+          },
+          {
+            "dynamic": null,
+            "text": "For Jesus Christ must reign."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "For Christ must reign,"
+        },
+        {
+          "dynamic": null,
+          "text": "For Christ must reign,"
+        },
+        {
+          "dynamic": null,
+          "text": "Our hope in him is not in vain,"
+        },
+        {
+          "dynamic": null,
+          "text": "For Christ must reign."
+        },
+        {
+          "dynamic": null,
+          "text": "For Christ must reign,"
+        },
+        {
+          "dynamic": null,
+          "text": "For Christ must reign,"
+        },
+        {
+          "dynamic": null,
+          "text": "Our hope in him is not in vain,"
+        },
+        {
+          "dynamic": null,
+          "text": "For Christ must reign."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 434,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "8.8.8.6. & Ref.",
+    "title": "E ji iji ododo.",
+    "scripture": "IKor.l5:34",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ji, so agbara Re d’otun"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbe ’hamora ogun re WO;"
+          },
+          {
+            "dynamic": null,
+            "text": "A o segun gbogbo ota,"
+          },
+          {
+            "dynamic": null,
+            "text": "Kristi yo si joba."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "O ti pe t’awon Omo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nse ’yapa lori eko;"
+          },
+          {
+            "dynamic": null,
+            "text": "Won gbagbe pe l’ori ’sokan"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni On lo aye Re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "E papo li agbara Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Aye yin yo ,si je ere;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Laipe e o ni isegun,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Tori Krist’ y'o joba."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "O ye ka sise f’Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ise wa ko ni je asan;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "A ko gbodo pada s'ehin,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Tori Krist’ y’o joba."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Krist’ y’o joba"
+        },
+        {
+          "dynamic": null,
+          "text": "Krist’ y’o joba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ireti wa n’nu Re ko ye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Krist’ y’o joba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Krist’ y’o joba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Krist’ y’o joba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ireti wan’nu Re ko ye"
+        },
+        {
+          "dynamic": null,
+          "text": "Krist’ y’o joba."
+        }
+      ]
+    }
+  }
+}

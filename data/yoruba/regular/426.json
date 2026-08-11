@@ -1,0 +1,144 @@
+{
+  "id": 426,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "6.6.4.6.6.6.4.",
+  "title": "Olorun si wipe. \"Jeki imole ki o wa”, imole si wa.",
+  "scripture": "Gen. 1:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Iwo ti okunkun"
+        },
+        {
+          "dynamic": null,
+          "text": "Gb’oro agbara Re,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "To si fo lo:"
+        },
+        {
+          "dynamic": "p",
+          "text": "Gboti wa, a nbe O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibit’ ihinrere"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko ti tan mole re,"
+        },
+        {
+          "dynamic": "f",
+          "text": "K’imole wa."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "‘Wo t’iye apa Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu iriran w’aye,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "At’ilera:"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ilera ti inu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Iriran ti okan;"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun gbogbo eniyan"
+        },
+        {
+          "dynamic": "f",
+          "text": "K’imole wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Iwo Emi oto,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti o n f’iye fun wa,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Fo kakiri:"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbe fitila anu"
+        },
+        {
+          "dynamic": "p",
+          "text": "Fo ka oju omi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ‘bi okunkun nla,"
+        },
+        {
+          "dynamic": "f",
+          "text": "K’imole wa"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Metalokan Mimo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogbon, ife, Ipa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Alabukun!"
+        },
+        {
+          "dynamic": "ff",
+          "text": "B’igbi omi okun"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nyi ni ipa re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Be ka gbogbo aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’imole wa"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

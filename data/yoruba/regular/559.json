@@ -1,0 +1,75 @@
+{
+  "id": 559,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "S.M.",
+  "title": "A gbe awon Omo-Owo wa s’Odo re.",
+  "scripture": "Mat. 19:13",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesu pe omode,"
+        },
+        {
+          "dynamic": null,
+          "text": "O gbe won s’aya Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "O f’owo Re gba won mora,"
+        },
+        {
+          "dynamic": null,
+          "text": "O si sure fun won."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Jesu gb’omode yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a gbe wa s’ile Re,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Tikala Re se ni Tire,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o dagba f’ogo Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Gb’ awon omode wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti won nwa waju Re,"
+        },
+        {
+          "dynamic": "pp",
+          "text": "Si pese f’awon ti ko ni,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Sure fun gbogbo wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,196 @@
+{
+  "id": 256,
+  "type": "regular",
+  "english": {
+    "id": 256,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER AND ASPIRATION",
+    "meter": "C.M.",
+    "title": "And dost Thou say, “Ask what thou wilt”?",
+    "scripture": "1 Kings 3:5",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And dost Thou say, “Ask what thou wilt”?"
+          },
+          {
+            "dynamic": null,
+            "text": "Lord, I would seize the golden hour;"
+          },
+          {
+            "dynamic": null,
+            "text": "I pray to be released from guilt,"
+          },
+          {
+            "dynamic": null,
+            "text": "And freed from sin and Satan’s power."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "More of Thy presence, Lord, impart,"
+          },
+          {
+            "dynamic": null,
+            "text": "More of Thine image let me bear;"
+          },
+          {
+            "dynamic": null,
+            "text": "Erect Thy throne within my heart,"
+          },
+          {
+            "dynamic": null,
+            "text": "And reign without a rival there."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Give me to read my pardon sealed,"
+          },
+          {
+            "dynamic": null,
+            "text": "And from Thy joy to draw my strength;"
+          },
+          {
+            "dynamic": null,
+            "text": "To have Thy boundless love revealed"
+          },
+          {
+            "dynamic": null,
+            "text": "In all its height, and breadth, and length."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Grant these requests—I ask no more,"
+          },
+          {
+            "dynamic": null,
+            "text": "But to Thy care the rest resign;"
+          },
+          {
+            "dynamic": null,
+            "text": "Living or dying, rich or poor,"
+          },
+          {
+            "dynamic": null,
+            "text": "All shall be well if Thou art mine."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 256,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "L.M.",
+    "title": "Bere ohun ti Emi o fi fun o.",
+    "scripture": "IA. Qba 3:5",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oluwa, Iwo ha wipe"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki mbere ohun ti mo fe"
+          },
+          {
+            "dynamic": null,
+            "text": "Jo, je ki mbo Iowo ebi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati low’ese on esu."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Jo, fi ara Re han fun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si je ki nru aworan Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Te ite Re si okan mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Si ma nikan joba nibe."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jeki nmo p’O dariji mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki ayo Re s' agbara mi,"
+          },
+          {
+            "dynamic": "f",
+            "text": "Ki nmo giga, ibu, jinjin"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati gigun ife nla Re."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Eyi nikan ni ebe mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyi t’o ku di owo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Iye, iku, aini, oro"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko je nkan b’O ba je t’emi."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

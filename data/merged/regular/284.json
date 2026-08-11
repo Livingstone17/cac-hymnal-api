@@ -1,0 +1,267 @@
+{
+  "id": 284,
+  "type": "regular",
+  "english": {
+    "id": 284,
+    "language": "english",
+    "type": "regular",
+    "category": "ATONEMENT",
+    "meter": "C.M. & Ref.",
+    "title": "There is a fountain fill’d with blood",
+    "scripture": "Zechariah 13:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There is a fountain fill’d with blood,"
+          },
+          {
+            "dynamic": null,
+            "text": "Drawn from Immanuel’s veins;"
+          },
+          {
+            "dynamic": "mp",
+            "text": "And sinners plung’d beneath that flood,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lose all their guilty stains."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The dying thief rejoic'd to see"
+          },
+          {
+            "dynamic": null,
+            "text": "That fountain in his day;"
+          },
+          {
+            "dynamic": null,
+            "text": "And there may I, though vile as he,"
+          },
+          {
+            "dynamic": null,
+            "text": "Wash all my sins away."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thou dying Lamb; Thy precious blood"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall never lose its pow’r,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till all the ransomed Church of God"
+          },
+          {
+            "dynamic": null,
+            "text": "Be saved to sin no more."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Then in a nobler, sweeter song"
+          },
+          {
+            "dynamic": null,
+            "text": "I’ll sing Thy pow’r to save,"
+          },
+          {
+            "dynamic": null,
+            "text": "When this poor, lisping, stamm'ring tongue"
+          },
+          {
+            "dynamic": null,
+            "text": "Lies silent in the grave."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "no": null,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "He was wounded for our transgressions,"
+        },
+        {
+          "dynamic": null,
+          "text": "He was bruised for our iniquities,"
+        },
+        {
+          "dynamic": null,
+          "text": "The chastisement of our peace was upon Him,"
+        },
+        {
+          "dynamic": null,
+          "text": "And with His stripes we are healed."
+        },
+        {
+          "dynamic": null,
+          "text": "He was wounded for our transgressions,"
+        },
+        {
+          "dynamic": null,
+          "text": "He was wounded for our transgressions,"
+        },
+        {
+          "dynamic": null,
+          "text": "And with His stripes we are heal’d,"
+        },
+        {
+          "dynamic": null,
+          "text": "With His stripes we are heal'd."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 284,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IRAPADA ATI EJE KRISTI",
+    "meter": "C.M. & Ref.",
+    "title": "Isun kan yio si silefun ati fun iwa aimo",
+    "scripture": "Sek. 13:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Isun kan wa to kun feje,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’oti’ha Jesu yo;"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Elese mokun ninu re,"
+          },
+          {
+            "dynamic": null,
+            "text": "O bo ninu ebi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Ole ni lor’agbelebu,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "YO lati ri ’sun na,"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Bi mo kun fese bi tire,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Mo le we n’n’ eje na."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’Gba mo figbagbo r’isun na"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ti nsan fun eje Re"
+          },
+          {
+            "dynamic": "f",
+            "text": "Irapada d’orin fun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti un o ma ko titi."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Agbara to wa n’n’eje yi"
+          },
+          {
+            "dynamic": null,
+            "text": "Yo wa titi laelae,"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Tit’awon eni ’rapada,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y o bo sinu ogo."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A sa l’ogbe, n’tori ’rekoja,"
+        },
+        {
+          "dynamic": null,
+          "text": "A si pa lara, n’tori ese wa,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ina alafia wa mbe l’ara Re"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ina Re lo nwo wa san;"
+        },
+        {
+          "dynamic": "mp",
+          "text": "A sa l’ogbe n’tori ’rekoja,"
+        },
+        {
+          "dynamic": null,
+          "text": "A sa l’ogbe n’tori ’rekoja,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Ina Re lo nwo wa san,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ina Re nwo wa san."
+        }
+      ]
+    }
+  }
+}

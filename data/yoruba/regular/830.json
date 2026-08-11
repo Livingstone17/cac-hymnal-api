@@ -1,0 +1,90 @@
+{
+  "id": 830,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "10.10.10.10 & Ref",
+  "title": "Ninu aye, enyin o ni iponju; Sugbon e tujuka; Mo ti segun aye.",
+  "scripture": "Jn. 16:33",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "pp",
+          "text": "Ibanuje po fun wa l’aye yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ekun m’oju wa tutu, o si su;"
+        },
+        {
+          "dynamic": "mp",
+          "text": "’Banuje at’aro ko si l’ohun"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ni ’le na nibiti ko si odun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Bi a nsise, t’ise wa ko si han,"
+        },
+        {
+          "dynamic": null,
+          "text": "A ni ’gbagbo, ba ko tile r’eso;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Sugbpn Oluwa y’o f’asiri han"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ’le na nibiti ko si odun."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A tujuka li enu ise wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "A gbagbe 'banuje at’eru wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Tori bi nkan aye ba koja lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "A o gbe nibiti ko si odun."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Tabi ibanuje at’ekun;"
+      },
+      {
+        "dynamic": "mf",
+        "text": "Ao gbe ’be l’alafia ayo wa yo po"
+      },
+      {
+        "dynamic": null,
+        "text": "Ni ’le na nibiti ko si odun."
+      }
+    ]
+  }
+}

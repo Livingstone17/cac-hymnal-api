@@ -1,0 +1,94 @@
+{
+  "id": 293,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IRAPADA ATI EJE KRISTI",
+  "meter": "11.8.11.9. & Ref.",
+  "title": "Won o ma wo Eni ti agun li OKO",
+  "scripture": "Jn. 19:37",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Gba 'ba fe ya mi kuro lod’Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ranti ’gi Kalfari ni;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Nibi Jesu jiya fun ’rapada mi"
+        },
+        {
+          "dynamic": null,
+          "text": "At’okan t’a gun l’oko fun mi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ore je eleke On je Oloto,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ife Re pe, ofe si ni"
+        },
+        {
+          "dynamic": "p",
+          "text": "Mo sokun ’gba mo ri ’ra mi nin’ ese,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "At’okan t’a gun l’oko fun mi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Etutu mimo l’O ti f’eje Re se,"
+        },
+        {
+          "dynamic": null,
+          "text": "Uno ma so itan na titi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Itan ti Jesu Olurapada mi"
+        },
+        {
+          "dynamic": null,
+          "text": "At’okan t’a gun l’oko fun mi."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "p",
+        "text": "Fun mi elese. b’emi, b’emi"
+      },
+      {
+        "dynamic": null,
+        "text": "A gun U l’oko fun mi;"
+      },
+      {
+        "dynamic": null,
+        "text": "Mo fi ’gbagbo ri ni Kalfari:"
+      },
+      {
+        "dynamic": null,
+        "text": "Okan t’a gun l’oko fun mi."
+      }
+    ]
+  }
+}

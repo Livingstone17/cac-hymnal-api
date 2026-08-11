@@ -1,0 +1,231 @@
+{
+  "id": 957,
+  "type": "regular",
+  "english": {
+    "id": 957,
+    "language": "english",
+    "type": "regular",
+    "category": "HEAVEN",
+    "meter": "7.6.7.6. & Ref.",
+    "title": "In the land of fadeless day",
+    "scripture": "Heb 11:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "In the land of fadeless day"
+          },
+          {
+            "dynamic": null,
+            "text": "Lies the “city four-square,”"
+          },
+          {
+            "dynamic": null,
+            "text": "It shall never pass away,"
+          },
+          {
+            "dynamic": null,
+            "text": "And there is \"no night there,”"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All the gates of pearl are made,"
+          },
+          {
+            "dynamic": null,
+            "text": "In that \"city four-square,''"
+          },
+          {
+            "dynamic": null,
+            "text": "All the streets with gold are laid,"
+          },
+          {
+            "dynamic": null,
+            "text": "And there is “no night there.\""
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "And the gates shall never close"
+          },
+          {
+            "dynamic": null,
+            "text": "To the “city four-square,”"
+          },
+          {
+            "dynamic": null,
+            "text": "There life’s crystal river flows,"
+          },
+          {
+            "dynamic": null,
+            "text": "And there is \"no night there.\""
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There they need no sunshine bright,"
+          },
+          {
+            "dynamic": null,
+            "text": "In that “city four-square,”"
+          },
+          {
+            "dynamic": null,
+            "text": "For the Lamb is all the light,"
+          },
+          {
+            "dynamic": null,
+            "text": "And there is “no night there."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "God shall “wipe away all tears,”"
+        },
+        {
+          "dynamic": null,
+          "text": "There’s no death, no pain, nor fears;"
+        },
+        {
+          "dynamic": null,
+          "text": "And they count not time by years,"
+        },
+        {
+          "dynamic": null,
+          "text": "For there is no \"night there.”"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 957,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN NIPA AWON ENIA OLORUN",
+    "meter": "7.6.7.6. & Ref.",
+    "title": "O ti pese ilu nla kan sile fun won.",
+    "scripture": "Heb. 11:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Ni ’le ti ojo ki nsu"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ilu Olorun wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ilu na y’o wa titi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko si s’oru nibe"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Baba y’o n’omije nu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko s’iku, ’rora eru"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko si kika akoko"
+          },
+          {
+            "dynamic": null,
+            "text": "’Tori ko s’oru n’be."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Enu ona re je Pearl,"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ilu Olorun wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ita re si je wura."
+          },
+          {
+            "dynamic": null,
+            "text": "Ko s’oru nibe."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "A ki nti enu ona"
+          },
+          {
+            "dynamic": null,
+            "text": "T’ilu Olorun wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Omije ’ye nsan nibe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko si s’oru nibe."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Won ko fe ’tansan orun"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ilu Olorun wa;"
+          },
+          {
+            "dynamic": "f",
+            "text": "N’tori krist’ n’imole re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko si s’oru nibe"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

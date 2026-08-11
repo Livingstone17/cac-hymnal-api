@@ -1,0 +1,117 @@
+{
+  "id": 557,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "6.5.6.5.",
+  "title": "Fi eti si ni, Oluso-agutan Israeli",
+  "scripture": "OD. 80:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olusagutan mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma bo mi titi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Olusagutan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma to ese mi."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Di mi mu, si to mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ona hiha,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’O ba wa lodo mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi ko sina."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Sin mi s’ona orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nijojojumo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mabusi ’gbagbo mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si mu mi fe O."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "K’ ayo tabi ekun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti odo Re wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "K’iye ainipekun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Le je ayo mi."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ma pese okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ojojumo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Si je k’ Angeli Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sin mi lo ile."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

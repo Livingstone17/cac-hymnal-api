@@ -1,0 +1,128 @@
+{
+  "id": 879,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AYO IGBALA ATI ISEGUn",
+  "meter": "6.6.8.6.8.8.",
+  "title": "E gba ajaga mi si orun nyin, enyin o si ni isimi fun okan nyin",
+  "scripture": "Mat. 11:29",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Mo simi le Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo ni mo gbekele;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Mo kun fun ese at'oji"
+        },
+        {
+          "dynamic": null,
+          "text": "Tani mba tun lo lo?"
+        },
+        {
+          "dynamic": null,
+          "text": "Li okan aya Re nikan"
+        },
+        {
+          "dynamic": null,
+          "text": "L’okan are mi simi le."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Iwo Eni mimo!"
+        },
+        {
+          "dynamic": null,
+          "text": "Baba simi n’nu Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eje etutu ti O ta"
+        },
+        {
+          "dynamic": null,
+          "text": "Lo si mbebe fun mi;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Egun tan, mo d’alubukun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo simi ninu Baba mi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Eru ese mi ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo l’o da mi n’ide;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Okan mi si fe lati gba"
+        },
+        {
+          "dynamic": null,
+          "text": "Ajaga Re s’orun;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ife Re t’o gba aya mi"
+        },
+        {
+          "dynamic": null,
+          "text": "So ise on lala d’ayo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Ojo ologo na,"
+        },
+        {
+          "dynamic": null,
+          "text": "Isimi orun mbe"
+        },
+        {
+          "dynamic": "di",
+          "text": "Ese at’iroray’o tan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi o si dele;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Un o jogun ile ileri,"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan mi o simi laelae."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

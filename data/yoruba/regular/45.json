@@ -1,0 +1,117 @@
+{
+  "id": 45,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "L.M",
+  "title": "Nitori omo eniyan je Oluwa ojo isimi.",
+  "scripture": "Mat. 12:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Oluwa ojo Isimi"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbo eje wa nihin, loni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba orin iyin ti a nko"
+        },
+        {
+          "dynamic": null,
+          "text": "Be ebo ope wa si O"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "A fe isimi t’aye yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon ‘simi t’orun dun ju;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyi ni l’okan wa nle pa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu itara on ife."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ko saare mo tab’iponju"
+        },
+        {
+          "dynamic": null,
+          "text": "Ese tab’egbe kio de ‘be;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ose ki y’o dapo merin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti awon eni aiku nko"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "ko si idagiri ota,"
+        },
+        {
+          "dynamic": null,
+          "text": "Beni ko s’ipaya nibe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko si oru, ko s’ikuku;"
+        },
+        {
+          "dynamic": "Mf",
+          "text": "Afi osan titi lae lae."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Bere, Ojo t’a ti nreti,"
+        },
+        {
+          "dynamic": null,
+          "text": "Afemoju re l’a fe ri,"
+        },
+        {
+          "dynamic": null,
+          "text": "A fe yo! Lona ise yi"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a si de ibi ‘simi na."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

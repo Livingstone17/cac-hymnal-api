@@ -1,0 +1,238 @@
+{
+  "id": 520,
+  "type": "regular",
+  "english": {
+    "id": 520,
+    "language": "english",
+    "type": "regular",
+    "category": "CHILDREN & YOUTH",
+    "meter": "C.M.D.",
+    "title": "By cool Siloam’s shady rill",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "By cool Siloam’s shady rill"
+          },
+          {
+            "dynamic": null,
+            "text": "How fair the lily grows!"
+          },
+          {
+            "dynamic": null,
+            "text": "How sweet the breath, beneath the hill,"
+          },
+          {
+            "dynamic": null,
+            "text": "Of Sharon’s dewy rose!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Lo! such the child whose early feet"
+          },
+          {
+            "dynamic": null,
+            "text": "The paths of peace have trod,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whose secret heart, with influence sweet,"
+          },
+          {
+            "dynamic": null,
+            "text": "Is upward drawn to God."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "By cool Siloam’s shady rill"
+          },
+          {
+            "dynamic": null,
+            "text": "The lily must decay;"
+          },
+          {
+            "dynamic": null,
+            "text": "The rose that blooms beneath the hill"
+          },
+          {
+            "dynamic": null,
+            "text": "Must shortly fade away;"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Thou Whose infant feet were found"
+          },
+          {
+            "dynamic": null,
+            "text": "Within Thy Father’s shrine,"
+          },
+          {
+            "dynamic": null,
+            "text": "Whose years with changeless virtue crowned,"
+          },
+          {
+            "dynamic": null,
+            "text": "Were all alike divine;"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Dependent on Thy bounteous breath,"
+          },
+          {
+            "dynamic": null,
+            "text": "We seek Thy grace alone,"
+          },
+          {
+            "dynamic": null,
+            "text": "In childhood, manhood, age, and death"
+          },
+          {
+            "dynamic": null,
+            "text": "To keep us still Thine own."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 520,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN FUN AWON OMODE",
+    "meter": "C.M.",
+    "title": "Omo na si ndagba, o si nlagbara",
+    "scripture": "Lk. 2:40",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Bi osun gbege eti ’do,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tutu mini-mini;"
+          },
+          {
+            "dynamic": null,
+            "text": "B’igbo dudu eti omi,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’itanna ipado."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Be l’omo na yoo dagba"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nrin l’ona rere;"
+          },
+          {
+            "dynamic": null,
+            "text": "T’okan re nfa si Olorun"
+          },
+          {
+            "dynamic": null,
+            "text": "Lat’ igba ewe re."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "di",
+            "text": "Ewe tutu l’eba odo"
+          },
+          {
+            "dynamic": "p",
+            "text": "B’o pe, a re danu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Be n’itanna ipa omi"
+          },
+          {
+            "dynamic": null,
+            "text": "Si nre l’akoko re."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Ibukun ni fun omo na"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nrin l’ona Baba;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Oba ti ki pa ipo da,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni mimo laelae."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Oluwa, ’Wo l’a gbekele,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun wa lore-ofe;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "L’ewe l’agba ati n’iku,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pa wa mo b’Omo Re."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

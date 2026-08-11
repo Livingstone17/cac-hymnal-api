@@ -1,0 +1,117 @@
+{
+  "id": 12,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN OWURO",
+  "meter": "9.6.9.6",
+  "title": "Abrahamu si sunmo odo Oluwa.",
+  "scripture": "Gen. 18:23",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Je ki nsun mo O l’ojojumo"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu Olugbala"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki ngb’ara le O si, Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni Gbogbo on li."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Je ki n fe Ewa Re han, Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi orun lo’roke"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki ete mi so adun Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu ayo toto,"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Je ki ndabi orisun omi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu Olugbala"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma lo mi l0jojumo, Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ogo Re nikan"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Lokan ati l’ero mi, Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "J’oba patapata"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ki njeni oloto, Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si O l’ohun gbogbo."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Monk’ebi at’ongbe Re, Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ebi at’okan wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo nsaferi ‘le mi ni Sion;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibit’Olorun wa."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

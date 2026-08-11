@@ -1,0 +1,138 @@
+{
+  "id": 176,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ODUN TITUN",
+  "meter": "CM.",
+  "title": "Oluwa, IWO li o ti nse ibujoko wa lati irandiron.",
+  "scripture": "OD. 90:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olorun t’odun t’o koja"
+        },
+        {
+          "dynamic": null,
+          "text": "Iret’ eyi ti mbo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ib’isadi wa ni iji"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ile wa laelae."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "L’abe ojiji ite Re"
+        },
+        {
+          "dynamic": null,
+          "text": "L’awon eniyan Re ngbe,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Tito l’apa Re nikanso,"
+        },
+        {
+          "dynamic": null,
+          "text": "Abo wa si daju."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "K’awon oke k’o to duro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tabi k’a to d’aye,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Laelae IWO ni Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "Bakanna, l’ailopin!"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Egberun odun l’oju Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi ale kan l’o ri;"
+        },
+        {
+          "dynamic": null,
+          "text": "B’iso kan l’afemojumo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki orun k’o to la."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ojo wa bi odo sisan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Opo l’o si ngbe lo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Won nlo, won di eni ’gbagbe"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi ala ti a nro"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Olorun t’odun t’o koja,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iret’ eyi ti mbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma s’abo wa ’gba ’yonu de"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ ile wa laelae."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

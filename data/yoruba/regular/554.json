@@ -1,0 +1,138 @@
+{
+  "id": 554,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "L.M.",
+  "title": "Ranti ojo isimi lati ya si mimo",
+  "scripture": "Eks. 20:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "L eyin ’jo mefa t’ o sise,"
+        },
+        {
+          "dynamic": null,
+          "text": "O simi ni ijo keje,"
+        },
+        {
+          "dynamic": null,
+          "text": "O pase fun wa k’ a se be,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki a si pa OJO na mo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "A wa lati m’ase na se,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ile Re yi loni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Niwon ’gbat’ a mbe nihinyi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jek’a mo p’O mbe lodo wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Bi ao ti s’ iwe mimo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jek’ ale ka pelu ’rele,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a le mo pe ’Wo l’o nsoro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ateti si eko Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Tumo re fun wa fun’ra Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Alailogbon sa li awa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oro Re sa jinle pupo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oye wa ko si to fun u."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Pelu awon oluko wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi Emi Mimo Re fun won,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki O ma ko won n’itumo,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’o ti wu k’ijinle na to."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Nigbat’ a ba kuro nihin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jo masai pelu ona wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a le ma se iranti Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi ojo’simi miran."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

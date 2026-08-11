@@ -1,0 +1,226 @@
+{
+  "id": 985,
+  "type": "regular",
+  "english": {
+    "id": 985,
+    "language": "english",
+    "type": "regular",
+    "category": "HEAVEN",
+    "meter": "8.8.8.6. & Ref.",
+    "title": "Some day, but when I cannot tell",
+    "scripture": "Heb. 11:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Some day, but when I cannot tell,"
+          },
+          {
+            "dynamic": null,
+            "text": "To toil and tears I’ll bid farewell;"
+          },
+          {
+            "dynamic": null,
+            "text": "For I shall with the angels dwell,"
+          },
+          {
+            "dynamic": null,
+            "text": "Someday, some blessed day."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Some day within the gates so fair"
+          },
+          {
+            "dynamic": null,
+            "text": "A golden harp my hands shall bear,"
+          },
+          {
+            "dynamic": null,
+            "text": "And glistering robes of white I’ll wear,"
+          },
+          {
+            "dynamic": null,
+            "text": "Someday some blessed day."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Some day I’ll see my Saviours face,"
+          },
+          {
+            "dynamic": null,
+            "text": "And welcomed to His blest embrace,"
+          },
+          {
+            "dynamic": null,
+            "text": "Shall with His people find a place,"
+          },
+          {
+            "dynamic": null,
+            "text": "Some day some blessed day."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Some day, some blessed day,"
+          },
+          {
+            "dynamic": null,
+            "text": "I’ll find the loved of long ago,"
+          },
+          {
+            "dynamic": null,
+            "text": "And learn how much to Christ I owe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Some day some blessed day."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Someday... someday..."
+        },
+        {
+          "dynamic": null,
+          "text": "I'll be at home with Christ to stay,"
+        },
+        {
+          "dynamic": null,
+          "text": "Someday, some blessed day."
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 985,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORUN - ILE IBUKUN",
+    "meter": "8.8.8.6. & Ref.",
+    "title": "Won nfe ilu kan ti o dara jube lo.",
+    "scripture": "Heb. 11:16",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "L’ojo kan sa, ti nko le so,"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o dagbere fun ’banuje"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o ba awon angeli gbe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ojo, ojo ayo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "L’ojo kan ’nu ’bode didan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi y’o gbe harpu wura;"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o wo aso funfun laulau,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ojo, ojo ayo"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "L’ojo kan un o r’Olugbala,"
+          },
+          {
+            "dynamic": null,
+            "text": "On yio si gba mi mora"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o si ka mi kun ayanfe"
+          },
+          {
+            "dynamic": null,
+            "text": "Ojo, ojo ayo."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "L’ojo kan sa emi mo pe"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o ri awon t’o ti koja;"
+          },
+          {
+            "dynamic": null,
+            "text": "Un o mo bi ’gbesemi ti to"
+          },
+          {
+            "dynamic": null,
+            "text": "Ojo, ojo ayo"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ojo ayo, Ojo ayo"
+        },
+        {
+          "dynamic": null,
+          "text": "T’emi y’o ma ba Jesu gbe"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo, ojo ayo."
+        }
+      ]
+    }
+  }
+}

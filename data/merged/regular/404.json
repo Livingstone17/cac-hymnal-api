@@ -1,0 +1,288 @@
+{
+  "id": 404,
+  "type": "regular",
+  "english": {
+    "id": 404,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "7.6.7.6.D. & Ref.",
+    "title": "O word, of words the sweetest",
+    "scripture": "Ps. 119:103",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O word, of words the sweetest,"
+          },
+          {
+            "dynamic": null,
+            "text": "O word, in which there life,"
+          },
+          {
+            "dynamic": null,
+            "text": "All promise, all fulfillment,"
+          },
+          {
+            "dynamic": null,
+            "text": "And end of mystery!"
+          },
+          {
+            "dynamic": null,
+            "text": "Lamenting, or rejoicing,"
+          },
+          {
+            "dynamic": null,
+            "text": "With doubt or terror nigh,"
+          },
+          {
+            "dynamic": null,
+            "text": "I hear the “Come” of Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "And to His cross I fly."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O soul! why shouldst thou wander"
+          },
+          {
+            "dynamic": null,
+            "text": "From such a loving Friend?"
+          },
+          {
+            "dynamic": null,
+            "text": "Cling closer, closer to Him,"
+          },
+          {
+            "dynamic": null,
+            "text": "Stay with Him to the end."
+          },
+          {
+            "dynamic": null,
+            "text": "Alas! I am so helpless,"
+          },
+          {
+            "dynamic": null,
+            "text": "So very full of sin,"
+          },
+          {
+            "dynamic": null,
+            "text": "For I am ever wandering"
+          },
+          {
+            "dynamic": null,
+            "text": "And coming back again."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oh, each time draw me nearer,"
+          },
+          {
+            "dynamic": null,
+            "text": "That soon the “Come” may be"
+          },
+          {
+            "dynamic": null,
+            "text": "Naught but a gentle whisper"
+          },
+          {
+            "dynamic": null,
+            "text": "To one close, close to Thee."
+          },
+          {
+            "dynamic": null,
+            "text": "Then, over sea and mountain,"
+          },
+          {
+            "dynamic": null,
+            "text": "Far from or near my home,"
+          },
+          {
+            "dynamic": null,
+            "text": "I’ll take Thy hand and follow"
+          },
+          {
+            "dynamic": null,
+            "text": "At that sweet whisper, “Come”."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Come!... oh, come to Me!"
+        },
+        {
+          "dynamic": null,
+          "text": "Come!...oh, come to Me!"
+        },
+        {
+          "dynamic": null,
+          "text": "Weary, heavy-laden,"
+        },
+        {
+          "dynamic": null,
+          "text": "Come! oh, come to Me!"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 404,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "7.6.7.6.D. & Ref.",
+    "title": "Oro re ti dun mo mi li enu to!",
+    "scripture": "OD. 119:103",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’Wo Oro dun julo,"
+          },
+          {
+            "dynamic": null,
+            "text": "To kun fun ileri"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati imuse pelu"
+          },
+          {
+            "dynamic": null,
+            "text": "Opin ohun ’jinle."
+          },
+          {
+            "dynamic": "p",
+            "text": "Nigba ekun at’ayo,"
+          },
+          {
+            "dynamic": "di",
+            "text": "’Yemeji at'eru,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Mo gbo Jesu wipe, \"Wa\""
+          },
+          {
+            "dynamic": null,
+            "text": "Mo si lo s’odo Re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Okan mi; ’Wo yo se lo"
+          },
+          {
+            "dynamic": null,
+            "text": "Kuro lod’ore yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sa sunmo timotimo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bagbe titi d’opin;"
+          },
+          {
+            "dynamic": "p",
+            "text": "O se; ailera mi po,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo kun f’ese pupo"
+          },
+          {
+            "dynamic": null,
+            "text": "N’tor’emi ko le sako;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lehin mo ba pada."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ma mu mi sunmo ’do Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki “Wa” na ba ’le je"
+          },
+          {
+            "dynamic": null,
+            "text": "Ohun ti a fo jeje"
+          },
+          {
+            "dynamic": null,
+            "text": "F’enit’o sunmo O;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo mbe l’oke tab’odo,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’okere nitosi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Emi o ma tele O,"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gba mo ba gbo pe,“Wa”"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wa, wa s’odo mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, wa s’odo mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Alare t’orun nwo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa, wa s’odo mi."
+        }
+      ]
+    }
+  }
+}

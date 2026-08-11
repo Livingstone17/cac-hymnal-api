@@ -1,0 +1,238 @@
+{
+  "id": 487,
+  "type": "regular",
+  "english": {
+    "id": 487,
+    "language": "english",
+    "type": "regular",
+    "category": "BAPTISM",
+    "meter": "C.M.",
+    "title": "Hear the voice from heaven saying",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hear the voice from heaven saying"
+          },
+          {
+            "dynamic": null,
+            "text": "To Jesus, in River Jordan;"
+          },
+          {
+            "dynamic": null,
+            "text": "A witness is to all the world,"
+          },
+          {
+            "dynamic": null,
+            "text": "“This is my own beloved son.”"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Without sin is he and perfect,"
+          },
+          {
+            "dynamic": null,
+            "text": "But to fulfil all righteousness"
+          },
+          {
+            "dynamic": null,
+            "text": "Of baptism in the water,"
+          },
+          {
+            "dynamic": null,
+            "text": "He made Himself an example."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Son of the father’s own bosom"
+          },
+          {
+            "dynamic": null,
+            "text": "Is salvation for all mankind;"
+          },
+          {
+            "dynamic": null,
+            "text": "The source of life for the sinner,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jordan, brought near to Calvary."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, thou, follow now thy saviour,"
+          },
+          {
+            "dynamic": null,
+            "text": "Obey the command, be baptised;"
+          },
+          {
+            "dynamic": null,
+            "text": "Example of death with Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "And the resurrection with Him."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, do not be curious to know"
+          },
+          {
+            "dynamic": null,
+            "text": "A secret which the Lord will keep;"
+          },
+          {
+            "dynamic": null,
+            "text": "Put obedience first and at last,"
+          },
+          {
+            "dynamic": null,
+            "text": "The result will then be revealed."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 487,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "L.M.",
+    "title": "Eyiyi li ayanfe Omo mi, eniti inu mi dun si gidigidi; e ma gbo tire.",
+    "scripture": "Mat. 17:5",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Gbo ohun t’o dun lat’oke"
+          },
+          {
+            "dynamic": null,
+            "text": "Si Jesu l'odo Jordani,"
+          },
+          {
+            "dynamic": null,
+            "text": "Eri fun gbogbo araye"
+          },
+          {
+            "dynamic": null,
+            "text": "“Eyi l’ayanfe Omo Mi.”"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Alailese, Eni pipe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon nitorit’ a pase"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwenumo ninu odo,"
+          },
+          {
+            "dynamic": null,
+            "text": "O f’ara Re se apere"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Omo okan aya Baba,"
+          },
+          {
+            "dynamic": null,
+            "text": "Igbala fun gbogbo eda,"
+          },
+          {
+            "dynamic": null,
+            "text": "Orisun iye elese."
+          },
+          {
+            "dynamic": null,
+            "text": "Jordani t’oke Kalfari."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Wa, tele Olugbala re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu ase ilo s’odo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Apere iba Jesu ku,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati ajinde pelu Re."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Wa, ma tan idi asiri"
+          },
+          {
+            "dynamic": null,
+            "text": "T'o wu Oluwa lati bo,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’igboran saju; nikehin"
+          },
+          {
+            "dynamic": null,
+            "text": "Ere re y’o fi ara han."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "id": 306,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IJIYA ATI AGBELEBU KRISTI",
+  "meter": "8.7.8.7.4.7.",
+  "title": "O pari.",
+  "scripture": "Jn. 19:30",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Egb’ohun ife at’anu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ndun l’oke Kalfuri!"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo! o san awon apata!"
+        },
+        {
+          "dynamic": null,
+          "text": "O mi ’le, o m’orun su!"
+        },
+        {
+          "dynamic": "p",
+          "text": "“Otipari”, “Otipari”"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbo b’Olugbala ti nke."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "“Oti pari”, b’otidun to."
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun t’oro wonyi wi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibukun orun l’ainiye"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti odo Krist’ san si wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "“Otipari”, “Otipari”"
+        },
+        {
+          "dynamic": "p",
+          "text": "E ranti oro wonyi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ise igbala wa pari,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu ti mu ofin se!"
+        },
+        {
+          "dynamic": null,
+          "text": "O pari nkan t'Olorun wi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa ki o ka’kusi;"
+        },
+        {
+          "dynamic": "p",
+          "text": "“Otipari”, “Otipari”,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ayanfe, ’tunu l’eyi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "E tun harpu yin se Seraf’"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati korin ogo Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Araye at’ara orun"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Yin oruko Imanuel’"
+        },
+        {
+          "dynamic": "p",
+          "text": "“O ti pari” “o ti pari”"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo fun Od'agutan."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

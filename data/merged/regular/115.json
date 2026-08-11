@@ -1,0 +1,248 @@
+{
+  "id": 115,
+  "type": "regular",
+  "english": {
+    "id": 115,
+    "language": "english",
+    "type": "regular",
+    "category": "THE TRINITY",
+    "meter": null,
+    "title": "Our Father and our God",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Our Father and our God"
+          },
+          {
+            "dynamic": null,
+            "text": "Accept our songs of praise"
+          },
+          {
+            "dynamic": null,
+            "text": "On earth and heav’n above"
+          },
+          {
+            "dynamic": null,
+            "text": "The God who reigns in love,"
+          },
+          {
+            "dynamic": null,
+            "text": "To Thee is due all praise and thanks"
+          },
+          {
+            "dynamic": null,
+            "text": "And majesty for ever more"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "External Son of God"
+          },
+          {
+            "dynamic": null,
+            "text": "Who shed His blood for us,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who rose up from the dead"
+          },
+          {
+            "dynamic": null,
+            "text": "And up to heav’n ascend"
+          },
+          {
+            "dynamic": null,
+            "text": "To Thee is due all praise and thanks"
+          },
+          {
+            "dynamic": null,
+            "text": "And majesty for ever more"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "To thee the Holy Ghost,"
+          },
+          {
+            "dynamic": null,
+            "text": "We raise our songs of praise"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou who has shed the light"
+          },
+          {
+            "dynamic": null,
+            "text": "Of Life unto our hearts,"
+          },
+          {
+            "dynamic": null,
+            "text": "To Thee is due all praise and thanks"
+          },
+          {
+            "dynamic": null,
+            "text": "And majesty-for ever more"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Our Holy Triune God"
+          },
+          {
+            "dynamic": null,
+            "text": "We praise the Three-in-One"
+          },
+          {
+            "dynamic": null,
+            "text": "On earth and heav’n above"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 115,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "6.6.6.6.8.8.",
+    "title": "Oluwa, IWO li o ye loti gba ogo, ati Ola, ati agbara.",
+    "scripture": "Ifi. 4:11.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Baba, Eleda wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbo orin iyin wa"
+          },
+          {
+            "dynamic": null,
+            "text": "L’aye ati lorun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Baba Olubukun:"
+          },
+          {
+            "dynamic": "cr",
+            "text": "IWO L’ogo ati iyin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ope, ati ola ye fun."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "’WO Olorun Omo,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’O ku lati gba wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni t’O ji dide,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti O si goke lo:"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Iwo l’ogo, ati iyin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ope, ati Ola ye fun."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Si O Emi Mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni a korin iyin:"
+          },
+          {
+            "dynamic": null,
+            "text": "IWO t’o f’imole"
+          },
+          {
+            "dynamic": null,
+            "text": "Iye si okan wa;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "IWO L’ogo, ati iyin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ope ati ola ye fun."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Mimo, mimo, mimo,"
+          },
+          {
+            "dynamic": null,
+            "text": "N’iyin Metalokan:"
+          },
+          {
+            "dynamic": null,
+            "text": "L’aye ati l’orun,"
+          },
+          {
+            "dynamic": "f",
+            "text": "L’a o ma korin pe,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "IWO L’ogo, ati iyin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ope ati ola ye fun."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

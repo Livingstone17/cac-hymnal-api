@@ -1,0 +1,7007 @@
+{
+  "language": "english",
+  "type": "regular",
+  "count": 1000,
+  "hymns": [
+    {
+      "id": 1,
+      "title": "Great Shepherd of thy people, hear",
+      "category": "MORNING HYMNS",
+      "meter": "C.M.",
+      "scripture": null
+    },
+    {
+      "id": 2,
+      "title": "Love divine, all loves excelling",
+      "category": "MORNING HYMNS",
+      "meter": "8.7.8.7.D.",
+      "scripture": "Ps. 106:4"
+    },
+    {
+      "id": 3,
+      "title": "Awake, my soul, and with the sun",
+      "category": "MORNING HYMNS",
+      "meter": "L.M.",
+      "scripture": "Ps 108:2"
+    },
+    {
+      "id": 4,
+      "title": "Forth in Thy name, O Lord, I go",
+      "category": "MORNING HYMNS",
+      "meter": "L.M.",
+      "scripture": null
+    },
+    {
+      "id": 5,
+      "title": "Come to me, Lord, when first I wake",
+      "category": "MORNING HYMNS",
+      "meter": "L.M.",
+      "scripture": null
+    },
+    {
+      "id": 6,
+      "title": "Christ, whose glory fills the skies",
+      "category": "MORNING HYMNS",
+      "meter": "7.7.7.7.7.7",
+      "scripture": null
+    },
+    {
+      "id": 7,
+      "title": "Come to the morning pray'r",
+      "category": "MORNING HYMNS",
+      "meter": "S.M.",
+      "scripture": null
+    },
+    {
+      "id": 8,
+      "title": "The morning bright with rosy light",
+      "category": "MORNING HYMNS",
+      "meter": "8.7.8.7.",
+      "scripture": "Ps 91:4"
+    },
+    {
+      "id": 9,
+      "title": "Jesus, Sun of righteousness",
+      "category": "MORNING HYMNS",
+      "meter": "7.7.7.7.7.7.",
+      "scripture": null
+    },
+    {
+      "id": 10,
+      "title": "Holy Father, hear me",
+      "category": "MORNING HYMNS",
+      "meter": "6.5.6.5.",
+      "scripture": null
+    },
+    {
+      "id": 11,
+      "title": "Once more the sun is bearing bright",
+      "category": "MORNING & DAILY HYMNS",
+      "meter": null,
+      "scripture": "Ps. 37:5"
+    },
+    {
+      "id": 12,
+      "title": "Let me come closer to Thee, Jesus",
+      "category": "MORNING & DAILY HYMNS",
+      "meter": null,
+      "scripture": "Gen. 18:23"
+    },
+    {
+      "id": 13,
+      "title": "There is sunshine in the valley",
+      "category": "MORNING & DAILY HYMNS",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 14,
+      "title": "Through all the clangers of the night",
+      "category": "MORNING & DAILY HYMNS",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 15,
+      "title": "Come down, O Love divine",
+      "category": "MORNING & DAILY HYMNS",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 16,
+      "title": "Father of all Thy care we bless",
+      "category": "MORNING & DAILY HYMNS",
+      "meter": null,
+      "scripture": "Psalm 89:1"
+    },
+    {
+      "id": 17,
+      "title": "Mercy and judgment will I sing",
+      "category": "MORNING & DAILY HYMNS",
+      "meter": null,
+      "scripture": "Ps 119:5"
+    },
+    {
+      "id": 18,
+      "title": "Day by day we magnify Thee",
+      "category": "MORNING & DAILY HYMNS",
+      "meter": null,
+      "scripture": "Ps 89:1"
+    },
+    {
+      "id": 19,
+      "title": "Glory to thee, my God, this night",
+      "category": "EVENING HYMNS",
+      "meter": null,
+      "scripture": "Prov. 6:22"
+    },
+    {
+      "id": 20,
+      "title": "The sun sinking fast",
+      "category": "EVENING HYMNS",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 21,
+      "title": "Thy love has spared our lives today",
+      "category": "EVENING HYMNS",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 22,
+      "title": "Abide with me!",
+      "category": "EVENING HYMNS",
+      "meter": null,
+      "scripture": "Lk 24:29"
+    },
+    {
+      "id": 23,
+      "title": "Sun of my soul, Thou Saviour dear",
+      "category": "EVENING HYMNS",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 24,
+      "title": "At even ere the sun was set",
+      "category": "EVENING HYMNS",
+      "meter": null,
+      "scripture": "Mark 1:32"
+    },
+    {
+      "id": 25,
+      "title": "Father, again in Jesus’ name we Meet",
+      "category": "EVENING HYMNS",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 26,
+      "title": "Lead, kindly Light, amid the encircling gloom",
+      "category": "EVENING HYMNS",
+      "meter": null,
+      "scripture": "Ps.78:14"
+    },
+    {
+      "id": 27,
+      "title": "Father, breathe an evening blessing",
+      "category": "EVENING HYMNS",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 28,
+      "title": "O Saviour, bless us ere we go",
+      "category": "EVENING HYMNS",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 29,
+      "title": "The day Thou gavest, Lord, is ended",
+      "category": "EVENING HYMNS",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 30,
+      "title": "The day is past and over",
+      "category": "EVENING HYMNS",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 31,
+      "title": "The radiant morn hath pass’d Away",
+      "category": "EVENING HYMNS",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 32,
+      "title": "Ere I sleep for every favour",
+      "category": "EVENING HYMNS",
+      "meter": null,
+      "scripture": "Ps. 138:1"
+    },
+    {
+      "id": 33,
+      "title": "Safely through another week",
+      "category": "EVENING HYMNS",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 34,
+      "title": "Day is dying in the west",
+      "category": "EVENING HYMNS",
+      "meter": null,
+      "scripture": "Ps 91:14"
+    },
+    {
+      "id": 35,
+      "title": "We lift up our eyes to Thee",
+      "category": "EVENING HYMNS",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 36,
+      "title": "Jesus, stand among us",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": "6.5.6.5.",
+      "scripture": "Jn. 20:26"
+    },
+    {
+      "id": 37,
+      "title": "O worship the Lord in the beauty of holiness!",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": "13.10.13.10.",
+      "scripture": "Ps. 96:9"
+    },
+    {
+      "id": 38,
+      "title": "0 come, and let us sing to the Lord",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 39,
+      "title": "Come, ye that love the Lord",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": null,
+      "scripture": "I Pet. 1:8"
+    },
+    {
+      "id": 40,
+      "title": "Come, ye that love the Lord",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": null,
+      "scripture": "1 Pet 1:8"
+    },
+    {
+      "id": 41,
+      "title": "We are never, never weary of the grand old song",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 42,
+      "title": "Come, let us join our cheerful songs",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 43,
+      "title": "0 Lord our God hear Thou our pray’r",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 44,
+      "title": "O day of rest and gladness",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": "7.6.7.6.D.",
+      "scripture": "Rev. 1:10"
+    },
+    {
+      "id": 45,
+      "title": "Lord of the Sabbath, hear our vows",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": null,
+      "scripture": "Matt. 12:8"
+    },
+    {
+      "id": 46,
+      "title": "Jesus we love to meet",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": "6.6.6.6.D.",
+      "scripture": "Exd. 16:25"
+    },
+    {
+      "id": 47,
+      "title": "Six days of work and toil are past",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": "L.M.",
+      "scripture": "Exd. 20:11"
+    },
+    {
+      "id": 48,
+      "title": "This is the day the Lord hath made",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 49,
+      "title": "Sweet is the work, my God my King",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": "L.M.",
+      "scripture": null
+    },
+    {
+      "id": 50,
+      "title": "Ere another Sabbath close",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 51,
+      "title": "This is the day of light",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": "S.M.",
+      "scripture": null
+    },
+    {
+      "id": 52,
+      "title": "Holy spirit come down",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 53,
+      "title": "The Lord of Sabbath let us praise",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": "C.M",
+      "scripture": null
+    },
+    {
+      "id": 54,
+      "title": "How sweet it is this holy day",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 55,
+      "title": "Our God who art in heav’n",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": "S.M",
+      "scripture": null
+    },
+    {
+      "id": 56,
+      "title": "The heav’ly host are all astir",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": "8.7.8.7.D.",
+      "scripture": "Rev. 19:6"
+    },
+    {
+      "id": 57,
+      "title": "How sweet the word of God to hear.",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 58,
+      "title": "How delightful is the Lord’s day",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 59,
+      "title": "Hallowed day and Holy",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 60,
+      "title": "Awake ye saints, awake",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": null,
+      "scripture": "Lev 19:30"
+    },
+    {
+      "id": 61,
+      "title": "The light of the day of rest",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": "7.7.7.7.",
+      "scripture": "Job. 3:18"
+    },
+    {
+      "id": 62,
+      "title": "The lord’s own hallow’d day of rest",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": "L.M",
+      "scripture": null
+    },
+    {
+      "id": 63,
+      "title": "How our hearts long for Thee",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 64,
+      "title": "All times and Seasons months and years",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 65,
+      "title": "Stand up and bless the Lord",
+      "category": "THE LORD'S DAY & WORSHIP",
+      "meter": "S.M",
+      "scripture": "Neh. 9:5"
+    },
+    {
+      "id": 66,
+      "title": "Praise Him! Praise Him! Jesus our blessed Redeemer!",
+      "category": "PRAISE AND ADORATION",
+      "meter": null,
+      "scripture": "Ps 106:1"
+    },
+    {
+      "id": 67,
+      "title": "I will praise the Lord for His love to me",
+      "category": "PRAISE AND ADORATION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 68,
+      "title": "Praise the King of glory, He is God alone",
+      "category": "PRAISE AND ADORATION",
+      "meter": null,
+      "scripture": "Ps 98:1"
+    },
+    {
+      "id": 69,
+      "title": "How sweet the name of Jesus sounds",
+      "category": "PRAISE AND ADORATION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 70,
+      "title": "The God of Abraham praise",
+      "category": "PRAISE AND ADORATION",
+      "meter": "6.6.8.4.D.",
+      "scripture": null
+    },
+    {
+      "id": 71,
+      "title": "Let us with a gladsome mind",
+      "category": "PRAISE AND ADORATION",
+      "meter": "7.7.7.7.",
+      "scripture": null
+    },
+    {
+      "id": 72,
+      "title": "Before Jehovah’s awful throne",
+      "category": "PRAISE AND ADORATION",
+      "meter": null,
+      "scripture": "Ps. 100:1"
+    },
+    {
+      "id": 73,
+      "title": "Through all the changing scenes of life",
+      "category": "PRAISE AND ADORATION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 74,
+      "title": "For mercies, countless as the sands",
+      "category": "PRAISE AND ADORATION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 75,
+      "title": "Oh for a thousand tongues to sing",
+      "category": "PRAISE AND ADORATION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 76,
+      "title": "O worship the King",
+      "category": "PRAISE AND ADORATION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 77,
+      "title": "All hail the pow'r of Jesus' name",
+      "category": "PRAISE AND ADORATION",
+      "meter": null,
+      "scripture": "Rev 17:14"
+    },
+    {
+      "id": 78,
+      "title": "Alleluia Song of Sweetness",
+      "category": "PRAISE AND ADORATION",
+      "meter": null,
+      "scripture": "Rev 19:1"
+    },
+    {
+      "id": 79,
+      "title": "Praise my soul, the King of heaven",
+      "category": "PRAISE AND ADORATION",
+      "meter": null,
+      "scripture": "Ps 103:1"
+    },
+    {
+      "id": 80,
+      "title": "Awake, my soul, to joyful lays",
+      "category": "PRAISE AND ADORATION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 81,
+      "title": "Head of the church triumphant",
+      "category": "PRAISE AND ADORATION",
+      "meter": "7.8.7.8.7.7.7.7.",
+      "scripture": null
+    },
+    {
+      "id": 82,
+      "title": "All people that on earth do dwell",
+      "category": "PRAISE AND ADORATION",
+      "meter": "L.M.",
+      "scripture": "Ps 100:2"
+    },
+    {
+      "id": 83,
+      "title": "To Thee, O comforter divine",
+      "category": "THE HOLY TRINITY",
+      "meter": "7.7.7.5.",
+      "scripture": null
+    },
+    {
+      "id": 84,
+      "title": "Holy, holy, holy, Lord God Almighty!",
+      "category": "THE HOLY TRINITY",
+      "meter": "11.12.12.10.",
+      "scripture": null
+    },
+    {
+      "id": 85,
+      "title": "Father of heav’n above",
+      "category": "THE HOLY TRINITY",
+      "meter": "6.6.4.6.6.6.4.",
+      "scripture": null
+    },
+    {
+      "id": 86,
+      "title": "Three in One, and One in Three",
+      "category": "THE HOLY TRINITY",
+      "meter": "7.7.7.5.",
+      "scripture": null
+    },
+    {
+      "id": 87,
+      "title": "We give immortal praise",
+      "category": "THE HOLY TRINITY",
+      "meter": "S.M.D.",
+      "scripture": null
+    },
+    {
+      "id": 88,
+      "title": "Praise O praise our God and King",
+      "category": "HARVEST AND THANKSGIVING",
+      "meter": "7.7.7.7.",
+      "scripture": "Ps 136:25"
+    },
+    {
+      "id": 89,
+      "title": "Now thank we all our God",
+      "category": "HARVEST AND THANKSGIVING",
+      "meter": "6.7.6.7.6.6.6.6.",
+      "scripture": null
+    },
+    {
+      "id": 90,
+      "title": "Praise to the Holiest in the height",
+      "category": "PRAISE AND ADORATION",
+      "meter": "C.M.",
+      "scripture": null
+    },
+    {
+      "id": 91,
+      "title": "Lord, enthroned in heavenly splendour",
+      "category": "PRAISE AND ADORATION",
+      "meter": "8.7.8.7.4.7.",
+      "scripture": "Rev.1:5"
+    },
+    {
+      "id": 92,
+      "title": "O magnify the Lord with me",
+      "category": "PRAISE AND ADORATION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 93,
+      "title": "To God be the glory, great things He hath done",
+      "category": "PRAISE AND ADORATION",
+      "meter": "11.11.11.11. with Chorus",
+      "scripture": null
+    },
+    {
+      "id": 94,
+      "title": "Crown him with many crowns",
+      "category": "PRAISE AND ADORATION",
+      "meter": "S.M.D.",
+      "scripture": null
+    },
+    {
+      "id": 95,
+      "title": "Praise to the Lord, the Almighty",
+      "category": "PRAISE AND ADORATION",
+      "meter": "14.14.4.7.8.",
+      "scripture": null
+    },
+    {
+      "id": 96,
+      "title": "God the Lord is King: before Him",
+      "category": "PRAISE AND ADORATION",
+      "meter": "8.7.8.7.4.7.",
+      "scripture": null
+    },
+    {
+      "id": 97,
+      "title": "When all Thy mercies, O my God",
+      "category": "PRAISE AND ADORATION",
+      "meter": "C.M.",
+      "scripture": null
+    },
+    {
+      "id": 98,
+      "title": "What shall I render to my God",
+      "category": "PRAISE AND ADORATION",
+      "meter": "C.M.",
+      "scripture": null
+    },
+    {
+      "id": 99,
+      "title": "Immortal, invisible, God only wise",
+      "category": "PRAISE AND ADORATION",
+      "meter": "11.11.11.11.",
+      "scripture": null
+    },
+    {
+      "id": 100,
+      "title": "King of glory, King of peace",
+      "category": "PRAISE AND ADORATION",
+      "meter": "7.7.7.7.",
+      "scripture": null
+    },
+    {
+      "id": 101,
+      "title": "Rejoice to-day with one accord",
+      "category": "PRAISE AND ADORATION",
+      "meter": "P.M.",
+      "scripture": null
+    },
+    {
+      "id": 102,
+      "title": "Praise the Lord who ransomed thee",
+      "category": "PRAISE AND ADORATION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 103,
+      "title": "Praise the Saviour, ye who know Him!",
+      "category": "PRAISE AND ADORATION",
+      "meter": "7.8.7.8.",
+      "scripture": null
+    },
+    {
+      "id": 104,
+      "title": "Hark! hark! the song the ransomed Sing",
+      "category": "PRAISE AND ADORATION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 105,
+      "title": "Hark, creation’s Alleluia",
+      "category": "PRAISE AND ADORATION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 106,
+      "title": "We adore Thee O Lord,",
+      "category": "PRAISE AND ADORATION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 107,
+      "title": "Glory be to God the Father,",
+      "category": "PRAISE AND ADORATION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 108,
+      "title": "For the name of God most high",
+      "category": "THE TRINITY",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 109,
+      "title": "Give glory to the Father",
+      "category": "THE TRINITY",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 110,
+      "title": "Three in one, One in Three,",
+      "category": "THE TRINITY",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 111,
+      "title": "Father of Heaven, whose love profound",
+      "category": "THE TRINITY",
+      "meter": "L.M.",
+      "scripture": null
+    },
+    {
+      "id": 112,
+      "title": "Father of all to Thee",
+      "category": "THE TRINITY",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 113,
+      "title": "Almighty God of creation",
+      "category": "THE TRINITY",
+      "meter": null,
+      "scripture": "Isa 9:6"
+    },
+    {
+      "id": 114,
+      "title": "Let us sing to the Son of God",
+      "category": "PRAISE AND ADORATION",
+      "meter": null,
+      "scripture": "Rev. 5:13"
+    },
+    {
+      "id": 115,
+      "title": "Our Father and our God",
+      "category": "THE TRINITY",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 116,
+      "title": "Jesus is coming! sing the glad word!",
+      "category": "SECOND COMING",
+      "meter": "9.10.10.7.& Ref.",
+      "scripture": "Joh. 14:3"
+    },
+    {
+      "id": 117,
+      "title": "Jesus is coming with joy to the sky",
+      "category": "SECOND COMING",
+      "meter": "10.8.10.7.10.11.10.7.",
+      "scripture": "Rev 1:7"
+    },
+    {
+      "id": 118,
+      "title": "We are watching we are waiting",
+      "category": "SECOND COMING",
+      "meter": "15.15.15.15.& Ref.",
+      "scripture": null
+    },
+    {
+      "id": 119,
+      "title": "Hark! the glad sound! the Savior comes,",
+      "category": "ADVENT",
+      "meter": "C.M.",
+      "scripture": null
+    },
+    {
+      "id": 120,
+      "title": "Thou art coming, 0 my Saviour,",
+      "category": "SECOND COMING",
+      "meter": "8.7.8.8.7.7.7.7",
+      "scripture": "Rev. 22:17"
+    },
+    {
+      "id": 121,
+      "title": "The Church has waited long",
+      "category": "SECOND COMING",
+      "meter": "D.S.M.&Ref.",
+      "scripture": "Rev. 22:20"
+    },
+    {
+      "id": 122,
+      "title": "The Lord of might from Sinai’s brow",
+      "category": "SECOND COMING",
+      "meter": "8.7.8.7.8.8.7.",
+      "scripture": "Heb. 12:26"
+    },
+    {
+      "id": 123,
+      "title": "Hark, 'tis the watchman's cry,",
+      "category": "SECOND COMING",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 124,
+      "title": "Rejoice, all ye believers,",
+      "category": "SECOND COMING",
+      "meter": "7.6.7.6.D.",
+      "scripture": "Matt. 25:6"
+    },
+    {
+      "id": 125,
+      "title": "Come, Thou long expected Jesus",
+      "category": "ADVENT",
+      "meter": "8.7.8.7.",
+      "scripture": null
+    },
+    {
+      "id": 126,
+      "title": "Light, that from the dark abyss",
+      "category": "ADVENT",
+      "meter": "7.7.8.4.",
+      "scripture": "Joh. 8:12"
+    },
+    {
+      "id": 127,
+      "title": "Draw nigh, draw nigh, Emmanuel,",
+      "category": "ADVENT",
+      "meter": "8.8.8.8.8.8.",
+      "scripture": "Isa. 59:20"
+    },
+    {
+      "id": 128,
+      "title": "On Jordan’s bank the Baptist’s cry",
+      "category": "ADVENT",
+      "meter": "L.M.",
+      "scripture": "John 14:3"
+    },
+    {
+      "id": 129,
+      "title": "Thou Judge of quick and dead,",
+      "category": "SECOND COMING",
+      "meter": "D.S.M.",
+      "scripture": "Mark. 13:33"
+    },
+    {
+      "id": 130,
+      "title": "Rejoice, the Lord is King !",
+      "category": "PRAISE AND ADORATION",
+      "meter": "6.6.6.6.8.8",
+      "scripture": "Phil. 4:4"
+    },
+    {
+      "id": 131,
+      "title": "Lo, he comes with clouds descending,",
+      "category": "SECOND COMING",
+      "meter": "8.7.8.7.4.7",
+      "scripture": "Rev. 1:7"
+    },
+    {
+      "id": 132,
+      "title": "Great God, what do I see and hear?",
+      "category": "JUDGMENT DAY",
+      "meter": "8.7.8.7.7.7.8.8",
+      "scripture": null
+    },
+    {
+      "id": 133,
+      "title": "Lift up your heads, eternal gates:",
+      "category": "PRAISE AND ADORATION",
+      "meter": null,
+      "scripture": "Ps. 24:10"
+    },
+    {
+      "id": 134,
+      "title": "The Bridegroom comes",
+      "category": "SECOND COMING",
+      "meter": "5.7.6.4.& Ref.",
+      "scripture": "Matt. 25:6"
+    },
+    {
+      "id": 135,
+      "title": "Jesus whom God hath exalted,",
+      "category": "SECOND COMING",
+      "meter": null,
+      "scripture": "Rev. 22:12"
+    },
+    {
+      "id": 136,
+      "title": "Are the world of men seeking for?",
+      "category": "SECOND COMING",
+      "meter": null,
+      "scripture": "Matt 24:44"
+    },
+    {
+      "id": 137,
+      "title": "Light of those whose dreary dwelling",
+      "category": "ADVENT",
+      "meter": "8.7.8.7.D",
+      "scripture": "Hag. 2:7"
+    },
+    {
+      "id": 138,
+      "title": "Thou long expected Jesus",
+      "category": "ADVENT",
+      "meter": "7.7.7.7",
+      "scripture": null
+    },
+    {
+      "id": 139,
+      "title": "Thou art coming 0 my Lord",
+      "category": "SECOND COMING",
+      "meter": "7.7.7.7.D.",
+      "scripture": "John 14:3"
+    },
+    {
+      "id": 140,
+      "title": "Our Lord doth come, the world will quake,",
+      "category": "JUDGMENT DAY",
+      "meter": "L.M.",
+      "scripture": "Ps. 96:13"
+    },
+    {
+      "id": 141,
+      "title": "Behold see yonder horizon",
+      "category": "SECOND COMING",
+      "meter": "8.7.8.7.8.7.",
+      "scripture": "Eph. 5:14"
+    },
+    {
+      "id": 142,
+      "title": "The night is almost gone",
+      "category": "SECOND COMING",
+      "meter": "6.6.6.6.8.8",
+      "scripture": null
+    },
+    {
+      "id": 143,
+      "title": "Jesus cries out that “I am come”",
+      "category": "SECOND COMING",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 144,
+      "title": "Day of judgment! Day of wonders!",
+      "category": "JUDGMENT DAY",
+      "meter": "8.7.8.7.8.7",
+      "scripture": "John 5:28"
+    },
+    {
+      "id": 145,
+      "title": "The great judge is coming",
+      "category": "JUDGMENT DAY",
+      "meter": "S.M.",
+      "scripture": "Rev. 1:7"
+    },
+    {
+      "id": 146,
+      "title": "All ye that abide in heaven",
+      "category": "PRAISE AND ADORATION",
+      "meter": null,
+      "scripture": "Ps 24:8"
+    },
+    {
+      "id": 147,
+      "title": "Jesus the most high in heaven",
+      "category": "CHRISTMAS",
+      "meter": "C.M.",
+      "scripture": "I Sam. 7:3"
+    },
+    {
+      "id": 148,
+      "title": "Glory to God in the highest!",
+      "category": "CHRISTMAS / ANNIVERSARY",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 149,
+      "title": "Christians, awake, salute the happy morn",
+      "category": "CHRISTMAS",
+      "meter": "10.10.10.10.10.10.",
+      "scripture": null
+    },
+    {
+      "id": 150,
+      "title": "Angels from the realms of glory,",
+      "category": "CHRISTMAS",
+      "meter": "8.7.8.7.",
+      "scripture": "Matt 2:2"
+    },
+    {
+      "id": 151,
+      "title": "Hark! the herald angels sing,",
+      "category": "CHRISTMAS",
+      "meter": "7.7.7.7.D.",
+      "scripture": null
+    },
+    {
+      "id": 152,
+      "title": "Joy to the world! The Lord is come;",
+      "category": "CHRISTMAS",
+      "meter": "C.M.",
+      "scripture": "Ps. 97:1"
+    },
+    {
+      "id": 153,
+      "title": "Joy fills our inmost heart to-day;",
+      "category": "CHRISTMAS",
+      "meter": "C.M.& Ref",
+      "scripture": "Matt. 1:23"
+    },
+    {
+      "id": 154,
+      "title": "O come, all ye faithful,",
+      "category": "CHRISTMAS",
+      "meter": "P.M.",
+      "scripture": "Luke 2:15"
+    },
+    {
+      "id": 155,
+      "title": "Earth has many noble cities",
+      "category": "EPIPHANY",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 156,
+      "title": "As with gladness, men of old",
+      "category": "EPIPHANY",
+      "meter": "7.7.7.7.7.7.",
+      "scripture": "Matt 2:10"
+    },
+    {
+      "id": 157,
+      "title": "While shepherds watch'd their flocks by night,",
+      "category": "CHRISTMAS",
+      "meter": "C.M.",
+      "scripture": "Luke 2:11"
+    },
+    {
+      "id": 158,
+      "title": "All thanks to the Almighty God",
+      "category": "CHRISTMAS",
+      "meter": null,
+      "scripture": "Luke 2:11"
+    },
+    {
+      "id": 159,
+      "title": "Child in the manger, Infant of Mary,",
+      "category": "CHRISTMAS",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 160,
+      "title": "Peace on earth goodwill to men",
+      "category": "CHRISTMAS",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 161,
+      "title": "Hear the chorus of the angels",
+      "category": "CHRISTMAS",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 162,
+      "title": "All poor men and humble",
+      "category": "CHRISTMAS",
+      "meter": null,
+      "scripture": "Luke 2:16"
+    },
+    {
+      "id": 163,
+      "title": "Brightest and best of the sons of the morning,",
+      "category": "EPIPHANY",
+      "meter": "11.10.11.10.",
+      "scripture": null
+    },
+    {
+      "id": 164,
+      "title": "Christians lift your voice in praises",
+      "category": "CHRISTMAS",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 165,
+      "title": "Christians lift your voice in praises,",
+      "category": "CHRISTMAS / PRAISE",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 166,
+      "title": "The happy day at last has dawned",
+      "category": "CHRISTMAS",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 167,
+      "title": "Awake awake all nations",
+      "category": "CHRISTMAS",
+      "meter": null,
+      "scripture": "John 1:14"
+    },
+    {
+      "id": 168,
+      "title": "Songs of praise the angels sang,",
+      "category": "PRAISE AND ADORATION",
+      "meter": "7.7.7.7.",
+      "scripture": null
+    },
+    {
+      "id": 169,
+      "title": "Come, Thou long expected Jesus",
+      "category": "ADVENT",
+      "meter": "8.7.8.7.",
+      "scripture": null
+    },
+    {
+      "id": 170,
+      "title": "Behold Christ the Lord hath come",
+      "category": "ADVENT",
+      "meter": "C.M.",
+      "scripture": "Isa. 9:6"
+    },
+    {
+      "id": 171,
+      "title": "Father, let me dedicate",
+      "category": "NEW YEAR / CONSECRATION",
+      "meter": "7.5.7.5.D.",
+      "scripture": null
+    },
+    {
+      "id": 172,
+      "title": "Few more years shall roll,",
+      "category": "NEW YEAR / ETERNITY",
+      "meter": "S.M.",
+      "scripture": "Jn 16:16"
+    },
+    {
+      "id": 173,
+      "title": "My times are in Thy hand;",
+      "category": "NEW YEAR / TRUST",
+      "meter": "S.M.",
+      "scripture": "Ps 31:15"
+    },
+    {
+      "id": 174,
+      "title": "O GOD, the Rock of Ages,",
+      "category": "NEW YEAR / GOD'S ETERNITY",
+      "meter": "8.6.8.6.8.8.",
+      "scripture": null
+    },
+    {
+      "id": 175,
+      "title": "Days and moments quickly flying",
+      "category": "NEW YEAR / WARNING",
+      "meter": "7.7.7.7.D.",
+      "scripture": "Ps 90:12"
+    },
+    {
+      "id": 176,
+      "title": "O God, our help in ages past,",
+      "category": "NEW YEAR / GOD'S FAITHFULNESS",
+      "meter": "C.M.",
+      "scripture": "Ps.90:1"
+    },
+    {
+      "id": 177,
+      "title": "O God of Bethel, by whose hand",
+      "category": "NEW YEAR / GUIDANCE",
+      "meter": "C.M.",
+      "scripture": "Gen. 28:21"
+    },
+    {
+      "id": 178,
+      "title": "Standing at the portal",
+      "category": "NEW YEAR / COMFORT",
+      "meter": "11.11.11.11.",
+      "scripture": "Isa. 41:10"
+    },
+    {
+      "id": 179,
+      "title": "Almighty Thou God of our peace",
+      "category": "NEW YEAR / PRAISE",
+      "meter": "P.M.",
+      "scripture": "Gen 1:14"
+    },
+    {
+      "id": 180,
+      "title": "Another year has rolled by",
+      "category": "NEW YEAR / REFLECTION",
+      "meter": "P.M.",
+      "scripture": "James 4:14"
+    },
+    {
+      "id": 181,
+      "title": "O Lord my God thou art my hope",
+      "category": "NEW YEAR / TRUST",
+      "meter": "C.M.",
+      "scripture": "Ps. 90:16"
+    },
+    {
+      "id": 182,
+      "title": "As moving sun did not stop",
+      "category": "NEW YEAR / REFLECTION",
+      "meter": "P.M.",
+      "scripture": "Isa 38:19"
+    },
+    {
+      "id": 183,
+      "title": "O Lord, God of our salvation",
+      "category": "NEW YEAR / THANKSGIVING",
+      "meter": "D.L.M.",
+      "scripture": "1 Sam. 7:12"
+    },
+    {
+      "id": 184,
+      "title": "O Lord our God, stretch out Thy hand",
+      "category": "NEW YEAR / PRAYER",
+      "meter": "C.M.",
+      "scripture": "Ps. 143:8"
+    },
+    {
+      "id": 185,
+      "title": "We would praise Thee, our great helper",
+      "category": "NEW YEAR / PRAISE",
+      "meter": "L.M.",
+      "scripture": "Ps. 106:1"
+    },
+    {
+      "id": 186,
+      "title": "Almighty God grant that Thy praise",
+      "category": "NEW YEAR / PRAISE",
+      "meter": "P.M.",
+      "scripture": "Gen 1:14"
+    },
+    {
+      "id": 187,
+      "title": "The Chief Controller of heav’n",
+      "category": "NEW YEAR / TRUST",
+      "meter": "7.7.7.7.",
+      "scripture": "Ps. 31:15"
+    },
+    {
+      "id": 188,
+      "title": "Sinners, turn; why will ye die?",
+      "category": "INVITATION / WARNING",
+      "meter": "7.7.7.7.D.",
+      "scripture": "Ezek 33:11"
+    },
+    {
+      "id": 189,
+      "title": "There's a great day coming,",
+      "category": "JUDGMENT DAY / INVITATION",
+      "meter": "P.M. & Ref.",
+      "scripture": "Ps. 96:13"
+    },
+    {
+      "id": 190,
+      "title": "Day of wrath O day of mourning",
+      "category": "JUDGMENT DAY",
+      "meter": "8.8.7.",
+      "scripture": "1 Chron 16:33"
+    },
+    {
+      "id": 191,
+      "title": "That day of wrath, that dreadful day,",
+      "category": "JUDGMENT DAY",
+      "meter": "L.M.",
+      "scripture": "Ps. 1:5"
+    },
+    {
+      "id": 192,
+      "title": "Blessed invitation from the King of Heav’n",
+      "category": "INVITATION",
+      "meter": "11.11.11.9.& Ref.",
+      "scripture": "Rom. 11:29"
+    },
+    {
+      "id": 193,
+      "title": "I have a precious Saviour,",
+      "category": "INVITATION / TESTIMONY",
+      "meter": "7.6.8.6.7.6.11. & Ref.",
+      "scripture": "I Tim: 1:15"
+    },
+    {
+      "id": 194,
+      "title": "Do you hear the voice of Jesus",
+      "category": "INVITATION",
+      "meter": "P.M.",
+      "scripture": "John 8:11"
+    },
+    {
+      "id": 195,
+      "title": "Come, soul and find rest,",
+      "category": "INVITATION",
+      "meter": "P.M.",
+      "scripture": null
+    },
+    {
+      "id": 196,
+      "title": "Come oh come when Christ is Calling,",
+      "category": "INVITATION",
+      "meter": "P.M.",
+      "scripture": null
+    },
+    {
+      "id": 197,
+      "title": "Yet there is room",
+      "category": "INVITATION",
+      "meter": "10.10.10.10.",
+      "scripture": "Luk 14:22"
+    },
+    {
+      "id": 198,
+      "title": "What means this eager, anxious throng,",
+      "category": "INVITATION",
+      "meter": "P.M.",
+      "scripture": "Luk. 18:37"
+    },
+    {
+      "id": 199,
+      "title": "Today the Saviour calls:",
+      "category": "INVITATION",
+      "meter": "6.4.6.4.",
+      "scripture": "Ps. 95:7-8"
+    },
+    {
+      "id": 200,
+      "title": "Come unto Me, ye weary,",
+      "category": "INVITATION / COMFORT",
+      "meter": "8.7.8.7.D.",
+      "scripture": null
+    },
+    {
+      "id": 201,
+      "title": "Hasten, sinner, to be wise!",
+      "category": "INVITATION",
+      "meter": "7.7.7.7.",
+      "scripture": "Ecclesiastes 9:10"
+    },
+    {
+      "id": 202,
+      "title": "Come, ye sinners, poor and wretched",
+      "category": "INVITATION",
+      "meter": "8.7.8.7.8.7.",
+      "scripture": "Matthew 11:28"
+    },
+    {
+      "id": 203,
+      "title": "Return, O wanderer, to thy home",
+      "category": "INVITATION",
+      "meter": "8.6.8.6.4.",
+      "scripture": "Hosea 14:1"
+    },
+    {
+      "id": 204,
+      "title": "Sinners, obey the gospel word",
+      "category": "INVITATION",
+      "meter": "L.M.",
+      "scripture": "Luke 14:17"
+    },
+    {
+      "id": 205,
+      "title": "Weary souls, that wander wide",
+      "category": "INVITATION",
+      "meter": "7.7.7.D.",
+      "scripture": "Psalm 143:9"
+    },
+    {
+      "id": 206,
+      "title": "There is life for a look at the Crucified One",
+      "category": "INVITATION",
+      "meter": "12.9.12.9. & Ref.",
+      "scripture": "Numbers 21:8"
+    },
+    {
+      "id": 207,
+      "title": "'Tis the gospel invitation",
+      "category": "INVITATION",
+      "meter": "11.11.11.7. & Ref.",
+      "scripture": "John 1:46"
+    },
+    {
+      "id": 208,
+      "title": "I’ve a message from the Lord, Hallelujah!",
+      "category": "INVITATION",
+      "meter": "8.4.8.4. & Ref.",
+      "scripture": "Numbers 21:8"
+    },
+    {
+      "id": 209,
+      "title": "There is a cleansing fountain",
+      "category": "INVITATION",
+      "meter": "7.6.7.6.D. & Ref.",
+      "scripture": "1 John 1:7"
+    },
+    {
+      "id": 210,
+      "title": "The Gospel bells are ringing",
+      "category": "INVITATION",
+      "meter": "7.6.7.6.D. & Ref.",
+      "scripture": "John 3:16"
+    },
+    {
+      "id": 211,
+      "title": "I hear Thy welcome voice",
+      "category": "INVITATION",
+      "meter": "S.M. & Ref.",
+      "scripture": "John 6:37"
+    },
+    {
+      "id": 212,
+      "title": "Ho! every one that thirsts, draw nigh!",
+      "category": "INVITATION",
+      "meter": "L.M.",
+      "scripture": "Isaiah 55:1"
+    },
+    {
+      "id": 213,
+      "title": "Come, ye weary sinners, come",
+      "category": "INVITATION",
+      "meter": "7.7.7.7.D.",
+      "scripture": "Matthew 11:28"
+    },
+    {
+      "id": 214,
+      "title": "Come to the Savior, make no delay",
+      "category": "INVITATION",
+      "meter": "11.11.11.5. & Ref.",
+      "scripture": "Mark 10:14"
+    },
+    {
+      "id": 215,
+      "title": "Who’ll be the next to follow Jesus?",
+      "category": "INVITATION",
+      "meter": "9.8.10.8. & Ref.",
+      "scripture": "John 12:26"
+    },
+    {
+      "id": 216,
+      "title": "Hark, sinner, while God from on high doth entreat thee",
+      "category": "INVITATION",
+      "meter": "6.5.6.5.D.",
+      "scripture": "Jeremiah 8:20"
+    },
+    {
+      "id": 217,
+      "title": "Who can find salvation free?",
+      "category": "INVITATION",
+      "meter": "7.10.7.7. & Ref.",
+      "scripture": "Revelation 22:17"
+    },
+    {
+      "id": 218,
+      "title": "Will you refuse the message sent",
+      "category": "INVITATION",
+      "meter": "8.7.8.7.4.7.",
+      "scripture": "Amos 5:4"
+    },
+    {
+      "id": 219,
+      "title": "Prepare O sinner to be wise",
+      "category": "INVITATION",
+      "meter": "L.M.",
+      "scripture": "2 Corinthians 6:2"
+    },
+    {
+      "id": 220,
+      "title": "Herein doth perfect rest abide",
+      "category": "REPENTANCE",
+      "meter": "8.6.8.6.",
+      "scripture": "1 John 1:7"
+    },
+    {
+      "id": 221,
+      "title": "Days are quickly fleeting by",
+      "category": "INVITATION",
+      "meter": "8.7.8.7.",
+      "scripture": "Isaiah 55:6"
+    },
+    {
+      "id": 222,
+      "title": "O where shall rest be found",
+      "category": "REPENTANCE",
+      "meter": "S.M.",
+      "scripture": "Hebrews 4:11"
+    },
+    {
+      "id": 223,
+      "title": "O what else should Jesus do",
+      "category": "INVITATION",
+      "meter": "8.7.8.7.D.",
+      "scripture": "Ezekiel 33:11"
+    },
+    {
+      "id": 224,
+      "title": "Thine is tomorrow Lord",
+      "category": "INVITATION",
+      "meter": "S.M.",
+      "scripture": "Hebrews 3:13"
+    },
+    {
+      "id": 225,
+      "title": "Come and drink , all ye thirsty souls",
+      "category": "INVITATION",
+      "meter": "8.6.8.6.",
+      "scripture": "John 4:14"
+    },
+    {
+      "id": 226,
+      "title": "The Spirit, in our hearts",
+      "category": "INVITATION",
+      "meter": "S.M.",
+      "scripture": "Revelation 22:17"
+    },
+    {
+      "id": 227,
+      "title": "Since Christ my soul from sin set free",
+      "category": "SALVATION AND ASSURANCE",
+      "meter": "L.M. & Ref.",
+      "scripture": "John 8:32"
+    },
+    {
+      "id": 228,
+      "title": "I was once a sinner, but I came",
+      "category": "SALVATION AND ASSURANCE",
+      "meter": "9.8.9.7. & Ref.",
+      "scripture": "Luke 15:24"
+    },
+    {
+      "id": 229,
+      "title": "Once my eyes were blind to the beauty of the Lord",
+      "category": "SALVATION AND ASSURANCE",
+      "meter": "12.12.12.13. & Ref.",
+      "scripture": "1 John 1:9"
+    },
+    {
+      "id": 230,
+      "title": "If all my sins could be written down",
+      "category": "GRACE AND PARDON",
+      "meter": "11.10.11.8.",
+      "scripture": "Luke 7:47"
+    },
+    {
+      "id": 231,
+      "title": "All that drew me I have left behind",
+      "category": "SALVATION AND ASSURANCE",
+      "meter": "10.9.10.8. & Ref.",
+      "scripture": "Matthew 19:27"
+    },
+    {
+      "id": 232,
+      "title": "Lord, in this Thy mercy’s day",
+      "category": "REPENTANCE",
+      "meter": "7.7.7.",
+      "scripture": "Joel 2:17"
+    },
+    {
+      "id": 233,
+      "title": "Approach, my soul, the mercy seat",
+      "category": "REPENTANCE",
+      "meter": "C.M.",
+      "scripture": "Hebrews 4:16"
+    },
+    {
+      "id": 234,
+      "title": "Sinful, sighing to be blest",
+      "category": "REPENTANCE",
+      "meter": "7.7.7.7.",
+      "scripture": "Luke 18:13"
+    },
+    {
+      "id": 235,
+      "title": "Lord Jesus, think on me",
+      "category": "REPENTANCE",
+      "meter": "C.M.",
+      "scripture": "Psalm 119:132"
+    },
+    {
+      "id": 236,
+      "title": "O Lord, turn not Thy face away",
+      "category": "REPENTANCE",
+      "meter": "C.M.",
+      "scripture": "Luke 18:13"
+    },
+    {
+      "id": 237,
+      "title": "Weary of wand’ring from my God",
+      "category": "REPENTANCE",
+      "meter": "8.8.8.D.",
+      "scripture": "Jeremiah 3:22"
+    },
+    {
+      "id": 238,
+      "title": "No, not despairingly come I to Thee",
+      "category": "REPENTANCE",
+      "meter": "8.8.8.5.",
+      "scripture": "1 John 1:9"
+    },
+    {
+      "id": 239,
+      "title": "Just as I am, without one plea",
+      "category": "REPENTANCE",
+      "meter": "8.8.8.6.",
+      "scripture": "John 6:37"
+    },
+    {
+      "id": 240,
+      "title": "Depth of mercy! Can there be",
+      "category": "REPENTANCE",
+      "meter": "7.7.7.7.D.",
+      "scripture": "Lamentations 3:22"
+    },
+    {
+      "id": 241,
+      "title": "Loving Saviour, hear my cry",
+      "category": "REPENTANCE",
+      "meter": "6.4.6.4. & Ref.",
+      "scripture": "Psalm 102:1"
+    },
+    {
+      "id": 242,
+      "title": "I am Thine, O Lord; I have heard Thy voice",
+      "category": "CONSECRATION",
+      "meter": "10.7.10.7. & Ref.",
+      "scripture": "Song of Solomon 1:4"
+    },
+    {
+      "id": 243,
+      "title": "Out of my bondage, sorrow and night",
+      "category": "CONSECRATION",
+      "meter": "9.8.9.6.9.9.9.6.",
+      "scripture": "Luke 4:18"
+    },
+    {
+      "id": 244,
+      "title": "Not all the blood of beasts",
+      "category": "ATONEMENT",
+      "meter": "S.M.",
+      "scripture": "Hebrews 9:22"
+    },
+    {
+      "id": 245,
+      "title": "Come, O Thou all-victorious Lord!",
+      "category": "REPENTANCE",
+      "meter": "C.M.",
+      "scripture": "Acts 5:31"
+    },
+    {
+      "id": 246,
+      "title": "Jesus the sinner's Friend, to Thee",
+      "category": "REPENTANCE",
+      "meter": "L.M.",
+      "scripture": "Matthew 11:28"
+    },
+    {
+      "id": 247,
+      "title": "Saviour, Prince of Israel’s race",
+      "category": "REPENTANCE",
+      "meter": "7.7.7.7.7.7.",
+      "scripture": "Luke 18:13"
+    },
+    {
+      "id": 248,
+      "title": "Ah! whither should I go",
+      "category": "REPENTANCE",
+      "meter": "S.M.",
+      "scripture": "2 Corinthians 5:14"
+    },
+    {
+      "id": 249,
+      "title": "O ’tis enough, my God, my God!",
+      "category": "REPENTANCE",
+      "meter": "8.8.8.D.",
+      "scripture": "Psalm 6:2"
+    },
+    {
+      "id": 250,
+      "title": "Wherewith, O God, shall I draw near",
+      "category": "ATONEMENT",
+      "meter": "C.M.",
+      "scripture": "Micah 6:6-8"
+    },
+    {
+      "id": 251,
+      "title": "Great God of wonders! All thy ways",
+      "category": "GRACE AND PARDON",
+      "meter": "L.M.D.",
+      "scripture": "Micah 7:18"
+    },
+    {
+      "id": 252,
+      "title": "My sins, o the peace giving thought",
+      "category": "GRACE AND PARDON",
+      "meter": "11.10.11.8. & Ref.",
+      "scripture": "Psalm 32:1"
+    },
+    {
+      "id": 253,
+      "title": "I hear the Saviour say",
+      "category": "SALVATION AND ASSURANCE",
+      "meter": "7.6.7.7. & Ref.",
+      "scripture": "Proverbs 24:10"
+    },
+    {
+      "id": 254,
+      "title": "There is a fountain filled with blood",
+      "category": "SALVATION AND ASSURANCE",
+      "meter": "C.M.",
+      "scripture": "Zechariah 13:1"
+    },
+    {
+      "id": 255,
+      "title": "I am not bought with riches",
+      "category": "SALVATION AND ASSURANCE",
+      "meter": "7.6.7.6.D. & Ref.",
+      "scripture": "2 Kings 5:26"
+    },
+    {
+      "id": 256,
+      "title": "And dost Thou say, “Ask what thou wilt”?",
+      "category": "PRAYER AND ASPIRATION",
+      "meter": "C.M.",
+      "scripture": "1 Kings 3:5"
+    },
+    {
+      "id": 257,
+      "title": "Amazing grace how sweet the sound",
+      "category": "GRACE AND PARDON",
+      "meter": "C.M.",
+      "scripture": "Romans 5:17"
+    },
+    {
+      "id": 258,
+      "title": "Jesus, Lover of my soul",
+      "category": "TRUST AND ASSURANCE",
+      "meter": "7.7.7.7.D.",
+      "scripture": "Psalm 61:4"
+    },
+    {
+      "id": 259,
+      "title": "My soul is so happy in Jesus",
+      "category": "JOY AND PRAISE",
+      "meter": "9.8.9.8. & Ref.",
+      "scripture": "Philippians 4:4"
+    },
+    {
+      "id": 260,
+      "title": "Arise, my soul, arise; shake off thy guilty fears",
+      "category": "CHRIST THE ADVOCATE",
+      "meter": "6.6.8.6.8.6.",
+      "scripture": "1 John 2:1"
+    },
+    {
+      "id": 261,
+      "title": "Grace! 'Tis a charming sound",
+      "category": "GRACE AND PARDON",
+      "meter": "S.M. & Ref.",
+      "scripture": "Ephesians 2:8"
+    },
+    {
+      "id": 262,
+      "title": "A debtor to mercy alone",
+      "category": "SALVATION AND ASSURANCE",
+      "meter": "8.7.8.7.D.",
+      "scripture": "Titus 3:5"
+    },
+    {
+      "id": 263,
+      "title": "I have found His grace is all complete",
+      "category": "JOY AND PRAISE",
+      "meter": "9.7.9.7. & Ref.",
+      "scripture": "1 Peter 1:8"
+    },
+    {
+      "id": 264,
+      "title": "With joy we meditate the grace",
+      "category": "CHRIST THE HIGH PRIEST",
+      "meter": "C.M.",
+      "scripture": "Hebrews 4:15"
+    },
+    {
+      "id": 265,
+      "title": "Happy the man that finds the grace",
+      "category": "WISDOM",
+      "meter": "C.M.D.",
+      "scripture": "Proverbs 3:13-18"
+    },
+    {
+      "id": 266,
+      "title": "Saviour, cast a pitying eye",
+      "category": "REPENTANCE",
+      "meter": "7.6.7.6.D.",
+      "scripture": "Psalm 51:9"
+    },
+    {
+      "id": 267,
+      "title": "The world is full of singing",
+      "category": "JOY AND PRAISE",
+      "meter": "7.6.7.6.D. & Ref.",
+      "scripture": "Isaiah 55:12"
+    },
+    {
+      "id": 268,
+      "title": "By grace through faith in Jesus",
+      "category": "SALVATION AND ASSURANCE",
+      "meter": "7.6.8.6.7.6.7.6.",
+      "scripture": "Ephesians 2:8"
+    },
+    {
+      "id": 269,
+      "title": "I have been to the fountain of Cleansing",
+      "category": "SALVATION AND ASSURANCE",
+      "meter": "10.8.10.8. & Ref.",
+      "scripture": "Zechariah 13:1"
+    },
+    {
+      "id": 270,
+      "title": "By the blood on the cross of Calvary",
+      "category": "SALVATION AND ASSURANCE",
+      "meter": "10.10.10.10. & Ref.",
+      "scripture": "Luke 17:15"
+    },
+    {
+      "id": 271,
+      "title": "Once I was bound by sin’s galling fetters",
+      "category": "SALVATION AND ASSURANCE",
+      "meter": "10.9.10.9.D.",
+      "scripture": "Romans 5:8"
+    },
+    {
+      "id": 272,
+      "title": "His love and grace i found",
+      "category": "JOY AND PRAISE",
+      "meter": "8.8.8.8. & Ref.",
+      "scripture": "Psalm 16:11"
+    },
+    {
+      "id": 273,
+      "title": "When to Jesus the King, in repentance I came",
+      "category": "INVITATION",
+      "meter": "11.11.11.11. & Ref.",
+      "scripture": "Esther 5:2"
+    },
+    {
+      "id": 274,
+      "title": "Once it was the blessing, now it is the Lord",
+      "category": "CONSECRATION",
+      "meter": "10.10.10.10. & Ref.",
+      "scripture": "Song of Solomon 2:16"
+    },
+    {
+      "id": 275,
+      "title": "Naught have I gotten but what I received",
+      "category": "GRACE AND PARDON",
+      "meter": "10.10.8.6. & Ref.",
+      "scripture": "Ephesians 2:8"
+    },
+    {
+      "id": 276,
+      "title": "O Thou the Lord of heav’n",
+      "category": "REPENTANCE",
+      "meter": "S.M.",
+      "scripture": "Psalm 84:2"
+    },
+    {
+      "id": 277,
+      "title": "This is Jehovah’s great command",
+      "category": "REGENERATION",
+      "meter": "8.6.8.6.",
+      "scripture": "John 3:5"
+    },
+    {
+      "id": 278,
+      "title": "My load of guilt doth weigh me down",
+      "category": "REPENTANCE",
+      "meter": "8.6.8.6.",
+      "scripture": "Matthew 9:2"
+    },
+    {
+      "id": 279,
+      "title": "O Lord, have mercy and forgive",
+      "category": "REPENTANCE",
+      "meter": "L.M.",
+      "scripture": "Judges 10:15"
+    },
+    {
+      "id": 280,
+      "title": "O Saviour, like the publican",
+      "category": "REPENTANCE",
+      "meter": "C.M.",
+      "scripture": "Luke 18:13"
+    },
+    {
+      "id": 281,
+      "title": "Our heav’nly Father calls",
+      "category": "FELLOWSHIP",
+      "meter": "S.M.",
+      "scripture": "Isaiah 26:20"
+    },
+    {
+      "id": 282,
+      "title": "Unclean and full of sin",
+      "category": "REPENTANCE",
+      "meter": "S.M.",
+      "scripture": "Job 42:6"
+    },
+    {
+      "id": 283,
+      "title": "Once I was far away from the Lord",
+      "category": "SALVATION AND ASSURANCE",
+      "meter": "8.8.7.7. & Ref.",
+      "scripture": "Ephesians 2:13"
+    },
+    {
+      "id": 284,
+      "title": "There is a fountain fill’d with blood",
+      "category": "ATONEMENT",
+      "meter": "C.M. & Ref.",
+      "scripture": "Zechariah 13:1"
+    },
+    {
+      "id": 285,
+      "title": "I have a song I love to sing",
+      "category": "SALVATION AND ASSURANCE",
+      "meter": "C.M. & Ref.",
+      "scripture": "Psalm 40:3"
+    },
+    {
+      "id": 286,
+      "title": "Jesus, Thou art standing",
+      "category": "INVITATION",
+      "meter": "7.6.7.6.D.",
+      "scripture": "Revelation 3:20"
+    },
+    {
+      "id": 287,
+      "title": "Ride on, ride on in majesty!",
+      "category": "CHRIST'S TRIUMPHAL ENTRY",
+      "meter": "L.M.",
+      "scripture": "Psalm 45:4"
+    },
+    {
+      "id": 288,
+      "title": "All glory, laud, and honour",
+      "category": "CHRIST'S TRIUMPHAL ENTRY",
+      "meter": "7.6.7.6.D.",
+      "scripture": "Matthew 21:9"
+    },
+    {
+      "id": 289,
+      "title": "Children of Jerusalem",
+      "category": "CHILDREN'S HYMN",
+      "meter": "7.7.7.7. & Ref.",
+      "scripture": "Matthew 21:15"
+    },
+    {
+      "id": 290,
+      "title": "Praises, honour and majesty",
+      "category": "CHRIST'S TRIUMPHAL ENTRY",
+      "meter": "8.8.8.D.",
+      "scripture": "Zechariah 9:9"
+    },
+    {
+      "id": 291,
+      "title": "Hosanna unto David’s son",
+      "category": "CHRIST'S TRIUMPHAL ENTRY",
+      "meter": "7.6.8.6.",
+      "scripture": "Matthew 21:9"
+    },
+    {
+      "id": 292,
+      "title": "Redemption oh, wonderful story",
+      "category": "REDEMPTION",
+      "meter": "9.8.9.8. & Ref.",
+      "scripture": "Psalm 49:8"
+    },
+    {
+      "id": 293,
+      "title": "When tempted to wander away from the Lord",
+      "category": "CHRIST'S PASSION",
+      "meter": "11.8.11.9. & Ref.",
+      "scripture": "John 19:37"
+    },
+    {
+      "id": 294,
+      "title": "Have you read the story of the cross",
+      "category": "CHRIST'S PASSION",
+      "meter": "10.7.10.7. & Ref.",
+      "scripture": "Luke 23:42"
+    },
+    {
+      "id": 295,
+      "title": "O God of love what do I see",
+      "category": "CHRIST'S PASSION",
+      "meter": "8.8.8. D.",
+      "scripture": "1 Peter 2:24"
+    },
+    {
+      "id": 296,
+      "title": "Go to dark Gethsemane",
+      "category": "CHRIST'S PASSION",
+      "meter": "7.7.7.7.7.7.",
+      "scripture": "Matthew 26:36"
+    },
+    {
+      "id": 297,
+      "title": "'Tis midnight; and on Olive’s brow",
+      "category": "CHRIST'S PASSION",
+      "meter": "L.M.",
+      "scripture": "Matthew 26:36"
+    },
+    {
+      "id": 298,
+      "title": "“’Tis finish’d!” so the Saviour cried",
+      "category": "ATONEMENT",
+      "meter": "L.M.",
+      "scripture": "Revelation 21:6"
+    },
+    {
+      "id": 299,
+      "title": "Behold the Saviour of mankind",
+      "category": "CHRIST'S PASSION",
+      "meter": "C.M.",
+      "scripture": "John 19:30"
+    },
+    {
+      "id": 300,
+      "title": "Great High priest, we see thee stooping",
+      "category": "CHRIST THE HIGH PRIEST",
+      "meter": "7.7.7.7.D.",
+      "scripture": "Hebrews 4:14"
+    },
+    {
+      "id": 301,
+      "title": "O come and mourn with me awhile",
+      "category": "THE PASSION",
+      "meter": "L.M.",
+      "scripture": "Lam. 1:16"
+    },
+    {
+      "id": 302,
+      "title": "Glory be to Jesus",
+      "category": "THE PASSION",
+      "meter": "6.5.6.5.",
+      "scripture": null
+    },
+    {
+      "id": 303,
+      "title": "There is a green hill far away",
+      "category": "THE PASSION",
+      "meter": "C.M.",
+      "scripture": "Luke 23:33"
+    },
+    {
+      "id": 304,
+      "title": "Dark was the night and cold the ground",
+      "category": "THE PASSION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 305,
+      "title": "Must Jesus bear the cross alone",
+      "category": "THE PASSION",
+      "meter": null,
+      "scripture": "Phil 3:10"
+    },
+    {
+      "id": 306,
+      "title": "Hark! the voice of love and mercy",
+      "category": "THE PASSION",
+      "meter": "8.7.8.7.7.7.",
+      "scripture": null
+    },
+    {
+      "id": 307,
+      "title": "Thy life was given for me",
+      "category": "THE PASSION",
+      "meter": "6.6.6.6.6.6.",
+      "scripture": "John 10:11"
+    },
+    {
+      "id": 308,
+      "title": "Behold the Lamb of God, who bore",
+      "category": "THE PASSION",
+      "meter": "C.M.",
+      "scripture": "John 1:36"
+    },
+    {
+      "id": 309,
+      "title": "Sweet the moments, rich in blessing",
+      "category": "THE PASSION",
+      "meter": "8.7.8.7.",
+      "scripture": "Isa. 45:22"
+    },
+    {
+      "id": 310,
+      "title": "When I survey the wondrous Cross",
+      "category": "THE PASSION",
+      "meter": "L.M.",
+      "scripture": "Gal. 6:14"
+    },
+    {
+      "id": 311,
+      "title": "O perfect life of love!",
+      "category": "THE PASSION",
+      "meter": "S.M.",
+      "scripture": "John 19:30"
+    },
+    {
+      "id": 312,
+      "title": "All ye that pass by",
+      "category": "THE PASSION",
+      "meter": null,
+      "scripture": "Lam. 1:12"
+    },
+    {
+      "id": 313,
+      "title": "Alas, and did my Saviour bleed",
+      "category": "THE PASSION",
+      "meter": "C.M.",
+      "scripture": "Lam. 1:12"
+    },
+    {
+      "id": 314,
+      "title": "Jesus, in Thy dying woes",
+      "category": "THE PASSION",
+      "meter": "7.7.7.6.",
+      "scripture": "Luke 23:24"
+    },
+    {
+      "id": 315,
+      "title": "Jesus, loving to the end",
+      "category": "THE PASSION",
+      "meter": null,
+      "scripture": "John 19:26-27; Matt. 27:46; John 19:28; John 19:30; Luke 23:46; John 19:37"
+    },
+    {
+      "id": 316,
+      "title": "Alas, and did my Savior bleed",
+      "category": "THE PASSION",
+      "meter": "C.M. & Ref.",
+      "scripture": "Col. 1:20"
+    },
+    {
+      "id": 317,
+      "title": "Man of Sorrows! what a name",
+      "category": "THE PASSION",
+      "meter": "8.7.8.7. & Ref.",
+      "scripture": "Isa. 53:3"
+    },
+    {
+      "id": 318,
+      "title": "And can it be that I should gain",
+      "category": "THE PASSION",
+      "meter": "8.8.8.8.8.8.",
+      "scripture": "Rom. 5:8"
+    },
+    {
+      "id": 319,
+      "title": "Jesus, Thy blood and righteousness",
+      "category": "THE PASSION",
+      "meter": "L.M.",
+      "scripture": "1 Cor. 1:30"
+    },
+    {
+      "id": 320,
+      "title": "Christ our Redeemer died on the cross",
+      "category": "THE PASSION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 321,
+      "title": "I am singing of the One who sav’d my soul",
+      "category": "THE PASSION",
+      "meter": "11.11.11.7. & Ref.",
+      "scripture": "Ps. 138:3"
+    },
+    {
+      "id": 322,
+      "title": "The love that Jesus had for me",
+      "category": "THE PASSION",
+      "meter": "8.8.8.6.D.",
+      "scripture": "Song of Sol. 2:16"
+    },
+    {
+      "id": 323,
+      "title": "The rugged cross is all my gain",
+      "category": "THE PASSION",
+      "meter": null,
+      "scripture": "Col. 1:20"
+    },
+    {
+      "id": 324,
+      "title": "Now let us go unto our Lord",
+      "category": "THE PASSION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 325,
+      "title": "On wings of living light",
+      "category": "THE RESURRECTION",
+      "meter": "6.6.6.6.8.8.",
+      "scripture": "Luke 24:6"
+    },
+    {
+      "id": 326,
+      "title": "The Lord is risen indeed",
+      "category": "THE RESURRECTION",
+      "meter": "S.M.",
+      "scripture": "Luke 24:34"
+    },
+    {
+      "id": 327,
+      "title": "On the Resurrection morning",
+      "category": "THE RESURRECTION",
+      "meter": "8.7.8.3.",
+      "scripture": "Ps. 17:15"
+    },
+    {
+      "id": 328,
+      "title": "The happy Morn is come",
+      "category": "THE RESURRECTION",
+      "meter": "6.6.6.6.8.8.",
+      "scripture": "Ps. 68:18"
+    },
+    {
+      "id": 329,
+      "title": "Jesus lives! thy terrors now",
+      "category": "THE RESURRECTION",
+      "meter": "7.8.7.8.4.",
+      "scripture": "Rev. 1:18"
+    },
+    {
+      "id": 330,
+      "title": "The day of resurrection!",
+      "category": "THE RESURRECTION",
+      "meter": "7.6.7.6.D.",
+      "scripture": "Matt. 28:9"
+    },
+    {
+      "id": 331,
+      "title": "Welcome happy morning!",
+      "category": "THE RESURRECTION",
+      "meter": "11.11.11.11. & Ref.",
+      "scripture": "Rev. 1:18"
+    },
+    {
+      "id": 332,
+      "title": "Awake, glad soul! awake! awake!",
+      "category": "THE RESURRECTION",
+      "meter": null,
+      "scripture": "Ps. 108:2"
+    },
+    {
+      "id": 333,
+      "title": "The strife is o’er, the battle done",
+      "category": "THE RESURRECTION",
+      "meter": "8.8.8.4.",
+      "scripture": "Ps. 98:1"
+    },
+    {
+      "id": 334,
+      "title": "Christ, the Lord, is risen today",
+      "category": "THE RESURRECTION",
+      "meter": "7.7.7.7. with Alleluias",
+      "scripture": null
+    },
+    {
+      "id": 335,
+      "title": "Hallelujah, Hallelujah!",
+      "category": "THE RESURRECTION",
+      "meter": "8.7.8.7.D.",
+      "scripture": null
+    },
+    {
+      "id": 336,
+      "title": "He dies! the Friend of sinners dies!",
+      "category": "THE RESURRECTION",
+      "meter": "L.M.",
+      "scripture": null
+    },
+    {
+      "id": 337,
+      "title": "Ye humble souls that seek the Lord",
+      "category": "THE RESURRECTION",
+      "meter": "C.M.",
+      "scripture": "Luke 8:50"
+    },
+    {
+      "id": 338,
+      "title": "Thine be the glory, risen conquering Son",
+      "category": "THE RESURRECTION",
+      "meter": "10.11.11.11. & Ref.",
+      "scripture": "Luke 24:26"
+    },
+    {
+      "id": 339,
+      "title": "Hail King of glory lift ye up the gates",
+      "category": "THE RESURRECTION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 340,
+      "title": "The promise is fulfill’d",
+      "category": "THE RESURRECTION",
+      "meter": "S.M.",
+      "scripture": "Rom. 4:25"
+    },
+    {
+      "id": 341,
+      "title": "Heaven sing, ye earth rejoice",
+      "category": "THE RESURRECTION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 342,
+      "title": "I am telling, each, everyone",
+      "category": "THE RESURRECTION",
+      "meter": "C.M.",
+      "scripture": "Matt. 28:7"
+    },
+    {
+      "id": 343,
+      "title": "If sinners join their hands",
+      "category": "THE RESURRECTION",
+      "meter": "6.6.6.6.8.8.",
+      "scripture": "Ps. 2:2"
+    },
+    {
+      "id": 344,
+      "title": "Jesus who died to save the world",
+      "category": "THE RESURRECTION",
+      "meter": "8.8.6.D.",
+      "scripture": "Ps. 68:18"
+    },
+    {
+      "id": 345,
+      "title": "The Lord is risen indeed",
+      "category": "THE RESURRECTION",
+      "meter": "S.M.",
+      "scripture": "I Cor. 15:20"
+    },
+    {
+      "id": 346,
+      "title": "The Lord rose up indeed",
+      "category": "THE RESURRECTION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 347,
+      "title": "God is here, and that to bless us",
+      "category": "PUBLIC WORSHIP",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 348,
+      "title": "Welcome, sweet day of rest",
+      "category": "PUBLIC WORSHIP",
+      "meter": "S.M.",
+      "scripture": "Ps. 84:10"
+    },
+    {
+      "id": 349,
+      "title": "Pleasant are Thy courts above",
+      "category": "PUBLIC WORSHIP",
+      "meter": "7.7.7.7.D.",
+      "scripture": "Ps. 84:1"
+    },
+    {
+      "id": 350,
+      "title": "Hosanna to the living Lord!",
+      "category": "PUBLIC WORSHIP",
+      "meter": "L.M. & Ref.",
+      "scripture": null
+    },
+    {
+      "id": 351,
+      "title": "I know that my Redeemer lives",
+      "category": "THE ASCENSION",
+      "meter": "L.M.",
+      "scripture": "Job 19:25"
+    },
+    {
+      "id": 352,
+      "title": "Lord Jesus Saviour of the world",
+      "category": "THE HOLY SPIRIT",
+      "meter": null,
+      "scripture": "Hab. 3:2"
+    },
+    {
+      "id": 353,
+      "title": "The golden gates are lifted up",
+      "category": "THE ASCENSION",
+      "meter": "C.M.",
+      "scripture": "Ps. 24:7"
+    },
+    {
+      "id": 354,
+      "title": "Come, ye that love the Lord",
+      "category": "THE ASCENSION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 355,
+      "title": "See the Conqueror mounts in triumph",
+      "category": "THE ASCENSION",
+      "meter": "8.7.8.7.D.",
+      "scripture": "Ps. 98:1"
+    },
+    {
+      "id": 356,
+      "title": "Hail the day that sees Him rise",
+      "category": "THE ASCENSION",
+      "meter": "7.7.7.7. & Alleluia",
+      "scripture": "Mark 16:19"
+    },
+    {
+      "id": 357,
+      "title": "O Christ, Thou hast ascended",
+      "category": "THE ASCENSION",
+      "meter": "7.6.7.6.D.",
+      "scripture": "Ps. 68:18"
+    },
+    {
+      "id": 358,
+      "title": "God is gone up on high",
+      "category": "THE ASCENSION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 359,
+      "title": "Thou art gone up on high",
+      "category": "THE ASCENSION",
+      "meter": "D.S.M.",
+      "scripture": "Eph. 4:10"
+    },
+    {
+      "id": 360,
+      "title": "He is gone, a cloud of light",
+      "category": "THE ASCENSION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 361,
+      "title": "O hear the song of rejoicing in heaven",
+      "category": "THE ASCENSION",
+      "meter": "10.10.10.10.",
+      "scripture": "John 14:3"
+    },
+    {
+      "id": 362,
+      "title": "All Christian people come",
+      "category": "THE ASCENSION",
+      "meter": null,
+      "scripture": "Heb. 4:14"
+    },
+    {
+      "id": 363,
+      "title": "We shout the shout of joy divine",
+      "category": "THE ASCENSION",
+      "meter": "C.M.",
+      "scripture": "Luke 24:51"
+    },
+    {
+      "id": 364,
+      "title": "The spirit O sinner in mercy doth move",
+      "category": "THE HOLY SPIRIT",
+      "meter": "11.11.11.11.",
+      "scripture": "I Thess. 5:19"
+    },
+    {
+      "id": 365,
+      "title": "My heart is open to Thee dear Lord",
+      "category": "THE HOLY SPIRIT",
+      "meter": null,
+      "scripture": "Luke 1:47"
+    },
+    {
+      "id": 366,
+      "title": "When the pow’r of God descended",
+      "category": "THE HOLY SPIRIT",
+      "meter": "8.7.8.7. & Ref.",
+      "scripture": "Act 1:8"
+    },
+    {
+      "id": 367,
+      "title": "Lord we believe to us and ours",
+      "category": "THE HOLY SPIRIT",
+      "meter": "L.M.",
+      "scripture": "Act. 2:17"
+    },
+    {
+      "id": 368,
+      "title": "Come, Holy Ghost, our hearts inspire",
+      "category": "THE HOLY SPIRIT",
+      "meter": "L.M.",
+      "scripture": null
+    },
+    {
+      "id": 369,
+      "title": "Our blest Redeemer, ere He breathed",
+      "category": "THE HOLY SPIRIT",
+      "meter": "8.6.8.4.",
+      "scripture": "John 14:16"
+    },
+    {
+      "id": 370,
+      "title": "When God of old came down from heav’n",
+      "category": "THE HOLY SPIRIT",
+      "meter": "C.M.",
+      "scripture": "Gen. 1:1"
+    },
+    {
+      "id": 371,
+      "title": "Lord God, the Holy Ghost",
+      "category": "THE HOLY SPIRIT",
+      "meter": "S.M.D.",
+      "scripture": "Act. 2:4"
+    },
+    {
+      "id": 372,
+      "title": "Creator Spirit; by whose aid",
+      "category": "THE HOLY SPIRIT",
+      "meter": "L.M. 6 lines",
+      "scripture": null
+    },
+    {
+      "id": 373,
+      "title": "Come, Holy Spirit, heavenly Dove",
+      "category": "THE HOLY SPIRIT",
+      "meter": "C.M.",
+      "scripture": null
+    },
+    {
+      "id": 374,
+      "title": "Come, thou holy Paraclete",
+      "category": "THE HOLY SPIRIT",
+      "meter": "7.7.7.7.7.7.",
+      "scripture": null
+    },
+    {
+      "id": 375,
+      "title": "Come, Holy Ghost, our souls inspire",
+      "category": "THE HOLY SPIRIT",
+      "meter": "L.M. 6 lines",
+      "scripture": null
+    },
+    {
+      "id": 376,
+      "title": "Come, Gracious Spirit, heavenly Dove",
+      "category": "THE HOLY SPIRIT",
+      "meter": "C.M.",
+      "scripture": null
+    },
+    {
+      "id": 377,
+      "title": "Spirit divine, attend our prayers",
+      "category": "THE HOLY SPIRIT",
+      "meter": "C.M.",
+      "scripture": "Eph. 5:9"
+    },
+    {
+      "id": 378,
+      "title": "Spirit blest who art adored",
+      "category": "THE HOLY SPIRIT",
+      "meter": "7.7.7.6.",
+      "scripture": "Hos. 14:5"
+    },
+    {
+      "id": 379,
+      "title": "O come and dwell in me",
+      "category": "THE HOLY SPIRIT",
+      "meter": "S.M.",
+      "scripture": "Act. 1:8"
+    },
+    {
+      "id": 380,
+      "title": "I will not leave you comfortless",
+      "category": "THE HOLY SPIRIT",
+      "meter": "8.6.8.8.6. & Ref.",
+      "scripture": "Act. 19:2"
+    },
+    {
+      "id": 381,
+      "title": "Lord, in Thy presence we are met",
+      "category": "THE HOLY SPIRIT",
+      "meter": "8.8.8.8.8.8.",
+      "scripture": "Act. 4:30"
+    },
+    {
+      "id": 382,
+      "title": "In Thy name, O blessed Saviour",
+      "category": "THE HOLY SPIRIT",
+      "meter": "8.7.8.7.D. & Ref.",
+      "scripture": "Isa. 44:3"
+    },
+    {
+      "id": 383,
+      "title": "Breathe on me, breath of God",
+      "category": "THE HOLY SPIRIT",
+      "meter": "S.M.",
+      "scripture": null
+    },
+    {
+      "id": 384,
+      "title": "Burn, fire of God! my ransomed soul possessing",
+      "category": "THE HOLY SPIRIT",
+      "meter": "L.M.",
+      "scripture": "Heb. 12:29"
+    },
+    {
+      "id": 385,
+      "title": "Gracious Spirit, dwell with me!",
+      "category": "THE HOLY SPIRIT",
+      "meter": "7.7.7.7.D.",
+      "scripture": null
+    },
+    {
+      "id": 386,
+      "title": "We come nigh, our heav’nly Father",
+      "category": "THE HOLY SPIRIT",
+      "meter": "8.7.8.7.D.",
+      "scripture": "Act. 2:4"
+    },
+    {
+      "id": 387,
+      "title": "There’s a Stranger at the door",
+      "category": "INVITATION",
+      "meter": "7.3.7.3.7.7.7.3.",
+      "scripture": "Rev. 3:20"
+    },
+    {
+      "id": 388,
+      "title": "Thou Holy Spirit, come down",
+      "category": "INVITATION",
+      "meter": "7.6.7.6.D.",
+      "scripture": "Ps. 143:6"
+    },
+    {
+      "id": 389,
+      "title": "Revive Thy work, O Lord",
+      "category": "INVITATION",
+      "meter": "S.M. & Ref.",
+      "scripture": "Hab. 3:2"
+    },
+    {
+      "id": 390,
+      "title": "By childlike faith in Christ the Lord",
+      "category": "INVITATION",
+      "meter": "8.7.8.7. & Ref.",
+      "scripture": "Luke 7:50"
+    },
+    {
+      "id": 391,
+      "title": "Whoever receiveth the Crucified One",
+      "category": "INVITATION",
+      "meter": "11.11.11.11. & Ref.",
+      "scripture": "John 3:16"
+    },
+    {
+      "id": 392,
+      "title": "I am the Way, the Saviour said",
+      "category": "INVITATION",
+      "meter": "S.M. & Ref.",
+      "scripture": "John 14:6"
+    },
+    {
+      "id": 393,
+      "title": "Once I fought to conquer sin",
+      "category": "INVITATION",
+      "meter": "7.7.7.D. & Ref.",
+      "scripture": "John 1:29"
+    },
+    {
+      "id": 394,
+      "title": "When Jesus comes to reward His servants",
+      "category": "INVITATION",
+      "meter": "10.7.10.7. & Ref.",
+      "scripture": "Rev. 22:12"
+    },
+    {
+      "id": 395,
+      "title": "Art thou weary, art thou languid",
+      "category": "INVITATION",
+      "meter": "8.5.8.3.",
+      "scripture": "Heb. 11:6"
+    },
+    {
+      "id": 396,
+      "title": "Standing by a purpose true",
+      "category": "INVITATION",
+      "meter": "7.6.7.6. & Ref.",
+      "scripture": "Act. 11:23"
+    },
+    {
+      "id": 397,
+      "title": "Wonderful story of love",
+      "category": "INVITATION",
+      "meter": "7.6.7.6.8.8.8.7. & Ref.",
+      "scripture": "1 John 3:1"
+    },
+    {
+      "id": 398,
+      "title": "Sinners Jesus will receive",
+      "category": "INVITATION",
+      "meter": "7.7.7.7. & Ref.",
+      "scripture": "Matt 11:30"
+    },
+    {
+      "id": 399,
+      "title": "Are you weary, are you heavy hearted?",
+      "category": "INVITATION",
+      "meter": "11.8.11.8. & Ref.",
+      "scripture": "John 14:1"
+    },
+    {
+      "id": 400,
+      "title": "Once more, my soul, thy Saviour, thro’ the Word",
+      "category": "INVITATION",
+      "meter": "10.6.10.6. & Ref.",
+      "scripture": "Ps. 57:7"
+    },
+    {
+      "id": 401,
+      "title": "Come, every soul by sin oppressed",
+      "category": "INVITATION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 402,
+      "title": "Jesus, my Lord, to Thee I cry",
+      "category": "INVITATION",
+      "meter": "8.8.8.6.&Ref.",
+      "scripture": "Ps. 51:17"
+    },
+    {
+      "id": 403,
+      "title": "Sing them over again to me",
+      "category": "THE WORD OF GOD",
+      "meter": "8.6.8.6.6:6. & Ref",
+      "scripture": "Heb. 4:12"
+    },
+    {
+      "id": 404,
+      "title": "O word, of words the sweetest",
+      "category": "INVITATION",
+      "meter": "7.6.7.6.D. & Ref.",
+      "scripture": "Ps. 119:103"
+    },
+    {
+      "id": 405,
+      "title": "The Great physician now is near",
+      "category": "JESUS CHRIST",
+      "meter": "8.7.8.7.& Ref",
+      "scripture": "Matt. 28:20"
+    },
+    {
+      "id": 406,
+      "title": "What is our calling’s glorious hope",
+      "category": "HOLINESS AND CONSECRATION",
+      "meter": "C.M.",
+      "scripture": "Gen. 17:1"
+    },
+    {
+      "id": 407,
+      "title": "What a wonderful change in my life has been wrought",
+      "category": "TESTIMONY AND PRAISE",
+      "meter": "12.8.12.8.&Ref.",
+      "scripture": "II Cor. 5:17"
+    },
+    {
+      "id": 408,
+      "title": "The beggar sat blind by the wayside road",
+      "category": "TESTIMONY AND PRAISE",
+      "meter": "10.11.10.8.D.",
+      "scripture": "Luke 18:42"
+    },
+    {
+      "id": 409,
+      "title": "O Brother, have you told how the Lord forgave?",
+      "category": "TESTIMONY AND PRAISE",
+      "meter": "11.11.11.11.10.9.11.11. &Ref.",
+      "scripture": null
+    },
+    {
+      "id": 410,
+      "title": "Out in the desert of sin Jesus found me",
+      "category": "TESTIMONY AND PRAISE",
+      "meter": "11.10.11.11.&.Ref",
+      "scripture": "Deut. 32:13"
+    },
+    {
+      "id": 411,
+      "title": "Jesus bought us with His blood",
+      "category": "REVIVAL",
+      "meter": null,
+      "scripture": "1 Pet 1:18-19"
+    },
+    {
+      "id": 412,
+      "title": "Lord, in Thy mercy come to us",
+      "category": "REVIVAL",
+      "meter": "C.M.",
+      "scripture": "Ps. 38:22"
+    },
+    {
+      "id": 413,
+      "title": "Hear from thy throne, the prince of peace",
+      "category": "THE HOLY SPIRIT",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 414,
+      "title": "Brother in Christ, for Jesus sake",
+      "category": "FELLOWSHIP",
+      "meter": "L.M.",
+      "scripture": "Rev. 3:20"
+    },
+    {
+      "id": 415,
+      "title": "All ye people of the Lord",
+      "category": "CONSECRATION",
+      "meter": null,
+      "scripture": "Ruth 1:16"
+    },
+    {
+      "id": 416,
+      "title": "We love all the things of the world",
+      "category": "CONSECRATION",
+      "meter": "C.M.",
+      "scripture": "1 John 2:15"
+    },
+    {
+      "id": 417,
+      "title": "A ruler once came",
+      "category": "SALVATION",
+      "meter": null,
+      "scripture": "John 3:2"
+    },
+    {
+      "id": 418,
+      "title": "Oh, spread the tidings round",
+      "category": "THE HOLY SPIRIT",
+      "meter": "12.12.12.6.D.",
+      "scripture": "John 14:16"
+    },
+    {
+      "id": 419,
+      "title": "Spirit of mercy, truth, and love",
+      "category": "THE HOLY SPIRIT",
+      "meter": "L.M.",
+      "scripture": "Ps. 145:11"
+    },
+    {
+      "id": 420,
+      "title": "Hark! the song of jubilee",
+      "category": "THE KINGDOM OF GOD",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 421,
+      "title": "Hail to the Lord’s anointed",
+      "category": "THE KINGDOM OF GOD",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 422,
+      "title": "Arm of the Lord, awake, awake!",
+      "category": "THE KINGDOM OF GOD",
+      "meter": null,
+      "scripture": "Isa 51:9"
+    },
+    {
+      "id": 423,
+      "title": "From Greenland’s, icy mountains",
+      "category": "MISSIONS",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 424,
+      "title": "The heathen perish; day by day",
+      "category": "MISSIONS",
+      "meter": "L.M.",
+      "scripture": "II Tim. 4:2"
+    },
+    {
+      "id": 425,
+      "title": "Go, labour on; spend, and be spent",
+      "category": "MISSIONS",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 426,
+      "title": "Thou whose Almighty word",
+      "category": "MISSIONS",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 427,
+      "title": "Hark! the swelling breezes, rising",
+      "category": "MISSIONS",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 428,
+      "title": "Thy Kingdom come, O God",
+      "category": "THE KINGDOM OF GOD",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 429,
+      "title": "Tell it out among the heathen that the Lord is King",
+      "category": "MISSIONS",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 430,
+      "title": "For my sake and the Gospel’s, go",
+      "category": "MISSIONS",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 431,
+      "title": "Jesus shall reign where’er the sun",
+      "category": "THE KINGDOM OF GOD",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 432,
+      "title": "Blow ye the trumpet, blow!",
+      "category": "SALVATION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 433,
+      "title": "O Spirit of the living God",
+      "category": "THE HOLY SPIRIT",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 434,
+      "title": "Awake to righteousness",
+      "category": "THE KINGDOM OF GOD",
+      "meter": null,
+      "scripture": "1 Cor 15:34"
+    },
+    {
+      "id": 435,
+      "title": "The Church’s one foundation",
+      "category": "THE CHURCH",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 436,
+      "title": "Dear Saviour, we our love would show",
+      "category": "MISSIONS",
+      "meter": null,
+      "scripture": "Heb 13:1"
+    },
+    {
+      "id": 437,
+      "title": "Earth, rejoice, our Lord is King!",
+      "category": "THE CHURCH TRIUMPHANT",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 438,
+      "title": "Great is our redeeming Lord",
+      "category": "THE CHURCH",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 439,
+      "title": "Lift the banner of the cross",
+      "category": "SPIRITUAL WARFARE",
+      "meter": null,
+      "scripture": "1 Tim. 6:12"
+    },
+    {
+      "id": 440,
+      "title": "Behold, what star is this?",
+      "category": "MISSIONS",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 441,
+      "title": "Rejoice, for Jesus reigns",
+      "category": "THE KINGDOM OF GOD",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 442,
+      "title": "Lord how long will thou tarry",
+      "category": "SECOND COMING",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 443,
+      "title": "In pity, look on me my God",
+      "category": "GUIDANCE",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 444,
+      "title": "Millions groping yet in darkness",
+      "category": "MISSIONS",
+      "meter": null,
+      "scripture": "Luke 2:32"
+    },
+    {
+      "id": 445,
+      "title": "O God of our salvation",
+      "category": "PRAISE AND THANKSGIVING",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 446,
+      "title": "Go and tell of the glad tidings",
+      "category": "MISSIONS",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 447,
+      "title": "Look with compassion on the coasts",
+      "category": "MISSIONS",
+      "meter": null,
+      "scripture": "Ps. 74:20"
+    },
+    {
+      "id": 448,
+      "title": "Oh from the Island bank",
+      "category": "THE KINGDOM OF GOD",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 449,
+      "title": "Sinner, do come to the Saviour",
+      "category": "INVITATION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 450,
+      "title": "Master, speak! Thy servant heareth",
+      "category": "THE WORD OF GOD",
+      "meter": null,
+      "scripture": "1 Sam 3:9"
+    },
+    {
+      "id": 451,
+      "title": "Shine Thou upon us, Lord",
+      "category": "THE WORD OF GOD",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 452,
+      "title": "Just as God who reigns on High",
+      "category": "OBEDIENCE",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 453,
+      "title": "Wonderful Bible! Book of God",
+      "category": "THE WORD OF GOD",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 454,
+      "title": "Break Thou the bread of life, dear Lord, to me",
+      "category": "THE WORD OF GOD",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 455,
+      "title": "When quiet in my house I sit",
+      "category": "THE WORD OF GOD",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 456,
+      "title": "O How blest the hour, Lord Jesus",
+      "category": "THE WORD OF GOD",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 457,
+      "title": "Holy Bible, book divine",
+      "category": "THE WORD OF GOD",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 458,
+      "title": "Lord, Thy Word abideth",
+      "category": "THE WORD OF GOD",
+      "meter": null,
+      "scripture": "Ps. 119:105"
+    },
+    {
+      "id": 459,
+      "title": "O Word of God incarnate",
+      "category": "THE WORD OF GOD",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 460,
+      "title": "There is a book, who runs may read",
+      "category": "GOD'S CREATION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 461,
+      "title": "Father of mercies in Thy word",
+      "category": "THE WORD OF GOD",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 462,
+      "title": "Almighty God Thy word is cast",
+      "category": "THE WORD OF GOD",
+      "meter": null,
+      "scripture": "Isa 55:11"
+    },
+    {
+      "id": 463,
+      "title": "Speak, Lord, in Thy stillness",
+      "category": "PRAYER AND COMMUNION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 464,
+      "title": "Inspirer of the ancient seers",
+      "category": "THE WORD OF GOD",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 465,
+      "title": "Thy words unto my taste are sweet",
+      "category": "THE WORD OF GOD",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 466,
+      "title": "Speak to my soul Lord Jesus",
+      "category": "PRAYER AND COMMUNION",
+      "meter": "7.6.7.6.D. & Ref.",
+      "scripture": "Deut 5:27"
+    },
+    {
+      "id": 467,
+      "title": "Father of all, in whom alone",
+      "category": "THE WORD OF GOD",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 468,
+      "title": "Come, O thou Prophet of the Lord",
+      "category": "THE WORD OF GOD",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 469,
+      "title": "The Spirit breathes upon the word",
+      "category": "THE WORD OF GOD",
+      "meter": "C.M.",
+      "scripture": "Ps. 119:130"
+    },
+    {
+      "id": 470,
+      "title": "Cling to the Bible, though all else be taken",
+      "category": "THE WORD OF GOD",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 471,
+      "title": "I love the Holy Bible, Lord",
+      "category": "THE WORD OF GOD",
+      "meter": "8.8.8.D.",
+      "scripture": null
+    },
+    {
+      "id": 472,
+      "title": "Jesus Christ make me hear Thy voice",
+      "category": "PRAYER AND COMMUNION",
+      "meter": "C.M.",
+      "scripture": "Matt. 9:2"
+    },
+    {
+      "id": 473,
+      "title": "How shall our children and young ones",
+      "category": "THE WORD OF GOD",
+      "meter": "C.M.",
+      "scripture": null
+    },
+    {
+      "id": 474,
+      "title": "The Bible everlasting book",
+      "category": "THE WORD OF GOD",
+      "meter": "C.M.",
+      "scripture": "Jer 15:16"
+    },
+    {
+      "id": 475,
+      "title": "Open my eyes, that I may see",
+      "category": "PRAYER AND COMMUNION",
+      "meter": "8.8.9.8.8.8.8.4",
+      "scripture": "Ps. 119:18"
+    },
+    {
+      "id": 476,
+      "title": "Talk with us, Lord, Thyself reveal",
+      "category": "PRAYER AND COMMUNION",
+      "meter": "C.M.",
+      "scripture": "Luke 24:32"
+    },
+    {
+      "id": 477,
+      "title": "Jesus who came, down to save",
+      "category": "BAPTISM",
+      "meter": "7.7.7.7.D.",
+      "scripture": "Matt 3:17"
+    },
+    {
+      "id": 478,
+      "title": "I am so glad that our Father in heaven",
+      "category": "JESUS CHRIST: LOVE OF",
+      "meter": "10.10.10.10 & Ref.",
+      "scripture": null
+    },
+    {
+      "id": 479,
+      "title": "Jesus, we lift our souls to Thee",
+      "category": "BAPTISM",
+      "meter": "C.M.",
+      "scripture": null
+    },
+    {
+      "id": 480,
+      "title": "Come holy ghost descend from high",
+      "category": "BAPTISM",
+      "meter": "L.M.",
+      "scripture": null
+    },
+    {
+      "id": 481,
+      "title": "Stand, soldier of the cross",
+      "category": "BAPTISM",
+      "meter": "S.M.",
+      "scripture": "Acts 22:16"
+    },
+    {
+      "id": 482,
+      "title": "A lowly heart that seeks pardon",
+      "category": "BAPTISM",
+      "meter": null,
+      "scripture": "Matt 28:19"
+    },
+    {
+      "id": 483,
+      "title": "O Lord, would Thy pardon accept",
+      "category": "BAPTISM",
+      "meter": "C.M.",
+      "scripture": "1 Pet, 2:24"
+    },
+    {
+      "id": 484,
+      "title": "We are baptised unto His death",
+      "category": "BAPTISM",
+      "meter": "C.M.",
+      "scripture": "Col.2:12"
+    },
+    {
+      "id": 485,
+      "title": "Have we e’er heard those weighty words",
+      "category": "BAPTISM",
+      "meter": "L.M.",
+      "scripture": null
+    },
+    {
+      "id": 486,
+      "title": "Almighty God of heaven and Earth",
+      "category": "BAPTISM",
+      "meter": "C.M.",
+      "scripture": "John 3:16"
+    },
+    {
+      "id": 487,
+      "title": "Hear the voice from heaven saying",
+      "category": "BAPTISM",
+      "meter": "C.M.",
+      "scripture": null
+    },
+    {
+      "id": 488,
+      "title": "See these ones in white apparel",
+      "category": "BAPTISM",
+      "meter": "8.7.8.7.4.7",
+      "scripture": "Mark 16:16"
+    },
+    {
+      "id": 489,
+      "title": "The voice that sound in desert",
+      "category": "BAPTISM",
+      "meter": "7.6.7.6.D.",
+      "scripture": "Luke 3:3"
+    },
+    {
+      "id": 490,
+      "title": "I know there is pow’r in Jesus’ blood",
+      "category": "THE BLOOD OF CHRIST",
+      "meter": "9.7.10.7.&Ref.",
+      "scripture": "1 John 1:7"
+    },
+    {
+      "id": 491,
+      "title": "Jesus, Thou Joy of loving hearts",
+      "category": "THE LORD'S SUPPER",
+      "meter": "L.M.",
+      "scripture": "John 6:48"
+    },
+    {
+      "id": 492,
+      "title": "According to Thy gracious word",
+      "category": "THE LORD'S SUPPER",
+      "meter": "C.M.",
+      "scripture": "Luke 22:19"
+    },
+    {
+      "id": 493,
+      "title": "I hunger and I thirst",
+      "category": "THE LORD'S SUPPER",
+      "meter": "6.6.6.6.",
+      "scripture": "John 6:51"
+    },
+    {
+      "id": 494,
+      "title": "What can wash away my sin?",
+      "category": "THE BLOOD OF CHRIST",
+      "meter": null,
+      "scripture": "1 John 1:7"
+    },
+    {
+      "id": 495,
+      "title": "O King of mercy, from Thy throne on high",
+      "category": "THE LORD'S SUPPER",
+      "meter": "10.10.",
+      "scripture": "Ps. 80:1"
+    },
+    {
+      "id": 496,
+      "title": "Lord, to whom except to Thee",
+      "category": "THE LORD'S SUPPER",
+      "meter": "7.7.7.7.D.",
+      "scripture": "John. 6:68"
+    },
+    {
+      "id": 497,
+      "title": "Here, O my Lord, I see Thee face to Face",
+      "category": "THE LORD'S SUPPER",
+      "meter": "10.10.10.10.",
+      "scripture": null
+    },
+    {
+      "id": 498,
+      "title": "Draw nigh and take the Body of the Lord",
+      "category": "THE LORD'S SUPPER",
+      "meter": "10.10.",
+      "scripture": "Luke 22:19"
+    },
+    {
+      "id": 499,
+      "title": "Till He come-Oh, let the words",
+      "category": "THE LORD'S SUPPER",
+      "meter": "7.7.7.7.D.",
+      "scripture": "1 Cor. 11:26"
+    },
+    {
+      "id": 500,
+      "title": "Be known to us in breaking bread",
+      "category": "THE LORD'S SUPPER",
+      "meter": "C.M.",
+      "scripture": null
+    },
+    {
+      "id": 501,
+      "title": "Jesus, to Thy table, led",
+      "category": "HOLY COMMUNION",
+      "meter": "7.7.7.",
+      "scripture": "John 21:12"
+    },
+    {
+      "id": 502,
+      "title": "Have you been to Jesus for the cleansing",
+      "category": "HOLY COMMUNION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 503,
+      "title": "There's One above all earthly friends",
+      "category": "ASSURANCE",
+      "meter": "L.M. & Ref.",
+      "scripture": "John 15:9"
+    },
+    {
+      "id": 504,
+      "title": "Jesus Thou kind hearted Lord",
+      "category": "HOLY COMMUNION",
+      "meter": "7.7.7.",
+      "scripture": "Ephesians 3:19"
+    },
+    {
+      "id": 505,
+      "title": "The hour is come, the feast is nigh",
+      "category": "HOLY COMMUNION",
+      "meter": "C.M.",
+      "scripture": "Matthew 26:29"
+    },
+    {
+      "id": 506,
+      "title": "The Holy Communion",
+      "category": "HOLY COMMUNION",
+      "meter": "S.M. & Ref.",
+      "scripture": "Matthew 26:28"
+    },
+    {
+      "id": 507,
+      "title": "My life, my love, I give to Thee",
+      "category": "CONSECRATION",
+      "meter": null,
+      "scripture": "Matthew 19:2"
+    },
+    {
+      "id": 508,
+      "title": "Saviour of all, to Thee we bow",
+      "category": "HOLY COMMUNION",
+      "meter": "L.M.",
+      "scripture": "John 6:53"
+    },
+    {
+      "id": 509,
+      "title": "O perfect Love, all human thought transcending",
+      "category": "MARRIAGE",
+      "meter": "11.10.11.10.",
+      "scripture": "Ephesians 5:33"
+    },
+    {
+      "id": 510,
+      "title": "The voice that breathed o’er Eden",
+      "category": "MARRIAGE",
+      "meter": "7.6.7.6.",
+      "scripture": "Genesis 1:28"
+    },
+    {
+      "id": 511,
+      "title": "Rest in the Lord-from harps above",
+      "category": "MARRIAGE",
+      "meter": "8.6.8.4.",
+      "scripture": "Psalm 37:7"
+    },
+    {
+      "id": 512,
+      "title": "O Father, all-creating",
+      "category": "MARRIAGE",
+      "meter": "7.6.7.6.D.",
+      "scripture": "Matthew 19:6"
+    },
+    {
+      "id": 513,
+      "title": "O God of Love, to Thee we bow",
+      "category": "MARRIAGE",
+      "meter": "8.8.8.6.",
+      "scripture": "Genesis 1:27-28"
+    },
+    {
+      "id": 514,
+      "title": "We raise our heart and voice",
+      "category": "MARRIAGE",
+      "meter": null,
+      "scripture": "Psalm 67:6"
+    },
+    {
+      "id": 515,
+      "title": "O Lord, put Thy seal upon",
+      "category": "MARRIAGE",
+      "meter": "7.7.7.D",
+      "scripture": "Ephesians 5:31"
+    },
+    {
+      "id": 516,
+      "title": "In th’Edenic garden",
+      "category": "MARRIAGE",
+      "meter": "6.6.4.6.6.6.4.",
+      "scripture": "Genesis 2:18"
+    },
+    {
+      "id": 517,
+      "title": "For in Cana of Galilee",
+      "category": "MARRIAGE",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 518,
+      "title": "Jesus, do manifest thyself",
+      "category": "MARRIAGE",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 519,
+      "title": "Now the day is over",
+      "category": "EVENING HYMNS",
+      "meter": "6.5.6.5.",
+      "scripture": null
+    },
+    {
+      "id": 520,
+      "title": "By cool Siloam’s shady rill",
+      "category": "CHILDREN & YOUTH",
+      "meter": "C.M.D.",
+      "scripture": null
+    },
+    {
+      "id": 521,
+      "title": "Little drops of water",
+      "category": "CHILDREN & YOUTH",
+      "meter": "6.5.6.5.",
+      "scripture": "Zechariah 4:10"
+    },
+    {
+      "id": 522,
+      "title": "Jesus is our Shepherd, wiping every tear",
+      "category": "JESUS OUR SHEPHERD",
+      "meter": "11.11.11.11.",
+      "scripture": "John 10:11"
+    },
+    {
+      "id": 523,
+      "title": "Jesus, meek and gentle",
+      "category": "PRAYER & SUPPLICATION",
+      "meter": "6.5.6.5.",
+      "scripture": "John 8:32"
+    },
+    {
+      "id": 524,
+      "title": "I want to be like Jesus",
+      "category": "CHRISTIAN LIFE",
+      "meter": "7.6.8.6.",
+      "scripture": "Matthew 11:29"
+    },
+    {
+      "id": 525,
+      "title": "Jesus loves me, this I know",
+      "category": "CHILDREN & YOUTH",
+      "meter": "7.7.7.7. & Ref.",
+      "scripture": "Mark 10:16"
+    },
+    {
+      "id": 526,
+      "title": "When He cometh, when He cometh",
+      "category": "CHILDREN & YOUTH",
+      "meter": "8.6.8.5. & Ref.",
+      "scripture": "Malachi 3:17"
+    },
+    {
+      "id": 527,
+      "title": "Once in royal David’s city",
+      "category": "CHRISTMAS",
+      "meter": "8.7.8.7.7.7.",
+      "scripture": "Matthew 2:1"
+    },
+    {
+      "id": 528,
+      "title": "There’s a friend for little children",
+      "category": "CHILDREN & YOUTH",
+      "meter": "8.6.7.6.7.6.7.6.",
+      "scripture": "1 Corinthians 3:22-23"
+    },
+    {
+      "id": 529,
+      "title": "When little Samuel woke",
+      "category": "CHILDREN & YOUTH",
+      "meter": "6.6.6.6.8.8.",
+      "scripture": "1 Samuel 3:9"
+    },
+    {
+      "id": 530,
+      "title": "There is a path that leads to God",
+      "category": "CHRISTIAN LIFE",
+      "meter": "C.M.",
+      "scripture": "Matthew 7:14"
+    },
+    {
+      "id": 531,
+      "title": "Around the throne of God in heaven",
+      "category": "HEAVEN",
+      "meter": null,
+      "scripture": "Revelation 7:14"
+    },
+    {
+      "id": 532,
+      "title": "Jesus, who lived above the sky",
+      "category": "LIFE OF CHRIST",
+      "meter": "L.M.",
+      "scripture": "1 Peter 3:18"
+    },
+    {
+      "id": 533,
+      "title": "Be present at our table, Lord",
+      "category": "MEALTIME PRAYER",
+      "meter": "L.M.",
+      "scripture": "Luke 9:16"
+    },
+    {
+      "id": 534,
+      "title": "We thank Thee, Lord, for this our food",
+      "category": "MEALTIME PRAYER",
+      "meter": "L.M.",
+      "scripture": "1 Timothy 4:4"
+    },
+    {
+      "id": 535,
+      "title": "Jesus we come to Thee",
+      "category": "SUNDAY SCHOOL",
+      "meter": "S.M.",
+      "scripture": "James 4:8"
+    },
+    {
+      "id": 536,
+      "title": "O Lord, our hearts would give Thee praise",
+      "category": "SUNDAY SCHOOL",
+      "meter": "C.M.",
+      "scripture": "Matthew 13:8"
+    },
+    {
+      "id": 537,
+      "title": "Do no sinful action",
+      "category": "CHILDREN & YOUTH",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 538,
+      "title": "Hosanna! Raise the pealing hymn",
+      "category": "PRAISE & ADORATION",
+      "meter": "C.M.",
+      "scripture": null
+    },
+    {
+      "id": 539,
+      "title": "One there is above all others",
+      "category": "LOVE OF GOD",
+      "meter": "8.4.8.4.8.8.8.4.",
+      "scripture": "Proverbs 18:24"
+    },
+    {
+      "id": 540,
+      "title": "See Israel’s gentle Shepherd stand",
+      "category": "INFANT BAPTISM",
+      "meter": "C.M.",
+      "scripture": "Mark 10:16"
+    },
+    {
+      "id": 541,
+      "title": "Heav’nly Father may Thy love",
+      "category": "INFANT BAPTISM",
+      "meter": "7.7.7.7.",
+      "scripture": null
+    },
+    {
+      "id": 542,
+      "title": "When mothers of Salem",
+      "category": "CHILDREN & YOUTH",
+      "meter": "6.7.8.6.8.8.11.",
+      "scripture": "Luke 18:16"
+    },
+    {
+      "id": 543,
+      "title": "Jesus, high in glory",
+      "category": "CHILDREN & YOUTH",
+      "meter": "6.5.6.5.",
+      "scripture": "Mark 10:14"
+    },
+    {
+      "id": 544,
+      "title": "Jesus, who called little ones to Thee",
+      "category": "GUIDANCE",
+      "meter": "10.4.10.4.10.10.",
+      "scripture": "Psalm 27:11"
+    },
+    {
+      "id": 545,
+      "title": "Gentle Jesus, meek and mild",
+      "category": "CHILDREN & YOUTH",
+      "meter": "7.7.7.7.",
+      "scripture": null
+    },
+    {
+      "id": 546,
+      "title": "Blessed Jesus! here we stand",
+      "category": "INFANT BAPTISM",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 547,
+      "title": "When Jesus enter’d the Temple",
+      "category": "PRAISE & ADORATION",
+      "meter": "C.M.",
+      "scripture": "Matthew 21:15"
+    },
+    {
+      "id": 548,
+      "title": "Jesus, Thou that feedeth Thy flock",
+      "category": "JESUS OUR SHEPHERD",
+      "meter": "8.7.8.7.",
+      "scripture": "John 10:14"
+    },
+    {
+      "id": 549,
+      "title": "O God the throne of Thy glory",
+      "category": "PRAYER & SUPPLICATION",
+      "meter": "C.M.",
+      "scripture": "Psalm 68:10"
+    },
+    {
+      "id": 550,
+      "title": "Jehovah, the Lord of Glory",
+      "category": "PRAISE & ADORATION",
+      "meter": "8.7.8.7.D.",
+      "scripture": "Psalm 8:2"
+    },
+    {
+      "id": 551,
+      "title": "Ye little ones keep close to God",
+      "category": "PRAYER & SUPPLICATION",
+      "meter": "L.M.",
+      "scripture": "Psalm 2:11"
+    },
+    {
+      "id": 552,
+      "title": "Today is past",
+      "category": "EVENING HYMNS",
+      "meter": "4.4.8.",
+      "scripture": "Jeremiah 6:4"
+    },
+    {
+      "id": 553,
+      "title": "Stand up, arise and let us sing",
+      "category": "PRAISE & WORSHIP",
+      "meter": "C.M.",
+      "scripture": "Psalm 96:2"
+    },
+    {
+      "id": 554,
+      "title": "After six days that he has worked",
+      "category": "SUNDAY SCHOOL",
+      "meter": null,
+      "scripture": "Exodus 20:8"
+    },
+    {
+      "id": 555,
+      "title": "Jesus our King, our lesson now is o'er",
+      "category": "SUNDAY SCHOOL",
+      "meter": "10.10.",
+      "scripture": "Matthew 13:19"
+    },
+    {
+      "id": 556,
+      "title": "O Sunday School, on the Lord’s day",
+      "category": "SUNDAY SCHOOL",
+      "meter": "C.M.",
+      "scripture": "Psalm 122:1"
+    },
+    {
+      "id": 557,
+      "title": "Faithful Shepherd, feed me",
+      "category": "GUIDANCE",
+      "meter": "7.7.7.7.",
+      "scripture": null
+    },
+    {
+      "id": 558,
+      "title": "Hear thou prayer O lord",
+      "category": "PRAYER FOR CHILDREN",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 559,
+      "title": "Jesus called little ones",
+      "category": "INFANT BAPTISM",
+      "meter": "S.M.",
+      "scripture": null
+    },
+    {
+      "id": 560,
+      "title": "Our great Captain and our Saviour",
+      "category": "PRAYER FOR CHILDREN",
+      "meter": "8.7.8.7.",
+      "scripture": "Romans 8:17"
+    },
+    {
+      "id": 561,
+      "title": "Children of the heav’nly King",
+      "category": "CHRISTIAN PILGRIMAGE",
+      "meter": "7.7.7.7.",
+      "scripture": "Galatians 4:7"
+    },
+    {
+      "id": 562,
+      "title": "We love the place, O God",
+      "category": "WORSHIP",
+      "meter": "S.M.",
+      "scripture": null
+    },
+    {
+      "id": 563,
+      "title": "Jesus, where’er Thy people meet",
+      "category": "WORSHIP",
+      "meter": "L.M.",
+      "scripture": "Matthew 18:20"
+    },
+    {
+      "id": 564,
+      "title": "Lord, I hear of showers of blessing",
+      "category": "PRAYER & SUPPLICATION",
+      "meter": null,
+      "scripture": "Ezekiel 34:26"
+    },
+    {
+      "id": 565,
+      "title": "More holiness give me, more strivings within",
+      "category": "HOLINESS",
+      "meter": null,
+      "scripture": "Psalm 119:25"
+    },
+    {
+      "id": 566,
+      "title": "Tell it to Jesus, all of thy sorrow",
+      "category": "PRAYER & SUPPLICATION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 567,
+      "title": "Saviour, like a shepherd lead us",
+      "category": "GUIDANCE",
+      "meter": "8.7.8.7.D.",
+      "scripture": null
+    },
+    {
+      "id": 568,
+      "title": "What a Friend we have in Jesus",
+      "category": "PRAYER & SUPPLICATION",
+      "meter": "8.7.8.7.D.",
+      "scripture": null
+    },
+    {
+      "id": 569,
+      "title": "Jesus the Son, Lord of us all",
+      "category": "PRAYER & SUPPLICATION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 570,
+      "title": "Shepherd divine, our wants relieve",
+      "category": "PRAYER & SUPPLICATION",
+      "meter": "C.M.",
+      "scripture": "Genesis 32:26"
+    },
+    {
+      "id": 571,
+      "title": "Pray, always pray; the Holy Spirit pleads",
+      "category": "PRAYER & SUPPLICATION",
+      "meter": "10.10.",
+      "scripture": "Luke 18:1"
+    },
+    {
+      "id": 572,
+      "title": "From every stormy wind that blows",
+      "category": "PRAYER & SUPPLICATION",
+      "meter": "L.M.",
+      "scripture": null
+    },
+    {
+      "id": 573,
+      "title": "Go when the morning shineth",
+      "category": "PRAYER & SUPPLICATION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 574,
+      "title": "There’ is an eye that never sleeps",
+      "category": "PRAYER & SUPPLICATION",
+      "meter": "C.M.",
+      "scripture": "Psalm 34:15"
+    },
+    {
+      "id": 575,
+      "title": "What various hindrance we meet",
+      "category": "PRAYER & SUPPLICATION",
+      "meter": "L.M.",
+      "scripture": null
+    },
+    {
+      "id": 576,
+      "title": "My God, is any hour so sweet",
+      "category": "PRAYER & SUPPLICATION",
+      "meter": null,
+      "scripture": "Acts 3:1"
+    },
+    {
+      "id": 577,
+      "title": "Sweet hour of prayer! sweet hour of prayer!",
+      "category": "PRAYER & SUPPLICATION",
+      "meter": null,
+      "scripture": "Acts 3:1"
+    },
+    {
+      "id": 578,
+      "title": "Behold the throne of grace",
+      "category": "PRAYER & SUPPLICATION",
+      "meter": "S.M.",
+      "scripture": null
+    },
+    {
+      "id": 579,
+      "title": "Command thy blessing from above",
+      "category": "PRAYER & WORSHIP",
+      "meter": "C.M.",
+      "scripture": null
+    },
+    {
+      "id": 580,
+      "title": "Be ready to plead Thy cause",
+      "category": "PRAYER & SUPPLICATION",
+      "meter": "7.7.7.7.",
+      "scripture": "Luke 18:41"
+    },
+    {
+      "id": 581,
+      "title": "Lord, dismiss us with thy blessing",
+      "category": "BENEDICTION & DOXOLOGY",
+      "meter": "8.7.8.7.4.7.",
+      "scripture": "1 Thessalonians 5:28"
+    },
+    {
+      "id": 582,
+      "title": "Come, thou Fount of every blessing",
+      "category": "PRAISE & THANKSGIVING",
+      "meter": "8.7.8.7.D.",
+      "scripture": null
+    },
+    {
+      "id": 583,
+      "title": "Saviour, again to Thy dear name we raise",
+      "category": "BENEDICTION & DOXOLOGY",
+      "meter": "10.10.10.10.",
+      "scripture": "Psalm 29:11"
+    },
+    {
+      "id": 584,
+      "title": "May the grace of Christ our Savior",
+      "category": "BENEDICTION & DOXOLOGY",
+      "meter": "8.7.8.7.",
+      "scripture": "2 Corinthians 13:14"
+    },
+    {
+      "id": 585,
+      "title": "When at Thy footstool, Lord, I bend",
+      "category": "PRAYER & SUPPLICATION",
+      "meter": "L.M.",
+      "scripture": "Job 33:24"
+    },
+    {
+      "id": 586,
+      "title": "Abide among us with Thy grace",
+      "category": "GUIDANCE",
+      "meter": "C.M.",
+      "scripture": "2 Timothy 4:22"
+    },
+    {
+      "id": 587,
+      "title": "Pass me not, O gentle Savior",
+      "category": "PRAYER & SUPPLICATION",
+      "meter": "8.7.8.7. & Ref.",
+      "scripture": "Joel 2:32"
+    },
+    {
+      "id": 588,
+      "title": "I need not lack for inward love",
+      "category": "CONSECRATION",
+      "meter": "L.M.",
+      "scripture": "II Corinthians 5:15"
+    },
+    {
+      "id": 589,
+      "title": "O Jesus Thou Lamb of God",
+      "category": "PRAYER & SUPPLICATION",
+      "meter": "7.7.7.7.D.",
+      "scripture": "I Kings 8:30"
+    },
+    {
+      "id": 590,
+      "title": "Heav’nly Father I stretch my hand",
+      "category": "PRAYER & SUPPLICATION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 591,
+      "title": "O help us Lord! each hour of need",
+      "category": "PRAYER & SUPPLICATION",
+      "meter": "C.M.",
+      "scripture": "Psalm 121:1"
+    },
+    {
+      "id": 592,
+      "title": "Saviour, when in dust to Thee",
+      "category": "PRAYER & SUPPLICATION",
+      "meter": "7.7.7.7.8.8.",
+      "scripture": "Psalm 131:1"
+    },
+    {
+      "id": 593,
+      "title": "Thou very Paschal Lamb",
+      "category": "GUIDANCE",
+      "meter": "S.M.",
+      "scripture": "John 1:36"
+    },
+    {
+      "id": 594,
+      "title": "Thou great mysterious God unknown",
+      "category": "PRAYER & SUPPLICATION",
+      "meter": "8.8.6.D.",
+      "scripture": "I Corinthians 15:34"
+    },
+    {
+      "id": 595,
+      "title": "Hear thou my prayer, O Lord",
+      "category": "PRAYER & SUPPLICATION",
+      "meter": "S.M.D.",
+      "scripture": null
+    },
+    {
+      "id": 596,
+      "title": "Jesus Shepherd of Thy Sheep",
+      "category": "FAITH & TRUST",
+      "meter": null,
+      "scripture": "Lamentations 3:24"
+    },
+    {
+      "id": 597,
+      "title": "Be Thou my Vision, O Lord of my heart",
+      "category": "CONSECRATION",
+      "meter": "10.10.10.10.",
+      "scripture": null
+    },
+    {
+      "id": 598,
+      "title": "Thou my everlasting Portion",
+      "category": "GUIDANCE",
+      "meter": "8.7.8.7.D. & Ref.",
+      "scripture": null
+    },
+    {
+      "id": 599,
+      "title": "Divine Father of all creatures",
+      "category": "PRAYER & SUPPLICATION",
+      "meter": null,
+      "scripture": "Song of Solomon 1:4"
+    },
+    {
+      "id": 600,
+      "title": "Come, Jesus reveal Thyself",
+      "category": "BENEDICTION & DOXOLOGY",
+      "meter": "8.7.8.7.",
+      "scripture": null
+    },
+    {
+      "id": 601,
+      "title": "Let us go to the mercy seat",
+      "category": "PRAYER & SUPPLICATION",
+      "meter": null,
+      "scripture": "Heb. 4:16"
+    },
+    {
+      "id": 602,
+      "title": "To Thee O Lord when morning",
+      "category": "TRUST & CONFIDENCE",
+      "meter": "11.10.11.10.",
+      "scripture": "I Tim 4:10"
+    },
+    {
+      "id": 603,
+      "title": "O Lord wilt thou not receive me",
+      "category": "PRAYER & CONSECRATION",
+      "meter": null,
+      "scripture": "Ps 71:3"
+    },
+    {
+      "id": 604,
+      "title": "Accept my heart just as it is",
+      "category": "CONSECRATION",
+      "meter": null,
+      "scripture": "Pro 23:26"
+    },
+    {
+      "id": 605,
+      "title": "O Lord my God, hear my complaint",
+      "category": "MORNING & PRAYER",
+      "meter": "L.M.",
+      "scripture": "Ps. 5:1"
+    },
+    {
+      "id": 606,
+      "title": "Give me a gentle heart",
+      "category": "CHRISTIAN VIRTUES",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 607,
+      "title": "Upon what was planted",
+      "category": "BLESSING & BENEDICTION",
+      "meter": "6.6.6.6.8.8.",
+      "scripture": "Ps. 104:33"
+    },
+    {
+      "id": 608,
+      "title": "Jesus, Lord we come Thee",
+      "category": "PRAYER & SUPPLICATION",
+      "meter": "7.7.7.7.",
+      "scripture": "Jer. 29:13"
+    },
+    {
+      "id": 609,
+      "title": "My blessed Redeemer",
+      "category": "WATCHFULNESS & PREPARATION",
+      "meter": null,
+      "scripture": "Rom 13:11"
+    },
+    {
+      "id": 610,
+      "title": "Hear the footsteps of Jesus, He is",
+      "category": "HEALING & INVITATION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 611,
+      "title": "Jesus, Thou the great Physician",
+      "category": "HEALING",
+      "meter": "L.M",
+      "scripture": "Mk.1:45"
+    },
+    {
+      "id": 612,
+      "title": "When the Saviour dwelt below",
+      "category": "HEALING",
+      "meter": "7.7.7.7.",
+      "scripture": "Matt. 9:36"
+    },
+    {
+      "id": 613,
+      "title": "She only touched the helm of His garment",
+      "category": "FAITH & HEALING",
+      "meter": "10.6.10.6. & Ref",
+      "scripture": "Matt. 9:21"
+    },
+    {
+      "id": 614,
+      "title": "Thine arm, O Lord, in days of old",
+      "category": "HEALING",
+      "meter": "D.C.M.",
+      "scripture": "Act. 10:38"
+    },
+    {
+      "id": 615,
+      "title": "Jesus is the same for ever",
+      "category": "CHRIST'S ATTRIBUTES",
+      "meter": "8.7.8.7.D.",
+      "scripture": "Heb. 13:8"
+    },
+    {
+      "id": 616,
+      "title": "Command thy healing Jesus Christ",
+      "category": "HEALING",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 617,
+      "title": "O Thou, whom once they flocked to hear",
+      "category": "HEALING & SALVATION",
+      "meter": "L.M.",
+      "scripture": "Luke 5:32"
+    },
+    {
+      "id": 618,
+      "title": "O Lord my God, on Thee I’ll call",
+      "category": "PRAYER & TRUST",
+      "meter": null,
+      "scripture": "Ps. 77:1"
+    },
+    {
+      "id": 619,
+      "title": "O Almighty, used Thy rod",
+      "category": "PRAYER & AFFLICTION",
+      "meter": "7.7.7.7.",
+      "scripture": "Ps. 6:1"
+    },
+    {
+      "id": 620,
+      "title": "Jesus Lord, we look to Thee",
+      "category": "HEALING",
+      "meter": "7.7.7.7.",
+      "scripture": "John. 14:18"
+    },
+    {
+      "id": 621,
+      "title": "I put my trust in Thee",
+      "category": "TRUST & HEALING",
+      "meter": null,
+      "scripture": "Isa 12:2"
+    },
+    {
+      "id": 622,
+      "title": "Thy work, Almighty God",
+      "category": "HEALING",
+      "meter": "S.M.",
+      "scripture": "Isa. 38:19"
+    },
+    {
+      "id": 623,
+      "title": "Jesus when Thou wert on earth,",
+      "category": "HEALING",
+      "meter": "7.7.7.7.",
+      "scripture": "Matt. 9:2"
+    },
+    {
+      "id": 624,
+      "title": "The One who made the blind to see",
+      "category": "PRAISE & HEALING",
+      "meter": "C.M.",
+      "scripture": null
+    },
+    {
+      "id": 625,
+      "title": "In some way or other the Lord will provide",
+      "category": "TRUST & PROVIDENCE",
+      "meter": "11.12.11.&.Ref.",
+      "scripture": "Ps 34:10"
+    },
+    {
+      "id": 626,
+      "title": "Through the love of God our Saviour",
+      "category": "ASSURANCE & TRUST",
+      "meter": "8.4.8.4.8.8.8.4.",
+      "scripture": "2 Kings 4:26"
+    },
+    {
+      "id": 627,
+      "title": "My hope is built on nothing less",
+      "category": "FAITH & ASSURANCE",
+      "meter": null,
+      "scripture": "Matt 7:25"
+    },
+    {
+      "id": 628,
+      "title": "Oh, for a faith that will not shrink",
+      "category": "FAITH",
+      "meter": "C.M",
+      "scripture": "Luke 17:5"
+    },
+    {
+      "id": 629,
+      "title": "Weeping will not save me!",
+      "category": "SALVATION",
+      "meter": "6.7.7.7.6. & Ref.",
+      "scripture": "Eph. 2:8"
+    },
+    {
+      "id": 630,
+      "title": "We saw Thee not when Thou didst",
+      "category": "FAITH",
+      "meter": "8.8.8.8.D.",
+      "scripture": "John 20:29"
+    },
+    {
+      "id": 631,
+      "title": "Faith is the ladder that connects",
+      "category": "FAITH",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 632,
+      "title": "In all ways chosen by the Lord",
+      "category": "CONSECRATION",
+      "meter": "C.M.",
+      "scripture": "Gen. 24:56"
+    },
+    {
+      "id": 633,
+      "title": "Yield not to temptation, for yielding is sin",
+      "category": "VICTORY & TEMPTATION",
+      "meter": "11.11.11.11 & Ref.",
+      "scripture": "Eph.4:27"
+    },
+    {
+      "id": 634,
+      "title": "O for a faith that will not shrink",
+      "category": "FAITH",
+      "meter": "C.M.",
+      "scripture": "Matt. 9:29"
+    },
+    {
+      "id": 635,
+      "title": "He will answer every pray’r",
+      "category": "PRAYER & ASSURANCE",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 636,
+      "title": "Jesus Saviour is my Shepherd",
+      "category": "THE GOOD SHEPHERD",
+      "meter": "8.7.8.7.87.",
+      "scripture": "Ps. 23:1"
+    },
+    {
+      "id": 637,
+      "title": "It is not meet for Saints to fear",
+      "category": "TRUST & PROVIDENCE",
+      "meter": "C.M.",
+      "scripture": "Gen. 22:14"
+    },
+    {
+      "id": 638,
+      "title": "Give me the faith which can remove",
+      "category": "PRAYER & FAITH",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 639,
+      "title": "There's a glorious work before us",
+      "category": "SERVICE & EVANGELISM",
+      "meter": "C.M.",
+      "scripture": "Jude 1:22-23"
+    },
+    {
+      "id": 640,
+      "title": "Jesus, Lord, we look to Thee",
+      "category": "FELLOWSHIP & UNITY",
+      "meter": "7.7.7.7.",
+      "scripture": "Heb. 13:1"
+    },
+    {
+      "id": 641,
+      "title": "Blest be the dear uniting love",
+      "category": "FELLOWSHIP & UNITY",
+      "meter": "C.M.",
+      "scripture": null
+    },
+    {
+      "id": 642,
+      "title": "Behold how pleasant for brethren",
+      "category": "FELLOWSHIP & UNITY",
+      "meter": "C.M.",
+      "scripture": "Ps. 133:1"
+    },
+    {
+      "id": 643,
+      "title": "Happy the heart where graces reign",
+      "category": "LOVE",
+      "meter": "C.M.",
+      "scripture": null
+    },
+    {
+      "id": 644,
+      "title": "Blest be the tie that binds",
+      "category": "FELLOWSHIP & LOVE",
+      "meter": "S.M.",
+      "scripture": null
+    },
+    {
+      "id": 645,
+      "title": "All praise to our Redeeming Lord",
+      "category": "FELLOWSHIP & UNITY",
+      "meter": "C.M.",
+      "scripture": "Acts 2:1"
+    },
+    {
+      "id": 646,
+      "title": "How good and pleasant ‘tis to see",
+      "category": "FELLOWSHIP & UNITY",
+      "meter": "L.M.D.",
+      "scripture": null
+    },
+    {
+      "id": 647,
+      "title": "Behold how good a thing",
+      "category": "FELLOWSHIP & UNITY",
+      "meter": null,
+      "scripture": "Ps. 133:1"
+    },
+    {
+      "id": 648,
+      "title": "Come and let us sweetly join",
+      "category": "PRAISE & FELLOWSHIP",
+      "meter": "7.7.7.7.",
+      "scripture": null
+    },
+    {
+      "id": 649,
+      "title": "Christ is my portion for ever",
+      "category": "TESTIMONY & PRAISE",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 650,
+      "title": "The days that glide so swiftly down",
+      "category": "LIFE & ETERNITY",
+      "meter": null,
+      "scripture": "Ps. 90:9"
+    },
+    {
+      "id": 651,
+      "title": "I shall wear a golden crown",
+      "category": "HOPE & HEAVEN",
+      "meter": "7.4.7.4.6.6.6.4. & Ref.",
+      "scripture": "II Tim 4:8"
+    },
+    {
+      "id": 652,
+      "title": "The sound of joy of good tidings",
+      "category": "HOPE & SECOND COMING",
+      "meter": null,
+      "scripture": "II Tim. 4:8"
+    },
+    {
+      "id": 653,
+      "title": "Jesus may come today",
+      "category": "HOPE & SECOND COMING",
+      "meter": "6.4.6.7.7. & Ref.",
+      "scripture": "James 5:8"
+    },
+    {
+      "id": 654,
+      "title": "Lord of the harvest Thee we hail",
+      "category": "HARVEST & THANKSGIVING",
+      "meter": null,
+      "scripture": "Isa. 9:3"
+    },
+    {
+      "id": 655,
+      "title": "Come, ye thankful people, come",
+      "category": "HARVEST & THANKSGIVING",
+      "meter": "7.7.7.7.D.",
+      "scripture": null
+    },
+    {
+      "id": 656,
+      "title": "There shall be showers of blessing",
+      "category": "REVIVAL & BLESSING",
+      "meter": "6.7.8.7.&Ref.",
+      "scripture": "Ezek. 34:26"
+    },
+    {
+      "id": 657,
+      "title": "We plough the fields, and scatter",
+      "category": "HARVEST & THANKSGIVING",
+      "meter": "7.6.7.6.D.&.Ref",
+      "scripture": "Gen. 8:22"
+    },
+    {
+      "id": 658,
+      "title": "The sower went forth sowing",
+      "category": "HARVEST & EVANGELISM",
+      "meter": "7.6.7.6. Triple",
+      "scripture": "Matt. 13:3"
+    },
+    {
+      "id": 659,
+      "title": "To Thee, O Lord, our hearts we raise",
+      "category": "HARVEST & PRAISE",
+      "meter": "8.7.8.7.D",
+      "scripture": "Ps. 40:10"
+    },
+    {
+      "id": 660,
+      "title": "All thanks O Lord to thee",
+      "category": "ANNIVERSARY & THANKSGIVING",
+      "meter": null,
+      "scripture": "Exod 12:14"
+    },
+    {
+      "id": 661,
+      "title": "Glory praise and honour",
+      "category": "HARVEST & THANKSGIVING",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 662,
+      "title": "O Lord of heaven and earth and sea",
+      "category": "STEWARDSHIP & THANKSGIVING",
+      "meter": "8.8.4",
+      "scripture": "1 Chr. 29:14"
+    },
+    {
+      "id": 663,
+      "title": "Come, let us all unite and sing",
+      "category": "PRAISE & LOVE",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 664,
+      "title": "O Thou in whose presence my soul takes delight",
+      "category": "COMMUNION WITH CHRIST",
+      "meter": "11.8.11.8.",
+      "scripture": "Luke 1:47"
+    },
+    {
+      "id": 665,
+      "title": "Lord, my trust I repose on Thee",
+      "category": "TRUST & ASSURANCE",
+      "meter": null,
+      "scripture": "Ps. 31:14"
+    },
+    {
+      "id": 666,
+      "title": "The King of love my Shepherd is",
+      "category": "THE GOOD SHEPHERD",
+      "meter": "8.7.8.7.",
+      "scripture": "Ps. 23:1"
+    },
+    {
+      "id": 667,
+      "title": "I have a friend who is ever nigh",
+      "category": "GUIDANCE & TRUST",
+      "meter": "9.6.9.8.&Ref.",
+      "scripture": "Job 23:10"
+    },
+    {
+      "id": 668,
+      "title": "My happy heart is singing",
+      "category": "JOY & PRAISE",
+      "meter": null,
+      "scripture": "Ps 86:4"
+    },
+    {
+      "id": 669,
+      "title": "We love Thee, Lord yet not alone",
+      "category": "LOVE FOR GOD",
+      "meter": "D.C.M.",
+      "scripture": "1 John. 4:19"
+    },
+    {
+      "id": 670,
+      "title": "When this passing world is done",
+      "category": "GRATITUDE & CONSECRATION",
+      "meter": "7.7.7.7.D.",
+      "scripture": "Rom. 8:12"
+    },
+    {
+      "id": 671,
+      "title": "Hark, my soul, it is the Lord!",
+      "category": "LOVE FOR CHRIST",
+      "meter": "7.7.7.7.",
+      "scripture": null
+    },
+    {
+      "id": 672,
+      "title": "Jesus, my Lord, my God, my All",
+      "category": "LOVE FOR CHRIST",
+      "meter": "8.8.8.8.D.",
+      "scripture": "John. 15:9"
+    },
+    {
+      "id": 673,
+      "title": "I Need Thee every hour",
+      "category": "DEPENDENCE ON GOD",
+      "meter": "6.4.6.4.&Ref",
+      "scripture": "Ps 27:9"
+    },
+    {
+      "id": 674,
+      "title": "Like a shepherd, tender, true",
+      "category": "GUIDANCE",
+      "meter": null,
+      "scripture": "Ps. 23:1"
+    },
+    {
+      "id": 675,
+      "title": "Jesus, still lead on",
+      "category": "GUIDANCE",
+      "meter": "5.5.8.8.5.5.",
+      "scripture": "Ps. 18:28"
+    },
+    {
+      "id": 676,
+      "title": "Rock of Ages, cleft for me",
+      "category": "REFUGE IN CHRIST",
+      "meter": "7.7.7.7.D.",
+      "scripture": "Ps. 27:5"
+    },
+    {
+      "id": 677,
+      "title": "Guide me, O Thou great Jehovah",
+      "category": "GUIDANCE",
+      "meter": "8.7.8.7.4.7.",
+      "scripture": null
+    },
+    {
+      "id": 678,
+      "title": "Thine for ever! God of love",
+      "category": "CONSECRATION & GUIDANCE",
+      "meter": "7.7.7.7.",
+      "scripture": "John. 10:28"
+    },
+    {
+      "id": 679,
+      "title": "I am walking and talking with Jesus my King",
+      "category": "ASSURANCE & COMMUNION",
+      "meter": "12.12.12.9. & Ref.",
+      "scripture": "Ps. 121:7"
+    },
+    {
+      "id": 680,
+      "title": "I gave My life for Thee",
+      "category": "CONSECRATION & SACRIFICE",
+      "meter": "6.6.6.6.D.",
+      "scripture": "John. 13:38"
+    },
+    {
+      "id": 681,
+      "title": "Loved with everlasting love",
+      "category": "LOVE & ASSURANCE",
+      "meter": null,
+      "scripture": "Jer. 31:3"
+    },
+    {
+      "id": 682,
+      "title": "Lead us, heavenly Father, lead us",
+      "category": "GUIDANCE & PRAYER",
+      "meter": "8.7.8.7.4.7.",
+      "scripture": "Exod. 33:14"
+    },
+    {
+      "id": 683,
+      "title": "I sing the love of God my Father",
+      "category": "JOY & PRAISE",
+      "meter": "9.7.9.7.9.8.9.7. & Ref.",
+      "scripture": "Isa 61:3"
+    },
+    {
+      "id": 684,
+      "title": "Full salvation! Full salvation!",
+      "category": "SALVATION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 685,
+      "title": "Thine, Lord, is wisdom, Thine alone",
+      "category": "GOD'S ATTRIBUTES",
+      "meter": "L.M.",
+      "scripture": "Ps. 19:1"
+    },
+    {
+      "id": 686,
+      "title": "I heard the voice of Jesus say",
+      "category": "INVITATION & TESTIMONY",
+      "meter": "D.C.M.",
+      "scripture": "Isa. 55:3"
+    },
+    {
+      "id": 687,
+      "title": "O what shall I do my Saviour to praise",
+      "category": "JOY & PRAISE",
+      "meter": "10.10.11.11.",
+      "scripture": "Ps. 116:12"
+    },
+    {
+      "id": 688,
+      "title": "I’ve found a Friend, oh, such a Friend!",
+      "category": "FRIENDSHIP WITH JESUS",
+      "meter": "8.7.8.7.D",
+      "scripture": "John. 15:13"
+    },
+    {
+      "id": 689,
+      "title": "Father to Thee my soul I lift",
+      "category": "GRACE & DEPENDENCE",
+      "meter": "C.M.",
+      "scripture": null
+    },
+    {
+      "id": 690,
+      "title": "Heavenly Father, Thou hast Brought us",
+      "category": "GUIDANCE & THANKSGIVING",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 691,
+      "title": "In tenderness He sought me",
+      "category": "LOVE & GRACE",
+      "meter": "7.6.7.6.8.8. & Ref",
+      "scripture": "Luke, 10:33"
+    },
+    {
+      "id": 692,
+      "title": "Brethren let us walk together",
+      "category": "FELLOWSHIP & LOVE",
+      "meter": "8.7.8.7.D",
+      "scripture": "1 John. 4:21"
+    },
+    {
+      "id": 693,
+      "title": "Love him who’s thy neighbour",
+      "category": "LOVE & COMMANDMENT",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 694,
+      "title": "Blest be the tie that binds",
+      "category": "FELLOWSHIP & LOVE",
+      "meter": "S.M",
+      "scripture": "Gal. 6:2"
+    },
+    {
+      "id": 695,
+      "title": "Jesus the life, the truth the way",
+      "category": "CONSECRATION & OBEDIENCE",
+      "meter": "C.M.",
+      "scripture": "Matt. 6:10"
+    },
+    {
+      "id": 696,
+      "title": "Spotless Jesus, Son of God",
+      "category": "CONSECRATION & DEVOTION",
+      "meter": "7.7.7.7",
+      "scripture": "Luke 23:4"
+    },
+    {
+      "id": 697,
+      "title": "We sing a song of Thy great love",
+      "category": "PRAISE & LOVE",
+      "meter": "L.M.",
+      "scripture": "1 John. 4:19"
+    },
+    {
+      "id": 698,
+      "title": "He gave to me a seal",
+      "category": "FORGIVENESS & REMEMBRANCE",
+      "meter": "S.M",
+      "scripture": "Luke 7:42"
+    },
+    {
+      "id": 699,
+      "title": "In the shadow of most High God",
+      "category": "REFUGE & PROTECTION",
+      "meter": "8.7.8.7.D.",
+      "scripture": "Ps. 91"
+    },
+    {
+      "id": 700,
+      "title": "God the Father lov’d the world",
+      "category": "GOD'S LOVE & REDEMPTION",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 701,
+      "title": "Thee will I love, my strength, my tower",
+      "category": "LOVE AND DEVOTION",
+      "meter": "8.8.8.D",
+      "scripture": "Ps. 18:1"
+    },
+    {
+      "id": 702,
+      "title": "Jesus, the very thought of Thee",
+      "category": "LOVE AND DEVOTION",
+      "meter": "C.M.",
+      "scripture": "Eph. 3:17"
+    },
+    {
+      "id": 703,
+      "title": "My blessed saviour is Thy love",
+      "category": "LOVE AND DEVOTION",
+      "meter": "C.M.",
+      "scripture": "Joh 21:15"
+    },
+    {
+      "id": 704,
+      "title": "There is a name I love to hear",
+      "category": "LOVE AND DEVOTION",
+      "meter": "C.M.",
+      "scripture": "Phil. 2:9"
+    },
+    {
+      "id": 705,
+      "title": "More love to Thee, O Christ, more love to Thee!",
+      "category": "LOVE AND DEVOTION",
+      "meter": "11.11.11.11.",
+      "scripture": "Joh 21:15"
+    },
+    {
+      "id": 706,
+      "title": "Jesus, Thy boundless love to me",
+      "category": "LOVE AND DEVOTION",
+      "meter": "8.8.8.D.",
+      "scripture": "Ps 119: 64"
+    },
+    {
+      "id": 707,
+      "title": "The Lord is my Shepherd, I’ll not want",
+      "category": "GUIDANCE AND TRUST",
+      "meter": "C.M.",
+      "scripture": "Ps.23:1"
+    },
+    {
+      "id": 708,
+      "title": "He leadeth me, O blessèd thought!",
+      "category": "GUIDANCE AND TRUST",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 709,
+      "title": "Oh, bless the Lord, my soul!",
+      "category": "WORSHIP AND PRAISE",
+      "meter": "S.M.",
+      "scripture": "Ps 103:2"
+    },
+    {
+      "id": 710,
+      "title": "Saviour more than life to me",
+      "category": "GUIDANCE AND TRUST",
+      "meter": "7.9.7.9 &Ref.",
+      "scripture": "Isa. 11:2"
+    },
+    {
+      "id": 711,
+      "title": "Spirit of wisdom, turn our eyes",
+      "category": "GUIDANCE AND TRUST",
+      "meter": "8.8.6.D",
+      "scripture": "Isa. 11:2"
+    },
+    {
+      "id": 712,
+      "title": "Lord, from this time we cry to Thee",
+      "category": "GUIDANCE AND TRUST",
+      "meter": "L.M. 6l.",
+      "scripture": "Jer. 3:4"
+    },
+    {
+      "id": 713,
+      "title": "Heav’nly Father I want to be",
+      "category": "ASPIRATION AND HOLINESS",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 714,
+      "title": "We give Thee but Thine own",
+      "category": "SERVICE AND STEWARDSHIP",
+      "meter": "S.M.",
+      "scripture": "Gal. 6:10"
+    },
+    {
+      "id": 715,
+      "title": "Thou who art found of all good things",
+      "category": "SERVICE AND STEWARDSHIP",
+      "meter": "C.M.",
+      "scripture": "Gal. 6:2"
+    },
+    {
+      "id": 716,
+      "title": "I go; the poor, My poor are with you still",
+      "category": "SERVICE AND STEWARDSHIP",
+      "meter": "10.10.",
+      "scripture": "Mk. 14:7"
+    },
+    {
+      "id": 717,
+      "title": "Jesus I will trust Thee, trust Thee, with my soul",
+      "category": "FAITH AND TRUST",
+      "meter": "11.11.11.11.",
+      "scripture": "II Tim.1:12"
+    },
+    {
+      "id": 718,
+      "title": "I can hear my Saviour calling",
+      "category": "DISCIPLESHIP",
+      "meter": "8.8.8.9.D.",
+      "scripture": "Matt. 16:24"
+    },
+    {
+      "id": 719,
+      "title": "O God, my God, my all Thou art",
+      "category": "FAITH AND TRUST",
+      "meter": "L.M.",
+      "scripture": "Ps. 42:2"
+    },
+    {
+      "id": 720,
+      "title": "Rise, ye children of salvation",
+      "category": "CHRISTIAN WARFARE",
+      "meter": "8.7.8.7.&Ref.",
+      "scripture": "II Tim. 2:3"
+    },
+    {
+      "id": 721,
+      "title": "Onward! Christian soldiers",
+      "category": "CHRISTIAN WARFARE",
+      "meter": "11.11.11.11 &Ref.",
+      "scripture": "Exd. 14:15"
+    },
+    {
+      "id": 722,
+      "title": "Brightly gleams our banner, pointing to the sky",
+      "category": "CHRISTIAN WARFARE",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 723,
+      "title": "Ho, my comrades! See the signal",
+      "category": "CHRISTIAN WARFARE",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 724,
+      "title": "Stand up, stand up for Jesus!",
+      "category": "CHRISTIAN WARFARE",
+      "meter": "7.6.7.6.D",
+      "scripture": "Eph. 6:13"
+    },
+    {
+      "id": 725,
+      "title": "Soldiers of Christ, arise",
+      "category": "CHRISTIAN WARFARE",
+      "meter": "S.M.",
+      "scripture": "Eph.6:10"
+    },
+    {
+      "id": 726,
+      "title": "The Son of God goes forth to war",
+      "category": "CHRISTIAN WARFARE",
+      "meter": "C.M.",
+      "scripture": "Rev. 19:14"
+    },
+    {
+      "id": 727,
+      "title": "Am I a solder of the cross",
+      "category": "CHRISTIAN WARFARE",
+      "meter": "C.M.",
+      "scripture": "1 Tim 6:12"
+    },
+    {
+      "id": 728,
+      "title": "Be watchful Thou my soul",
+      "category": "CHRISTIAN WARFARE",
+      "meter": "S.M.",
+      "scripture": "Mk. 14:38"
+    },
+    {
+      "id": 729,
+      "title": "Ho, reapers in the whitened harvest",
+      "category": "SERVICE AND EVANGELISM",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 730,
+      "title": "Thine-Thine for ever-blessed bond",
+      "category": "CONSECRATION AND SERVICE",
+      "meter": "C.M.",
+      "scripture": "Ps. 119:94"
+    },
+    {
+      "id": 731,
+      "title": "Awake, my soul, stretch every nerve",
+      "category": "PERSEVERANCE AND FAITH",
+      "meter": "C.M.",
+      "scripture": "Phil 3:14"
+    },
+    {
+      "id": 732,
+      "title": "Jesus, I my cross have taken",
+      "category": "DISCIPLESHIP",
+      "meter": "8.7.8.7.D.",
+      "scripture": "Phil. 3:7"
+    },
+    {
+      "id": 733,
+      "title": "Gladly, gladly, toiling for the Master",
+      "category": "CONSECRATION AND SERVICE",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 734,
+      "title": "Listen to the Master’s pleading",
+      "category": "CONSECRATION AND SERVICE",
+      "meter": null,
+      "scripture": "Matt. 21:28"
+    },
+    {
+      "id": 735,
+      "title": "Take my life, and let it be",
+      "category": "CONSECRATION AND SERVICE",
+      "meter": "7.7.7.7.",
+      "scripture": "Rom. 12:1"
+    },
+    {
+      "id": 736,
+      "title": "Trusting in the Lord thy God",
+      "category": "PERSEVERANCE AND FAITH",
+      "meter": "7.6.7.3.7.7.7.3.",
+      "scripture": "Phil. 3:13"
+    },
+    {
+      "id": 737,
+      "title": "Work for the night is coming",
+      "category": "CONSECRATION AND SERVICE",
+      "meter": "13.12.13.12.",
+      "scripture": "Joh. 9:4"
+    },
+    {
+      "id": 738,
+      "title": "To the work, to the work! we are servants of God",
+      "category": "CONSECRATION AND SERVICE",
+      "meter": "12.12.12.&Ref.",
+      "scripture": "Acts. 6:4"
+    },
+    {
+      "id": 739,
+      "title": "Come, labour on!",
+      "category": "CONSECRATION AND SERVICE",
+      "meter": "L.M. 6l.",
+      "scripture": null
+    },
+    {
+      "id": 740,
+      "title": "O Saviour, may we never rest",
+      "category": "ASPIRATION AND HOLINESS",
+      "meter": "C.M.",
+      "scripture": "II Cor. 3:18"
+    },
+    {
+      "id": 741,
+      "title": "What shall we offer our good Lord",
+      "category": "CONSECRATION AND SERVICE",
+      "meter": "L.M.",
+      "scripture": "Ps. 100:2"
+    },
+    {
+      "id": 742,
+      "title": "Jesus Lord, how happy we are",
+      "category": "CONSECRATION AND SERVICE",
+      "meter": "8.8.6.D",
+      "scripture": "Rom. 12:11"
+    },
+    {
+      "id": 743,
+      "title": "Their earthly task who fail to do",
+      "category": "CONSECRATION AND SERVICE",
+      "meter": "L.M.",
+      "scripture": "Rom. 12:11"
+    },
+    {
+      "id": 744,
+      "title": "Dismiss me not Thy service, Lord",
+      "category": "CONSECRATION AND SERVICE",
+      "meter": "C.M.D.",
+      "scripture": null
+    },
+    {
+      "id": 745,
+      "title": "Hark! the voice of Jesus crying",
+      "category": "MISSION AND EVANGELISM",
+      "meter": "8.7.8.7.D.",
+      "scripture": "Act 13:2"
+    },
+    {
+      "id": 746,
+      "title": "All to Jesus I surrender",
+      "category": "CONSECRATION AND SURRENDER",
+      "meter": null,
+      "scripture": "Matt 19:27"
+    },
+    {
+      "id": 747,
+      "title": "O Saviour Christ, come down to me",
+      "category": "CONSECRATION AND HOLINESS",
+      "meter": "L.M.",
+      "scripture": "Col. 3:2"
+    },
+    {
+      "id": 748,
+      "title": "What is the thing that I long for?",
+      "category": "ASPIRATION AND HOLINESS",
+      "meter": "L.M.",
+      "scripture": "Ps. 39:7"
+    },
+    {
+      "id": 749,
+      "title": "My spirit soul and body",
+      "category": "CONSECRATION AND SURRENDER",
+      "meter": null,
+      "scripture": "Rom 12:1"
+    },
+    {
+      "id": 750,
+      "title": "Jesus, let Thy splendour",
+      "category": "CONSECRATION AND VICTORY",
+      "meter": "6.5.6.5.D. & Ref.",
+      "scripture": "Isa. 6:8"
+    },
+    {
+      "id": 751,
+      "title": "O Thou, who earnest from above",
+      "category": "HOLY SPIRIT AND CONSECRATION",
+      "meter": "L.M.",
+      "scripture": "Luk. 3:16"
+    },
+    {
+      "id": 752,
+      "title": "Jesus, I fain would find",
+      "category": "ASPIRATION AND HOLINESS",
+      "meter": "S.M.",
+      "scripture": "Luke 17:5"
+    },
+    {
+      "id": 753,
+      "title": "Let Him to whom we now belong",
+      "category": "CONSECRATION AND SURRENDER",
+      "meter": "C.M.",
+      "scripture": "Rom. 8:35"
+    },
+    {
+      "id": 754,
+      "title": "Behold the servant of the Lord!",
+      "category": "CONSECRATION AND SERVICE",
+      "meter": "L.M. 6l.",
+      "scripture": null
+    },
+    {
+      "id": 755,
+      "title": "Are you trusting Jesus",
+      "category": "FAITH AND ABUNDANT LIFE",
+      "meter": null,
+      "scripture": "John 10:10"
+    },
+    {
+      "id": 756,
+      "title": "Sing the wondrous love of Jesus",
+      "category": "HEAVENLY HOPE AND REJOICING",
+      "meter": "8.7.8.7. & Ref.",
+      "scripture": "Isa. 51:11"
+    },
+    {
+      "id": 757,
+      "title": "My Jesus, I love Thee, I know Thou art mine",
+      "category": "LOVE AND DEVOTION",
+      "meter": "11.10.11.10.",
+      "scripture": "1 Pet 1:8"
+    },
+    {
+      "id": 758,
+      "title": "We are building on the Rock",
+      "category": "FAITH AND FOUNDATION",
+      "meter": "14.9.14.9.",
+      "scripture": "Matt 7:25"
+    },
+    {
+      "id": 759,
+      "title": "Hark the voice of Jesus say",
+      "category": "MISSION AND EVANGELISM",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 760,
+      "title": "I have giv’n up all for Jesus",
+      "category": "HEAVENLY HOPE AND REJOICING",
+      "meter": "8.7.8.7.D. & Ref.",
+      "scripture": "Rev 21:21"
+    },
+    {
+      "id": 761,
+      "title": "Where He may lead me I will go",
+      "category": "DISCIPLESHIP",
+      "meter": "L.M. & Ref",
+      "scripture": "Joh. 10:4"
+    },
+    {
+      "id": 762,
+      "title": "I strive to walk the narrow way",
+      "category": "GRACE AND ASSURANCE",
+      "meter": "8.8.8.6. & Ref.",
+      "scripture": null
+    },
+    {
+      "id": 763,
+      "title": "I lay my sins on Jesus",
+      "category": "ATONEMENT AND FAITH",
+      "meter": "7.6.7.6.D.",
+      "scripture": "Ps. 51:2"
+    },
+    {
+      "id": 764,
+      "title": "I need not lack for inward pow’r",
+      "category": "FAITH AND TRUST",
+      "meter": "C.M. & Ref.",
+      "scripture": "Isa. 41:10"
+    },
+    {
+      "id": 765,
+      "title": "I must needs go home by the way of the cross",
+      "category": "PILGRIM'S JOURNEY",
+      "meter": "11.7.10.8.&Ref",
+      "scripture": "Mk. 10:21"
+    },
+    {
+      "id": 766,
+      "title": "When you start for the land of heavenly rest",
+      "category": "GUIDANCE AND TRUST",
+      "meter": "11.8.11.8.&Ref.",
+      "scripture": "Act 11:23"
+    },
+    {
+      "id": 767,
+      "title": "Hark! on the highway of life a sound",
+      "category": "CHRISTIAN WARFARE",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 768,
+      "title": "Christian! seek not yet repose",
+      "category": "PRAYER AND VIGILANCE",
+      "meter": "7.7.7.3.",
+      "scripture": null
+    },
+    {
+      "id": 769,
+      "title": "Oft in danger, oft in woe",
+      "category": "CHRISTIAN WARFARE",
+      "meter": "7.7.7.7.",
+      "scripture": "Eph. 6:10"
+    },
+    {
+      "id": 770,
+      "title": "Thou art the Way: to Thee alone",
+      "category": "JESUS CHRIST: HIS PERSON AND WORK",
+      "meter": "C.M.",
+      "scripture": "Joh:14:6"
+    },
+    {
+      "id": 771,
+      "title": "Jesus calls us! O'er the tumult",
+      "category": "DISCIPLESHIP",
+      "meter": "8.7.8.7.",
+      "scripture": "Matt. 4:19"
+    },
+    {
+      "id": 772,
+      "title": "Keep from presumptuous sin",
+      "category": "ASPIRATION AND HOLINESS",
+      "meter": "6.6.8.6.",
+      "scripture": null
+    },
+    {
+      "id": 773,
+      "title": "O God, I know that Thou art mine",
+      "category": "ASPIRATION AND HOLINESS",
+      "meter": "C.M.",
+      "scripture": "Ps. 51:10"
+    },
+    {
+      "id": 774,
+      "title": "Lord I desire a sinless heart",
+      "category": "ASPIRATION AND HOLINESS",
+      "meter": "C.M.",
+      "scripture": "Ezek. 36:26"
+    },
+    {
+      "id": 775,
+      "title": "O weary heart, there is a home",
+      "category": "PERSEVERANCE AND FAITH",
+      "meter": "L.M. & Ref.",
+      "scripture": "Matt. 24:13"
+    },
+    {
+      "id": 776,
+      "title": "Take up thy cross, the Saviour said",
+      "category": "DISCIPLESHIP",
+      "meter": "L.M.",
+      "scripture": "Matt 16:24"
+    },
+    {
+      "id": 777,
+      "title": "Jesus, my strength, my hope",
+      "category": "PRAYER AND VIGILANCE",
+      "meter": "S.M.D.",
+      "scripture": "1 Pet 3:15"
+    },
+    {
+      "id": 778,
+      "title": "O Jesus, I have promised",
+      "category": "DISCIPLESHIP",
+      "meter": "7.6.7.6.D.",
+      "scripture": "Joh. 12:26"
+    },
+    {
+      "id": 779,
+      "title": "Whither pilgrims, are you going",
+      "category": "PILGRIM'S JOURNEY",
+      "meter": "8.7.8.7.8.8.8.7.8.7.",
+      "scripture": "Num. 10:29"
+    },
+    {
+      "id": 780,
+      "title": "O for a closer walk with God",
+      "category": "ASPIRATION AND HOLINESS",
+      "meter": "C.M.",
+      "scripture": "Gen. 5:24"
+    },
+    {
+      "id": 781,
+      "title": "Jesus! and shall it ever be",
+      "category": "WITNESSING AND CONFESSION",
+      "meter": "L.M.",
+      "scripture": "Mk. 8:38"
+    },
+    {
+      "id": 782,
+      "title": "It is glory just to walk with Him",
+      "category": "PILGRIM'S JOURNEY",
+      "meter": "15.9.15.9. &Ref.",
+      "scripture": "Isa. 35:10"
+    },
+    {
+      "id": 783,
+      "title": "God of my life, through all my days",
+      "category": "WORSHIP AND PRAISE",
+      "meter": "L.M.",
+      "scripture": null
+    },
+    {
+      "id": 784,
+      "title": "Awake, our souls! away, our fears!",
+      "category": "FAITH AND TRUST",
+      "meter": "L.M.",
+      "scripture": "Isa 40:31"
+    },
+    {
+      "id": 785,
+      "title": "One thing with all my soul’s desire",
+      "category": "ASPIRATION AND HOLINESS",
+      "meter": "C.M.",
+      "scripture": "Ps. 27:4"
+    },
+    {
+      "id": 786,
+      "title": "Thy way, not mine, O Lord",
+      "category": "GUIDANCE AND TRUST",
+      "meter": "6.6.6.6.",
+      "scripture": "Ps 27:11"
+    },
+    {
+      "id": 787,
+      "title": "Great God, indulge my humble claim",
+      "category": "FAITH AND TRUST",
+      "meter": "L.M.",
+      "scripture": null
+    },
+    {
+      "id": 788,
+      "title": "Whom Jesus’ blood doth sanctify",
+      "category": "ASSURANCE AND SECURITY",
+      "meter": "C.M.",
+      "scripture": "Jer. 33:3"
+    },
+    {
+      "id": 789,
+      "title": "It may be in the valley",
+      "category": "DISCIPLESHIP",
+      "meter": "7.6.7.6.6.6.6.5. & Ref.",
+      "scripture": "Heb. 13:5"
+    },
+    {
+      "id": 790,
+      "title": "When winds are raging O’er the upper ocean",
+      "category": "PEACE AND COMFORT",
+      "meter": "11.10.11.10",
+      "scripture": null
+    },
+    {
+      "id": 791,
+      "title": "Be loyal to the Master",
+      "category": "DISCIPLESHIP",
+      "meter": null,
+      "scripture": "Ps. 100:2"
+    },
+    {
+      "id": 792,
+      "title": "King of my life, I crown Thee now",
+      "category": "THE CROSS AND CALVARY",
+      "meter": "8.6.8.6. & Ref.",
+      "scripture": null
+    },
+    {
+      "id": 793,
+      "title": "Shining for Jesus everywhere I go",
+      "category": "WITNESSING AND CONFESSION",
+      "meter": "10.10.10.8. & Ref.",
+      "scripture": "Matt 5:14"
+    },
+    {
+      "id": 794,
+      "title": "Anywhere with Jesus I can safely go",
+      "category": "DISCIPLESHIP",
+      "meter": "11.11.11.11. & Ref.",
+      "scripture": "Matt 8:19"
+    },
+    {
+      "id": 795,
+      "title": "I want to do Thy will O God",
+      "category": "CONSECRATION AND SERVICE",
+      "meter": "C.M.",
+      "scripture": "Phil. 3:12"
+    },
+    {
+      "id": 796,
+      "title": "I strive earnestly day by day",
+      "category": "PERSEVERANCE AND FAITH",
+      "meter": "L.M.",
+      "scripture": "Luk 13:24"
+    },
+    {
+      "id": 797,
+      "title": "Father of mercy who loved us",
+      "category": "WORSHIP AND PRAISE",
+      "meter": "C.M.",
+      "scripture": null
+    },
+    {
+      "id": 798,
+      "title": "By faith, I crave to walk with God",
+      "category": "PILGRIM'S JOURNEY",
+      "meter": "L.M.",
+      "scripture": "Gen. 17:1"
+    },
+    {
+      "id": 799,
+      "title": "O my brother sow a good seed",
+      "category": "MISSION AND EVANGELISM",
+      "meter": "8.7.8.7.",
+      "scripture": "Isa. 32:20"
+    },
+    {
+      "id": 800,
+      "title": "Down in the valley with my Saviour I would go",
+      "category": "DISCIPLESHIP",
+      "meter": null,
+      "scripture": "Ps 84:6"
+    },
+    {
+      "id": 801,
+      "title": "God of all wisdom and goodness",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "8.6.8.6.",
+      "scripture": null
+    },
+    {
+      "id": 802,
+      "title": "I and all those of my household",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "8.8.6.D",
+      "scripture": "Josh. 24:15"
+    },
+    {
+      "id": 803,
+      "title": "God doth see all the work we do",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "C.M.",
+      "scripture": null
+    },
+    {
+      "id": 804,
+      "title": "O Lord, my God, do Thou Thy holy will",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "10.4.10.4.10.4.",
+      "scripture": "Luk. 22:42"
+    },
+    {
+      "id": 805,
+      "title": "My trust I place now and ever",
+      "category": "FAITH AND GUIDANCE",
+      "meter": null,
+      "scripture": "Rev 1:8"
+    },
+    {
+      "id": 806,
+      "title": "Simply trusting every day",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "7.7.7.7.D.",
+      "scripture": "Ps. 91:2"
+    },
+    {
+      "id": 807,
+      "title": "I always go to Jesus",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "7.6.7.6.D.",
+      "scripture": "Matt 11:29"
+    },
+    {
+      "id": 808,
+      "title": "Lord, I care not for riches, neither silver nor gold",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "11.11.11.11.",
+      "scripture": "II Kings 5:26"
+    },
+    {
+      "id": 809,
+      "title": "When we walk with the Lord",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "6.6.9.6.6.9. & Ref",
+      "scripture": "Gen. 5:24"
+    },
+    {
+      "id": 810,
+      "title": "Oh, the best friend to have is Jesus",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "9.9.7.7:9. & Ref.",
+      "scripture": "Joh. 15:13"
+    },
+    {
+      "id": 811,
+      "title": "There’s a place I love to tarry",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "8.7.8.7. & Ref",
+      "scripture": "Matt. 28:20"
+    },
+    {
+      "id": 812,
+      "title": "There is victory within my soul",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "L.M. & Ref.",
+      "scripture": "Joh.16:33"
+    },
+    {
+      "id": 813,
+      "title": "Fierce the storm that may beat around me",
+      "category": "FAITH AND GUIDANCE",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 814,
+      "title": "Storms do not alarm me, they sometime must cease",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "11.12.11.10. & Ref.",
+      "scripture": "Ps. 91:3"
+    },
+    {
+      "id": 815,
+      "title": "Conquerors and overcomers now are we",
+      "category": "FAITH AND GUIDANCE",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 816,
+      "title": "Though the world allure with its golden charm",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "10.10.10.7.&Ref.",
+      "scripture": "I Joh. 2:17"
+    },
+    {
+      "id": 817,
+      "title": "Simply trusting Christ my Saviour",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "8.7.8.7. &Ref.",
+      "scripture": "Ps. 11:1"
+    },
+    {
+      "id": 818,
+      "title": "When shadows darken my earthly way",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "9.8.9.7. &Ref.",
+      "scripture": "Isa. 49:15"
+    },
+    {
+      "id": 819,
+      "title": "Begone unbelief, my Saviour is near",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "10.11.10.11.",
+      "scripture": "Joh. 20:29"
+    },
+    {
+      "id": 820,
+      "title": "Peace, perfect peace, in this dark world of sin?",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "10.10.",
+      "scripture": "Isa 26:3"
+    },
+    {
+      "id": 821,
+      "title": "My faith looks up to Thee",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "6.6.4.6.6.6.4.",
+      "scripture": "Ps 123:2"
+    },
+    {
+      "id": 822,
+      "title": "Change is our portion here",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "S.M.D.",
+      "scripture": null
+    },
+    {
+      "id": 823,
+      "title": "God moves in a mysterious way",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "C.M.",
+      "scripture": null
+    },
+    {
+      "id": 824,
+      "title": "The God who led His people thro’ the parted sea",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "12.12.12.7.&Ref.",
+      "scripture": "Mal 3:6"
+    },
+    {
+      "id": 825,
+      "title": "Christ our mighty captain, leads against the foe",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "11.11.11.11. & Ref.",
+      "scripture": null
+    },
+    {
+      "id": 826,
+      "title": "O Holy Saviour, Friend unseen",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "8.8.8.6.",
+      "scripture": "Ps. 7:10"
+    },
+    {
+      "id": 827,
+      "title": "Ah Lord with trembling I confess",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "C.M.",
+      "scripture": "1 Cor 10:12"
+    },
+    {
+      "id": 828,
+      "title": "When upon life’s billows you are tempest tossed",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "11.11.11.11. & Ref.",
+      "scripture": "Rom. 8:18"
+    },
+    {
+      "id": 829,
+      "title": "Be glad in the Lord, and rejoice",
+      "category": "JOY AND ASSURANCE",
+      "meter": null,
+      "scripture": "Phil. 4:4"
+    },
+    {
+      "id": 830,
+      "title": "In this world there are burdens we must bear",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "10.10.10.10. &Ref",
+      "scripture": "Joh 16:33"
+    },
+    {
+      "id": 831,
+      "title": "They that trust in the Lord are secure",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "9.9.9.8. &Ref.",
+      "scripture": "II Cor. 12:9"
+    },
+    {
+      "id": 832,
+      "title": "Be not dismayed whate’er betide",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "8.7.8.7. & Ref.",
+      "scripture": null
+    },
+    {
+      "id": 833,
+      "title": "Nearer, my God, to Thee",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "6.4.6.4.6.6.4.",
+      "scripture": null
+    },
+    {
+      "id": 834,
+      "title": "I am coming to the cross",
+      "category": "PRAYER AND SUPPLICATION",
+      "meter": "7.7.7.7. & Ref.",
+      "scripture": "Gal. 6:14"
+    },
+    {
+      "id": 835,
+      "title": "O Thou, from whom all goodness flows",
+      "category": "PRAYER AND SUPPLICATION",
+      "meter": "C.M.",
+      "scripture": "Luk. 23:42"
+    },
+    {
+      "id": 836,
+      "title": "Far from my heav’nly home",
+      "category": "PRAYER AND SUPPLICATION",
+      "meter": "S.M.",
+      "scripture": null
+    },
+    {
+      "id": 837,
+      "title": "Thou who didst on Calvary bleed",
+      "category": "PRAYER AND SUPPLICATION",
+      "meter": "7.7.7.5.",
+      "scripture": "Ps. 130:1"
+    },
+    {
+      "id": 838,
+      "title": "As pants the hart for cooling streams",
+      "category": "PRAYER AND SUPPLICATION",
+      "meter": "C.M.",
+      "scripture": "Ps 42:2"
+    },
+    {
+      "id": 839,
+      "title": "In the hour of trial",
+      "category": "PRAYER AND SUPPLICATION",
+      "meter": null,
+      "scripture": "Luk. 22:32"
+    },
+    {
+      "id": 840,
+      "title": "My God, my Father, while I stray",
+      "category": "PRAYER AND SUPPLICATION",
+      "meter": "8.8.8.4.",
+      "scripture": "Matt 26:42"
+    },
+    {
+      "id": 841,
+      "title": "I am a stranger here",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "6.4.6.4.6.6.6.4",
+      "scripture": "Exo 2:22"
+    },
+    {
+      "id": 842,
+      "title": "Why should I fear the darkest hour",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "8.8.8.",
+      "scripture": "Ps. 118:6"
+    },
+    {
+      "id": 843,
+      "title": "There's within my heart a melody",
+      "category": "JOY AND ASSURANCE",
+      "meter": "9.7.9.7. &Ref",
+      "scripture": "Matt. 28:20"
+    },
+    {
+      "id": 844,
+      "title": "Through the night of doubt and sorrow",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "8.7.8.7.D.",
+      "scripture": "Isa. 51:11"
+    },
+    {
+      "id": 845,
+      "title": "Fight the good fight with all thy might",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "L.M.",
+      "scripture": null
+    },
+    {
+      "id": 846,
+      "title": "Sometimes a light surprises",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "7.6.7.6.D.",
+      "scripture": "Hab. 3:17-18"
+    },
+    {
+      "id": 847,
+      "title": "My sufferings all to Thee are known",
+      "category": "PRAYER AND SUPPLICATION",
+      "meter": "C.M.",
+      "scripture": "Isa 53:4"
+    },
+    {
+      "id": 848,
+      "title": "Leave God to order all thy ways",
+      "category": "FAITH AND GUIDANCE",
+      "meter": null,
+      "scripture": "Ps. 7:10"
+    },
+    {
+      "id": 849,
+      "title": "Peace, doubting heart! my God's I am",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "8.8.8.D",
+      "scripture": "Isa.43:1"
+    },
+    {
+      "id": 850,
+      "title": "In the battles of your life you never shall defeated be",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "15.7.15.7.& Ref.",
+      "scripture": "Ps. 91:14"
+    },
+    {
+      "id": 851,
+      "title": "Disturb'd by care, by burdens press’d",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "8.8.8.6. & Ref",
+      "scripture": "Rom. 8:18"
+    },
+    {
+      "id": 852,
+      "title": "Bowed beneath the load of Your guilt and sin",
+      "category": "PRAYER AND SUPPLICATION",
+      "meter": "10.10.10.7.&.Ref.",
+      "scripture": "Matt. 11:28"
+    },
+    {
+      "id": 853,
+      "title": "There’s a light on clouds of sadness",
+      "category": "JOY AND ASSURANCE",
+      "meter": "8.7.10.& Ref.",
+      "scripture": "Hab. 3:17-18"
+    },
+    {
+      "id": 854,
+      "title": "Amid the trials that I met",
+      "category": "FAITH AND GUIDANCE",
+      "meter": null,
+      "scripture": "1 Pet 5:7"
+    },
+    {
+      "id": 855,
+      "title": "Far away the noise of strife upon my ear is falling",
+      "category": "JOY AND ASSURANCE",
+      "meter": null,
+      "scripture": null
+    },
+    {
+      "id": 856,
+      "title": "Lord of our life, and God of our salvation",
+      "category": "PRAYER AND SUPPLICATION",
+      "meter": "11.10.11.10.",
+      "scripture": "Ps. 33:20"
+    },
+    {
+      "id": 857,
+      "title": "Trust on, trust on, believer!",
+      "category": "FAITH AND GUIDANCE",
+      "meter": null,
+      "scripture": "Ps. 125:1"
+    },
+    {
+      "id": 858,
+      "title": "God is the refuge of His saints",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "C.M.",
+      "scripture": null
+    },
+    {
+      "id": 859,
+      "title": "Master, the tempest is raging!",
+      "category": "FAITH AND GUIDANCE",
+      "meter": null,
+      "scripture": "Mk 4:39"
+    },
+    {
+      "id": 860,
+      "title": "Great King of nations, hear our prayer",
+      "category": "PRAYER AND SUPPLICATION",
+      "meter": "C.M.D.",
+      "scripture": null
+    },
+    {
+      "id": 861,
+      "title": "God of pity, God of grace",
+      "category": "PRAYER AND SUPPLICATION",
+      "meter": "7.7.7.5.",
+      "scripture": null
+    },
+    {
+      "id": 862,
+      "title": "O God, the help of all Thy saints",
+      "category": "PRAYER AND SUPPLICATION",
+      "meter": "C.M.",
+      "scripture": "Ps. 10:12"
+    },
+    {
+      "id": 863,
+      "title": "To Thee our God we fly",
+      "category": "NATIONAL HYMNS",
+      "meter": "6.6.6.6.&Ref.",
+      "scripture": "Ps. 124:8"
+    },
+    {
+      "id": 864,
+      "title": "Trembling soul, beset by fears",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "11.11.7.7.11.4.",
+      "scripture": "Rev.19:6"
+    },
+    {
+      "id": 865,
+      "title": "By whom, Lord, shall Jacob arise?",
+      "category": "PRAYER AND SUPPLICATION",
+      "meter": "C.M.",
+      "scripture": "Amos 7:2"
+    },
+    {
+      "id": 866,
+      "title": "When temptations round me about",
+      "category": "PRAYER AND SUPPLICATION",
+      "meter": "8.8.8.D.",
+      "scripture": "Gen. 3:9"
+    },
+    {
+      "id": 867,
+      "title": "I will go to Thee, Lord Jesus",
+      "category": "INVITATION",
+      "meter": "8.7.8.7",
+      "scripture": "Isa. 55:5"
+    },
+    {
+      "id": 868,
+      "title": "Behold, as we kneel before Thee",
+      "category": "PRAYER AND SUPPLICATION",
+      "meter": "C.M.",
+      "scripture": "Ps. 69:6"
+    },
+    {
+      "id": 869,
+      "title": "O Happy day that fixed my choice",
+      "category": "JOY AND ASSURANCE",
+      "meter": "L.M. & Ref.",
+      "scripture": "Prov. 16:20"
+    },
+    {
+      "id": 870,
+      "title": "Time may tarnish earthly treasures",
+      "category": "JOY AND ASSURANCE",
+      "meter": "8.7.8.7.7. &Ref",
+      "scripture": "Ps. 34:9"
+    },
+    {
+      "id": 871,
+      "title": "Safe in the arms of Jesus",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "7.6.7.6.D. & Ref.",
+      "scripture": "Deut. 33:27"
+    },
+    {
+      "id": 872,
+      "title": "My spirit on Thy care",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "S.M.",
+      "scripture": "Ps 31:1"
+    },
+    {
+      "id": 873,
+      "title": "How sweet the name of Jesus sounds",
+      "category": "PRAISE TO CHRIST",
+      "meter": "C.M.",
+      "scripture": null
+    },
+    {
+      "id": 874,
+      "title": "I have found a friend in Jesus",
+      "category": "PRAISE TO CHRIST",
+      "meter": "13.11.13.11.& Ref.",
+      "scripture": "S.Sol. 2:1"
+    },
+    {
+      "id": 875,
+      "title": "If you are tired of the load of your sin",
+      "category": "INVITATION",
+      "meter": "10.8.10.8. & Ref.",
+      "scripture": "Matt. 11:28"
+    },
+    {
+      "id": 876,
+      "title": "Toss'd with rough winds, and faint with fear",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "8.8.8.6.",
+      "scripture": "Gen. 26:24"
+    },
+    {
+      "id": 877,
+      "title": "Give to the winds thy fears",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "S.M.D.",
+      "scripture": null
+    },
+    {
+      "id": 878,
+      "title": "The roseate hues of early dawn",
+      "category": "THE CHRISTIAN LIFE",
+      "meter": "D.C.M.",
+      "scripture": "II Cor. 5:17"
+    },
+    {
+      "id": 879,
+      "title": "Jesus, I rest on Thee",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "6.6.8.6.8.8.",
+      "scripture": "Matt. 11:29"
+    },
+    {
+      "id": 880,
+      "title": "Thou art my hiding-place O Lord",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "D.C.M.",
+      "scripture": "Ps. 32:7"
+    },
+    {
+      "id": 881,
+      "title": "If you want pardon if you want peace",
+      "category": "SALVATION",
+      "meter": "10.10.10.8. & Ref.",
+      "scripture": "Isa. 35:10"
+    },
+    {
+      "id": 882,
+      "title": "’Tis so sweet to trust in Jesus",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "8.7.8.7.D. & Ref.",
+      "scripture": "Joh. 11:40"
+    },
+    {
+      "id": 883,
+      "title": "My God, I am Thine, what a comfort divine",
+      "category": "JOY AND ASSURANCE",
+      "meter": "L.M.",
+      "scripture": "Joh 17:10"
+    },
+    {
+      "id": 884,
+      "title": "Jesus is all the world to me",
+      "category": "PRAISE TO CHRIST",
+      "meter": "8.6.8.6.8.8.8.3",
+      "scripture": "Ps. 18:2"
+    },
+    {
+      "id": 885,
+      "title": "Since I have found my Saviour",
+      "category": "JOY AND ASSURANCE",
+      "meter": "7.6.7.6.&.Ref",
+      "scripture": "Gal. 5:16"
+    },
+    {
+      "id": 886,
+      "title": "There is gladness in my soul",
+      "category": "JOY AND ASSURANCE",
+      "meter": "7.7.6.D.& Ref.",
+      "scripture": "Gal. 3:13"
+    },
+    {
+      "id": 887,
+      "title": "All things are possible to Him",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "L.M.D.",
+      "scripture": "Mark 9:23"
+    },
+    {
+      "id": 888,
+      "title": "Was there ever kindest shepherd",
+      "category": "PRAISE TO CHRIST",
+      "meter": "8.7.8.7.D.",
+      "scripture": "Joh. 10:11"
+    },
+    {
+      "id": 889,
+      "title": "Quiet be thou my heart",
+      "category": "FAITH AND GUIDANCE",
+      "meter": "8.8.8.8.",
+      "scripture": "Matt 8:26"
+    },
+    {
+      "id": 890,
+      "title": "There is no Friend like Jesus in this World",
+      "category": "PRAISE TO CHRIST",
+      "meter": "10.9.10.9.7.& Ref.",
+      "scripture": "Matt 28:20"
+    },
+    {
+      "id": 891,
+      "title": "I’m revived, my soul is at rest",
+      "category": "JOY AND ASSURANCE",
+      "meter": "C.M.",
+      "scripture": "John 3:3"
+    },
+    {
+      "id": 892,
+      "title": "Christ is made the sure foundation",
+      "category": "DEDICATION OF A CHURCH",
+      "meter": "8.7.8.7.8.7.",
+      "scripture": null
+    },
+    {
+      "id": 893,
+      "title": "Christ is our Cornerstone",
+      "category": "DEDICATION OF A CHURCH",
+      "meter": "S.M.D.",
+      "scripture": null
+    },
+    {
+      "id": 894,
+      "title": "We lay down this foundation, Lord",
+      "category": "DEDICATION OF A CHURCH",
+      "meter": "L.M.",
+      "scripture": "I King 8:29"
+    },
+    {
+      "id": 895,
+      "title": "Great is the Lord our God",
+      "category": "DEDICATION OF A CHURCH",
+      "meter": "S.M.",
+      "scripture": null
+    },
+    {
+      "id": 896,
+      "title": "When the weary, seeking rest",
+      "category": "DEDICATION OF A CHURCH",
+      "meter": "7.5.7.5.D. & Ref.",
+      "scripture": "1 Kg. 8:30"
+    },
+    {
+      "id": 897,
+      "title": "O Thou whose hand hath brought us",
+      "category": "DEDICATION OF A CHURCH",
+      "meter": "7.6.7.6.D.",
+      "scripture": "I Kg 8:11"
+    },
+    {
+      "id": 898,
+      "title": "Be with us, gracious Lord, today",
+      "category": "DEDICATION OF A CHURCH",
+      "meter": "C.M.",
+      "scripture": "1 Kngs. 8:28"
+    },
+    {
+      "id": 899,
+      "title": "O Lord, we praise Thee for Thy care",
+      "category": "DEDICATION OF A CHURCH",
+      "meter": "L.M.",
+      "scripture": "Ezra 3:12"
+    },
+    {
+      "id": 900,
+      "title": "Christ is the foundation of the house we raise",
+      "category": "DEDICATION OF A CHURCH",
+      "meter": "8.7.8.7.D.",
+      "scripture": null
+    },
+    {
+      "id": 901,
+      "title": "Immovable gracious and wonderful Saviour",
+      "category": "DEDICATION OF A CHURCH",
+      "meter": "12.9.12.9.& Ref.",
+      "scripture": "II Chr. 3:1"
+    },
+    {
+      "id": 902,
+      "title": "God Almighty, glorious Father",
+      "category": "DEDICATION OF A CHURCH",
+      "meter": "8.7.8.7.4.7.",
+      "scripture": null
+    },
+    {
+      "id": 903,
+      "title": "In Thy great name, God Almighty",
+      "category": "DEDICATION OF A CHURCH",
+      "meter": "L.M.",
+      "scripture": "II Chr. 6:29-30"
+    },
+    {
+      "id": 904,
+      "title": "O God the Father, God the Son",
+      "category": "DEDICATION OF A CHURCH",
+      "meter": "L.M.",
+      "scripture": "Matt. 18:20"
+    },
+    {
+      "id": 905,
+      "title": "God's peace be unto this house",
+      "category": "DEDICATION OF A CHURCH",
+      "meter": "P.M.",
+      "scripture": null
+    },
+    {
+      "id": 906,
+      "title": "Rescue the perishing, Care for the dying",
+      "category": "EVANGELISM & MISSIONS",
+      "meter": "11.10.11.10.11.10",
+      "scripture": "Mk. 16:15"
+    },
+    {
+      "id": 907,
+      "title": "Come ye yourselves apart and rest awhile",
+      "category": "EVANGELISM & MISSIONS",
+      "meter": "11.10.11.10.",
+      "scripture": null
+    },
+    {
+      "id": 908,
+      "title": "The Saviour, when to heav’n He rose",
+      "category": "THE MINISTRY",
+      "meter": "L.M.",
+      "scripture": "Matt. 28:20"
+    },
+    {
+      "id": 909,
+      "title": "Lord of the living harvest",
+      "category": "THE MINISTRY",
+      "meter": "7.6.7.6.D.",
+      "scripture": "I Cor. 15:58"
+    },
+    {
+      "id": 910,
+      "title": "Workman of God! O lose not heart",
+      "category": "THE MINISTRY",
+      "meter": "C.M.",
+      "scripture": "Rom. 12:1"
+    },
+    {
+      "id": 911,
+      "title": "O Thou Who makest souls to shine",
+      "category": "THE MINISTRY",
+      "meter": "L.M.",
+      "scripture": "Ps. 3:8"
+    },
+    {
+      "id": 912,
+      "title": "Shall I, for fear of feeble man",
+      "category": "THE MINISTRY",
+      "meter": "L.M.",
+      "scripture": "II Cor. 8:5"
+    },
+    {
+      "id": 913,
+      "title": "Lord, if at Thy command",
+      "category": "THE MINISTRY",
+      "meter": "S.M.",
+      "scripture": "Luke 5:5"
+    },
+    {
+      "id": 914,
+      "title": "Ye servants of the Lord",
+      "category": "THE MINISTRY",
+      "meter": "S.M.",
+      "scripture": "Luke 12:35"
+    },
+    {
+      "id": 915,
+      "title": "Lord, speak to me that I may speak",
+      "category": "THE MINISTRY",
+      "meter": "L.M.",
+      "scripture": "Isa. 50:4"
+    },
+    {
+      "id": 916,
+      "title": "Sow in the morn thy seed",
+      "category": "EVANGELISM & MISSIONS",
+      "meter": "S.M.",
+      "scripture": "Isa. 32:20"
+    },
+    {
+      "id": 917,
+      "title": "Summoned my labour to renew",
+      "category": "DAILY WORK",
+      "meter": "C.M.",
+      "scripture": "Rom. 12:11"
+    },
+    {
+      "id": 918,
+      "title": "Speed Thy servants, Saviour, speed them",
+      "category": "EVANGELISM & MISSIONS",
+      "meter": "8.7.8.7.8.7.",
+      "scripture": "Matt. 28:20"
+    },
+    {
+      "id": 919,
+      "title": "Holy and gracious Lord",
+      "category": "THE MINISTRY",
+      "meter": "6.6.4.4.6.6.",
+      "scripture": null
+    },
+    {
+      "id": 920,
+      "title": "Let all Zion’s watchmen arise",
+      "category": "THE MINISTRY",
+      "meter": "L.M.",
+      "scripture": "Isa. 40:6"
+    },
+    {
+      "id": 921,
+      "title": "Lord of harvest open Thine ear",
+      "category": "THE MINISTRY",
+      "meter": "L.M.",
+      "scripture": "Luke 10:2"
+    },
+    {
+      "id": 922,
+      "title": "Reverence is due Thy anointed",
+      "category": "THE MINISTRY",
+      "meter": "L.M.",
+      "scripture": "Heb. 13:17"
+    },
+    {
+      "id": 923,
+      "title": "Ye servants of the Lord",
+      "category": "EVANGELISM & MISSIONS",
+      "meter": "S.M.",
+      "scripture": "Matt. 28:20"
+    },
+    {
+      "id": 924,
+      "title": "Jesus will be with you wheresoe’er you stray",
+      "category": "TRAVEL & GUIDANCE",
+      "meter": "11.11.11.11.& Ref.",
+      "scripture": "Deut. 31:6"
+    },
+    {
+      "id": 925,
+      "title": "Almighty Father hear my cry",
+      "category": "TRAVEL & GUIDANCE",
+      "meter": "L.M.",
+      "scripture": "Ps. 65:5"
+    },
+    {
+      "id": 926,
+      "title": "Eternal Father, strong to save",
+      "category": "TRAVEL & GUIDANCE",
+      "meter": "8.8.8.8.8.8.",
+      "scripture": null
+    },
+    {
+      "id": 927,
+      "title": "God be with you till we meet again",
+      "category": "FAREWELL",
+      "meter": "P.M.",
+      "scripture": null
+    },
+    {
+      "id": 928,
+      "title": "Be thou with me where I go",
+      "category": "TRAVEL & GUIDANCE",
+      "meter": "8.8.8.8.",
+      "scripture": "Ps. 7:10"
+    },
+    {
+      "id": 929,
+      "title": "And are we yet alive",
+      "category": "FELLOWSHIP & PARTING",
+      "meter": "S.M.D.",
+      "scripture": "Ps. 92:1"
+    },
+    {
+      "id": 930,
+      "title": "Jesus, we look to Thee",
+      "category": "FELLOWSHIP & PARTING",
+      "meter": "S.M.",
+      "scripture": "John 14:16"
+    },
+    {
+      "id": 931,
+      "title": "And let our bodies part",
+      "category": "FELLOWSHIP & PARTING",
+      "meter": "S.M.",
+      "scripture": "John 14:27"
+    },
+    {
+      "id": 932,
+      "title": "With the sweet word of peace",
+      "category": "FELLOWSHIP & PARTING",
+      "meter": "S.M.",
+      "scripture": "II Thess. 3:16"
+    },
+    {
+      "id": 933,
+      "title": "O Lord, be with us when we sail",
+      "category": "TRAVEL & GUIDANCE",
+      "meter": "C.M.",
+      "scripture": "Ps. 107:30"
+    },
+    {
+      "id": 934,
+      "title": "In the hour we have to part",
+      "category": "FELLOWSHIP & PARTING",
+      "meter": "7.7.7.7.",
+      "scripture": "Gen. 31:49"
+    },
+    {
+      "id": 935,
+      "title": "Sleep on, beloved, sleep and take thy rest",
+      "category": "DEATH & BURIAL",
+      "meter": "10.10.10.6.",
+      "scripture": "Dan. 12:2"
+    },
+    {
+      "id": 936,
+      "title": "When our heads are bowed with woe",
+      "category": "DEATH & BURIAL",
+      "meter": "7.7.7.7.",
+      "scripture": "Luke 7:13"
+    },
+    {
+      "id": 937,
+      "title": "How sweet the hour of closing day",
+      "category": "DEATH & BURIAL",
+      "meter": "C.M.",
+      "scripture": null
+    },
+    {
+      "id": 938,
+      "title": "Now the laborer’s task is o’er",
+      "category": "DEATH & BURIAL",
+      "meter": "7.7.7.7.8.8.",
+      "scripture": null
+    },
+    {
+      "id": 939,
+      "title": "Servant of God well done",
+      "category": "DEATH & BURIAL",
+      "meter": "D.S.M.",
+      "scripture": "Matt 25:21"
+    },
+    {
+      "id": 940,
+      "title": "Hush! blessed are the dead",
+      "category": "DEATH & BURIAL",
+      "meter": "S.M.",
+      "scripture": null
+    },
+    {
+      "id": 941,
+      "title": "There's no further dwelling place here",
+      "category": "DEATH & BURIAL",
+      "meter": "L.M.",
+      "scripture": "Eccl. 12:1"
+    },
+    {
+      "id": 942,
+      "title": "O God from all generations",
+      "category": "DEATH & BURIAL",
+      "meter": "L.M.",
+      "scripture": "Ps. 90:10"
+    },
+    {
+      "id": 943,
+      "title": "They have reach’d you golden shore",
+      "category": "HEAVEN",
+      "meter": "7.6.7.7.6.",
+      "scripture": "Josh. 3:17"
+    },
+    {
+      "id": 944,
+      "title": "As the morning bells are ringing",
+      "category": "DEATH & BURIAL",
+      "meter": "8.8.8.8.",
+      "scripture": "I Cor 15:31"
+    },
+    {
+      "id": 945,
+      "title": "The flow'rs that beautified the field",
+      "category": "DEATH & BURIAL",
+      "meter": "C.M.",
+      "scripture": "Ps. 90:6"
+    },
+    {
+      "id": 946,
+      "title": "“He’s asleep” Jesus said",
+      "category": "DEATH & BURIAL",
+      "meter": "8.6.8.6.",
+      "scripture": null
+    },
+    {
+      "id": 947,
+      "title": "Brother thou art gone before us",
+      "category": "DEATH & BURIAL",
+      "meter": "P.M.",
+      "scripture": "Eccl 12:7"
+    },
+    {
+      "id": 948,
+      "title": "For all Thy saints, O Lord",
+      "category": "THE SAINTS TRIUMPHANT",
+      "meter": "S.M.",
+      "scripture": null
+    },
+    {
+      "id": 949,
+      "title": "For all the saints who from their labours rest",
+      "category": "THE SAINTS TRIUMPHANT",
+      "meter": "10.10.10.4.",
+      "scripture": null
+    },
+    {
+      "id": 950,
+      "title": "Glorious things of thee are spoken",
+      "category": "THE CHURCH",
+      "meter": "8.7.8.7.D.",
+      "scripture": null
+    },
+    {
+      "id": 951,
+      "title": "There is a Home eternal",
+      "category": "HEAVEN",
+      "meter": "7.5.6.6.7.7.7.7.",
+      "scripture": "Joh. 14:2"
+    },
+    {
+      "id": 952,
+      "title": "O there's no sorrow in heaven",
+      "category": "HEAVEN",
+      "meter": "8.7.8.7.",
+      "scripture": "Rev. 21:4"
+    },
+    {
+      "id": 953,
+      "title": "When the trumpet of the Lord shall sound",
+      "category": "THE SECOND COMING",
+      "meter": "15.11.15.11.& Ref.",
+      "scripture": "I Cor. 15:52"
+    },
+    {
+      "id": 954,
+      "title": "When all my labours and trials are o'er",
+      "category": "HEAVEN",
+      "meter": "10.10.10.10.",
+      "scripture": "II Tim. 4:8"
+    },
+    {
+      "id": 955,
+      "title": "There is singing up in heav’n",
+      "category": "HEAVEN",
+      "meter": "15.15.15.15.&.Ref",
+      "scripture": "Ps. 40:3"
+    },
+    {
+      "id": 956,
+      "title": "There’s land of peace and plenty",
+      "category": "HEAVEN",
+      "meter": "15.15.15.15.&Ref.",
+      "scripture": "Rev. 21:10"
+    },
+    {
+      "id": 957,
+      "title": "In the land of fadeless day",
+      "category": "HEAVEN",
+      "meter": "7.6.7.6. & Ref.",
+      "scripture": "Heb 11:16"
+    },
+    {
+      "id": 958,
+      "title": "Those eternal bowers",
+      "category": "HEAVEN",
+      "meter": "11.11.11.11.",
+      "scripture": "Rev. 2:7"
+    },
+    {
+      "id": 959,
+      "title": "There is a Blessed Home",
+      "category": "HEAVEN",
+      "meter": "6.6.6.6.D.",
+      "scripture": "Joh. 14:2"
+    },
+    {
+      "id": 960,
+      "title": "Let me be with Thee where Thou art",
+      "category": "HEAVEN",
+      "meter": "L.M.",
+      "scripture": "Joh. 17:24"
+    },
+    {
+      "id": 961,
+      "title": "Where high the heav’nly temple stands",
+      "category": "HEAVEN",
+      "meter": "L.M.",
+      "scripture": "Heb. 4:14"
+    },
+    {
+      "id": 962,
+      "title": "When shall my labours have an end",
+      "category": "HEAVEN",
+      "meter": "C.M.",
+      "scripture": "Rev. 21:1"
+    },
+    {
+      "id": 963,
+      "title": "Jerusalem on high",
+      "category": "HEAVEN",
+      "meter": "6.6.6.6.8.8.",
+      "scripture": "Heb. 11:16"
+    },
+    {
+      "id": 964,
+      "title": "There is a happy land",
+      "category": "HEAVEN",
+      "meter": "6.4.6.4.6.7.6.4.",
+      "scripture": "Num. 10:29"
+    },
+    {
+      "id": 965,
+      "title": "For ever with the Lord!",
+      "category": "HEAVEN",
+      "meter": "S.M.D.",
+      "scripture": null
+    },
+    {
+      "id": 966,
+      "title": "O Paradise! O Paradise!",
+      "category": "HEAVEN",
+      "meter": "C.M & Ref",
+      "scripture": "Phi 1:23"
+    },
+    {
+      "id": 967,
+      "title": "We speak of the realms of the Blest",
+      "category": "HEAVEN",
+      "meter": "8.9.8.8.",
+      "scripture": "Heb. 11:16"
+    },
+    {
+      "id": 968,
+      "title": "Brief life is here our portion",
+      "category": "HEAVEN",
+      "meter": "7.6.7.6.",
+      "scripture": null
+    },
+    {
+      "id": 969,
+      "title": "When ends earth’s long and evil day",
+      "category": "HEAVEN",
+      "meter": "8.8.8.D.",
+      "scripture": "Rom. 5:2"
+    },
+    {
+      "id": 970,
+      "title": "Oh think of the Home over there",
+      "category": "HEAVEN",
+      "meter": "8.9.9.9. & Ref",
+      "scripture": "Deut. 3:15"
+    },
+    {
+      "id": 971,
+      "title": "We shall meet beyond the river",
+      "category": "HEAVEN",
+      "meter": "8.6.8.6.7.7.7.6.",
+      "scripture": "Rev. 7:17"
+    },
+    {
+      "id": 972,
+      "title": "Lord of the Worlds Above",
+      "category": "WORSHIP",
+      "meter": "6.6.6.6.8.8.",
+      "scripture": "Ps. 84:2"
+    },
+    {
+      "id": 973,
+      "title": "What are those Sabbaths of joy without aid",
+      "category": "HEAVEN",
+      "meter": "10.10.10.10.",
+      "scripture": "Heb. 4:9"
+    },
+    {
+      "id": 974,
+      "title": "Here we suffer grief and pain",
+      "category": "HEAVEN",
+      "meter": "7.7.7.7. & Ref.",
+      "scripture": null
+    },
+    {
+      "id": 975,
+      "title": "Shall we gather at the river",
+      "category": "HEAVEN",
+      "meter": "8.7.8.7. & Ref.",
+      "scripture": "Rev. 22:1"
+    },
+    {
+      "id": 976,
+      "title": "Blessed city, heavenly Salem",
+      "category": "HEAVEN",
+      "meter": "8.7.8.7.8.7.",
+      "scripture": null
+    },
+    {
+      "id": 977,
+      "title": "Who are these like stars appearing",
+      "category": "THE SAINTS TRIUMPHANT",
+      "meter": "8.7.8.7.7.7.",
+      "scripture": "Dan. 12:3"
+    },
+    {
+      "id": 978,
+      "title": "Come, let us join our friends above",
+      "category": "THE SAINTS TRIUMPHANT",
+      "meter": "C.M.",
+      "scripture": null
+    },
+    {
+      "id": 979,
+      "title": "King of Saints, to whom the number",
+      "category": "THE SAINTS TRIUMPHANT",
+      "meter": "7.7.7.7.",
+      "scripture": null
+    },
+    {
+      "id": 980,
+      "title": "Hark! hark, my soul! angelic songs are swelling",
+      "category": "HEAVEN",
+      "meter": "11.11.11.10. & Ref",
+      "scripture": null
+    },
+    {
+      "id": 981,
+      "title": "Blessed are they in Jesus",
+      "category": "ASSURANCE & SALVATION",
+      "meter": "7.7.7.7.D.",
+      "scripture": "1 Joh. 3:1"
+    },
+    {
+      "id": 982,
+      "title": "Father, before Thy throne of light",
+      "category": "ANGELS",
+      "meter": "8.6.8.6.8.8.8.6.",
+      "scripture": null
+    },
+    {
+      "id": 983,
+      "title": "Come, let us join our cheerful songs",
+      "category": "WORSHIP",
+      "meter": "C.M.",
+      "scripture": null
+    },
+    {
+      "id": 984,
+      "title": "Jesus, with thy church abide",
+      "category": "THE CHURCH",
+      "meter": "7.7.7.6.",
+      "scripture": "Eph. 5:25"
+    },
+    {
+      "id": 985,
+      "title": "Some day, but when I cannot tell",
+      "category": "HEAVEN",
+      "meter": "8.8.8.6. & Ref.",
+      "scripture": "Heb. 11:16"
+    },
+    {
+      "id": 986,
+      "title": "When the mists have rolled in splendour",
+      "category": "HEAVEN",
+      "meter": "8.7.8.7.D. & Ref.",
+      "scripture": "1 Joh. 3:2"
+    },
+    {
+      "id": 987,
+      "title": "Jerusalem the golden",
+      "category": "HEAVEN",
+      "meter": "7.6.7.6.D.",
+      "scripture": "Rev, 21:2,18"
+    },
+    {
+      "id": 988,
+      "title": "Ten thousand times ten thousand",
+      "category": "THE SAINTS TRIUMPHANT",
+      "meter": "7.6.8.6.D.",
+      "scripture": "Rev. 5:19"
+    },
+    {
+      "id": 989,
+      "title": "What are these arrayed in white",
+      "category": "THE SAINTS TRIUMPHANT",
+      "meter": "7.7.7.7.D.",
+      "scripture": "Rev. 7:14"
+    },
+    {
+      "id": 990,
+      "title": "Give us the wings of faith to rise",
+      "category": "THE SAINTS TRIUMPHANT",
+      "meter": "C.M.",
+      "scripture": null
+    },
+    {
+      "id": 991,
+      "title": "The saints of God! their conflict past",
+      "category": "THE SAINTS TRIUMPHANT",
+      "meter": "8.8.8.8.8.8.",
+      "scripture": "Rev. 14:13"
+    },
+    {
+      "id": 992,
+      "title": "Low in the grave He lay",
+      "category": "RESURRECTION",
+      "meter": "6.6.6.4. & Ref.",
+      "scripture": "Mark 16:6"
+    },
+    {
+      "id": 993,
+      "title": "Breathe upon us, Lord from heaven",
+      "category": "HOLY SPIRIT",
+      "meter": "8.7.8.7. & Ref.",
+      "scripture": "John 20:22"
+    },
+    {
+      "id": 994,
+      "title": "There is a land of pure delight",
+      "category": "HEAVEN",
+      "meter": "C.M. & Ref.",
+      "scripture": "Isa. 33:17"
+    },
+    {
+      "id": 995,
+      "title": "Ring, the bells of heaven! There is joy today",
+      "category": "REPENTANCE & FORGIVENESS",
+      "meter": "11.9.11.9. & Ref.",
+      "scripture": "Luke 15:32"
+    },
+    {
+      "id": 996,
+      "title": "Hark! The gospel news is sounding",
+      "category": "GOSPEL INVITATION",
+      "meter": "8.7.8.7.4.7.",
+      "scripture": "1 Tim. 1:15"
+    },
+    {
+      "id": 997,
+      "title": "Sound the battle cry!",
+      "category": "CHRISTIAN WARFARE",
+      "meter": "10.8.10.9 & Ref",
+      "scripture": "2 Tim. 2:3"
+    },
+    {
+      "id": 998,
+      "title": "Jesus only is our message",
+      "category": "JESUS CHRIST",
+      "meter": "8.7.8.7.D. & Ref.",
+      "scripture": "Act 8.35"
+    },
+    {
+      "id": 999,
+      "title": "Will your anchor hold in the storms of life",
+      "category": "ASSURANCE & SALVATION",
+      "meter": "10.9.10.9. & Ref",
+      "scripture": "Heb 6:19"
+    },
+    {
+      "id": 1000,
+      "title": "Years I spent in vanity and pride",
+      "category": "THE CROSS",
+      "meter": "9.9.9.4. & Ref.",
+      "scripture": "Luke 23:33"
+    }
+  ]
+}

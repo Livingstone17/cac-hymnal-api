@@ -1,0 +1,191 @@
+{
+  "id": 789,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "7.6.7.6.6.6.6.5. & Ref.",
+  "title": "Emi kojefi O sile, beni Emi ko je ko o sile",
+  "scripture": "Heb. 13:5",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Iba j’afonifoji"
+        },
+        {
+          "dynamic": null,
+          "text": "’Bit’opo ewu wa:"
+        },
+        {
+          "dynamic": null,
+          "text": "Iba je ninu ’mole"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mo wal’alafia;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun kan yi daju;"
+        },
+        {
+          "dynamic": "mp",
+          "text": "B’okunkun tile su,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Bi Jesu pelu mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’ewu nibe"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "A le ran mi lo lati"
+        },
+        {
+          "dynamic": null,
+          "text": "Kede oro iye"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun awon ti o sonu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti npafo n’nu ese."
+        },
+        {
+          "dynamic": null,
+          "text": "Ohunkohun to de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa Igboran yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi Jesu ba mi lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s’ewu nibe."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "B’Oluwa pe mi lati"
+        },
+        {
+          "dynamic": null,
+          "text": "Se ise nitosi"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbati opo nsise"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun Un l’ona jinjin;"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o fi ’gbagbo mi han"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu 'dajo Re gbogbo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi On duro Timi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko s'ewu nibe."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ki ise fun mi lati"
+        },
+        {
+          "dynamic": null,
+          "text": "Yan l’Oluwa lowo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Temi ni'lati lo si"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibit’O ndari mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibit’O wu ko je,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nihin tabi lohun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o wa pelu Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni itelorun."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "Bijesu pelu mi,"
+      },
+      {
+        "dynamic": null,
+        "text": "Un o lo ’bikibi;"
+      },
+      {
+        "dynamic": null,
+        "text": "Ibiti mo ba wa orun lo je"
+      },
+      {
+        "dynamic": null,
+        "text": "B’O wa nibe!"
+      },
+      {
+        "dynamic": null,
+        "text": "Anfani ni lati ru agbelebu Re"
+      },
+      {
+        "dynamic": null,
+        "text": "Bi Jesu pelu mi"
+      },
+      {
+        "dynamic": null,
+        "text": "Ko s’ewu nibe"
+      }
+    ]
+  }
+}

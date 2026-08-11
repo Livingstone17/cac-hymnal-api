@@ -1,0 +1,280 @@
+{
+  "id": 730,
+  "type": "regular",
+  "english": {
+    "id": 730,
+    "language": "english",
+    "type": "regular",
+    "category": "CONSECRATION AND SERVICE",
+    "meter": "C.M.",
+    "title": "Thine-Thine for ever-blessed bond",
+    "scripture": "Ps. 119:94",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thine-Thine for ever\"-blessed bond"
+          },
+          {
+            "dynamic": null,
+            "text": "That Knits, us, Lord to Thee;"
+          },
+          {
+            "dynamic": null,
+            "text": "May voice, and heart, and soul respond"
+          },
+          {
+            "dynamic": null,
+            "text": "Amen, so let it be."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When this world strikes its dulcet harp,"
+          },
+          {
+            "dynamic": null,
+            "text": "And earth our heav'n appears,"
+          },
+          {
+            "dynamic": null,
+            "text": "Be “Thine for ever\" clean and sharp,"
+          },
+          {
+            "dynamic": null,
+            "text": "God’s trumpet in our ears."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When sin in pleasure's soft disguise"
+          },
+          {
+            "dynamic": null,
+            "text": "Would work us deadliest harm"
+          },
+          {
+            "dynamic": null,
+            "text": "May \"Thine for ever” from the skies"
+          },
+          {
+            "dynamic": null,
+            "text": "Steal down, and break the charm."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When Satan flings his fiery darts"
+          },
+          {
+            "dynamic": null,
+            "text": "Against our weary shield,"
+          },
+          {
+            "dynamic": null,
+            "text": "May ‘Thine for ever'’ in our hearts"
+          },
+          {
+            "dynamic": null,
+            "text": "Forbid us faint or yield."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thine all along the flow’ry spring,"
+          },
+          {
+            "dynamic": null,
+            "text": "Along the summer prime,"
+          },
+          {
+            "dynamic": null,
+            "text": "Till autumn fades in welcoming"
+          },
+          {
+            "dynamic": null,
+            "text": "The silver frost of time."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "“Thine, Thine for ever,” body, soul,"
+          },
+          {
+            "dynamic": null,
+            "text": "Henceforth devote to Thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "While everlasting ages roll;"
+          },
+          {
+            "dynamic": null,
+            "text": "Amen, so let it be."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 730,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "S.M.",
+    "title": "Tire li emi, gba mi.",
+    "scripture": "OD. 119:94",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Tire titi lae l’awa se"
+          },
+          {
+            "dynamic": null,
+            "text": "Ouwa wa orun!"
+          },
+          {
+            "dynamic": "cr",
+            "text": "K'ohun at’okan wa wipe;"
+          },
+          {
+            "dynamic": null,
+            "text": "Amin, beni k’o ri."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "’Gbati aye ba ndun mo ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o si nfa okan wa;"
+          },
+          {
+            "dynamic": "p",
+            "text": "K’iro yi pe: “Tire l’awa”"
+          },
+          {
+            "dynamic": null,
+            "text": "Le ma dun l’eti wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "’Gba t'ese pelu etan re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ba fe se wa n’ibi;"
+          },
+          {
+            "dynamic": "p",
+            "text": "K’iro yi pe, “Tire l’awa”"
+          },
+          {
+            "dynamic": null,
+            "text": "Tu etan ese ka."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "’Gbati esu ba ntafa re"
+          },
+          {
+            "dynamic": null,
+            "text": "S’ori ailera wa;"
+          },
+          {
+            "dynamic": "f",
+            "text": "K’iro yi pe: “Tire l'awa”"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma je ki o re wa."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Tire, n’igb’a wa l’omode"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Tire, n’igb’ a ndagba"
+          },
+          {
+            "dynamic": "di",
+            "text": "Tire, n’igb’a ba ndarugbo"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ti aye wa mbuse."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "ff",
+            "text": "Tire, titi lae l’awa se;"
+          },
+          {
+            "dynamic": null,
+            "text": "A f’ara wa fun O;"
+          },
+          {
+            "dynamic": null,
+            "text": "Titi aye ainipekun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Amin, beni k’o ri."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

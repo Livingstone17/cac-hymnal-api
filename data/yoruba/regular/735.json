@@ -1,0 +1,138 @@
+{
+  "id": 735,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "L.M.",
+  "title": "Ki enyin kofi ara nyin fun Olorun li ebo aaye mimo, itewogba.",
+  "scripture": "Rom. 12:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gba aye mi, Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ya si mimo fun O,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba gbogbo akoko mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won kun fun iyin Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gba OWO mi, k’o si je"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nma lo fun ife Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba ese mi k'o si je"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won ma sare fun O."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Gba ohun mi, je ki nma"
+        },
+        {
+          "dynamic": null,
+          "text": "Korin f’Oba mi titi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbe ete mi, je ki won"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma Jise fun O titi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gba wura, fadaka mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan nki o da duro;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba ogbon mi ko si lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Gege bi O ba ti fe"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Gba ’fe mi fi se Tire,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki o tun je t’emi mo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gb’okan mi, Tire n’ise,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ma gunwa nibe titi."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Gba ’feran mi Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo fi gbogbo re fun O;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gb’emi papa, lat’ oni"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki ’m’je Tire titi lae."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

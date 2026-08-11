@@ -1,0 +1,123 @@
+{
+  "id": 442,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "7s. 6s. D",
+  "title": "Nigbati oko iyawo pe, gbogbo nwon to gbe, nwon si sun.",
+  "scripture": "Mat .25:5",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluwa y’oti peto,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ’WO o tun pada;"
+        },
+        {
+          "dynamic": null,
+          "text": "Are fere mu wa tan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi a ti nw’ona Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa y’oti peto"
+        },
+        {
+          "dynamic": null,
+          "text": "Ta o ma reti Re?"
+        },
+        {
+          "dynamic": null,
+          "text": "Opo ni ko gbagbo mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Pe ‘Wo o tun pada."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oluwa y’o ti pe to"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti 'Wo o kesi wa!"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti awa ti nreti Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Yio ri O l’ayo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ji, wundia ti o sun"
+        },
+        {
+          "dynamic": null,
+          "text": "Lo kede bibo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki gbogbo awon t’o sun"
+        },
+        {
+          "dynamic": null,
+          "text": "Le mo pe O mbo wa"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Dide, tan fitila re"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbe ewu mimo wo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mura lati pade Re"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Tori On fere de"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa y’o ti pe to"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ’Wo o tun pada?"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma je ki are mu wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Tit’ ao fi ri O."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

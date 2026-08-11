@@ -1,0 +1,117 @@
+{
+  "id": 177,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ODUN TITUN",
+  "meter": "C.M.",
+  "title": "Nje Oluwa niyio ma se Olorun mi.",
+  "scripture": "Gen. 28:21",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ollorun Betel’ eni ti"
+        },
+        {
+          "dynamic": null,
+          "text": "O mbo awon Tire,"
+        },
+        {
+          "dynamic": null,
+          "text": "Enit’ o mu baba wa la"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojo aye won ja"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "A mu eje at’ebe wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa iwaju ‘te Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun awon baba wa"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ma je Olorun wa"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ninu idamu aye yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma to isise wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun wa ni onje ojo wa"
+        },
+        {
+          "dynamic": null,
+          "text": "At’aso t’o ye wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Na ojiji’ ye Re bo wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Tit’ajo wa opin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati ni ’bugbe Baba wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan wa o simi."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Iru ibukun bi eyi"
+        },
+        {
+          "dynamic": null,
+          "text": "L’a mbere L’OWO Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo o je Olorun wa."
+        },
+        {
+          "dynamic": null,
+          "text": "At’ipin wa laelae."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

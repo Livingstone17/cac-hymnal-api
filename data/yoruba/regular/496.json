@@ -1,0 +1,123 @@
+{
+  "id": 496,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "7.7.7.7.D.",
+  "title": "Oluwa Odo tali awa o lo?",
+  "scripture": "Jn. 6:68",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Tal’ awa iba to lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Biko s’ odo Re Jesu?"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo ti se imole wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’iye ainipekun"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Emi Re ti l’owo to"
+        },
+        {
+          "dynamic": null,
+          "text": "T’Emi Mimo nmi si wa?"
+        },
+        {
+          "dynamic": null,
+          "text": "Onje Re Atorunwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Li okan atunbi nfe."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Israeli li atijo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won je manna, won si ku;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon t’o je l’ara Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Won ki y’o kebi laelae"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Tal’ awa iba to lo"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ ibi ba yi wa ka?"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Bikos’ odo Re Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo tise iranwo wa."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Tal’ o le we okan wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o si le gbo igbe wa?"
+        },
+        {
+          "dynamic": null,
+          "text": "Tani le kun okan wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Olugbala, lehin Re,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Iyin at’ope fun O Titi,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Wo Olorun mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu Re le mi o ma wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma wa ninu mi titi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

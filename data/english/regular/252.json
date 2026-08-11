@@ -1,0 +1,107 @@
+{
+  "id": 252,
+  "language": "english",
+  "type": "regular",
+  "category": "GRACE AND PARDON",
+  "meter": "11.10.11.8. & Ref.",
+  "title": "My sins, o the peace giving thought",
+  "scripture": "Psalm 32:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "My sins, o the peace giving thought,"
+        },
+        {
+          "dynamic": null,
+          "text": "Are buried beneath the wild wave,"
+        },
+        {
+          "dynamic": null,
+          "text": "Since God in His mercy has brought"
+        },
+        {
+          "dynamic": null,
+          "text": "His wonderful power to save."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "No more shall they rise to distress"
+        },
+        {
+          "dynamic": null,
+          "text": "Or trouble the peace of my soul;"
+        },
+        {
+          "dynamic": null,
+          "text": "As o’er them in power to bless"
+        },
+        {
+          "dynamic": null,
+          "text": "God’s waves of forgiveness shall roll."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "No tempest can bring to the light"
+        },
+        {
+          "dynamic": null,
+          "text": "The sins he buried for aye;"
+        },
+        {
+          "dynamic": null,
+          "text": "My soul precious is in His sight"
+        },
+        {
+          "dynamic": null,
+          "text": "And He will protect it always."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "no": null,
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "“Thou wilt cast all their sins into the depths of the sea,”"
+      },
+      {
+        "dynamic": null,
+        "text": "'Tis the word of the Lord and sufficient for me;"
+      },
+      {
+        "dynamic": null,
+        "text": "Though the billows may roar and may break on the shore,"
+      },
+      {
+        "dynamic": null,
+        "text": "They are lost in its depths and can reach me no more;"
+      },
+      {
+        "dynamic": null,
+        "text": "Of the place where they’re buried,"
+      },
+      {
+        "dynamic": null,
+        "text": "Only God holds the key,"
+      },
+      {
+        "dynamic": null,
+        "text": "In the depths, the depths of the sea."
+      }
+    ]
+  }
+}

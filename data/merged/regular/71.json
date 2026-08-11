@@ -1,0 +1,238 @@
+{
+  "id": 71,
+  "type": "regular",
+  "english": {
+    "id": 71,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE AND ADORATION",
+    "meter": "7.7.7.7.",
+    "title": "Let us with a gladsome mind",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let us with a gladsome mind"
+          },
+          {
+            "dynamic": null,
+            "text": "Praise the Lord, for He is kind"
+          },
+          {
+            "dynamic": null,
+            "text": "For His mercies still endure"
+          },
+          {
+            "dynamic": null,
+            "text": "Ever faithful, ever sure."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He with all-commanding might,"
+          },
+          {
+            "dynamic": null,
+            "text": "Filled the new-made world with fight;"
+          },
+          {
+            "dynamic": null,
+            "text": "For His mercies still endure"
+          },
+          {
+            "dynamic": null,
+            "text": "Ever faithful, ever sure."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "All things living he doth feed,"
+          },
+          {
+            "dynamic": null,
+            "text": "His full hand supplies their need:"
+          },
+          {
+            "dynamic": null,
+            "text": "For His mercies still endure,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ever faithful, ever sure."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He His chosen race did bless"
+          },
+          {
+            "dynamic": null,
+            "text": "In the wasteful wilderness"
+          },
+          {
+            "dynamic": null,
+            "text": "For His mercies still endure,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ever faithful, ever sure."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let us then with gladsome mind"
+          },
+          {
+            "dynamic": null,
+            "text": "Praise the Lord, for He is kind:"
+          },
+          {
+            "dynamic": null,
+            "text": "For His mercies still endure,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ever faithful, ever sure,"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 71,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "7.7.7.7",
+    "title": "Nitori ti anu Re duro laelae.",
+    "scripture": "OD 136:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "E je k’a f’inu didun"
+          },
+          {
+            "dynamic": null,
+            "text": "Yin Oluwa Olore"
+          },
+          {
+            "dynamic": null,
+            "text": "Anu Re, O wa titi"
+          },
+          {
+            "dynamic": null,
+            "text": "Lododo dajudaju"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "On nipa agbara Re"
+          },
+          {
+            "dynamic": null,
+            "text": "F’imole s’aye titun"
+          },
+          {
+            "dynamic": null,
+            "text": "Anu Re, O wa titi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lododo dajudaju,"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O mbo gbogb’eda ‘laye,"
+          },
+          {
+            "dynamic": null,
+            "text": "O npese fun aini won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Anu Re, O wa titi"
+          },
+          {
+            "dynamic": null,
+            "text": "Lododo dajudaju"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "O bukun ayanfe Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Li agiju iparun"
+          },
+          {
+            "dynamic": null,
+            "text": "Anu Re, O wa titi"
+          },
+          {
+            "dynamic": null,
+            "text": "Lododo dajadaju"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "E je k’a f’inu didun"
+          },
+          {
+            "dynamic": null,
+            "text": "Yin Oluwa Olore,"
+          },
+          {
+            "dynamic": null,
+            "text": "Anu Re, O wa titi"
+          },
+          {
+            "dynamic": null,
+            "text": "Lododo dajudaju"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

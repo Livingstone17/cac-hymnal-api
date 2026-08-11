@@ -1,0 +1,196 @@
+{
+  "id": 907,
+  "type": "regular",
+  "english": {
+    "id": 907,
+    "language": "english",
+    "type": "regular",
+    "category": "EVANGELISM & MISSIONS",
+    "meter": "11.10.11.10.",
+    "title": "Come ye yourselves apart and rest awhile",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come ye yourselves apart and rest awhile,"
+          },
+          {
+            "dynamic": null,
+            "text": "Weary, I know it, of the press and throng;"
+          },
+          {
+            "dynamic": null,
+            "text": "Wipe from your brow the sweat and dust of toil,"
+          },
+          {
+            "dynamic": null,
+            "text": "And in my quiet strength again be strong."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come ye aside from all the world holds dear,"
+          },
+          {
+            "dynamic": null,
+            "text": "For converse which the world has ever known,"
+          },
+          {
+            "dynamic": null,
+            "text": "Alone with me and with my Father here,"
+          },
+          {
+            "dynamic": null,
+            "text": "With me and with my Father, not alone."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come, tell me all that ye have said and done,"
+          },
+          {
+            "dynamic": null,
+            "text": "Your victories and failures, hopes and fears."
+          },
+          {
+            "dynamic": null,
+            "text": "I know how hardly souls are wooed and won:"
+          },
+          {
+            "dynamic": null,
+            "text": "My choicest wreaths are always wet with tears."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come ye and rest: the journey is too great,"
+          },
+          {
+            "dynamic": null,
+            "text": "And ye will faint beside the way and sink;"
+          },
+          {
+            "dynamic": null,
+            "text": "The Bread of life is here for you to eat,"
+          },
+          {
+            "dynamic": null,
+            "text": "And here for you the Wine of love to drink."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 907,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE SI ISE IRANSE",
+    "meter": "10.10.10.10.",
+    "title": "E wa enyin tikara nyin si apakan, ki enyin ki o si simi die,",
+    "scripture": "Mat. 6:31",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ewa sapakan, k’e simi die,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo mo are ati wahala yin;"
+          },
+          {
+            "dynamic": null,
+            "text": "E nu ogun oju yin nu kuro,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "K’e si gb’agbara n’nu agbara Mi."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "E takete s’ohun adun aye."
+          },
+          {
+            "dynamic": null,
+            "text": "E wa fun idapo t’aye ko"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Enikan wa l’odo Mi on Baba,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’odo Mi on Baba, egbe yin kun."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "E wa so gbogb’ohun t’e se fun mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "So t’isegun ati t’isubu yin;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Mo mo b’ise emi ti soro to,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ade t’o dara t’on t’omijeni."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "E wa simi; ajo na jin pupo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Are o mu yin, e o ku lona;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Onje iye wa nihin, ewaje"
+          },
+          {
+            "dynamic": null,
+            "text": "Nihin l’omi iye wa, e wa mu."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

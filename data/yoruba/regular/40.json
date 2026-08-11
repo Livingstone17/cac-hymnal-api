@@ -1,0 +1,160 @@
+{
+  "id": 40,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "D.S.M",
+  "title": "Eniti enyin fe lairi.",
+  "scripture": "1 pet 1:8",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Eyin t’e f’Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "E fi ayo yin han;"
+        },
+        {
+          "dynamic": null,
+          "text": "E jumo ko orin didun"
+        },
+        {
+          "dynamic": null,
+          "text": "B’e ti ny’ite Re ka;"
+        },
+        {
+          "dynamic": null,
+          "text": "Jek’awon ‘ni dake"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ko m’Olorun wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon k’awon ‘ranse Oba"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma ro ayo won ka."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Olorun t’o joba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nwo gbogbo aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ngu awosanmo l’esin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nmu ‘ji pa roro;"
+        },
+        {
+          "dynamic": "Ff",
+          "text": "Tiwa l’Olorun yi"
+        },
+        {
+          "dynamic": null,
+          "text": "Baba Olufe wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o ran agbara t’orun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati gbe wa soke"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Nibe, l’ao r’oje Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a ki o dese mo;"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ao si ma jadun ailopin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa or’ofe Re;"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "Loto, k’a to jinde"
+        },
+        {
+          "dynamic": null,
+          "text": "Si iye ailopin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ero irora nlanla na"
+        },
+        {
+          "dynamic": "F",
+          "text": "Ninu Ayo wa bi si."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Eni-or’ofe ri"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Bere ogo laye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eso orun ngberu laye"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu gbagbo on ‘reti:"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "Nje k’orin wa goke,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’omije gbogbo gbe;"
+        },
+        {
+          "dynamic": "F",
+          "text": "A nkoja lo n’le ‘manuel’"
+        },
+        {
+          "dynamic": null,
+          "text": "S’aye rere loke."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

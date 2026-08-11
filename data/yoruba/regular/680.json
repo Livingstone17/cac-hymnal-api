@@ -1,0 +1,182 @@
+{
+  "id": 680,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IYASIMIMO",
+  "meter": "6.6.6.D.",
+  "title": "Jesu wipe: Iwo o ha fi emi re lele nitori mi?",
+  "scripture": "Jn. 13:38",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo f’ara mi fun o,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ku nitori re,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "K’o le jinde n’n’oku"
+        },
+        {
+          "dynamic": "p",
+          "text": "Mo f’ara mi fun o"
+        },
+        {
+          "dynamic": null,
+          "text": "Kini ‘wo se fun Mi?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Mo f’ojo aye mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Se wahala fun o"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ki iwo ba le mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Adun ayeraye;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Mo l’opo' dun fun O,"
+        },
+        {
+          "dynamic": null,
+          "text": "O lo 'kan fun mi bi?"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ile ti Baba mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "At'ite ogo mi,"
+        },
+        {
+          "dynamic": "di",
+          "text": "Mo fi sile w’aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo d'alarinkiri;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Mo fi ’le 'tori re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki l'o fi'le fun mi?"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo jiya po fun o,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti enu ko le so,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo jijakadi nla,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tori igbala re;"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Mo jiya po fun o,"
+        },
+        {
+          "dynamic": null,
+          "text": "O le jiya fun mi?"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo mu igbala nla"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’ ile Baba mi"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Wa lati fifun o"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati idariji"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo m’ebun wa fun o,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ki lo mu wa fun mi?"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Fi ara re fun Mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi aye re fun Mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Diju si nkan t'aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si wo ohun t'orun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo f’ara mi fun o,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si fara re fun Mi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,115 @@
+{
+  "id": 15,
+  "language": "english",
+  "type": "various",
+  "category": "VARIOUS",
+  "meter": null,
+  "title": "O Lord my God, when I in awesome wander",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O Lord my God, when I in awesome wander"
+        },
+        {
+          "dynamic": null,
+          "text": "Consider all the worlds, Thy hand have made"
+        },
+        {
+          "dynamic": null,
+          "text": "I see the stars, I hear the rolling thunder"
+        },
+        {
+          "dynamic": null,
+          "text": "Thy pow'r throughout the universe display"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "When through the woods and forest glades I wander"
+        },
+        {
+          "dynamic": null,
+          "text": "And hear the birds sing sweetly in the trees"
+        },
+        {
+          "dynamic": null,
+          "text": "When I look down from lofty Mountain grandeur"
+        },
+        {
+          "dynamic": null,
+          "text": "And hear the brook and feel the gentle breeze"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "And when I think that God, His son not sparing"
+        },
+        {
+          "dynamic": null,
+          "text": "Sent Him to die, I scarce can take it in"
+        },
+        {
+          "dynamic": null,
+          "text": "That on the cross, my burden gladly bearing"
+        },
+        {
+          "dynamic": null,
+          "text": "He bled and died to take away my sin."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "When Christ shall come with shout of acclamation"
+        },
+        {
+          "dynamic": null,
+          "text": "And take me home, what joy shall fill my heart"
+        },
+        {
+          "dynamic": null,
+          "text": "Then I shall bow in humble adoration"
+        },
+        {
+          "dynamic": null,
+          "text": "And there proclaim, my God, how great thou art."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Then sings my soul, my Saviour God to thee"
+      },
+      {
+        "dynamic": null,
+        "text": "How great Thou art, how great Thou art"
+      },
+      {
+        "dynamic": null,
+        "text": "Then sings my soul, my Saviour God to thee"
+      },
+      {
+        "dynamic": null,
+        "text": "How great Thou art, how great Thou art."
+      }
+    ]
+  }
+}

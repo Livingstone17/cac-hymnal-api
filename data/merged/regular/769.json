@@ -1,0 +1,238 @@
+{
+  "id": 769,
+  "type": "regular",
+  "english": {
+    "id": 769,
+    "language": "english",
+    "type": "regular",
+    "category": "CHRISTIAN WARFARE",
+    "meter": "7.7.7.7.",
+    "title": "Oft in danger, oft in woe",
+    "scripture": "Eph. 6:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Oft in danger, oft in woe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Onward, Christians, onward go;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fight the fight, maintain the strife,"
+          },
+          {
+            "dynamic": null,
+            "text": "Strengthened with the Bread of Life."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Shrink not, Christians: will ye yield?"
+          },
+          {
+            "dynamic": null,
+            "text": "Will ye quit the painful field?"
+          },
+          {
+            "dynamic": null,
+            "text": "Will ye flee in dangers hour?"
+          },
+          {
+            "dynamic": null,
+            "text": "Know ye not your Captain’s pow’r"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let your drooping hearts be glad;"
+          },
+          {
+            "dynamic": null,
+            "text": "March in heavenly armour clad"
+          },
+          {
+            "dynamic": null,
+            "text": "Fight, nor think the battle long"
+          },
+          {
+            "dynamic": null,
+            "text": "Soon shall vict’ry tune your song."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let not sorrow dim your eye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Soon shall every tear be dry;"
+          },
+          {
+            "dynamic": null,
+            "text": "Let not fears your course impede,"
+          },
+          {
+            "dynamic": null,
+            "text": "Great your strength if great your need."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Onward then to glory move,"
+          },
+          {
+            "dynamic": null,
+            "text": "More than conquerors ye shall prove,"
+          },
+          {
+            "dynamic": null,
+            "text": "Though oppos’d by many a foe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Christian soldiers, onward go"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 769,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "L.M.",
+    "title": "Je alagbara ninu Oluwa, ati ninu agbara ipa Re.",
+    "scripture": "Efe. 6:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Larin ewu at’osi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Kristian, ma tesiwaju;"
+          },
+          {
+            "dynamic": "f",
+            "text": "Roju duro, jija na,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’ounje ’ye mu o lokun."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Kristian, mate siwaju,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Wa ka d’oju ko ota;"
+          },
+          {
+            "dynamic": null,
+            "text": "E o ha beru ibi?"
+          },
+          {
+            "dynamic": null,
+            "text": "S’e mo ’yi Balogun yin?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Je ki okan yin ko yo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu ’hamora orun WO;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Ja, ma ro pe ogun npe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Isegun yin fere de."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Maje k’inu yin baje,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oun y’O n’omije yin nu;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mase je k’eru ba yin,"
+          },
+          {
+            "dynamic": null,
+            "text": "B’aini yin lagbara yin."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Nje e ma tesiwaju,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "E o ju asegun lo;"
+          },
+          {
+            "dynamic": null,
+            "text": "B’op’ota doju ko yin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Kristian, e tesiwaju."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

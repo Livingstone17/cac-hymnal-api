@@ -1,0 +1,364 @@
+{
+  "id": 250,
+  "type": "regular",
+  "english": {
+    "id": 250,
+    "language": "english",
+    "type": "regular",
+    "category": "ATONEMENT",
+    "meter": "C.M.",
+    "title": "Wherewith, O God, shall I draw near",
+    "scripture": "Micah 6:6-8",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Wherewith, O God, shall I draw near"
+          },
+          {
+            "dynamic": null,
+            "text": "And bow myself before Thy face?"
+          },
+          {
+            "dynamic": null,
+            "text": "How in Thy purer eyes appear?"
+          },
+          {
+            "dynamic": null,
+            "text": "What shall I bring to gain Thy grace?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Whoe'er to Thee themselves approve"
+          },
+          {
+            "dynamic": null,
+            "text": "Must take the path Thy word hath showed;"
+          },
+          {
+            "dynamic": null,
+            "text": "Justice pursue, and mercy love,"
+          },
+          {
+            "dynamic": null,
+            "text": "And humbly walk by faith with God."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "But though my life henceforth be Thine,"
+          },
+          {
+            "dynamic": null,
+            "text": "Present for past can ne’er atone;"
+          },
+          {
+            "dynamic": null,
+            "text": "Though I to Thee the whole resign,"
+          },
+          {
+            "dynamic": null,
+            "text": "I only give Thee back Thine own."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "What have I then wherein to trust?"
+          },
+          {
+            "dynamic": null,
+            "text": "I nothing have, I nothing am;"
+          },
+          {
+            "dynamic": null,
+            "text": "Excluded is my every boast,"
+          },
+          {
+            "dynamic": null,
+            "text": "My glory swallow’d up in shame."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Guilty I stand before Thy face,"
+          },
+          {
+            "dynamic": null,
+            "text": "On me I feel Thy wrath abide;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Tis just the sentence should take place;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Tis just-but O Thy Son hath died!"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Jesus, the Lamb of God, hath bled,"
+          },
+          {
+            "dynamic": null,
+            "text": "He bore our sins upon the tree;"
+          },
+          {
+            "dynamic": null,
+            "text": "Beneath our curse He bow’d His head:"
+          },
+          {
+            "dynamic": null,
+            "text": "'Tis finished! He hath died for me!"
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "See where before the throne He stands,"
+          },
+          {
+            "dynamic": null,
+            "text": "And pours the all-prevailing prayer;"
+          },
+          {
+            "dynamic": null,
+            "text": "Points to His side and lifts His hands,"
+          },
+          {
+            "dynamic": null,
+            "text": "And shows that I am graven there."
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He ever lives for me to pray;"
+          },
+          {
+            "dynamic": null,
+            "text": "He prays that I with Him may reign;"
+          },
+          {
+            "dynamic": null,
+            "text": "Amen to what my Lord doth say!"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus, Thou hast not prayed in vain."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 250,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "L.M",
+    "title": "Emi o fe O, Oluwa agbara mi",
+    "scripture": "OD. 18:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Olorun, kil 'emi y'o mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Wa fi wole niwaju Re?"
+          },
+          {
+            "dynamic": null,
+            "text": "Kini uno ti ri l’oju Re?"
+          },
+          {
+            "dynamic": null,
+            "text": "Kini un o mu wa gb’ or’-ofe?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Eni nfe oju rere Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko le se lair in lona Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o fe oto ati anu,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o f’igbagbo b’Olprun rin."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Mba je Tire lat’oni lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ese mi atijo si mbe;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi mo f ohun gbogbo fun O"
+          },
+          {
+            "dynamic": null,
+            "text": "Tire ni mo fun O pada."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Nje, kini mo le gbekele?"
+          },
+          {
+            "dynamic": null,
+            "text": "Nko l’ohun kan, asan ni mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbogbo fuja mi la sati"
+          },
+          {
+            "dynamic": null,
+            "text": "Itiju gbe ogo mi mi."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Mo j’elebi niwaju Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lori mi n’ binu Re mbe;"
+          },
+          {
+            "dynamic": "p",
+            "text": "O to k’a je mi ni iya;"
+          },
+          {
+            "dynamic": null,
+            "text": "Oto; sugbon Jesu ti ku!"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Jesu ti ta ’je Re sile,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ru ese wa lor’ igi;"
+          },
+          {
+            "dynamic": "mp",
+            "text": "O teriba lab’ egun wa;"
+          },
+          {
+            "dynamic": "p",
+            "text": "O pari! O ti ku fun mi."
+          }
+        ]
+      },
+      {
+        "no": 7,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Wo t’o duro niwaju’te"
+          },
+          {
+            "dynamic": null,
+            "text": "O ngbadura ti y’o bori"
+          },
+          {
+            "dynamic": null,
+            "text": "O nf’iha, at’owo Re han,"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe, a ko ’ruko mi sibe"
+          }
+        ]
+      },
+      {
+        "no": 8,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O mbe laelae lati bebe;"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe ki nle joba pelu Re"
+          },
+          {
+            "dynamic": "f",
+            "text": "Amin s’eyi t’Oluwa wi!"
+          },
+          {
+            "dynamic": "ff",
+            "text": "Jesu ki O bebe lasan"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

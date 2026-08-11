@@ -1,0 +1,119 @@
+{
+  "id": 44,
+  "language": "yoruba",
+  "type": "various",
+  "category": "ORIN ÌYÌN",
+  "meter": null,
+  "title": "Olùgbàlà wá ọ̀wọ́n",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Olùgbàlà wá ọ̀wọ́n"
+        },
+        {
+          "dynamic": null,
+          "text": "B'a kò tilẹ̀ rí O"
+        },
+        {
+          "dynamic": null,
+          "text": "Àwa fẹ́ Orúkọ Rẹ"
+        },
+        {
+          "dynamic": null,
+          "text": "Jù gbogbo aiyé lọ."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ìwọ t'ó mú 'gbàlà wá"
+        },
+        {
+          "dynamic": null,
+          "text": "T'ó nṣiṣẹ́ nínú wá"
+        },
+        {
+          "dynamic": null,
+          "text": "T'ó nfi ara Rẹ hàn wá"
+        },
+        {
+          "dynamic": null,
+          "text": "Jù gbogbo èrò wá."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Gbogbo ẹ̀kún ìbùkún"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo oore ọ̀fẹ́"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo agbára mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Nínú Rẹ l'a lè rí."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ṣe wá yẹ fún 'jọba Rẹ"
+        },
+        {
+          "dynamic": null,
+          "text": "K'a lè kọrin l'ọ̀run"
+        },
+        {
+          "dynamic": null,
+          "text": "Nínú ìmọ́lẹ̀ títí"
+        },
+        {
+          "dynamic": null,
+          "text": "Àt'ayọ̀ àìlópin."
+        },
+        {
+          "dynamic": null,
+          "text": "Àmín."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Àwa wólẹ̀ a njúbà"
+      },
+      {
+        "dynamic": null,
+        "text": "Sí O l'àwa nkọrin"
+      },
+      {
+        "dynamic": null,
+        "text": "Ìwọ l'àwa nfi 'yìn fún"
+      },
+      {
+        "dynamic": null,
+        "text": "Olúwa, Ọba wá."
+      }
+    ]
+  }
+}

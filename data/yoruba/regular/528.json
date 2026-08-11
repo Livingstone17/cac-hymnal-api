@@ -1,0 +1,234 @@
+{
+  "id": 528,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "8.6.7.6.7.6.7.6.",
+  "title": "Ti nyin ni gbogbo won, enyin ni ti Kristi.",
+  "scripture": "I Kor. 3:22 & 23",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ore kan mbe fun omode"
+        },
+        {
+          "dynamic": null,
+          "text": "Loke orun lohun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore ti ki yi pada,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ife Re ko le ku;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ko dabi ore aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mbaje l’ododun;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ore yi ye lati je"
+        },
+        {
+          "dynamic": null,
+          "text": "Oruko Re Owon."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Isimi kan mbe f’omode"
+        },
+        {
+          "dynamic": null,
+          "text": "Loke orun lohun;"
+        },
+        {
+          "dynamic": null,
+          "text": "F’awon t’o f’Olugbala"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti nke “Aba Baba”,"
+        },
+        {
+          "dynamic": "di",
+          "text": "’Simi lowo iyonu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Low’ ese ati ewu;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibi awon omode"
+        },
+        {
+          "dynamic": "p",
+          "text": "Y’o simi titi lae."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ile kan mbe fun omode"
+        },
+        {
+          "dynamic": null,
+          "text": "Loke Orun lohun;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Nibiti Jesu njoba"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile alafia!"
+        },
+        {
+          "dynamic": "di",
+          "text": "Ko s’ile to jo l’aye"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ale fi s’akawe;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ara ro ’lukuluku;"
+        },
+        {
+          "dynamic": null,
+          "text": "Irora na d’opin."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ade kan mbe fun omode"
+        },
+        {
+          "dynamic": null,
+          "text": "Loke orun lohun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Eni t’o ba nwo Jesu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o ri ade na de;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ade t’o fi fun gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti y’o fi fun gbogbo"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Awon t’o wa oju Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti won si fe nihin."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Orin kan mbe fun omode"
+        },
+        {
+          "dynamic": null,
+          "text": "L’oke orun lohun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Orin ti ko le su ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’o ti wu k’a ko to!"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Orin t’awon angeli"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko le ri ko titi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Krist’ ki s’Olugbala won"
+        },
+        {
+          "dynamic": null,
+          "text": "Oba l’o je fun won."
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ewu kan mbe fun omode"
+        },
+        {
+          "dynamic": null,
+          "text": "Loke orun lohun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Harpu olohun didun!"
+        },
+        {
+          "dynamic": null,
+          "text": "Imo ’pe isegun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbogbo ebun rere yi"
+        },
+        {
+          "dynamic": null,
+          "text": "L’a ni ninu Jesu;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ewa eyin omode,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won le je ti yin."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

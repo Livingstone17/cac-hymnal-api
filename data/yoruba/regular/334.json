@@ -1,0 +1,117 @@
+{
+  "id": 334,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AJINDE",
+  "meter": "7.7.7.7. & Aleluya",
+  "title": "Kristi ti jinde",
+  "scripture": "Mk. 16:6.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Krist’ Oluwa ji loni: - Aleluya!"
+        },
+        {
+          "dynamic": null,
+          "text": "Eda at’Angeli nwi: - Aleluya!"
+        },
+        {
+          "dynamic": null,
+          "text": "Gb’ayo at’isegun ga - Aleluya!"
+        },
+        {
+          "dynamic": null,
+          "text": "K’orun at’aye gberin - Aleluya!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ise ti idande tan: - Aleluya!"
+        },
+        {
+          "dynamic": null,
+          "text": "O jija, O ti segun - Aleluya!"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo sisu orun koja: - Aleluya!"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ko wo sinu eje mo - Aleluya!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Lasan n’iso at’ami, - Aleluya!"
+        },
+        {
+          "dynamic": "f",
+          "text": "Krist’ wo orun apadi - Aleluya!"
+        },
+        {
+          "dynamic": null,
+          "text": "Lasan l’agbara iku - Aleluya!"
+        },
+        {
+          "dynamic": null,
+          "text": "Kristi si Paradise - Aleluya!"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "O tun wa, Oba Ogo - Aleluya!"
+        },
+        {
+          "dynamic": "f",
+          "text": "“Iku, itani re da” - Aleluya!"
+        },
+        {
+          "dynamic": "p",
+          "text": "L’ekan l’O ku, k’O gba wa - Aleluya!"
+        },
+        {
+          "dynamic": null,
+          "text": "“Boji isegun Re da?” - Aleluya!"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "E ja kawa goke lo - Aleluya!"
+        },
+        {
+          "dynamic": null,
+          "text": "Sodo Kristi, Ori wa, - Aleluya!"
+        },
+        {
+          "dynamic": null,
+          "text": "A sa jinde pelu Re: - Aleluya!"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Bi a ti ku pelu Re - Aleluya!"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

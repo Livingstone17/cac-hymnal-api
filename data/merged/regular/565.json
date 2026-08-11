@@ -1,0 +1,154 @@
+{
+  "id": 565,
+  "type": "regular",
+  "english": {
+    "id": 565,
+    "language": "english",
+    "type": "regular",
+    "category": "HOLINESS",
+    "meter": null,
+    "title": "More holiness give me, more strivings within",
+    "scripture": "Psalm 119:25",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "More holiness give me, more strivings within."
+          },
+          {
+            "dynamic": null,
+            "text": "More patience in suffering, more sorrow for sin."
+          },
+          {
+            "dynamic": null,
+            "text": "More faith in my Saviour, more sense of His care."
+          },
+          {
+            "dynamic": null,
+            "text": "More joy in His service, more purpose in prayer."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "More gratitude give me, more trust in the Lord."
+          },
+          {
+            "dynamic": null,
+            "text": "More zeal for His glory, more hope in His Word."
+          },
+          {
+            "dynamic": null,
+            "text": "More tears for His sorrows, more pain at His grief."
+          },
+          {
+            "dynamic": null,
+            "text": "More meekness in trial, more praise for relief."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "More purity give me, more strength to o’ercome,"
+          },
+          {
+            "dynamic": null,
+            "text": "More freedom from earth-stains, more longings for home."
+          },
+          {
+            "dynamic": null,
+            "text": "More fit for thy kingdom, more useful I’d be,"
+          },
+          {
+            "dynamic": null,
+            "text": "More blessed and holy, more, Saviour, like Thee."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 565,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA & IPARI ISIN",
+    "meter": "11.11.11.11.",
+    "title": "IWO SO mi di aye gege bi Oro Re",
+    "scripture": "OD. 119:25",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Fun mi n’iwa mimo; igbona okan,"
+          },
+          {
+            "dynamic": null,
+            "text": "Suru ninu iya; aro fun ese;"
+          },
+          {
+            "dynamic": null,
+            "text": "Igbagbo n’nu Jesu! ki nmo ’toju Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ayo n’nu isin Re, emi adura."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Fun mi l’okan OPE, igbekele Krist’"
+          },
+          {
+            "dynamic": null,
+            "text": "Itara f’ogo Re; ’reti n’n’ Oro Re,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Ekun fun iya Re; ’rora f’ogbe Re;"
+          },
+          {
+            "dynamic": "p",
+            "text": "Irele n’nu ’danwo; Iyin fun ’ranwo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Fun mi n’iwa funfun, fun mi n’isegun,"
+          },
+          {
+            "dynamic": null,
+            "text": "We abawon mi nu, fa ’fe mi s’orun."
+          },
+          {
+            "dynamic": null,
+            "text": "Mu mi ye ’joba Re, ki nwulo fun O."
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nj’ alabukunfun; ki ndabi Jesu."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

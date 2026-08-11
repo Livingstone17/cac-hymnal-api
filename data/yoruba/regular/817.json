@@ -1,0 +1,94 @@
+{
+  "id": 817,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "8.7.8.7. & Ref.",
+  "title": "Oluwa ni mo gbeke mi le.",
+  "scripture": "OD. 11:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ki ngbekele Olugbala,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’odo Re mo ni ’bukun,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ki wahala to yi mi ka"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu mi sunmo odo Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ni’gbekele ojiji Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbati orun ko si;"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Bo ti wu k’oju orun su,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ife Re yo tan’mole"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gbekele imole Re lae"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko ’yemeji at’eru;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lori oke pelu Jesu"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbe okan re s’oke s’l."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Gbekele lojojumo,"
+      },
+      {
+        "dynamic": null,
+        "text": "Gbekele Jesu titi;"
+      },
+      {
+        "dynamic": null,
+        "text": "Ohunkohun to le de,"
+      },
+      {
+        "dynamic": null,
+        "text": "Gbekele Jesu nikan."
+      }
+    ]
+  }
+}

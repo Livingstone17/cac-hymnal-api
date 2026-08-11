@@ -1,0 +1,123 @@
+{
+  "id": 129,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADETI OLUWA",
+  "meter": "D.S.M.",
+  "title": "E ma Sora, ki e si ma gbadura.",
+  "scripture": "Mk. 13:33",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Iwo Onidajo,"
+        },
+        {
+          "dynamic": null,
+          "text": "A fere duro na"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu ayo tabi eru"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ’waju ite Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "JO, pese okan wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ojo nlanla ni,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Fi emi isora kun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "At’emi adura."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "K’a ma wo ona Re"
+        },
+        {
+          "dynamic": null,
+          "text": "L’akoko aimo ni;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni gbat’ Iwq sokale"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu olanla Re"
+        },
+        {
+          "dynamic": null,
+          "text": "IWO Emi aiku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati da wa l’ejo"
+        },
+        {
+          "dynamic": null,
+          "text": "T’IWO ti ogun Baba Re"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ ore-ofe Re"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "K’a le ba wa bayi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni gboran soro Re"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ma te ’ti s’ohun ipe,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a ma wo ona Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a wa ipo ayo"
+        },
+        {
+          "dynamic": null,
+          "text": "T’awon olubukun,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a si sora nigba die,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun simi ailopin."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

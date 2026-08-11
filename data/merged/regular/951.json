@@ -1,0 +1,288 @@
+{
+  "id": 951,
+  "type": "regular",
+  "english": {
+    "id": 951,
+    "language": "english",
+    "type": "regular",
+    "category": "HEAVEN",
+    "meter": "7.5.6.6.7.7.7.7.",
+    "title": "There is a Home eternal",
+    "scripture": "Joh. 14:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There is a Home eternal,"
+          },
+          {
+            "dynamic": null,
+            "text": "Beautiful and bright,"
+          },
+          {
+            "dynamic": null,
+            "text": "Where sweet joys supernal"
+          },
+          {
+            "dynamic": null,
+            "text": "Never are dimm’d by night;"
+          },
+          {
+            "dynamic": null,
+            "text": "White-rob'd angels are singing"
+          },
+          {
+            "dynamic": null,
+            "text": "Ever around the bright throne;"
+          },
+          {
+            "dynamic": null,
+            "text": "When, oh, when shall I see thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Beautiful; beautiful Home?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Flowers are ever springing"
+          },
+          {
+            "dynamic": null,
+            "text": "In that Home so fair,"
+          },
+          {
+            "dynamic": null,
+            "text": "Little children singing"
+          },
+          {
+            "dynamic": null,
+            "text": "Praises to Jesus there."
+          },
+          {
+            "dynamic": null,
+            "text": "How they swell the glad anthem,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ever around the bright throne!"
+          },
+          {
+            "dynamic": null,
+            "text": "When, oh, when shall I see thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Beautiful, beautiful Home?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Soon shall I join the ransomed,"
+          },
+          {
+            "dynamic": null,
+            "text": "Far beyond the sky;"
+          },
+          {
+            "dynamic": null,
+            "text": "Christ is my salvation,"
+          },
+          {
+            "dynamic": null,
+            "text": "Why should I fear to die?"
+          },
+          {
+            "dynamic": null,
+            "text": "Soon my eyes shall behold Him"
+          },
+          {
+            "dynamic": null,
+            "text": "Seated upon the bright throne;"
+          },
+          {
+            "dynamic": null,
+            "text": "Then, oh, then shall I see thee,"
+          },
+          {
+            "dynamic": null,
+            "text": "Beautiful, beautiful Home!"
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Home! beautiful Home!"
+        },
+        {
+          "dynamic": null,
+          "text": "Bright, beautiful Home!"
+        },
+        {
+          "dynamic": null,
+          "text": "Bright, Home of our Saviour,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bright, beautiful Home!"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 951,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN NIPA AWON ENIA OLORUN",
+    "meter": "7.5.6.6.7.7.7.7.",
+    "title": "Ninu ile baba mi, opolopo ibugbe lo wa.",
+    "scripture": "Jn. 14:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ile ailopin kan wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o ndan, t’o dara;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nib’ayo pipe wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko si oru nibe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon Angeli si nkorin"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigbagbogbo yi ’te ka;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Nigbawo ni un o ri o"
+          },
+          {
+            "dynamic": null,
+            "text": "Ile didan, didan yi?"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Itanna didun wa n’be,"
+          },
+          {
+            "dynamic": null,
+            "text": "N’ile didan yi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon omode nko"
+          },
+          {
+            "dynamic": null,
+            "text": "Orin iyin Jesu;"
+          },
+          {
+            "dynamic": "f",
+            "text": "A! b’orin na ti dun to;"
+          },
+          {
+            "dynamic": null,
+            "text": "Won y’ite funfun na ka;"
+          },
+          {
+            "dynamic": null,
+            "text": "Nigbawo ni un o ri o,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ile didan, didan yi?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Laipe ngo dapo mo won"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni oke orun;"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Kristi ni ’gbala mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ese ti un o beru?"
+          },
+          {
+            "dynamic": "f",
+            "text": "Laipe oju mi y’o ri"
+          },
+          {
+            "dynamic": null,
+            "text": "B’o ti joko lor’ite;"
+          },
+          {
+            "dynamic": null,
+            "text": "’Gbana emi o ri O"
+          },
+          {
+            "dynamic": null,
+            "text": "Ile didan, didan yi."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Ile didan yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile mimo yi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ile igbala wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibugbe ogo!"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": 309,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IJIYA ATI AGBELEBU KRISTI",
+  "meter": "8.7.8.7.",
+  "title": "Koju si Mi, ao si gba nyin la.",
+  "scripture": "Isa. 45:22",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Wakati didun ni fun mi"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ni wiwo agbelebu;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Nibe, Jesu fun mi n’iye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ilera at’alafia."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Nihin l’emi o gbe joko"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati wo isun eje"
+        },
+        {
+          "dynamic": null,
+          "text": "Eyiti y’o we okan mi"
+        },
+        {
+          "dynamic": null,
+          "text": "K’Olorun ba le gba mi"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Niwaju agbelebu Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’emi ba buruburu"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ emi ha ri yonu nla"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o farahan l’oju Re"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ife ati omije mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni uno fi we ese Re;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "’Tori mo mo pe iku Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o mu iye wa fun mi."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluwa, jo gba ebe mi,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Se okan mi ni Tire,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Tit’ emi o fi r’igbala"
+        },
+        {
+          "dynamic": null,
+          "text": "At’oju Re nin’ogo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

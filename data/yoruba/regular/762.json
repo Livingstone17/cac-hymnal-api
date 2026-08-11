@@ -1,0 +1,94 @@
+{
+  "id": 762,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "8.8.8.6. & Ref.",
+  "title": "E lakaka lati wo oju-ona koto",
+  "scripture": "Lk. 13:24",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "M o nja lati t’ona iye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati tubo sunmo Jesu;"
+        },
+        {
+          "dynamic": null,
+          "text": "L’akoko ’danwo un o bebe"
+        },
+        {
+          "dynamic": null,
+          "text": "Fun ore-ofe Re"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ohun Re tun npe mi pada,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gba mo si fara mi fun U,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ri ogo Re lara mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo or’ofe Re"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Mo nwa Krist’ mi lor’ekun mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore-ofe li ebe mi"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbana li omije, mo ri"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo or’ofe Re"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "A! ore-ofe yi,"
+      },
+      {
+        "dynamic": null,
+        "text": "To kun fun iyanu;"
+      },
+      {
+        "dynamic": null,
+        "text": "Ore-ofe yi to fun"
+      },
+      {
+        "dynamic": null,
+        "text": "Ohun gbogbo fun mi."
+      }
+    ]
+  }
+}

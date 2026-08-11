@@ -1,0 +1,115 @@
+{
+  "id": 503,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ONJE ALE OLUWA",
+  "meter": "L.M. & Ref.",
+  "title": "E duro ninu ife mi.",
+  "scripture": "Jn. 15:9",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Kristi mimo, Oluwa mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ife Re ju t’arayelo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore otito li O je"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo mo pe Oluwa mi ni,"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "T’emi ni, O sa ku fun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "O gba mi, O si da mi n’de,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Pelu ayo ni mo nke pe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo ni fun Olorun mi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "T’emi ni, O ngbe okan mi"
+        },
+        {
+          "dynamic": null,
+          "text": "A ki y’o pinya tit’aye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi eka l’ara ajara"
+        },
+        {
+          "dynamic": null,
+          "text": "Beni mo je l’ara Kristi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Lojo kan ni ’lu didan ni,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oju mi y’o ri ogo Re;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Nigbana un o ro mo l’orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o fo f’ayo p’On je t’emi."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Oun je t’emi, Ore mi owon,"
+      },
+      {
+        "dynamic": null,
+        "text": "O mba mi gbe nigbagbogbo;"
+      },
+      {
+        "dynamic": null,
+        "text": "Ogo didan wa yi I ka,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ju gbogbo re, Oun je t’emi."
+      }
+    ]
+  }
+}

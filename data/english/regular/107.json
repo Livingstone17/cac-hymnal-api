@@ -1,0 +1,86 @@
+{
+  "id": 107,
+  "language": "english",
+  "type": "regular",
+  "category": "PRAISE AND ADORATION",
+  "meter": null,
+  "title": "Glory be to God the Father,",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Glory be to God the Father,"
+        },
+        {
+          "dynamic": null,
+          "text": "Glory be to God the Son,"
+        },
+        {
+          "dynamic": null,
+          "text": "Glory be to God the Spirit,"
+        },
+        {
+          "dynamic": null,
+          "text": "Great Jehovah, Three in One!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Glory be to Him Who loved us,"
+        },
+        {
+          "dynamic": null,
+          "text": "Washed us from each spot and stain!"
+        },
+        {
+          "dynamic": null,
+          "text": "Glory be to Him Who bought us,"
+        },
+        {
+          "dynamic": null,
+          "text": "Made us kings with Him to reign:"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Glory, blessing, praise eternal!"
+        },
+        {
+          "dynamic": null,
+          "text": "Thus the choir of angels sings;"
+        },
+        {
+          "dynamic": null,
+          "text": "Honour, riches, power, dominion,"
+        },
+        {
+          "dynamic": null,
+          "text": "Thus its praise creation brings;"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Glory, glory, glory, glory,"
+      },
+      {
+        "dynamic": null,
+        "text": "To the Lamb that once was slain!"
+      }
+    ]
+  }
+}

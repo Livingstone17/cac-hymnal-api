@@ -1,0 +1,96 @@
+{
+  "id": 727,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "C.M.",
+  "title": "Ma aja ija rere ti igbagbo.",
+  "scripture": "1 Tim. 6:12",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ajagun Jesu J’emi bi?"
+        },
+        {
+          "dynamic": null,
+          "text": "At’omo ehin Re?"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o ha beru lati wasu"
+        },
+        {
+          "dynamic": null,
+          "text": "Agbara isin Re?"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ao ha gbe mi soke orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Lori busun rorun,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbati opo ja f’ere na"
+        },
+        {
+          "dynamic": null,
+          "text": "Lori okun eje"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ko ha s’ota lati ba ja?"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o ha ko ’gbi lile?"
+        },
+        {
+          "dynamic": null,
+          "text": "Aye ha fe ore-ofe"
+        },
+        {
+          "dynamic": null,
+          "text": "T’y’o mu mi d’odo Re?"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo ni ja, bi un o ba joba,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Ran ’gboya mi lowo!"
+        },
+        {
+          "dynamic": null,
+          "text": "Un o f’ara da gbogbo ise"
+        },
+        {
+          "dynamic": null,
+          "text": "Pelu iranwo Re"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,94 @@
+{
+  "id": 834,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "7.7.7.7.D.",
+  "title": "Ki a mase ri pe emi nsogo bikose ninu agbelebu Jesu Kristi Oluwa wa.",
+  "scripture": "Gal. 6:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Mo mbo nib’agbelebu,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi abosi julo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ka gbogbo nkan s’ofo"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati ri ’gbala kikun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Mo gbekele ’leri Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’agbara eje ni,"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Mo pon ara mi l’oju,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo nru agbelebu Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu fi ayo kun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "O si so mi di pipe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ni ilera pipe;"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ogoni f’Od’agutan."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "cr",
+        "text": "Mo gbekele O, Jesu"
+      },
+      {
+        "dynamic": null,
+        "text": "Odagutan Kalfari,"
+      },
+      {
+        "dynamic": "di",
+        "text": "Mo fi ’rele teriba,"
+      },
+      {
+        "dynamic": null,
+        "text": "Gba mi, Jesu, loni yi."
+      }
+    ]
+  }
+}

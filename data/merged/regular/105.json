@@ -1,0 +1,476 @@
+{
+  "id": 105,
+  "type": "regular",
+  "english": {
+    "id": 105,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAISE AND ADORATION",
+    "meter": null,
+    "title": "Hark, creation’s Alleluia",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hark, creation’s Alleluia"
+          },
+          {
+            "dynamic": null,
+            "text": "Rising from a thousand shores,"
+          },
+          {
+            "dynamic": null,
+            "text": "Vibrates sweet as angel voices,"
+          },
+          {
+            "dynamic": null,
+            "text": "Loud as many waters, roars,"
+          },
+          {
+            "dynamic": null,
+            "text": "“Blessing, glory, power, salvation"
+          },
+          {
+            "dynamic": null,
+            "text": "To our God upon the throne,"
+          },
+          {
+            "dynamic": null,
+            "text": "Father, son, and Holy Spirit,"
+          },
+          {
+            "dynamic": null,
+            "text": "Infinite supreme, alone”"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "On and on, from dawn to sunset,"
+          },
+          {
+            "dynamic": null,
+            "text": "Borne on every changeful wind,"
+          },
+          {
+            "dynamic": null,
+            "text": "From the myriad-minded peoples"
+          },
+          {
+            "dynamic": null,
+            "text": "Of the hoary climes of Ind,"
+          },
+          {
+            "dynamic": null,
+            "text": "From the ransom’d sons of Afric,"
+          },
+          {
+            "dynamic": null,
+            "text": "From old Sinim’s crowded lands,"
+          },
+          {
+            "dynamic": null,
+            "text": "From the freeborn wanderes roaming"
+          },
+          {
+            "dynamic": null,
+            "text": "Araby’s unconquer’d sands."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "From the coasts of ice to regions"
+          },
+          {
+            "dynamic": null,
+            "text": "Where perpetual summer smiles,"
+          },
+          {
+            "dynamic": null,
+            "text": "From the sunny-hearted children"
+          },
+          {
+            "dynamic": null,
+            "text": "Of the far pacific isles,"
+          },
+          {
+            "dynamic": null,
+            "text": "From the numbers without number"
+          },
+          {
+            "dynamic": null,
+            "text": "Of rejoicing Chritendom,"
+          },
+          {
+            "dynamic": null,
+            "text": "From the watchers for His advent"
+          },
+          {
+            "dynamic": null,
+            "text": "Who will soon to Zion come;"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Gathering strength from every nation"
+          },
+          {
+            "dynamic": null,
+            "text": "Every kindred, tribe, and tongue."
+          },
+          {
+            "dynamic": null,
+            "text": "Hark, that everlasting anthem,"
+          },
+          {
+            "dynamic": null,
+            "text": "Hark, that glorious tide of song,"
+          },
+          {
+            "dynamic": null,
+            "text": "Floods the valley with its music,"
+          },
+          {
+            "dynamic": null,
+            "text": "Echoes from the lasting hills,"
+          },
+          {
+            "dynamic": null,
+            "text": "Onward, upward, till the temple"
+          },
+          {
+            "dynamic": null,
+            "text": "Of the living God it fills."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hark, it mingles with the raptures"
+          },
+          {
+            "dynamic": null,
+            "text": "Of the armies of the sky,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who have pass’d through tribulation"
+          },
+          {
+            "dynamic": null,
+            "text": "Into perfect rest on high,"
+          },
+          {
+            "dynamic": null,
+            "text": "Clothed in robes of spotless beauty,"
+          },
+          {
+            "dynamic": null,
+            "text": "Palms of triumph in their hand,"
+          },
+          {
+            "dynamic": null,
+            "text": "Harping on their harps hosannas,"
+          },
+          {
+            "dynamic": null,
+            "text": "As before his face they stand:"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "“Glory unto him who loved us,"
+          },
+          {
+            "dynamic": null,
+            "text": "Him who wash’d us with his blood,"
+          },
+          {
+            "dynamic": null,
+            "text": "Kings and priests henceforth for ever"
+          },
+          {
+            "dynamic": null,
+            "text": "To our Father and our God."
+          },
+          {
+            "dynamic": null,
+            "text": "Alleluia! Saints and angels,"
+          },
+          {
+            "dynamic": null,
+            "text": "Raise your loudest, loftiest strains;"
+          },
+          {
+            "dynamic": null,
+            "text": "Alleluia! Hell is vanquished:"
+          },
+          {
+            "dynamic": null,
+            "text": "God the Lord Almighty reign”"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 105,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN IYIN",
+    "meter": "8.7.8.7.D.",
+    "title": "Ohun opolopo eniyan nwipe, Alleluya.",
+    "scripture": "Ifi. 19:6.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Gbo orin ‘yin dida aye,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’egberun orile nko,"
+          },
+          {
+            "dynamic": null,
+            "text": "Orin didun bi t’angeli,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ndun bi omi pupo,"
+          },
+          {
+            "dynamic": null,
+            "text": "“Bukun, ogo, ipa, ‘gbala"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun Olorun lor’ite,"
+          },
+          {
+            "dynamic": null,
+            "text": "Baba, Omo, Emi mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "Olola ‘lainipekun"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Lati ebute otutu"
+          },
+          {
+            "dynamic": null,
+            "text": "Lor’ olubuluku ‘le"
+          },
+          {
+            "dynamic": null,
+            "text": "Lat’ opolopo eniyan"
+          },
+          {
+            "dynamic": null,
+            "text": "Ilu alawo pupa,"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Lawo dudu t’a da n’ide,"
+          },
+          {
+            "dynamic": null,
+            "text": "Funfun ti o po niye,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ominira alarinkiri"
+          },
+          {
+            "dynamic": null,
+            "text": "De ‘le awon Arabu"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Lati ebute otutu"
+          },
+          {
+            "dynamic": null,
+            "text": "De ile ti o mooru,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon olokan gbogbona"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon olokan gbigbona"
+          },
+          {
+            "dynamic": null,
+            "text": "Leba okun Pasifik;"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati ‘opo aimoye okan"
+          },
+          {
+            "dynamic": null,
+            "text": "Onigbagbo alayo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon to nsona bibo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won fere de sion’ na"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Akojo orile-ede,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lat’inu eya ahon,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbo, won nkorin iyin titi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbo orin ologo ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "O b’afonifoji mole,"
+          },
+          {
+            "dynamic": null,
+            "text": "O si ndun lori loke,"
+          },
+          {
+            "dynamic": "f",
+            "text": "0 ndun siwaju tit’o fi"
+          },
+          {
+            "dynamic": null,
+            "text": "Kun ibugbe Olorun."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Gbo, didun orin na dapo"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo orin awon t’orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon t’o koja n’nu ’danwo"
+          },
+          {
+            "dynamic": null,
+            "text": "Sinu isimi loke,"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Won wo aso ailabawon,"
+          },
+          {
+            "dynamic": "mf",
+            "text": "Imo ’segun lowo won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Won nfi duru ko Hosana,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni ’waju Olorun won."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "“Ogo fun Eni t’o fe wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’O we wa n’nu eje Re."
+          },
+          {
+            "dynamic": null,
+            "text": "K’oba, alufa, ma korin"
+          },
+          {
+            "dynamic": null,
+            "text": "Si Baba, Olorun wa."
+          },
+          {
+            "dynamic": null,
+            "text": "K’eeyan mimo on Angeli,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko Aleluya titi:"
+          },
+          {
+            "dynamic": null,
+            "text": "Asegun orun apadi:"
+          },
+          {
+            "dynamic": null,
+            "text": "Olodumare joba.”"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

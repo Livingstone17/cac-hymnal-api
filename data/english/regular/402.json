@@ -1,0 +1,115 @@
+{
+  "id": 402,
+  "language": "english",
+  "type": "regular",
+  "category": "INVITATION",
+  "meter": "8.8.8.6.&Ref.",
+  "title": "Jesus, my Lord, to Thee I cry",
+  "scripture": "Ps. 51:17",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesus, my Lord, to Thee I cry;"
+        },
+        {
+          "dynamic": null,
+          "text": "Unless Thou help me, I must die;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oh, bring Thy free salvation nigh,"
+        },
+        {
+          "dynamic": null,
+          "text": "And take me as I am."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Helpless I am, and full of guilt;"
+        },
+        {
+          "dynamic": null,
+          "text": "But yet for me Thy blood was spilt,"
+        },
+        {
+          "dynamic": null,
+          "text": "And Thou canst make me what Thou wilt,"
+        },
+        {
+          "dynamic": null,
+          "text": "And take me as I am."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "No preparation can I make,"
+        },
+        {
+          "dynamic": null,
+          "text": "My best resolves I only break;"
+        },
+        {
+          "dynamic": null,
+          "text": "Yet save me for Thine own name’s sake,"
+        },
+        {
+          "dynamic": null,
+          "text": "And take me as I am!"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Behold me Saviour, at Thy feet,"
+        },
+        {
+          "dynamic": null,
+          "text": "Deal with me as Thou seest meet;"
+        },
+        {
+          "dynamic": null,
+          "text": "Thy work begin, Thy work complete,"
+        },
+        {
+          "dynamic": null,
+          "text": "But take me as I am!"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "And take me as I am!"
+      },
+      {
+        "dynamic": null,
+        "text": "And take me as I am!"
+      },
+      {
+        "dynamic": null,
+        "text": "My only plea—Christ died for me!"
+      },
+      {
+        "dynamic": null,
+        "text": "Oh, take me as I am!"
+      }
+    ]
+  }
+}

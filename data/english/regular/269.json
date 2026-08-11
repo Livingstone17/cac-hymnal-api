@@ -1,0 +1,99 @@
+{
+  "id": 269,
+  "language": "english",
+  "type": "regular",
+  "category": "SALVATION AND ASSURANCE",
+  "meter": "10.8.10.8. & Ref.",
+  "title": "I have been to the fountain of Cleansing",
+  "scripture": "Zechariah 13:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I have been to the fountain of Cleansing"
+        },
+        {
+          "dynamic": null,
+          "text": "And plung'd 'neath the life-giving flow;"
+        },
+        {
+          "dynamic": null,
+          "text": "'Tis the blood shed on Calvary’s mountain,"
+        },
+        {
+          "dynamic": null,
+          "text": "That makes the soul whiter than snow."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I have been to the fountain of cleansing,"
+        },
+        {
+          "dynamic": null,
+          "text": "Found peace in the Crucified one;"
+        },
+        {
+          "dynamic": null,
+          "text": "All my sins, by His grace have been cancelled,"
+        },
+        {
+          "dynamic": null,
+          "text": "And heav'n in my soul is begun."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "I have been to the fountain of cleansing,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "And glory is flooding my soul;"
+        },
+        {
+          "dynamic": null,
+          "text": "Hallelujah! my heart is rejoicing,"
+        },
+        {
+          "dynamic": null,
+          "text": "His blood makes me ev'ry whit whole."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "no": null,
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "O yes it makes whiter than snow,"
+      },
+      {
+        "dynamic": null,
+        "text": "The blood cleanses me, this I know;"
+      },
+      {
+        "dynamic": null,
+        "text": "Since it cleans’d me from sin,"
+      },
+      {
+        "dynamic": null,
+        "text": "He’s been living within,"
+      },
+      {
+        "dynamic": null,
+        "text": "His blood cleanses whiter than snow."
+      }
+    ]
+  }
+}

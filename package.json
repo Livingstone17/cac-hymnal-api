@@ -1,0 +1,21 @@
+{
+  "name": "cac-hymnal-data",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static CAC hymnal dataset builder for Hymnize, with English/Yoruba support.",
+  "type": "module",
+  "scripts": {
+    "fetch": "node scripts/fetch.js",
+    "normalize": "node scripts/normalize.js",
+    "validate": "node scripts/validate.js",
+    "compare": "node scripts/compare.js",
+    "merge": "node scripts/merge.js",
+    "build": "node scripts/build.js",
+    "sync": "npm run fetch && npm run normalize && npm run validate && npm run compare && npm run build && npm run merge",
+    "check": "npm run normalize && npm run validate",
+    "server": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

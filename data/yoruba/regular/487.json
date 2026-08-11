@@ -1,0 +1,117 @@
+{
+  "id": 487,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "L.M.",
+  "title": "Eyiyi li ayanfe Omo mi, eniti inu mi dun si gidigidi; e ma gbo tire.",
+  "scripture": "Mat. 17:5",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gbo ohun t’o dun lat’oke"
+        },
+        {
+          "dynamic": null,
+          "text": "Si Jesu l'odo Jordani,"
+        },
+        {
+          "dynamic": null,
+          "text": "Eri fun gbogbo araye"
+        },
+        {
+          "dynamic": null,
+          "text": "“Eyi l’ayanfe Omo Mi.”"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Alailese, Eni pipe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon nitorit’ a pase"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwenumo ninu odo,"
+        },
+        {
+          "dynamic": null,
+          "text": "O f’ara Re se apere"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Omo okan aya Baba,"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbala fun gbogbo eda,"
+        },
+        {
+          "dynamic": null,
+          "text": "Orisun iye elese."
+        },
+        {
+          "dynamic": null,
+          "text": "Jordani t’oke Kalfari."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Wa, tele Olugbala re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ase ilo s’odo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Apere iba Jesu ku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati ajinde pelu Re."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Wa, ma tan idi asiri"
+        },
+        {
+          "dynamic": null,
+          "text": "T'o wu Oluwa lati bo,"
+        },
+        {
+          "dynamic": null,
+          "text": "F’igboran saju; nikehin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ere re y’o fi ara han."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

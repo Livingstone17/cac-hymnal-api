@@ -1,0 +1,176 @@
+{
+  "id": 809,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI IGBEKELE",
+  "meter": "6.6.9.6.6.9. & Ref.",
+  "title": "’Gbat’ab’Oluwarin N’nu ’mole oro Re",
+  "scripture": "Mat. 11:29",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "’Gbat’ab’Oluwarin"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu ’mole oro Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ona wa yio ti mole to!"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’a ba nse ’fe Re."
+        },
+        {
+          "dynamic": null,
+          "text": "On y’o ma ba wa gbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati awon t’o gbeke won le."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ko s’ohun to le de,"
+        },
+        {
+          "dynamic": null,
+          "text": "Loke tabi n’ile,"
+        },
+        {
+          "dynamic": null,
+          "text": "To le ko agbara Re l’oju;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Iyemeji, eru,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ibanuje, ekun"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ko le duro, bi a gbekele."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ko si wahala mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tabi ibanuje."
+        },
+        {
+          "dynamic": null,
+          "text": "O ti san gbogbo ’gbese wonyi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko si aro kan mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tabi ifajuro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon ’bukun b’a ba gbekele."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "A ko le fenu so"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi ’fe Re ti po to"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi ao fi fara wa rubo;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Anu ti On fihan"
+        },
+        {
+          "dynamic": null,
+          "text": "At’ayo t’O nfun ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ti awon ti o gbekele."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ni ’dapo pelu Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ao joko l’ese Re."
+        },
+        {
+          "dynamic": null,
+          "text": "Tabi ki a ma rin pelu Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awa yo gbo Tire,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ao jise t’Oran wa,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Ma beru, sa gbekele nikan."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Sagbekele,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ona miran ko si"
+      },
+      {
+        "dynamic": null,
+        "text": "Lati l’ayo n’nu Jesu,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ju pe, ka gbekele."
+      }
+    ]
+  }
+}

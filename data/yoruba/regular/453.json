@@ -1,0 +1,94 @@
+{
+  "id": 453,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "8.8.9.8. & Ref.",
+  "title": "Oro Re ni fitila fun ese mi ati imole si ipa ona mi.",
+  "scripture": "OD. 119:105",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Bibeli iwe iyanu"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti o nf’ona han araye,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fitila li ntan si ona wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lat’aye yi Il'oke orun."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Bibeli, ofin Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti okun fun ore-ofe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni pipamo re, ere nla mbe,"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu re la ri 'ye ailopin."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Bibeli, iwe imole,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti o tan lati oke wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Iranwo ti o l’ogo julo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Da ‘na ife si okan wa."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "ff",
+        "text": "Tan ’wo ’mole at’oke wa."
+      },
+      {
+        "dynamic": null,
+        "text": "Tan si okunkun ayeyi,."
+      },
+      {
+        "dynamic": null,
+        "text": "Tan ninu oru ’yemeji"
+      },
+      {
+        "dynamic": null,
+        "text": "Titi oro titun yo fi de."
+      }
+    ]
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": 204,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE SI IRONUPIWADA",
+  "meter": "L.M.",
+  "title": "E wa nitori ohun gbogbo fetan.",
+  "scripture": "Lk. 14:17",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "E lese, gba ’hinrere gbo!"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa si ase Oluwa mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbo, k’o si m’ojo ore re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun gbogbo set an, ma bo!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Baba mura tan lati gba"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon ’mo Re t’o pada wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Olugbala re mura tan,"
+        },
+        {
+          "dynamic": null,
+          "text": "O na ’wo ogbe Re si O."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Emi ife Re mura tan"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati m’okan lile kuro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati feje na s’eleri,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a we O, k’a so o d’omo."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Awon angeli mura tan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati y’ayo ibukun re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Won y’o fi duru korin ’yin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ore-efe irapada."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Baba, Omo, Emi Mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "Mura pelu om’ogun Re"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Gbogbo orun y’o si ho pe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oku ye, a ri eni nu!"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

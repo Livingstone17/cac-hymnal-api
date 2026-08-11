@@ -1,0 +1,238 @@
+{
+  "id": 224,
+  "type": "regular",
+  "english": {
+    "id": 224,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": "S.M.",
+    "title": "Thine is tomorrow Lord",
+    "scripture": "Hebrews 3:13",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thine is tomorrow Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "It is in Thy control;"
+          },
+          {
+            "dynamic": null,
+            "text": "If we are bless’d to see morrow,"
+          },
+          {
+            "dynamic": null,
+            "text": "It is by Thy command."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "This time is running fast,"
+          },
+          {
+            "dynamic": null,
+            "text": "Carrying our souls away;"
+          },
+          {
+            "dynamic": null,
+            "text": "O fill Thy servants with wisdom"
+          },
+          {
+            "dynamic": null,
+            "text": "That they may live for Thee."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The time that is passing"
+          },
+          {
+            "dynamic": null,
+            "text": "Rests the everlasting;"
+          },
+          {
+            "dynamic": null,
+            "text": "O Lord with Thy power fill us,"
+          },
+          {
+            "dynamic": null,
+            "text": "Revive the young and old."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "One thing that we should seek,"
+          },
+          {
+            "dynamic": null,
+            "text": "That we should now pursue,"
+          },
+          {
+            "dynamic": null,
+            "text": "That time of Thy visit may not"
+          },
+          {
+            "dynamic": null,
+            "text": "Depart to come no more."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let us flee to our Lord,"
+          },
+          {
+            "dynamic": null,
+            "text": "And flee as fast as could,"
+          },
+          {
+            "dynamic": null,
+            "text": "That our soul may not die and drown"
+          },
+          {
+            "dynamic": null,
+            "text": "Into intense darkness."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 224,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IPE ATI IGBALA",
+    "meter": "S.M.",
+    "title": "Ema gba ara nyin niyanju lojojumo nigbati a npe loni.",
+    "scripture": "Heb. 3:13",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "T ire l’ola Baba,"
+          },
+          {
+            "dynamic": null,
+            "text": "O wa n’ikawo Re;"
+          },
+          {
+            "dynamic": null,
+            "text": "B’ojum’ Ola si mo ba ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa ase Re ni."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Akoko yi nfo lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ngbe emi wa lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Oluwa, mu ’ranse Re gbon,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki won le wa fun O."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Akoko to nlo yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ayeraye ro mo;"
+          },
+          {
+            "dynamic": null,
+            "text": "Fi agbara Re Oluwa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ji agba at’ewe."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "On kan l’aba ma du;"
+          },
+          {
+            "dynamic": null,
+            "text": "T’aba ma lepa re;"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe k’igba ’bewo wa ma LO,"
+          },
+          {
+            "dynamic": null,
+            "text": "Lai tun pada mo."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Je ka sa to Jesu,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a si sure tete;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’emi wa ma ba ku k’o ri"
+          },
+          {
+            "dynamic": "p",
+            "text": "S’okun biribiri."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

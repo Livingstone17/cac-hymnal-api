@@ -1,0 +1,94 @@
+{
+  "id": 116,
+  "language": "english",
+  "type": "regular",
+  "category": "SECOND COMING",
+  "meter": "9.10.10.7.& Ref.",
+  "title": "Jesus is coming! sing the glad word!",
+  "scripture": "Joh. 14:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesus is coming! sing the glad word!"
+        },
+        {
+          "dynamic": null,
+          "text": "Coming for those He redeem’d by His blood."
+        },
+        {
+          "dynamic": null,
+          "text": "Coming to reign as the glorified Lord!"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus is coming again!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesus is coming! the dead shall arise,"
+        },
+        {
+          "dynamic": null,
+          "text": "Loved ones shall meet in a joyful surprise,"
+        },
+        {
+          "dynamic": null,
+          "text": "Caught up together to Him in the skies,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus is coming again!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Jesus is coming! His saints to release;"
+        },
+        {
+          "dynamic": null,
+          "text": "Coming to give to the warring earth peace"
+        },
+        {
+          "dynamic": null,
+          "text": "Shinning and sighing, and sorrow, shall cease,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesus is coming again!"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "Jesus is coming, is coming again!"
+      },
+      {
+        "dynamic": null,
+        "text": "Jesus is coming again!"
+      },
+      {
+        "dynamic": null,
+        "text": "Shout the glad tidings o’er mountain and plain!"
+      },
+      {
+        "dynamic": null,
+        "text": "Jesus is coming again!"
+      }
+    ]
+  }
+}

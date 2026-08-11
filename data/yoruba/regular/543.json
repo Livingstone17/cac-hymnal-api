@@ -1,0 +1,117 @@
+{
+  "id": 543,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN FUN AWON OMODE",
+  "meter": "6.5.6.5.",
+  "title": "E je awon omo kekere ki o wa sodo mi, E ma si se da won lekun.",
+  "scripture": "Mk. 10:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu, t’o po logo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jo, deti sile;"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbo ’yin awa ewe,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’a ti njuba Re."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "B’O ti je mimo to,"
+        },
+        {
+          "dynamic": null,
+          "text": "Olodumare,"
+        },
+        {
+          "dynamic": null,
+          "text": "’WO y’o teti sile"
+        },
+        {
+          "dynamic": null,
+          "text": "Gba t’a ba yin O."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Omode l’awa je,"
+        },
+        {
+          "dynamic": null,
+          "text": "A ko pe sako;"
+        },
+        {
+          "dynamic": null,
+          "text": "Olugbala, to wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ona orun."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Gba wa lowo ese;"
+        },
+        {
+          "dynamic": null,
+          "text": "SO wa lojojo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’ a le feran Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko ese wa lo."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "’Gbat’ O ba si pe wa"
+        },
+        {
+          "dynamic": null,
+          "text": "S’ile wa orun;"
+        },
+        {
+          "dynamic": null,
+          "text": "Layo l’a o dahun pe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa, a de!"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

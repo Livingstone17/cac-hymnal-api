@@ -1,0 +1,128 @@
+{
+  "id": 646,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IDAPO AWON MIMO",
+  "meter": "8.8.8.8.D.",
+  "title": "O ti dara, o si ti dun-to fun awon ara lati majumo gbe ni irepo.",
+  "scripture": "OD. 133:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "O ti dara to lati ri"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon ara ni irepo,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ero at’oro won j’okan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti won nfi ’gbagbo at’ife"
+        },
+        {
+          "dynamic": null,
+          "text": "Jumo nwa ohun ti orun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Won nkede okiki Jesu."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olorun, Olore-ofe,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’mu Re dun s’isokan wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "On f ayo busi ’pade wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "O nf’itura mu wa soji"
+        },
+        {
+          "dynamic": null,
+          "text": "O ntu’bukun Re sori wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "O nfun wa n’ibale okan."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu, Okuta igun’le"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’ awon t’Emi Re dapo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma wa n’nu isokan pipe;"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’ a ma gbe ’nu Emi Re"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a f’apere ’sokan mimo"
+        },
+        {
+          "dynamic": null,
+          "text": "Lele fun ijo Re nihin."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Je k’a ma fi mo ara wa"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ebun or’-ofe Re fun wa"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati ma ya wa si mimo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi ao fi d’eni pipe,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ a o ba awon t’oke pade"
+        },
+        {
+          "dynamic": null,
+          "text": "T’ ao si ni ipo lodo Re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

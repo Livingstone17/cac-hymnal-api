@@ -1,0 +1,157 @@
+{
+  "id": 247,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IPE ATI IGBALA",
+  "meter": "7.7.7.7.7.7",
+  "title": "Olorun sanu fun mi, emi elese.",
+  "scripture": "Lk. 18:13",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olugbala lsrael,"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo mi lat’ ori’te Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "F’ ikanu oto fun mi"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Mu okan lile mi ro;"
+        },
+        {
+          "dynamic": null,
+          "text": "So okuta di eran;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo mi, si fo okan mi!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Baba, nipa Emi Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi gbogbo ese mi han,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nmo ese ti mo da"
+        },
+        {
+          "dynamic": null,
+          "text": "S’ imole at’ife Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ese t’o kan Jesu mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o ta eje Re sile."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "di",
+          "text": "Jesu, wa agutan Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu mi pada to O wa,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Jeki nwo 0 ki nsokun"
+        },
+        {
+          "dynamic": null,
+          "text": "Kikoro bi Peteru,"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Ki nle wi nip’or’ofe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo mo pe mo fe O!"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ki nwa si iwaju Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’ agbowode ni ti se,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nduro li okere,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nlu okan-aya mi;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Elese ko l’ ebe ju"
+        },
+        {
+          "dynamic": null,
+          "text": "Olorun, sanu fun mi!"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Jo ranti mi fun rere,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’afonifoji aye;"
+        },
+        {
+          "dynamic": null,
+          "text": "F’eje etutu han mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ are mu okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jeki nfi itara ri"
+        },
+        {
+          "dynamic": null,
+          "text": "Jesu ti a pa fun mi!"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

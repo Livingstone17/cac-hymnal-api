@@ -1,0 +1,115 @@
+{
+  "id": 723,
+  "language": "english",
+  "type": "regular",
+  "category": "CHRISTIAN WARFARE",
+  "meter": null,
+  "title": "Ho, my comrades! See the signal",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ho, my comrades! See the signal"
+        },
+        {
+          "dynamic": null,
+          "text": "Waving in the sky!"
+        },
+        {
+          "dynamic": null,
+          "text": "Reinforcements now appearing,"
+        },
+        {
+          "dynamic": null,
+          "text": "Victory is nigh!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "See the mighty host advancing,"
+        },
+        {
+          "dynamic": null,
+          "text": "Satan leading on:"
+        },
+        {
+          "dynamic": null,
+          "text": "Mighty men around us falling"
+        },
+        {
+          "dynamic": null,
+          "text": "Courage almost gone!"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "See the glorious banner waving!"
+        },
+        {
+          "dynamic": null,
+          "text": "Hear the trumpet blow!"
+        },
+        {
+          "dynamic": null,
+          "text": "In our Leader’s name we’ll triumph"
+        },
+        {
+          "dynamic": null,
+          "text": "Over every foe!"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Fierce and long the battle rages,"
+        },
+        {
+          "dynamic": null,
+          "text": "But our help is near:"
+        },
+        {
+          "dynamic": null,
+          "text": "Onward comes our great commander,"
+        },
+        {
+          "dynamic": null,
+          "text": "Cheer, my comrades, cheer!"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": null,
+        "text": "“Hold the fort, for I am coming!”"
+      },
+      {
+        "dynamic": null,
+        "text": "Jesus signals still;"
+      },
+      {
+        "dynamic": null,
+        "text": "Wave the answer back to heaven,"
+      },
+      {
+        "dynamic": null,
+        "text": "“By thy grace we will!”"
+      }
+    ]
+  }
+}

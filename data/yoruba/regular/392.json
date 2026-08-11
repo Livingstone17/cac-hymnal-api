@@ -1,0 +1,94 @@
+{
+  "id": 392,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IHINRERE",
+  "meter": "S.M & Ref.",
+  "title": "Jesu wipe, Emi li Ona, ati otito ati iye.",
+  "scripture": "Jn. 14:6.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu wipe Oun li ona,"
+        },
+        {
+          "dynamic": null,
+          "text": "Emi o si tele;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo mo pe lehin okunkun"
+        },
+        {
+          "dynamic": null,
+          "text": "Imole yo si de."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Oun li oto, oto yo si"
+        },
+        {
+          "dynamic": null,
+          "text": "Je ’mole ti nto mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oko mi yo koja okun"
+        },
+        {
+          "dynamic": null,
+          "text": "Sile alafia."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "ff",
+          "text": "Oun ni Iye ko si iku"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti yo fo mi l’aya"
+        },
+        {
+          "dynamic": null,
+          "text": "Nitori nipa eje Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ngbe ’nu Re titi."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mf",
+        "text": "Oun li ona, oto ati iye"
+      },
+      {
+        "dynamic": null,
+        "text": "Ko s’ona mi s’odo Baba af’odo Re"
+      },
+      {
+        "dynamic": null,
+        "text": "Oun li ona, oto at’iye"
+      },
+      {
+        "dynamic": null,
+        "text": "Ko s’ona mi s’odo Baba, af’odo Re"
+      }
+    ]
+  }
+}

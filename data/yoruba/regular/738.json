@@ -1,0 +1,111 @@
+{
+  "id": 738,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "12.12.12. & Ref.",
+  "title": "Awa o duro sinsin ninu iranse na. .",
+  "scripture": "Ise A. 6:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A o sise! Ao jise! Om’olorun ni wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’a tele ipa ti Oluwa wa to;"
+        },
+        {
+          "dynamic": "mp",
+          "text": "K’a fi 'moran Re SO agbara wa dotun,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "K’a li gbogbo okun wa sise t’a ose."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "A o ise! Ao sise! bo awon t’ebi npa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko awon alare lo s’orisun iye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu agbelebu l’awa o ma sogo,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbati a ba nkede pe: “Ofe n’igbala’’"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A o sise! ao sise gbogbo wa ni y’o se,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ijoba okunkun at’isina y’o fo;"
+        },
+        {
+          "dynamic": null,
+          "text": "A o si gbe oruko Jehofa l’eke,"
+        },
+        {
+          "dynamic": null,
+          "text": "N’nu orin iyin wa pe; “Ofe n’igbala’’"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "A o sise! ao sise! lagbara Oluwa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Agbada at’ ade y’o si je ere wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "’Gbat’ ile awon oloto badi tiwa,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Gbogbo wa ojo ho pe: “Ofe n’igbala."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Foriti! Foriti!"
+      },
+      {
+        "dynamic": null,
+        "text": "Ma reti: ma sona,"
+      },
+      {
+        "dynamic": null,
+        "text": "Titi Oluwa o fi de."
+      }
+    ]
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": 605,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ISIN",
+  "meter": "L.M.",
+  "title": "Oluwa kiyesi aroye mi.",
+  "scripture": "OD. 5:1",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Oluwa, gbo aroye mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Gbo adura ikoko mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lodo Re nikan, Oba mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "L’emi o ma iranwo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "L’oro Iwo o gbohun mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "L’afemojumo ojo na;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni odo Re l’emi o wo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si O l’emi o gbadura."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Sugbon nigb’ ore-ofe Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ba mu mi de agbala Re."
+        },
+        {
+          "dynamic": null,
+          "text": "Odo Re l’em’ o teju mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibe un o sin O n’irele."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Je k’awon t’o gbekele O,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "L’ohun rara wi ayo won:"
+        },
+        {
+          "dynamic": null,
+          "text": "Je k’awon t’Iwo pamo yo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon t’o fe oruko Re."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Si olododo l’Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "O na owo ibukun Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ojurere Re l’eniyan Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Yio si fi se asa won."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

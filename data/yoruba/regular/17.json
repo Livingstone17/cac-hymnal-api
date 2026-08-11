@@ -1,0 +1,96 @@
+{
+  "id": 17,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN OWURO",
+  "meter": "C.M",
+  "title": "Ona mi iba je la sile lati ma pa olana Re Mo!",
+  "scripture": "OD119:5",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Oluwa, emi y’o korin"
+        },
+        {
+          "dynamic": null,
+          "text": "Anu at’idajo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Nigbawo n’Iwo y’o fun mi"
+        },
+        {
+          "dynamic": null,
+          "text": "N’imole on iye"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "mo nfe lati t’ona pipe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nni okan pipe,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ona, okan ati ile,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nibiti Iwo mbe,"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo nfe ki awon oloto"
+        },
+        {
+          "dynamic": null,
+          "text": "Je oluranwo mi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nfi won s’ore-imule"
+        },
+        {
+          "dynamic": null,
+          "text": "A t’omo-odo mi."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Ki yo si eke at-etan"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu ibugbe mi;"
+        },
+        {
+          "dynamic": "Mp",
+          "text": "Oluwa, Jek’Ibugbe mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Ye fun O lati gbe!"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

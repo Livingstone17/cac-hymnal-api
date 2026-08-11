@@ -1,0 +1,117 @@
+{
+  "id": 476,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "C.M.",
+  "title": "Okan wa ko ha gbina ninu wa, nigbati O mba wa soro li ona",
+  "scripture": "Lk. 24:32",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Ba wa soro, fara han wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lona ajo aye;"
+        },
+        {
+          "dynamic": null,
+          "text": "B'okan wa soro, jek’a mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbona ife Re"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "O mba wa soro, a gbagbe"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Gba lala at’apon;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lala je’simi, ’rora dun,"
+        },
+        {
+          "dynamic": null,
+          "text": "B’Olorun wa nihin."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olorun mi, jo ma gbe'hin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Jek’okan mi mayo;"
+        },
+        {
+          "dynamic": null,
+          "text": "Okan mi y’o gba ase Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Y’o si je ipe Re"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "'Wo pe mi ki nwa oju Re"
+        },
+        {
+          "dynamic": null,
+          "text": "On ’na ni mo fe wa;"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo fe teti s’or’ ofe Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki nsi gbo ohun Re."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Je ki nf’eyi se ise mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi un o r’ogo Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti uno bo s’ayo Baba mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ninu alafia."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

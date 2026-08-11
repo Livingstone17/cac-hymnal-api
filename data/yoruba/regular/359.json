@@ -1,0 +1,123 @@
+{
+  "id": 359,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGOKE RE ORUN",
+  "meter": "D.S.M.",
+  "title": "Eniti o ti Sokale li o si ti rekoja gbogbo awon Orun.",
+  "scripture": "Efe. 4:10.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Iwo ti goke lo"
+        },
+        {
+          "dynamic": null,
+          "text": "S’ile ayo orun"
+        },
+        {
+          "dynamic": null,
+          "text": "Lojojumo y’ite Re ka"
+        },
+        {
+          "dynamic": null,
+          "text": "L’a ngbo orin iyin;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Sugbon awa nduro"
+        },
+        {
+          "dynamic": null,
+          "text": "Labe eru ese"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Jo ran Olutunu Re wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko si mu wa lo ‘le"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Iwo ti goke lo;"
+        },
+        {
+          "dynamic": "p",
+          "text": "Sugbon saju eyi,"
+        },
+        {
+          "dynamic": null,
+          "text": "O koja ‘rora kikoro"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Ko to le de ade;"
+        },
+        {
+          "dynamic": "mp",
+          "text": "Larin ibanuje"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ao ma te siwaju"
+        },
+        {
+          "dynamic": "cr",
+          "text": "K’ona wa to kun f’omije"
+        },
+        {
+          "dynamic": null,
+          "text": "To wa si odo Re"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Iwo ti goke lo"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo o tun pada;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon egbe mimo loke"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni yo ba O pada"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Nipa agbara Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a wa, k’a ku n’nu Re,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "‘Gbat’ a ba ji lojo ‘dajo,"
+        },
+        {
+          "dynamic": "f",
+          "text": "Fi wa si otun Re."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

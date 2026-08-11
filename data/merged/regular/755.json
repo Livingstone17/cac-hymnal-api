@@ -1,0 +1,232 @@
+{
+  "id": 755,
+  "type": "regular",
+  "english": {
+    "id": 755,
+    "language": "english",
+    "type": "regular",
+    "category": "FAITH AND ABUNDANT LIFE",
+    "meter": null,
+    "title": "Are you trusting Jesus",
+    "scripture": "John 10:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Are you trusting Jesus,"
+          },
+          {
+            "dynamic": null,
+            "text": "All along the way?"
+          },
+          {
+            "dynamic": null,
+            "text": "Does He grow more precious"
+          },
+          {
+            "dynamic": null,
+            "text": "To your heart each day?"
+          },
+          {
+            "dynamic": null,
+            "text": "Are you His disciple?"
+          },
+          {
+            "dynamic": null,
+            "text": "Test His Word and see,"
+          },
+          {
+            "dynamic": null,
+            "text": "He will give the Spirit more abundantly."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "For His matchless favour,"
+          },
+          {
+            "dynamic": null,
+            "text": "Magnify the Name"
+          },
+          {
+            "dynamic": null,
+            "text": "Of our gracious Saviour"
+          },
+          {
+            "dynamic": null,
+            "text": "Who from glory came;"
+          },
+          {
+            "dynamic": null,
+            "text": "Let the saints adore Him"
+          },
+          {
+            "dynamic": null,
+            "text": "For this wondrous Word,"
+          },
+          {
+            "dynamic": null,
+            "text": "Sealing our redemption"
+          },
+          {
+            "dynamic": null,
+            "text": "Through the crimson flood."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Come to Him believing,"
+          },
+          {
+            "dynamic": null,
+            "text": "Hearken to His call;"
+          },
+          {
+            "dynamic": null,
+            "text": "All from Him receiving,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yield to Him your all;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus will accept you"
+          },
+          {
+            "dynamic": null,
+            "text": "When to Him you flee;"
+          },
+          {
+            "dynamic": null,
+            "text": "He will grant His blessing more abundantly."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "More abundantly,"
+        },
+        {
+          "dynamic": null,
+          "text": "More abundantly,"
+        },
+        {
+          "dynamic": null,
+          "text": "“That they might have life"
+        },
+        {
+          "dynamic": null,
+          "text": "And more abundantly.”"
+        }
+      ]
+    }
+  },
+  "yoruba": {
+    "id": 755,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI ISE",
+    "meter": "11.11.11.11. & Ref.",
+    "title": "Emi wa ki won le ni iye, ani ki won le ni lopolopo.",
+    "scripture": "Jn. 10:10",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "O ha ngbekele Jesu n’gbogb’ona re?"
+          },
+          {
+            "dynamic": null,
+            "text": "O ha nd’otun lokan re lojojumo?"
+          },
+          {
+            "dynamic": null,
+            "text": "O ha j’om’eyin Re? ye oro Re wo."
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o fun o l’Emi Mimo lopolopo"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Fun oju rere Re, gbe oko Re ga,"
+          },
+          {
+            "dynamic": null,
+            "text": "Olugbala wa to t’orun sokale,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’awon ayanfe Re juba oro Re."
+          },
+          {
+            "dynamic": null,
+            "text": "Eni ra wa pada nipa eje Re"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Wa pelu igbagbo, wa je ipe Re"
+          },
+          {
+            "dynamic": null,
+            "text": "Eyin t’a mbukun, jowo ara yin fun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu, y’o gb’eni t’o sa wa sodo Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’O da ’bukun Re lu o lopolopo."
+          }
+        ]
+      }
+    ],
+    "chorus": {
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Lopolopo si, lopolopo si,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won le ni iye si lopolopo"
+        },
+        {
+          "dynamic": null,
+          "text": "Lopolopo si, lopolopo si,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki won le ni iye si lopolopo,"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "id": 342,
+  "type": "regular",
+  "english": {
+    "id": 342,
+    "language": "english",
+    "type": "regular",
+    "category": "THE RESURRECTION",
+    "meter": "C.M.",
+    "title": "I am telling, each, everyone",
+    "scripture": "Matt. 28:7",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I am telling, each, everyone"
+          },
+          {
+            "dynamic": null,
+            "text": "That He arose and lives"
+          },
+          {
+            "dynamic": null,
+            "text": "And He is in our midst here too"
+          },
+          {
+            "dynamic": null,
+            "text": "By His quick’ning spirit."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Tell it to your neighbour also"
+          },
+          {
+            "dynamic": null,
+            "text": "That they may rise with us"
+          },
+          {
+            "dynamic": null,
+            "text": "That light may shine all round about"
+          },
+          {
+            "dynamic": null,
+            "text": "Through all our days on earth."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "This world doth now have a foretaste"
+          },
+          {
+            "dynamic": null,
+            "text": "Of Father’s home to us"
+          },
+          {
+            "dynamic": null,
+            "text": "The new life that His grace imparts"
+          },
+          {
+            "dynamic": null,
+            "text": "Makes it an heav’nly place."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The way of the grave that He trod"
+          },
+          {
+            "dynamic": null,
+            "text": "Leads us on to the skies"
+          },
+          {
+            "dynamic": null,
+            "text": "Who ever follows His footsteps"
+          },
+          {
+            "dynamic": null,
+            "text": "Will go to Him in heaven."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "He is alive and here with us"
+          },
+          {
+            "dynamic": null,
+            "text": "To the ends of the world"
+          },
+          {
+            "dynamic": null,
+            "text": "And when we give this vile body"
+          },
+          {
+            "dynamic": null,
+            "text": "Back to the dust, in hope."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 342,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "AJINDE",
+    "meter": "C.M.",
+    "title": "E yara lo so fun awon omo ehin Re pe, O Jinde.",
+    "scripture": "Mat. 28:7.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mo wi fun olukuluku"
+          },
+          {
+            "dynamic": "f",
+            "text": "Pe, On ji, Osi ye;"
+          },
+          {
+            "dynamic": null,
+            "text": "O si wa larin wa pelu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa emi iye."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "E wi fun enikeji yin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki won ji pelu wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’imole k’o wa kakiri"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni gbogbo aye wa."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Nisisiyi aye yi ri"
+          },
+          {
+            "dynamic": null,
+            "text": "Bi ile Baba wa:"
+          },
+          {
+            "dynamic": null,
+            "text": "Iye titun ti On fun ni,"
+          },
+          {
+            "dynamic": null,
+            "text": "O so d’ile Baba."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Ona okun ti On ti rin"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu ni lo si orun;"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni t’o rin bi On ti rin."
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o d’odo Re l’orun."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "On ye, O si wa pelu wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni gbogbo aye yi;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ati nigbat’ a f ara wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’erupe ni ’reti."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "id": 3,
+  "type": "regular",
+  "english": {
+    "id": 3,
+    "language": "english",
+    "type": "regular",
+    "category": "MORNING HYMNS",
+    "meter": "L.M.",
+    "title": "Awake, my soul, and with the sun",
+    "scripture": "Ps 108:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Awake, my soul, and with the sun"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy daily stage of duty run;"
+          },
+          {
+            "dynamic": null,
+            "text": "Shake off dull sloth, and joyful rise,"
+          },
+          {
+            "dynamic": null,
+            "text": "To pay thy morning sacrifice."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Thy precious time misspent, redeem,"
+          },
+          {
+            "dynamic": null,
+            "text": "Each present day thy last esteem,"
+          },
+          {
+            "dynamic": null,
+            "text": "Improve thy talent with due care;"
+          },
+          {
+            "dynamic": null,
+            "text": "For the great day thyself prepare."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Let all thy converse be sincere,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy conscience as the noontide clear;"
+          },
+          {
+            "dynamic": null,
+            "text": "Think how all-seeing God thy ways"
+          },
+          {
+            "dynamic": null,
+            "text": "And all thy secret thoughts surveys."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "By influence of the light Divine"
+          },
+          {
+            "dynamic": null,
+            "text": "Let thy own light to others shine;"
+          },
+          {
+            "dynamic": null,
+            "text": "Reflect all Heav’n’s propitious rays"
+          },
+          {
+            "dynamic": null,
+            "text": "In ardent love and cheerful praise."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Wake, and lift up thyself, my heart"
+          },
+          {
+            "dynamic": null,
+            "text": "And with the angels bear thy part,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who all night long unwearied sing"
+          },
+          {
+            "dynamic": null,
+            "text": "High praise to the eternal King."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "I wake, I wake, ye heav’nly choir,"
+          },
+          {
+            "dynamic": null,
+            "text": "May your devotion me inspire,"
+          },
+          {
+            "dynamic": null,
+            "text": "That I, like you, my age may spend,"
+          },
+          {
+            "dynamic": null,
+            "text": "Like you may on my God attend."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 3,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN OWURO",
+    "meter": "L.M",
+    "title": "Emi tikara mi yio si ji ni kutukutu.",
+    "scripture": "OD 108:2",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ji Okan mi, ba orun ji,"
+          },
+          {
+            "dynamic": null,
+            "text": "Mura si ise ojo Re."
+          },
+          {
+            "dynamic": null,
+            "text": "Mase ilora, ji kutu."
+          },
+          {
+            "dynamic": null,
+            "text": "K’o san ‘gbese ebo oro"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ro gbogb’ojo t’o fi sofo"
+          },
+          {
+            "dynamic": null,
+            "text": "Bere si rere ‘se loni"
+          },
+          {
+            "dynamic": null,
+            "text": "Kiyesi ‘rin re l’aye yi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko si mura d’ojo nla ni."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "K’oro re gbogbo j’otito,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’okan re mo b’osan gangan"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo p’Olorun nso ona re"
+          },
+          {
+            "dynamic": null,
+            "text": "O mo ero ikoko re."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Nipa ‘mole ti nt’roun wa"
+          },
+          {
+            "dynamic": null,
+            "text": "Tan ‘mole na f’elomiran"
+          },
+          {
+            "dynamic": null,
+            "text": "Jeki ogo Olorun ‘han"
+          },
+          {
+            "dynamic": null,
+            "text": "Ninu ife at’orun yin"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Ji, gbonranu ‘wo okan mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Yan ipo re l’arin angeli’,"
+          },
+          {
+            "dynamic": null,
+            "text": "Awon ti won nkorin iyin"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni gbogbo igba s’Oba wa."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Mo ji, mo ji, ogun orun,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki isin yin s’okan mi ji,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ki nle lo ojo aye mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "Fun Olorun mi bi ti yin."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

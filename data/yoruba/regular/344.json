@@ -1,0 +1,99 @@
+{
+  "id": 344,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "AJINDE",
+  "meter": "8.8.6.D.",
+  "title": "Wo ti di igbekun ni igbekun LO",
+  "scripture": "OD. 68:18.",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Jesu t’Oku, k’Ogb’aye la"
+        },
+        {
+          "dynamic": null,
+          "text": "Jinde kuro ninu oku,"
+        },
+        {
+          "dynamic": null,
+          "text": "Nipa agbara Re;"
+        },
+        {
+          "dynamic": "ff",
+          "text": "A da sile lo wo iku,"
+        },
+        {
+          "dynamic": null,
+          "text": "O d’igbekun n’igbekun lo,"
+        },
+        {
+          "dynamic": "cr",
+          "text": "Oye, k’O ma kumo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Eyin om’Olorun, e wo"
+        },
+        {
+          "dynamic": null,
+          "text": "Olugbala ninu ogo;"
+        },
+        {
+          "dynamic": null,
+          "text": "O ti segun iku:"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma banuje, ma beru mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "O nio pese aye fun yin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Yio mu yin lo ‘le."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "O foju anu at’ife"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo awon ti O ra pada;"
+        },
+        {
+          "dynamic": null,
+          "text": "Awon ni ayo Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "O ri ayo at’ise won,"
+        },
+        {
+          "dynamic": null,
+          "text": "O bebe ki won le segun,"
+        },
+        {
+          "dynamic": "ff",
+          "text": "Ki won ba joba lae."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

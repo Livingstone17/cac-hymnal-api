@@ -1,0 +1,96 @@
+{
+  "id": 111,
+  "language": "english",
+  "type": "regular",
+  "category": "THE TRINITY",
+  "meter": "L.M.",
+  "title": "Father of Heaven, whose love profound",
+  "scripture": null,
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Father of Heaven, whose love profound"
+        },
+        {
+          "dynamic": null,
+          "text": "A ransom for our souls hath found"
+        },
+        {
+          "dynamic": null,
+          "text": "Before Thy Throne we sinners bend"
+        },
+        {
+          "dynamic": null,
+          "text": "To us thy pard’ning love extend"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Almighty Son, Incarnate Word"
+        },
+        {
+          "dynamic": null,
+          "text": "Our Prophet, Priest, Redeemer, Lord"
+        },
+        {
+          "dynamic": null,
+          "text": "Before Thy throne we sinners bend"
+        },
+        {
+          "dynamic": null,
+          "text": "To us thy saving grace extend"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Eternal Spirit by whose breath"
+        },
+        {
+          "dynamic": null,
+          "text": "The soul from sin and death released"
+        },
+        {
+          "dynamic": null,
+          "text": "Before Thy throne we sinners bend"
+        },
+        {
+          "dynamic": null,
+          "text": "To us thy quick’ning pow’r extend"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Almighty Father, Spirit, Son"
+        },
+        {
+          "dynamic": null,
+          "text": "Mysterious Godhead, Three in One"
+        },
+        {
+          "dynamic": null,
+          "text": "To us thy quick’ning pow’r extend"
+        },
+        {
+          "dynamic": null,
+          "text": "Grace, pardon, life, to us extend"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

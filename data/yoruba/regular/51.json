@@ -1,0 +1,117 @@
+{
+  "id": 51,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "S.M",
+  "title": "Yio si dabi imole oro nigbati orun ba la ati ti ko ni kuku.",
+  "scripture": "II Sam. 23:4",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "O jo mole l’eyi,"
+        },
+        {
+          "dynamic": "Mf",
+          "text": "Ki ‘mole wa loni,"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "‘Wo orun ran s’okunkun wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o si le oru lo."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ojo ‘simi l’eyi"
+        },
+        {
+          "dynamic": "Mf",
+          "text": "S’agbara wa d’otun"
+        },
+        {
+          "dynamic": "Di",
+          "text": "S’ori aibalo aya wa"
+        },
+        {
+          "dynamic": "Mp",
+          "text": "Se ‘ri itura Re."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ojo alafia,"
+        },
+        {
+          "dynamic": "Mf",
+          "text": "F’alafia fun wa:"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "Da iyapa gbogbo duro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si mu ija kuro."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "Ojo adura ni;"
+        },
+        {
+          "dynamic": "Mf",
+          "text": "K’aye sunmo orun;"
+        },
+        {
+          "dynamic": "Cr",
+          "text": "Gb’okan wa s’oke sodo Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Si pade wa nihin."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Oba Ojo l’eyi;"
+        },
+        {
+          "dynamic": "Mf",
+          "text": "Fun wa ni isoji;"
+        },
+        {
+          "dynamic": "Ff",
+          "text": "Ji oku okan wa s’ife;"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Wo asegun iku."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

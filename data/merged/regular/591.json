@@ -1,0 +1,280 @@
+{
+  "id": 591,
+  "type": "regular",
+  "english": {
+    "id": 591,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER & SUPPLICATION",
+    "meter": "C.M.",
+    "title": "O help us Lord! each hour of need",
+    "scripture": "Psalm 121:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O help us Lord! each hour of need"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy heav'nly succour give"
+          },
+          {
+            "dynamic": null,
+            "text": "Help us in thought and word and deed"
+          },
+          {
+            "dynamic": null,
+            "text": "Each hour on earth we live."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O help us when our spirits bleed"
+          },
+          {
+            "dynamic": null,
+            "text": "With contrite anguish sore"
+          },
+          {
+            "dynamic": null,
+            "text": "And when our hearts are cold and dead"
+          },
+          {
+            "dynamic": null,
+            "text": "O help us Lord, the more."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O help us through the pray’r of faith"
+          },
+          {
+            "dynamic": null,
+            "text": "More firmly to believe"
+          },
+          {
+            "dynamic": null,
+            "text": "For still the more the servant hath"
+          },
+          {
+            "dynamic": null,
+            "text": "The more shall be received."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "When we as strangers come to Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "When we prostrate to Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "The crumbs that dropped from Thy table"
+          },
+          {
+            "dynamic": null,
+            "text": "Are sufficient for us."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "But Thou who art merciful God"
+          },
+          {
+            "dynamic": null,
+            "text": "Will give in abundance"
+          },
+          {
+            "dynamic": null,
+            "text": "The crumbs that dropped from Thy table"
+          },
+          {
+            "dynamic": null,
+            "text": "Becomes our joy and light."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O help us, Jesus, from on high"
+          },
+          {
+            "dynamic": null,
+            "text": "We know no help but Thee"
+          },
+          {
+            "dynamic": null,
+            "text": "O help us to live and to die"
+          },
+          {
+            "dynamic": null,
+            "text": "As Thine in heav’n to be."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 591,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ADURA & IPARI ISIN",
+    "meter": "C.M.",
+    "title": "Emi o gbe oju mi si ori oke wonni nibiti iranlowo mi ti nwa.",
+    "scripture": "OD. 121:1",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ran wa lowo, Oluwa wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Li akoko aini;"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ero, l’oro ati n’ise,"
+          },
+          {
+            "dynamic": null,
+            "text": "Li ojo wa gbogbo."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "p",
+            "text": "Nigbati irobinuje"
+          },
+          {
+            "dynamic": null,
+            "text": "Mu k’okan wa gbogbe,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’okan wa si tutu si O"
+          },
+          {
+            "dynamic": null,
+            "text": "Jowo, ran wa lowo."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Mu ki igbagbo wa po si,"
+          },
+          {
+            "dynamic": null,
+            "text": "Nipa adura wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "B’igbagbo wa ba ti po to,"
+          },
+          {
+            "dynamic": null,
+            "text": "Be ni a o ri gba to."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "B’awa’do Re bi alejo,"
+          },
+          {
+            "dynamic": null,
+            "text": "T’a wole, t’antoro."
+          },
+          {
+            "dynamic": null,
+            "text": "Erun ori tabili Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iba eyini to."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Sugbon, Oluwa alanu,"
+          },
+          {
+            "dynamic": null,
+            "text": "O kio s’aifun wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Erun ori tabili Re"
+          },
+          {
+            "dynamic": null,
+            "text": "J’ayo, ’mole iye."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Ran wa lowo lat’ oke wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ao ni ’ranwo miran;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ran wa lowo k’a je Tire"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ aye ati l’orun."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "id": 938,
+  "type": "regular",
+  "english": {
+    "id": 938,
+    "language": "english",
+    "type": "regular",
+    "category": "DEATH & BURIAL",
+    "meter": "7.7.7.7.8.8.",
+    "title": "Now the laborer’s task is o’er",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Now the laborer’s task is o’er;"
+          },
+          {
+            "dynamic": null,
+            "text": "Now the battle day is past;"
+          },
+          {
+            "dynamic": null,
+            "text": "Now upon the farther shore"
+          },
+          {
+            "dynamic": null,
+            "text": "Lands the voyager at last."
+          },
+          {
+            "dynamic": null,
+            "text": "Father, in Thy gracious keeping"
+          },
+          {
+            "dynamic": null,
+            "text": "Leave we now Thy servant sleeping."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There the tears of earth are dried;"
+          },
+          {
+            "dynamic": null,
+            "text": "There its hidden things are clear;"
+          },
+          {
+            "dynamic": null,
+            "text": "There the work of life is tried"
+          },
+          {
+            "dynamic": null,
+            "text": "By a juster Judge than here."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There the Shepherd, bringing home"
+          },
+          {
+            "dynamic": null,
+            "text": "Many a lamb forlorn and strayed,"
+          },
+          {
+            "dynamic": null,
+            "text": "Shelters each, no more to roam,"
+          },
+          {
+            "dynamic": null,
+            "text": "Where the wolf can ne’er invade."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There the sinful souls, that turn"
+          },
+          {
+            "dynamic": null,
+            "text": "To the cross their dying eyes,"
+          },
+          {
+            "dynamic": null,
+            "text": "All the love of Christ shall learn"
+          },
+          {
+            "dynamic": null,
+            "text": "At His feet in Paradise."
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "There no more the powers of hell"
+          },
+          {
+            "dynamic": null,
+            "text": "Can prevail to mar their peace;"
+          },
+          {
+            "dynamic": null,
+            "text": "Christ the Lord shall guard them well,"
+          },
+          {
+            "dynamic": null,
+            "text": "He Who died for their release."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "“Earth to earth, and dust to dust,”"
+          },
+          {
+            "dynamic": null,
+            "text": "Calmly now the words we say;"
+          },
+          {
+            "dynamic": null,
+            "text": "Left behind, we wait in trust"
+          },
+          {
+            "dynamic": null,
+            "text": "For the resurrection day."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 938,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IKÚ, ISINKU ATI IRETI AJINDE",
+    "meter": "7.7.7.7.",
+    "title": "Li owo Re ni mo fi emi mi le.",
+    "scripture": "OD. 31:5.",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Lala alagba se tan;"
+          },
+          {
+            "dynamic": null,
+            "text": "Ojo ogun ti pari;"
+          },
+          {
+            "dynamic": "cr",
+            "text": "L’ebute jinjin rere"
+          },
+          {
+            "dynamic": null,
+            "text": "Ni oko re ti gun si,"
+          },
+          {
+            "dynamic": null,
+            "text": "Baba l’abe itoju Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "L’awa f’iranse Re yi si."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "N’ibe l’are won l’ekun"
+          },
+          {
+            "dynamic": null,
+            "text": "Nibe, won m’ohun gbogbo"
+          },
+          {
+            "dynamic": "di",
+            "text": "Onidajo ododo"
+          },
+          {
+            "dynamic": null,
+            "text": "Ndan se aye wo nibe."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Nibe l’Olus’agutan"
+          },
+          {
+            "dynamic": null,
+            "text": "Nko awon agutan lo,"
+          },
+          {
+            "dynamic": "di",
+            "text": "Nibe l’o ndabobo won,"
+          },
+          {
+            "dynamic": null,
+            "text": "Koriko ko le de ’be."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Nibe l’awon elese,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ti nteju m’agbelebu"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Y’o mo ife Kristi tan"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ese Re ni Paradise"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Nibe l’agbara Esu,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko le b’ayo won je mo"
+          },
+          {
+            "dynamic": null,
+            "text": "Kristi Jesu sa nso nwon"
+          },
+          {
+            "dynamic": null,
+            "text": "On t’o lu fun’dande won."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "pp",
+            "text": "“Erupe fun erupe’’"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ede wa, nisisiyi;"
+          },
+          {
+            "dynamic": null,
+            "text": "A te sile lati sun"
+          },
+          {
+            "dynamic": "cr",
+            "text": "Titi d’ojo ajinde."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

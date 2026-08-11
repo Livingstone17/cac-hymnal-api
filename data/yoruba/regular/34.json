@@ -1,0 +1,131 @@
+{
+  "id": 34,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN ALE",
+  "meter": "7.7.7.7.4 &  Ref",
+  "title": "Emi o gbe leke, nitori ti o mo oruko mi.",
+  "scripture": "OD 91:14",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Orun ti de iwo re,"
+        },
+        {
+          "dynamic": null,
+          "text": "‘simi nt’orun bo w’aye;"
+        },
+        {
+          "dynamic": null,
+          "text": "Wa ka josin bi ale"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ntan ‘na fitila re"
+        },
+        {
+          "dynamic": null,
+          "text": "Loju sanma"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Oluwa iye, labe"
+        },
+        {
+          "dynamic": null,
+          "text": "Orun ti se ‘bugbe Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ko awa ti nw’oju Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Jo sin’agbo ife Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Wo mbe n’tosi."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Bi ile si ti nsu lo,"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Wo t’o f’ife d’aye mu"
+        },
+        {
+          "dynamic": null,
+          "text": "L’okan wa nwa, rekoja"
+        },
+        {
+          "dynamic": null,
+          "text": "Ogo at’ewa ‘rawo"
+        },
+        {
+          "dynamic": null,
+          "text": "To boju Re."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Gba irawo at’osan,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’oru ki o si mo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Oluwa awon agenl’,"
+        },
+        {
+          "dynamic": null,
+          "text": "Je kari ‘mole aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki okun pin."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "Mp",
+        "text": "Mimo, mimo, mimo Oba Ogo,"
+      },
+      {
+        "dynamic": null,
+        "text": "Torun-taye kun fun O,"
+      },
+      {
+        "dynamic": "F",
+        "text": "Torun-taye l’o nyin O,"
+      },
+      {
+        "dynamic": null,
+        "text": "Oga ogo"
+      }
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "id": 134,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ADETI OLUWA",
+  "meter": "5.7.6.4. Ref.",
+  "title": "Wo o, oko iyawo mbo.",
+  "scripture": "Mat 25:6",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Oko’yawode!"
+        },
+        {
+          "dynamic": null,
+          "text": "’Yawo Od’agutan dide!"
+        },
+        {
+          "dynamic": null,
+          "text": "A gbo igbe l’oru,"
+        },
+        {
+          "dynamic": null,
+          "text": "Dide, ye sun!"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Ase ’yawo"
+        },
+        {
+          "dynamic": null,
+          "text": "Se tan, mura sile;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ki o ba le wonu"
+        },
+        {
+          "dynamic": null,
+          "text": "Paradise."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "D’iju s’aye"
+        },
+        {
+          "dynamic": null,
+          "text": "Ati ona re gbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Dide yara jade"
+        },
+        {
+          "dynamic": null,
+          "text": "LO pade Re"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Dide korin,"
+        },
+        {
+          "dynamic": null,
+          "text": "Isegun re bere."
+        },
+        {
+          "dynamic": null,
+          "text": "A n’omije re mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "’Banuje tan."
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "f",
+        "text": "Wo! oko iyawo de,"
+      },
+      {
+        "dynamic": null,
+        "text": "Wo! oko iyawo de,"
+      },
+      {
+        "dynamic": null,
+        "text": "Wo! oko iyawo de,"
+      },
+      {
+        "dynamic": null,
+        "text": "Jade lo pade Re!"
+      }
+    ]
+  }
+}

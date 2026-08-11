@@ -1,0 +1,122 @@
+{
+  "id": 452,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ÌHÌNRERE ÀTI ÌJỌ",
+  "meter": "7.7.9.7.7.10. & Ref.",
+  "title": "Kiyesii, Igboran sanju ebo lo.",
+  "scripture": "I Sam. 15:22",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "B’Olorun Oba orun ."
+        },
+        {
+          "dynamic": null,
+          "text": "Ti ma nsoro n’igba ni;"
+        },
+        {
+          "dynamic": null,
+          "text": "O tun ba wa soro be loni"
+        },
+        {
+          "dynamic": null,
+          "text": "Arakunrin oto ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun t’O ba wi fun o;"
+        },
+        {
+          "dynamic": null,
+          "text": "Ohun kan l’aigbodo-mase: Gboran."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "cr",
+          "text": "Bi o ba je t’Oluwa"
+        },
+        {
+          "dynamic": null,
+          "text": "Onilati gbo tire,"
+        },
+        {
+          "dynamic": null,
+          "text": "Kos’onu ’hinrere miran mo"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma sa ase Re ti"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma si se lo oro Re,"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Gbat’Olugbala ba nsoro, sa Gbo."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Bi o ba fe ni ipin"
+        },
+        {
+          "dynamic": null,
+          "text": "Ni ’lu daradara ni"
+        },
+        {
+          "dynamic": null,
+          "text": "Leyin aye wa buburu yi;"
+        },
+        {
+          "dynamic": null,
+          "text": "Bi o ko tile m’ona,"
+        },
+        {
+          "dynamic": null,
+          "text": "Krist’ y’o wipe, “tele Mi”"
+        },
+        {
+          "dynamic": null,
+          "text": "Igbagbo yo si wipe, \"sa gboran”"
+        }
+      ]
+    }
+  ],
+  "chorus": {
+    "lines": [
+      {
+        "dynamic": "mp",
+        "text": "Sa gboran, sa gborin"
+      },
+      {
+        "dynamic": null,
+        "text": "Eyi ni ’fe Re."
+      },
+      {
+        "dynamic": null,
+        "text": "’Gbat’ O ba ranse si o,"
+      },
+      {
+        "dynamic": null,
+        "text": "Ohun kan ni ki o se"
+      },
+      {
+        "dynamic": null,
+        "text": "Sa gboran, sa gbornn"
+      }
+    ]
+  }
+}

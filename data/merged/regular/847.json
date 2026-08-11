@@ -1,0 +1,196 @@
+{
+  "id": 847,
+  "type": "regular",
+  "english": {
+    "id": 847,
+    "language": "english",
+    "type": "regular",
+    "category": "PRAYER AND SUPPLICATION",
+    "meter": "C.M.",
+    "title": "My sufferings all to Thee are known",
+    "scripture": "Isa 53:4",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "My sufferings all to Thee are known"
+          },
+          {
+            "dynamic": null,
+            "text": "Tempted in every point like me"
+          },
+          {
+            "dynamic": null,
+            "text": "Regard my grief regard Thy own"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesus remember Calvary."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Art Thou not touched with human woe?"
+          },
+          {
+            "dynamic": null,
+            "text": "Hath pity left the Son of Man?"
+          },
+          {
+            "dynamic": null,
+            "text": "Dost Thou not all my sorrows know"
+          },
+          {
+            "dynamic": null,
+            "text": "And claim a share in all my pain?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Have I not heard, have I not known"
+          },
+          {
+            "dynamic": null,
+            "text": "That Thou the everlasting Lord"
+          },
+          {
+            "dynamic": null,
+            "text": "Whom heav’n and earth their Maker own"
+          },
+          {
+            "dynamic": null,
+            "text": "Art always faithful to Thy word?"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The day of small feeble things"
+          },
+          {
+            "dynamic": null,
+            "text": "I know Thou never wilt despise"
+          },
+          {
+            "dynamic": null,
+            "text": "I know with healing in His wings"
+          },
+          {
+            "dynamic": null,
+            "text": "The Sun of righteousness shall rise."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 847,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "IGBAGBO ATI IGBEKELE",
+    "meter": "L.M.",
+    "title": "Loto o ti ru ibinuje wa, O si gbe ikanu wa lo.",
+    "scripture": "Isa. 53:4",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "cr",
+            "text": "Gbogbo iya mi n’Iwo mo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Iwo t’a danwo bi emi;"
+          },
+          {
+            "dynamic": "mp",
+            "text": "Wo ’kanu mi, wo ’kanu Re,"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu, K’O ranti Kalfari!"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O ko ha mo osi eda?"
+          },
+          {
+            "dynamic": null,
+            "text": "Kristi ha d’ekun anu se?"
+          },
+          {
+            "dynamic": "p",
+            "text": "O ko ha mo’banuje mi,"
+          },
+          {
+            "dynamic": null,
+            "text": "O ko ha pin n’nu ’rora mi?"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Nko ha ti gbo, nko ha ti mo"
+          },
+          {
+            "dynamic": null,
+            "text": "Pe, Oluwa ayeraye"
+          },
+          {
+            "dynamic": null,
+            "text": "T’orun at’aye jewo Re"
+          },
+          {
+            "dynamic": null,
+            "text": "A ma mu ileri Re se?"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Emi mo pe ’Wo ki o gan"
+          },
+          {
+            "dynamic": null,
+            "text": "A-ko-bere ’se igbala;"
+          },
+          {
+            "dynamic": null,
+            "text": "Mo mo pe Orun ododo"
+          },
+          {
+            "dynamic": null,
+            "text": "Y’o la pelu ’mularada."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

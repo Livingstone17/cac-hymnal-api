@@ -1,0 +1,196 @@
+{
+  "id": 449,
+  "type": "regular",
+  "english": {
+    "id": 449,
+    "language": "english",
+    "type": "regular",
+    "category": "INVITATION",
+    "meter": null,
+    "title": "Sinner, do come to the Saviour",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Sinner, do come to the Saviour,"
+          },
+          {
+            "dynamic": null,
+            "text": "Who has come to save your soul,"
+          },
+          {
+            "dynamic": null,
+            "text": "Your pain He bore on His body,"
+          },
+          {
+            "dynamic": null,
+            "text": "When He suffered in your place."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Eternal God is the one, who"
+          },
+          {
+            "dynamic": null,
+            "text": "Gave of His spirit to you;"
+          },
+          {
+            "dynamic": null,
+            "text": "Heaven and earth shall pass away,"
+          },
+          {
+            "dynamic": null,
+            "text": "But God lives for ever more."
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Before your days here are ended,"
+          },
+          {
+            "dynamic": null,
+            "text": "Before death, your eyelids close,"
+          },
+          {
+            "dynamic": null,
+            "text": "Hasten and seek for your Saviour,"
+          },
+          {
+            "dynamic": null,
+            "text": "Now before it is too late."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Hear how His voice sweetly calls you,"
+          },
+          {
+            "dynamic": null,
+            "text": "“Sinner, do come unto me”;"
+          },
+          {
+            "dynamic": null,
+            "text": "Bring to me your burden of sin,"
+          },
+          {
+            "dynamic": null,
+            "text": "Have hope, believe, do not fear."
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 449,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ÌHÌNRERE ÀTI ÌJỌ",
+    "meter": "8.7.8.7.",
+    "title": "Oluwa wipe, wa nisisiyi Bi nyin ba ri bi ododo, nwon fun bi sno.",
+    "scripture": "Isa. 1:18",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "f",
+            "text": "Elese wa sodo"
+          },
+          {
+            "dynamic": null,
+            "text": "Jesu Eni t’o wa gba o la;"
+          },
+          {
+            "dynamic": null,
+            "text": "Eni t’o gbe ara re wo"
+          },
+          {
+            "dynamic": null,
+            "text": "Lati ru irora re."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Olodumare ni Eni"
+          },
+          {
+            "dynamic": null,
+            "text": "T’o fi emi Re fun o;"
+          },
+          {
+            "dynamic": null,
+            "text": "Orun at’aye y’o koja"
+          },
+          {
+            "dynamic": null,
+            "text": "Sugbon On wa titi lae"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Ki ojo aye re to pin,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’iku to p’oju re de,"
+          },
+          {
+            "dynamic": "p",
+            "text": "Yara, wa Olugbala re,"
+          },
+          {
+            "dynamic": "f",
+            "text": "K’akoko na to koja."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Gbo b’ohun Re ti nkepe o,"
+          },
+          {
+            "dynamic": null,
+            "text": "“Elese wa sodo Mi"
+          },
+          {
+            "dynamic": null,
+            "text": "Ko eru re na to Mi wa;"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbagbo, reti, ma beru’’"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

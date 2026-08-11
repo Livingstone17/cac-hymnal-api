@@ -1,0 +1,96 @@
+{
+  "id": 58,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN IYIN",
+  "meter": "L.M",
+  "title": "Awon ne emi o si mu wa si oke mimo Mi, emi o si mu inu won dun, ninu ile Adua mi.",
+  "scripture": "Isa. 56:7",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ayo l’ojo ‘simi fun mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’agogo at’iwasu;"
+        },
+        {
+          "dynamic": "P",
+          "text": "Gbat’a ba mi n’nu ‘banuje"
+        },
+        {
+          "dynamic": "Mf",
+          "text": "Awon l’o nmu inu mi dun"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ayo si ni wakati na"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mo lo n’nu agbala Re;"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati mo adun adura"
+        },
+        {
+          "dynamic": null,
+          "text": "Lati gba manna oro Re"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Ayo ni idahun “Amin”"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o gba gbogbo ile na kan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Lekokan l’o ndun t’o nrole,"
+        },
+        {
+          "dynamic": null,
+          "text": "O nkoja lo sodo Baba"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "B’aye fe f’agbara de mi"
+        },
+        {
+          "dynamic": null,
+          "text": "Mo ise ijo mefa re;"
+        },
+        {
+          "dynamic": "mf",
+          "text": "Oluwa, jo, tu ide na,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o so okan mi d’ominira"
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

@@ -1,0 +1,117 @@
+{
+  "id": 703,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "IGBAGBO ATI ISE",
+  "meter": "C.M.",
+  "title": "Beni Oluwa, iwo mo pe, mo feran Re.",
+  "scripture": "Jn. 21:15",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "Olugbala mi, ife Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Ha tobi be si mi?"
+        },
+        {
+          "dynamic": null,
+          "text": "Wo, mo fife mi, okan mi,"
+        },
+        {
+          "dynamic": null,
+          "text": "At’aya mi fun O."
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Mo fe O nitori ’toye"
+        },
+        {
+          "dynamic": null,
+          "text": "Ti mo ri ninu Re,"
+        },
+        {
+          "dynamic": "p",
+          "text": "Mo fe O nitori iya"
+        },
+        {
+          "dynamic": null,
+          "text": "T’o kun fun iyonu."
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Bi iwo ti je Olorun"
+        },
+        {
+          "dynamic": null,
+          "text": "T’a f’ogo de lade;"
+        },
+        {
+          "dynamic": "di",
+          "text": "Iwo ko ko awo eeyan"
+        },
+        {
+          "dynamic": null,
+          "text": "O f’ara da iya."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": "p",
+          "text": "’Wo je k’abi O l’eniyan,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sugbon ’Wo ko l’ese;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "K’a wa le ri b’lwo ti ri,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a le se b’O ti se."
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "K’a dabi Re ninu ife;"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ewa ore-ofe;"
+        },
+        {
+          "dynamic": "cr",
+          "text": "B’a ti nwoju Re, k’ama lo"
+        },
+        {
+          "dynamic": null,
+          "text": "L’at’ ogo de ogo."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}

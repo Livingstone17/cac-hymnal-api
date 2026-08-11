@@ -1,0 +1,296 @@
+{
+  "id": 28,
+  "type": "regular",
+  "english": {
+    "id": 28,
+    "language": "english",
+    "type": "regular",
+    "category": "EVENING HYMNS",
+    "meter": null,
+    "title": "O Saviour, bless us ere we go",
+    "scripture": null,
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Saviour, bless us ere we go,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy word into our minds instill,"
+          },
+          {
+            "dynamic": null,
+            "text": "And make our lukewarm hearts to glow"
+          },
+          {
+            "dynamic": null,
+            "text": "With lowly love and fervent will,"
+          },
+          {
+            "dynamic": null,
+            "text": "Through life’s long day and death’s dark night"
+          },
+          {
+            "dynamic": null,
+            "text": "O gentle Jesus, be our light"
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "The day is gone, its hours have run"
+          },
+          {
+            "dynamic": null,
+            "text": "And Thou hast taken count of all,"
+          },
+          {
+            "dynamic": null,
+            "text": "The scanty triumphs grace hath won"
+          },
+          {
+            "dynamic": null,
+            "text": "The broken vow, the frequent fall"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Forgive us, Lord; year give us joy"
+          },
+          {
+            "dynamic": null,
+            "text": "Sweet fear, and sober liverty,"
+          },
+          {
+            "dynamic": null,
+            "text": "And loving hears without alloy"
+          },
+          {
+            "dynamic": null,
+            "text": "That only long to be like Thee"
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "Labour is sweet, for Thou hast toil’d"
+          },
+          {
+            "dynamic": null,
+            "text": "And care is light, for Thou has cared:"
+          },
+          {
+            "dynamic": null,
+            "text": "Let not our works with self be soil’d"
+          },
+          {
+            "dynamic": null,
+            "text": "Nor in unsimple ways ensnared"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "For all we love, the poor, the sad"
+          },
+          {
+            "dynamic": null,
+            "text": "The sinful, uto Thee we call"
+          },
+          {
+            "dynamic": null,
+            "text": "Oh let Thy mercy make us glad;"
+          },
+          {
+            "dynamic": null,
+            "text": "Thou art our saviour and our all"
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": null,
+            "text": "O Saviour, bless us, night is come,"
+          },
+          {
+            "dynamic": null,
+            "text": "Thy holy Presence with us be,"
+          },
+          {
+            "dynamic": null,
+            "text": "Good angles watch bout our home,"
+          },
+          {
+            "dynamic": null,
+            "text": "And we are one day nearer Thee"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  },
+  "yoruba": {
+    "id": 28,
+    "language": "yoruba",
+    "type": "regular",
+    "category": "ORIN ALE",
+    "meter": "8.8.8.D",
+    "title": "Nitori Oluwa yio je imole ainipekun Fun O.",
+    "scripture": "Isa. 60:20",
+    "stanzas": [
+      {
+        "no": 1,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu, bukun wa k’a to lo,"
+          },
+          {
+            "dynamic": null,
+            "text": "Gbin oro Re si wa lokan;"
+          },
+          {
+            "dynamic": null,
+            "text": "K’o si mu k’ife gbigbona"
+          },
+          {
+            "dynamic": null,
+            "text": "Kun okan ilowowo wa,"
+          },
+          {
+            "dynamic": "Cr",
+            "text": "Nigba yiye at’iku wa,"
+          },
+          {
+            "dynamic": "P",
+            "text": "Jesu jare, se ‘mole wa."
+          }
+        ]
+      },
+      {
+        "no": 2,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Ile ti su, orun ti wo,"
+          },
+          {
+            "dynamic": null,
+            "text": "‘Wo si ti siro iwa wa,"
+          },
+          {
+            "dynamic": null,
+            "text": "Die nisegun wa loni,,"
+          },
+          {
+            "dynamic": null,
+            "text": "Isubu wa lo p’apoju"
+          }
+        ]
+      },
+      {
+        "no": 3,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu, dariji wa, fun wa"
+          },
+          {
+            "dynamic": null,
+            "text": "L’ayo ati eru mimo"
+          },
+          {
+            "dynamic": null,
+            "text": "At’okan ti ko l’abawon,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ka ba le jo Ol’ajo tan."
+          }
+        ]
+      },
+      {
+        "no": 4,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "Lala dun, tori’Wo se ri;"
+          },
+          {
+            "dynamic": null,
+            "text": "Aniyan fere, O se ri,"
+          },
+          {
+            "dynamic": null,
+            "text": "Ma je k’a gbo t’ara nikan,"
+          },
+          {
+            "dynamic": null,
+            "text": "K’a ma bo sinu idewo"
+          }
+        ]
+      },
+      {
+        "no": 5,
+        "lines": [
+          {
+            "dynamic": "mp",
+            "text": "A mbe O ‘awon alaini,"
+          },
+          {
+            "dynamic": null,
+            "text": "F’elese at’awon t’a fe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Je ki anu Re mu wa yo,"
+          },
+          {
+            "dynamic": null,
+            "text": "‘wo Jesu l’ohun gbogbo wa."
+          }
+        ]
+      },
+      {
+        "no": 6,
+        "lines": [
+          {
+            "dynamic": "mf",
+            "text": "Jesu bukun wa, ile su,"
+          },
+          {
+            "dynamic": null,
+            "text": "Tikara Re, wa ba wa gbe,"
+          },
+          {
+            "dynamic": null,
+            "text": "Angel’ ere nso ile wa"
+          },
+          {
+            "dynamic": null,
+            "text": "A tun f’ojo kan sunmo O"
+          }
+        ]
+      }
+    ],
+    "chorus": null
+  }
+}

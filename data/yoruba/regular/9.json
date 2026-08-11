@@ -1,0 +1,157 @@
+{
+  "id": 9,
+  "language": "yoruba",
+  "type": "regular",
+  "category": "ORIN OWURO",
+  "meter": "7.7.7.7.3",
+  "title": "Ohun mi ni Iwo o gbo li owuro, Oluwa.",
+  "scripture": "OD 5:3",
+  "stanzas": [
+    {
+      "no": 1,
+      "lines": [
+        {
+          "dynamic": "f",
+          "text": "Jesu, Orun ododo,"
+        },
+        {
+          "dynamic": null,
+          "text": "Iwo imole ife"
+        },
+        {
+          "dynamic": null,
+          "text": "‘Gbati ‘mole Owuro,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ba nt’ila orun tan wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Tan ‘mole ododo Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Yi wa ka"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "lines": [
+        {
+          "dynamic": "mp",
+          "text": "Gege be iri ti nse,"
+        },
+        {
+          "dynamic": null,
+          "text": "S’ori eweko gbogbo,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’Emi ore-ofe Re"
+        },
+        {
+          "dynamic": null,
+          "text": "S’o okan wa di otun,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ro ojo ibukun Re"
+        },
+        {
+          "dynamic": "p",
+          "text": "Sori Wa"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "lines": [
+        {
+          "dynamic": "mf",
+          "text": "B’imole orun ti nran,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’imole ife Tire"
+        },
+        {
+          "dynamic": null,
+          "text": "Si ma gbona l’okan wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "K’o si mu wa l’ara ya"
+        },
+        {
+          "dynamic": null,
+          "text": "K’a le ma f’ayo sin O."
+        },
+        {
+          "dynamic": null,
+          "text": "L’aye wa."
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Amona ireti wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Ma fi wa sile titi,"
+        },
+        {
+          "dynamic": null,
+          "text": "Fi wa s’abe iso Re"
+        },
+        {
+          "dynamic": null,
+          "text": "Titi opin emi wa,"
+        },
+        {
+          "dynamic": null,
+          "text": "Sin wa la ajo wa ja"
+        },
+        {
+          "dynamic": null,
+          "text": "S’ile wa"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "lines": [
+        {
+          "dynamic": null,
+          "text": "Ma to wa l’ona toro"
+        },
+        {
+          "dynamic": null,
+          "text": "L’ojo aye wa gbogbo"
+        },
+        {
+          "dynamic": null,
+          "text": "Sin wa la ekun re ja,"
+        },
+        {
+          "dynamic": null,
+          "text": "Mu wa de ‘le ayo na"
+        },
+        {
+          "dynamic": "cr",
+          "text": "K’a le ba won mimo gba"
+        },
+        {
+          "dynamic": "p",
+          "text": "Isimi."
+        }
+      ]
+    }
+  ],
+  "chorus": null
+}
