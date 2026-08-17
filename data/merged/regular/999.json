@@ -141,9 +141,9 @@
     "id": 999,
     "language": "yoruba",
     "type": "regular",
-    "category": "ISE ONIGBAGBO",
+    "category": "ISINKU",
     "meter": null,
-    "title": "E ma sowo titi emi ofide",
+    "title": "Iwo ha n'idakoro t'o daju",
     "scripture": "Luk 19:13",
     "stanzas": [
       {
@@ -151,19 +151,19 @@
         "lines": [
           {
             "dynamic": "mp",
-            "text": "Un o ha lo ni owo ofo?"
+            "text": "Iwo ha n'idakoro t'o daju?"
           },
           {
             "dynamic": null,
-            "text": "Ki nlo pade Jesu be?"
+            "text": "Ninu irumi at'iji aiye"
           },
           {
             "dynamic": null,
-            "text": "Nko iti eise ojo kan fun"
+            "text": "Nigbati ikun omi ba dide"
           },
           {
             "dynamic": null,
-            "text": "Nko iti mu enikan wa."
+            "text": "Idakoro re ha le duro"
           }
         ]
       },
@@ -172,19 +172,19 @@
         "lines": [
           {
             "dynamic": "mp",
-            "text": "Iku ko lo nderuba mi"
+            "text": "A ti gunle s'ebute isinmi"
           },
           {
             "dynamic": null,
-            "text": "Tori Jesu ti gba mi"
+            "text": "Kos'ewu a mbe lowo Oluwa"
           },
           {
             "dynamic": null,
-            "text": "Pe mo nlo ni owo ofo"
+            "text": "Okun ife t'o fi fa wa mora"
           },
           {
             "dynamic": null,
-            "text": "Iro yi mb'okan mi je."
+            "text": "Kosi iji ti o le fa ja"
           }
         ]
       },
@@ -193,19 +193,19 @@
         "lines": [
           {
             "dynamic": "mp",
-            "text": "A! akoko ti mo sonu"
+            "text": "A duro sinsin kosi eru mo"
           },
           {
             "dynamic": null,
-            "text": "Mba le pe won pada bo"
+            "text": "Awon ota wa ni oju y'o ti"
           },
           {
             "dynamic": null,
-            "text": "Mba fi won fun Oluwa mi"
+            "text": "Kosi igbi t'o le ba wa l'eru"
           },
           {
             "dynamic": null,
-            "text": "Ife Re ni mo fe se"
+            "text": "Awa n'idakoro t'o daju"
           }
         ]
       },
@@ -214,19 +214,19 @@
         "lines": [
           {
             "dynamic": "mp",
-            "text": "Enyin mimo, tara sise"
+            "text": "Bi a tile nrin l'ojiji iku"
           },
           {
             "dynamic": null,
-            "text": "Sise,'gbati se osan"
+            "text": "Riru omi ko le bo wa mole"
           },
           {
             "dynamic": null,
-            "text": "Ki igbe aye yin to pin"
+            "text": "Krist' Apata wa y'o mu wa laja"
           },
           {
             "dynamic": null,
-            "text": "So eso fun Oluwa."
+            "text": "On ni idakoro 'reti wa"
           }
         ]
       }
@@ -235,19 +235,19 @@
       "lines": [
         {
           "dynamic": "p",
-          "text": "Un o ha lo ni owo ofo?"
+          "text": "idakoro mbe fun okan wa"
         },
         {
           "dynamic": null,
-          "text": "Un o ha pade Jesu be?"
+          "text": "B'o ti wu ki iji na le to"
         },
         {
           "dynamic": null,
-          "text": "Ko si eso kan lowo mi"
+          "text": "Jesu l'Apata ti ko le ye"
         },
         {
           "dynamic": null,
-          "text": "Ti mo le mu pade Re?"
+          "text": "Lor'Apata ife Re l'a nduro"
         }
       ]
     }
