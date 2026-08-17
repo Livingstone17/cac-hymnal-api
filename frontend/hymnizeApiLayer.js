@@ -1,5 +1,5 @@
 const DEFAULT_CDN_BASE =
-  "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/cac-hymnal-data@main/data";
+  "https://cdn.jsdelivr.net/gh/livingstone17/cac-hymnal-api@main/data";
 
 export function createHymnalApi({
   baseUrl = DEFAULT_CDN_BASE,

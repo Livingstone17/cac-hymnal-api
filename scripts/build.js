@@ -9,6 +9,7 @@ import {
   datasetId,
   nowIso
 } from "./lib.js";
+import crypto from "node:crypto";
 
 async function loadNormalized(language, type) {
   return readJson(path.join(PATHS.normalized, `${language}-${type}.json`));
@@ -111,3 +112,125 @@ main().catch(error => {
   console.error("Build failed:", error.message);
   process.exit(1);
 });
+
+const DATA_DIR = path.resolve("data");
+
+function hashContent(content) {
+  return crypto
+    .createHash("sha256")
+    .update(content)
+    .digest("hex")
+    .slice(0, 16);
+}
+
+async function hashFile(filePath) {
+  const content = await fs.readFile(filePath);
+  return hashContent(content);
+}
+
+async function buildDatasetManifest() {
+  const hymns = {};
+
+  const types = ["regular", "various"];
+
+  for (const type of types) {
+    const dir = path.join(DATA_DIR, "merged", type);
+
+    let files = [];
+
+    try {
+      files = await fs.readdir(dir);
+    } catch {
+      continue;
+    }
+
+    for (const file of files) {
+      if (!file.endsWith(".json")) continue;
+
+      const number = Number(
+        path.basename(file, ".json"),
+      );
+
+      if (!Number.isInteger(number)) continue;
+
+      const filePath = path.join(dir, file);
+
+      const hash = await hashFile(filePath);
+
+      hymns[`${type}:${number}`] = hash;
+    }
+  }
+
+  const counts = {};
+
+  for (const language of ["english", "yoruba"]) {
+    counts[language] = {};
+
+    for (const type of types) {
+      const indexPath = path.join(
+        DATA_DIR,
+        language,
+        type,
+        "index.json",
+      );
+
+      try {
+        const index = JSON.parse(
+          await fs.readFile(indexPath, "utf8"),
+        );
+
+        counts[language][type] =
+          Array.isArray(index.hymns)
+            ? index.hymns.length
+            : 0;
+      } catch {
+        counts[language][type] = 0;
+      }
+    }
+  }
+
+  /**
+   * Build a deterministic representation of the dataset.
+   *
+   * Do not hash generatedAt because that would cause the dataset
+   * version to change every time build.js runs.
+   */
+
+  const fingerprint = hashContent(
+    JSON.stringify({
+      schemaVersion: 1,
+      hymns,
+    }),
+  );
+
+  const manifest = {
+    version: fingerprint,
+
+    generatedAt:
+      new Date().toISOString(),
+
+    schemaVersion: 1,
+
+    counts,
+
+    hymns,
+  };
+
+  await fs.writeFile(
+    path.join(DATA_DIR, "index.json"),
+    JSON.stringify(manifest, null, 2) + "\n",
+    "utf8",
+  );
+
+  console.log(
+    `Dataset manifest generated: ${fingerprint}`,
+  );
+
+  console.log(
+    `Hymns tracked: ${Object.keys(hymns).length}`,
+  );
+
+  return manifest;
+}
+
+await buildDatasetManifest();

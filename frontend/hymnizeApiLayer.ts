@@ -52,32 +52,29 @@ export interface Catalog {
 }
 
 const DEFAULT_CDN_BASE =
-  "https://cdn.jsdelivr.net/gh/YOUR_GITHUB_USERNAME/cac-hymnal-data@main/data";
+  "https://cdn.jsdelivr.net/gh/livingstone17/cac-hymnal-api@main/data";
 
-export function createHymnalApi(options: {
-  baseUrl?: string;
-  cache?: CacheAdapter;
-  fetchImpl?: typeof fetch;
-} = {}) {
-  const baseUrl = (
-    options.baseUrl ?? DEFAULT_CDN_BASE
-  ).replace(/\/$/, "");
+export function createHymnalApi(
+  options: {
+    baseUrl?: string;
+    cache?: CacheAdapter;
+    fetchImpl?: typeof fetch;
+  } = {},
+) {
+  const baseUrl = (options.baseUrl ?? DEFAULT_CDN_BASE).replace(/\/$/, "");
 
   const fetchImpl = options.fetchImpl ?? fetch;
 
   async function request<T>(relativePath: string): Promise<T> {
-    const response = await fetchImpl(
-      `${baseUrl}/${relativePath}`,
-      {
-        headers: {
-          accept: "application/json"
-        }
-      }
-    );
+    const response = await fetchImpl(`${baseUrl}/${relativePath}`, {
+      headers: {
+        accept: "application/json",
+      },
+    });
 
     if (!response.ok) {
       throw new Error(
-        `Hymnal data request failed: ${response.status} ${relativePath}`
+        `Hymnal data request failed: ${response.status} ${relativePath}`,
       );
     }
 
@@ -86,16 +83,14 @@ export function createHymnalApi(options: {
 
   async function getCatalog(
     language: Language = "english",
-    type: HymnType = "regular"
+    type: HymnType = "regular",
   ): Promise<Catalog> {
     const key = `cac-hymnal:catalog:${language}:${type}`;
 
     const cached = await options.cache?.get<Catalog>(key);
     if (cached) return cached;
 
-    const data = await request<Catalog>(
-      `${language}/${type}/index.json`
-    );
+    const data = await request<Catalog>(`${language}/${type}/index.json`);
 
     await options.cache?.set(key, data);
 
@@ -108,7 +103,7 @@ export function createHymnalApi(options: {
       type?: HymnType;
       language?: Language;
       bilingual?: boolean;
-    } = {}
+    } = {},
   ): Promise<MergedHymn | HymnContent> {
     const type = options_.type ?? "regular";
     const bilingual = options_.bilingual ?? true;
@@ -119,9 +114,7 @@ export function createHymnalApi(options: {
       const cached = await options.cache?.get<MergedHymn>(key);
       if (cached) return cached;
 
-      const data = await request<MergedHymn>(
-        `merged/${type}/${id}.json`
-      );
+      const data = await request<MergedHymn>(`merged/${type}/${id}.json`);
 
       await options.cache?.set(key, data);
 
@@ -134,9 +127,7 @@ export function createHymnalApi(options: {
     const cached = await options.cache?.get<HymnContent>(key);
     if (cached) return cached;
 
-    const data = await request<HymnContent>(
-      `${language}/${type}/${id}.json`
-    );
+    const data = await request<HymnContent>(`${language}/${type}/${id}.json`);
 
     await options.cache?.set(key, data);
 
@@ -146,31 +137,23 @@ export function createHymnalApi(options: {
   async function search(
     query: string,
     language: Language = "english",
-    type: HymnType = "regular"
+    type: HymnType = "regular",
   ): Promise<CatalogItem[]> {
     const catalog = await getCatalog(language, type);
     const q = query.trim().toLowerCase();
 
     if (!q) return catalog.hymns;
 
-    return catalog.hymns.filter(hymn =>
-      [
-        hymn.id,
-        hymn.title,
-        hymn.category,
-        hymn.meter,
-        hymn.scripture
-      ]
+    return catalog.hymns.filter((hymn) =>
+      [hymn.id, hymn.title, hymn.category, hymn.meter, hymn.scripture]
         .filter(Boolean)
-        .some(value =>
-          String(value).toLowerCase().includes(q)
-        )
+        .some((value) => String(value).toLowerCase().includes(q)),
     );
   }
 
   return {
     getCatalog,
     getHymn,
-    search
+    search,
   };
 }
